@@ -57,6 +57,74 @@ def validate_status_values(payload: object, label: str = "payload") -> list[str]
     return errors
 
 
+
+def validate_aniimo_detail_records(payload: object, label: str = "Aniimo detail records") -> list[str]:
+    """Validate the dependency-free structural contract for detailed Aniimo rows."""
+    errors: list[str] = []
+    if not isinstance(payload, dict) or not isinstance(payload.get("records"), list):
+        return [f"{label}: expected an object containing a records array"]
+
+    allowed_scopes = {"base", "regional_variant", "prismana_variant", "combat_form", "other_variant", "guide_only"}
+    allowed_sections = {"combat", "ultimate", "innate"}
+    for index, record in enumerate(payload["records"]):
+        prefix = f"{label}: record[{index}]"
+        if not isinstance(record, dict):
+            errors.append(f"{prefix} must be an object")
+            continue
+        for key in ("record_id", "name", "scope", "status", "elements", "stats", "skills", "sources"):
+            if key not in record:
+                errors.append(f"{prefix} missing {key}")
+        if record.get("scope") not in allowed_scopes:
+            errors.append(f"{prefix} has invalid scope {record.get('scope')!r}")
+        if record.get("status") not in ALLOWED_STATUSES:
+            errors.append(f"{prefix} has invalid status {record.get('status')!r}")
+
+        stats = record.get("stats")
+        if not isinstance(stats, dict) or "base_stats" not in stats or not isinstance(stats.get("observed_snapshots"), list):
+            errors.append(f"{prefix} stats must separate base_stats from observed_snapshots")
+
+        skills = record.get("skills")
+        if not isinstance(skills, list):
+            errors.append(f"{prefix} skills must be an array")
+        else:
+            for skill_index, skill in enumerate(skills):
+                skill_prefix = f"{prefix} skill[{skill_index}]"
+                if not isinstance(skill, dict):
+                    errors.append(f"{skill_prefix} must be an object")
+                    continue
+                if skill.get("section") not in allowed_sections:
+                    errors.append(f"{skill_prefix} has unclassified section {skill.get('section')!r}")
+                if not skill.get("name") or not skill.get("description"):
+                    errors.append(f"{skill_prefix} requires name and description")
+                if skill.get("status") not in ALLOWED_STATUSES:
+                    errors.append(f"{skill_prefix} has invalid status {skill.get('status')!r}")
+
+        sources = record.get("sources")
+        if not isinstance(sources, list) or not sources:
+            errors.append(f"{prefix} requires at least one provenance source")
+        else:
+            for source_index, source in enumerate(sources):
+                source_prefix = f"{prefix} source[{source_index}]"
+                if not isinstance(source, dict):
+                    errors.append(f"{source_prefix} must be an object")
+                    continue
+                for key in ("source_id", "url", "source_type", "accessed_on", "status"):
+                    if key not in source:
+                        errors.append(f"{source_prefix} missing {key}")
+                if source.get("status") not in ALLOWED_STATUSES:
+                    errors.append(f"{source_prefix} has invalid status {source.get('status')!r}")
+
+        training = record.get("resonance_training")
+        if isinstance(training, dict):
+            stages = training.get("stages", [])
+            if training.get("stage_count") != len(stages):
+                errors.append(f"{prefix} Resonance Training stage_count does not match stages")
+            actual_levels = sum(len(stage.get("level_rewards", [])) for stage in stages if isinstance(stage, dict))
+            if training.get("level_count") != actual_levels:
+                errors.append(f"{prefix} Resonance Training level_count does not match level_rewards")
+    return errors
+
+
 def validate_json_files(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
     for path in sorted(root.rglob("*.json")):
@@ -66,6 +134,8 @@ def validate_json_files(root: Path = ROOT) -> list[str]:
             with path.open(encoding="utf-8") as stream:
                 payload = json.load(stream)
             errors.extend(validate_status_values(payload, str(path)))
+            if path.name == "aniimo-detail-records.json":
+                errors.extend(validate_aniimo_detail_records(payload, str(path)))
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{path}: {exc}")
     return errors
