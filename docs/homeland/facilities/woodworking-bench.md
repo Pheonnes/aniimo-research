@@ -179,7 +179,7 @@ Wood Blocks are a Woodland byproduct, not the main crop output. The current Wood
 **Theoretical continuous supply ceiling for the complete RV6→RV22 Wood Block demand:**
 - 21 Level 6 Woodlands × 122 Wood Blocks = 2,562 Wood Blocks per 40-minute cycle.
 - Average supply: 64.05 Wood Blocks/minute.
-- 7,435,760 Wood Blocks ÷ 64.05/min = about **1,934,885 minutes / 32,248 hours / 80.6 continuous days**.
+- 7,435,760 Wood Blocks ÷ 64.05/min = **116,093 minutes / 1,934.9 hours / 80.62 continuous days** (derived).
 
 This is a theoretical raw-supply lower bound assuming all 21 plots remain active, every 40-minute cycle completes without downtime, every plot produces 122 Wood Blocks, and no stock is diverted to other uses. It excludes growth-boost items, environmental constraints, planting/harvesting/hauling, output caps and the time needed to process the wood through the Bench. Actual time can be lower with stored Wood Blocks or bought/exchanged materials, or higher with shared Woodland use and downtime.
 
@@ -238,3 +238,18 @@ This is a machine-time lower bound, not a real-world ETA. It ignores upstream st
    Independent cross-check for RV22's 1,190 Densified Timber Component requirement.
 
 **Version discipline:** This record was last updated 2026-12-02. Preserve source publication/check dates above. Any substantive revision must refresh the Last updated date and synchronize Notion, GitHub and Dropbox in the same work pass.
+
+
+## 12. 2026-12-02 calculation errata and cross-chain source reconciliation
+
+**Corrected Woodland supply calculation.** The prior conversion of 7,435,760 Wood Blocks at 64.05/min contained a factor-of-16.67 minutes/hours error. Correct result: 116,093 minutes = 1,934.9 hours = 80.62 continuous days. The prior figure of 1,934,885 minutes was incorrect. The 21-plot, Level 6, 122-block/40-minute scenario is the RV22 maximum-cap steady-state model, not a progression schedule available from RV6. RV22 is when the 21-plot Woodland cap is available; the 80.62-day figure is an idealized supply ceiling after the maximum configuration is unlocked, assuming every plot completes every cycle without downtime and all climate/work conditions are met. It excludes earlier lower placement caps, lower facility levels, hauling, storage, and competing use of Wood Blocks.
+
+**RV ore-chain data conflict.** The Woodworking Bench demand remains 2,910 Densified Timber Components for RV19–22. The parallel Chimney Kiln demand for Microcrystalline Ore Plates is not stable across community tables:
+- AniimoTools RV levels (checked 27 Nov 2026), AniimoPlay RV levels (build 1.1.3846247 checked 31 Oct 2026), Metabot (build 1.0.3857679 checked 5 Nov 2026), and Aniimo.th.gl list RV21 = 460 and RV22 = 1,320.
+- Aniiland Planner 3.1.7 lists RV21 = 3,720 and RV22 = 10,500 in its RV costs table; its RV22 roadmap repeats 10,500.
+- AniimoWiki lists RV21 = 3,720 and RV22 = 10,580.
+- The convergent working values are 460 and 1,320, but the Aniiland/AniimoWiki outliers are preserved pending live RV screen confirmation. On the convergent values, RV19–22 require 2,270 Microcrystalline Ore Plates; Aniiland's table implies 14,710, a 12,440-plate difference. This discrepancy affects the Chimney Kiln/ore chain, not the Woodworking Bench's 2,910 Densified Timber Component count.
+
+**Scope boundary.** The 7,435,760 Wood Block figure is the calculated raw input for manufacturing all listed RV7–22 Woodworking Bench upgrade materials from scratch. It excludes the separate direct Wood Block requirements of RV2–6 and assumes no pre-existing Rough Lumber, Standard Planks, Laminated Beams or Densified Timber Components. The 1,061,890 batch count and E-mode machine-time lower bounds remain arithmetically unchanged. Live-client validation of storage semantics, hauling capacity and sustained grid efficiency remains open.
+
+Last updated: 2026-12-02.
