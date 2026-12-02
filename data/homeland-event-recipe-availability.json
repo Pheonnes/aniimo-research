@@ -15,7 +15,7 @@
       "event_id": "harvest-moon-festival-2026",
       "name": "Harvest Moon Festival",
       "type": "Homeland season",
-      "status": "ENDED",
+      "status": "PARTIALLY VERIFIED",
       "start": "2026-09-16",
       "end": "2026-10-28",
       "access": "RV10",
@@ -35,9 +35,10 @@
           "output_quantity": 8,
           "recipe_note": "Recipe Note: Moondew Radish",
           "unlock": "Opening event quest note",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-1",
@@ -51,9 +52,10 @@
           "output_quantity": 8,
           "recipe_note": "Recipe Note: Waxing Moon Pepper",
           "unlock": "Opening event quest note",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-2",
@@ -68,9 +70,10 @@
           "output_quantity": 1,
           "recipe_note": "Recipe Note: Moondew Radish Slices",
           "unlock": "Opening event quest note",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-3",
@@ -86,9 +89,10 @@
           "output_quantity": 1,
           "recipe_note": "Recipe Note: Umbral Hot Pot",
           "unlock": "80 Moonray Wheat",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-4",
@@ -103,9 +107,10 @@
           "output_quantity": 1,
           "recipe_note": "Recipe Note: Roasted Waxing Moon Pepper",
           "unlock": "Opening event quest note",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-5",
@@ -120,9 +125,10 @@
           "output_quantity": 1,
           "recipe_note": "Recipe Note: Harvest Platter",
           "unlock": "120 Moonray Wheat",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-6",
@@ -138,9 +144,10 @@
           "output_quantity": 1,
           "recipe_note": "Recipe Note: Umbral Pickle",
           "unlock": "80 Moonray Wheat",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         },
         {
           "recipe_id": "harvest-moon-7",
@@ -156,9 +163,10 @@
           "output_quantity": 1,
           "recipe_note": "Recipe Note: Umbral Sweet and Spicy Sauce",
           "unlock": "80 Moonray Wheat",
-          "status": "ARCHIVED_DISABLED",
+          "status": "PARTIALLY VERIFIED",
           "electric_method": true,
-          "confidence": "HIGH CONFIDENCE"
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ARCHIVED_DISABLED"
         }
       ],
       "recipe_note_economy": {
@@ -173,13 +181,14 @@
         "https://www.hideoutgacha.com/games/aniimo/homeland-optimizer?a=2&h=8&w=24",
         "https://www.reddit.com/r/Aniimo/comments/1xh3f24/removal_of_harvest_recipes/",
         "https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030"
-      ]
+      ],
+      "event_state": "ENDED"
     },
     {
       "event_id": "magical-wonder-night-2026",
       "name": "Magical Wonder Night",
       "type": "Homeland season",
-      "status": "ACTIVE_AS_OF_2026-12-01",
+      "status": "PARTIALLY VERIFIED",
       "start": "2026-10-29",
       "official_end_server_local": "2026-12-10T03:59:00",
       "timezone_by_region": {
@@ -294,7 +303,7 @@
           "yield": 8,
           "facility_tier": "T5",
           "recipe_note": "Formula Notes · Magic Pumpkin",
-          "status": "ACTIVE_LIMITED_WINDOW",
+          "status": "PARTIALLY VERIFIED",
           "growth_time_status": "CONFLICTING",
           "growth_time_reports": [
             {
@@ -306,7 +315,8 @@
               "time": "30 minutes"
             }
           ],
-          "confidence": "CONFLICTING"
+          "confidence": "CONFLICTING",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-memory-lanternfruit-crop",
@@ -322,7 +332,7 @@
             "Formula Notes - Remembrance Lampfruit",
             "Formula Notes - Memory Lanternfruit"
           ],
-          "status": "ACTIVE_LIMITED_WINDOW",
+          "status": "PARTIALLY VERIFIED",
           "growth_time_status": "CONFLICTING",
           "growth_time_reports": [
             {
@@ -334,7 +344,8 @@
               "time": "30 minutes"
             }
           ],
-          "confidence": "CONFLICTING"
+          "confidence": "CONFLICTING",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-0",
@@ -350,8 +361,9 @@
           "formula_note": "Formula Notes - Honey-Glazed Pumpkin Cup",
           "note_cost_weird_jelly_beans": 80,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-1",
@@ -367,8 +379,9 @@
           "formula_note": "Formula Notes - Magic Pumpkin Cake",
           "note_cost_weird_jelly_beans": 80,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-2",
@@ -384,8 +397,9 @@
           "formula_note": "Formula Notes - Gleam Fruit Nectar",
           "note_cost_weird_jelly_beans": 80,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-3",
@@ -401,8 +415,9 @@
           "formula_note": null,
           "note_cost_weird_jelly_beans": null,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-4",
@@ -418,8 +433,9 @@
           "formula_note": "Formula Notes - Glowfruit Lantern Set",
           "note_cost_weird_jelly_beans": 120,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-5",
@@ -434,8 +450,9 @@
           "formula_note": "Formula Notes - Magic Pumpkin Lantern",
           "note_cost_weird_jelly_beans": 80,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-6",
@@ -451,8 +468,9 @@
           "formula_note": "Formula Notes - Memory Lantern",
           "note_cost_weird_jelly_beans": 80,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-7",
@@ -468,8 +486,9 @@
           "formula_note": null,
           "note_cost_weird_jelly_beans": null,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         },
         {
           "recipe_id": "magical-night-8",
@@ -486,8 +505,9 @@
           "formula_note": "Formula Notes - Lantern Pumpkin Soup",
           "note_cost_weird_jelly_beans": 80,
           "facility_level": "1 (Season Recipe patch)",
-          "status": "ACTIVE_LIMITED_WINDOW",
-          "confidence": "HIGH CONFIDENCE"
+          "status": "PARTIALLY VERIFIED",
+          "confidence": "HIGH CONFIDENCE",
+          "availability_state": "ACTIVE_LIMITED_WINDOW"
         }
       ],
       "facility_level_rule": "The nine processing Season Formula rows are listed at T1 by AniimoTools; the two seasonal Farmland crop formulas are listed at T5. The November 5 patch note specifically says Level 1 facilities can produce Season Recipes; do not automatically apply that wording to the separately labelled Season Formula crop rows. Event entry still requires RV10/tutorial access. Electric mode remains separately gated by RV12, Power Module, Generator and grid.",
@@ -497,13 +517,14 @@
         "https://aniimotools.dev/systems/recipes/",
         "https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes",
         "https://aniimocamp.com/season-tools/"
-      ]
+      ],
+      "event_state": "ACTIVE_AS_OF_2026-12-01"
     },
     {
       "event_id": "starflash-spud-buddies-assemble-2026",
       "name": "Starflash Event, Spud Buddies Assemble",
       "type": "Collaboration",
-      "status": "ACTIVE_AS_OF_2026-12-01",
+      "status": "PARTIALLY VERIFIED",
       "regional_end": {
         "APAC": "2026-12-09",
         "Europe": "2026-12-10",
@@ -522,8 +543,9 @@
         "note_acquisition": "RedNote/Xiaohongshu participation, approved post and redemption code",
         "seed_shop_price": "1 Home Coin",
         "seed_expiry": "Event end",
-        "status": "ACTIVE_LIMITED_WINDOW",
-        "region_note": "Region-specific; APAC cutoff is a day earlier than Europe/Americas."
+        "status": "PARTIALLY VERIFIED",
+        "region_note": "Region-specific; APAC cutoff is a day earlier than Europe/Americas.",
+        "availability_state": "ACTIVE_LIMITED_WINDOW"
       },
       "sources": [
         "https://aniimo.gamevault.in/en/season/archive/starflash-event-spud-buddies-assemble/",
@@ -531,7 +553,8 @@
         "https://www.aniimopocket.com/items/captain-spud/",
         "https://www.aniimopocket.com/items/recipe-note-sweet-potato/",
         "https://aniimocamp.com/library/system-recipes/"
-      ]
+      ],
+      "event_state": "ACTIVE_AS_OF_2026-12-01"
     }
   ],
   "findings": [
