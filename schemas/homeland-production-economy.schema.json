@@ -90,7 +90,7 @@
     },
     "processed_sale_examples": {
       "type": "array",
-      "minItems": 58
+      "minItems": 60
     },
     "facility_stock_capacity_by_level": {
       "type": "object"
