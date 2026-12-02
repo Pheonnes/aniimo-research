@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 0 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 0 material processors + 1 item-production station. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
@@ -1108,5 +1108,27 @@ All four recipes match the accessible Camp listing; no new method-row gap is add
 Gate B remaining: **0 material processors + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/chimney-kiln/ ; https://aniimoplay.com/homeland/facilities ; https://aniimocamp.com/library/system-recipes/ ; https://wikily.gg/aniimo/homeland-furniture/chimney-kiln/ ; https://aniimotools.dev/systems/homeland/stations/mine/ ; https://aniimotools.dev/systems/homeland/rv-levels/.
+
+Last updated: 2026-12-02.
+
+
+## Aniipod Maker — source-level lifecycle closure and capture-resource chain — 2026-12-02
+
+Aniipod Maker is source-level lifecycle complete. AniimoTools (in-game checked 27 Nov), AniimoPlay build 1.1.3846247, Aniimo Camp, AniimoGuide and GameWith agree on the three recipes:
+- Aniipod: Rock ×12 → 1 device; 1,800 work; Lightning Lv1.
+- Aniipod Pro: Clay ×10 → 1 device; 2,250 work; Lightning Lv2.
+- Aniipod Mega: Shell ×6 → 1 device; 2,700 work; Lightning Lv3.
+
+The three-level facility unlocks at RV3/6/9, costs 400/4,200/24,000, draws 30/60/90 power, has a 20-unit buffer, 4.5×4.5 footprint, Habitability +10 and one placement. E-mode from RV12 is 30m at 100% supply / 25m at 120%. No matching personality is listed; 24 Lightning forms are recorded, including four Lv4 forms.
+
+Mine inputs: Rock ×6 per Mine Lv1 batch (two batches per Aniipod), Clay ×10 per Mine Lv2 batch, Shell ×6 per Mine Lv3 batch. Mineral Sand is a Mine byproduct, not a Maker ingredient. No Co-op Store sale values are listed; these are capture resources, not a documented Home Coin chain. Capture multipliers in the existing record remain community-reference values requiring live testing.
+
+No new Camp method-row gap is added. Current global reconciliation remains **65/83 localized; 18 unresolved**.
+
+**Aniipod Maker: SOURCE-LEVEL LIFECYCLE COMPLETE.** Live checks remain for capture multipliers, Co-op Store/inventory behavior, Mine yields, E-mode power supply and hauling.
+
+Gate B remaining: **0 material processors + 1 item-production station**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/aniipod-maker/ ; https://aniimoplay.com/homeland/facilities/aniipod-maker ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoguide.com/homeland/facilities/aniipod-maker ; https://gamewith.ai/aniimo/en/facilities/aniipod-maker ; https://aniimotools.dev/systems/homeland/stations/mine/.
 
 Last updated: 2026-12-02.
