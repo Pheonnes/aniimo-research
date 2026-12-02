@@ -29,6 +29,11 @@
         "reported_recipe_rows": null,
         "transcribed_rows": 8,
         "completeness": "Eight chain-stage samples transcribed from Woodworking Bench and Chimney Kiln; full 468 method catalogue not yet normalized."
+      },
+      "family_resource_production": {
+        "reported_method_rows": 14,
+        "transcribed_rows": 14,
+        "completeness": "14 family-only resource production methods across Dewy House, Floral Windmill, Nimbus Bed, Starfall Hammock and Tidewhisper Sandcastle; exact-form scope remains open."
       }
     },
     "important_limits": [
@@ -3954,6 +3959,21 @@
       "checked": "2026-12-02",
       "scope": "Sale values and input routes for Magic Pumpkin Lantern, Memory Lantern, Glowfruit Lantern Set, Sea Salt Roasted Pumpkin and Honey-Glazed Pumpkin Cup",
       "confidence": "HIGH CONFIDENCE for processed outputs; raw seasonal crop prices separately conflicting"
+    },
+    {
+      "source_id": "AniimoTools family-only leisure station recipes",
+      "url": "https://aniimotools.dev/systems/recipes/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-20",
+      "scope": "14 family-only resource methods and facility-specific work/family gates",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoPocket raw family-resource item values",
+      "url": "https://www.aniimopocket.com/items/aromathyst/",
+      "checked": "2026-12-02",
+      "scope": "Co-op sell prices and downstream uses for Aromathyst, Scales, Wool, Petals, Star, Gold-Speck Cap, Sea Salt, Pearl and Sweet Cone",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "open_questions": [
@@ -5564,5 +5584,635 @@
       ]
     },
     "notes": "This capacity is not recipe yield. A facility can stop when its stock cap is reached, so full-chain throughput depends on hauling and output accumulation. Support/power/environment utilities have no production stock capacity."
-  }
+  },
+  "family_resource_production": [
+    {
+      "recipe_id": "dewy-aromathyst",
+      "facility": "Dewy House",
+      "facility_tier_required": 1,
+      "minimum_rv": 6,
+      "output": {
+        "item": "Aromathyst",
+        "quantity": 4,
+        "unit_sell_value": 56,
+        "batch_sell_value_home_coins": 224
+      },
+      "inputs": [],
+      "workload_units": 2250,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 2,
+      "family_only": true,
+      "eligible_species_families": [
+        "Fragrancier",
+        "Dewy"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Instinctive",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 16.666666666666668,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 448,
+      "nominal_home_coins_per_worker_hour_at_level_4": 806.4,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/dewy-house/",
+        "https://www.aniimopocket.com/items/aromathyst/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "dewy-quick-aromathyst",
+      "facility": "Dewy House",
+      "facility_tier_required": 2,
+      "minimum_rv": 11,
+      "output": {
+        "item": "Aromathyst",
+        "quantity": 12,
+        "unit_sell_value": 56,
+        "batch_sell_value_home_coins": 672
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Fragrancier",
+        "Dewy"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Instinctive",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 1344,
+      "nominal_home_coins_per_worker_hour_at_level_4": 1792,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Resource Detector",
+          "level": 3
+        }
+      ],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/dewy-house/",
+        "https://www.aniimopocket.com/items/aromathyst/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "floral-scales",
+      "facility": "Floral Windmill",
+      "facility_tier_required": 1,
+      "minimum_rv": 18,
+      "output": {
+        "item": "Scales",
+        "quantity": 8,
+        "unit_sell_value": 210,
+        "batch_sell_value_home_coins": 1680
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Somniwing",
+        "Gracewing",
+        "Flutternym"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Nimble",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 3360,
+      "nominal_home_coins_per_worker_hour_at_level_4": 4480,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "environment",
+          "condition": "Light",
+          "support": "Sunlamp",
+          "unconditioned_work": false
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Light",
+        "support": "Sunlamp",
+        "unconditioned_work": false
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/floral-windmill/",
+        "https://www.aniimopocket.com/items/scales/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "floral-quick-scales",
+      "facility": "Floral Windmill",
+      "facility_tier_required": 1,
+      "minimum_rv": 18,
+      "output": {
+        "item": "Scales",
+        "quantity": 12,
+        "unit_sell_value": 210,
+        "batch_sell_value_home_coins": 2520
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Somniwing",
+        "Gracewing",
+        "Flutternym"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Nimble",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 5040,
+      "nominal_home_coins_per_worker_hour_at_level_4": 6720,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Resource Detector",
+          "level": 8
+        },
+        {
+          "type": "environment",
+          "condition": "Light",
+          "support": "Sunlamp",
+          "unconditioned_work": false
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Light",
+        "support": "Sunlamp",
+        "unconditioned_work": false
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/floral-windmill/",
+        "https://www.aniimopocket.com/items/scales/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "nimbus-wool",
+      "facility": "Nimbus Bed",
+      "facility_tier_required": 1,
+      "minimum_rv": 10,
+      "output": {
+        "item": "Wool",
+        "quantity": 4,
+        "unit_sell_value": 140,
+        "batch_sell_value_home_coins": 560
+      },
+      "inputs": [],
+      "workload_units": 2250,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 2,
+      "family_only": true,
+      "eligible_species_families": [
+        "Turbo",
+        "Dreaple",
+        "Nimbi"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 16.666666666666668,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 1120,
+      "nominal_home_coins_per_worker_hour_at_level_4": 2016,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/nimbus-bed/",
+        "https://www.aniimopocket.com/items/wool/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "nimbus-quick-wool",
+      "facility": "Nimbus Bed",
+      "facility_tier_required": 2,
+      "minimum_rv": 13,
+      "output": {
+        "item": "Wool",
+        "quantity": 6,
+        "unit_sell_value": 140,
+        "batch_sell_value_home_coins": 840
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Turbo",
+        "Dreaple",
+        "Nimbi"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 1680,
+      "nominal_home_coins_per_worker_hour_at_level_4": 2240,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Resource Detector",
+          "level": 5
+        }
+      ],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/nimbus-bed/",
+        "https://www.aniimopocket.com/items/wool/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "nimbus-petals",
+      "facility": "Nimbus Bed",
+      "facility_tier_required": 3,
+      "minimum_rv": 16,
+      "output": {
+        "item": "Petals",
+        "quantity": 6,
+        "unit_sell_value": 230,
+        "batch_sell_value_home_coins": 1380
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Irisal",
+        "Irisalis",
+        "Iris"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 2760,
+      "nominal_home_coins_per_worker_hour_at_level_4": 3680,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/nimbus-bed/",
+        "https://www.aniimopocket.com/items/petals/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "starfall-star",
+      "facility": "Starfall Hammock",
+      "facility_tier_required": 1,
+      "minimum_rv": 12,
+      "output": {
+        "item": "Star",
+        "quantity": 2,
+        "unit_sell_value": 390,
+        "batch_sell_value_home_coins": 780
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Stellarys",
+        "Celestis"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Faithful",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 1560,
+      "nominal_home_coins_per_worker_hour_at_level_4": 2080,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "environment",
+          "condition": "Cold -1",
+          "support": "Cooling Unit",
+          "unconditioned_speed": 0.8
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Cold -1",
+        "support": "Cooling Unit",
+        "unconditioned_speed": 0.8
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/starfall-hammock/",
+        "https://www.aniimopocket.com/items/star/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "starfall-gold-speck-cap",
+      "facility": "Starfall Hammock",
+      "facility_tier_required": 2,
+      "minimum_rv": 21,
+      "output": {
+        "item": "Gold-Speck Cap",
+        "quantity": 8,
+        "unit_sell_value": 289,
+        "batch_sell_value_home_coins": 2312
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Pouchwisp",
+        "Coinwisp"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Faithful",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 4624,
+      "nominal_home_coins_per_worker_hour_at_level_4": 6165.333333333333,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "environment",
+          "condition": "Warmth +1",
+          "support": "Heat Furnace",
+          "unconditioned_speed": 0.8
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Warmth +1",
+        "support": "Heat Furnace",
+        "unconditioned_speed": 0.8
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/starfall-hammock/",
+        "https://www.aniimopocket.com/items/gold-speck-cap/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "tide-sea-salt",
+      "facility": "Tidewhisper Sandcastle",
+      "facility_tier_required": 1,
+      "minimum_rv": 5,
+      "output": {
+        "item": "Sea Salt",
+        "quantity": 10,
+        "unit_sell_value": 16,
+        "batch_sell_value_home_coins": 160
+      },
+      "inputs": [],
+      "workload_units": 1800,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 1,
+      "family_only": true,
+      "eligible_species_families": [
+        "Panpanta",
+        "Piopiota",
+        "Popota",
+        "Susuta"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 12,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 320,
+      "nominal_home_coins_per_worker_hour_at_level_4": 800,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/",
+        "https://www.aniimopocket.com/items/sea-salt/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "tide-quick-sea-salt",
+      "facility": "Tidewhisper Sandcastle",
+      "facility_tier_required": 2,
+      "minimum_rv": 8,
+      "output": {
+        "item": "Sea Salt",
+        "quantity": 23,
+        "unit_sell_value": 16,
+        "batch_sell_value_home_coins": 368
+      },
+      "inputs": [],
+      "workload_units": 2250,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 2,
+      "family_only": true,
+      "eligible_species_families": [
+        "Panpanta",
+        "Piopiota",
+        "Popota",
+        "Susuta"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 16.666666666666668,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 736,
+      "nominal_home_coins_per_worker_hour_at_level_4": 1324.8,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Resource Detector",
+          "level": 2
+        }
+      ],
+      "environment_requirement": null,
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/",
+        "https://www.aniimopocket.com/items/sea-salt/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "tide-pearl",
+      "facility": "Tidewhisper Sandcastle",
+      "facility_tier_required": 3,
+      "minimum_rv": 13,
+      "output": {
+        "item": "Pearl",
+        "quantity": 2,
+        "unit_sell_value": 450,
+        "batch_sell_value_home_coins": 900
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Sherro",
+        "Sheldon",
+        "Shelly"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 1800,
+      "nominal_home_coins_per_worker_hour_at_level_4": 2400,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "environment",
+          "condition": "Warmth +1",
+          "support": "Heat Furnace",
+          "unconditioned_speed": 0.8
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Warmth +1",
+        "support": "Heat Furnace",
+        "unconditioned_speed": 0.8
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/",
+        "https://www.aniimopocket.com/items/pearl/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "tide-quick-pearl",
+      "facility": "Tidewhisper Sandcastle",
+      "facility_tier_required": 4,
+      "minimum_rv": 20,
+      "output": {
+        "item": "Pearl",
+        "quantity": 4,
+        "unit_sell_value": 450,
+        "batch_sell_value_home_coins": 1800
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Sherro",
+        "Sheldon",
+        "Shelly"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 3600,
+      "nominal_home_coins_per_worker_hour_at_level_4": 4800,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Resource Detector",
+          "level": 9
+        },
+        {
+          "type": "environment",
+          "condition": "Warmth +1",
+          "support": "Heat Furnace",
+          "unconditioned_speed": 0.8
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Warmth +1",
+        "support": "Heat Furnace",
+        "unconditioned_speed": 0.8
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/",
+        "https://www.aniimopocket.com/items/pearl/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    },
+    {
+      "recipe_id": "tide-sweet-cone",
+      "facility": "Tidewhisper Sandcastle",
+      "facility_tier_required": 5,
+      "minimum_rv": 22,
+      "output": {
+        "item": "Sweet Cone",
+        "quantity": 2,
+        "unit_sell_value": 1266,
+        "batch_sell_value_home_coins": 2532
+      },
+      "inputs": [],
+      "workload_units": 2700,
+      "work_ability": "Leisure",
+      "recommended_ability_level": 3,
+      "family_only": true,
+      "eligible_species_families": [
+        "Sugartini",
+        "Sugarslime",
+        "Sugarfish"
+      ],
+      "exact_form_eligibility": "Species family is source-listed; exact-form membership/eligibility must be reconciled against per-form records rather than assumed for every form.",
+      "matching_personality": "Judicious",
+      "matching_personality_speed_multiplier": 1.2,
+      "worker_completion_minutes_at_recommended_level": 30,
+      "worker_completion_minutes_at_level_4": 22.5,
+      "nominal_home_coins_per_worker_hour_at_recommended_level": 5064,
+      "nominal_home_coins_per_worker_hour_at_level_4": 6752,
+      "player_assistance_status": "not confirmed for this family-only station; excluded from baseline",
+      "unlock_gates": [
+        {
+          "type": "environment",
+          "condition": "Cold -2",
+          "support": "Cooling Unit",
+          "unconditioned_speed": 0.5
+        }
+      ],
+      "environment_requirement": {
+        "type": "environment",
+        "condition": "Cold -2",
+        "support": "Cooling Unit",
+        "unconditioned_speed": 0.5
+      },
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/",
+        "https://www.aniimopocket.com/items/sweet-cone/"
+      ],
+      "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
+    }
+  ]
 }
