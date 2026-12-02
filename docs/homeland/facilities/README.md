@@ -13,6 +13,7 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Crafting Table](crafting-table.md) — [upgrades/power](crafting-table/upgrades.md) · [recipes](crafting-table/recipes.md) · [timing/E-mode](crafting-table/timing-emode.md)
 - [Jukebox Dryer](jukebox-dryer.md) — complete facility, recipe, staffing and E-mode audit
 - [Claw Game Cooker](claw-game-cooker.md) — complete facility, recipe, staffing and E-mode audit
+- [Simmering Pot](simmering-pot.md) — complete facility, recipe, staffing and E-mode audit
 
 ## Coverage
 The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Six families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill and Crafting Table. The other 23 families remain to be functionally audited individually before staffing or profitability conclusions.
