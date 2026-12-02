@@ -222,3 +222,13 @@ Detailed Aniimo records: **3/265 = 1.13%**. This is detailed-record coverage onl
 ## CI validator correction — 2026-12-02
 
 A failing Actions run exposed non-research operational labels stored under generic `status` keys in the Homeland production/economy dataset (for example, sale availability, recipe-note listing and time-bounded gate state). These are not research verification statuses. The dataset now uses semantic keys `availability_status`, `gate_status` and `listing_status`; formal `status` values remain restricted to the research evidence vocabulary. Regression tests cover the correction. CI rerun is pending after this batch.
+
+## Bubbeep Aniilog research progression — 2026-12-02
+
+AniimoWiki.dev's Bubbeep profile adds Aniilog progression detail that was not previously represented in the structured record: 16 milestones worth 160 points; research levels 1–4 each add one accessory slot; four research goals each have four thresholds and 10 points per milestone (40 points per goal); and two Field Notes:
+- “Where Do Those Drifting Bubbles Come From?” → photograph Bubbeep blowing bubbles → **Bubble Maker**.
+- “Let’s Soak Up the Sun Together!” → blend in among sun-bathing Bubbeep → **Photosynthesis**.
+
+This is single-source community transcription and remains PARTIALLY VERIFIED. The record schema now supports `research_progression` and `field_notes`. Skill classification/cooldown conflicts were also made explicit: Ripples is Grass Physical vs Grass Support across sources; ATK cooldown is 0.3s in newer sources vs 0.1s in the 2026-09-21 AniimoVerse-derived snapshot. ATK and Ripples remain CONFLICTING EVIDENCE.
+
+Source: [AniimoWiki.dev — Bubbeep](https://aniimowiki.dev/aniimo/bubbeep/) (accessed 2026-12-02).
