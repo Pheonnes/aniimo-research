@@ -336,8 +336,49 @@
       "scope": "RV19-RV22 gate and plot-capacity deltas; corroborates RV19 +2/+1, RV20 plateau and RV22 +2/+1.",
       "evidence_type": "community_game_data_reference",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "aniimoverse-homeland-priorities",
+      "url": "https://www.aniimoverse.com/guides/homeland-priorities",
+      "checked": "2026-12-02",
+      "source_updated": "2026-11-14",
+      "scope": "Early RV upgrade gates, worker capacity and five early Homeland jobs; four early jobs needed by Farmland; no-worker production constraint.",
+      "evidence_type": "current_specialist_guide",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "cross_dataset_reference": "data/homeland-recipe-unlock-progression.json",
-  "next_research": "Capture every RV upgrade gate (not only sampled milestones), verify the live client after subsequent patches, and model plot capacity against formula-specific crop/tree schedules, climate coverage and staffing."
+  "next_research": "Capture every RV upgrade gate (not only sampled milestones), verify the live client after subsequent patches, and model plot capacity against formula-specific crop/tree schedules, climate coverage and staffing.",
+  "production_constraints": [
+    {
+      "finding": "Plot count is not worker count or guaranteed active production capacity.",
+      "detail": "AniimoVerse reports that RV2 raises Home capacity to 8 Aniimo, while Farmland itself draws on four of the five early work roles. A single Aniimo can carry multiple abilities, but workers have limited concurrent work capacity; facilities without a worker assigned do not produce. Treat Home Aniimo capacity and plot capacity as separate bottlenecks.",
+      "source_url": "https://www.aniimoverse.com/guides/homeland-priorities",
+      "checked": "2026-12-02",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "finding": "Farmland and Woodland facility-level work stages must be modeled per formula.",
+      "detail": "The current Homeland facility guide lists multiple work abilities and crop/tree formulas can require different stages. A plot does not have one universal worker requirement or one universal output rate.",
+      "source_url": "https://aniimoguide.com/homeland/facilities/woodland",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "finding": "Maximum placement does not mean every plot is purchased or placed.",
+      "detail": "RV level tables state what can be placed; actual owned and placed facility counts may be lower. Production can also be limited by facility level, worker assignments, inputs, environment, storage and hauling.",
+      "source_url": "https://aniiland.pages.dev/field-library/facility-unlocks",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "source_id": "aniimoguide-woodland-detail-internal-count",
+      "source_url": "https://aniimoguide.com/homeland/facilities/woodland",
+      "issue": "The Woodland detail page says 'How many you can place RV 1: 3' and then RV3:4, while the same page says Woodland unlocks at RV2; AniimoGuide's RV1–22 capacity table shows Woodland unavailable at RV1 and 3 at RV2. Aniiland's full table also shows no Woodland at RV1 and 3 at RV2.",
+      "resolution": "Use RV2=3 as the reconciled value; preserve the RV1:3 text as a likely source-page indexing/label error, not as an actual RV1 unlock.",
+      "confidence": "HIGH CONFIDENCE"
+    }
+  ]
 }
