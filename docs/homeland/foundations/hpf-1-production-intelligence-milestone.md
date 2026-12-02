@@ -1,5 +1,5 @@
 Last updated: 2026-12-02
-Status: ACTIVE — milestone goal established
+Status: ACTIVE — source reconciliation and first dependency cluster underway
 Parent objective: Full Aniimo research and optimization foundation completion
 
 # Purpose and operating rule
@@ -55,8 +55,10 @@ G. Validation and release — complete when high-impact conflicts have been test
 ## Current starting point — 2026-12-02
 - Overall Aniimo foundation estimate: 85% qualitative; not a measured fraction of all possible game data.
 - Homeland focused facility audits: 29/29 complete. This measures facility-family coverage only.
-- Recipe method normalization and dependency crosswalk: schema established; full row transcription is not complete.
-- Full 468-row transcription: pending.
+- Recipe method normalization and dependency crosswalk: schema established; source A (AniimoTools 468) and source B (Aniimo Camp 385) identified; 83-row difference unresolved.
+- First dependency cluster: 26 formula rows sampled across Farmland, Carousel Mill, Jukebox Dryer and Blazing Stove; not counted as full ingestion.
+- Direct processing economics: five batch-level value-uplift examples calculated; net Home Coins/hour remains pending.
+- Full row-level transcription: pending for both 468-row and 385-row source baselines; neither is a final unique-formula denominator.
 - Complete dependency graph: pending.
 - Complete-cycle timing and profitability model: pending.
 - Live-client validation of disputed rates, aliases, unlocks and event timers: pending.
