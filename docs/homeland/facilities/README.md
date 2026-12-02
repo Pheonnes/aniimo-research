@@ -29,6 +29,7 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Chimney Kiln](chimney-kiln.md) — complete four-recipe, Fire, E-mode and RV6–22 ore-chain audit
 - [Joy Wheel Loom](joy-wheel-loom.md) — complete five-level, seven-recipe Wind, Faithful, E-mode and textile-chain audit
 - [Blazing Stove](blazing-stove.md) — complete six-level, 21-current-recipe Fire cooking audit with seasonal/archive reconciliation
+- [Blazing Stove formula & lifecycle audit](../foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md) — 21 active formulas, two archived Harvest Moon rows, Electric timers, unlock gates and RV Warehouse handoff
 - [Pickling Jar](pickling-jar.md) — complete six-level, 12-current-recipe Dark processing audit with seasonal/archive reconciliation
 - [Aniipod Maker](aniipod-maker.md) — complete three-level Lightning capture-device production and Mine-input audit
 - [Dance Pad Polisher](dance-pad-polisher.md) — complete three-level Lightning EXP-item production, crop-supply and min-max audit
