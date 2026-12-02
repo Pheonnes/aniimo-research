@@ -38,7 +38,7 @@ The season has two special Farmland crops, Magic Pumpkin and Memory Lanternfruit
 
 Seven formula notes are sold once each in the Whimsy Shop for a total of 600 Weird Jelly Beans (six at 80 and Glowfruit Lantern Set at 120). Sea Salt Roasted Pumpkin and Candied Lanternfruit are not among those seven notes; their precise unlock path remains unresolved.
 
-The November 5 patch allows Season Recipes to run in Level 1 facilities. This is a facility upgrade level, not RV Level 1 and not the worker's ability level. The event itself still requires RV10/tutorial access. Electric methods remain separately gated by RV12, Power Module, Generator and a functioning grid.
+The November 5 patch allows Season Recipes to run in Level 1 facilities. The nine Magical Wonder Night processing formulas are listed at T1; the two Farmland crop formulas are listed at T5. The patch wording specifically names Season Recipes, so do not assume it overrides the crop rows' T5 tier. Facility tier is not RV level or worker ability level. The event still requires RV10/tutorial access. Electric methods remain separately gated by RV12, Power Module, Generator and a functioning grid.
 
 End-time conflict: official Steam notice says December 10 at 03:59 in each server's local timezone; MOANIIMO lists December 10 09:00 KST for the season and seed window; AniimoTools labels formula availability through December 9 without a time. Check the in-client countdown for the relevant server before relying on the final cutoff.
 
