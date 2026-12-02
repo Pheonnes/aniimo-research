@@ -369,7 +369,8 @@
         "environment_examples": [
           "Rose and Strawberry Cold -1 (80% without); Cranberry Cold -2 (50% without); Sugarcane/Agave Warmth +2 (50% without); Lavender/Grapes/Sorghum and some seasonal crops require Sunlamp with no work without light."
         ]
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "woodland",
@@ -534,7 +535,8 @@
         "status": "PARTIALLY VERIFIED",
         "source": "https://aniimotools.dev/systems/homeland/stations/woodland/",
         "data_checked": "2026-11-27"
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "mine",
@@ -712,7 +714,8 @@
         "empty_food_bowl_multiplier": 0.2,
         "personality": "Playful +20% work efficiency",
         "source": "https://aniimotools.dev/systems/homeland/stations/mine/"
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "well",
@@ -841,7 +844,8 @@
           90,
           120
         ]
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "nimbus-bed",
@@ -942,7 +946,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Judicious"
+      "aniimotools_personality": "Judicious",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "tidewhisper-sandcastle",
@@ -1067,7 +1072,8 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Judicious"
+      "aniimotools_personality": "Judicious",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "dewy-house",
@@ -1153,7 +1159,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Instinctive"
+      "aniimotools_personality": "Instinctive",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "starfall-hammock",
@@ -1247,7 +1254,8 @@
           "level": 3
         }
       ],
-      "aniimotools_personality": "Faithful"
+      "aniimotools_personality": "Faithful",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "floral-windmill",
@@ -1335,7 +1343,8 @@
           "level": 3
         }
       ],
-      "aniimotools_personality": "Nimble"
+      "aniimotools_personality": "Nimble",
+      "aniimotools_page_published": "2026-11-27"
     },
     {
       "facility_id": "crafting-table",
@@ -1409,7 +1418,8 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Judicious"
+      "aniimotools_personality": "Judicious",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "blazing-stove",
@@ -1481,7 +1491,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Nimble"
+      "aniimotools_personality": "Nimble",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "claw-game-cooker",
@@ -1552,7 +1563,8 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Practical"
+      "aniimotools_personality": "Practical",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "simmering-pot",
@@ -1622,7 +1634,8 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Tenacious"
+      "aniimotools_personality": "Tenacious",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "chimney-kiln",
@@ -1682,7 +1695,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Practical"
+      "aniimotools_personality": "Practical",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "bouncy-brew-keg",
@@ -1820,7 +1834,8 @@
           180
         ],
         "caveat": "These displayed values differ sharply from the generic work-rate progression and need in-game spot validation before calculation."
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "pickling-jar",
@@ -1886,7 +1901,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Playful"
+      "aniimotools_personality": "Playful",
+      "aniimotools_page_published": "2026-11-27"
     },
     {
       "facility_id": "jukebox-dryer",
@@ -1954,7 +1970,8 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Nimble"
+      "aniimotools_personality": "Nimble",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "carousel-mill",
@@ -2024,7 +2041,8 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Tenacious"
+      "aniimotools_personality": "Tenacious",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "joy-wheel-loom",
@@ -2086,7 +2104,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Faithful"
+      "aniimotools_personality": "Faithful",
+      "aniimotools_page_published": "2026-11-27"
     },
     {
       "facility_id": "phonolfactory-table",
@@ -2218,7 +2237,8 @@
           180
         ],
         "caveat": "These displayed values differ sharply from the generic work-rate progression and need in-game spot validation before calculation."
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "woodworking-bench",
@@ -2278,7 +2298,8 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Energetic"
+      "aniimotools_personality": "Energetic",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "aniipod-maker",
@@ -2330,14 +2351,15 @@
       "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/aniipod-maker",
       "aniimotools_recipe_rows": 3,
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/aniipod-maker/",
-      "aniimotools_checked": "2026-11-27",
+      "aniimotools_checked": "2026-11-19",
       "aniimotools_work_type_levels": [
         {
           "work_type": "Lightning",
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_page_published": "2026-11-20"
     },
     {
       "facility_id": "dance-pad-polisher",
@@ -2389,14 +2411,15 @@
       "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/dance-pad-polisher",
       "aniimotools_recipe_rows": 3,
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/dance-pad-polisher/",
-      "aniimotools_checked": "2026-11-27",
+      "aniimotools_checked": "2026-11-19",
       "aniimotools_work_type_levels": [
         {
           "work_type": "Lightning",
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_page_published": "2026-11-25"
     },
     {
       "facility_id": "storage-unit",
@@ -2444,7 +2467,8 @@
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/storage-unit/",
       "aniimotools_checked": "2026-11-27",
       "aniimotools_personality": null,
-      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open."
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open.",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "heat-furnace",
@@ -2512,7 +2536,8 @@
         "active_only_while_worker_assigned": true,
         "personality_bonus": null,
         "source": "https://aniimotools.dev/systems/homeland/stations/heat-furnace/"
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "cooling-unit",
@@ -2580,7 +2605,8 @@
         "active_only_while_worker_assigned": true,
         "personality_bonus": null,
         "source": "https://aniimotools.dev/systems/homeland/stations/cooling-unit/"
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "sunlamp",
@@ -2648,7 +2674,8 @@
         "active_only_while_worker_assigned": true,
         "personality_bonus": null,
         "source": "https://aniimotools.dev/systems/homeland/stations/sunlamp/"
-      }
+      },
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "crackle-power-network",
@@ -2745,7 +2772,8 @@
         "generator": "Staffed by one Lightning Aniimo per generator; produces grid power.",
         "power_pole": "Distribution only; not listed as a staffed Aniimo station and no separate worker requirement identified."
       },
-      "aniimotools_scope_note": "AniimoTools counts Crackle Generator as a staffed station; Power Pole is not a separately staffed station."
+      "aniimotools_scope_note": "AniimoTools counts Crackle Generator as a staffed station; Power Pole is not a separately staffed station.",
+      "aniimotools_page_published": "2026-11-28"
     },
     {
       "facility_id": "hatchinator",
@@ -2793,7 +2821,8 @@
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/hatchinator/",
       "aniimotools_checked": "2026-11-27",
       "aniimotools_personality": null,
-      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type."
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type.",
+      "aniimotools_page_published": "2026-11-28"
     }
   ],
   "named_components": [
@@ -3327,7 +3356,8 @@
         90,
         120
       ],
-      "unit": "work units per minute for Aniimo worker levels 1–4"
+      "unit": "work units per minute for Aniimo worker levels 1–4",
+      "scope_note": "Baseline progression confirmed on Mine/Well/Lightning pages; do not treat as universal without facility-specific checks. Phonolfactory Table and Bouncy Brew Keg display conflicting station-specific values in AniimoTools and remain excluded from calculations."
     },
     "empty_food_bowl_multiplier": 0.2,
     "player_assist": {
