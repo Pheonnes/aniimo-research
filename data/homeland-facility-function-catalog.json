@@ -3014,11 +3014,11 @@
     "wikily_unique_recipe_cards": 201,
     "aniimoverse_headline_formulas": 783,
     "aniimoverse_body_formulas": 640,
-    "reconciliation": "262 versus 263 is a source-inclusion difference, not a proven overview arithmetic defect. AniimoGuide and Aniimoplay each list 25 Farmland recipes and 262 facility rows. Metabot lists 26 Farmland recipes and 263 facility rows; its extra Farmland row is Captain Spud, absent from the 25-row AniimoGuide/Aniimoplay lists but present in current AniimoVerse's five-seasonal-growable list and Metabot. This is the strongest candidate for the one-row delta; retain source-specific totals and verify all 23 facilities row-by-row.",
+    "reconciliation": "262 versus 263 is a source-inclusion difference, not a proven overview arithmetic defect. AniimoGuide and Aniimoplay each list 25 Farmland recipes and 262 facility rows. Metabot lists 26 Farmland recipes and 263 facility rows; its extra Farmland row is Captain Spud, absent from the 25-row AniimoGuide/Aniimoplay lists but present in current AniimoVerse's five-seasonal-growable list and Metabot. This is the strongest candidate for the one-row delta; retain source-specific totals and verify all 23 facilities row-by-row. AniimoTools adds a 254-row station-overview count, 9 below Metabot. Its facility-level differences are Farmland -3, Crafting Table -1, Claw Game Cooker -1, Simmering Pot -1, Blazing Stove -2 and Pickling Jar -1. The source's individual level tables contain plus notation, so the 254 headline sum and those raw level counts remain separate.",
     "normalized_units": "Metabot states powered copies of a recipe are merged into one row with both times. AniimoCamp shows normal and Electric copies as separate method rows. Wikily counts unique cards once and compares methods within the card. These are different units.",
     "aniimotools_facility_recipe_rows": 254,
     "aniimotools_farmland_rows": 23,
-    "aniimotools_recipe_scope": "AniimoTools station overview (published 2026-11-28; data checked 2026-11-27) sums the 23 listed recipe-bearing station pages to 254 rows. Its individual level tables use plus notation that is not defined; preserve its headline counts and raw level notation.",
+    "aniimotools_recipe_scope": "Sum of the AniimoTools station overview's Recipes column; individual level tables use plus notation that the source does not define, so preserve the headline total and raw level counts separately.",
     "aniimotools_by_facility": {
       "farmland": 23,
       "woodland": 17,
@@ -3044,7 +3044,9 @@
       "aniipod-maker": 3,
       "dance-pad-polisher": 3
     },
-    "aniimotools_metabot_delta": "Compared with Metabot's 263, AniimoTools is 9 lower: Farmland 23 vs 26 (-3), Crafting Table 32 vs 33 (-1), Claw Game Cooker 16 vs 17 (-1), Simmering Pot 17 vs 18 (-1), Blazing Stove 21 vs 23 (-2), Pickling Jar 12 vs 13 (-1). Other 17 facility counts align in these overviews."
+    "aniimotools_metabot_delta": "Compared with Metabot's 263, AniimoTools is 9 lower: Farmland 23 vs 26 (-3), Crafting Table 32 vs 33 (-1), Claw Game Cooker 16 vs 17 (-1), Simmering Pot 17 vs 18 (-1), Blazing Stove 21 vs 23 (-2), Pickling Jar 12 vs 13 (-1). Other 17 facility counts align in these overviews.",
+    "aniimotools_headline_recipe_rows": 254,
+    "aniimotools_headline_scope": "Sum of the AniimoTools station overview's Recipes column; individual level tables use plus notation that the source does not define, so preserve the headline total and raw level counts separately."
   },
   "unresolved_tasks": [
     "Extract all individual recipe rows for each of the 23 recipe-bearing facilities, including ingredients, batch outputs, work stages, workload, timer, capacity, unlock level and E-mode variant.",
@@ -3204,7 +3206,7 @@
       "published": "2026-11-28",
       "data_checked": "2026-11-27",
       "type": "current in-game station guide",
-      "supports": "27 staffed stations, 23 recipe-bearing station counts, 254 base recipe rows, work type levels, 19 personality bonuses and facility level/unlock details"
+      "supports": "27 staffed stations, 23 recipe-bearing station headline counts summing 254, work type levels, 19 personality bonuses, facility level/unlock details and per-recipe requirements."
     }
   ],
   "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS",
