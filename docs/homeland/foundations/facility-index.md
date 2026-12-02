@@ -1,6 +1,6 @@
 # Complete Homeland Facility Index
 
-The current community catalog identifies 29 functional facility families across five categories.
+The current community catalog identifies 29 functional facility families across five categories. This index is an inventory; each facility still requires an independent functional audit.
 
 ## Materials Production (9)
 | Facility | RV | Levels | Work ability / function |
@@ -51,6 +51,8 @@ The current community catalog identifies 29 functional facility families across 
 | --- | ---: | ---: | --- |
 | Hatchinator | 2 | single | Incubates eggs; Incubation Reaction Module at RV9 improves speed |
 
-Mine, Well and Woodland have focused audits. The other 26 facility families remain to be researched individually; no assumptions about recipes, worker slots, workloads or timings should be copied across facilities.
+## Audit coverage
 
-Source: https://aniimoguide.com/homeland/facilities; https://www.aniimoverse.com/guides/homeland
+Focused facility records exist for Farmland, Mine, Well, Woodland and Carousel Mill. The other 24 families remain unaudited at the detailed functional level. Do not infer recipe mechanics, worker slots, workloads or timings from category membership.
+
+Sources: https://aniimoguide.com/homeland/facilities; https://www.aniimoverse.com/guides/homeland
