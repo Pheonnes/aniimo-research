@@ -47,11 +47,11 @@
       "Coraliz",
       "Emberpup"
     ],
-    "note": "Emberpup now has an explicit six-stat Aniilog block; Coraliz remains the other detailed record but its base-stat block is not yet available in the currently checked source. All other master rows remain indexed-only."
+    "note": "124 individual roster entries are indexed; only Coraliz and Emberpup have detailed records. Record IDs are unique across source sections, including repeated section-local numbers. These entries are roster rows, not a reconciled count of base species."
   },
   "records": [
     {
-      "record_id": "aniimo-00001",
+      "record_id": "idyll-00001",
       "name": "Emberpup",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -197,7 +197,7 @@
       }
     },
     {
-      "record_id": "aniimo-00002",
+      "record_id": "idyll-00002",
       "name": "Flameruff",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -270,7 +270,7 @@
       }
     },
     {
-      "record_id": "aniimo-00003",
+      "record_id": "idyll-00003",
       "name": "Scorchhowl",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -343,7 +343,7 @@
       }
     },
     {
-      "record_id": "aniimo-00004",
+      "record_id": "idyll-00004",
       "name": "Inferlupa",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -416,7 +416,7 @@
       }
     },
     {
-      "record_id": "aniimo-00005",
+      "record_id": "idyll-00005",
       "name": "Celestis",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -489,7 +489,7 @@
       }
     },
     {
-      "record_id": "aniimo-00006",
+      "record_id": "idyll-00006",
       "name": "Stellarys",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -562,7 +562,7 @@
       }
     },
     {
-      "record_id": "aniimo-00007",
+      "record_id": "idyll-00007",
       "name": "Chirpi",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -635,7 +635,7 @@
       }
     },
     {
-      "record_id": "aniimo-00008",
+      "record_id": "idyll-00008",
       "name": "Tromber",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -708,7 +708,7 @@
       }
     },
     {
-      "record_id": "aniimo-00009",
+      "record_id": "idyll-00009",
       "name": "Cornet",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -781,7 +781,7 @@
       }
     },
     {
-      "record_id": "aniimo-00010",
+      "record_id": "idyll-00010",
       "name": "Tubster",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -854,7 +854,7 @@
       }
     },
     {
-      "record_id": "aniimo-00011",
+      "record_id": "idyll-00011",
       "name": "Iris",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -927,7 +927,7 @@
       }
     },
     {
-      "record_id": "aniimo-00012",
+      "record_id": "idyll-00012",
       "name": "Irisal",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1000,7 +1000,7 @@
       }
     },
     {
-      "record_id": "aniimo-00013",
+      "record_id": "idyll-00013",
       "name": "Skippy",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1073,7 +1073,7 @@
       }
     },
     {
-      "record_id": "aniimo-00014",
+      "record_id": "idyll-00014",
       "name": "Pranky",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1146,7 +1146,7 @@
       }
     },
     {
-      "record_id": "aniimo-00015",
+      "record_id": "idyll-00015",
       "name": "Glacy",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1219,7 +1219,7 @@
       }
     },
     {
-      "record_id": "aniimo-00016",
+      "record_id": "idyll-00016",
       "name": "Leafy",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1292,7 +1292,7 @@
       }
     },
     {
-      "record_id": "aniimo-00017",
+      "record_id": "idyll-00017",
       "name": "Nimbi",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1365,7 +1365,7 @@
       }
     },
     {
-      "record_id": "aniimo-00018",
+      "record_id": "idyll-00018",
       "name": "Turbo",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1438,7 +1438,7 @@
       }
     },
     {
-      "record_id": "aniimo-00019",
+      "record_id": "idyll-00019",
       "name": "Dreaple",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1511,7 +1511,7 @@
       }
     },
     {
-      "record_id": "aniimo-00020",
+      "record_id": "idyll-00020",
       "name": "Hummin",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1584,7 +1584,7 @@
       }
     },
     {
-      "record_id": "aniimo-00021",
+      "record_id": "idyll-00021",
       "name": "Hexxin",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1657,7 +1657,7 @@
       }
     },
     {
-      "record_id": "aniimo-00022",
+      "record_id": "idyll-00022",
       "name": "Tuckin",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1730,7 +1730,7 @@
       }
     },
     {
-      "record_id": "aniimo-00023",
+      "record_id": "idyll-00023",
       "name": "Budclaw",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1803,7 +1803,7 @@
       }
     },
     {
-      "record_id": "aniimo-00024",
+      "record_id": "idyll-00024",
       "name": "Shrubclaw",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1876,7 +1876,7 @@
       }
     },
     {
-      "record_id": "aniimo-00025",
+      "record_id": "idyll-00025",
       "name": "Geoclaw",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -1949,7 +1949,7 @@
       }
     },
     {
-      "record_id": "aniimo-00026",
+      "record_id": "idyll-00026",
       "name": "Sparki",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2022,7 +2022,7 @@
       }
     },
     {
-      "record_id": "aniimo-00027",
+      "record_id": "idyll-00027",
       "name": "Flamerion",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2095,7 +2095,7 @@
       }
     },
     {
-      "record_id": "aniimo-00028",
+      "record_id": "idyll-00028",
       "name": "Flutternym",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2168,7 +2168,7 @@
       }
     },
     {
-      "record_id": "aniimo-00029",
+      "record_id": "idyll-00029",
       "name": "Gracewing",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2241,7 +2241,7 @@
       }
     },
     {
-      "record_id": "aniimo-00030",
+      "record_id": "idyll-00030",
       "name": "Somniwing",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2314,7 +2314,7 @@
       }
     },
     {
-      "record_id": "aniimo-00031",
+      "record_id": "idyll-00031",
       "name": "Eko",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2387,7 +2387,7 @@
       }
     },
     {
-      "record_id": "aniimo-00032",
+      "record_id": "idyll-00032",
       "name": "Eklue",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2460,7 +2460,7 @@
       }
     },
     {
-      "record_id": "aniimo-00033",
+      "record_id": "idyll-00033",
       "name": "Budsquire",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2533,7 +2533,7 @@
       }
     },
     {
-      "record_id": "aniimo-00034",
+      "record_id": "idyll-00034",
       "name": "Thornblade",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2606,7 +2606,7 @@
       }
     },
     {
-      "record_id": "aniimo-00035",
+      "record_id": "idyll-00035",
       "name": "Melloblum",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2679,7 +2679,7 @@
       }
     },
     {
-      "record_id": "aniimo-00036",
+      "record_id": "idyll-00036",
       "name": "Pomegg",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2752,7 +2752,7 @@
       }
     },
     {
-      "record_id": "aniimo-00037",
+      "record_id": "idyll-00037",
       "name": "Pomawk",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2825,7 +2825,7 @@
       }
     },
     {
-      "record_id": "aniimo-00038",
+      "record_id": "idyll-00038",
       "name": "Dewy",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2898,7 +2898,7 @@
       }
     },
     {
-      "record_id": "aniimo-00039",
+      "record_id": "idyll-00039",
       "name": "Fragrancier",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -2971,7 +2971,7 @@
       }
     },
     {
-      "record_id": "aniimo-00040",
+      "record_id": "idyll-00040",
       "name": "Wisptis",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3044,7 +3044,7 @@
       }
     },
     {
-      "record_id": "aniimo-00041",
+      "record_id": "idyll-00041",
       "name": "Ignitis",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3117,7 +3117,7 @@
       }
     },
     {
-      "record_id": "aniimo-00042",
+      "record_id": "idyll-00042",
       "name": "Bonesky",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3190,7 +3190,7 @@
       }
     },
     {
-      "record_id": "aniimo-00043",
+      "record_id": "idyll-00043",
       "name": "Fenrier",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3263,7 +3263,7 @@
       }
     },
     {
-      "record_id": "aniimo-00044",
+      "record_id": "idyll-00044",
       "name": "Glynsera",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3336,7 +3336,7 @@
       }
     },
     {
-      "record_id": "aniimo-00045",
+      "record_id": "idyll-00045",
       "name": "Bolty",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3409,7 +3409,7 @@
       }
     },
     {
-      "record_id": "aniimo-00046",
+      "record_id": "idyll-00046",
       "name": "Blazen",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3482,7 +3482,7 @@
       }
     },
     {
-      "record_id": "aniimo-00047",
+      "record_id": "idyll-00047",
       "name": "Squarrel",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3555,7 +3555,7 @@
       }
     },
     {
-      "record_id": "aniimo-00048",
+      "record_id": "idyll-00048",
       "name": "Squashel",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3628,7 +3628,7 @@
       }
     },
     {
-      "record_id": "aniimo-00049",
+      "record_id": "idyll-00049",
       "name": "Susuta",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3701,7 +3701,7 @@
       }
     },
     {
-      "record_id": "aniimo-00050",
+      "record_id": "idyll-00050",
       "name": "Popota",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3774,7 +3774,7 @@
       }
     },
     {
-      "record_id": "aniimo-00051",
+      "record_id": "idyll-00051",
       "name": "Piopiota",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3847,7 +3847,7 @@
       }
     },
     {
-      "record_id": "aniimo-00052",
+      "record_id": "idyll-00052",
       "name": "Panpanta",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3920,7 +3920,7 @@
       }
     },
     {
-      "record_id": "aniimo-00053",
+      "record_id": "idyll-00053",
       "name": "Shelly",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -3993,7 +3993,7 @@
       }
     },
     {
-      "record_id": "aniimo-00054",
+      "record_id": "idyll-00054",
       "name": "Sheldon",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4066,7 +4066,7 @@
       }
     },
     {
-      "record_id": "aniimo-00055",
+      "record_id": "idyll-00055",
       "name": "Sherro",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4139,7 +4139,7 @@
       }
     },
     {
-      "record_id": "aniimo-00056",
+      "record_id": "idyll-00056",
       "name": "Baleetle",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4212,7 +4212,7 @@
       }
     },
     {
-      "record_id": "aniimo-00057",
+      "record_id": "idyll-00057",
       "name": "Waleetle",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4285,7 +4285,7 @@
       }
     },
     {
-      "record_id": "aniimo-00058",
+      "record_id": "idyll-00058",
       "name": "Bouldus",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4358,7 +4358,7 @@
       }
     },
     {
-      "record_id": "aniimo-00059",
+      "record_id": "idyll-00059",
       "name": "Fentuft",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4431,7 +4431,7 @@
       }
     },
     {
-      "record_id": "aniimo-00060",
+      "record_id": "idyll-00060",
       "name": "Fenmane",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4504,7 +4504,7 @@
       }
     },
     {
-      "record_id": "aniimo-00061",
+      "record_id": "idyll-00061",
       "name": "Helmut",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4577,7 +4577,7 @@
       }
     },
     {
-      "record_id": "aniimo-00062",
+      "record_id": "idyll-00062",
       "name": "Pawney",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4650,7 +4650,7 @@
       }
     },
     {
-      "record_id": "aniimo-00063",
+      "record_id": "idyll-00063",
       "name": "Rookey",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4723,7 +4723,7 @@
       }
     },
     {
-      "record_id": "aniimo-00064",
+      "record_id": "idyll-00064",
       "name": "Jawling",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4796,7 +4796,7 @@
       }
     },
     {
-      "record_id": "aniimo-00065",
+      "record_id": "idyll-00065",
       "name": "Helmwhelp",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4869,7 +4869,7 @@
       }
     },
     {
-      "record_id": "aniimo-00066",
+      "record_id": "idyll-00066",
       "name": "Helgon",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -4942,7 +4942,7 @@
       }
     },
     {
-      "record_id": "aniimo-00067",
+      "record_id": "idyll-00067",
       "name": "Infergon",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5015,7 +5015,7 @@
       }
     },
     {
-      "record_id": "aniimo-00068",
+      "record_id": "idyll-00068",
       "name": "Cubbo",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5088,7 +5088,7 @@
       }
     },
     {
-      "record_id": "aniimo-00069",
+      "record_id": "idyll-00069",
       "name": "Grizbo",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5161,7 +5161,7 @@
       }
     },
     {
-      "record_id": "aniimo-00070",
+      "record_id": "idyll-00070",
       "name": "Pebbling",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5234,7 +5234,7 @@
       }
     },
     {
-      "record_id": "aniimo-00071",
+      "record_id": "idyll-00071",
       "name": "Lavazar",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5307,7 +5307,7 @@
       }
     },
     {
-      "record_id": "aniimo-00072",
+      "record_id": "idyll-00072",
       "name": "Magmarex",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5380,7 +5380,7 @@
       }
     },
     {
-      "record_id": "aniimo-00073",
+      "record_id": "idyll-00073",
       "name": "Geodeback",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5453,7 +5453,7 @@
       }
     },
     {
-      "record_id": "aniimo-00074",
+      "record_id": "idyll-00074",
       "name": "Minespine",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5526,7 +5526,7 @@
       }
     },
     {
-      "record_id": "aniimo-00075",
+      "record_id": "idyll-00075",
       "name": "Cozite",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5599,7 +5599,7 @@
       }
     },
     {
-      "record_id": "aniimo-00076",
+      "record_id": "idyll-00076",
       "name": "Bailite",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5672,7 +5672,7 @@
       }
     },
     {
-      "record_id": "aniimo-00077",
+      "record_id": "idyll-00077",
       "name": "Bulbly",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5745,7 +5745,7 @@
       }
     },
     {
-      "record_id": "aniimo-00078",
+      "record_id": "idyll-00078",
       "name": "Veilfloat",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5818,7 +5818,7 @@
       }
     },
     {
-      "record_id": "aniimo-00079",
+      "record_id": "idyll-00079",
       "name": "Luminelle",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5891,7 +5891,7 @@
       }
     },
     {
-      "record_id": "aniimo-00080",
+      "record_id": "idyll-00080",
       "name": "Fahloo",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -5964,7 +5964,7 @@
       }
     },
     {
-      "record_id": "aniimo-00081",
+      "record_id": "idyll-00081",
       "name": "Erlath",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6037,7 +6037,7 @@
       }
     },
     {
-      "record_id": "aniimo-00082",
+      "record_id": "idyll-00082",
       "name": "Besauce",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6110,7 +6110,7 @@
       }
     },
     {
-      "record_id": "aniimo-00086",
+      "record_id": "idyll-00086",
       "name": "Cheekie",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6183,7 +6183,7 @@
       }
     },
     {
-      "record_id": "aniimo-00087",
+      "record_id": "idyll-00087",
       "name": "Wavwal",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6256,7 +6256,7 @@
       }
     },
     {
-      "record_id": "aniimo-00092",
+      "record_id": "idyll-00092",
       "name": "Malangel",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6329,7 +6329,7 @@
       }
     },
     {
-      "record_id": "aniimo-00093",
+      "record_id": "idyll-00093",
       "name": "Malevsera",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6402,7 +6402,7 @@
       }
     },
     {
-      "record_id": "aniimo-00001",
+      "record_id": "whisperwake-00001",
       "name": "Reefish",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6475,7 +6475,7 @@
       }
     },
     {
-      "record_id": "aniimo-00002",
+      "record_id": "whisperwake-00002",
       "name": "Coraliz",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6548,7 +6548,7 @@
       }
     },
     {
-      "record_id": "aniimo-00003",
+      "record_id": "whisperwake-00003",
       "name": "Hypnowl",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6621,7 +6621,7 @@
       }
     },
     {
-      "record_id": "aniimo-00004",
+      "record_id": "whisperwake-00004",
       "name": "Mesmerowl",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6694,7 +6694,7 @@
       }
     },
     {
-      "record_id": "aniimo-00005",
+      "record_id": "whisperwake-00005",
       "name": "Dewlop",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6767,7 +6767,7 @@
       }
     },
     {
-      "record_id": "aniimo-00006",
+      "record_id": "whisperwake-00006",
       "name": "Dewple",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6840,7 +6840,7 @@
       }
     },
     {
-      "record_id": "aniimo-00007",
+      "record_id": "whisperwake-00007",
       "name": "Coinwisp",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6913,7 +6913,7 @@
       }
     },
     {
-      "record_id": "aniimo-00008",
+      "record_id": "whisperwake-00008",
       "name": "Pouchwisp",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -6986,7 +6986,7 @@
       }
     },
     {
-      "record_id": "aniimo-00009",
+      "record_id": "whisperwake-00009",
       "name": "Bubbeep",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7059,7 +7059,7 @@
       }
     },
     {
-      "record_id": "aniimo-00010",
+      "record_id": "whisperwake-00010",
       "name": "Glameep",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7132,7 +7132,7 @@
       }
     },
     {
-      "record_id": "aniimo-00011",
+      "record_id": "whisperwake-00011",
       "name": "Popapus",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7205,7 +7205,7 @@
       }
     },
     {
-      "record_id": "aniimo-00012",
+      "record_id": "whisperwake-00012",
       "name": "Gachapus",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7278,7 +7278,7 @@
       }
     },
     {
-      "record_id": "aniimo-00013",
+      "record_id": "whisperwake-00013",
       "name": "Sugarfish",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7351,7 +7351,7 @@
       }
     },
     {
-      "record_id": "aniimo-00014",
+      "record_id": "whisperwake-00014",
       "name": "Sugarslime",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7424,7 +7424,7 @@
       }
     },
     {
-      "record_id": "aniimo-00015",
+      "record_id": "whisperwake-00015",
       "name": "Sugartini",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7497,7 +7497,7 @@
       }
     },
     {
-      "record_id": "aniimo-00016",
+      "record_id": "whisperwake-00016",
       "name": "Lilipole",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7570,7 +7570,7 @@
       }
     },
     {
-      "record_id": "aniimo-00017",
+      "record_id": "whisperwake-00017",
       "name": "Scrubbit",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7643,7 +7643,7 @@
       }
     },
     {
-      "record_id": "aniimo-00018",
+      "record_id": "whisperwake-00018",
       "name": "Salabask",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7716,7 +7716,7 @@
       }
     },
     {
-      "record_id": "aniimo-00019",
+      "record_id": "whisperwake-00019",
       "name": "Crocobask",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7789,7 +7789,7 @@
       }
     },
     {
-      "record_id": "aniimo-00020",
+      "record_id": "whisperwake-00020",
       "name": "Puffby",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7862,7 +7862,7 @@
       }
     },
     {
-      "record_id": "aniimo-00021",
+      "record_id": "whisperwake-00021",
       "name": "Buffby",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -7935,7 +7935,7 @@
       }
     },
     {
-      "record_id": "aniimo-00022",
+      "record_id": "whisperwake-00022",
       "name": "Royalby",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8008,7 +8008,7 @@
       }
     },
     {
-      "record_id": "aniimo-00023",
+      "record_id": "whisperwake-00023",
       "name": "Saws",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8081,7 +8081,7 @@
       }
     },
     {
-      "record_id": "aniimo-00024",
+      "record_id": "whisperwake-00024",
       "name": "Whirlbite",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8154,7 +8154,7 @@
       }
     },
     {
-      "record_id": "aniimo-00025",
+      "record_id": "whisperwake-00025",
       "name": "Prawnch",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8227,7 +8227,7 @@
       }
     },
     {
-      "record_id": "aniimo-00026",
+      "record_id": "whisperwake-00026",
       "name": "Jabster",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8300,7 +8300,7 @@
       }
     },
     {
-      "record_id": "aniimo-00027",
+      "record_id": "whisperwake-00027",
       "name": "Jeglid",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8373,7 +8373,7 @@
       }
     },
     {
-      "record_id": "aniimo-00028",
+      "record_id": "whisperwake-00028",
       "name": "Jeburst",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8446,7 +8446,7 @@
       }
     },
     {
-      "record_id": "aniimo-00029",
+      "record_id": "whisperwake-00029",
       "name": "Ekrim",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8519,7 +8519,7 @@
       }
     },
     {
-      "record_id": "aniimo-10001",
+      "record_id": "special-10001",
       "name": "Irisalis",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8592,7 +8592,7 @@
       }
     },
     {
-      "record_id": "aniimo-10002",
+      "record_id": "special-10002",
       "name": "Dazmand",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8665,7 +8665,7 @@
       }
     },
     {
-      "record_id": "aniimo-10003",
+      "record_id": "special-10003",
       "name": "Fulmintis",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8738,7 +8738,7 @@
       }
     },
     {
-      "record_id": "aniimo-10004",
+      "record_id": "special-10004",
       "name": "Hoptail",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8811,7 +8811,7 @@
       }
     },
     {
-      "record_id": "aniimo-10006",
+      "record_id": "special-10006",
       "name": "Hypnyto",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8884,7 +8884,7 @@
       }
     },
     {
-      "record_id": "aniimo-10007",
+      "record_id": "special-10007",
       "name": "Jaguaraun",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -8957,7 +8957,7 @@
       }
     },
     {
-      "record_id": "aniimo-11001",
+      "record_id": "special-11001",
       "name": "Sparkelf",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -9030,7 +9030,7 @@
       }
     },
     {
-      "record_id": "aniimo-99996",
+      "record_id": "special-99996",
       "name": "Lunara",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
@@ -9103,7 +9103,7 @@
       }
     },
     {
-      "record_id": "aniimo-99998",
+      "record_id": "special-99998",
       "name": "Helion",
       "source_identity": {
         "source": "AniimoVerse Aniilog",
