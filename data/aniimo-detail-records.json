@@ -1,0 +1,339 @@
+{
+  "dataset_id": "aniimo-detail-records",
+  "status": "IN PROGRESS",
+  "records": [
+    {
+      "record_id": "aniilog-coraliz-basic-2026-12-01",
+      "name": "Coraliz",
+      "scope": "base",
+      "status": "PARTIALLY VERIFIED",
+      "source_identity": {
+        "source_number": "Whisperwake No.002",
+        "source_scope": "aniimoverse_aniilog_whisperwake_roster"
+      },
+      "elements": [
+        "Earth",
+        "Water"
+      ],
+      "stage": "Nova",
+      "role": "REGEN",
+      "stats": {
+        "base_stats": null,
+        "observed_snapshots": [
+          {
+            "level": 60,
+            "capability_awakening_count": 0,
+            "innate_potential": null,
+            "values": {
+              "hp": 5469,
+              "atk": 245,
+              "p_def": 143,
+              "regen": 157,
+              "m_def": 157,
+              "break": 140
+            },
+            "status": "PARTIALLY VERIFIED"
+          }
+        ]
+      },
+      "base_magic_attack": 105,
+      "homeland_abilities": [
+        {
+          "ability": "Water",
+          "level": 2
+        },
+        {
+          "ability": "Earth",
+          "level": 3
+        },
+        {
+          "ability": "Hauling",
+          "level": 3
+        }
+      ],
+      "traits": [
+        {
+          "name": "Coral Cluster Reef",
+          "effect": "When entering battle, restores 4–6 EP for each Earth-type Aniimo on the team. Cooldown: 15s. Gains 0.40 per 100 REGEN.",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Swim Lv.1",
+          "effect": "Swimming 1 mobility ability.",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "field_data": {
+        "height_m": "1.57–3.69",
+        "weight_kg": "66.55–449.33",
+        "gender": "Male / Female",
+        "sleep_period": "Night",
+        "behavioral_natures": [
+          "Cheerful",
+          "Sensitive"
+        ]
+      },
+      "skills": [
+        {
+          "name": "Coral Spike Growth",
+          "section": "combat",
+          "skill_type": "Physical REGEN · Core skill",
+          "description": "Deals damage to the target and applies Coral Spike for 6s. When Coral Spike is removed, for each instance of Earth Element damage the target took for the duration, deals extra damage equal to 3 Might to the target and restores 0.8 Energy to the caster, up to a maximum of 24 Energy.",
+          "might": 10,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 18,
+          "scaling": [
+            "REGEN scaling: 0.80 minimum, +0.08 per 100 REGEN, up to 1.20.",
+            "REGEN scaling: 24.00 minimum, +2.40 per 100 REGEN, up to 36.00."
+          ],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Coral Thicket",
+          "section": "combat",
+          "skill_type": "Physical Abnormal Status",
+          "description": "Creates a patch of Coral Thicket in front that lasts 5s. It deals damage to targets every second and applies 1 stack of Earth Debuff.",
+          "might": 67,
+          "ep_cost": 20,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 1,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Quicksand Trap",
+          "section": "combat",
+          "skill_type": "Physical Control",
+          "description": "Creates quicksand ahead, dealing damage to targets and applying Stun for 3s.",
+          "might": 28,
+          "ep_cost": 20,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 18,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "ATK",
+          "section": "innate",
+          "skill_type": "Physical Melee",
+          "description": "Wields the power of earth to attack targets at close range.",
+          "might": 6,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 0.3,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Coral Prison",
+          "section": "ultimate",
+          "skill_type": "Physical REGEN",
+          "description": "Deals wide-area damage to targets in front and restores 30 EP after 3s. Hit targets are affected by Stun for 1.5s, then take additional damage equal to 23 Might.",
+          "might": 70,
+          "ep_cost": null,
+          "ultimate_cost": 100,
+          "break_percent": 100,
+          "cooldown_seconds": 20,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Coraliz (Basic Form)",
+          "form_type": "Basic",
+          "elements": [
+            "Earth",
+            "Water"
+          ],
+          "stage": "Nova"
+        },
+        {
+          "name": "Coraliz (Rainfall Form)",
+          "form_type": "Rainfall",
+          "elements": [
+            "Earth"
+          ],
+          "stage": "Nova"
+        }
+      ],
+      "evolution": [
+        {
+          "from": "Reefish",
+          "to": "Coraliz (Basic Form)",
+          "requirements": [
+            "Aniimo level 57"
+          ],
+          "materials": [
+            "Loam Stone ×1",
+            "Alternative: Flux Crystal ×1 can replace Loam Stone ×1"
+          ],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "from": "Reefish",
+          "to": "Coraliz (Rainfall Form)",
+          "requirements": [
+            "Aniimo level 57",
+            "Weather: Rainy"
+          ],
+          "materials": [
+            "Loam Stone ×1",
+            "Alternative: Flux Crystal ×1 can replace Loam Stone ×1"
+          ],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "habitats": [
+        "Crescent Bay (community region catalogue lists Coraliz forms; exact spawn coordinate not captured)"
+      ],
+      "resonance_training": {
+        "stage_count": 7,
+        "level_count": 21,
+        "training_material": "Whisperwake Isles Dewdrop Crystal",
+        "stage_material": "Loam Stone",
+        "stage_substitute": "Flux Crystal",
+        "stages": [
+          {
+            "stage": 1,
+            "unlock": "Open from the start",
+            "stage_bonus": null,
+            "stage_costs": [],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20"
+            ]
+          },
+          {
+            "stage": 2,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "ATK/BREAK/HP +2%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×20",
+              "Loam Stone ×2"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25"
+            ]
+          },
+          {
+            "stage": 3,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +2%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×25",
+              "Loam Stone ×4"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30"
+            ]
+          },
+          {
+            "stage": 4,
+            "unlock": "Aniimo level 40",
+            "stage_bonus": "Counter Boost +20%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×30",
+              "Loam Stone ×6"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40"
+            ]
+          },
+          {
+            "stage": 5,
+            "unlock": "Aniimo level 50",
+            "stage_bonus": "Capability Awakening Count +5",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×40",
+              "Loam Stone ×8"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Dewdrop Crystal ×50"
+            ]
+          },
+          {
+            "stage": 6,
+            "unlock": "Aniimo level 60",
+            "stage_bonus": "Capability Awakening Count +8",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×50",
+              "Loam Stone ×10",
+              "Phenomena Crystal ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Dewdrop Crystal ×50",
+              "Level 6: HP +320; REGEN +8; Dewdrop Crystal ×60"
+            ]
+          },
+          {
+            "stage": 7,
+            "unlock": "Aniimo level 65",
+            "stage_bonus": "Capability Awakening Count +12",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×60",
+              "Loam Stone ×10",
+              "Phenomena Crystal ×2"
+            ],
+            "level_rewards": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "aniimoverse-coraliz-aniilog",
+          "url": "https://www.aniimoverse.com/aniilog/coraliz",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-01",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Coraliz elements, stage and role",
+            "Level-60 stat projection",
+            "Homeland abilities",
+            "trait and mobility",
+            "combat, innate and ultimate skills with Might, EP/Ultimate cost, Break and cooldown",
+            "form variants and Reefish evolution requirements",
+            "Resonance Training stage and level requirements"
+          ],
+          "limitations": "Unofficial community database; stat values are the page's level-60 projection, not base stats. Not client-verified."
+        },
+        {
+          "source_id": "gamevault-crescent-bay-region",
+          "url": "https://aniimo.gamevault.in/en/world/crescent-bay/",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-01",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Coraliz is listed among Crescent Bay regional forms"
+          ],
+          "limitations": "Community region catalogue; does not provide exact spawn coordinate in the accessed snippet."
+        }
+      ],
+      "notes": "First detailed extraction pilot. Base stats are deliberately null because the accessible page shows a Level 60 projection (with zero Capability Awakening count) rather than an unambiguous base-stat block. Preserve the displayed values under observed_snapshots. No client evidence was available."
+    }
+  ]
+}
