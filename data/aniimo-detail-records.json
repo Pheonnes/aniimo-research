@@ -712,6 +712,345 @@
         }
       ],
       "notes": "First numbered main-roster detail extraction. Base stats remain null because the accessible page displays a Level 60 projection rather than an unambiguous base-stat block. Form variants are separate from the species identity. Aniimoplay's newer detailed page supplies an explicit official Aniilog base-stat block (382 total), so base_stats is no longer null. It lists Mountain Woods Form where AniimoVerse lists Timberline Form; preserve both source names until morphology nomenclature is reconciled. AniimoVerse's habitat card reports 237 exact spawns while Aniimoplay's game-file-derived map layer reports 300 spawn points across five regions; these are not assumed equivalent."
+    },
+    {
+      "record_id": "aniilog-bubbeep-basic-2026-12-02",
+      "name": "Bubbeep",
+      "scope": "base",
+      "status": "CONFLICTING EVIDENCE",
+      "source_identity": {
+        "source_number": "Whisperwake No.009 (local index) / AniimoVerse No.088 (global roster)",
+        "source_scope": "aniilog-species-index.whisperwake_roster"
+      },
+      "elements": [
+        "Grass",
+        "Water"
+      ],
+      "stage": "Lumin",
+      "role": "Heal",
+      "stats": {
+        "base_stats": {
+          "hp": 100,
+          "atk": 85,
+          "p_def": 78,
+          "regen": 81,
+          "m_def": 66,
+          "break": 40
+        },
+        "observed_snapshots": [
+          {
+            "level": 60,
+            "capability_awakening_count": 0,
+            "innate_potential": {
+              "total": 0,
+              "source_note": "AniimoVerse projection initializes all six potential inputs at zero."
+            },
+            "values": {
+              "hp": 5797,
+              "atk": 198,
+              "p_def": 136,
+              "regen": 127,
+              "m_def": 131,
+              "break": 120
+            },
+            "status": "PARTIALLY VERIFIED"
+          }
+        ]
+      },
+      "base_magic_attack": 85,
+      "traits": [
+        {
+          "name": "Bubble Energy",
+          "effect": "After entering battle, restores 1 Bubble Energy every 4s and restores 3 Bubble Energy each time this Aniimo's skills damage a target. Stores up to 10; at 10 it enters Energy Full, enhancing the next skill.",
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Swim Lv.1",
+          "effect": "Water traversal capability, Level 1.",
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Bubble Drift",
+          "effect": "Blows a large floating bubble.",
+          "status": "CONFLICTING EVIDENCE"
+        },
+        {
+          "name": "Cloud Float",
+          "effect": "Floats freely among the clouds.",
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "field_data": {
+        "height_m": null,
+        "weight_kg": "23.4–34.93",
+        "gender": "Male / Female",
+        "sleep_period": null,
+        "behavioral_natures": []
+      },
+      "skills": [
+        {
+          "name": "Ripples of Floating Duckweed",
+          "section": "combat",
+          "skill_type": "Grass Support / healing",
+          "description": "Rides a bubble and releases healing pulses downward, healing all allies within the movable healing area. Restores 12% of the caster's Max HP over 6s; in Energy Full, healing on Grass-type Aniimo is increased to 24%.",
+          "might": 0,
+          "ep_cost": 15,
+          "ultimate_cost": null,
+          "break_percent": null,
+          "cooldown_seconds": 20,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Baa Bubble Wave",
+          "section": "combat",
+          "skill_type": "Water Magical / shield support",
+          "description": "Launches a bubble wave that damages enemies hit and grants allies along its path a shield equal to 7.0% of the caster's Max HP for 10s. In Energy Full, the shield value increases to 14.0%.",
+          "might": 50,
+          "ep_cost": 20,
+          "ultimate_cost": null,
+          "break_percent": null,
+          "cooldown_seconds": 10,
+          "scaling": [],
+          "status": "CONFLICTING EVIDENCE"
+        },
+        {
+          "name": "ATK",
+          "section": "innate",
+          "skill_type": "Grass Magical Ranged",
+          "description": "Wields the power of grass to attack targets from a distance.",
+          "might": 6,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": null,
+          "cooldown_seconds": 0.3,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Bubbeep (Basic Form)",
+          "form_type": "Basic",
+          "elements": [
+            "Grass",
+            "Water"
+          ],
+          "stage": "Lumin",
+          "homeland_abilities": [
+            {
+              "ability": "Grass",
+              "level": 1
+            },
+            {
+              "ability": "Water",
+              "level": 1
+            }
+          ],
+          "acquisition": {
+            "method": [
+              "Wild catch in Crescent Bay"
+            ],
+            "earliest_known_gate": null,
+            "rv_requirement": null,
+            "story_or_title_requirement": null,
+            "region_or_weather_requirement": "Crescent Bay; weather and time of day can affect which Aniimo appear.",
+            "event_or_reward_requirement": null,
+            "status": "PROVISIONAL"
+          }
+        }
+      ],
+      "evolution": [
+        {
+          "from": "Bubbeep",
+          "to": "Glameep",
+          "requirements": [
+            "Aniimo level 57",
+            "Defeat the Alpha Glameep"
+          ],
+          "materials": [
+            "Sprout Stone ×1"
+          ],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "habitats": [
+        "Crescent Bay"
+      ],
+      "resonance_training": {
+        "stage_count": 7,
+        "level_count": 21,
+        "training_material": "Whisperwake Isles Dewdrop Crystal",
+        "stage_material": "Loam Stone",
+        "stage_substitute": "Flux Crystal",
+        "stages": [
+          {
+            "stage": 1,
+            "unlock": "Open from the start",
+            "stage_bonus": null,
+            "stage_costs": [],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20"
+            ]
+          },
+          {
+            "stage": 2,
+            "unlock": "Aniimo level 25",
+            "stage_bonus": "ATK/BREAK/HP +2%",
+            "stage_costs": [
+              "Loam Stone ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25"
+            ]
+          },
+          {
+            "stage": 3,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +2%",
+            "stage_costs": [
+              "Loam Stone ×2"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30"
+            ]
+          },
+          {
+            "stage": 4,
+            "unlock": "Aniimo level 45",
+            "stage_bonus": "ATK/BREAK/HP +1 (source does not state a unit or percent sign)",
+            "stage_costs": [
+              "Loam Stone ×3"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×40"
+            ]
+          },
+          {
+            "stage": 5,
+            "unlock": "Aniimo level 50",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +1 (source does not state a unit or percent sign)",
+            "stage_costs": [
+              "Loam Stone ×4"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×50"
+            ]
+          },
+          {
+            "stage": 6,
+            "unlock": "Aniimo level 55",
+            "stage_bonus": "Six Potentials +1",
+            "stage_costs": [
+              "Loam Stone ×5",
+              "Phenomena Crystal ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×50",
+              "Level 6: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×60"
+            ]
+          },
+          {
+            "stage": 7,
+            "unlock": "Aniimo level 60",
+            "stage_bonus": "Six Potentials +2",
+            "stage_costs": [
+              "Loam Stone ×6",
+              "Phenomena Crystal ×2"
+            ],
+            "level_rewards": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "aniimoguide-bubbeep-aniidex-2026-10-29",
+          "url": "https://aniimoguide.com/aniidex/bubbeep",
+          "source_type": "community_database_game_data_transcription",
+          "accessed_on": "2026-12-02",
+          "published_on": null,
+          "game_version": "1.1.3846247",
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "No.009 Whisperwake identity, Grass/Water elements, Lumin stage and Heal role",
+            "450 total base stats and six stat values",
+            "Crescent Bay habitat, 32% base catch rate and 105 listed spawn points",
+            "Bubble Energy trait at 4-second tick",
+            "Cloud Float mobility label",
+            "Homeland Grass Lv.1 and Water Lv.1",
+            "Ripples of Floating Duckweed, Baa Bubble Wave and ATK names, effects, Might, EP costs and cooldowns"
+          ],
+          "limitations": "Unofficial community database. Page states its data was checked against build 1.1.3846247 and updated 2026-10-29; not a direct client capture. Some fields conflict with older AniimoVerse-derived data."
+        },
+        {
+          "source_id": "aniimowiki-dev-bubbeep",
+          "url": "https://aniimowiki.dev/aniimo/bubbeep/",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "published_on": null,
+          "game_version": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "450 base-stat total and six stat values",
+            "Grass/Water Heal, Lumin stage and one Basic Form",
+            "Bubble Energy 4-second tick and Bubble Drift mobility",
+            "Three skill entries with current names, Might, EP cost and cooldown",
+            "Glameep evolution at level 57 with Sprout Stone and Alpha Glameep requirement"
+          ],
+          "limitations": "Unofficial fan database; its Resonance Training summary gives only Stage 6/7 level gates and differs from the per-species AniimoVerse table. No client evidence."
+        },
+        {
+          "source_id": "aniimoverse-bubbeep-aniilog",
+          "url": "https://www.aniimoverse.com/aniilog/bubbeep",
+          "source_type": "community_database_aniilog",
+          "accessed_on": "2026-12-02",
+          "published_on": null,
+          "game_version": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "No.088 global roster identity and Basic Form",
+            "Level-60 stat projection at zero Capability Awakening and zero potential inputs",
+            "Grass Lv.1 and Water Lv.1 Homeland abilities",
+            "Bubble Energy trait, Bubble Drift mobility and Swim Lv.1",
+            "Legacy skill labels Baa-Baa Healbubb and Baa-Baa Sweetbubb",
+            "Seven Resonance Training stages, 21 training levels, per-species level gates and materials",
+            "Crescent Bay habitat with 97 exact map spawns"
+          ],
+          "limitations": "Unofficial database. Its displayed Level-60 values are a projection, not base stats. The profile's names, trait interval, mobility label, base-stat snapshot and Resonance gates conflict with other dated sources."
+        },
+        {
+          "source_id": "aniimo-cc-bubbeep-snapshot-2026-09-21",
+          "url": "https://aniimo.cc/aniimo/bubbeep",
+          "source_type": "community_database_historical_snapshot",
+          "accessed_on": "2026-12-02",
+          "published_on": "2026-09-21",
+          "game_version": null,
+          "status": "CONFLICTING EVIDENCE",
+          "supports": [
+            "Historical 467 base-stat block: HP104, ATK85, P.DEF78, M.DEF75, BREAK43 and REGEN82",
+            "Legacy Baa-Baa Healbubb/Baa-Baa Sweetbubb skill labels",
+            "Three-second Bubble Energy tick and Bubble Drift mobility"
+          ],
+          "limitations": "The page identifies its AniimoVerse source snapshot as reviewed 2026-09-21 and warns that these values may differ from older official-wiki fields. Preserve as historical conflicting evidence, not current client truth."
+        }
+      ],
+      "notes": "This is a source-conflict record, not a client-verified profile. Current 450 base stats (HP100, ATK85, P.DEF78, M.DEF66, BREAK40, REGEN81) are supported by AniimoGuide's build 1.1.3846247 transcription and AniimoWiki.dev. A 2026-09-21 AniimoVerse-derived snapshot reports 467 (HP104, ATK85, P.DEF78, M.DEF75, BREAK43, REGEN82); retain it as historical evidence and do not silently replace it. Identity numbering differs: the local Whisperwake index is No.009 while AniimoVerse displays global No.088. Current skill labels Ripples of Floating Duckweed and Baa Bubble Wave correspond by effect to the older Baa-Baa Healbubb and Baa-Baa Sweetbubb labels. Bubble Energy is reported at 4s by AniimoGuide/AniimoWiki.dev and 3s by the older AniimoVerse-derived snapshot. Mobility is reported as Cloud Float by AniimoGuide and Bubble Drift by AniimoWiki.dev/AniimoVerse; no equivalence is assumed. Spawn counts also differ (105 on AniimoGuide, 97 on AniimoVerse). The per-species AniimoVerse Resonance table gives stage gates 25/35/45/50/55/60, while the AniimoWiki.dev summary gives only 60/65 for stages 6/7; Coraliz and Emberpup each have their own 35/35/40/50/60/65 table. Do not apply one universal Resonance gate table across species. Exact client confirmation remains outstanding."
     }
   ]
 }
