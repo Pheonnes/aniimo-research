@@ -6,11 +6,11 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
-- [Facilities](docs/homeland/facilities/README.md)
-- [Mine](docs/homeland/facilities/mine.md)
-- [Well](docs/homeland/facilities/well.md)
-- [Woodland](docs/homeland/facilities/woodland.md)
+- [Complete facility index](docs/homeland/foundations/facility-index.md)
+- [Facilities and focused audits](docs/homeland/facilities/README.md)
+- [Aniimo encyclopedia foundation](docs/aniimo/README.md)
 - [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md)
+- [26 November 2026 patch impact](docs/version-history/2026-11-26-patch-impact.md)
 
 ## Evidence and change-control policy
 
