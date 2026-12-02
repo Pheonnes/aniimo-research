@@ -62,10 +62,15 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertIsNotNone(wheat["net_home_coins_per_growth_hour_after_seed_cost"])
 
     def test_seasonal_crops_not_sold_at_coop(self):
-        for name in ["Magic Pumpkin", "Memory Lanternfruit", "Moondew Radish", "Waxing Moon Pepper"]:
+        for name in ["Magic Pumpkin", "Memory Lanternfruit"]:
             row = next(x for x in self.data["raw_production"]["farmland"] if x["item"] == name)
             self.assertIsNone(row["outputs"][0]["sell_value_batch_home_coins"])
-            self.assertEqual(row["outputs"][0]["sell_price_status"], "NOT SOLD AT CO-OP STORE")
+            self.assertEqual(row["outputs"][0]["sell_price_status"], "CONFLICTING")
+            self.assertEqual(len(row["outputs"][0]["reported_sale_values"]), 3)
+        for name in ["Moondew Radish", "Waxing Moon Pepper"]:
+            row = next(x for x in self.data["raw_production"]["farmland"] if x["item"] == name)
+            self.assertIsNone(row["outputs"][0]["sell_value_batch_home_coins"])
+            self.assertEqual(row["outputs"][0]["sell_price_status"], "NOT SOLD AT CO-OP STORE (SINGLE SOURCE)")
 
     def test_facility_stock_capacity_is_not_yield(self):
         stock = self.data["facility_stock_capacity_by_level"]["levels"]
