@@ -271,3 +271,19 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
     def test_event_statuses_use_the_repository_validation_vocabulary(self):
         from scripts.validate_data import validate_status_values
         self.assertEqual(validate_status_values(self.data), [])
+
+
+    def test_event_catalogue_counts_preserve_source_scope_and_electric_methods(self):
+        coverage = self.data["source_coverage"]
+        self.assertEqual(coverage["aniimotools_current_recipe_index"]["total_rows"], 468)
+        self.assertEqual(coverage["aniimotools_current_recipe_index"]["unique_event_recipe_identities"], 19)
+        self.assertEqual(coverage["aniimotools_current_recipe_index"]["event_production_method_rows"], 34)
+        self.assertFalse(coverage["captain_spud"]["included_in_aniimotools_468_index"])
+        self.assertEqual(coverage["total_unique_event_recipe_identities_across_reviewed_sources"], 20)
+        self.assertEqual(coverage["total_method_rows_if_standard_and_electric_are_separate"], 35)
+
+    def test_harvest_moon_future_return_is_not_misrepresented_as_scheduled(self):
+        rerun = self.events["harvest-moon-festival-2026"]["rerun_note"]
+        self.assertIsNone(rerun["exact_return_date"])
+        self.assertIn("future season events", rerun["official_notice"])
+        self.assertIn("does not explicitly promise", rerun["recipe_note_reavailability"])
