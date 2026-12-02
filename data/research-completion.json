@@ -1,6 +1,6 @@
 {
   "dataset_id": "aniimo-research-completion",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "status": "IN PROGRESS",
   "metric_policy": {
     "headline_metric": "detailed_aniimo_record_coverage",
@@ -102,6 +102,11 @@
       "workstream": "Homeland exact-form work suitability and progression",
       "status": "IN PROGRESS",
       "evidence": "Created exact-form data model and schema; 13 illustrative form profiles including Basic/Regional/Weather/Prismana/Special/Legendary cases. Corrected existing Coraliz and Emberpup detail records to store work abilities per form. Documented RV1 no-worker gate, RV2 staffing unlock, separate Prismana acquisition routes, Irisalis Student I/99-petal Legendary Journey, and individual personality facility bonuses. Full 261-profile normalization and acquisition-gate audit remain outstanding."
+    },
+    {
+      "workstream": "Homeland RV plot progression",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Created data/homeland-plot-progression.json and docs/schema. Three current community/game-data references corroborate RV1-RV22 Farmland/Woodland maximum placements. Farmland: 4 at RV1, +2/RV2-RV19, plateau 40 at RV20-RV21, +2 to 42 at RV22. Woodland: unavailable RV1, 3 at RV2, +1/RV3-RV19, plateau 20 at RV20-RV21, +1 to 21 at RV22. Combined growable plot capacity is 63 at RV22. RV upgrade gates and facility-level unlocks are separately represented; complete gate-by-gate capture and fresh direct-client replication remain outstanding."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
