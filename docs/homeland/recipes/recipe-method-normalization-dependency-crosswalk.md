@@ -330,21 +330,22 @@ This comparison localizes a further **8 of the 83** AniimoTools/Aniimo Camp meth
 
 | Source | Current identities / rows | Interpretation |
 |---|---:|---|
-| AniimoTools Bouncy Brew Keg | 20 recipe identities | Six facility levels through RV22; three Level 6 formulas are included |
+| AniimoTools Bouncy Brew Keg | 20 recipe identities | Six facility levels through RV22; three Level 6 formulas plus seasonal Gleam Fruit Nectar are included |
 | AniimoPlay Bouncy Brew Keg | 20 recipe identities | Independent build 1.1.3846247 snapshot; same six-level ladder and 20 identities |
-| AniimoCamp Home Recipes | 16 identities visible in the captured station section | Lists rows through Level 5 and their Electric alternatives; captured section ends after Orange Flower Dew |
+| AniimoCamp Home Recipes | 16 identities visible in the captured station section | Captured section ends after Orange Flower Dew and omits Gleam Fruit Nectar plus the three Level 6 identities |
 
-### Three Level 6 / RV22 identities absent from the captured AniimoCamp section
+### Four identities absent from the captured AniimoCamp section
 
-1. Cocoa Sweet Cone — Sweet Cone ×2 + Cocoa Spread ×1.
-2. Red Sorghum Rice Drink — Sorghum Fermented Mash ×1.
-3. Sugar Core Sweet Cone — Sweet Cone ×2 + Agave Syrup ×1.
+1. Gleam Fruit Nectar — Memory Lanternfruit ×8 + Plain Fresh Water ×8; seasonal Magical Night formula. AniimoPlay and Aniiland classify it at Level 2; AniimoTools places it in its Level 1 section.
+2. Cocoa Sweet Cone — Sweet Cone ×2 + Cocoa Spread ×1.
+3. Red Sorghum Rice Drink — Sorghum Fermented Mash ×1.
+4. Sugar Core Sweet Cone — Sweet Cone ×2 + Agave Syrup ×1.
 
 Each identity has a Normal and Electric method in AniimoTools/AniimoPlay. Four identities are absent from the captured Camp section—Gleam Fruit Nectar plus the three Level 6/RV22 recipes—accounting for **8 method rows**, not six.
 
 This is classified as a bounded source-capture coverage gap, not proof that Aniimo Camp's underlying dataset intentionally excludes the recipes. The visible page may be stale, filtered or incompletely rendered; retain the limitation until a refreshed full capture confirms the rows.
 
-Combined with the Blazing Stove checkpoint (5 missing current identities / 10 method rows), 16 of the 83 method-row difference are now localized. The remaining 67 method rows are unexplained. HPF-1A Gate B remains open.
+Combined with the Blazing Stove checkpoint (5 missing current identities / 10 method rows), 18 of the 83 method-row difference were localized at that early checkpoint; the remaining 65 were unexplained at that time. This is historical progress, superseded by the current 59/83 checkpoint at the top of this file.
 
 Sources:
 - AniimoTools Bouncy Brew Keg, checked in-game 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/
@@ -360,9 +361,9 @@ Last updated: 2026-12-02.
 |---|---:|---|
 | AniimoTools Bouncy Brew Keg | 20 recipe identities / 40 method rows | Six facility levels through RV22; Normal and Electric methods |
 | AniimoPlay Bouncy Brew Keg | 20 recipe identities | Independent build 1.1.3846247 snapshot; same six-level ladder and 20 identities |
-| AniimoCamp Home Recipes | 16 identities visible / 32 method rows | Captured section ends after Level 5; Normal and Electric alternatives are separate rows |
+| AniimoCamp Home Recipes | 16 identities visible / 32 method rows | Captured section omits Gleam Fruit Nectar and the three Level 6 identities; 16 visible Normal/Electric pairs |
 
-### Three Level 6 / RV22 identities absent from the captured AniimoCamp section
+### Four identities absent from the captured AniimoCamp section
 
 1. **Cocoa Sweet Cone** — Sweet Cone ×2 + Cocoa Spread ×1; Level 6, RV22.
 2. **Red Sorghum Rice Drink** — Sorghum Fermented Mash ×1; Level 6, RV22.
