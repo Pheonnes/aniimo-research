@@ -115,6 +115,13 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertEqual(examples["cocoa-sweet-cone"]["minimum_rv"], 22)
         self.assertEqual(examples["star-diamond"]["minimum_rv"], 20)
 
+    def test_recipe_note_examples_have_separate_dream_spark_gates(self):
+        examples = {x["recipe_id"]: x for x in self.data["processed_sale_examples"]}
+        self.assertEqual(examples["rose-shortbread"]["unlock_gates"][0]["dream_spark_cost"], 1)
+        self.assertEqual(examples["ginseng-porridge"]["unlock_gates"][0]["dream_spark_cost"], 1)
+        self.assertEqual(examples["strawberry-candy"]["facility"], "Blazing Stove")
+        self.assertEqual(examples["strawberry-candy"]["minimum_rv"], 16)
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
