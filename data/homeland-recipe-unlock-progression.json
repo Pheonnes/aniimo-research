@@ -18,7 +18,8 @@
     "version_boundary": "AniimoGuide facility tables: build 1.1.3846247, checked 2026-11-23. Metabot recipe table: retail build 1.0.3857679, updated 2026-11-05. RV module table is community-maintained. Provisional pending current-client verification.",
     "recipe_note_rule": "Recipe Note is a named item that teaches a production recipe. Current Dream Spark Exchange data lists six Recipe Notes at 1 Dream Spark each, with a one-item total exchange limit per note. Track note acquisition cost separately from recipe production inputs. Do not assume every Recipe Note is a Dream Spark purchase; some seasonal Recipe Notes may have different or unresolved acquisition routes.",
     "formula_note_rule": "Formula Notes are a distinct named unlock item class. Their acquisition is note-specific: some are seasonal Home Season quest rewards, while at least one Formula Notes item (Orange Flower Rice Drink) is listed in the Dream Spark Exchange for 1 Dream Spark. Never assign one acquisition route to all Formula Notes.",
-    "dream_spark_acquisition": "AniimoPocket currently lists Dream Spark rewards at RV levels 3, 5 and 6, plus Home Season reward milestones. Exchange stock for each listed Recipe Note is limited to one total purchase."
+    "dream_spark_acquisition": "AniimoPocket currently lists Dream Spark rewards at RV levels 3, 5 and 6, plus Home Season reward milestones. Exchange stock for each listed Recipe Note is limited to one total purchase.",
+    "recipe_unlock_separation": "Facility level, RV level, module tier, Recipe Note/Dream Spark, Formula Note, event/season and quest gates are independent conditions. Recipe/method determines output quantity and timer. Plant Research Module affects mutations, not base recipe output. Power Module affects E-mode power capacity, not recipe output. A Quick Formula can have a higher batch output but a longer work/growth timer; never infer 'quick' means shorter elapsed time."
   },
   "facility_level_to_rv": [
     {
@@ -1032,7 +1033,8 @@
     "Compare 263 facility rows against 201 unique Wikily cards and 254 AniimoTools overview rows without collapsing variants or methods.",
     "Verify if any non-module recipes require a shop purchase, quest, event, seasonal state or other condition.",
     "Premium Mixed Perfume needs both Crafting Module tier 7 (RV19) and Phonolfactory Table level 7 (RV22); effective minimum RV is therefore 22.",
-    "Check all current-client unlock screens against the 2026-11 source builds."
+    "Check all current-client unlock screens against the 2026-11 source builds.",
+    "Complete Plant Research Module tier-to-mutation mapping and confirm mutation odds without treating them as base recipe yield."
   ],
   "dream_spark_recipe_notes": [
     {
@@ -1108,6 +1110,40 @@
       "checked": "2026-12-02",
       "scope": "Six Recipe Notes at 1 Dream Spark each with one total exchange purchase; one Formula Notes item at 1 Dream Spark; Dream Spark RV and season reward sources",
       "confidence": "HIGH CONFIDENCE"
+    }
+  ],
+  "module_non_recipe_effects": [
+    {
+      "module": "Plant Research Module",
+      "effect": "Unlocks crop mutation types and raises mutation probabilities.",
+      "classification": "mutation system; not a base recipe-output or facility-level yield multiplier",
+      "exact_tier_to_mutation_map": "OPEN",
+      "confidence": "PARTIALLY VERIFIED",
+      "source_urls": [
+        "https://www.aniimoverse.com/guides/homeland",
+        "https://dailyaniimo.com/guides/modification-toolkits"
+      ]
+    },
+    {
+      "module": "Power Module",
+      "effect": "Unlocks Crackle Generator levels and E-mode grid capacity.",
+      "classification": "automation/power system; not a recipe unlock or base-yield multiplier",
+      "exact_tier_map": "See data/homeland-production-economy.json power_system",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "module": "Rest Module",
+      "effect": "Rest and recovery function; no recipe unlock established.",
+      "classification": "non-production utility",
+      "exact_tier_map": "not applicable",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "module": "Incubation Reaction Module",
+      "effect": "Incubation/egg-related function; no recipe unlock established.",
+      "classification": "non-production utility",
+      "exact_tier_map": "not applicable",
+      "confidence": "PROVISIONAL"
     }
   ]
 }
