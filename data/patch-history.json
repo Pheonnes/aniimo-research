@@ -1,0 +1,70 @@
+{
+  "dataset_id": "aniimo-patch-history",
+  "status": "PARTIALLY VERIFIED",
+  "patches": [
+    {
+      "patch_id": "2026-11-26-departure-with-the-wind-part-2",
+      "display_name": "Departure with the Wind: Part 2 — November 26 Update",
+      "version": "1.1.2",
+      "version_status": "PARTIALLY VERIFIED",
+      "published_on": "2026-11-23",
+      "implemented_on": "2026-11-26",
+      "status": "PARTIALLY VERIFIED",
+      "source": {
+        "source_id": "official-aniimo-notice-100312",
+        "url": "https://www.aniimo.com/newslist/detail/100312",
+        "source_type": "official_notice",
+        "accessed_on": "2026-12-02",
+        "game_version": "1.1.2",
+        "published_on": "2026-11-23",
+        "status": "VERIFIED",
+        "supports": ["quest gates", "area levels", "named Alpha and Omega levels", "Safari requirement reduction scope", "Whisperwake Pathfinder difficulty reduction", "Homeland rain watering", "RV model unlock"],
+        "limitations": "Official notice does not specify revised Safari counts, Safari compensation quantity, individual Pathfinder trainer names or replacement levels."
+      },
+      "changes": {
+        "quest_gates": [
+          {"quest": "A Tale of Tide and Song", "level": 50, "title": "Wayfarer III"},
+          {"quest": "Rainbow of the Ground", "level": 45, "title": "Wayfarer II"}
+        ],
+        "area_levels": [
+          {"area": "Tideblossom Coast", "region": "Breezy Plains", "min": 52, "max": 57},
+          {"area": "Crescent Bay", "region": "Whisperwake Isles", "min": 50, "max": 55},
+          {"area": "Rosy Mirelands", "region": "Whisperwake Isles", "min": 56, "max": 58},
+          {"area": "Wildwater Gorge", "region": "Whisperwake Isles", "min": 57, "max": 59},
+          {"area": "Cloudreach Falls", "region": "Whisperwake Isles", "min": 58, "max": 60}
+        ],
+        "alpha_omega_levels": [
+          {"name": "Infergon", "form": "Omega", "level": 48},
+          {"name": "Glameep", "form": "Alpha", "level": 55},
+          {"name": "Luminelle", "form": "Alpha", "level": 57},
+          {"name": "Sugartini", "form": "Alpha", "level": 58},
+          {"name": "Jabster", "form": "Alpha", "level": 59},
+          {"name": "Jeburst", "form": "Omega", "level": 60}
+        ],
+        "safari": {
+          "affected_levels": [41, 54],
+          "change": "Reduced number of Safaris required to level",
+          "compensation_channel": "In-game mail",
+          "new_requirements": null,
+          "exact_compensation_quantity": null,
+          "status": "BLOCKED",
+          "reason": "Official notice provides no numeric table or compensation quantity."
+        },
+        "pathfinder": {
+          "region": "Whisperwake Isles",
+          "change": "Some challenge levels and difficulty lowered",
+          "affected_trainers": null,
+          "replacement_round_levels": null,
+          "status": "BLOCKED",
+          "reason": "Official notice does not identify individual challenges or revised levels."
+        },
+        "homeland": {
+          "rain_auto_waters_crops": true,
+          "largest_rv_model_unlock_level": 16,
+          "rv_skin_change_level": 16
+        }
+      },
+      "version_note": "The official notice does not display the version number. Community patch documentation identifies this update as 1.1.2; retain version as partially verified."
+    }
+  ]
+}
