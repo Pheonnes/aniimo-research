@@ -122,6 +122,14 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertEqual(examples["strawberry-candy"]["facility"], "Blazing Stove")
         self.assertEqual(examples["strawberry-candy"]["minimum_rv"], 16)
 
+    def test_e_mode_power_rules_and_generator_levels(self):
+        power = self.data["power_system"]
+        self.assertEqual(len(power["e_mode_eligible_facilities"]), 16)
+        self.assertEqual([x["power_output_w"] for x in power["generator"]["levels"]], [600, 800, 1000, 1200, 1500])
+        self.assertEqual(power["draw_rules"]["processing_facilities"]["watts_per_facility_level"], 15)
+        self.assertEqual(power["draw_rules"]["heavy_facilities"]["watts_per_facility_level"], 30)
+        self.assertEqual(power["grid"]["maximum_draw_for_120_percent"]["generator_600w"], 500)
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
