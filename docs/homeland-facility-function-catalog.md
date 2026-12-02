@@ -22,7 +22,7 @@ A category label such as “auxiliary” does not describe the operational role.
 | --- | --- | --- | --- |
 | Farmland | Seed-based crops, including seasonal crops | Grass, Water, Dark, Earth | Crop-specific stages; some formulas use Grass for the final stage instead of Dark; temperature/light gates apply |
 | Woodland | Trees and plants; fruit, nuts, bark, rubber, timber and Wood Blocks | Grass, Water, Dark, Earth | Temperature/light gates; Wood Blocks feed Woodworking Bench |
-| Mine | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem, Silver Ore | Earth | Rock/Clay/Shell feed Aniipod Maker; Chimney Kiln needs Mineral Sand, whose acquisition is not represented in Metabot's seven Mine recipe rows |
+| Mine | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem, Silver Ore | Earth | Rock/Clay/Shell feed Aniipod Maker; Mineral Sand is a separate Mine byproduct (also obtainable from Dirt Mounds) used by Chimney Kiln |
 | Well | Water grades used by drink and food recipes | Water | Feeds brewing and cooking chains |
 | Nimbus Bed | Wool from Nimbi; Petals from Iris at higher level | Leisure | Exact Aniimo family controls output |
 | Tidewhisper Sandcastle | Sea Salt from Susuta; Pearl from Shelly at higher level | Leisure | Pearl has a Warm condition in the detailed facility source; environment interaction needs row-level validation |
@@ -138,3 +138,12 @@ At RV 12, the Power Module unlocks E-mode. The 16 eligible facilities are Mine, 
 A Generator requires one Lightning worker. Full output at generator levels 1–5 requires Lightning levels 1, 2, 3, 3 and 3. Power Poles extend the grid; the individual Pole requirement remains source-dependent, with no separate worker identified in the individual guide. E-mode machines still require Hauling to move completed output.
 
 Source: [MOANIIMO E-mode guide](https://aniimo.kr/en/systems/camper-home-electric-mode-guide) (updated 2026-11-12); [AniimoPocket Home builder](https://www.aniimopocket.com/homeland/builder/).
+
+
+## Mineral Sand dependency resolved
+
+Mineral Sand is not an eighth Mine recipe. Its [Metabot item record](https://metabot.gg/en/aniimo/items/mineral-sand) describes it as a byproduct produced by Mines in the Home and also obtainable from Dirt Mounds in the world. It is the input to Chimney Kiln's first recipe, Coarse-Sifted Ore. The Mine therefore has seven recipe outputs plus a separate byproduct stream.
+
+## Additional formula-job omissions
+
+Metabot's individual facility pages show dashes in the job column for all 16 Phonolfactory Table recipes, as well as all 10 Well and 20 Bouncy Brew Keg recipes, while the AniimoVerse staffing guide lists Perfumery for Phonolfactory and Water for Well/Bouncy. Keep those formula job fields unresolved until current in-game Ability Distribution panels are captured.
