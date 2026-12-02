@@ -9,10 +9,12 @@
       "rv_module_tier",
       "facility_level_plus_module",
       "seasonal_or_event_availability",
-      "unknown_or_unverified"
+      "unknown_or_unverified",
+      "recipe_note"
     ],
     "purchase_semantics": "Facility page 'Bought at level' is the cumulative Home Coin cost to buy a facility at that level; it is not a recipe purchase price. Current sources document recipes unlocked by facility level or RV modules; no universal recipe shop-purchase mechanism has been established.",
-    "version_boundary": "AniimoGuide facility tables: build 1.1.3846247, checked 2026-11-23. Metabot recipe table: retail build 1.0.3857679, updated 2026-11-05. RV module table is community-maintained. Provisional pending current-client verification."
+    "version_boundary": "AniimoGuide facility tables: build 1.1.3846247, checked 2026-11-23. Metabot recipe table: retail build 1.0.3857679, updated 2026-11-05. RV module table is community-maintained. Provisional pending current-client verification.",
+    "recipe_note_rule": "Some recipes are unlocked by using a Recipe Note and paying Dream Sparks. Track this as a separate recipe_note gate, not as a facility-level requirement, RV module tier, production input, or ordinary facility purchase. For each affected recipe, record Recipe Note identity/source, Dream Spark cost, unlock action, availability/lifecycle, and any independent RV, facility-level, module, quest, or event prerequisites. Unknown costs and sources remain null/unverified until evidenced."
   },
   "facility_level_to_rv": [
     {
