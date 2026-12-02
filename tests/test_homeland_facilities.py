@@ -236,7 +236,7 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
         self.assertEqual(notes["notes"], 7)
         self.assertEqual(notes["total_cost"], 600)
         self.assertEqual(
-            set(notes["not_listed_in_shop"]),
+            set(notes["not_listed"]),
             {"Sea Salt Roasted Pumpkin", "Candied Lanternfruit"},
         )
         self.assertEqual(
