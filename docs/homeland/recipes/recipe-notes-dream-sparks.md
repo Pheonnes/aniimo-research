@@ -2,15 +2,22 @@
 
 ## Scope
 
-Track recipes whose unlock method is a Recipe Note and requires Dream Sparks. Treat the Recipe Note as an unlock gate, not as an ingredient consumed every production batch unless the live recipe panel explicitly says otherwise.
+Track recipes whose unlock method is a Recipe Note or Formula Note and requires Dream Sparks. Treat the note as an unlock gate, not as an ingredient consumed every production batch unless the live recipe panel explicitly says otherwise.
 
-## Current research requirement
+## Known Farmland note-based entries
 
-Some recipes are called **Recipe Notes** and require **Dream Sparks** to unlock. The complete list, individual costs, acquisition sources and unlock behavior remain to be enumerated and verified.
+| Recipe | Note label in source | Event / availability | Dream Spark cost |
+| --- | --- | --- | --- |
+| Moondew Radish | Recipe Note: Moondew Radish | Harvest Moon Festival | Not reported; verify |
+| Waxing Moon Pepper | Recipe Note: Waxing Moon Pepper | Harvest Moon Festival | Not reported; verify |
+| Magic Pumpkin | Formula Notes · Magic Pumpkin | Magical Wonder Night | Not reported; verify |
+| Memory Lanternfruit | Formula Notes · Memoryglow Fruit | Magical Wonder Night | Not reported; verify exact note label |
+
+Source: AniimoGuide recipe table, updated 23 Nov 2026, game-data build 1.1.3846247: https://aniimoguide.com/homeland/recipes. User-provided mechanic: Recipe Notes require Dream Sparks to unlock. Source table does not show the exact Dream Spark quantity.
 
 ## Required fields
 
-- Exact Recipe Note name
+- Exact note name and note type
 - Canonical recipe/output and variant unlocked
 - Facility and required facility level
 - Dream Spark quantity
@@ -26,10 +33,10 @@ Do not add Dream Spark unlock costs to per-batch ingredient cost. Keep one-time 
 
 ## Open tasks
 
-1. Enumerate every Recipe Note and map it to the recipe/output it unlocks.
+1. Enumerate every Recipe Note/Formula Note and map it to the recipe/output it unlocks.
 2. Capture exact Dream Spark costs.
 3. Determine acquisition location, repeatability and time gates.
 4. Verify unlock permanence/restrictions in the current client.
 5. Link each recipe to its canonical recipe record and downstream chain.
 
-Status: mechanic identified; full inventory and costs not yet verified.
+Status: four Farmland note-based formulas identified; complete inventory and costs not yet verified.
