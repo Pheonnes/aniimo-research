@@ -291,3 +291,29 @@ Sources:
 - AniimoTools Crops & Facilities: https://aniimotools.dev/systems/homeland/crops-and-facilities/
 
 Last updated: 2026-12-02.
+
+
+## HPF-1A launch — current source-scope research — 2026-12-02
+
+New milestone: **HPF-1A — Canonical Recipe Catalogue & Dependency Graph**. This is an execution milestone under HPF-1, not a replacement for the full Aniimo research goal. It requires complete accessible source manifests, row-level reconciliation, canonical item/formula records, dependency edges, unlock/variant crosswalks, timing metadata and three-store read-back verification.
+
+Current public-source recheck:
+- AniimoTools still publishes 468 rows across 23 production stations, updated 20 Nov 2026. Its page shows 24 Quick rows, 14 family-only rows and 31 climate-dependent rows, and exposes an Electric-mode view with station sections showing Electric alternatives.
+- Aniimo Camp currently publishes 385 of 385 rows across 23 stations. It displays Electric alternatives too and reports 38 timed crop rows, 25 meal-accelerated worked rows, 11 species-specific rows and 25 environment-dependent rows.
+- Both sites' Electric-mode rows mean the 83-row headline gap cannot be assumed to be entirely Electric variants. The difference may reflect different row inclusion, variants, update snapshots or category definitions. Exact station-by-station matching remains mandatory.
+- Aniimo Camp's current Farmland list includes Captain Spud (limited-window collaboration, Sweet Potato seed, 13 min), Moondew Radish and Waxing Moon Pepper (seasonal, 40 min each), alongside evergreen crops. This is a current source-list observation, not live-client confirmation.
+- Aniimo.gg/Beskor displays 615 production records, grouped by facility; the row export/build definition remains to be captured.
+- AniimoPlay's 29-facility index and Metabot's 263 facility recipes + 39 hand-crafting remain separate source scopes. The 262/263 facility count difference is already localized to Captain Spud in Farmland.
+
+Do not report the 83-row gap as resolved. The current test is: compare the station-level native rows, count normal and Electric methods separately, then classify every unmatched row. Preserve all source totals until the crosswalk proves the relationship.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/recipes/
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+- Aniimo.gg/Beskor: https://aniimo.gg/homeland/recipes/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities
+- Metabot: https://metabot.gg/en/aniimo/homeland/facilities
+
+HPF-1A milestone: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md
+
+Last updated: 2026-12-02.
