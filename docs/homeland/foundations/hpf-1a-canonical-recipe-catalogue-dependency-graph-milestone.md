@@ -206,3 +206,14 @@ A full station-level comparison now localizes 10 of the 83 method-row difference
 This is measurable partial progress for source-row reconciliation, not a closed exit gate. HPF-1A remains ACTIVE; no A–G gate is promoted to COMPLETE. Full detail is in the Recipe Method Normalization & Dependency Crosswalk and Blazing Stove Formula Lifecycle Audit.
 
 Last updated: 2026-12-02.
+
+
+## Bouncy Brew Keg source-reconciliation checkpoint — 2026-12-02
+
+AniimoTools and AniimoPlay list 20 Bouncy Brew Keg formula identities through RV22/Level 6. The captured AniimoCamp section shows 17 identities through Level 5 and omits three Level 6 recipes: Cocoa Sweet Cone, Red Sorghum Rice Drink and Sugar Core Sweet Cone. Each missing identity has Normal and Electric methods, localizing another 6 method rows. Combined with Blazing Stove's 10, the comparison now localizes 16 of the 83 method-row gap; 67 remain unresolved.
+
+AniimoCamp also lists top power75 for both Bouncy Brew Keg and Blazing Stove, while current six-level AniimoTools/AniimoPlay data lists90. Treat the captured Camp sections as incomplete for RV22 tier coverage, not as evidence the formulas are not in game.
+
+HPF-1A remains ACTIVE; no A–G gate is promoted to COMPLETE.
+
+Last updated: 2026-12-02.
