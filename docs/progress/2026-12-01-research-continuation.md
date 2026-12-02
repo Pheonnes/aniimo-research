@@ -127,3 +127,20 @@ https://www.aniimo.com/newslist/detail/100312
 - Latest feature-branch commit at this readback: `aaf543816712111cc6b4dc811b82e25d2240561e`.
 - Branch comparison against `main`: 42 commits ahead, 0 behind; no merge or changes to `main`.
 - CI status for this latest head remains IN PROGRESS / not independently confirmed: the connected GitHub action exposes job details for a known run ID but does not expose a push-run listing or workflow-dispatch action. The latest previously inspectable run `46785152676` passed, but it predates these latest data/validator changes. Do not label the latest head CI-verified until its run is retrieved.
+
+
+## Safari Lv. 41–54 community-table reconciliation
+- Updated `data/patch-history.json` with the supplied 14-row pre-/post-November-26 Safari requirement table, per-level differences and post-patch cumulative totals.
+- Recorded the table under the `community_guide` source tier with display label `PROVISIONAL (Community-Verified)`; formal dataset status remains `PARTIALLY VERIFIED` to preserve the repository's controlled status vocabulary.
+- The table reconciles to 116,900 pre-patch Safaris, 90,300 post-patch Safaris and a 26,600 reduction. The post-patch cumulative total at Lv. 54 is 139,675, using the Lv. 40 baseline of 49,375.
+- Source provenance: AniimoVerse leveling guide (updated 2026-11-14) supports the pre-patch rows and cumulative baseline. Wikily Safaris item page is recorded as the attributed community source for the post-patch table; its retrieved page confirms the Safaris resource context but does not expose the per-level table in the fetched text. The post-patch values are therefore explicitly retained as a supplied community transcription, not represented as official-client verified.
+- Official notice 100312 independently confirms that requirements were reduced for Lv. 41–54 and affected players receive mail compensation. It does not publish the numeric table or progression-mail formula.
+- Kept the exact per-level progression-compensation formula null and labelled it `PENDING IN-GAME SCREENSHOT`. Recorded the 500 Glimmer reward separately as maintenance compensation for accounts registered before Season 2.
+- Added `validate_safari_patch_table` to `scripts/validate_data.py`. It checks the 14 contiguous levels, each per-level difference, post-patch cumulative arithmetic, aggregate totals, provisional status label, null mail formula and separate 500 Glimmer maintenance reward.
+- Added three regression tests covering the table and aggregate totals, injected post-patch total corruption, and prevention of a fabricated mail formula.
+- GitHub commits:
+  - `89d2e1db0974f5218cab83b23ff9f65aff1b8968` — provisional Safari table and compensation evidence split.
+  - `0963b9b2f07b94ea93062e9072cc53287e380b06` — Safari validator and arithmetic checks.
+  - `81a27eea60e37e38758cdd7fd713b690b22354a7` — Safari regression tests.
+  - `dd28a0279ce5e66402ee5e9b8e71462451a74abd` — research register and source-tier update.
+- Validation status: regression checks are added but have not yet been independently executed against the latest pushed branch head; confirm the new GitHub Actions run before marking this update CI-verified.
