@@ -1,6 +1,6 @@
 {
   "dataset_id": "aniimo-research-completion",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-01",
   "status": "IN PROGRESS",
   "metric_policy": {
     "headline_metric": "detailed_aniimo_record_coverage",
@@ -92,6 +92,11 @@
       "workstream": "Aniimo species, forms and Aniilog",
       "status": "IN PROGRESS",
       "evidence": "Identity-first species foundation established: 124 Aniilog source rows indexed (86 Idyll, 29 Whisperwake, 9 special/additional); unique scoped record IDs; source-specific form-count register; form/modifier taxonomy; nine expandable research sections per Notion record; 124 individual Notion child pages. Only Coraliz and Emberpup remain detailed records (2/265 overall detailed coverage); all other pages are indexed workspaces, not completed research. Emberpup base stats populated from Aniimoplay official Aniilog/game-file transcription; Timberline vs Mountain Woods and 237 vs 300 habitat spawn counts remain conflicting. Coraliz base stats remain null; level-60 projection is not a base stat block. Next: reconcile roster identity and form parentage, then populate typing/stats/forms/skills/traits/Aniilog research/habitat/evolution per Aniimo. Homeland staffing and production optimization deferred."
+    },
+    {
+      "workstream": "Event-limited Homeland recipe availability",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Dedicated event availability overlay identifies Harvest Moon (2 seasonal crops + 6 dishes, ended and disabled), Magical Wonder Night (2 seasonal crops + 9 active formula outputs, seven notes sold for 600 Weird Jelly Beans), and Starflash Spud Buddies collaboration (Captain Spud Farmland recipe gated by RedNote note and event seed). End-time conflict for Magical Wonder Night and exact unlock routes for two formulas remain open. Historical event recipes are excluded from current production optimization."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
