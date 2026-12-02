@@ -664,3 +664,22 @@ AniimoTools/AniimoPlay list 16 Phonolfactory Table recipes through RV22/Level 7;
 HPF-1A remains ACTIVE with 0/7 fully closed gates.
 
 Last updated: 2026-12-02.
+
+
+## 29. Current recipe source-row reconciliation checkpoint — 2026-12-02
+
+The current net method-row difference localized between AniimoTools (468) and AniimoCamp (385) is **26 of 83**, leaving **57 unresolved**. Station contributions:
+- Blazing Stove 10
+- Bouncy Brew Keg 6
+- Pickling Jar 2
+- Jukebox Dryer 4
+- Joy Wheel Loom 2
+- Tidewhisper Sandcastle 2
+
+Do not add symmetric identity conflicts (Simmering Pot 4, Claw Game Cooker 4, Pickling Jar 6) to the net count. Phonolfactory Table's three Level 7 rows remain an uncounted capture ambiguity; Crafting Table's partial station text is also not counted without a complete source export.
+
+Crosswalk: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md
+Notion: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
+Dropbox: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
+
+HPF-1A remains ACTIVE, 0/7 fully closed gates. Last updated: 2026-12-02.
