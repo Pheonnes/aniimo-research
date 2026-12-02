@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/infra/foundation-2026-12-01/schemas/homeland-plot-progression.schema.json",
+  "title": "Aniimo Homeland plot progression",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "as_of",
+    "status",
+    "scope",
+    "progression_pattern",
+    "rv_levels",
+    "facility_level_unlocks",
+    "upgrade_gate_requirements_sample",
+    "sources"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-plot-progression"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "VERIFIED",
+        "PARTIALLY VERIFIED",
+        "PROVISIONAL",
+        "CONFLICTING",
+        "BLOCKED",
+        "IN PROGRESS"
+      ]
+    },
+    "scope": {
+      "type": "object"
+    },
+    "progression_pattern": {
+      "type": "object"
+    },
+    "rv_levels": {
+      "type": "array",
+      "minItems": 22,
+      "maxItems": 22,
+      "items": {
+        "type": "object",
+        "required": [
+          "rv_level",
+          "farmland_max_placements",
+          "farmland_change_from_previous_rv",
+          "woodland_max_placements",
+          "woodland_change_from_previous_rv",
+          "total_growable_plots"
+        ],
+        "properties": {
+          "rv_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 22
+          },
+          "farmland_max_placements": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "farmland_change_from_previous_rv": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "woodland_max_placements": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "woodland_change_from_previous_rv": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "total_growable_plots": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "facility_level_unlocks": {
+      "type": "object"
+    },
+    "upgrade_gate_requirements_sample": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "target_rv",
+          "farmland_plots",
+          "woodland_plots",
+          "other_plot_requirements"
+        ],
+        "properties": {
+          "target_rv": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 22
+          },
+          "farmland_plots": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "woodland_plots": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "other_plot_requirements": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "url",
+          "checked",
+          "scope",
+          "confidence"
+        ]
+      }
+    }
+  },
+  "additionalProperties": true
+}
