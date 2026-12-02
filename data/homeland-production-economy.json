@@ -715,7 +715,7 @@
         "minimum_rv": 9,
         "inputs": [
           {
-            "item": "Magic Pumpkin Seed",
+            "item": "Magic Pumpkin Seed (Season Formula)",
             "quantity": 1,
             "unit_cost_home_coins": null,
             "batch_cost_home_coins": null,
@@ -776,7 +776,7 @@
         "minimum_rv": 9,
         "inputs": [
           {
-            "item": "Memory Lanternfruit Seed",
+            "item": "Memory Lanternfruit Seed (Season Formula)",
             "quantity": 1,
             "unit_cost_home_coins": null,
             "batch_cost_home_coins": null,
@@ -891,7 +891,7 @@
         "minimum_rv": 12,
         "inputs": [
           {
-            "item": "Grapes Seed",
+            "item": "Grape Seed",
             "quantity": 1,
             "unit_cost_home_coins": 56,
             "batch_cost_home_coins": 56,
@@ -944,7 +944,7 @@
         "minimum_rv": 12,
         "inputs": [
           {
-            "item": "Premium Wheat Seed",
+            "item": "Wheat Seed",
             "quantity": 1,
             "unit_cost_home_coins": 0,
             "batch_cost_home_coins": 0,
@@ -1264,7 +1264,7 @@
         "minimum_rv": 21,
         "inputs": [
           {
-            "item": "Premium Potato Seed",
+            "item": "Potato Seed",
             "quantity": 1,
             "unit_cost_home_coins": 1,
             "batch_cost_home_coins": 1,
@@ -1492,7 +1492,7 @@
         "minimum_rv": 2,
         "inputs": [
           {
-            "item": "Willow Wood Seed",
+            "item": "Willow Seed",
             "quantity": 1,
             "unit_cost_home_coins": 1,
             "batch_cost_home_coins": 1,
@@ -1548,7 +1548,7 @@
         "minimum_rv": 4,
         "inputs": [
           {
-            "item": "Bamboo Seed",
+            "item": "Emerald Bamboo Seed",
             "quantity": 1,
             "unit_cost_home_coins": 8,
             "batch_cost_home_coins": 8,
@@ -1604,7 +1604,7 @@
         "minimum_rv": 4,
         "inputs": [
           {
-            "item": "Lemon Seed",
+            "item": "Lemon Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 8,
             "batch_cost_home_coins": 8,
@@ -1659,7 +1659,7 @@
         "minimum_rv": 7,
         "inputs": [
           {
-            "item": "Cherry Blossom Seed",
+            "item": "Cherry Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 21,
             "batch_cost_home_coins": 21,
@@ -1722,7 +1722,7 @@
         "minimum_rv": 7,
         "inputs": [
           {
-            "item": "Apple Seed",
+            "item": "Apple Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 21,
             "batch_cost_home_coins": 21,
@@ -1785,7 +1785,7 @@
         "minimum_rv": 7,
         "inputs": [
           {
-            "item": "Maple Syrup Seed",
+            "item": "Maple Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 21,
             "batch_cost_home_coins": 21,
@@ -1848,7 +1848,7 @@
         "minimum_rv": 7,
         "inputs": [
           {
-            "item": "Bamboo Seed",
+            "item": "Emerald Bamboo Seed",
             "quantity": 1,
             "unit_cost_home_coins": 8,
             "batch_cost_home_coins": 8,
@@ -1911,7 +1911,7 @@
         "minimum_rv": 11,
         "inputs": [
           {
-            "item": "Palm Bark Seed",
+            "item": "Palm Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 47,
             "batch_cost_home_coins": 47,
@@ -1973,7 +1973,7 @@
         "minimum_rv": 11,
         "inputs": [
           {
-            "item": "Chestnut Seed",
+            "item": "Chestnut Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 47,
             "batch_cost_home_coins": 47,
@@ -2035,7 +2035,7 @@
         "minimum_rv": 11,
         "inputs": [
           {
-            "item": "Walnut Seed",
+            "item": "Walnut Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 47,
             "batch_cost_home_coins": 47,
@@ -2097,7 +2097,7 @@
         "minimum_rv": 11,
         "inputs": [
           {
-            "item": "Lemon Seed",
+            "item": "Lemon Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 8,
             "batch_cost_home_coins": 8,
@@ -2159,7 +2159,7 @@
         "minimum_rv": 14,
         "inputs": [
           {
-            "item": "Natural Rubber Seed",
+            "item": "Rubber Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 75,
             "batch_cost_home_coins": 75,
@@ -2222,7 +2222,7 @@
         "minimum_rv": 14,
         "inputs": [
           {
-            "item": "Coconut Seed",
+            "item": "Coconut Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 75,
             "batch_cost_home_coins": 75,
@@ -2284,7 +2284,7 @@
         "minimum_rv": 14,
         "inputs": [
           {
-            "item": "Maple Syrup Seed",
+            "item": "Maple Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 21,
             "batch_cost_home_coins": 21,
@@ -2415,7 +2415,7 @@
         "minimum_rv": 18,
         "inputs": [
           {
-            "item": "Orange Flower Seed",
+            "item": "Bitter Orange Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 122,
             "batch_cost_home_coins": 122,
@@ -2477,7 +2477,7 @@
         "minimum_rv": 18,
         "inputs": [
           {
-            "item": "Coconut Seed",
+            "item": "Coconut Tree Seed",
             "quantity": 1,
             "unit_cost_home_coins": 75,
             "batch_cost_home_coins": 75,
