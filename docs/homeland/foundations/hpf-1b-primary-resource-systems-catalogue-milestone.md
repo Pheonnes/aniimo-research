@@ -52,18 +52,19 @@ Evidence: 76 AniimoTools rows and 68 Aniimo Camp rows captured across the four s
 
 This closes only the two named sources and four named systems. It does not imply the other databases agree or the global 468/385 discrepancy is solved.
 
-### C — Cross-source expansion and source-scope reconciliation — OPEN
-- Transcribe AniimoPlay and Metabot rows for all four systems.
-- Acquire Aniimo.gg/Beskor's 615 records or record a precise access limitation.
+### C — Cross-source expansion and source-scope reconciliation — IN PROGRESS
+- AniimoPlay, Metabot, Aniimo.gg/Beskor and Aniiland station-level source groups have now been captured to the accessible extent.
+- AniimoPlay Mine detail page remains inaccessible; its index count is available and Mine rows are cross-checked via Metabot/Aniiland.
+- Beskor's Farmland section is visibly partial (16 entries) despite the 615 overall displayed count; full station section enumeration remains outstanding.
 - Reconcile aliases, seasonal/collaboration rows, facility-level counts and all unmatched rows.
 - Retain AniimoFR, AniimoVerse, calculator and Wikily scopes as separate source definitions.
 
 Exit gate: every accessible source row for these four systems has a match or named disposition.
 
-### D — Canonical items, yields and dependency edges — OPEN
-- Assign canonical item IDs to every seed, crop, tree product, ore, water output and Quick/Premium/seasonal variant.
-- Normalize yield quantities without inventing unstated Quick yields.
-- Link each output to all known downstream formulas.
+### D — Canonical items, yields and dependency edges — IN PROGRESS
+- Assign canonical item IDs to every seed, crop, tree product, ore, water output and Quick/Premium/seasonal variant. Not yet complete.
+- Normalize yields using AniimoPlay/Aniiland data where exposed; Quick quantities have been added to the companion manifest. Wood Block and Mineral Sand remain unresolved special rows.
+- First direct downstream dependency edges have been captured in the companion manifest. Full 23-station graph remains outstanding.
 - Identify shared bottlenecks, multi-source ingredients and missing upstream inputs.
 
 Exit gate: every known input/output maps to a canonical item or explicit unresolved item; every known downstream consumer is linked or flagged.
@@ -83,11 +84,11 @@ Exit gate: all four resource-system records and their source reconciliation are 
 | --- | --- |
 | A — Tools/Camp source manifests | COMPLETE |
 | B — Tools/Camp four-system reconciliation | COMPLETE, bounded |
-| C — AniimoPlay/Metabot/Beskor expansion | OPEN |
-| D — Canonical items and dependency graph | OPEN |
+| C — AniimoPlay/Metabot/Beskor/Aniiland expansion | IN PROGRESS |
+| D — Canonical items and dependency graph | IN PROGRESS |
 | E — Yield/timing/unlock baseline, verification and sync | OPEN |
 
-Current gate score: 2/5 complete. This is a milestone-specific score and does not change HPF-1A's 0/7 full exit-gate score.
+Current gate score: 2/5 complete; gates C and D have substantial partial evidence but are not closed. This is a milestone-specific score and does not change HPF-1A's 0/7 full exit-gate score.
 
 ## Efficiency rules
 
@@ -109,9 +110,10 @@ Current gate score: 2/5 complete. This is a milestone-specific score and does no
 
 ## First next actions
 
-1. Expand these four manifests against AniimoPlay and Metabot.
-2. Capture the exact Aniimo.gg/Beskor rows or document the access boundary.
-3. Normalize canonical item IDs and link Farmland/Woodland/Mine/Well outputs into downstream recipe chains.
-4. Add sale values and cycle economics only after complete output and timer coverage.
+1. Resolve the AniimoPlay Mine detail access gap and enumerate all Beskor Farmland group rows.
+2. Canonicalize Wood Block and Mineral Sand as either facility outputs, passive byproducts or source-data anomalies.
+3. Normalize every seed/item alias and connect the remaining resource outputs into the full 23-station recipe graph.
+4. Verify 30 vs 40 minute late-tier crop timers and resource output/work rates in the live client.
+5. Add full-cycle economics only after output, timer, seed, water, power, labour, hauling and storage coverage is complete.
 
-Last updated: 2026-12-02.
+Last updated: 2026-12-02 — cross-source expansion and first dependency edges added.
