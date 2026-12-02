@@ -167,3 +167,17 @@ A source that cannot be fully accessed does not block honest progress forever, b
 - Full completion of Aniimo research remains the ultimate goal beyond HPF-1A.
 
 Last updated: 2026-12-02.
+
+
+## Execution checkpoint — 2026-12-02
+
+- HPF-1A status: ACTIVE.
+- Exit gates A–G fully closed: 0/7. Several gates have partial source evidence, but none is complete because full row manifests, row-level reconciliation and the canonical item/dependency catalogue are not yet complete.
+- Source inventory: 9 source definitions previously identified; current live recheck confirms AniimoTools 468/23, Aniimo Camp 385/23, Aniimo.gg/Beskor 615 displayed, AniimoPlay 29 facility families/262 derived facility rows, Metabot 263 facility + 39 hand-crafting, AniimoVerse 783/640, AniimoFR 240, calculator 208 outputs and Wikily 201.
+- Row-level sample: 26 formula rows; direct processing-value sample: 5 comparisons. These do not count as full ingestion.
+- 468 vs 385 remains unresolved. Both AniimoTools and Aniimo Camp display Electric alternatives; exact count semantics and unmatched rows still require station-by-station matching.
+- Farmland correction: current AniimoTools list is 25 rows (not the stale 23 count); AniimoPlay 25; Metabot 26. Captain Spud is absent from AniimoTools/AniimoPlay lists and present in Metabot; Aniimo Camp's current list includes Captain Spud and the two Harvest Moon crops.
+- Overall foundation estimate: 85% qualitative, unchanged. HPF-1A progress is not used to inflate the parent percentage.
+- Next concrete action: build source-native station manifests, beginning with Farmland, Woodland, Mine and Well, then reconcile each production station and Electric method separately.
+
+Last updated: 2026-12-02.
