@@ -1,5 +1,13 @@
 # Homeland Research
 
+## Foundations
+- [System foundations](foundations/system-foundations.md)
+- [Complete facility index](foundations/facility-index.md)
+- [RV progression and modules](foundations/rv-progression-modules.md)
+- [Growables and raw materials](foundations/growables-raw-materials.md)
+- [Work ability and timing model](foundations/work-ability-timing.md)
+- [Economy and logistics model](foundations/economy-logistics.md)
+
 ## Facilities
 - [Facility index](facilities/README.md)
 - [Mine](facilities/mine.md)
