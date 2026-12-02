@@ -213,6 +213,28 @@ E-mode timer model:
 
 E-mode ignores player assistance, Energizing Work Meal, weather and day/night. It frees the assigned Aniimo for another job, but its timer is not automatically faster than a higher-level worker: a worker one level above the requirement can be substantially faster. It is most useful where no suitable worker is available or where freeing a worker is more valuable than the extra grid capacity.
 
+## Climate support facilities
+
+Heat Furnace, Cooling Unit and Sunlamp are auxiliary utilities, not production stations. They produce no items and have no E-mode. Each requires a compatible assigned Aniimo; its climate is active only while staffed. Each covers a 9×9 square, and any plot/station overlapping the range receives the climate.
+
+| Utility | Unlock / cost | Required worker | Climate levels | Placement limits |
+| --- | --- | --- | --- | --- |
+| Heat Furnace | RV7 / 8,200 Coins | Fire Lv1+ | Fire Lv1: Warmth +1; Fire Lv2: Warmth +2 | 1 at RV7, 2 at RV12, 3 at RV17 |
+| Cooling Unit | RV7 / 8,200 Coins | Ice Lv1–2 | Ice Lv1: Cold -1; Ice Lv2: Cold -2 | 1 at RV7, 2 at RV13, 3 at RV17 |
+| Sunlamp | RV9 / 15,700 Coins | Light Lv1 | Artificial Light | 1 at RV9, 2 at RV13, 3 at RV19 |
+
+Climate-dependent outputs:
+- Heat Furnace: Sugarcane, Agave, Palm Bark, Natural Rubber, Coconut and Cocoa need Warmth +2 (50% speed without it); Cherry Blossom, Chestnut, Gold-Speck Cap and Pearl need Warmth +1 (80% without it).
+- Cooling Unit: Cranberry, Maple Syrup and Sweet Cone need Cold -2 (50% without it); Rose, Strawberry, Ginseng, Apple and Star need Cold -1 (80% without it).
+- Sunlamp: Lavender, Grapes, Sorghum, Walnut, Orange Flower, Scales, Magic Pumpkin and Memory Lanternfruit need Light; without it, the affected work does not run.
+
+These conditions apply to both Farmland/Woodland outputs and certain family-only resource stations: Scales (Floral Windmill), Star (Starfall Hammock), Gold-Speck Cap and Pearl (Heat Furnace), and Sweet Cone (Tidewhisper Sandcastle). Climate therefore affects more than crop plots.
+
+Open issues:
+- AniimoVerse reports 18 temperature-dependent and 8 light-dependent formulas (26 total); facility pages list Quick methods separately, so row counts can differ.
+- AniimoVerse says the target climate is set in the utility Details panel, while AniimoTools describes the climate as following the assigned Aniimo's Fire/Ice ability level. Target selection semantics are unresolved.
+- Aniimo Field Guide reports overlapping heat/cooling coverage can combine climate levels; AniimoVerse recommends separate zones and warns a conflicting unit can worsen a plot. Stacking is provisional pending direct client testing.
+
 ## Processing-chain examples
 
 **Wood Block → Densified Timber Component**
