@@ -61,6 +61,12 @@ Electric mode uses a fixed real-time timer and power draw rather than Aniimo wor
 
 A production chain includes raw material availability, the processor's work or fixed timer, upstream queues, parallel station count, storage capacity, hauling and any environmental blockers. A processing timer alone is not the time from planting/mining to sale.
 
+## Seed costs and net raw value
+
+The Seed Shop has a cost per seed, which must be charged on every Farmland/Woodland cycle. The current source lists Wheat Seed at 0 Home Coins, Potato and Willow seeds at 1, Bamboo and Lemon at 8, Rice and Soybean at 12, Cotton/Rose/Maple/Apple/Cherry at 21, Sugarcane/Strawberry/Lavender at 32, Palm/Walnut/Chestnut at 47, Grape/Ginseng at 56, Rubber/Coconut at 75, Agave/Cranberry at 97, Cocoa/Bitter Orange at 122 and Sorghum at 165. Premium Wheat and Premium Potato use the base Wheat/Potato seed, not a separate premium seed. Magic Pumpkin and Memory Lanternfruit use seasonal seed formulas; their acquisition cost is not treated as a regular Seed Shop price.
+
+For crop/tree rows, report both gross crop Coin/hour and net crop Coin/hour after seed cost. Both rates still exclude worker stages, climate slowdown, harvesting, hauling and byproduct sale value.
+
 ## Raw-vs-processed economics
 
 - Record every output quantity, raw input quantity, byproduct, batch sale value, unit sale value, seed/input cost and currency.
@@ -94,7 +100,11 @@ These are distinct unlock categories:
 - **Seasonal window:** owning/using the note does not automatically mean the production method remains available outside its event window. Store note ownership/unlock, recipe production window and seed/input availability independently.
 - Dream Spark sources listed by AniimoPocket include RV reward milestones (RV3, RV5 and RV6) and Home Season reward milestones. Exact player inventory is a separate state.
 
-The two seasonal Farmland crops Moondew Radish and Waxing Moon Pepper, and their downstream dishes, are recorded as ended 28 October 2026. Their Dream Spark cost/acquisition route is not inferred from the six currently listed Dream Spark Recipe Notes.
+The two ended Farmland crops Moondew Radish and Waxing Moon Pepper, and their downstream dishes, are recorded as ended 28 October 2026. The current in-game-checked crop guide also explicitly says Moondew Radish, Waxing Moon Pepper, Magic Pumpkin and Memory Lanternfruit are not sold at the Co-op Store. Daily Aniimo's 14 October table lists 488 Home Coins for Magic Pumpkin and Memory Lanternfruit, so that value is preserved as a dated conflict but excluded from the current sale baseline. Their Dream Spark cost/acquisition route is not inferred from the six currently listed Dream Spark Recipe Notes.
+
+## Storage and throughput constraints
+
+The current facility reference gives stock caps, not extra yield. Farmland holds 5/10/15/20/25/30/35/40 units from levels 1–8; Woodland 8/12/16/20/24/28 from levels 1–6; Mine 120 at level 1 and 200 at levels 2–7; Well 300 at levels 1–2 and 340 at levels 3–6. Most processing stations hold 20 units at every level, while leisure/resource facilities have their own caps. When a station reaches its stock cap, it stops until Hauling clears stock. This can make real throughput lower than the ideal recipe rate.
 
 ## Processing-chain examples
 
