@@ -124,7 +124,7 @@ Wood Block and Mineral Sand have been resolved as secondary outputs of the norma
 
 Mine storage is 120 at Lv1 and 200 at Lv2–Lv7. Electric draw is 30/60/90/120/150/180/210 by level; Electric mode opens at RV12; placement capacity reaches 10 at RV19. Downstream edges: Wood Block ×8 → Rough Lumber; Mineral Sand ×8 → Coarse-Sifted Ore.
 
-Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete. Gate D advances but remains IN PROGRESS because the full 23-station graph and aliases are not complete. Gate E remains OPEN pending live-client validation and complete operational timing/logistics. HPF-1B remains 2/5 fully closed gates; HPF-1A remains 0/7. Mine and Farmland source-visibility blockers are closed, but canonical item IDs, full 23-station dependency edges and operational verification remain open.
+Gate C remains IN PROGRESS for remaining cross-source alias/seasonal/facility-scope reconciliation; the Mine row-level and Beskor Farmland visibility blockers are CLOSED through the recipe-index crosswalks. Gate D remains IN PROGRESS because the full 23-station graph and aliases are not complete. Gate E remains OPEN pending live-client validation and complete operational timing/logistics. HPF-1B remains 2/5 fully closed gates; HPF-1A remains 0/7. Mine and Farmland source-visibility blockers are closed, but canonical item IDs, full 23-station dependency edges and operational verification remain open.
 
 Last updated: 2026-12-02.
 
