@@ -168,7 +168,7 @@ class RepositoryDataTests(unittest.TestCase):
         guide = next(source for source in data["sources"] if source["source_id"] == "aniimoguide-whisperwake-pathfinder-crosscheck-2026-11-02")
         self.assertEqual(guide["published_on"], "2026-11-02")
         self.assertEqual(guide["status"], "PARTIALLY VERIFIED")
-        self.assertIn("pre-patch", guide["limitations"].lower())
+        self.assertIn("pre-november-26", guide["limitations"].lower())
         self.assertEqual(data["marker_reconciliation"]["independent_trainer_count_crosscheck"]["aniimoguide_whisperwake_category_count"], 14)
         post = data["post_november_26_update"]
         self.assertEqual(post["status"], "BLOCKED")
