@@ -21,9 +21,9 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 ## Homeland — worked reconciliation (2026-12-02)
 
 ### Facility scope
-- 29 is the broad functional facility-family count. AniimoGuide and AniimoVerse's November 14 guide describe five categories; the latter explicitly says auxiliary facilities serve nearby production and hold no formula of their own. Confidence: HIGH.
-- 23 is the recipe-bearing facility subset. AniimoGuide lists 23 facilities with recipe counts; Metabot independently reports 23 recipe-making facilities. Confidence: HIGH.
-- Therefore 29 versus 23 is a scope distinction, not an unresolved contradiction.
+- 23 is the recipe-bearing facility subset: 9 Materials Production + 12 Materials Processing + 2 Item Production. AniimoGuide and Metabot both report 23 recipe-making facilities. Confidence: HIGH.
+- The 29 total is a functional-family count, but the named membership differs by source. AniimoVerse includes Storage Unit and groups Crackle Generator + Crackle Power Pole as one functional auxiliary family; AniimoGuide and Daily Aniimo list Generator and Power Pole separately and omit Storage Unit from their displayed 29-name catalogues.
+- The source union therefore contains 30 named components: 23 recipe-bearing facilities plus Storage Unit, Heat Furnace, Cooling Unit, Sunlamp, Crackle Generator, Crackle Power Pole and Hatchinator. Do not treat 29 as a canonical list of 29 distinct physical objects. Confidence: HIGH that the source lists differ; exact in-client taxonomy remains unverified.
 
 ### Recipe count units
 | Source | Reported count | Count unit / scope | Status |
