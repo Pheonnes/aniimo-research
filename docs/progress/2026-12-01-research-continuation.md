@@ -74,3 +74,14 @@ https://www.aniimo.com/newslist/detail/100312
 - Additional commits:
   - `42bf898d6955cd7356148a1dbd2d4f5a2d4c2d2e` — Dreamfoam Ode badge requirements and provenance.
   - `70e20518fa306c857fc1eeb25d23d5711c19b924` — regression test for the unresolved challenge names.
+
+## Aniilog identity index
+- Transcribed all 124 visible AniimoVerse Aniilog index rows into `data/aniilog-species-index.json`, preserving source numbers, names, displayed stage, displayed combat role, and separate source scopes.
+- Source-row partition: 86 numbered main-roster rows, 29 Whisperwake rows, and 9 special/additional rows (124 total).
+- This is a source-index transcription only; it is not being treated as the separate project's 124 base-form scope. Source numbering gaps are preserved rather than backfilled.
+- The index does not yet claim six stats, elements, skills, traits, habitats, evolution conditions, or Resonance Training; those require detail-page extraction.
+- Added a regression test for the 124-row partition.
+- Source: https://www.aniimoverse.com/aniilog (accessed 2026-12-01; page rechecked date shown as 2026-08-26).
+- Additional commits:
+  - `9e1bdd2eeeb154fba49c7965148d843bd4bc0fa1` — 124-row source identity index.
+  - `e3b24cc2272f3a911c67077080a16af31d72ec20` — index partition regression test.
