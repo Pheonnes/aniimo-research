@@ -100,3 +100,14 @@ AniimoVerse's facility-wide list gives Farmland and Woodland Grass/Water/Dark/Ea
 AniimoPocket reports 9×9 climate coverage, 11×11 Generator coverage, 7×7 Power Pole coverage, climate penalties at 80%/50%/20% when one/two/further climate steps off target, and power-grid linking. AniimoFrance documents overlap outcomes (Scorching + Cool → Warm; Warm + Freezing → Cool; Scorching + Freezing → no climate). AniimoVerse says out-of-band formulas stall; AniimoCamp distinguishes enforced from other environmental requirements. Keep this conflict open.
 
 MOANIIMO's 2026-11-12 power guide reports Generator output 600/800/1000/1200/1500 W by level, processing draw = facility level ×15 W, and Mine/Well/Aniipod Maker/Dance Pad Polisher draw = facility level ×30 W. Treat as community-reported and provisional pending in-game verification.
+
+
+## E-mode and raw-material dependency expansion — 2026-12-02
+
+MOANIIMO's [RV Home E-mode guide](https://aniimo.kr/en/systems/camper-home-electric-mode-guide) (2026-11-12) documents the 16 E-mode facilities, fixed timers, per-facility draw, generator output, Lightning level, and comparison with staffed work. At RV 12 the Power Module unlocks E-mode. Generator output by level is 600/800/1000/1200/1500 W; full output requires Lightning Lv.1/2/3/3/3. Generator placement limits are 1 at RV12–14, 2 at RV15–17 and 3 at RV18–20. Processing facilities draw facility level ×15 W; Mine, Well, Aniipod Maker and Dance Pad Polisher draw level ×30 W. Only switched-on E-mode facilities with a recipe set draw power. Supply rate is output/draw, capped at 120%; output still requires Hauling.
+
+E-mode fixed timers can outperform a worker of exactly the required level, but a worker one level above the required level is reported at 3× speed in processing facilities. Mine, Well, Aniipod Maker and Dance Pad Polisher draw twice as much power and are only 1.2× an exact-level worker at 120%. Do not recommend E-mode universally; compare the exact facility/recipe, worker level, grid load and available slots.
+
+AniimoPocket's [Home builder](https://www.aniimopocket.com/homeland/builder/) reports 9×9 climate coverage, 11×11 Generator range, 7×7 Power Pole range, overlap-based grid links, and graded off-target climate speed (80% one step off, 50% two steps, 20% further away). It says some light-gated recipes can stop without light. AniimoVerse's guide says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements from other conditions. Retain source-specific rule types until formula rows are mapped.
+
+Metabot's Mine page lists seven outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln uses Mineral Sand, but Mineral Sand is absent from those seven recipe outputs. Its source/byproduct path remains unresolved and must not be invented.
