@@ -332,3 +332,10 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
         reports = magical["alternate_end_reports"]
         self.assertTrue(any("09:00 KST" in item["reported"] for item in reports))
         self.assertTrue(any("23:59 UTC" in item["reported"] for item in reports))
+
+
+    def test_spud_buddies_event_slots_are_not_assigned_to_regions_without_evidence(self):
+        spud = self.events["starflash-spud-buddies-assemble-2026"]
+        self.assertEqual(spud["region_mapping_status"], "UNCONFIRMED")
+        self.assertEqual(len(spud["planned_end_slots_utc"]), 4)
+        self.assertIn("not a live schedule", spud["schedule_caveat"])
