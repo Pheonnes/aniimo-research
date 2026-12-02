@@ -83,3 +83,37 @@ Do not add these categories together into a single “total skills” figure unl
 - [Aniimo Index](https://aniimoindex.com/) — broad indexed roster and map database.
 
 **Status:** provisional roster baseline established; full row-level reconciliation remains open.
+
+
+## Fresh roster and matchup audit — 2026-12-01
+
+### Current crawl recheck
+
+The AniimoVerse Aniilog page crawled on 2026-12-01 still advertises **124 numbered Aniimo, 277 forms, 9 elements and 605 skills**. The separately indexed AniimoVerse Game Data landing page still advertises **124 Aniimo, 355 skills, 5,554 items, 72 traits (28 exclusive)** and a recheck date of 2026-08-26. The 605 vs 355 skill discrepancy is therefore still present across the provider's own surfaces. It is not safe to treat either as a deduplicated count of distinct skill definitions until the data schema is compared row by row.
+
+Cozy Game Guides' 30 Oct snapshot remains 118 base Aniimo / 252 forms. Its roster is explicitly based on the official wiki as read on 30 Oct and includes 104 regional plus 30 Prismana forms. Keep it as an earlier independent comparison, not a correction to the 124/277 index.
+
+### Elemental matchup baseline
+
+AniimoVerse's Type Chart lists all 81 attacker/defender pairs across Fire, Water, Grass, Lightning, Ice, Earth, Wind, Light and Dark. It reports ×1.6 super-effective, ×1.0 neutral and ×0.625 resisted, with no immunities; same-element attacks are resisted except Dark vs Dark, which is neutral. It also reports 17 dual-type Aniimo and states that both matchup multipliers are multiplied together. Full matrix and calculated examples are in `docs/combat/elemental-matchup-matrix.md`.
+
+The chart page says it was verified 10 Aug 2026. Treat the matrix as a community-source transcription with medium-high confidence, not as a fresh live-client test. Dual-type multiplication is a medium-confidence source claim pending client damage checks.
+
+### Form roster note
+
+The AniimoVerse chart's any-element census reports counts by element that include primary and secondary typing; those counts overlap for dual-element Aniimo and must not be summed as unique species. Form typing must be stored on each form record, not inferred from a species' base form.
+
+### Outstanding reconciliation tasks
+
+- [ ] Export/match all 124 AniimoVerse numbered entries against the official Aniilog and the 118-entry Cozy snapshot.
+- [ ] Match all 277 AniimoVerse form records to regional, Prismana, special and combat/boss classifications.
+- [ ] Reconcile the 605 Aniilog skill headline against the 355 distinct-skill index (282 Combat, 53 Ultimate, 20 Innate); separate skill definitions from learner associations and form variants.
+- [ ] Reconcile dual-type roster membership at form level and validate product-of-matchups behavior in the client.
+- [ ] Capture current live-client type multiplier tests with same Aniimo/skill/target and defense conditions, including a dual-type defender.
+
+### Sources
+
+- [AniimoVerse Aniilog](https://www.aniimoverse.com/aniilog) — current crawl: 124 / 277 / 9 / 605.
+- [AniimoVerse Game Data](https://www.aniimoverse.com/database) — 124 / 355 / 5,554; 72 traits; page states rechecked 2026-08-26.
+- [AniimoVerse Type Chart](https://www.aniimoverse.com/type-chart) — 81 matchups; chart page verified 2026-08-10.
+- [Cozy Game Guides Aniilog](https://cozygameguides.com/aniimo/aniilog/) — 118 / 252; updated 2026-10-30.
