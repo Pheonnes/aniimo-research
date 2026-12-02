@@ -2,7 +2,7 @@
 
 As of 2026-12-02. Status: IN PROGRESS.
 
-The initial structured economy dataset contains 25 Farmland methods (23 regular/source-station rows plus two ended seasonal rows), 17 Woodland methods, 7 Mine methods, 10 Well methods, and a small set of downstream processing-chain examples. This is a foundation dataset, not the complete recipe catalogue.
+The initial structured economy dataset contains 25 Farmland methods (23 current station rows plus two ended seasonal rows), 17 Woodland methods, 7 Mine methods, 10 Well methods, 14 family-only resource methods and a set of downstream processing-chain examples. This is a foundation dataset, not the complete recipe catalogue.
 
 ## New full method-catalogue reference
 
@@ -153,6 +153,33 @@ The Mine/Well Coin/hour figures are single-worker primary-output rates. Example:
 These are recipe-batch comparisons using the raw items' Co-op sale values as opportunity costs. They are not profit/hour rankings: they exclude the upstream time needed to produce intermediate ingredients, station queues, storage, hauling, power, facility capital and any unpriced ingredient. Some inputs are themselves processed goods, so the complete chain still has to be costed. Glowfruit Lantern Set's +840 and Honey-Glazed Pumpkin Cup's +990 are valid intermediate-product comparisons. Seasonal Magic Pumpkin/Memory Lanternfruit input prices remain conflicting, so Sea Salt Roasted Pumpkin, Magic Pumpkin Lantern and Golden Lantern Pumpkin Soup have conditional value-added estimates only, not canonical net values.
 
 Example completion: Maple Sugar Chunk uses 18 Maple Syrup, sells for 1,060, and has 630 Home Coins of raw-input opportunity cost, so it adds 430 before labor and other costs. Its 81-work processing step takes 81 seconds at Fire Lv3, 27 seconds at Lv4, 27 seconds at Lv3 with player assistance, or 16.2 seconds at Lv4 with player assistance. The Electric timer is separate.
+
+## Family-only raw resource production
+
+The full recipe reference identifies 14 family-restricted methods across five leisure/resource facilities. These are not ordinary universal Leisure jobs: only the listed species families can perform them, regardless of ability level; the recommended Leisure level still determines work rate. The exact-form scope is not yet reconciled, so the species family list must not be treated as proof that every regional/Prismana form is eligible.
+
+| Facility | Output per batch | Batch sale | Work | Recommended Leisure | Eligible family species | RV/facility gate | Extra condition/module |
+| --- | ---: | ---: | ---: | ---: | --- | ---: | --- |
+| Dewy House | Aromathyst ×4 | 224 | 2,250 | Lv2 | Fragrancier, Dewy | RV6 / Lv1 | — |
+| Dewy House | Aromathyst ×12 | 672 | 2,700 | Lv3 | Fragrancier, Dewy | RV11 / Lv2 | Resource Detector Lv3 |
+| Floral Windmill | Scales ×8 | 1,680 | 2,700 | Lv3 | Somniwing, Gracewing, Flutternym | RV18 / Lv1 | Sunlamp required |
+| Floral Windmill | Scales ×12 | 2,520 | 2,700 | Lv3 | Somniwing, Gracewing, Flutternym | RV18 / Lv1 | Resource Detector Lv8; Sunlamp required |
+| Nimbus Bed | Wool ×4 | 560 | 2,250 | Lv2 | Turbo, Dreaple, Nimbi | RV10 / Lv1 | — |
+| Nimbus Bed | Wool ×6 | 840 | 2,700 | Lv3 | Turbo, Dreaple, Nimbi | RV13 / Lv2 | Resource Detector Lv5 |
+| Nimbus Bed | Petals ×6 | 1,380 | 2,700 | Lv3 | Irisal, Irisalis, Iris | RV16 / Lv3 | — |
+| Starfall Hammock | Star ×2 | 780 | 2,700 | Lv3 | Stellarys, Celestis | RV12 / Lv1 | Cold -1; 80% speed without Cooling Unit |
+| Starfall Hammock | Gold-Speck Cap ×8 | 2,312 | 2,700 | Lv3 | Pouchwisp, Coinwisp | RV21 / Lv2 | Warmth +1; 80% speed without Heat Furnace |
+| Tidewhisper Sandcastle | Sea Salt ×10 | 160 | 1,800 | Lv1 | Panpanta, Piopiota, Popota, Susuta | RV5 / Lv1 | — |
+| Tidewhisper Sandcastle | Sea Salt ×23 | 368 | 2,250 | Lv2 | Panpanta, Piopiota, Popota, Susuta | RV8 / Lv2 | Resource Detector Lv2 |
+| Tidewhisper Sandcastle | Pearl ×2 | 900 | 2,700 | Lv3 | Sherro, Sheldon, Shelly | RV13 / Lv3 | Warmth +1; 80% speed without Heat Furnace |
+| Tidewhisper Sandcastle | Pearl ×4 | 1,800 | 2,700 | Lv3 | Sherro, Sheldon, Shelly | RV20 / Lv4 | Resource Detector Lv9; Warmth +1 |
+| Tidewhisper Sandcastle | Sweet Cone ×2 | 2,532 | 2,700 | Lv3 | Sugartini, Sugarslime, Sugarfish | RV22 / Lv5 | Cold -2; 50% speed without Cooling Unit |
+
+Raw item sale values are Aromathyst 56, Scales 210, Wool 140, Petals 230, Star 390, Gold-Speck Cap 289, Sea Salt 16, Pearl 450 and Sweet Cone 1,266 Home Coins each. Batch sale values above match the item prices multiplied by the output quantity.
+
+These resource facilities have no recipe ingredient input. Their main constraints are family availability, Leisure work rate, environmental conditions, stock capacity and hauling. Their storage caps are distinct from output quantity: Dewy House 80/240; Floral Windmill 240; Nimbus Bed 80/120/120; Starfall Hammock 40/40; Tidewhisper Sandcastle 200/460/460/460/460.
+
+Player assistance is not confirmed for these family-only steps and is excluded from their baseline completion-time calculations. Matching facility personality still gives +20% Aniimo work rate where supported: Instinctive at Dewy House, Nimble at Floral Windmill, Judicious at Nimbus Bed and Tidewhisper Sandcastle, Faithful at Starfall Hammock.
 
 ## Processing-chain examples
 
