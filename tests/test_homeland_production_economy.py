@@ -91,6 +91,16 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertEqual(soup["derived_net_value_added_home_coins"], 262)
         self.assertTrue(soup["player_assistance_applicable"])
 
+    def test_seasonal_processed_chains_have_value_added_only_when_inputs_are_priced(self):
+        examples = {x["recipe_id"]: x for x in self.data["processed_sale_examples"]}
+        lantern_set = examples["glowfruit-lantern-set"]
+        pumpkin_cup = examples["honey-glazed-pumpkin-cup"]
+        pumpkin_lantern = examples["magic-pumpkin-lantern"]
+        self.assertEqual(lantern_set["derived_net_value_added_home_coins"], 840)
+        self.assertEqual(pumpkin_cup["derived_net_value_added_home_coins"], 990)
+        self.assertIsNone(pumpkin_lantern["derived_net_value_added_home_coins"])
+        self.assertEqual(pumpkin_lantern["confidence"], "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED")
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
