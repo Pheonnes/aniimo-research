@@ -3566,6 +3566,34 @@
       "data_checked": "2026-11-27",
       "type": "current in-game station guide",
       "supports": "27 staffed stations, 23 recipe-bearing station headline counts summing 254, work type levels, 19 personality bonuses, facility level/unlock details and per-recipe requirements."
+    },
+    {
+      "source_id": "aniimotools-crackle-generator",
+      "url": "https://aniimotools.dev/systems/homeland/stations/crackle-generator/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Generator staffing, five levels, output watts and placement limits"
+    },
+    {
+      "source_id": "aniimotools-heat-furnace",
+      "url": "https://aniimotools.dev/systems/homeland/stations/heat-furnace/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Fire Lv.1 staffing, one level, 9×9 coverage, active only while staffed"
+    },
+    {
+      "source_id": "aniimotools-cooling-unit",
+      "url": "https://aniimotools.dev/systems/homeland/stations/cooling-unit/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Ice Lv.1–2 staffing, one level, 9×9 coverage, active only while staffed"
+    },
+    {
+      "source_id": "aniimotools-sunlamp",
+      "url": "https://aniimotools.dev/systems/homeland/stations/sunlamp/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Light Lv.1 staffing, one level, 9×9 coverage, active only while staffed"
     }
   ],
   "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS",
