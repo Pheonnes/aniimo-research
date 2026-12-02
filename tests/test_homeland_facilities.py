@@ -1,0 +1,83 @@
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class HomelandFacilityCatalogTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads((ROOT / "data/homeland-facility-function-catalog.json").read_text(encoding="utf-8"))
+
+    def test_functional_family_and_component_counts_are_distinct(self):
+        self.assertEqual(len(self.data["facilities"]), 29)
+        self.assertEqual(len(self.data["named_components"]), 30)
+        self.assertEqual(self.data["scope_reconciliation"]["recipe_bearing_families"], 23)
+        self.assertEqual(self.data["scope_reconciliation"]["functional_family_breakdown"], {
+            "materials_production": 9,
+            "materials_processing": 12,
+            "item_production": 2,
+            "auxiliary_facilities": 5,
+            "aniimo_facilities": 1,
+        })
+
+    def test_all_family_group_memberships_reconcile(self):
+        groups = self.data["facility_groups"]
+        self.assertEqual(sum(group["count"] for group in groups), 29)
+        ids = [facility_id for group in groups for facility_id in group["facility_ids"]]
+        self.assertEqual(len(ids), 29)
+        self.assertEqual(len(set(ids)), 29)
+        self.assertEqual(set(ids), {facility["facility_id"] for facility in self.data["facilities"]})
+
+    def test_recipe_bearing_rows_reconcile_without_mixing_units(self):
+        rows = [f["facility_recipe_rows"] for f in self.data["facilities"] if f["facility_recipe_rows"] is not None]
+        self.assertEqual(len(rows), 23)
+        self.assertEqual(sum(rows), 263)
+        self.assertEqual(self.data["recipe_count_context"]["wikily_unique_recipe_cards"], 201)
+        self.assertEqual(self.data["recipe_count_context"]["aniimoverse_headline_formulas"], 783)
+        self.assertEqual(self.data["recipe_count_context"]["aniimoverse_body_formulas"], 640)
+
+    def test_generator_and_power_pole_have_different_worker_roles(self):
+        generator = next(c for c in self.data["named_components"] if c["component_id"] == "crackle-generator")
+        pole = next(c for c in self.data["named_components"] if c["component_id"] == "crackle-power-pole")
+        self.assertIn("Lightning", generator["component_role"])
+        self.assertIn("no separate worker", pole["component_role"].lower())
+
+    def test_storage_is_a_hauling_auxiliary_and_not_a_recipe_facility(self):
+        storage = next(f for f in self.data["facilities"] if f["facility_id"] == "storage-unit")
+        self.assertEqual(storage["category"], "Auxiliary Facilities")
+        self.assertEqual(storage["required_abilities"], ["Hauling"])
+        self.assertEqual(storage["facility_recipe_rows"], None)
+
+    def test_electric_mode_membership_is_explicit(self):
+        power = self.data["power_system"]
+        self.assertEqual(power["eligible_facility_count"], 16)
+        self.assertEqual(len(power["eligible_facility_ids"]), 16)
+        self.assertIn("crackle-power-network", {f["facility_id"] for f in self.data["facilities"]})
+        self.assertNotIn("farmland", power["eligible_facility_ids"])
+        self.assertNotIn("woodland", power["eligible_facility_ids"])
+
+    def test_personality_bonus_mapping_covers_19_families(self):
+        mapping = self.data["personality_bonus"]["mapping"]
+        names = [name for group in mapping.values() for name in group]
+        self.assertEqual(len(names), 19)
+        self.assertEqual(len(set(names)), 19)
+        self.assertEqual(self.data["personality_bonus"]["facilities_with_bonus"], 19)
+
+    def test_environmental_count_conflict_is_preserved(self):
+        env = self.data["environment_rule_inventory"]
+        self.assertEqual(env["status"], "CONFLICTING EVIDENCE")
+        self.assertNotEqual(env["heat_summary_count"], len(env["heat_table_outputs"]))
+        self.assertNotEqual(env["cooling_summary_count"], len(env["cooling_table_outputs"]))
+        self.assertNotEqual(env["sunlamp_summary_count"], len(env["sunlamp_table_outputs"]))
+
+    def test_source_membership_conflict_is_explicit(self):
+        scope = self.data["scope_reconciliation"]["source_membership"]
+        self.assertIn("Storage Unit", scope["aniimoverse"]["auxiliary_families"])
+        self.assertIn("Storage Unit", scope["aniimoguide"]["omitted_from_29_name_list"])
+        self.assertIn("Crackle Power Pole", scope["aniimoguide"]["non_recipe_entries"])
+
+
+if __name__ == "__main__":
+    unittest.main()
