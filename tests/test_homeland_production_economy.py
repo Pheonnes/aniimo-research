@@ -108,6 +108,13 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertTrue(all(x["work_ability"] == "Leisure" for x in rows))
         self.assertTrue(all(x["exact_form_eligibility"].startswith("Species family is source-listed") for x in rows))
 
+    def test_processing_rows_keep_facility_rv_gate_separate(self):
+        examples = {x["recipe_id"]: x for x in self.data["processed_sale_examples"]}
+        self.assertEqual(examples["woolen-yarn"]["minimum_rv"], 10)
+        self.assertEqual(examples["pearl-powder"]["minimum_rv"], 18)
+        self.assertEqual(examples["cocoa-sweet-cone"]["minimum_rv"], 22)
+        self.assertEqual(examples["star-diamond"]["minimum_rv"], 20)
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
