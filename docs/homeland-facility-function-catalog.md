@@ -219,3 +219,40 @@ AniimoTools' 27 staffed-station count is exactly 23 recipe stations plus these f
 AniimoTools reports current work-type pool sizes for some abilities: Water 50, Wind 47, Artisanship 47, Dark 46, Fire 25, Lightning 24, Perfumery 2, Ice 30 and Light 11. Do not infer counts for Grass, Earth or Leisure where the page did not state one.
 
 Sources: [Crackle Generator](https://aniimotools.dev/systems/homeland/stations/crackle-generator/), [Heat Furnace](https://aniimotools.dev/systems/homeland/stations/heat-furnace/), [Cooling Unit](https://aniimotools.dev/systems/homeland/stations/cooling-unit/), [Sunlamp](https://aniimotools.dev/systems/homeland/stations/sunlamp/).
+
+
+## Full staffed-station census from AniimoTools (checked 2026-11-27)
+
+The following is the source's 27-station staffing scope, not the 29-family functional scope. Recipe counts are the AniimoTools station overview headline counts (254 total across the 23 recipe-bearing stations). Personality is a +20% bonus where listed.
+
+| Station | Recipe rows | Levels | RV unlock range | Work type / recommended level | Personality |
+|---|---:|---:|---|---|---|
+| Farmland | 23 | 8 | RV1–21 | Grass/Water/Earth/Dark Lv.1 | — |
+| Woodland | 17 | 6 | RV2–18 | Grass/Water/Earth/Dark Lv.1 | — |
+| Mine | 7 | 7 | RV3–21 | Earth Lv.1–3 | Playful |
+| Nimbus Bed | 3 | 3 | RV10–16 | Leisure Lv.2–3 | Judicious |
+| Dewy House | 2 | 2 | RV6–11 | Leisure Lv.2–3 | Instinctive |
+| Starfall Hammock | 2 | 2 | RV12–21 | Leisure Lv.3 | Faithful |
+| Tidewhisper Sandcastle | 5 | 5 | RV5–22 | Leisure Lv.1–3 | Judicious |
+| Floral Windmill | 2 | 1 | RV18 | Leisure Lv.3 | Nimble |
+| Well | 10 | 6 | RV4–21 | Water Lv.1–3 | Faithful |
+| Carousel Mill | 14 | 7 | RV2–21 | Wind Lv.1–3 | Tenacious |
+| Crafting Table | 32 | 9 | RV3–22 | Artisanship Lv.1–3 | Judicious |
+| Jukebox Dryer | 14 | 8 | RV4–21 | Dark Lv.1–3 | Nimble |
+| Claw Game Cooker | 16 | 7 | RV4–19 | Fire Lv.1–3 | Practical |
+| Joy Wheel Loom | 7 | 5 | RV7–21 | Wind Lv.2–3 | Faithful |
+| Phonolfactory Table | 16 | 7 | RV6–22 | Perfumery Lv.2–3 | Instinctive |
+| Bouncy Brew Keg | 20 | 6 | RV6–22 | Water Lv.2–3 | Energetic |
+| Simmering Pot | 17 | 7 | RV5–21 | Fire Lv.1–3 | Tenacious |
+| Blazing Stove | 21 | 6 | RV8–22 | Fire Lv.2–3 | Nimble |
+| Woodworking Bench | 4 | 4 | RV6–18 | Artisanship Lv.2–3 | Energetic |
+| Chimney Kiln | 4 | 4 | RV6–18 | Fire Lv.2–3 | Practical |
+| Pickling Jar | 12 | 6 | RV8–21 | Dark Lv.2–3 | Playful |
+| Aniipod Maker | 3 | 3 | RV3–9 | Lightning Lv.1–3 | — |
+| Dance Pad Polisher | 3 | 3 | RV2–7 | Lightning Lv.1–3 | — |
+| Crackle Generator | — | 5 | Power Module Lv.1–5 | Lightning Lv.1–3 | — |
+| Heat Furnace | — | 1 | RV7 | Fire Lv.1 required | — |
+| Cooling Unit | — | 1 | RV7 | Ice Lv.1–2 required | — |
+| Sunlamp | — | 1 | RV9 | Light Lv.1 required | — |
+
+The 27-station count excludes Storage Unit, Crackle Power Pole and Hatchinator. Storage Unit/Hauling remains a separate scope question. AniimoTools is an unofficial fan resource that labels these pages “In the game” and records the check date; it is strong recent secondary evidence, not an official source.
