@@ -7,6 +7,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Foundation completion: **85%** (qualitative project-management estimate; current milestone reached after completion of the 29/29 focused Homeland facility audits and cross-store synchronization).
 - Homeland facility audits: **29 of 29** focused facility records complete; no facility families remain unaudited in the current working index. This is a separate count from overall foundation completion.
 - Complete facility navigation: [Homeland Facilities Index](docs/homeland/facilities/README.md) — all 29 facility families now have focused records, including the six consolidated production-facility records and all processing, item-production and auxiliary facilities.
+- Active next milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md) — row-level source reconciliation, canonical items, full formula ingestion, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics and client validation.
 - Last updated: **2026-12-02**. Substantive revisions refresh the current document date while original source/creation dates remain in version history.
 - Remaining foundation work: live-client validation of open source conflicts, exact timing/output measurements, full recipe-chain economics, hauling/storage throughput, patch impact review, and cross-domain integration with Aniimo roster, combat, progression and endgame optimization.
 
@@ -23,6 +24,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
+- [HPF-1 production intelligence milestone](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md) — canonical item/formula/method model, 468-row source scope, 31 environment-affected rows, method deduplication rules and validation queue.
 - [Facilities and focused audits](docs/homeland/facilities/README.md)
