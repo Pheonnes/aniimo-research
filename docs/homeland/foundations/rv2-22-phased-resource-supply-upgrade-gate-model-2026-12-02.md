@@ -27,7 +27,7 @@ This report replaces that shortcut with a just-in-time (JIT), level-by-level mat
 | Aniiland higher RV21/RV22 plate counts; baseline Mine staffing/E-mode; full Woodland climate | **401.48 days** |
 | AniimoWiki higher RV21/RV22 plate counts; baseline Mine staffing/E-mode; full Woodland climate | **403.20 days** |
 
-These are **not player ETAs**. They are modeled resource-gate floors under explicit continuous-operation assumptions. They exclude starting inventory, stockpiling effects, facility purchases/upgrades, Home Coin farming, quests, title/habitability gates, hauling, storage congestion, downtime, worker scarcity, power-grid competition, and construction-time overlap. RV2 bootstrap is resolved: Prologue: The Wondrous RV awards Wood Block ×5 before RV2; the RV2 cost consumes 3 and leaves 2. The separate Clear the Plot Home Quest can award another 1,000 Wood Blocks and 500 Mineral Sand, but its availability timing is not assumed in the baseline.
+These are **not player ETAs**. They are modeled resource-gate floors under explicit continuous-operation assumptions. They exclude starting inventory, stockpiling effects, facility purchases/upgrades, Home Coin farming, quests, title/habitability gates, hauling, storage congestion, downtime, worker scarcity, power-grid competition, and construction-time overlap. RV2 bootstrap is resolved: Prologue: The Wondrous RV awards Wood Block ×5 before RV2; the RV2 cost consumes 3 and leaves 2. The separate Clear the Plot Home Quest can award another 1,000 Wood Blocks and 500 Mineral Sand. It follows The World Inside the RV Home Quest chapter, whose final milestone asks for RV20 with an Aniimo; treat this as a post-RV20 reward, not an early progression source.
 
 ## 2. RV upgrade demand and conversion rules
 
@@ -291,12 +291,12 @@ The plot count prerequisites, facility placements and material requirements are 
 The baseline deliberately excludes these optional/non-recurring sources because their availability, player completion state or pickup quantities are not established for this progression schedule:
 
 - **Prologue: The Wondrous RV:** step reward Wood Block ×5 at “Collect your RV”; this is included in the bootstrap correction above.
-- **Clear the Plot (Home Quest, festival grounds):** the debris-clearing step awards Wood Block ×1,000 and Mineral Sand ×500. This is distinct from the numbered RV land-plot clearance refunds in Section 3. The quest belongs to the “Moonlight, Harvest, and Gathering” Home Quest chapter; it follows the “Harvest Under the Moon” quest chain. Treat it as a one-time optional offset only after confirming the player has unlocked and claimed it. If claimed before the relevant RV material gates, it reduces cumulative raw requirements by 1,000 Wood Blocks and 500 Mineral Sand; do not subtract it twice.
+- **Clear the Plot (Home Quest, festival grounds):** the debris-clearing step awards Wood Block ×1,000 and Mineral Sand ×500. This is distinct from the numbered RV land-plot clearance refunds in Section 3. The quest belongs to the “Moonlight, Harvest, and Gathering” Home Quest chapter, which follows “The World Inside the RV”; that preceding chapter's final milestone asks for RV20 with an Aniimo. Treat this as a one-time **post-RV20** optional offset, not an early RV2–20 source. If claimed before RV21/RV22, it reduces the raw inputs for those late gates by 1,000 Wood Blocks and 500 Mineral Sand; do not subtract it twice. Under the baseline rate assumptions, optimally assigning the 1,000 Wood Blocks to the RV21 wood gate and the 500 Mineral Sand to the RV22 ore gate saves about 24 minutes in total. The combined headline remains 114.60 days when this optional reward is excluded.
 - **World pickups:** Beskor lists 316 Wood Block pickup spots and 159 Mineral Sand dig spots across Idyll and Whisperwake Isles. The per-spot amounts and remaining pickup state are not standardized here, so no total is credited.
 - **Home orders:** the item records list Wood Block and Mineral Sand as rewards in 84 and 92 three-star Home orders respectively. These are variable order rewards, not guaranteed progression supply.
 - **Resource Exchange:** Wood Block and Mineral Sand can be exchanged in both directions at listed 1:1 quantities (1,000 / 5,000 / 10,000 options, each with a listed limit of 10). This is a finite balancing lever, not an infinite production source; it is excluded from the baseline.
 
-If the Clear the Plot quest reward is confirmed available and claimed, the baseline raw totals below would be reduced by those 1,000 / 500 units. Because the quest's availability timing is not established, the JIT day estimates do not assume it can be used before the corresponding gates.
+The Clear the Plot quest reward is confirmed as a post-RV20 optional source in the available quest-chain documentation. The baseline JIT day estimates do not assume it is claimed; if it is claimed before RV21/RV22, it can offset only those late-stage raw inputs.
 
 ## 11. Assumptions and exclusions
 
@@ -334,6 +334,8 @@ If the Clear the Plot quest reward is confirmed available and claimed, the basel
 - GameVault Clear the Plot festival-ground reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
 - Aniimo Pocket Wood Block sources: https://www.aniimopocket.com/items/wood-block/
 - Aniimo Pocket Clear the Plot quest: https://www.aniimopocket.com/quests/clear-the-plot-2/
+- Aniimo Guide The World Inside the RV (final RV20 milestone; next chapter is Moonlight, Harvest, and Gathering): https://aniimo.guide/en/quests/the-world-inside-the-rv
+- Aniimo Guide Moonlight, Harvest, and Gathering: https://aniimo.guide/en/quests/moonlight-harvest-and-gathering
 - AniimoTools Woodland, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/woodland/
 - AniimoTools Mine, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/mine/
 - AniimoTools Woodworking Bench, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/woodworking-bench/
