@@ -496,7 +496,7 @@ The four-source convergent working scenario totals 2,270 Microcrystalline Ore Pl
 
 Dedicated errata supplement:
 - GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md
-- Notion: pending read-back link
+- Notion: https://app.notion.com/p/42a201aef33581e7b985d47bb8616820
 - Dropbox: https://www.dropbox.com/scl/fi/f440xawtkhbv37wohxrf4/Aniimo-Homeland-Woodworking-Bench-Complete-Formula-Upgrade-RV-Material-Lifecycle-Audit-2026-12-02.paper?rlkey=nw51rzj0p9f9cwjokxpotnskd&dl=0
 
 Main Woodworking Bench audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/facilities/woodworking-bench.md
