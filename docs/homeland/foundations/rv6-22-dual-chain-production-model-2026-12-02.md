@@ -142,3 +142,8 @@ The raw Woodland supply is the slowest modeled wood-chain stage; the Kiln is the
 - AniimoTools Chimney Kiln: https://aniimotools.dev/systems/homeland/stations/chimney-kiln/
 
 Last updated: 2026-12-02.
+
+
+### Version-history context — RV21/RV22 material correction
+
+AniimoTools' official patch timeline records a **29 October 2026 fix to the materials required for RV Levels 21 and 22**. The public fix summary does not state the before/after quantities. The four-source 460/1,320 values are present in post-fix source snapshots (AniimoTools 28 Nov; AniimoPlay build 1.1.3846247 checked 31 Oct; Metabot checked 5 Nov; Aniimo.th.gl RV pages crawled in late November). Aniiland's planner data is checked 31 Oct and AniimoWiki retains the higher values. This makes the higher 3,720/10,500–10,580 figures plausible legacy/stale values, but the patch summary alone does not prove the exact delta. Keep both scenarios in the model until the live RV21/RV22 upgrade panels are checked.
