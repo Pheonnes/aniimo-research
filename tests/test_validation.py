@@ -92,6 +92,19 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertIsNone(legendary["individual_challenge_names"])
         self.assertEqual(legendary["status"], "BLOCKED")
 
+    def test_aniilog_index_has_124_rows_with_separate_source_scopes(self):
+        data = json.loads((ROOT / "data/aniilog-species-index.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data["rows"]), 124)
+        self.assertEqual(data["counts"]["numbered_main_roster"], 86)
+        self.assertEqual(data["counts"]["whisperwake_roster"], 29)
+        self.assertEqual(data["counts"]["special_or_additional_roster"], 9)
+        self.assertEqual(
+            data["counts"]["numbered_main_roster"]
+            + data["counts"]["whisperwake_roster"]
+            + data["counts"]["special_or_additional_roster"],
+            124,
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
