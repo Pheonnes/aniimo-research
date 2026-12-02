@@ -420,3 +420,16 @@ GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homelan
 Notion audit: https://app.notion.com/p/42a201aef3358158a81bfc253cf297a5
 
 Stockpile-to-Hauling-to-Home/RV-Warehouse lifecycle is documented. Live-client final RV unlock, Recipe Note acquisition, staffing time, Electric grid-rate, hauling capacity, trip timing and stock-cap semantics remain open. Last updated: 2026-12-02.
+
+
+## 19. Pickling Jar tier correction — 2026-12-02
+
+Cross-source reconciliation identified a facility-tier discrepancy for the current seasonal Candied Lanternfruit formula. AniimoTools places it in the Level 1 section; AniimoPlay and Aniiland place it at Level 2 / RV10. The focused audit now records Level 2 / RV10 as the provisional working tier on two-source agreement, preserving the AniimoTools disagreement. The recipe remains seasonal, requires Formula Notes - Candied Lanternfruit, consumes Memory Lanternfruit ×8 + Rock Candy ×1, has 203 work, Dark Lv2 requirement and listed sale value 2,260.
+
+The active Pickling Jar inventory remains 12 formulas. AniimoPlay and Aniiland's 13-row lists include the ended Harvest Moon Umbral Pickle separately; do not add it to current production.
+
+Dropbox Paper audit: https://www.dropbox.com/scl/fi/dmz65sg8v0eheruk1iapa/Pickling-Jar-Complete-Facility-Audit-2026-12-02.paper?rlkey=nhrskl1iic7tek9fkmxbew3im&dl=0
+GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/facilities/pickling-jar.md
+Notion audit: https://app.notion.com/p/42a201aef33581a484d5d720b506d88d
+
+Focused audit content is mirrored in all three stores. Live-client recipe-panel confirmation remains open. Last updated: 2026-12-02.
