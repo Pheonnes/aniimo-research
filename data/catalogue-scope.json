@@ -1,0 +1,42 @@
+{
+  "dataset_id": "aniimo-catalogue-scope",
+  "as_of": "2026-12-02",
+  "status": "IN PROGRESS",
+  "counts": {
+    "base_forms_reported": 124,
+    "variant_forms_reported": 141,
+    "expanded_catalogue_reported": 265,
+    "guide_only_records_reported": 18
+  },
+  "count_relationship": "The 18 guide-only records are a separate reconciliation category. Do not add them to 265 or assume they are included until row-level identity matching is complete.",
+  "sources": [
+    {
+      "source_id": "aniimoplay-aniidex-2026-11-02",
+      "url": "https://aniimoplay.com/aniidex",
+      "source_type": "community_database",
+      "accessed_on": "2026-12-02",
+      "game_version": null,
+      "published_on": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": ["124 numbered base Aniimo", "141 regional, Prismana and combat forms", "265 total catalogue entries"],
+      "limitations": "External catalogue snapshot; counts do not establish completeness or in-game verification of every field."
+    },
+    {
+      "source_id": "aniimoverse-database-2026-08-26",
+      "url": "https://www.aniimoverse.com/database",
+      "source_type": "community_database",
+      "accessed_on": "2026-12-02",
+      "game_version": null,
+      "published_on": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": ["124 base Aniimo catalogue"],
+      "limitations": "Older snapshot; scope differs from expanded catalogue."
+    }
+  ],
+  "next_actions": [
+    "Extract all 124 base-form identities with stable Aniilog identifiers.",
+    "Extract all 141 variant identities and assign explicit variant scope.",
+    "Match 18 guide-only records against base and variant identities without forcing a count match.",
+    "Record missing fields and source conflicts at row level."
+  ]
+}
