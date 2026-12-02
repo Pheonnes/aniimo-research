@@ -54,6 +54,24 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertTrue(source["includes_electric_mode_variants"])
         self.assertIsNone(source["unique_recipe_count"])
 
+    def test_seed_costs_are_separate_from_sale_value(self):
+        wheat = next(x for x in self.data["raw_production"]["farmland"] if x["item"] == "Wheat" and x["method"] == "standard")
+        potato = next(x for x in self.data["raw_production"]["farmland"] if x["item"] == "Potato" and x["method"] == "standard")
+        self.assertEqual(wheat["inputs"][0]["unit_cost_home_coins"], 0)
+        self.assertEqual(potato["inputs"][0]["unit_cost_home_coins"], 1)
+        self.assertIsNotNone(wheat["net_home_coins_per_growth_hour_after_seed_cost"])
+
+    def test_seasonal_crops_not_sold_at_coop(self):
+        for name in ["Magic Pumpkin", "Memory Lanternfruit", "Moondew Radish", "Waxing Moon Pepper"]:
+            row = next(x for x in self.data["raw_production"]["farmland"] if x["item"] == name)
+            self.assertIsNone(row["outputs"][0]["sell_value_batch_home_coins"])
+            self.assertEqual(row["outputs"][0]["sell_price_status"], "NOT SOLD AT CO-OP STORE")
+
+    def test_facility_stock_capacity_is_not_yield(self):
+        stock = self.data["facility_stock_capacity_by_level"]["levels"]
+        self.assertEqual(stock["Farmland"], [5, 10, 15, 20, 25, 30, 35, 40])
+        self.assertEqual(stock["Mine"], [120, 200, 200, 200, 200, 200, 200])
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
