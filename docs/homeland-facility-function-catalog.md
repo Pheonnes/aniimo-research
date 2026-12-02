@@ -1,0 +1,104 @@
+# Homeland facility-by-facility function catalogue
+
+As of 2026-12-02. The JSON catalogue at [data/homeland-facility-function-catalog.json](../data/homeland-facility-function-catalog.json) is the structured source of truth for facility profiles.
+
+## Why the previous classification was insufficient
+
+A category label such as “auxiliary” does not describe the operational role. The facilities have distinct mechanics: seed-based cultivation, tree growth, mining, water extraction, Aniimo-specific material gathering, cooking, milling, textile production, smelting, perfumery, item production, storage logistics, temperature/light control, electrical generation/distribution, and egg incubation. These roles impose different inputs, workers, environmental conditions, placement constraints and downstream dependencies.
+
+## Corrected count interpretation
+
+- **23 recipe-bearing families:** 9 Materials Production, 12 Materials Processing and 2 Item Production.
+- **29 functional families** in the AniimoVerse grouping: 23 recipe-bearing + 5 Auxiliary Facilities + 1 Aniimo Facility.
+- **30 named components in the source union:** the 23 recipe-bearing facilities plus Storage Unit, Heat Furnace, Cooling Unit, Sunlamp, Crackle Generator, Crackle Power Pole and Hatchinator.
+- AniimoVerse includes Storage Unit and groups Generator + Power Pole as one functional power-network family.
+- AniimoGuide and Daily Aniimo list Generator and Power Pole separately but omit Storage Unit from their displayed 29-name catalogues. Their totals match while membership differs. Therefore “29” is not a canonical list of 29 distinct named objects.
+
+## Facility profiles
+
+### Materials Production — 9
+
+| Facility | Function / output examples | Work ability | Important dependency |
+| --- | --- | --- | --- |
+| Farmland | Seed-based crops, including seasonal crops | Grass, Water, Dark, Earth | Crop-specific stages; some formulas use Grass for the final stage instead of Dark; temperature/light gates apply |
+| Woodland | Trees and plants; fruit, nuts, bark, rubber, timber and Wood Blocks | Grass, Water, Dark, Earth | Temperature/light gates; Wood Blocks feed Woodworking Bench |
+| Mine | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem, Mineral Sand | Earth | Mineral Sand feeds Chimney Kiln; Rock/Clay/Shell feed Aniipod Maker |
+| Well | Water grades used by drink and food recipes | Water | Feeds brewing and cooking chains |
+| Nimbus Bed | Wool from Nimbi; Petals from Iris at higher level | Leisure | Exact Aniimo family controls output |
+| Tidewhisper Sandcastle | Sea Salt from Susuta; Pearl from Shelly at higher level | Leisure | Pearl has a Warm condition in the detailed facility source; environment interaction needs row-level validation |
+| Dewy House | Aromathyst from Dewy/Fragrancier | Leisure | Aromathyst feeds Phonolfactory Table |
+| Starfall Hammock | Star from Celestis/Stellarys | Leisure | Star has a Cool condition in the detailed facility source |
+| Floral Windmill | Scales from Flutternym, Gracewing or Somniwing | Leisure | Scales need Sunlamp coverage and feed Crafting Table |
+
+### Materials Processing — 12
+
+| Facility | Function / output examples | Work ability | Important dependency |
+| --- | --- | --- | --- |
+| Crafting Table | Furniture, appearance items and crafted goods | Artisanship | Rose Freshener, including Premium, is Artisanship—not Perfumery |
+| Blazing Stove | Fast cooking: rice balls, soups, cakes, candy, Jello | Fire | Recipe-specific farm/woodland and processed inputs |
+| Claw Game Cooker | Bread, roasted foods, cookies and premium dishes | Fire | Premium Berry Chocolate Coconut Pudding is a high-value chain |
+| Simmering Pot | Porridge, sauces, jams, sugars and spreads | Fire | Several outputs are intermediate ingredients |
+| Chimney Kiln | Mineral Sand → Coarse-Sifted Ore → Sintered Ore Brick → Refined Ore → Microcrystalline Ore Plate | Fire | Required ore-material chain for RV upgrades above level 7; do not assign Earth just because input is ore |
+| Bouncy Brew Keg | Tea, juice, milk and other drinks | Water | Uses water grades and farm/woodland inputs |
+| Pickling Jar | Soy Sauce, pickles, vinegars, salted goods, wine and candied fruit | Dark | Sea Salt and produce inputs |
+| Jukebox Dryer | Dried produce and materials | Dark | Drying is distinct from marinating |
+| Carousel Mill | Flour, milled crops, tofu, powders, oils and intermediate ingredients | Wind | Feeds cooking, drink and crafting chains |
+| Joy Wheel Loom | Thread, yarn, fabric and rope | Wind | Cotton, Wool and Palm Bark; fabric feeds Crafting Table |
+| Phonolfactory Table | Incense, soap, perfume and lotion | Perfumery | Only Fragrancier and Dewy are listed as Perfumery workers |
+| Woodworking Bench | Wood Blocks → Rough Lumber → Standard Planks → Laminated Beams → Densified Timber Components | Artisanship | Required timber-material chain for RV upgrades |
+
+### Item Production — 2
+
+| Facility | Function / output examples | Work ability | Important dependency |
+| --- | --- | --- | --- |
+| Aniipod Maker | Rock → Aniipod; Clay → Aniipod Pro; Shell → Aniipod Mega | Lightning | Mine inputs; supports catching |
+| Dance Pad Polisher | Growth Bud, Growth Flower and Growth Fruit | Lightning | Spare crops; reported EXP grants are 1,000 / 5,000 / 25,000 |
+
+### Auxiliary Facilities — 5 functional families
+
+| Family | Function | Work ability | Important dependency |
+| --- | --- | --- | --- |
+| Storage Unit | Moves fully stacked facility output into Home storage | Hauling | Logistics endpoint; not a recipe producer |
+| Heat Furnace | Local Scorching/Warm temperature support | Fire | Range-limited; target set on Details panel |
+| Cooling Unit | Local Cool/Freeze temperature support | Ice | Range-limited; heat/cooling overlap can change the resulting band |
+| Sunlamp | Artificial-light support | Light | One per Homeland; all dependent producers must be in range |
+| Crackle Generator + Crackle Power Pole | Generator creates electricity; poles distribute it | Lightning on Generator only; no separate Pole worker identified | RV 12 + Power Module; grid/range and power availability; enables Electric Mode on 16 listed machines |
+
+### Aniimo Facilities — 1
+
+| Facility | Function | Work ability | Important dependency |
+| --- | --- | --- | --- |
+| Hatchinator | Incubates eggs on a real-time timer | None identified | RV 2; Incubation Reaction Module at RV 9 speeds Homeland incubation; Eggceleration weekends reportedly double speed; food does not help |
+
+## Cross-system mechanics that affect optimization
+
+1. **Formula-specific staffing:** the selected recipe's Ability Distribution is authoritative. Facility-level job labels are only a starting point. Farmland and Woodland have multiple stages; individual crop formulas can differ.
+2. **Exact-form worker identity:** regional and Prismana forms can change ability coverage. A species-level worker assumption is unsafe.
+3. **Personality:** the current staffing guide reports +20% work efficiency for a matching personality letter on 19 facility types. This is work efficiency, not a guaranteed item-yield increase. Fill required job coverage before optimizing personality.
+4. **Food:** the staffing guide says an unfed worker contributes only 20% of normal workload. Worker food is a production condition.
+5. **Electric Mode:** from RV 12 with the Power Module, 16 listed facilities can run on electricity/timers without an Aniimo assigned to the machine. The Generator still needs a Lightning worker; Power Poles extend distribution.
+6. **Environmental placement:** Heat Furnace, Cooling Unit and Sunlamp only affect facilities inside displayed range. The Sunlamp is limited to one. Use range overlays and verify both edges of each plot group.
+7. **Storage:** Hauling transfers fully stacked output into Home storage. A capped output facility may be a logistics bottleneck rather than a production-speed bottleneck.
+8. **Incubation is separate:** Hatchinator uses a real-time egg timer, not the worker workload system.
+
+## Environmental count conflict retained
+
+The November 14 AniimoVerse guide reports 26 gated formulas: 18 temperature-gated and 8 light-gated. Its summary text gives Heat Furnace 9, Cooling Unit 7 and Sunlamp 5 formulas, while the associated tables list 10, 8 and 8 distinct output names respectively. Daily Aniimo's October 9 data snapshot lists the older 9/7/5 output sets. These counts are not interchangeable: exact formula rows, output names and version changes must be mapped before any optimization uses them.
+
+## Recipe count units remain separate
+
+- Metabot: 263 facility recipe rows.
+- AniimoGuide: 262 displayed overview sum, but 263 itemized rows after correcting Farmland's 25-versus-26 summary defect.
+- Wikily: 201 unique recipe cards.
+- AniimoVerse: 783 headline formulas versus 640 in descriptive text.
+
+Do not sum or subtract these values until recipe identities, facility rows, method variants and source snapshots have been reconciled.
+
+## Source register
+
+- [AniimoVerse Homeland guide](https://www.aniimoverse.com/guides/homeland) — updated 2026-11-14; current facility families, outputs, environmental conditions, storage and power.
+- [AniimoVerse staffing guide](https://www.aniimoverse.com/guides/homeland-staffing) — updated 2026-11-14; exact-form workers, facility abilities/stages, personality bonuses and Hauling.
+- [Daily Aniimo facility index](https://dailyaniimo.com/homeland/facilities) — data snapshot 2026-10-09; facility list, unlocks and Electric Mode.
+- [AniimoGuide facility catalogue](https://aniimoguide.com/homeland/facilities) — updated 2026-10-31; build 1.1.3846247.
+- [Metabot facility catalogue](https://metabot.gg/en/aniimo/homeland/facilities) — updated 2026-11-05; build 1.0.3857679.
+- Individual Daily Aniimo facility pages are linked in the JSON record for each facility; all facility-specific pages state game data as of 2026-10-09.
