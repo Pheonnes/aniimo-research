@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 3 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 2 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
@@ -1046,5 +1046,25 @@ The earlier 24/83 checkpoint in the historical Joy Wheel section is superseded. 
 Gate B remaining: **3 material processors + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/ ; https://aniimoplay.com/homeland/recipes ; https://aniiland.wintira.win/field-library/recipes-crafting ; https://aniimocamp.com/library/system-recipes/.
+
+Last updated: 2026-12-02.
+
+
+## Phonolfactory Table — two-path Level 7 unlock and candidate capture gap — 2026-12-02
+
+AniimoTools, AniimoPlay and Aniiland list 16 active Phonolfactory Table formulas. The accessible Aniimo Camp section exposes 13 through Level6 and a 90-power ceiling; it does not expose the Level7 trio: Coconut Milk Lotion, Gold Dust Sachet and Orange Flower Skin Balm. The current seven-level sources list 105 power. Each missing identity has Normal and Electric execution methods (six candidate rows).
+
+Do not add these six rows to confirmed global progress yet: Aniimo Camp's page-wide counter remains 385/385 and the visible section may be stale or partially rendered. The candidate gap remains separately tracked, outside the current **65/83 localized; 18 unresolved** checkpoint.
+
+The Level7 RV threshold is now clarified as two acquisition paths:
+- Direct Home Shop purchase: 3,439,500 Home Coins at RV21.
+- Upgrade from Level6: 2,850,000 Home Coins at RV22.
+AniimoPocket explicitly records both; this reconciles AniimoPlay/Aniiland's RV21 direct-buy figure with AniimoTools' RV22 upgrade threshold.
+
+Phonolfactory Table is source-level lifecycle complete. Its 16-formula catalogue, inputs, workloads, Perfumery roster/rates, Instinctive bonus, module/Recipe Note gates, E-mode, upstream/downstream chains, 20-unit stockpile and hauling lifecycle are documented. Live validation remains for current client prices, Lotion note acquisition, actual Aromathyst throughput, E-mode grid timing and hauling measurements.
+
+Gate B remaining: **2 material processors + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/ ; https://aniimoplay.com/homeland/facilities/phonolfactory-table ; https://aniiland.pages.dev/field-library/recipes-crafting ; https://www.aniimopocket.com/items/phonolfactory-table-level-7/ ; https://aniimocamp.com/library/system-recipes/.
 
 Last updated: 2026-12-02.
