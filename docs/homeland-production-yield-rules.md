@@ -56,3 +56,12 @@ Every production method should separately store facility-level gate, RV gate, mo
 - [Daily Aniimo module toolkit guide](https://dailyaniimo.com/guides/modification-toolkits)
 
 Confidence HIGH for the Wheat/Potato examples and the separation of facility/module gates; complete all-facility module recipe mapping remains in progress.
+
+
+## Module effects that are not base recipe yield
+
+- **Plant Research Module:** unlocks crop mutation types and raises mutation chances. This changes the mutation system, not the base output quantity or timer of a standard recipe. Exact tier-to-mutation mapping remains open.
+- **Power Module:** unlocks Crackle Generator levels and E-mode grid capacity. It changes the automation/power path, not the recipe's base output.
+- **Rest Module and Incubation Reaction Module:** non-production utility modules; no recipe unlock is established in this research pass.
+
+Keep module gates, facility-level gates, RV gates, Recipe Note/Dream Spark gates, Formula Note gates, event/season gates and quest gates as separate fields. The recipe/method determines batch quantity and timer. A Quick Formula may yield more per batch while taking longer; "Quick" is not a guaranteed shorter elapsed timer.
