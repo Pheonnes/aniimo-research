@@ -4,6 +4,8 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
+**Current source-row gap checkpoint (2026-12-02):** Blazing Stove localizes 10 of the 83 AniimoTools-vs-AniimoCamp method-row difference; 73 rows remain unresolved across other stations. See Section 12 for row identities and source-specific method counts.
+
 ## 1. Scope and source-count reconciliation
 
 AniimoTools Home Recipes is the current row-level baseline selected for the first normalization pass: 468 displayed recipe/method rows across 23 stations, updated 20 November 2026. Its page separately labels 24 Quick recipes, 14 family-only recipes and 31 recipes with climate requirements. Those are overlapping attributes, not additive categories.
