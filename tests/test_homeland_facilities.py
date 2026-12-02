@@ -249,10 +249,10 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
         crops = [row for row in magical["recipes"] if row.get("recipe_kind") == "seasonal_crop_formula"]
         self.assertEqual({row["facility_tier"] for row in crops}, {"T5"})
         for row in crops:
-            self.assertEqual(row["growth_time_status"], "CONFLICTING")
+            self.assertEqual(row["growth_time_status"], "CONDITIONAL_VARIANCE_NEEDS_CLIENT_TEST")
             self.assertEqual(
                 {item["time"] for item in row["growth_time_reports"]},
-                {"40 minutes real time", "30 minutes"},
+                {"40 minutes real time", "40 minutes", "30 minutes", "30 minutes base"},
             )
 
     def test_all_five_seasonal_farmland_outputs_are_accounted_for(self):
@@ -339,3 +339,13 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
         self.assertEqual(spud["region_mapping_status"], "UNCONFIRMED")
         self.assertEqual(len(spud["planned_end_slots_utc"]), 4)
         self.assertIn("not a live schedule", spud["schedule_caveat"])
+
+
+    def test_magical_crop_growth_model_separates_base_from_environment_penalty(self):
+        magical = self.events["magical-wonder-night-2026"]
+        crop = next(row for row in magical["recipes"] if row["output"] == "Magic Pumpkin")
+        model = crop["growth_time_model"]
+        self.assertIn("30 minutes", model["base_time_report"])
+        self.assertIn("40 minutes", model["observed_or_guide_time"])
+        self.assertIn("off-environment plot grows more slowly", model["possible_modifier"])
+        self.assertIn("Light", crop["environment_requirements"])
