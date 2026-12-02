@@ -1,58 +1,140 @@
-# Homeland production economy — raw output, processing, time and Home Coin value
+# Homeland production economy — raw outputs, processing, completion time and Home Coin value
 
-As of 2026-12-02. Status: IN PROGRESS. This dataset starts the source-row transcription for Farmland (23), Woodland (17), Mine (7) and Well (10), plus one processing-chain example. It is not yet the full 263-row facility recipe catalogue.
+As of 2026-12-02. Status: IN PROGRESS.
 
-## Required distinction: cycle time, work time and full chain time
+The initial structured economy dataset contains 25 Farmland methods (23 regular/source-station rows plus two ended seasonal rows), 17 Woodland methods, 7 Mine methods, 10 Well methods, and a small set of downstream processing-chain examples. This is a foundation dataset, not the complete recipe catalogue.
 
-- Farmland and Woodland have a crop/tree cycle duration, worker tasks, environmental conditions, storage capacity and hauling. These must not be collapsed into one timer.
-- Mine and Well expose workload units. AniimoTools derives completion time from workload divided by the effective work rate. For example, Mine Rock costs 900 work; a level-1 Earth worker takes 15 minutes, while a level-4 worker takes 6 minutes. The E-mode batch is instead a fixed timer (15 minutes at 100% power supply, 12m30s at 120%).
-- Well Water costs 1,800 work; a level-1 Water worker takes 30 minutes and a level-4 worker 12 minutes. Quick Well Water outputs 15 rather than 10 units for the same 1,800 workload; its higher yield does not mean a shorter worker completion time.
-- Worker rate must be matched to exact ability type and required ability level. Food, personality, player assistance, and E-mode are separate modifiers.
-- Full-chain elapsed time includes raw input availability, processing work, shared station queues, startup delay, storage blockages and hauling.
+## New full method-catalogue reference
 
-## Economic comparison rules
+AniimoTools' Home Recipes page, updated 20 November 2026, reports **468 method rows across 23 stations**. The rows include different execution methods such as standard work and Electric-mode variants, so 468 must not be reported as 468 unique recipe outputs. The same page separates 42 timed crop recipes from 34 worked recipes that can be sped up by worker meals, and identifies 14 family-restricted recipes and 31 recipes with environmental requirements.
 
-- Record batch output, per-unit sale value, batch sale value, seed/input cost and byproducts separately.
-- Processing value added = processed output sale value minus the sale value of raw inputs consumed and any additional costs.
-- Raw-input opportunity cost is not zero just because the player grew or mined the item themselves.
-- Compare raw Coin/hour and processed net Coin/hour using the actual elapsed time and number of parallel facilities.
-- Do not include byproduct value unless the byproduct's own sale price is established.
-- Facility purchase/upgrade cost is not a recipe ingredient. If needed, amortize it in a separate ROI model.
+This is a different measurement from the earlier Metabot 263 normalized facility rows, AniimoTools' earlier 254 headline station rows, and Wikily's 201 unique recipe cards. Preserve each count and its scope. The next normalization pass must match rows by station, output, inputs, tier, method and unlock gate.
 
-## Initial source-checked coverage
+## Production time is not one number
 
-| Facility | Rows transcribed | Important output/economy details |
+### Timed crops and trees
+
+- Crops/trees have real-time countdowns; they are not calculated from worker work units in the same way as processing.
+- The current method catalogue identifies Plant Growth Tonic as the crop/tree speed-up item.
+- Record the base real-time cycle, environmental penalty/requirement, mutation eligibility, seed input, crop/tree output, byproducts, storage and hauling separately.
+- Example: Standard Wheat is 5 Wheat from 1 Wheat Seed in 4 minutes; Quick Wheat is 42 Wheat from 1 seed in 20 minutes. Quick means a separate higher-output formula, not necessarily a shorter elapsed cycle.
+- Woodland yields Wood Block byproducts; do not merge those into the primary crop's sale value.
+
+### Worker-work recipes
+
+For a work-based step:
+
+`completion minutes = workload units / effective work units per minute`
+
+The effective rate depends on the work category, required ability level, worker's exact ability level, matching personality, food state and any separately verified assistance or item effects.
+
+**Processing work-rate matrix (kitchens, workshops, perfumery):**
+
+| Required ability | Worker Lv1 | Worker Lv2 | Worker Lv3 | Worker Lv4 |
+| --- | ---: | ---: | ---: | ---: |
+| Lv1 | 60 | 180 | 240 | 300 |
+| Lv2 | 45 | 60 | 180 | 240 |
+| Lv3 | 30 | 45 | 60 | 180 |
+
+**Field / Mine / Well / play / Aniipod work-rate matrix:**
+
+| Required ability | Worker Lv1 | Worker Lv2 | Worker Lv3 | Worker Lv4 |
+| --- | ---: | ---: | ---: | ---: |
+| Lv1 | 60 | 90 | 120 | 150 |
+| Lv2 | 45 | 75 | 105 | 135 |
+| Lv3 | 30 | 60 | 90 | 120 |
+
+The two matrices are not interchangeable. Mine/Well times must use the field matrix; processing stations use the processing matrix.
+
+Other source-reported modifiers:
+- Matching facility personality: 20% faster work where that facility has a personality match.
+- Empty food bowl: worker rate falls to one-fifth.
+- Energizing Work Meal speeds up worked recipes.
+- Plant Growth Tonic shortens timed crop/tree recipes.
+- Player assistance, where supported, is recorded as a separate source-specific contribution; it is not a worker personality or ability-level bonus.
+
+### Electric mode
+
+Electric mode uses a fixed real-time timer and power draw rather than Aniimo work units. The mode unlocks from RV12 for the listed stations. Keep Electric and Aniimo-work methods as separate method rows. Do not compare their timer without also considering power availability, recipe output, worker staffing and power allocation.
+
+### Full chain elapsed time
+
+A production chain includes raw material availability, the processor's work or fixed timer, upstream queues, parallel station count, storage capacity, hauling and any environmental blockers. A processing timer alone is not the time from planting/mining to sale.
+
+## Raw-vs-processed economics
+
+- Record every output quantity, raw input quantity, byproduct, batch sale value, unit sale value, seed/input cost and currency.
+- **Gross batch value** = sum of sellable output quantity × its supported unit sale value.
+- **Raw opportunity cost** = the Home Coin value of the raw inputs consumed, using the raw item's supported sale value.
+- **Net processing value added** = processed output value − raw input opportunity cost − other per-batch costs.
+- **Raw Coin/hour** and **processed net Coin/hour** use the actual elapsed time and facility throughput, not only the recipe timer.
+- Do not set self-produced input costs to zero. If the raw material could have been sold, its value is an opportunity cost.
+- Do not include Wood Block or Mineral Sand byproduct revenue until each byproduct's own sale value is sourced.
+- Facility purchase and upgrade costs are separate capital costs; optionally amortize them in a long-run ROI model rather than inserting them as recipe ingredients.
+- Mutations, seasonal prices, orders, rewards and bonuses are separate scenarios, not the baseline.
+
+## Initial raw-production coverage
+
+| Facility | Rows in current dataset | Current evidence |
 | --- | ---: | --- |
-| Farmland | 23 | Crop quantities, seed inputs, base cycle durations, source batch sale values, worker roles, environment and Ecological Module gates |
-| Woodland | 17 | Tree/plant quantities, seed inputs, Wood Block byproducts, base cycle durations, source batch sale values, environment and Ecological Module gates |
-| Mine | 7 | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem, Silver Ore; Mineral Sand byproducts; workload, worker completion and E-mode times |
-| Well | 10 | Well Water, Plain Fresh Water, Deep Rock Spring Water, Natural Mineral Spring and Snowmelt Cold Spring; standard/Quick outputs, workload, worker completion and E-mode times |
-| Processing | 1 sample | Wheatmeal: 50 Wheat → 1 Wheatmeal; workload 54; sell value 70 Home Coins |
+| Farmland | 25 | 23 regular rows plus Moondew Radish and Waxing Moon Pepper seasonal rows; seed inputs, quantities, crop timers, sale values where available, environmental gates, mutation eligibility and Ecological Module gates |
+| Woodland | 17 | Tree/plant outputs, seed inputs, Wood Block byproducts, timers, sale values where available, environmental gates and Ecological Module gates |
+| Mine | 7 | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore; Mineral Sand byproducts; work cost, worker times and Electric-mode timers |
+| Well | 10 | Well Water, Plain Fresh Water, Deep Rock Spring Water, Natural Mineral Spring and Snowmelt Cold Spring; standard/Quick outputs, work cost, worker times and Electric-mode timers |
 
-## Important Recipe Note finding
+### Byproduct caution
 
-AniimoTools' current Farmland page explicitly lists Magic Pumpkin and Memory Lanternfruit as Recipe Note-gated seasonal formulas. The note sources are Home Season Quests. The exact Dream Spark costs and whether the note consumption action is one-time or repeatable are not confirmed in this transcription; those values remain null until directly evidenced. Recipe Notes/Dream Sparks are a separate unlock gate from facility level, RV modules, production ingredients and seasonal production windows.
+The station tables show primary-product sale values separately from the accompanying byproducts. Store Mineral Sand and Wood Block quantities as byproducts, but do not assume their value is included in the primary output's sale total. Their own sell values and their downstream use must be researched independently.
 
-## Early raw-vs-processed example: Wheatmeal
+## Recipe Notes, Formula Notes and Dream Sparks
 
-The recipe index reports 50 Wheat → 1 Wheatmeal, workload 54 and sale value 70. Workload 54 is not 54 seconds or a five-minute fixed timer. The raw Wheat opportunity cost must be calculated from the current Wheat sale value and its actual supply cycle before deciding whether processing is profitable.
+These are distinct unlock categories:
+- **Recipe Note:** a named item that teaches a recipe. The current Dream Spark Exchange listing has six named Recipe Notes at 1 Dream Spark each, with a one-item total exchange limit per note: Rose Griddle Cakes (unlocks Rose Shortbread), Potato Kvass, Ginseng Porridge, Strawberry Candy, Flowers in a Bottle and Lotion.
+- **Formula Notes:** a separate named item class. Some are seasonal quest rewards, while at least one—Formula Notes - Orange Flower Rice Drink—is listed in the Dream Spark Exchange for 1 Dream Spark.
+- **Seasonal window:** owning/using the note does not automatically mean the production method remains available outside its event window. Store note ownership/unlock, recipe production window and seed/input availability independently.
+- Dream Spark sources listed by AniimoPocket include RV reward milestones (RV3, RV5 and RV6) and Home Season reward milestones. Exact player inventory is a separate state.
+
+The two seasonal Farmland crops Moondew Radish and Waxing Moon Pepper, and their downstream dishes, are recorded as ended 28 October 2026. Their Dream Spark cost/acquisition route is not inferred from the six currently listed Dream Spark Recipe Notes.
+
+## Processing-chain examples
+
+**Wood Block → Densified Timber Component**
+
+- Woodland produces Wood Block as a byproduct.
+- Woodworking Bench: 8 Wood Block → Rough Lumber (34 work; Electric 27 seconds).
+- 8 Rough Lumber → Standard Planks (34 work; Electric 27 seconds).
+- 8 Standard Planks → Laminated Beams (41 work; Electric 27 seconds).
+- 4 Laminated Beams → Densified Timber Component (41 work; Electric 27 seconds).
+
+**Mineral Sand → Microcrystalline Ore Plate**
+
+- Mine produces Mineral Sand as a byproduct.
+- Chimney Kiln: 8 Mineral Sand → Coarse-Sifted Ore (34 work; Electric 27 seconds).
+- 8 Coarse-Sifted Ore → Sintered Ore Brick (34 work; Electric 27 seconds).
+- 8 Sintered Ore Brick → Refined Ore (41 work; Electric 27 seconds).
+- 4 Refined Ore → Microcrystalline Ore Plate (41 work; Electric 27 seconds).
+
+These chains show why raw and processed values must be compared: raw inputs have alternative sale value, and each conversion consumes a large quantity of upstream output. Output sale prices for the processed stages are still being normalized.
 
 ## Sources
 
+- [AniimoTools Home Recipes — 468 method rows, updated 20 Nov 2026](https://aniimotools.dev/systems/recipes/)
 - [AniimoTools Farmland — in-game checked 27 Nov 2026](https://aniimotools.dev/systems/homeland/stations/farmland/)
 - [AniimoTools Woodland — in-game checked 27 Nov 2026](https://aniimotools.dev/systems/homeland/stations/woodland/)
 - [AniimoTools Mine — in-game checked 27 Nov 2026](https://aniimotools.dev/systems/homeland/stations/mine/)
 - [AniimoTools Well — in-game checked 27 Nov 2026](https://aniimotools.dev/systems/homeland/stations/well/)
+- [AniimoPocket Dream Spark Exchange](https://www.aniimopocket.com/items/dream-spark/)
+- [AniimoPocket Magical Wonder Night guide](https://www.aniimopocket.com/blog/magical-wonder-night-guide/)
 - [AniimoFrance recipe index](https://aniimofrance.com/en/homeland/recettes/)
 - [AniimoVerse Homeland guide](https://www.aniimoverse.com/guides/homeland)
-- [AniimoVerse Homeland production optimizer](https://www.aniimoverse.com/homeland-optimizer)
 
 ## Outstanding work
 
-1. Complete the remaining 262+ facility recipe rows, reconcile source-specific recipe counts and method variants.
-2. Capture every processor's input quantities, output quantities, workload, exact worker stages, sale value and unlock gates.
-3. Establish the exact sale value of Wood Blocks and Mineral Sand separately from the primary outputs.
-4. Complete seed costs and all raw material buy-back values.
-5. Calculate worker completion times for every workload-based recipe at each relevant worker level, with personality, food, assistance and power cases kept separate.
-6. Build full production chains and compare raw sale against processed sale using opportunity cost, cycle time and bottlenecks.
-7. Verify Recipe Note Dream Spark costs, note acquisition, one-time/repeatable unlock behavior and post-season producibility.
+1. Normalize all 468 method rows, separating unique outputs, standard recipes, Quick formulas, Electric-mode variants, family-only outputs and seasonal methods.
+2. Reconcile 468 method rows with 263 Metabot rows, 254 older AniimoTools headline rows, 262 AniimoGuide/Aniimoplay rows and 201 Wikily unique cards.
+3. Capture sale values for all raw and processed items, including Wood Block and Mineral Sand, from independent item-price evidence.
+4. Verify seed costs, raw material purchase values and any other per-batch input costs.
+5. Map all exact worker requirements, work units and completion times at each ability level for every worked recipe.
+6. Complete all processor inputs/outputs and connect the entire production network, including multi-stage material chains.
+7. Model storage, hauling, power draw, environmental blockers, food, personality and speed-up items.
+8. Reconcile every Recipe Note/Formula Note to its Dream Spark or event acquisition source, one-time exchange limit, event window and post-event production availability.
