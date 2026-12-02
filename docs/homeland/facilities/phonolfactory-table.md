@@ -181,3 +181,33 @@ Other constraints:
    Independent worker profile for the second Perfumery Aniimo.
 
 **Version discipline:** This record was last updated 2026-12-02. Preserve source publication/check dates above. Future substantive revisions must refresh the Last updated date and synchronize Notion, GitHub and Dropbox in the same work pass.
+
+
+## Phonolfactory Table — station-level source-native row reconciliation — 2026-12-02
+
+| Source | Recipe identities / method rows | Interpretation |
+|---|---:|---|
+| AniimoTools facility detail | 16 current recipes | Seven levels through RV22/Lv7; power 15→105 |
+| AniimoPlay facility detail | 16 current recipes | Independent build 1.1.3846247 snapshot corroborates the 16 named recipes and RV22 tier |
+| AniimoCamp Home Recipes | 13 visible identities / 26 method rows | Captured section ends at Level 6; Normal and Electric variants are separate rows; top power 90 |
+
+### Three RV22 / Level 7 identities absent from the captured AniimoCamp section
+
+1. **Coconut Milk Lotion** — Coconut Milk ×1 + Aromathyst ×8.
+2. **Gold Dust Sachet** — Dried Flowers ×1 + Gold Dust ×1.
+3. **Orange Flower Skin Balm** — Dried Orange Flower ×1 + Aromathyst ×8 + Snowmelt Cold Spring ×6.
+
+The three missing identities each have Normal and Electric execution rows in AniimoTools/AniimoPlay, accounting for **6 method rows**. AniimoCamp's captured section stops after Premium Mixed Perfume at Level 6 and reports top Electric power 90; AniimoTools/AniimoPlay include the seventh RV22 level and top power 105. This is consistent with incomplete RV22-tier capture in AniimoCamp, not proof that the underlying dataset intentionally excludes these recipes.
+
+Combined method-row gap localization:
+- Blazing Stove: 10 rows.
+- Bouncy Brew Keg: 6 rows.
+- Phonolfactory Table: 6 rows.
+- **Total localized: 22 of 83; 61 remain unresolved** across other stations.
+
+Sources:
+- AniimoTools Phonolfactory Table, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/
+- AniimoPlay Phonolfactory Table, build 1.1.3846247: https://aniimoplay.com/homeland/facilities/phonolfactory-table
+- AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
