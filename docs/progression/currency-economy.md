@@ -1,89 +1,56 @@
-# Currencies & Resource Economy — Progression Reference
 
-**Research date:** 2026-12-01  
-**Current patch baseline:** Official 2026-11-26 update  
-**Purpose:** distinguish wallets, stamina, mode tokens, training materials and event currencies before comparing farming routes or purchases.
 
-## Currency taxonomy
+## 2026-12-01 research addendum — currency taxonomy and current patch cautions
 
-Daily Aniimo's currency guide (updated 2026-09-19) provides a useful broad player-facing taxonomy:
+### Currency catalog schema correction
 
-| Currency / resource | Main purpose | Optimization treatment |
-|---|---|---|
-| Credits | General purchases and services | Compare catch reports, Home sales, orders and repeatable activities by net Credits/hour |
-| Glimmer | Earned premium-style currency | Preserve for scarce progression items and named bottlenecks; avoid convenience spending without a goal |
-| Lumin Crystals | Paid currency | Keep paid currency separate from earned currency in all calculations |
-| Primegy | Stamina for reward claims | Avoid overflow when useful rewards are available; spend on materials that advance the active roster |
-| Home Coins | Homeland purchases and upgrades | Compare sale value with raw/processed input opportunity cost |
-| Voxel Coin | Astra shops and linked activities | Respect the documented shared weekly cap for Catch Reporting and Star-Crossed Tea Party; do not assume it covers unrelated sources |
-| Season stamps | Seasonal shop | Track season, reset, expiry and conversion separately; Windborn and Windchaser are not interchangeable |
-| Star Dust / Star Sand / Starcryst Essence | Potential development | Compare acquisition routes and limited stock before spending |
-| Dewdrop Crystals | Resonance Star-Up | Target the element and quantity needed for a planned Aniimo |
-| Vein Essence | Additional Nurture offering | Prioritize when it produces a target-specific Nurture benefit |
-| Sparkling Crystals | Sparkling Cube exchange | Track weekly shop caps and alternate sources |
-| Eggshell Coins / Training Coins / Pearl Cascade | Mode-specific shops | Value against unique rewards from the originating activity |
-| Bud Tickets / Paw Coins / Idyll Ancient Coins / Starwish Coins | Single-purpose shops or activities | Record exact sink, acquisition, cap and expiry; do not treat as general-purpose cash |
+The September 19 currency guide is a useful broad index, but its terminology is not a current canonical taxonomy. For each token/resource record, maintain separate fields for:
+- displayed in-game name and localization;
+- classification (wallet currency, premium currency, stamina, training material, shop token, event token, recipe unlock, or resource);
+- source activities and whether each is repeatable;
+- daily/weekly/season cap and reset clock;
+- shop sink, stock limit and exchange ratio;
+- expiry/conversion behavior;
+- whether acquisition is first-clear, recurring, account-wide or character-specific;
+- latest verified version and evidence class.
 
-This is a taxonomy snapshot, not a normalized count of unique currencies. AniimoVerse and Aniimo Pocket list different totals because they classify mode tokens, materials and shop currencies differently. Preserve each source's scope instead of manufacturing one combined count.
+Do not merge similarly named seasonal stamps. The September guide labels the Season 1 token “Windborn Stamps”, while later Part II sources refer to “Windchaser Stamps”. Preserve both labels with their season and source; confirm current client naming and conversion before any recommendation.
 
-## Primegy: time-gated reward capacity
+### Primegy arithmetic and decision model
 
-Daily Aniimo's 2026-09-19 guide reports:
-- Natural regeneration: 1 Primegy every 6 minutes.
-- Base cap: 300.
-- Full refill from zero at that rate: 1,800 minutes = 30 hours.
-- 50 Glimmer for 60 Primegy in the cited shop snapshot.
-- Monthly Pass reportedly doubles the cap.
+The September 19 community guide reports natural regeneration of 1 point per 6 minutes and a base cap of 300. If those values still apply, the arithmetic is:
+- 10 Primegy/hour;
+- 240 Primegy per 24 hours;
+- 30 hours to refill from 0 to 300;
+- at a full cap, 10 hours of regeneration are lost over each additional day spent capped (the first 10 hours fill the remaining 100 points; after reaching cap, later regeneration is wasted).
 
-These are historical community-guide values. Recheck live client cap, regeneration, purchase limit and pass effect before using them as current values.
+This is a model from dated guide values, not a live-client confirmation. The same guide reports the Monthly Pass doubles the cap, but this is paid-plan information and must not be assumed for a free account. Do not recommend buying paid currency or a pass; compare only the in-game opportunity costs when the user explicitly asks for spending analysis.
 
-**Decision rule:** spend natural regeneration first; avoid sitting at cap if a useful reward activity is available; choose Alpha/Omega or other reward categories based on the material target. Do not spend Primegy solely because an activity displays Pathfinder EXP.
+**Free-player efficiency rule:** avoid overflow when a useful, already-needed reward claim is available. Spend Primegy on the material bottleneck of the active team rather than indiscriminately claiming the most difficult activity. A high-tier reward is not efficient if it consumes stamina but does not advance the current build.
 
-## Glimmer: earned premium-style currency
+### Glimmer and Credits — dated guide values, not timeless prices
 
-The September guide lists these example shop prices:
-- Aniipod Ultra: 200 Glimmer.
-- 60 Primegy: 50 Glimmer.
-- Capafruit: 1,000 Glimmer.
-- Psyche Fruit: 100 Glimmer.
-- Morph Orb and appearance/name cards: 300 Glimmer.
-- 10 Sparkling Crystals: 15 Glimmer.
+The September 19 guide lists examples including Aniipod Ultra 200 Glimmer, 60 Primegy for 50 Glimmer, Capafruit 1,000, Psyche Fruit 100 and 10 Sparkling Crystals for 15. It also reports Daily Activity 30 Glimmer/day, first Alpha 50, first Omega 100, Aniilog levels 100 and Core Course rewards. These values need a live shop and reward-screen recheck before being used in a current purchase plan.
 
-The same guide reports sources including Elite Training Core Courses, Daily Activity, first Alpha/Omega wins, Aniilog levels, events, codes and Monthly Pass. Prices and source limits are dated and must be checked against current shops. The spending policy should prioritize durable progression bottlenecks over convenience or cosmetics unless cosmetics are the explicit objective.
+The same guide reports Elective Courses at 6,000 Credits and Pathfinder first clears at 50,000 Credits. Treat both as guide snapshots pending per-activity verification. The Pathfinder first-clear credit value is independently repeated by its November 14 Pathfinder guide.
 
-## Voxel Coin cap
+### Voxel Coin and new mode tokens
 
-The current Notion currency audit records a combined 1,000 Voxel Coin/week cap from Catch Reporting and Star-Crossed Tea Party. Treat the cap as applying to those named sources only; do not assume it applies to every incidental Astra source. Stop farming the capped sources after the counter is exhausted.
+The existing research note records a combined weekly cap of 1,000 Voxel Coins from Catch Reporting and Star-Crossed Tea Party, based on the prior Notion audit. Keep this as a **source-limited cap claim**, not a universal Voxel Coin weekly ceiling. The official patch timeline includes a November 13 notice specifically titled “Voxel Coin cap”; inspect that notice and current in-client counters before adjusting the number or its covered activities.
 
-## Seasonal stamps and expiry
+The official November 25 development feedback reports weekly quests added to Aniimo Dash solo mode for a steady supply of Racing Coins in update 1.1.2. Add Racing Coins as a separate mode token with an Aniimo Dash source and its own shop/sink record; do not combine it with Credits, Voxel Coins or seasonal stamps.
 
-Part II uses Windchaser Stamps; older records may refer to Windborn Stamps. Do not merge them or carry forward an old conversion rate without a source for the current season. Track:
-- exact season and shop tab;
-- weekly stock and reset;
-- cumulative seasonal spending thresholds;
-- remaining purchase limit;
-- expiry and conversion rule;
-- whether purchases contribute to a season ladder.
+### Time-sensitive event currencies and rewards
 
-A purchase should be evaluated by the value of the item for the current target, not simply its listed price. Limited stock is not automatically a good purchase if the item is not needed.
+The official November 26 update notice describes Fantasy Tokens for Fantasy Resonance: one token is earned for the designated task in each round, and one token can be exchanged at the Event Vendor for an Offering Recipe from a past round. This is a limited event-token exchange, distinct from Dream Sparks and Recipe Notes used in Homeland recipe unlocks.
 
-## Purchase decision framework
+The December 10 Season 2 announcement previews new content. Do not record any unreleased Season 2 token, shop price or cap as current until the event is live and its UI/source data is checked.
 
-For each potential spend:
-1. Is the item limited, one-time, weekly capped or unlimited?
-2. Is there a renewable alternative?
-3. Does it remove an immediate progression or team bottleneck?
-4. What is the best alternative use of that currency?
-5. Is the benefit permanent, consumable or cosmetic?
-6. Does the item expire or convert at a season boundary?
-7. Can the value be quantified as time saved, stat gain, new unlock or increased success rate?
+### Sources rechecked 2026-12-01
 
-## Sources and limitations
+- [Daily Aniimo — Currencies explained](https://dailyaniimo.com/guides/currencies), updated 2026-09-19; broad token taxonomy, Primegy arithmetic inputs and example Glimmer prices.
+- [Daily Aniimo — Pathfinder Challenges](https://dailyaniimo.com/guides/pathfinder-challenges), updated 2026-11-14; 50,000 Credit first-clear reward and fixed/limited fragment route.
+- [Official November 26 update notice](https://aniimo.com/newslist/detail/100312); Fantasy Token rules and current event window.
+- [AniimoTools update timeline](https://aniimotools.dev/patch-notes/); November 13 Voxel Coin cap notice and November 25 development feedback summary of Racing Coins.
 
-- [Daily Aniimo — Currencies explained](https://dailyaniimo.com/guides/currencies), updated 2026-09-19; broad currency taxonomy, Primegy regeneration/cap and example Glimmer prices.
-- [Aniimo Pocket currency index](https://www.aniimopocket.com/items/currencies/); current indexed wallet/token catalogue, but listing count is source-specific.
-- [Aniimo Pocket Voxel Coin](https://www.aniimopocket.com/items/voxel-coin/); source/sink catalogue and weekly cap.
-- [Aniimo Pocket Star Dust](https://www.aniimopocket.com/items/star-dust/); source routes and purchase limits.
-- [Beskor shop directory](https://www.aniimo.gg/shop/); offer listings, not unique-item counts or proof every offer is simultaneously available.
-
-**Open research:** normalize all currency rows into a canonical schema; verify current regional shop prices and reset clocks; distinguish recurring caps from item-level stock limits; calculate yield/time for each repeatable source; record all seasonal conversion rules from official or live-client evidence.
+**Open verification:** inspect the full November 13 Voxel Coin cap notice; confirm current Primegy cap/regeneration, Glimmer shop prices and daily reward limits; identify exact current Part II stamp name and expiry; catalogue all activity tokens with their current sinks and reset clocks.
