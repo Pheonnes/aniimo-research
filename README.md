@@ -9,7 +9,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
 - New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The counts are not directly comparable; the unique formula denominator remains unknown. The 262/263 AniimoPlay/Metabot facility-row difference is now localized to Captain Spud in Farmland; AniimoTools' 23-row Farmland list also excludes the two Harvest Moon crops.
 - Last updated: **2026-12-02**.
-- Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
+- Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration. HPF-1A is the current measurable submilestone; the 468/385 row gap remains unresolved pending station-level comparison.
 
 ## Research navigation
 
@@ -25,6 +25,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
 - [HPF-1 production intelligence milestone](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md)
+- [HPF-1A canonical recipe catalogue & dependency graph milestone](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
 - [HPF-1 source reconciliation and first dependency cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
