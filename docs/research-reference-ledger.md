@@ -147,3 +147,8 @@ AniimoTools' current pages show four staffed support stations beyond the 23 reci
 AniimoTools' 27 staffed-station count is 23 recipe-bearing stations plus these four. It excludes Storage Unit, Power Pole and Hatchinator. AniimoVerse associates Storage Unit with Hauling; whether Hauling is a station assignment or global transport role remains unresolved. Hatchinator is module-driven.
 
 AniimoTools' reported work-type pool sizes include Water 50, Wind 47, Artisanship 47, Dark 46, Fire 25, Lightning 24, Perfumery 2, Ice 30 and Light 11. No pool count is inferred for Grass, Earth or Leisure.
+
+
+### Sunlamp placement limit conflict
+
+AniimoVerse's 2026-11-14 guide says one Sunlamp per Homeland. AniimoTools' page checked in-game 2026-11-27 reports placement limits of 1 at RV9, 2 at RV13 and 3 at RV19. Preserve both source values and require a current client check before using a Sunlamp cap in a layout or optimization model.
