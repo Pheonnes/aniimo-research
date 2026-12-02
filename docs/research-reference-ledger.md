@@ -133,3 +133,8 @@ Individual page sources: https://aniimotools.dev/systems/homeland/stations/farml
 AniimoTools' Mine page (in-game data checked 2026-11-27) confirms seven primary outputs plus Mineral Sand as a secondary output: Rock×6 + Sand×3, Clay×10 + Sand×16, Shell×6 + Sand×32, Copper Ore×5 + Sand×56, Quartz Ore×4 + Sand×86, Gem×2 + Sand×122, Silver Ore×2 + Sand×165. Facility levels unlock at RV3/6/9/12/15/18/21; storage capacity is 120 at level 1 and 200 at levels 2–7. Earth requirements are 1/2/2/3/3/3/3; work amounts 900/2250/2250/2700/2700/2700/2700; power draw 30/60/90/120/150/180/210 W. The source lists Playful personality (+20%).
 
 AniimoTools reports worker work rates (work units/minute) by required ability level for Aniimo levels 1–4: Lv.1 requirement 60/90/120/150; Lv.2 45/75/105/135; Lv.3 30/60/90/120. An empty food bowl multiplies work by 0.2. Player assistance adds 120 work units/minute on most steps; do not assume this applies to every station or to E-mode timers.
+
+
+### Facility-specific worker-rate anomaly
+
+AniimoTools' Phonolfactory Table and Bouncy Brew Keg pages display required-Lv.2 work rates of 45/60/180/240 and required-Lv.3 rates of 30/45/60/180 (Aniimo worker levels 1–4). The same source's Well/Mine/general progression is 45/75/105/135 and 30/60/90/120. Preserve the facility-specific values as a source conflict; do not apply the generic rate formula to those facilities until tested in-client.
