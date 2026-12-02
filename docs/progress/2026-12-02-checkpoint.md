@@ -27,10 +27,11 @@
 - AniimoVerse Homeland has conflicting formula counts (783 in search metadata vs 640 on detailed page); Aniimo France reports 240 recipes across 22 facilities. Do not normalize these into one count without matching records.
 
 ## Validation
-- GitHub Actions run https://github.com/Pheonnes/aniimo-research/actions/runs/46784883751 completed successfully on the workflow-update commit before the final data/test commits.
-- The run executed JSON/status validation, regression tests, and Python compilation successfully.
+- GitHub Actions run https://github.com/Pheonnes/aniimo-research/actions/runs/46785088363 completed successfully on commit `4614685f0f5db1c269b4acfb0ba72a603b206054`.
+- The successful run executed JSON/nested-status validation, all regression tests, and Python compilation.
+- Earlier runs exposed two defects: a malformed test line and a validator attempting to hash a JSON Schema object as a status value. Both were corrected; the final run passed all steps.
 - All newly created JSON files were fetched back from GitHub and passed JSON parsing in the connected execution.
-- A fresh Actions run is being triggered by the final workflow checkpoint commit; record its result after completion.
+- The workflow now runs automatically on pushes to `infra/**` feature branches and on pull requests targeting `main`.
 
 ## Open blockers
 - Safari exact requirements and mail compensation: BLOCKED pending client progression screenshots or mail evidence.
@@ -46,3 +47,8 @@
 4. Capture Dreamfoam Ode's three Legendary challenge details from the game.
 5. Begin row-level Aniimo identity catalogue and skill extraction with provenance.
 6. Reconcile Homeland formula sources record-by-record.
+
+## Final validation result
+- Latest feature-branch head at this checkpoint: `4614685f0f5db1c269b4acfb0ba72a603b206054`.
+- GitHub Actions: PASS — https://github.com/Pheonnes/aniimo-research/actions/runs/46785088363.
+- No merge to `main`.
