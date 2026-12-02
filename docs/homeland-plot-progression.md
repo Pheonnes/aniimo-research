@@ -68,3 +68,16 @@ Confidence is HIGH for the recorded progression table because multiple recent re
 - https://aniimoguide.com/homeland/rv-levels
 - https://aniimoplay.com/homeland/rv-levels
 - https://aniimotools.dev/systems/homeland/rv-levels/
+
+
+## Additional base-mechanics cross-checks
+
+### Plot capacity versus workforce
+
+Plot capacity is not worker capacity. AniimoVerse's current free-player build-order guide says RV2 raises Home Aniimo capacity to 8 and that a Farmland plot draws on four of the five early work roles (Grass, Water, Dark, Earth and Hauling). A single Aniimo may cover several abilities, so do not multiply plots by four and assume four separate Aniimo per plot; instead, model ability coverage and worker concurrency. The same guide says an unstaffed facility produces nothing and still consumes placed-facility capacity. This is a strong reason not to equate 42 late-game plots with 42 active production lines.
+
+### Woodland source-page anomaly
+
+AniimoGuide's Woodland detail page includes the line “How many you can place RV 1: 3” even though it says Woodland unlocks at RV2, its own RV1–22 capacity table marks RV1 Woodland unavailable and lists 3 at RV2, and Aniiland's table agrees. Treat RV2=3 as the reconciled capacity; preserve the RV1 label as a likely page-table error, not an RV1 unlock.
+
+Sources: [AniimoVerse early Homeland priorities](https://www.aniimoverse.com/guides/homeland-priorities); [AniimoGuide Woodland page](https://aniimoguide.com/homeland/facilities/woodland); [AniimoGuide RV progression](https://aniimoguide.com/homeland/rv-levels); [Aniiland facility unlocks](https://aniiland.pages.dev/field-library/facility-unlocks).
