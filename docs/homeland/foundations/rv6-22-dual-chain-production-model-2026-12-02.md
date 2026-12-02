@@ -147,3 +147,14 @@ Last updated: 2026-12-02.
 ### Version-history context — RV21/RV22 material correction
 
 AniimoTools' official patch timeline records a **29 October 2026 fix to the materials required for RV Levels 21 and 22**. The public fix summary does not state the before/after quantities. The four-source 460/1,320 values are present in post-fix source snapshots (AniimoTools 28 Nov; AniimoPlay build 1.1.3846247 checked 31 Oct; Metabot checked 5 Nov; Aniimo.th.gl RV pages crawled in late November). Aniiland's planner data is checked 31 Oct and AniimoWiki retains the higher values. This makes the higher 3,720/10,500–10,580 figures plausible legacy/stale values, but the patch summary alone does not prove the exact delta. Keep both scenarios in the model until the live RV21/RV22 upgrade panels are checked.
+
+
+## Phased RV2–22 progression model — current controlling interpretation (2026-12-02)
+
+The earlier 80.62-day Woodland figure is retained only as a maximum-cap steady-state comparison. It assumes 21 Level 6 Woodland plots, a configuration that becomes available only after RV22. It cannot be used as the resource-production time needed to reach RV22.
+
+The controlling progression analysis is now the [RV2–22 Phased Resource Supply & Upgrade-Gate Model](rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md). It uses the placement caps and facility tiers available before each target RV upgrade, and it credits plot-clearance refunds only after the plot is unlocked. Its four-source working scenario gives a 114.60-day sequential JIT material-gate floor with full Woodland climate support and recommended-level Playful Mine staffing / 120% E-mode. This remains a theoretical floor, not a player ETA. The RV2 Wood Block ×3 bootstrap source and live-client logistics remain unresolved.
+
+The phased model supersedes the earlier max-cap figure for progression planning. The 80.62-day result is not deleted; it remains a clearly bounded post-RV22 steady-state comparison.
+
+Last updated: 2026-12-02.
