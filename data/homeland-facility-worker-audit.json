@@ -498,38 +498,44 @@
         "source": "AniimoGuide",
         "count": 263,
         "unit": "sum of itemized facility recipe rows; summary page total is understated by one at Farmland",
-        "status": "PROVISIONAL"
+        "status": "PARTIALLY VERIFIED",
+        "evidence_label": "PROVISIONAL"
       },
       {
         "source": "Metabot",
         "count": 263,
         "unit": "facility recipe rows",
-        "status": "PROVISIONAL"
+        "status": "PARTIALLY VERIFIED",
+        "evidence_label": "PROVISIONAL"
       },
       {
         "source": "Metabot",
         "count": 39,
         "unit": "hand-crafting recipes",
-        "status": "PROVISIONAL",
-        "separate_scope": true
+        "status": "PARTIALLY VERIFIED",
+        "separate_scope": true,
+        "evidence_label": "PROVISIONAL"
       },
       {
         "source": "Wikily",
         "count": 201,
         "unit": "unique recipe cards; each recipe appears once; methods compared within card",
-        "status": "PROVISIONAL"
+        "status": "PARTIALLY VERIFIED",
+        "evidence_label": "PROVISIONAL"
       },
       {
         "source": "AniimoVerse headline",
         "count": 783,
         "unit": "headline production formula counter",
-        "status": "CONFLICTING"
+        "status": "CONFLICTING EVIDENCE",
+        "evidence_label": "CONFLICTING"
       },
       {
         "source": "AniimoVerse body",
         "count": 640,
         "unit": "descriptive production formula count",
-        "status": "CONFLICTING"
+        "status": "CONFLICTING EVIDENCE",
+        "evidence_label": "CONFLICTING"
       }
     ],
     "calculations": {
@@ -623,6 +629,7 @@
     "functional_families": 29,
     "recipe_bearing_families": 23,
     "named_components": 30,
-    "status": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS"
+    "status": "IN PROGRESS",
+    "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS"
   }
 }
