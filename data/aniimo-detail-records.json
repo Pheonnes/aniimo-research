@@ -161,7 +161,7 @@
           "elements": [
             "Earth"
           ],
-          "stage": "Nova",
+          "stage": "Gamma",
           "homeland_abilities": [
             {
               "ability": "Earth",
@@ -341,6 +341,19 @@
             "Coraliz is listed among Crescent Bay regional forms"
           ],
           "limitations": "Community region catalogue; does not provide exact spawn coordinate in the accessed snippet."
+        },
+        {
+          "source_id": "gamewith-coraliz-rainfall-form",
+          "url": "https://gamewith.ai/aniimo/en/aniimo/coraliz-rainfall-form",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": "2026-10-31",
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Coraliz Rainfall Form element Earth, Gamma stage, Earth Lv.1 and Hauling Lv.1"
+          ],
+          "limitations": "Third-party structured page; requires live-client confirmation."
         }
       ],
       "notes": "First detailed extraction pilot. Base stats are deliberately null because the accessible page shows a Level 60 projection (with zero Capability Awakening count) rather than an unambiguous base-stat block. Preserve the displayed values under observed_snapshots. No client evidence was available."
