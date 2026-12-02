@@ -386,7 +386,7 @@
     "29 vs 23 facility scope is provisionally explained: AniimoGuide's broader 29 includes six auxiliary/Aniimo facilities without recipe counts; the 23 recipe-bearing families align with Metabot's 23 recipe facilities.",
     "AniimoGuide's 23 displayed facility counts sum to 262, one below Metabot's 263 facility recipes. Different data builds and update dates may contribute; exact missing recipe is unidentified.",
     "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
-    "Metabot's published job-group counts sum to 215, not 263; page does not establish whether these are partial, overlapping or incomplete categories.",
+    "Metabot's eight displayed job-group counts sum to 215 ability memberships, not 263 unique recipe rows. Farmland alone demonstrates the unit mismatch: 26 recipe rows, 25 displayed job memberships, with some rows assigned multiple jobs and others showing no job. Do not interpret 48 as a missing-row deficit.",
     "Staffing must be modeled by exact form and selected recipe, not only species or facility.",
     "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect."
   ],
@@ -469,8 +469,8 @@
       "body_as_percent_of_headline": 81.74,
       "headline_percent_above_body": 22.34,
       "metabot_job_group_sum": 215,
-      "metabot_job_group_gap_to_263": 48,
-      "metabot_job_group_gap_percent": 18.25,
+      "metabot_job_group_gap_to_263": null,
+      "metabot_job_group_gap_percent": null,
       "metabot_job_groups": {
         "Fire": 62,
         "Dark": 48,
@@ -480,7 +480,8 @@
         "Leisure": 14,
         "Earth": 8,
         "Lightning": 6
-      }
+      },
+      "metabot_job_group_sum_unit": "ability memberships, not unique facility recipe rows"
     },
     "worker_memberships": {
       "unique_exact_form_profiles": 261,
@@ -529,7 +530,7 @@
     "next_targeted_tasks": [
       "Enumerate and diff Metabot 263 facility rows against Wikily 201 unique cards.",
       "Inspect AniimoVerse formula rows to explain headline 783 versus body 640.",
-      "Map the 48 Metabot rows outside the displayed eight job-group totals.",
+      "Inspect Metabot job memberships as a many-to-many relation to recipe rows; account for multi-job and no-job entries rather than treating the difference from 263 as missing rows.",
       "Extract 261 exact-form workers and normalize ability memberships as many-to-many."
     ],
     "reference_ledger": "docs/research-reference-ledger.md",
@@ -543,6 +544,7 @@
       ],
       "confidence": "HIGH",
       "remaining_caveat": "The discrepancy is resolved at the displayed count/row level; a direct game-client capture is still not available."
-    }
+    },
+    "job_count_interpretation": "Do not subtract 215 from 263. A recipe can require multiple jobs, and some rows display no job. Farmland has 26 recipe rows but 25 job memberships, proving the units are not a simple one-to-one row census."
   }
 }
