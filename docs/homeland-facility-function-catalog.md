@@ -87,7 +87,7 @@ The November 14 AniimoVerse guide reports 26 gated formulas: 18 temperature-gate
 
 ## Recipe count units remain separate
 
-- AniimoTools: 254 base recipe rows across 23 recipe-bearing stations; it reports 27 staffed stations total (the 23 recipe stations plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp).
+- AniimoTools: 254 headline recipe rows across 23 recipe-bearing stations; it reports 27 staffed stations total (the 23 recipe stations plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp).
 - AniimoGuide: 262 facility rows; its Farmland page lists 25 recipes.
 - Aniimoplay: 262 facility rows; its Farmland page also lists 25 recipes.
 - Metabot: 263 normalized facility recipe rows; its Farmland page lists 26, including Captain Spud. Metabot says a powered copy is merged into the same row with both times.
@@ -111,18 +111,16 @@ The 262/263 difference remains a source-inclusion difference, not a proven summa
 
 The facility-wide staffing guide and formula-level datasets do not fully agree:
 
-- AniimoVerse lists Grass, Water, Dark and Earth for Farmland and Woodland. The Metabot Farmland summary lists Dark 13, Grass 11 and Earth 1; its individual Farmland rows and AniimoGuide/Aniimoplay recipe rows show no Water job. Aniimoplay's Woodland rows likewise show Grass/Dark/Earth, not Water.
-- AniimoVerse lists Water for Well and Bouncy Brew Keg. Metabot's individual recipe rows display a dash in the job column for Well and Bouncy Brew Keg.
-- Metabot's headline job grouping displays only eight job categories and totals 215 memberships; Water, Ice, Light, Perfumery and Hauling are absent from that grouping. It is not a complete count of all 13 Homeland abilities.
+AniimoTools' current in-game-checked station pages confirm Grass/Water/Earth/Dark for Farmland and Woodland; Water for Well and Bouncy Brew Keg; and Perfumery for Phonolfactory Table. Metabot's recipe job column omits Water/Perfumery on these rows, so its dashes are incomplete extraction fields, not evidence that no worker is required.
 
-These are source-level conflicts, not permission to choose whichever value is convenient. Keep facility-wide ability lists and recipe-level job assignments in separate fields. The selected in-game formula's Ability Distribution is the final authority.
+Metabot's 215 job memberships reconcile only its populated fields: 263 rows = 211 rows with at least one job value + 52 dash rows; 215 memberships = 211 job-bearing rows +4 extra memberships from multi-job Farmland recipes. The 52 dash rows are Farmland 5, Woodland 1, Well 10, Bouncy Brew Keg 20 and Phonolfactory Table 16. This is not a complete game staffing count. The exact Ability Distribution for each formula still needs row-by-row mapping and current-client validation.
 
 ## Further facility-specific details added
 
 - Starfall Hammock has two outputs: Star from Celestis and Gold-Speck Cap from Coinwisp. Their reported climate conditions differ (Cool versus Warm).
 - Tidewhisper Sandcastle has Sea Salt from Susuta, Pearl from Shelly, and Sweet Cone from Sugarfish; Pearl is reported Warm and Sweet Cone Cold. Quick recipes are separate unlock rows.
 - Nimbus Bed, Dewy House and Floral Windmill also have quick output formulas tied to specific Aniimo species and Resource Detector upgrades.
-- Mine's seven Metabot recipe outputs are Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln consumes Mineral Sand, but Mineral Sand is not among those seven Mine recipe outputs; its acquisition/byproduct relationship remains unresolved. Well has five output types, including Snowmelt Cold Spring.
+- Mine's seven recipe outputs are Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore; Mineral Sand is a secondary output/byproduct of every Mine recipe and is also obtainable from Dirt Mounds. Well has five output types, including Snowmelt Cold Spring.
 
 ## Climate and power mechanics: source-specific evidence
 
@@ -147,7 +145,7 @@ Mineral Sand is not an eighth Mine recipe. Its [Metabot item record](https://met
 
 ## Additional formula-job omissions
 
-Metabot's individual facility pages show dashes in the job column for all 16 Phonolfactory Table recipes, as well as all 10 Well and 20 Bouncy Brew Keg recipes, while the AniimoVerse staffing guide lists Perfumery for Phonolfactory and Water for Well/Bouncy. Keep those formula job fields unresolved until current in-game Ability Distribution panels are captured.
+Metabot's individual facility pages show dashes in the job column for all 16 Phonolfactory Table recipes, all 10 Well recipes and all 20 Bouncy Brew Keg recipes. AniimoTools' current in-game-checked pages confirm Perfumery for Phonolfactory and Water for Well/Bouncy, so Metabot's dashes are incomplete fields. The exact per-recipe ability-stage requirements still need row-level comparison across AniimoTools, AniimoCamp and current client panels.
 
 
 ## Exact reconciliation of the 215 job memberships
@@ -159,7 +157,7 @@ Metabot's 263 recipe rows and its 215 displayed job memberships can now be recon
 - The 4 extra memberships are on Farmland Wheat (Grass + Dark), Captain Spud (Earth + Grass + Dark) and Quick Wheat (Grass + Dark).
 - The 52 dash rows are Farmland 5, Woodland 1, Well 10, Bouncy Brew Keg 20 and Phonolfactory Table 16.
 
-Therefore, 263 − 215 = 48 is not a missing-recipe deficit; it is 52 dash rows offset by 4 extra memberships. A dash is a source-field state, not proof that the in-game recipe requires no worker. The AniimoVerse facility-wide guide lists Water/Perfumery for several of these facilities, so the actual game Ability Distribution remains unresolved for those rows.
+Therefore, 263 − 215 = 48 is not a missing-recipe deficit; it is 52 dash rows offset by 4 extra memberships. A dash is a source-field state, not proof that the in-game recipe requires no worker. AniimoTools' current in-game-checked station pages confirm Water/Perfumery and four work types for Farmland/Woodland that Metabot omits. The 215 total is only Metabot's populated field count, not complete game staffing coverage.
 
 
 ## Current in-game station census — AniimoTools, checked 2026-11-27
