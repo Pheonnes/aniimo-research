@@ -46,7 +46,7 @@
     {
       "workstream": "Detailed Aniimo records",
       "status": "IN PROGRESS",
-      "evidence": "2 structured records: Coraliz and Emberpup; both PARTIALLY VERIFIED."
+      "evidence": "2 structured records: Coraliz and Emberpup; both PARTIALLY VERIFIED. Homeland abilities have been moved into exact-form entries for Coraliz and Emberpup; one Emberpup form remains unknown pending identity/source reconciliation."
     },
     {
       "workstream": "Stats, elements, skills, traits and mobility",
@@ -97,6 +97,11 @@
       "workstream": "Event-limited Homeland recipe availability",
       "status": "PARTIALLY VERIFIED",
       "evidence": "Dedicated event availability overlay identifies Harvest Moon (2 seasonal crops + 6 dishes, ended and disabled), Magical Wonder Night (2 seasonal crops + 9 active formula outputs, seven notes sold for 600 Weird Jelly Beans), and Starflash Spud Buddies collaboration (Captain Spud Farmland recipe gated by RedNote note and event seed). End-time conflict for Magical Wonder Night and exact unlock routes for two formulas remain open. Historical event recipes are excluded from current production optimization."
+    },
+    {
+      "workstream": "Homeland exact-form work suitability and progression",
+      "status": "IN PROGRESS",
+      "evidence": "Created exact-form data model and schema; 13 illustrative form profiles including Basic/Regional/Weather/Prismana/Special/Legendary cases. Corrected existing Coraliz and Emberpup detail records to store work abilities per form. Documented RV1 no-worker gate, RV2 staffing unlock, separate Prismana acquisition routes, Irisalis Student I/99-petal Legendary Journey, and individual personality facility bonuses. Full 261-profile normalization and acquisition-gate audit remain outstanding."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
