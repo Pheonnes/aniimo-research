@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** Blazing Stove, Bouncy Brew Keg and Phonolfactory Table together localize 22 of the 83 AniimoTools-vs-AniimoCamp method-row difference; 61 rows remain unresolved across other stations. See Section 12 for row identities and source-specific method counts.
+**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2) and Jukebox Dryer (4) localize 22 of the 83 AniimoTools-vs-AniimoCamp net method-row difference; 61 remain unresolved. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
 
 ## 1. Scope and source-count reconciliation
 
@@ -557,5 +557,34 @@ Sources:
 - AniimoPlay: https://aniimoplay.com/homeland/facilities/jukebox-dryer
 - Aniimo Camp: https://aniimocamp.com/library/system-recipes/
 - AniimoGuide: https://aniimoguide.com/homeland/facilities/jukebox-dryer
+
+Last updated: 2026-12-02.
+
+
+## Crafting Table — active/archive identity and source-field reconciliation — 2026-12-02
+
+Current working union: 33 named identities = 32 active formulas in AniimoTools' 27 Nov 2026 in-game-checked list + archived Harvest Platter. AniimoPlay lists 33 rows including Harvest Platter. Aniiland Planner 3.1.7 lists 32 rows including the archive but omits Glowfruit Lantern Set. Aniimo Camp's accessible station extraction is shorter than the 32-active list; its page-wide 385/385 count and possible station extraction truncation mean the partial text is not proof of missing database rows.
+
+The three Magical Wonder Night identities are Magic Pumpkin Lantern, Memory Lantern and Glowfruit Lantern Set. Harvest Platter is an ended Harvest Moon archive and must not be counted as currently craftable.
+
+Premium Rose Freshener ability conflict:
+- AniimoTools in-game-checked page: Artisanship Lv2.
+- AniimoPlay and Aniiland static snapshots: Perfumery Lv2.
+Use Artisanship Lv2 provisionally because the direct in-game-checked source is the stronger evidence type; retain Perfumery Lv2 as a source conflict and confirm the live recipe-panel icon before assigning workers.
+
+Seasonal unlock tier conflict:
+- AniimoTools' 27 Nov in-game-checked page places Magic Pumpkin Lantern, Memory Lantern and Glowfruit Lantern Set under the Level 1 facility section.
+- Earlier AniimoPlay/Aniiland snapshots place them at Level 4.
+Preserve source-specific tiers and recheck live unlock/Formula Note behavior.
+
+Module gates: Premium River-Washed Stones (Crafting Module 1); Premium Rose Freshener (2); Advanced Wind Chime (4); Advanced Gemstone Dust (6); Premium Quicksilver Springstone (8). Flowers in a Bottle is Recipe Note gated. Seasonal formulas require Formula Notes and an active event window. Harvest Platter remains archived.
+
+No safe additional net method-row progress is claimed from the partial Aniimo Camp text capture. Global reconciliation remains 22/83 localized, 61 unexplained.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/crafting-table/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/crafting-table and https://aniimoplay.com/homeland/recipes
+- Aniiland: https://aniiland.wintira.win/field-library/recipes-crafting
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
