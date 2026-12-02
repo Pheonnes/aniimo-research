@@ -46,7 +46,7 @@ def validate_status_values(payload: object, label: str = "payload") -> list[str]
     errors: list[str] = []
     if isinstance(payload, dict):
         for key, value in payload.items():
-            if key == "status" and value not in ALLOWED_STATUSES:
+            if key == "status" and isinstance(value, str) and value not in ALLOWED_STATUSES:
                 errors.append(f"{label}: invalid status {value!r}")
             errors.extend(validate_status_values(value, label))
     elif isinstance(payload, list):
