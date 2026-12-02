@@ -454,3 +454,43 @@ Sources:
 - Aniimo Camp: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
+
+
+## Pickling Jar — current/archived identity reconciliation — 2026-12-02
+
+Four-source comparison:
+
+| Source | Identities | Composition |
+|---|---:|---|
+| AniimoTools, in-game checked 27 Nov 2026 | 12 current | Candied Lanternfruit + Sorghum Fermented Mash; no archived Umbral Pickle |
+| AniimoPlay, build 1.1.3846247, 31 Oct 2026 | 13 | 12 current + archived Umbral Pickle |
+| Aniimo Camp Home Recipes, captured 2 Dec 2026 | 11 visible | Umbral Pickle included; Candied Lanternfruit and Sorghum Fermented Mash not visible |
+| Aniiland 3.1.7, updated 31 Oct 2026 | 13 | 12 current + archived Umbral Pickle |
+
+Ten ordinary formulas agree between AniimoTools and the captured Camp station section.
+
+- Candied Lanternfruit: Memory Lanternfruit ×8 + Rock Candy ×1; 203 work; Dark Lv2; sale 2,260. Current seasonal Formula Notes recipe; AniimoTools says the window runs through 9 Dec 2026, so it is active on the 2 Dec audit date.
+- Sorghum Fermented Mash: Sorghum ×10 + Snowmelt Cold Spring ×6; 162 work; Dark Lv3; sale 6,440. Current Level 6 / RV21 formula.
+- Umbral Pickle: Moondew Radish ×8 + Waxing Moon Pepper ×8 + Cider Vinegar ×1; 203 work; Dark Lv3; sale 2,290. Ended Harvest Moon archive; present in AniimoPlay, Aniimo Camp and Aniiland, but excluded from AniimoTools' 12-current count.
+
+Normal and Electric methods are counted separately:
+- AniimoTools: 24 rows.
+- Captured Aniimo Camp section: 22 visible rows.
+- Net difference: 2 rows (the two current formulas absent from the captured Camp section).
+- Symmetric identity difference: 6 rows (four Tool-only method rows and two Camp-only archived Umbral Pickle rows).
+
+The visible omissions are capture gaps pending an underlying dataset export, not proof of database absence. The 385/385 page-wide total does not establish completeness of every visible station text extraction.
+
+Power conflict: AniimoTools and AniimoPlay list 90 at Pickling Jar Level 6; Aniimo Camp's section header says 75 at the top level. Preserve 90 as better corroborated; live-client validation remains open.
+
+Dependency edge: Sorghum Fermented Mash is required for the RV22 Blazing Stove Orange Flower Rice Drink. It links Farmland Sorghum and Well Snowmelt Cold Spring into a critical late-game cooking chain.
+
+Updated net count reconciliation: 18 of 83 method-row count differences localized; 65 remain unexplained. Symmetric identity conflicts are separately tracked: Simmering Pot 4 rows, Claw Game Cooker 4 rows, Pickling Jar 6 rows. Do not add these symmetric conflicts to net progress.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/pickling-jar/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/pickling-jar
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+- Aniiland: https://aniiland.pages.dev/field-library/recipes-cooking
+
+Last updated: 2026-12-02.
