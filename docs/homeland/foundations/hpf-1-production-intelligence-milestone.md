@@ -183,3 +183,14 @@ Sources:
 - AniimoTools Crops & Facilities: https://aniimotools.dev/systems/homeland/crops-and-facilities/
 
 Last updated: 2026-12-02.
+
+
+## HPF-1A submilestone launched — 2026-12-02
+
+HPF-1A — Canonical Recipe Catalogue & Dependency Graph is now the measurable execution goal beneath HPF-1. Its exit gates cover source manifests, row-level reconciliation, canonical items, formula/variant catalogue, dependency graph, timing/unlock crosswalk and synchronized release. HPF-1 remains the parent foundation objective; full Aniimo research remains the ultimate goal. Overall 85% estimate remains qualitative and unchanged.
+
+The 468 AniimoTools vs 385 Aniimo Camp gap remains unresolved. Both current pages display Electric alternatives; count treatment and row inclusion must be checked station by station. Aniimo.gg displays 615 records with underlying row definition still open.
+
+HPF-1A specification: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md
+
+Last updated: 2026-12-02.
