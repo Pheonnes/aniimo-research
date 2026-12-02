@@ -286,3 +286,41 @@ The 23 recipe-bearing facilities remain grouped by actual role: 9 raw/Aniimo-mat
 The other named components have distinct non-production roles: Storage Unit transfers completed stacks (Hauling); Crackle Generator creates power and Power Poles distribute it; Hatchinator incubates eggs. These components also have no recipe-product outputs.
 
 **Sources checked:** [AniimoTools crops and facilities](https://aniimotools.dev/systems/homeland/crops-and-facilities/) (facility list, current plot outputs, environmental station section and station placement); [AniimoTools Heat Furnace](https://aniimotools.dev/systems/homeland/stations/heat-furnace/); [Cooling Unit](https://aniimotools.dev/systems/homeland/stations/cooling-unit/); [Sunlamp](https://aniimotools.dev/systems/homeland/stations/sunlamp/); [AniimoVerse Homeland guide](https://www.aniimoverse.com/guides/homeland) (facility environmental mechanics); [AniimoVerse staffing guide](https://www.aniimoverse.com/guides/homeland-staffing) (support-station work abilities). Evidence remains provisional pending current-client checks of condition thresholds, coverage edges and Sunlamp placement limit.
+
+
+## Recipe unlocks are separate from facility unlocks — 2026-12-02
+
+A facility becoming placeable at an RV does not unlock all recipes in it. Recipe progression has at least three independent gates:
+
+1. **Facility construction RV** — when the building can first be placed.
+2. **Facility level / recipe level** — each recipe is listed at a required facility level; the facility level-to-RV crosswalk determines when that level can be reached.
+3. **RV module gate** — Quick and Premium variants may require Ecological, Resource Detector, Kitchen or Crafting Module tiers. E-mode separately requires RV12 plus Power Module and a functioning grid.
+
+The phrase “Bought at level” on facility pages refers to the cumulative Home Coin price to buy that facility at that level; it is not evidence that each recipe is bought individually. Current source tables describe recipes unlocking through facility levels and RV modules. No general recipe shop-purchase mechanism has been established yet.
+
+### Examples showing why the distinction matters
+
+| Recipe | Facility level | Facility level RV | Additional gate | Effective minimum RV |
+| --- | ---: | ---: | --- | ---: |
+| Quick Wheat | Farmland Lv.2 | RV2 | Ecological Module tier 1 | RV3 |
+| Quick Potato | Farmland Lv.4 | RV7 | Ecological Module tier 3 | RV8 |
+| Quick Bamboo | Woodland Lv.3 | RV7 | Ecological Module tier 2 | RV7 |
+| Quick Lemon | Woodland Lv.4 | RV11 | Ecological Module tier 4 | RV11 |
+| Quick Rice | Farmland Lv.6 | RV12 | Ecological Module tier 5 | RV12 |
+| Quick Strawberry | Farmland Lv.7 | RV16 | Ecological Module tier 7 | RV17 |
+| Quick Agave | Farmland Lv.8 | RV21 | Ecological Module tier 9 | RV21 |
+| Aniipod Mega | Aniipod Maker Lv.3 | RV9 | None recorded | RV9 |
+| Growth Fruit | Dance Pad Polisher Lv.3 | RV7 | None recorded | RV7 |
+| Premium Mixed Perfume | Phonolfactory Table Lv.7 | RV22 | Crafting Module tier 7 at RV19 | RV22 |
+
+### RV module recipe gates
+
+- **Ecological Module:** Quick Wheat RV3; Quick Bamboo RV7; Quick Potato RV8; Quick Lemon RV11; Quick Rice RV12; Quick Maple Syrup RV14; Quick Strawberry RV17; Quick Coconut RV18; Quick Agave RV21.
+- **Resource Detector:** Quick Well Water RV5; Quick Sea Salt RV8; Quick Aromathyst RV11; Quick Fresh Water RV12; Quick Wool RV13; Quick Deep Rock Spring Water RV15; Quick Natural Mineral Spring RV17; Quick Scales RV19; Quick Pearl RV20; Quick Snowmelt Cold Spring RV22.
+- **Kitchen Module:** Premium Bread RV4; Premium Potato Soup RV8; Premium Sweet Rice Wine RV10; Premium Salted Lemon RV13; Premium Jello RV16; Premium Berry Chocolate Coconut Pudding RV19.
+- **Crafting Module:** Premium River-Washed Stones RV5; Premium Rose Freshener RV7; Advanced Lemon Incense RV10; Premium Wind Chime RV12; Premium Soap RV17; Premium Gemstone Dust RV18; Premium Mixed Perfume RV19 (but Phonolfactory Table Lv.7 pushes effective RV to 22); Premium Quicksilver Springstone RV22.
+- **Power Module:** E-mode opens at RV12; individual recipes still need the correct facility level and a supported Electric method.
+
+The full 23-facility level-to-RV crosswalk and initial recipe gate examples are in `data/homeland-recipe-unlock-progression.json`. It is a structured starting point, not yet the full 263-row normalized recipe dataset.
+
+Sources: [AniimoGuide facilities and individual pages](https://aniimoguide.com/homeland/facilities) (build 1.1.3846247, checked 2026-11-23); [Beskor RV module progression](https://aniimo.gg/homeland/rv/); [Metabot facility recipe table](https://metabot.gg/en/aniimo/homeland/facilities) (263 facility rows, build 1.0.3857679); [Wikily crafting](https://wikily.gg/aniimo/homeland-crafting) (201 unique cards; E-mode and Quick method comparisons).
