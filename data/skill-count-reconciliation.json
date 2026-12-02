@@ -1,0 +1,159 @@
+{
+  "dataset_id": "aniimo-skill-count-reconciliation",
+  "as_of": "2026-12-02",
+  "overall_status": "CONFLICTING EVIDENCE",
+  "canonical_total": null,
+  "definitions": {
+    "named_skill_record": "One distinct displayed skill name/catalogue row, potentially shared by multiple Aniimo.",
+    "skill_id": "A database identifier for a skill implementation; one displayed name may have multiple element/form IDs.",
+    "aniimo_skill_assignment": "One skill entry attached to one Aniimo record or form. Shared skill names count once per Aniimo that carries them.",
+    "school": "Physical, Magical or Support damage/role classification; not the same as Combat, Ultimate or Innate section."
+  },
+  "source_claims": [
+    {
+      "source_id": "aniimoverse-dedicated-skill-catalogue",
+      "url": "https://www.aniimoverse.com/skills",
+      "source_type": "community_database",
+      "accessed_on": "2026-12-02",
+      "published_on": null,
+      "scope_aniimo_count": null,
+      "displayed_total": 355,
+      "unit": "distinct named skill catalogue records",
+      "breakdown": {
+        "combat": 282,
+        "ultimate": 53,
+        "innate": 20
+      },
+      "breakdown_total": 355,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The page says 355 skills and 355 catalogued; its All, Combat, Ultimate and Innate tabs show 282, 282, 53 and 20 respectively. The three section counts are disjoint in this interface because 282 + 53 + 20 = 355. Each row also lists how many Aniimo use the skill, so this is not an assignment total.",
+      "limitations": "Unofficial community database. The row-level list is not yet summed to independently verify the total number of Aniimo-to-skill assignments."
+    },
+    {
+      "source_id": "aniimoverse-aniilog-header",
+      "url": "https://www.aniimoverse.com/",
+      "source_type": "community_database_header",
+      "accessed_on": "2026-12-02",
+      "published_on": null,
+      "scope_aniimo_count": 124,
+      "displayed_total": 605,
+      "unit": "not explicitly defined; likely Aniimo-skill assignments",
+      "breakdown": null,
+      "breakdown_total": null,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The home page displays 124 Aniimo, 9 elements and 605 skills. The 605 count is likely the number of skill assignments across the 124 Aniimo rather than unique named skills. This is supported by near-identical per-Aniimo averages in the 459/94 historical dataset, but the sum of all 355 skill-row user counts has not yet been independently calculated.",
+      "limitations": "The header does not define the counting unit or explain whether forms are counted separately."
+    },
+    {
+      "source_id": "aniimotools-384-combat-abilities",
+      "url": "https://aniimotools.dev/db/skills/",
+      "source_type": "community_database_game_data_catalogue",
+      "accessed_on": "2026-12-02",
+      "published_on": null,
+      "updated_on": "2026-11-26",
+      "scope_aniimo_count": 120,
+      "displayed_total": 384,
+      "unit": "distinct combat-ability records across 120 Aniimo",
+      "breakdown": {
+        "physical": 189,
+        "magical": 146,
+        "support": 49
+      },
+      "breakdown_total": 384,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The page explicitly says 384 combat abilities across 120 Aniimo. Its school breakdown sums exactly to 384. Ultimate abilities are represented in the list by Ultimate Cost, so this is not directly comparable to a Combat-only section count.",
+      "limitations": "Unofficial fan database. Its skill IDs/record identities have not been row-matched against AniimoWiki.dev."
+    },
+    {
+      "source_id": "aniimowiki-385-skill-ids",
+      "url": "https://aniimowiki.dev/skills/",
+      "source_type": "community_database_skill_id_catalogue",
+      "accessed_on": "2026-12-02",
+      "published_on": null,
+      "scope_aniimo_count": 120,
+      "displayed_total": 385,
+      "unit": "distinct skill IDs across 120 Aniimo",
+      "breakdown": {
+        "physical": 189,
+        "magical": 146,
+        "support": 50
+      },
+      "breakdown_total": 385,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The page explicitly labels the catalogue as 385 skill IDs and provides school totals. Physical and Magical counts match AniimoTools; Support is one higher (50 versus 49).",
+      "limitations": "Unofficial fan database. The extra Support ID has not yet been isolated by row-level matching."
+    },
+    {
+      "source_id": "aniimocodes-459-historical-assignments",
+      "url": "https://aniimocodes.wiki/skills/",
+      "source_type": "historical_community_database_transcribing_official_index",
+      "accessed_on": "2026-12-02",
+      "published_on": "2026-09-05",
+      "scope_aniimo_count": 94,
+      "displayed_total": 459,
+      "unit": "Aniimo-skill assignment rows across 94 Aniimo",
+      "breakdown": {
+        "combat": 313,
+        "innate": 146
+      },
+      "breakdown_total": 459,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The source states 459 skills across 94 Aniimo and presents its full table as Aniimo + Skill rows. This is an assignment-style count, not a unique-name catalogue count.",
+      "limitations": "Historical September 5 roster snapshot; roster scope is smaller than the current 124-Aniimo header."
+    },
+    {
+      "source_id": "aniimo-cc-481-profile-entries",
+      "url": "https://aniimo.cc/legal/about-us",
+      "source_type": "community_database_profile_entry_count",
+      "accessed_on": "2026-12-02",
+      "published_on": null,
+      "scope_aniimo_count": 98,
+      "displayed_total": 481,
+      "unit": "skill entries attached to 98 Aniimo roster records",
+      "breakdown": null,
+      "breakdown_total": null,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The source explicitly describes 481 skill entries across its current 98-record roster and says fields are normalized from the official English wiki. This appears closer to per-profile assignments than unique skill names.",
+      "limitations": "Different roster scope and source compilation; no row-level crosswalk against the 124-record dataset."
+    }
+  ],
+  "crosswalks": [
+    {
+      "id": "355-named-records-vs-605-assignments",
+      "status": "PARTIALLY VERIFIED",
+      "conclusion": "The 355 and 605 figures most likely count different units: 355 distinct named skill rows versus 605 skill assignments across 124 Aniimo.",
+      "calculation": {
+        "current_assignments_per_aniimo": 4.879032258064516,
+        "historical_assignments_per_aniimo": 4.882978723404255,
+        "absolute_average_difference": 0.003946465339739191
+      },
+      "supporting_evidence": [
+        "The 355 page lists each skill once and shows the number of Aniimo that use it.",
+        "The 605 header appears alongside 124 Aniimo.",
+        "The historical 459-row dataset is explicitly Aniimo + Skill and covers 94 Aniimo.",
+        "The two assignment-style averages are approximately 4.879 and 4.883 skills per Aniimo."
+      ],
+      "remaining_test": "Sum the Aniimo-user counts on every one of the 355 dedicated skill rows and compare that total with 605. Until that is done, the assignment interpretation remains provisional."
+    },
+    {
+      "id": "384-vs-385-skill-identifiers",
+      "status": "CONFLICTING EVIDENCE",
+      "conclusion": "AniimoTools reports 384 ability records and AniimoWiki.dev reports 385 skill IDs across 120 Aniimo. Physical (189) and Magical (146) match; Support differs by one (49 versus 50).",
+      "remaining_test": "Match the full 384 and 385 row sets by ID, name, element, form and effect to isolate the single Support discrepancy."
+    },
+    {
+      "id": "481-vs-605-profile-entry-counts",
+      "status": "PARTIALLY VERIFIED",
+      "conclusion": "The 481 entries across 98 Aniimo and 605 across 124 Aniimo have similar per-Aniimo averages (approximately 4.908 versus 4.879), supporting an assignment-style interpretation, but roster scopes differ.",
+      "remaining_test": "Map both roster snapshots to the same Aniimo identities and compare each Aniimo's attached skill list."
+    }
+  ],
+  "extraction_rules": [
+    "Never add unique named skill records, skill IDs and Aniimo-skill assignments into one total.",
+    "Keep Combat, Ultimate and Innate section labels separate from Physical, Magical and Support school labels.",
+    "Do not treat Ultimate as a subset of Combat in the AniimoVerse 355-row page: the three displayed section counts sum to 355.",
+    "Preserve historical roster scope and date when comparing assignment totals.",
+    "Do not collapse the 384/385 difference until the extra Support record is identified."
+  ],
+  "notes": "This audit corrects the earlier interpretation that the 53 Ultimate tab might be a Combat subset. The live AniimoVerse page shows 282 Combat + 53 Ultimate + 20 Innate = 355 catalogued rows. The 355-versus-605 difference is now provisionally explained by distinct skill-name rows versus per-Aniimo assignments, supported by the 459/94 and 605/124 averages. Direct row-level summation remains outstanding."
+}
