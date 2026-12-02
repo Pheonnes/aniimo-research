@@ -1,0 +1,65 @@
+
+name: Aniimo Research Data Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate JSON files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          files = list(Path(".").rglob("*.json"))
+          files = [
+              f for f in files
+              if ".git" not in f.parts
+          ]
+
+          errors = []
+
+          for file in files:
+              try:
+                  with file.open(encoding="utf-8") as f:
+                      json.load(f)
+                  print(f"PASS: {file}")
+              except Exception as e:
+                  errors.append(f"{file}: {e}")
+
+          print(f"\nChecked {len(files)} JSON files.")
+
+          if errors:
+              print("\nERRORS:")
+              for error in errors:
+                  print(error)
+              raise SystemExit(1)
+          PY
+
+      - name: Check Python scripts
+        run: |
+          if [ -d scripts ]; then
+            python -m compileall -q scripts
+            echo "Python syntax checks passed."
+          else
+            echo "No scripts directory yet; skipping."
+          fi
