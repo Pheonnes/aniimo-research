@@ -457,7 +457,9 @@
     "Facility-level research shows distinct production, logistics, environment, electrical and incubation roles. Storage requires Hauling; Heat Furnace requires Fire; Cooling Unit requires Ice; Sunlamp requires Light; only Crackle Generator requires Lightning within the power network; Power Poles distribute power without a separate worker assignment; Hatchinator uses an egg timer rather than worker workload.",
     "Facility-level ability lists conflict with recipe-level data: AniimoVerse lists Water for Farmland/Woodland/Well/Bouncy Brew Keg, while Metabot/AniimoGuide/Aniimoplay formula rows show no Water for Farmland/Woodland and dashes for Well/Bouncy Brew Keg. Keep facility-level and formula-level evidence separate; selected in-game Ability Distribution is authoritative.",
     "Environmental mechanics are not a single binary rule: AniimoVerse says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements; AniimoPocket reports graded speed penalties and climate/power ranges; AniimoFrance documents climate-overlap outcomes. Reconcile by exact formula and current client panel.",
-    "Starfall Hammock and Tidewhisper Sandcastle have more output diversity than the initial profiles captured: Starfall makes Star (Celestis) and Gold-Speck Cap (Coinwisp); Tidewhisper makes Sea Salt (Susuta), Pearl (Shelly) and Sweet Cone (Sugarfish), with different reported climate conditions."
+    "Starfall Hammock and Tidewhisper Sandcastle have more output diversity than the initial profiles captured: Starfall makes Star (Celestis) and Gold-Speck Cap (Coinwisp); Tidewhisper makes Sea Salt (Susuta), Pearl (Shelly) and Sweet Cone (Sugarfish), with different reported climate conditions.",
+    "Metabot's Mine page lists seven recipe outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln consumes Mineral Sand, which is not among those seven recipe outputs; its acquisition or byproduct relationship is unresolved.",
+    "E-mode is a separate production method available to 16 facilities from RV 12 with the Power Module. It uses fixed timers, still requires Hauling, and draws power only when a recipe is set, the facility is switched on and E-mode is active. Generator outputs, draw rates and worker comparisons are documented in the facility function catalogue as provisional community evidence."
   ],
   "sources": [
     {
@@ -496,7 +498,7 @@
     },
     {
       "name": "MOANIIMO Homeland Power",
-      "url": "https://moaniimo.com/guides/homeland-power",
+      "url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
       "updated": "2026-11-12",
       "supports": "generator watts, machine draw and power supply model"
     }
@@ -684,6 +686,14 @@
       ],
       "status": "CONFLICTING EVIDENCE",
       "summary": "AniimoVerse lists Water; Metabot recipe rows show a dash."
+    },
+    {
+      "facilities": [
+        "Mine",
+        "Chimney Kiln"
+      ],
+      "status": "CONFLICTING EVIDENCE",
+      "summary": "Chimney Kiln input is Mineral Sand, but Metabot's seven Mine recipe outputs end at Silver Ore and do not list Mineral Sand; acquisition/byproduct source unresolved."
     }
   ]
 }
