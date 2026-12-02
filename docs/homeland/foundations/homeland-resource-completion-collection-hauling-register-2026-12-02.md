@@ -504,3 +504,40 @@ Dropbox main audit: https://www.dropbox.com/scl/fi/bcwx132pbcf1q8kqdgooj/Woodwor
 Notion facility record: https://app.notion.com/p/42a201aef33581689eaacb51f4b005ce
 
 Last updated: 2026-12-02.
+
+
+## 23. Chimney Kiln RV ore-chain source conflict and throughput corrections — 2026-12-02
+
+RV21/RV22 Microcrystalline Ore Plate requirements conflict:
+- AniimoTools, AniimoPlay, Metabot and Aniimo.th.gl converge on RV21 = 460 and RV22 = 1,320.
+- Aniiland Planner 3.1.7 lists 3,720 and 10,500.
+- AniimoWiki lists 3,720 and 10,580.
+Preserve all source-native values pending live RV upgrade-panel confirmation.
+
+Derived full-chain scenarios:
+
+| Metric | Four-source convergent | Aniiland | AniimoWiki |
+| --- | ---: | ---: | ---: |
+| RV19–22 Microcrystalline Ore Plates | 2,270 | 14,710 | 14,790 |
+| Refined Ore batches | 10,440 | 60,200 | 60,520 |
+| Sintered Ore Brick batches | 86,170 | 484,250 | 486,810 |
+| Coarse-Sifted Ore batches | 693,560 | 3,878,200 | 3,898,680 |
+| Total Kiln batches | 792,440 | 4,437,360 | 4,460,800 |
+| Mineral Sand for Kiln chain | 5,548,480 | 31,025,600 | 31,189,440 |
+| Total Mineral Sand incl. direct RV3–6 | 5,549,550 | 31,026,670 | 31,190,510 |
+
+The Mine matching personality is Playful, not Practical. The earlier audit's Mine E-mode at 120% supply time is corrected from 70.0 to 58.4 days for the convergent scenario. The 70.1-day estimate belongs to ten Earth Lv3 staffed Mines at 55 Mineral Sand/min.
+
+The four-Kiln calculation previously showed total machine-hours as elapsed time. Correct four-parallel-Kiln elapsed time for the convergent scenario is 61.9 days at 100% and 51.6 days at 120%. For Aniiland and AniimoWiki ore scenarios, four-Kiln elapsed times are 346.7/288.9 days and 348.5/290.4 days respectively. All are idealized endgame steady-state models, not progression ETAs.
+
+Dedicated errata:
+- GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md
+- Notion: https://app.notion.com/p/42a201aef33581419f32e00b16d7ee6a
+- Dropbox: https://www.dropbox.com/scl/fi/k64qgg91lhg102og1pvpf/Chimney-Kiln-RV-Ore-Chain-Source-Reconciliation-2026-12-02-1.paper?rlkey=p7ff68gx6w0cjb8rfb9za91zb&dl=0
+
+Main facility records:
+- GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/facilities/chimney-kiln.md
+- Notion: https://app.notion.com/p/42a201aef33581d18531c1089ad93fc4
+- Dropbox consolidated audit: https://www.dropbox.com/scl/fi/bj7zzp7qvytn6q3c14eew/Carousel-Mill-Consolidated-Facility-Audit-2026-12-02.paper?rlkey=e9n0b9bkqmkescfwg78u4ru1q&dl=0
+
+Last updated: 2026-12-02.
