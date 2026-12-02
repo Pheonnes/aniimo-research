@@ -54,7 +54,7 @@ This closes only the two named sources and four named systems. It does not imply
 
 ### C — Cross-source expansion and source-scope reconciliation — IN PROGRESS
 - AniimoPlay, Metabot, Aniimo.gg/Beskor and Aniiland station-level source groups have now been captured to the accessible extent.
-- AniimoPlay Mine detail page remains inaccessible; its index count is available and Mine rows are cross-checked via Metabot/Aniiland.
+- AniimoPlay Mine detail URL remains inaccessible, but the separate Homeland Recipes index exposes all seven timed mining jobs and their Mineral Sand co-output quantities. The extra Mineral Sand index row is a searchable byproduct record, not an eighth timed job. Beskor Farmland is fully captured at 26 rows across Level5 and Level8.
 - Beskor's Farmland section is visibly partial (16 entries) despite the 615 overall displayed count; full station section enumeration remains outstanding.
 - Reconcile aliases, seasonal/collaboration rows, facility-level counts and all unmatched rows.
 - Retain AniimoFR, AniimoVerse, calculator and Wikily scopes as separate source definitions.
@@ -124,7 +124,7 @@ Wood Block and Mineral Sand have been resolved as secondary outputs of the norma
 
 Mine storage is 120 at Lv1 and 200 at Lv2–Lv7. Electric draw is 30/60/90/120/150/180/210 by level; Electric mode opens at RV12; placement capacity reaches 10 at RV19. Downstream edges: Wood Block ×8 → Rough Lumber; Mineral Sand ×8 → Coarse-Sifted Ore.
 
-Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete. Gate D advances but remains IN PROGRESS because the full 23-station graph and aliases are not complete. Gate E remains OPEN pending live-client validation and complete operational timing/logistics. HPF-1B remains 2/5 fully closed gates; HPF-1A remains 0/7.
+Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete. Gate D advances but remains IN PROGRESS because the full 23-station graph and aliases are not complete. Gate E remains OPEN pending live-client validation and complete operational timing/logistics. HPF-1B remains 2/5 fully closed gates; HPF-1A remains 0/7. Mine and Farmland source-visibility blockers are closed, but canonical item IDs, full 23-station dependency edges and operational verification remain open.
 
 Last updated: 2026-12-02.
 
@@ -146,7 +146,7 @@ AniimoTools' official patch timeline records an Oct 29 fix to RV21/RV22 material
 **Gate status unchanged:** A COMPLETE; B COMPLETE (bounded to AniimoTools vs Aniimo Camp); C IN PROGRESS; D IN PROGRESS; E OPEN. The dual-chain model materially advances dependency and bottleneck work but does not close C, D or E. HPF-1B remains 2/5 gates complete; HPF-1A remains 0/7 fully closed.
 
 Current next actions:
-1. Close the accessible-source row reconciliation gaps for AniimoPlay Mine and Beskor Farmland.
+1. Reconcile remaining aliases and formula identities across AniimoTools, Aniimo Camp, AniimoPlay, Metabot, Beskor and Aniiland; the former Mine-detail and Beskor-Farmland visibility blockers are closed.
 2. Continue canonical item IDs, aliases and dependency edges across all 23 producer/processor systems.
 3. Build phased RV progression supply curves using actual plot/facility unlock caps and starting inventory.
 4. Verify RV21/RV22 plate requirements and high-impact crop/mining timers in the live client.
