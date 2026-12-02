@@ -1,5 +1,8 @@
 # Homeland Facilities
 
+**Last updated:** 2026-12-02  
+**Focused audit coverage:** 29 of 29 facility families complete.
+
 Facility index only. Each facility gets an overview plus focused records for independently changing data domains.
 
 ## Materials production
