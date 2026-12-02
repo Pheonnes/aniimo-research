@@ -1,6 +1,10 @@
+import json
 import unittest
+from pathlib import Path
 
 from scripts.validate_data import normalize_section, validate_json_files
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 class SkillSectionRegressionTests(unittest.TestCase):
@@ -31,6 +35,23 @@ class SkillSectionRegressionTests(unittest.TestCase):
 class RepositoryDataTests(unittest.TestCase):
     def test_repository_json_files_are_valid(self):
         self.assertEqual(validate_json_files(), [])
+
+    def test_catalogue_scope_counts_are_not_double_counted(self):
+        data = json.loads((ROOT / "data/catalogue-scope.json").read_text(encoding="utf-8"))
+        counts = data["counts"]
+        self.assertEqual(
+            counts["base_forms_reported"] + counts["variant_forms_reported"],
+            counts["expanded_catalogue_reported"],
+        )
+        self.assertNotIn("guide_only_records_reported", counts.values())
+
+    def test_patch_unknowns_remain_explicitly_null(self):
+        data = json.loads((ROOT / "data/patch-history.json").read_text(encoding="utf-8"))
+        patch = data["patches"][0]["changes"]
+        self.assertIsNone(patch["safari"]["new_requirements"])
+        self.assertIsNone(patch["safari"]["exact_compensation_quantity"])
+        self.assertIsNone(patch["pathfinder"]["affected_trainers"])
+        self.assertIsNone(patch["pathfinder"]["replacement_round_levels"])
 
 
 if __name__ == "__main__":
