@@ -2,6 +2,8 @@
 
 Last updated: 2026-12-02
 Status: ACTIVE — first source reconciliation and sampled formula cluster; not full-catalogue completion.
+
+**Current checkpoint (2026-12-02):** Blazing Stove station matching accounts for 10 of the 83 method-row difference; 73 remain unresolved. This does not close any HPF-1A exit gate.
 Milestone: [HPF-1 Production Intelligence Foundation](hpf-1-production-intelligence-milestone.md)
 
 ## 1. Source baseline reconciliation
