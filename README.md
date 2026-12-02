@@ -4,13 +4,14 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-02
 
-- Foundation completion: **85%** (qualitative project-management estimate; not a measured fraction of all possible game data).
+- Foundation completion: **85%** (qualitative project-management estimate; not a measured fraction of all possible game data). This is unchanged; the 83/83 source-row difference is now localized, but formal ingestion remains 0/468 AniimoTools rows and 0/385 Aniimo Camp rows.
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
 - Active submilestone: [HPF-1A — Canonical Recipe Catalogue & Dependency Graph](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md), with 0/7 full exit gates closed.
 - New focused submilestone: [HPF-1B — Primary Resource Systems Catalogue & Yield Baselines](docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md). Its first four-system AniimoTools/Aniimo Camp capture is 76 vs 68 visible execution rows (Farmland 25/21, Woodland 17/17, Mine 14/14, Well 20/16); the bounded +8 difference is reconciled, but the global 468/385 difference remains open.
 - Source-native manifests: [Farmland, Woodland, Mine and Well — 2026-12-02](docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md).
-- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The counts are not directly comparable; the unique formula denominator remains unknown.
+- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The 83-row Tools/Camp net difference is now localized 83/83 by station and row identity; this is not the same as full row ingestion. The unique canonical formula denominator remains unknown.
+- Latest reconciliation checkpoint: [83/83 source-row difference localized — formal ingestion still 0/468 and 0/385](docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md).
 - Last updated: **2026-12-02**.
 - Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
