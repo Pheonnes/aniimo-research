@@ -127,3 +127,34 @@ Mine storage is 120 at Lv1 and 200 at Lv2–Lv7. Electric draw is 30/60/90/120/1
 Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete. Gate D advances but remains IN PROGRESS because the full 23-station graph and aliases are not complete. Gate E remains OPEN pending live-client validation and complete operational timing/logistics. HPF-1B remains 2/5 fully closed gates; HPF-1A remains 0/7.
 
 Last updated: 2026-12-02.
+
+
+## Integrated RV production-chain checkpoint — 2026-12-02
+
+A new dual-chain production model now connects the primary Woodland and Mine byproducts to the RV7–22 woodworking and ore-processing requirements:
+- Woodland Wood Blocks → Rough Lumber → Standard Planks → Laminated Beams → Densified Timber Component.
+- Mine Mineral Sand → Coarse-Sifted Ore → Sintered Ore Brick → Refined Ore → Microcrystalline Ore Plate.
+
+The woodworking chain is recursively calculated at 7,435,760 Wood Blocks and 1,061,890 Woodworking Bench batches from scratch. The corrected RV22 maximum-cap Woodland supply floor is 116,093 minutes / 1,934.9 hours / 80.62 continuous days; this is not a progression ETA because Woodland Lv6 unlocks at RV18 and the 21-plot cap at RV22.
+
+The ore chain now has three source scenarios because RV21/RV22 Microcrystalline Ore Plate requirements conflict:
+- Four-source convergent: 2,270 plates, 792,440 Kiln batches, 5,549,550 total Mineral Sand including direct RV3–6.
+- Aniiland: 14,710 plates, 4,437,360 Kiln batches, 31,026,670 Mineral Sand.
+- AniimoWiki: 14,790 plates, 4,460,800 Kiln batches, 31,190,510 Mineral Sand.
+AniimoTools' official patch timeline records an Oct 29 fix to RV21/RV22 material requirements but does not disclose the exact before/after values. Four post-fix source snapshots converge on 460/1,320; higher Aniiland/AniimoWiki values remain preserved pending live RV screen confirmation.
+
+**Gate status unchanged:** A COMPLETE; B COMPLETE (bounded to AniimoTools vs Aniimo Camp); C IN PROGRESS; D IN PROGRESS; E OPEN. The dual-chain model materially advances dependency and bottleneck work but does not close C, D or E. HPF-1B remains 2/5 gates complete; HPF-1A remains 0/7 fully closed.
+
+Current next actions:
+1. Close the accessible-source row reconciliation gaps for AniimoPlay Mine and Beskor Farmland.
+2. Continue canonical item IDs, aliases and dependency edges across all 23 producer/processor systems.
+3. Build phased RV progression supply curves using actual plot/facility unlock caps and starting inventory.
+4. Verify RV21/RV22 plate requirements and high-impact crop/mining timers in the live client.
+5. Complete hauling, storage, staffing and power-grid validation before net throughput/economics.
+
+Full model:
+- GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md
+- Notion: https://app.notion.com/p/42a201aef335811c8f43f38d6f7e90f5
+- Dropbox: https://www.dropbox.com/scl/fi/su0zng8mxtnb57ypa5x7r/RV6-22-Dual-Chain-Production-Model-Woodworking-Ore-Processing-2026-12-02.paper?rlkey=j82kt365dy2w7h7tu7rsltgx4&dl=0
+
+Last updated: 2026-12-02.
