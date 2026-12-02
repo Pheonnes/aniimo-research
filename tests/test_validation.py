@@ -62,6 +62,28 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertTrue(validate_status_values({"source": {"status": "MAYBE"}}))
         self.assertEqual(validate_status_values({"source": {"status": "VERIFIED"}}), [])
 
+    def test_source_count_conflicts_are_preserved_without_forcing_totals(self):
+        data = json.loads((ROOT / "data/aniimo-database-source-inventory.json").read_text(encoding="utf-8"))
+        counts = {row["source_id"]: row for row in data["catalogue_counts"]}
+        self.assertEqual(counts["aniimoplay-aniidex-2026-11-02"]["expanded_total"], 265)
+        self.assertEqual(counts["aniimoverse-aniilog-2026-08-26"]["forms"], 277)
+        self.assertNotEqual(
+            counts["aniimoplay-aniidex-2026-11-02"]["expanded_total"],
+            counts["aniimoverse-aniilog-2026-08-26"]["forms"],
+        )
+        skills = data["skill_counts"]
+        self.assertEqual(skills[0]["total_skill_records"], 355)
+        self.assertEqual(skills[1]["total_skill_count_displayed"], 605)
+        self.assertEqual(skills[1]["status"], "CONFLICTING EVIDENCE")
+
+    def test_whisperwake_roster_keeps_14_named_trainers_separate_from_13_markers(self):
+        data = json.loads((ROOT / "data/pathfinder-whisperwake-roster.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data["trainers"]), 14)
+        self.assertEqual(data["marker_reconciliation"]["named_trainers"], 14)
+        self.assertEqual(data["marker_reconciliation"]["pathfinder_challenge_markers"], 13)
+        self.assertEqual(data["post_november_26_update"]["status"], "BLOCKED")
+        self.assertIsNone(data["post_november_26_update"]["revised_round_levels"])
+
 
 if __name__ == "__main__":
     unittest.main()
