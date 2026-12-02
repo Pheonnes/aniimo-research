@@ -178,3 +178,15 @@ Source links:
 - Mineral Sand source register: https://www.aniimo.gg/item/mineral-sand/
 
 Last updated: 2026-12-02.
+
+
+## Clear the Plot quest availability bound — 2026-12-02
+
+The one-time Home Quest reward of Wood Block ×1,000 and Mineral Sand ×500 is now bounded to the post-RV20 part of progression. The quest belongs to “Moonlight, Harvest, and Gathering,” which follows “The World Inside the RV”; that chapter's final milestone asks for RV20 with an Aniimo. Therefore this reward cannot fund RV2–20 gates. If claimed before RV21/RV22, it can offset raw inputs for those final processed-material requirements. In the baseline rate model, allocating the 1,000 Wood Blocks to RV21 and 500 Mineral Sand to RV22 saves approximately 24 minutes total; this does not change the rounded baseline because the reward remains excluded from the 114.60-day headline.
+
+Sources:
+- The World Inside the RV, final RV20 milestone and next chapter: https://aniimo.guide/en/quests/the-world-inside-the-rv
+- Moonlight, Harvest, and Gathering: https://aniimo.guide/en/quests/moonlight-harvest-and-gathering
+- Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
+
+Last updated: 2026-12-02.
