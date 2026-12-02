@@ -149,7 +149,8 @@
       "Do not value inputs at zero merely because they are self-produced.",
       "Exclude mutations, orders, seasonal price changes and bonuses unless a scenario explicitly enables them."
     ],
-    "raw_crop_rate_note": "Daily Aniimo's crop coin/hour table counts only growing time; planting, watering and harvesting take longer. The dataset's nominal crop coin/hour calculation likewise excludes worker stages, environmental slowdowns, storage and hauling."
+    "raw_crop_rate_note": "Daily Aniimo's crop coin/hour table counts only growing time; planting, watering and harvesting take longer. The dataset's nominal crop coin/hour calculation likewise excludes worker stages, environmental slowdowns, storage and hauling.",
+    "seed_cost_policy": "Charge each crop/tree cycle the Seed Shop cost of its seed. Wheat Seed is listed at 0 Home Coin; seasonal seed costs are not assumed where no regular Seed Shop listing exists."
   },
   "raw_production": {
     "farmland": [
@@ -162,7 +163,10 @@
         "inputs": [
           {
             "item": "Wheat Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 0,
+            "batch_cost_home_coins": 0,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -192,7 +196,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 75,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 0,
+        "net_home_coins_per_growth_hour_after_seed_cost": 75
       },
       {
         "recipe_id": "farmland-02",
@@ -203,7 +209,10 @@
         "inputs": [
           {
             "item": "Potato Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 1,
+            "batch_cost_home_coins": 1,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -234,7 +243,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 90,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 1,
+        "net_home_coins_per_growth_hour_after_seed_cost": 84.375
       },
       {
         "recipe_id": "farmland-03",
@@ -245,7 +256,10 @@
         "inputs": [
           {
             "item": "Wheat Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 0,
+            "batch_cost_home_coins": 0,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -282,7 +296,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 126,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 0,
+        "net_home_coins_per_growth_hour_after_seed_cost": 126
       },
       {
         "recipe_id": "farmland-04",
@@ -293,7 +309,10 @@
         "inputs": [
           {
             "item": "Rice Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 12,
+            "batch_cost_home_coins": 12,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -324,7 +343,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 270,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 12,
+        "net_home_coins_per_growth_hour_after_seed_cost": 252
       },
       {
         "recipe_id": "farmland-05",
@@ -335,7 +356,10 @@
         "inputs": [
           {
             "item": "Soybean Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 12,
+            "batch_cost_home_coins": 12,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -365,7 +389,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 264,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 12,
+        "net_home_coins_per_growth_hour_after_seed_cost": 246
       },
       {
         "recipe_id": "farmland-06",
@@ -376,7 +402,10 @@
         "inputs": [
           {
             "item": "Rose Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 21,
+            "batch_cost_home_coins": 21,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -413,7 +442,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 468,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 21,
+        "net_home_coins_per_growth_hour_after_seed_cost": 436.5
       },
       {
         "recipe_id": "farmland-07",
@@ -424,7 +455,10 @@
         "inputs": [
           {
             "item": "Cotton Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 21,
+            "batch_cost_home_coins": 21,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -454,7 +488,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 462,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 21,
+        "net_home_coins_per_growth_hour_after_seed_cost": 430.5
       },
       {
         "recipe_id": "farmland-08",
@@ -465,7 +501,10 @@
         "inputs": [
           {
             "item": "Potato Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 1,
+            "batch_cost_home_coins": 1,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -503,7 +542,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 552,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 1,
+        "net_home_coins_per_growth_hour_after_seed_cost": 550.5
       },
       {
         "recipe_id": "farmland-09",
@@ -514,7 +555,10 @@
         "inputs": [
           {
             "item": "Strawberry Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 32,
+            "batch_cost_home_coins": 32,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -551,7 +595,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 732,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 32,
+        "net_home_coins_per_growth_hour_after_seed_cost": 684
       },
       {
         "recipe_id": "farmland-10",
@@ -562,7 +608,10 @@
         "inputs": [
           {
             "item": "Lavender Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 32,
+            "batch_cost_home_coins": 32,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -600,7 +649,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 724.5,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 32,
+        "net_home_coins_per_growth_hour_after_seed_cost": 676.5
       },
       {
         "recipe_id": "farmland-11",
@@ -611,7 +662,10 @@
         "inputs": [
           {
             "item": "Sugarcane Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 32,
+            "batch_cost_home_coins": 32,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -649,7 +703,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 729,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 32,
+        "net_home_coins_per_growth_hour_after_seed_cost": 681
       },
       {
         "recipe_id": "farmland-12",
@@ -660,19 +716,26 @@
         "inputs": [
           {
             "item": "Magic Pumpkin Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": null,
+            "batch_cost_home_coins": null,
+            "cost_source_url": null
           }
         ],
         "outputs": [
           {
             "item": "Magic Pumpkin",
             "quantity": 8,
-            "sell_value_batch_home_coins": 488,
-            "unit_sell_value_derived": 61,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
             "role": "primary",
             "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "HIGH CONFIDENCE"
+            "sell_price_confidence": "HIGH CONFIDENCE",
+            "conflicting_reported_sale_value_home_coins": 488,
+            "conflicting_reported_sale_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_status": "NOT SOLD AT CO-OP STORE",
+            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -701,7 +764,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 732,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": null,
+        "net_home_coins_per_growth_hour_after_seed_cost": null
       },
       {
         "recipe_id": "farmland-13",
@@ -712,19 +777,26 @@
         "inputs": [
           {
             "item": "Memory Lanternfruit Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": null,
+            "batch_cost_home_coins": null,
+            "cost_source_url": null
           }
         ],
         "outputs": [
           {
             "item": "Memory Lanternfruit",
             "quantity": 8,
-            "sell_value_batch_home_coins": 488,
-            "unit_sell_value_derived": 61,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
             "role": "primary",
             "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "HIGH CONFIDENCE"
+            "sell_price_confidence": "HIGH CONFIDENCE",
+            "conflicting_reported_sale_value_home_coins": 488,
+            "conflicting_reported_sale_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_status": "NOT SOLD AT CO-OP STORE",
+            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -753,7 +825,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 732,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": null,
+        "net_home_coins_per_growth_hour_after_seed_cost": null
       },
       {
         "recipe_id": "farmland-14",
@@ -764,7 +838,10 @@
         "inputs": [
           {
             "item": "Ginseng Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 56,
+            "batch_cost_home_coins": 56,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -802,7 +879,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 1260,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 56,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1176
       },
       {
         "recipe_id": "farmland-15",
@@ -813,7 +892,10 @@
         "inputs": [
           {
             "item": "Grapes Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 56,
+            "batch_cost_home_coins": 56,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -850,7 +932,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 1255.5,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 56,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1171.5
       },
       {
         "recipe_id": "farmland-16",
@@ -861,7 +945,10 @@
         "inputs": [
           {
             "item": "Premium Wheat Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 0,
+            "batch_cost_home_coins": 0,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -892,7 +979,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 1170,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 0,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1170
       },
       {
         "recipe_id": "farmland-17",
@@ -903,7 +992,10 @@
         "inputs": [
           {
             "item": "Rice Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 12,
+            "batch_cost_home_coins": 12,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -941,7 +1033,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 1185,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 12,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1167
       },
       {
         "recipe_id": "farmland-18",
@@ -952,7 +1046,10 @@
         "inputs": [
           {
             "item": "Cranberry Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 97,
+            "batch_cost_home_coins": 97,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -989,7 +1086,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 2205,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 97,
+        "net_home_coins_per_growth_hour_after_seed_cost": 2059.5
       },
       {
         "recipe_id": "farmland-19",
@@ -1000,7 +1099,10 @@
         "inputs": [
           {
             "item": "Agave Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 97,
+            "batch_cost_home_coins": 97,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1037,7 +1139,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 2160,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 97,
+        "net_home_coins_per_growth_hour_after_seed_cost": 2014.5
       },
       {
         "recipe_id": "farmland-20",
@@ -1048,7 +1152,10 @@
         "inputs": [
           {
             "item": "Strawberry Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 32,
+            "batch_cost_home_coins": 32,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1091,7 +1198,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 2379,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 32,
+        "net_home_coins_per_growth_hour_after_seed_cost": 2331
       },
       {
         "recipe_id": "farmland-21",
@@ -1102,7 +1211,10 @@
         "inputs": [
           {
             "item": "Sorghum Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 165,
+            "batch_cost_home_coins": 165,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1140,7 +1252,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 3720,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 165,
+        "net_home_coins_per_growth_hour_after_seed_cost": 3472.5
       },
       {
         "recipe_id": "farmland-22",
@@ -1151,7 +1265,10 @@
         "inputs": [
           {
             "item": "Premium Potato Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 1,
+            "batch_cost_home_coins": 1,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1182,7 +1299,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 3474,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 1,
+        "net_home_coins_per_growth_hour_after_seed_cost": 3472.5
       },
       {
         "recipe_id": "farmland-23",
@@ -1193,7 +1312,10 @@
         "inputs": [
           {
             "item": "Agave Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 97,
+            "batch_cost_home_coins": 97,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1236,7 +1358,9 @@
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
         "nominal_home_coins_per_growth_hour": 3600,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 97,
+        "net_home_coins_per_growth_hour_after_seed_cost": 3454.5
       },
       {
         "recipe_id": "farmland-season-01",
@@ -1247,7 +1371,10 @@
         "inputs": [
           {
             "item": "Moondew Radish Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": null,
+            "batch_cost_home_coins": null,
+            "cost_source_url": null
           }
         ],
         "outputs": [
@@ -1257,9 +1384,11 @@
             "sell_value_batch_home_coins": null,
             "unit_sell_value_derived": null,
             "role": "primary",
-            "sell_price_source_url": null,
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "UNKNOWN"
+            "sell_price_confidence": "UNKNOWN",
+            "sell_price_status": "NOT SOLD AT CO-OP STORE",
+            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1289,7 +1418,9 @@
           "https://aniimotools.dev/systems/recipes/"
         ],
         "nominal_home_coins_per_growth_hour": null,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": null,
+        "net_home_coins_per_growth_hour_after_seed_cost": null
       },
       {
         "recipe_id": "farmland-season-02",
@@ -1300,7 +1431,10 @@
         "inputs": [
           {
             "item": "Waxing Moon Pepper Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": null,
+            "batch_cost_home_coins": null,
+            "cost_source_url": null
           }
         ],
         "outputs": [
@@ -1310,9 +1444,11 @@
             "sell_value_batch_home_coins": null,
             "unit_sell_value_derived": null,
             "role": "primary",
-            "sell_price_source_url": null,
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "UNKNOWN"
+            "sell_price_confidence": "UNKNOWN",
+            "sell_price_status": "NOT SOLD AT CO-OP STORE",
+            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1342,7 +1478,9 @@
           "https://aniimotools.dev/systems/recipes/"
         ],
         "nominal_home_coins_per_growth_hour": null,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": null,
+        "net_home_coins_per_growth_hour_after_seed_cost": null
       }
     ],
     "woodland": [
@@ -1355,7 +1493,10 @@
         "inputs": [
           {
             "item": "Willow Wood Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 1,
+            "batch_cost_home_coins": 1,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1395,7 +1536,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 84.375,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 1,
+        "net_home_coins_per_growth_hour_after_seed_cost": 78.75
       },
       {
         "recipe_id": "woodland-02",
@@ -1406,7 +1549,10 @@
         "inputs": [
           {
             "item": "Bamboo Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 8,
+            "batch_cost_home_coins": 8,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1446,7 +1592,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 195,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 8,
+        "net_home_coins_per_growth_hour_after_seed_cost": 183
       },
       {
         "recipe_id": "woodland-03",
@@ -1457,7 +1605,10 @@
         "inputs": [
           {
             "item": "Lemon Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 8,
+            "batch_cost_home_coins": 8,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1496,7 +1647,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 192,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 8,
+        "net_home_coins_per_growth_hour_after_seed_cost": 180
       },
       {
         "recipe_id": "woodland-04",
@@ -1507,7 +1660,10 @@
         "inputs": [
           {
             "item": "Cherry Blossom Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 21,
+            "batch_cost_home_coins": 21,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1554,7 +1710,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 462,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 21,
+        "net_home_coins_per_growth_hour_after_seed_cost": 430.5
       },
       {
         "recipe_id": "woodland-05",
@@ -1565,7 +1723,10 @@
         "inputs": [
           {
             "item": "Apple Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 21,
+            "batch_cost_home_coins": 21,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1612,7 +1773,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 468,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 21,
+        "net_home_coins_per_growth_hour_after_seed_cost": 436.5
       },
       {
         "recipe_id": "woodland-06",
@@ -1623,7 +1786,10 @@
         "inputs": [
           {
             "item": "Maple Syrup Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 21,
+            "batch_cost_home_coins": 21,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1670,7 +1836,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 472.5,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 21,
+        "net_home_coins_per_growth_hour_after_seed_cost": 441
       },
       {
         "recipe_id": "woodland-07",
@@ -1681,7 +1849,10 @@
         "inputs": [
           {
             "item": "Bamboo Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 8,
+            "batch_cost_home_coins": 8,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1728,7 +1899,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 448.5,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 8,
+        "net_home_coins_per_growth_hour_after_seed_cost": 436.5
       },
       {
         "recipe_id": "woodland-08",
@@ -1739,7 +1912,10 @@
         "inputs": [
           {
             "item": "Palm Bark Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 47,
+            "batch_cost_home_coins": 47,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1785,7 +1961,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1080,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 47,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1009.5
       },
       {
         "recipe_id": "woodland-09",
@@ -1796,7 +1974,10 @@
         "inputs": [
           {
             "item": "Chestnut Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 47,
+            "batch_cost_home_coins": 47,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1842,7 +2023,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1050,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 47,
+        "net_home_coins_per_growth_hour_after_seed_cost": 979.5
       },
       {
         "recipe_id": "woodland-10",
@@ -1853,7 +2036,10 @@
         "inputs": [
           {
             "item": "Walnut Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 47,
+            "batch_cost_home_coins": 47,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1899,7 +2085,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1080,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 47,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1009.5
       },
       {
         "recipe_id": "woodland-11",
@@ -1910,7 +2098,10 @@
         "inputs": [
           {
             "item": "Lemon Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 8,
+            "batch_cost_home_coins": 8,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -1956,7 +2147,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1008,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 8,
+        "net_home_coins_per_growth_hour_after_seed_cost": 996
       },
       {
         "recipe_id": "woodland-12",
@@ -1967,7 +2160,10 @@
         "inputs": [
           {
             "item": "Natural Rubber Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 75,
+            "batch_cost_home_coins": 75,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -2014,7 +2210,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1665,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 75,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1552.5
       },
       {
         "recipe_id": "woodland-13",
@@ -2025,7 +2223,10 @@
         "inputs": [
           {
             "item": "Coconut Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 75,
+            "batch_cost_home_coins": 75,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -2071,7 +2272,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1650,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 75,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1537.5
       },
       {
         "recipe_id": "woodland-14",
@@ -2082,7 +2285,10 @@
         "inputs": [
           {
             "item": "Maple Syrup Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 21,
+            "batch_cost_home_coins": 21,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -2135,7 +2341,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 1575,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 21,
+        "net_home_coins_per_growth_hour_after_seed_cost": 1543.5
       },
       {
         "recipe_id": "woodland-15",
@@ -2146,7 +2354,10 @@
         "inputs": [
           {
             "item": "Cocoa Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 122,
+            "batch_cost_home_coins": 122,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -2192,7 +2403,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 2790,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 122,
+        "net_home_coins_per_growth_hour_after_seed_cost": 2607
       },
       {
         "recipe_id": "woodland-16",
@@ -2203,7 +2416,10 @@
         "inputs": [
           {
             "item": "Orange Flower Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 122,
+            "batch_cost_home_coins": 122,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -2249,7 +2465,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 2760,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 122,
+        "net_home_coins_per_growth_hour_after_seed_cost": 2577
       },
       {
         "recipe_id": "woodland-17",
@@ -2260,7 +2478,10 @@
         "inputs": [
           {
             "item": "Coconut Seed",
-            "quantity": 1
+            "quantity": 1,
+            "unit_cost_home_coins": 75,
+            "batch_cost_home_coins": 75,
+            "cost_source_url": "https://www.aniimopocket.com/items/home-coin/"
           }
         ],
         "outputs": [
@@ -2312,7 +2533,9 @@
           "https://aniimotools.dev/systems/homeland/stations/woodland/"
         ],
         "nominal_home_coins_per_growth_hour": 2640,
-        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value"
+        "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
+        "seed_cost_home_coins": 75,
+        "net_home_coins_per_growth_hour_after_seed_cost": 2527.5
       }
     ],
     "mine": [
@@ -3432,6 +3655,13 @@
       "published_or_updated": "2026-11-28",
       "scope": "Current crop/tree output quantities, primary-output batch sale value, growing duration, crop-only Home Coin per hour and Wood Block byproduct quantities",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoPocket Home Coin and Seed Shop prices",
+      "url": "https://www.aniimopocket.com/items/home-coin/",
+      "checked": "2026-12-02",
+      "scope": "Home Coin Seed Shop costs for Farmland and Woodland seed types",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "open_questions": [
@@ -3446,7 +3676,8 @@
     "Capture Mineral Sand unit sale value separately from the Mine primary-product batch sale value.",
     "Normalize every Well and Mine worker level, personality, food, player assistance and E-mode completion-time case.",
     "Verify Dream Spark costs and acquisition/consumption action for every Recipe Note; Magic Pumpkin and Memory Lanternfruit are known note-gated seasonal Farmland formulas.",
-    "Add event lifecycle and owned-note state to the availability model so a past season is not conflated with a lost unlock."
+    "Add event lifecycle and owned-note state to the availability model so a past season is not conflated with a lost unlock.",
+    "Confirm whether seed costs or Co-op sale values changed after the dated source snapshots; the current raw profit model must remain versioned by price date."
   ],
   "recipe_unlock_categories": [
     {
@@ -3941,5 +4172,181 @@
       "source_reported_time_at_required_level_seconds": 420,
       "source_reported_time_at_level_4_seconds": 120
     }
-  ]
+  ],
+  "facility_stock_capacity_by_level": {
+    "source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
+    "checked": "2026-12-02",
+    "unit": "source-reported Stock capacity; retain source unit semantics; stock cap stops production until hauling frees space",
+    "levels": {
+      "Farmland": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40
+      ],
+      "Woodland": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "Mine": [
+        120,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "Well": [
+        300,
+        300,
+        340,
+        340,
+        340,
+        340
+      ],
+      "Carousel Mill": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Crafting Table": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Jukebox Dryer": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Claw Game Cooker": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Joy Wheel Loom": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Phonolfactory Table": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Bouncy Brew Keg": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Simmering Pot": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Blazing Stove": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Woodworking Bench": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "Chimney Kiln": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "Pickling Jar": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "Aniipod Maker": [
+        20,
+        20,
+        20
+      ],
+      "Dance Pad Polisher": [
+        20,
+        20,
+        20
+      ],
+      "Nimbus Bed": [
+        80,
+        120,
+        120
+      ],
+      "Dewy House": [
+        80,
+        240
+      ],
+      "Starfall Hammock": [
+        40,
+        40
+      ],
+      "Tidewhisper Sandcastle": [
+        200,
+        460,
+        460,
+        460,
+        460
+      ],
+      "Floral Windmill": [
+        240
+      ]
+    },
+    "notes": "This capacity is not recipe yield. A facility can stop when its stock cap is reached, so full-chain throughput depends on hauling and output accumulation. Support/power/environment utilities have no production stock capacity."
+  }
 }
