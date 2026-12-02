@@ -1,0 +1,76 @@
+# Aniimo Research Reference Ledger — Evidence Tiers, Calculations & Stop Rules
+
+As of 2026-12-02. This is the durable stopping point for completed evidence passes. Read it before repeating searches.
+
+## Operating rules
+- Use recent community evidence (normally updated within six months) as usable evidence when source identity, date/build and scope are recorded. Recency is relevance, not proof.
+- Evidence tiers: official/game-client; current structured community database or game-data extraction; dated specialist guide; player report/client capture; derived calculation.
+- Keep source-reported values distinct from calculated values. Preserve competing values when definitions differ.
+- Publish provisional calculations where possible. A conflict should narrow the question, not halt unrelated work.
+- Reopen only for a new source version, a new client observation, a material contradiction, or a specific missing row now obtainable.
+- Do not rerun broad searches for a count already recorded here. Continue with row-level diffs or named evidence gaps.
+
+## Confidence labels
+- VERIFIED: directly supported by current official/client evidence or exact replicated data.
+- HIGH CONFIDENCE: independent, recent, scope-compatible sources agree.
+- PROVISIONAL: current community evidence or transparent derivation; further validation remains.
+- LOW CONFIDENCE: single-source report, unclear scope, or indirect inference.
+- CONFLICTING: sources use different or undefined scopes; retain values and explain the distinction.
+- BLOCKED: a specific missing observation prevents an exact claim, not the whole workstream.
+
+## Homeland — worked reconciliation (2026-12-02)
+
+### Facility scope
+- 29 is the broad functional facility-family count. AniimoGuide and AniimoVerse's November 14 guide describe five categories; the latter explicitly says auxiliary facilities serve nearby production and hold no formula of their own. Confidence: HIGH.
+- 23 is the recipe-bearing facility subset. AniimoGuide lists 23 facilities with recipe counts; Metabot independently reports 23 recipe-making facilities. Confidence: HIGH.
+- Therefore 29 versus 23 is a scope distinction, not an unresolved contradiction.
+
+### Recipe count units
+| Source | Reported count | Count unit / scope | Status |
+| --- | ---: | --- | --- |
+| AniimoGuide | 262 | Sum of 23 displayed facility recipe counts | PROVISIONAL |
+| Metabot | 263 | Facility recipe rows; plus 39 hand-crafting recipes | PROVISIONAL |
+| Wikily | 201 | Unique recipe cards; explicitly says each recipe appears once and methods are compared within the card | PROVISIONAL |
+| AniimoVerse headline | 783 | Headline production-formula counter | CONFLICTING |
+| AniimoVerse body | 640 | Descriptive production-formula count | CONFLICTING |
+
+- 262 vs 263: difference 1 row (0.38% of 263). Keep both until row-level diff identifies the missing or extra entry.
+- Wikily's 201 is not directly comparable to 262/263: it explicitly normalizes each recipe to one card while exposing Aniimo-work, Electric and Quick methods. A 201 unique-card catalogue can coexist with a larger count of method/facility rows, but the exact mapping is not yet proven.
+- AniimoVerse's 783 vs 640: difference 143; 640/783 = 81.74%; 783 is 22.34% higher than 640. The page does not define the two counters, so neither should be silently selected as canonical.
+- Metabot's 39 hand-crafting recipes are a separate category from its 263 facility recipe rows. Do not add unless the requested metric explicitly includes hand-crafting.
+- Metabot's eight displayed job-group counts sum to 215 (62+48+37+21+19+14+8+6), leaving 48/263 = 18.25% of its reported facility rows outside those displayed group totals. The source does not explain whether this is omitted jobs, unmapped rows or another scope.
+
+### Worker profiles and ability memberships
+- AniimoVerse reports 261 exact-form worker profiles across 13 abilities.
+- Nine elemental ability counts sum to 358 memberships: Fire 34, Grass 56, Water 60, Earth 35, Lightning 26, Ice 32, Wind 52, Dark 50, Light 13.
+- Four general ability counts sum to 227 memberships: Hauling 108, Artisanship 56, Leisure 61, Perfumery 2.
+- These are ability-membership counts, not unique Aniimo counts. Do not sum 358+227 and call the result unique workers. Normalize as a many-to-many relation keyed by exact form.
+- The 261 profile count is the unique-form baseline; the 358 elemental memberships imply 97 memberships beyond a one-element-per-form model, so multi-element assignments/overlapping profiles must be represented rather than deduplicated away.
+
+### Other useful current mechanics
+- AniimoVerse's November 14 Homeland guide reports 34 growables: 21 Farmland and 13 Woodland; five Farmland entries are seasonal.
+- Its planting example (fed workers, no personality bonus) gives Lv.1=60, Lv.2=90, Lv.3=120, Lv.4=150 workload/minute. The guide explicitly cautions that other operations use different rates.
+- Matching personality adds 20% speed where supported; the source reports 19 facility types with personality bonuses. Treat the bonus as facility/formula-specific, not universal.
+- Workers assigned to Homeland leave the active combat/exploration roster. Hauling transfers capped facility output to Home storage.
+- The AniimoVerse optimizer jointly models whole production chains, but labels estimates and exclusions. Its page says Starfall Hammock cooling and Tidewhisper Sandcastle environment rules are not yet applied; outputs remain modeled estimates, not observed guarantees.
+- A September 18, 2026 player discussion (+251 votes) independently reports the +20% matching-personality effect and recommends ability levels 3–4 where available. This is corroborative player evidence, not primary proof.
+
+## Sources already checked — avoid repeating general searches
+1. AniimoGuide facilities — https://aniimoguide.com/homeland/facilities (updated 2026-10-31; data-file-derived; build 1.1.3846247).
+2. Metabot facilities — https://metabot.gg/en/aniimo/homeland/facilities (updated 2026-11-05; retail data; build 1.0.3857679).
+3. Wikily crafting — https://wikily.gg/aniimo/homeland-crafting (201 unique cards; each recipe appears once; methods compared).
+4. AniimoVerse Homeland database — https://www.aniimoverse.com/homeland (783 headline vs 640 body; 1,414 furniture/facility entries; 22 RV levels; 13 abilities).
+5. AniimoVerse Homeland guide — https://www.aniimoverse.com/guides/homeland (updated 2026-11-14; 29 functional facilities; 34 growables; workload mechanics).
+6. AniimoVerse staffing guide — https://www.aniimoverse.com/guides/homeland-staffing (261 exact-form profiles; 13 abilities).
+7. AniimoVerse optimizer — https://www.aniimoverse.com/homeland-optimizer (whole-chain model; explicit exclusions).
+8. Reddit player discussion — https://www.reddit.com/r/Aniimo/comments/1wji3bi/optimal_farming_setup_homeland/ (September 18, 2026; +251 votes; player observation of personality and worker-level effects).
+
+## Targeted next work — do not restart broad discovery
+1. Enumerate Metabot's 263 facility rows and Wikily's 201 unique cards; diff normalized output, facility, inputs, unlock level and methods.
+2. Compare the 23 AniimoGuide per-facility counts against Metabot's per-facility rows to identify the one-row 262/263 gap.
+3. Inspect AniimoVerse's formula rows or data endpoint to establish whether 783 is a stale counter, a broader method count, or another scope.
+4. Map the 48 Metabot rows not represented by its eight displayed job totals using all recipe rows and all 13 abilities.
+5. Extract the 261 exact-form worker profiles and store ability memberships as many-to-many rows.
+
+## Stop rule
+A recorded source/count is not searched again unless its version changes or a named row-level gap can now be tested. Add a dated delta and update the confidence label; preserve earlier conclusions as history.
