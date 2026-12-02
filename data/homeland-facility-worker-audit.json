@@ -222,7 +222,9 @@
         "Watering",
         "Reaping",
         "Reclaiming"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -239,7 +241,9 @@
         "Watering",
         "Logging",
         "Reclaiming"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -250,7 +254,9 @@
       ],
       "stages": [
         "Mining"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -261,7 +267,9 @@
       ],
       "stages": [
         "Fetching Water"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -276,7 +284,9 @@
       ],
       "stages": [
         "Playing"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -289,7 +299,9 @@
       ],
       "stages": [
         "Cooking"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -300,7 +312,9 @@
       ],
       "stages": [
         "Smelting"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -311,7 +325,9 @@
       ],
       "stages": [
         "Brewing"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -323,7 +339,9 @@
       ],
       "stages": [
         "Producing"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -336,7 +354,9 @@
       "stages": [
         "Drying",
         "Marinating"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -348,7 +368,9 @@
       ],
       "stages": [
         "Crafting"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -359,7 +381,9 @@
       ],
       "stages": [
         "Perfume production"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -371,7 +395,9 @@
       ],
       "stages": [
         "Producing"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -382,7 +408,9 @@
       ],
       "stages": [
         "Heating"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -393,7 +421,9 @@
       ],
       "stages": [
         "Cooling"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -404,7 +434,9 @@
       ],
       "stages": [
         "Glowing"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -415,7 +447,9 @@
       ],
       "stages": [
         "Moving completed stacks to Home storage"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -426,7 +460,9 @@
       ],
       "stages": [
         "Generating electrical supply; requires Power Module"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -435,7 +471,9 @@
       "jobs": [],
       "stages": [
         "Distributing generator power; no separate Aniimo work ability identified"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     },
     {
       "facilities": [
@@ -444,7 +482,9 @@
       "jobs": [],
       "stages": [
         "Egg incubation on a real-time timer; no worker ability identified"
-      ]
+      ],
+      "mapping_scope": "Facility-wide ability list from AniimoVerse staffing guide; not a substitute for each recipe's Ability Distribution.",
+      "mapping_source": "https://www.aniimoverse.com/guides/homeland-staffing"
     }
   ],
   "findings": [
@@ -458,7 +498,7 @@
     "Facility-level ability lists conflict with recipe-level data: AniimoVerse lists Water for Farmland/Woodland/Well/Bouncy Brew Keg, while Metabot/AniimoGuide/Aniimoplay formula rows show no Water for Farmland/Woodland and dashes for Well/Bouncy Brew Keg. Keep facility-level and formula-level evidence separate; selected in-game Ability Distribution is authoritative.",
     "Environmental mechanics are not a single binary rule: AniimoVerse says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements; AniimoPocket reports graded speed penalties and climate/power ranges; AniimoFrance documents climate-overlap outcomes. Reconcile by exact formula and current client panel.",
     "Starfall Hammock and Tidewhisper Sandcastle have more output diversity than the initial profiles captured: Starfall makes Star (Celestis) and Gold-Speck Cap (Coinwisp); Tidewhisper makes Sea Salt (Susuta), Pearl (Shelly) and Sweet Cone (Sugarfish), with different reported climate conditions.",
-    "Metabot's Mine page lists seven recipe outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln consumes Mineral Sand, which is not among those seven recipe outputs; its acquisition or byproduct relationship is unresolved.",
+    "Metabot's Mine page lists seven recipe outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Mineral Sand is not a recipe row; its item record identifies it as a Mine byproduct and also obtainable from Dirt Mounds. This resolves the Chimney Kiln upstream-source question at the byproduct level.",
     "E-mode is a separate production method available to 16 facilities from RV 12 with the Power Module. It uses fixed timers, still requires Hauling, and draws power only when a recipe is set, the facility is switched on and E-mode is active. Generator outputs, draw rates and worker comparisons are documented in the facility function catalogue as provisional community evidence."
   ],
   "sources": [
@@ -501,6 +541,12 @@
       "url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
       "updated": "2026-11-12",
       "supports": "generator watts, machine draw and power supply model"
+    },
+    {
+      "name": "Metabot Mineral Sand item record",
+      "url": "https://metabot.gg/en/aniimo/items/mineral-sand",
+      "updated": "2026-10-05",
+      "supports": "Mineral Sand is a Mine byproduct and also obtainable from Dirt Mounds; it feeds Chimney Kiln."
     }
   ],
   "next_actions": [
@@ -694,6 +740,13 @@
       ],
       "status": "CONFLICTING EVIDENCE",
       "summary": "Chimney Kiln input is Mineral Sand, but Metabot's seven Mine recipe outputs end at Silver Ore and do not list Mineral Sand; acquisition/byproduct source unresolved."
+    },
+    {
+      "facilities": [
+        "Phonolfactory Table"
+      ],
+      "status": "CONFLICTING EVIDENCE",
+      "summary": "AniimoVerse staffing guide lists Perfumery, while all 16 Metabot recipe rows show a dash in the job column; preserve as a source conflict."
     }
   ]
 }
