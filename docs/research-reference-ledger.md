@@ -73,3 +73,30 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 
 ## Stop rule
 A recorded source/count is not searched again unless its version changes or a named row-level gap can now be tested. Add a dated delta and update the confidence label; preserve earlier conclusions as history.
+
+
+## Facility mechanics expansion — 2026-12-02
+
+### Recipe totals corrected
+
+The earlier statement that AniimoGuide's Farmland detail page contained 26 rows was incorrect. Its current page lists 25. Aniimoplay's page also lists 25 and both facility totals are 262. Metabot lists 26 Farmland rows, including Captain Spud, and 263 total. Current AniimoVerse lists Captain Spud among five seasonal Farmland growables. This strongly suggests a source-inclusion difference, not a one-row arithmetic error; all 23 facility tables still need row-level comparison.
+
+AniimoCamp's 385 count is a method-row count: its page visibly separates normal and Electric versions of the same recipe. Metabot explicitly merges a powered copy into the same row. Wikily counts unique cards once. These are different units.
+
+### Formula ability conflicts
+
+AniimoVerse's facility-wide list gives Farmland and Woodland Grass/Water/Dark/Earth, but Metabot's Farmland formula summary and AniimoGuide/Aniimoplay recipe rows show Grass/Dark/Earth only; no Water is listed. AniimoVerse lists Water for Well and Bouncy Brew Keg, while Metabot's recipe rows show a dash in the job column. These conflicts require current in-game Ability Distribution validation; facility-wide lists must not be substituted for formula-level requirements.
+
+### Newly confirmed individual outputs
+
+- Starfall Hammock: Star from Celestis and Gold-Speck Cap from Coinwisp.
+- Tidewhisper Sandcastle: Sea Salt from Susuta, Pearl from Shelly, Sweet Cone from Sugarfish. Pearl and Sweet Cone have different reported temperature conditions.
+- Nimbus Bed: Wool/Quick Wool from Nimbi and Petals from Iris.
+- Dewy House: Aromathyst/Quick Aromathyst from Dewy.
+- Floral Windmill: Scales/Quick Scales from Flutternym.
+
+### Climate and power evidence
+
+AniimoPocket reports 9×9 climate coverage, 11×11 Generator coverage, 7×7 Power Pole coverage, climate penalties at 80%/50%/20% when one/two/further climate steps off target, and power-grid linking. AniimoFrance documents overlap outcomes (Scorching + Cool → Warm; Warm + Freezing → Cool; Scorching + Freezing → no climate). AniimoVerse says out-of-band formulas stall; AniimoCamp distinguishes enforced from other environmental requirements. Keep this conflict open.
+
+MOANIIMO's 2026-11-12 power guide reports Generator output 600/800/1000/1200/1500 W by level, processing draw = facility level ×15 W, and Mine/Well/Aniipod Maker/Dance Pad Polisher draw = facility level ×30 W. Treat as community-reported and provisional pending in-game verification.
