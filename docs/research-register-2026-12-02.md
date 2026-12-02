@@ -162,3 +162,33 @@ Sources:
 ## Coverage recalculation — 2026-12-02
 
 The detailed Aniimo record numerator remains 2 and the expanded catalogue target remains 265: **2/265 = 0.75%**. No new detailed Aniimo species records were created in this batch, so the headline detailed-record coverage does not increase. The 124/124 Aniilog source-index rows remain transcribed, but identity reconciliation is still incomplete. Homeland research coverage improves in evidence and taxonomy, not in the 265-form numerator.
+
+## Whisperwake Pathfinder independent baseline cross-check — 2026-12-02
+
+A second community database now independently corroborates the historical Whisperwake roster. AniimoGuide's Pathfinder Challenge page, updated 2026-11-02, reports 14 Whisperwake Isles entries and publishes trainer cards with Round 1/Round 2 recommended levels, teams, arena effects, recommended elements and first-clear rewards. This corroborates the 14 named entries already stored in `data/pathfinder-whisperwake-roster.json`; it remains a pre-November-26 snapshot.
+
+The count discrepancy is preserved rather than forced:
+- Named trainer entries: 14 (MOANIIMO guide baseline and AniimoGuide category count).
+- Pathfinder Challenge markers: 13 on the SenseOS map and 13 on the AniimoWiki map.
+- Separate Elite markers: 2 on each map source.
+- The guide's 14-entry category independently corroborates the 14-name roster, but it does not prove that each named trainer has a unique static map marker. Kiko has two battle locations, and Tito's challenge is conditionally unlocked at a leaf after an item hand-in. These are reconciliation leads, not proven explanations for the one-marker difference.
+
+Post-patch boundary:
+- Official notice published 2026-11-23 and effective 2026-11-26: some Whisperwake Pathfinder Challenges had their levels and difficulty lowered.
+- The official notice names no affected trainers and gives no replacement levels, teams, effects or reward changes.
+- AniimoGuide's 2026-11-02 values are pre-patch historical evidence only. They must not be displayed as current post-patch values.
+- Affected trainer identities and revised values remain BLOCKED pending post-patch client evidence or a dated post-patch trainer-level source.
+
+Sources:
+20. AniimoGuide Pathfinder Challenge: https://aniimoguide.com/pathfinder-challenge
+   - Community guide, updated 2026-11-02; accessed 2026-12-02.
+   - Supports 14 Whisperwake category entries and historical trainer cards, teams, levels, effects, elements and rewards.
+21. Official November 26 update notice: https://www.aniimo.com/newslist/detail/100312
+   - Official notice, published 2026-11-23; effective 2026-11-26.
+   - Confirms an unspecified subset of Whisperwake Pathfinder Challenges had levels and difficulty reduced; no trainer names or revised values.
+22. MOANIIMO November 26 update guide: https://aniimo.kr/en/systems/update-2026-11-26
+   - Community update digest, updated 2026-11-27; accessed 2026-12-02. Corroborates official patch scope, not trainer-specific revisions.
+23. AniimoTools November 26 patch guide: https://aniimotools.dev/guides/november-26-update/
+   - Community patch digest; accessed 2026-12-02. Explicitly notes that affected Pathfinder Challenges are not named in the official notice.
+
+The formal Pathfinder workstream remains PARTIALLY VERIFIED overall; the post-November-26 affected-trainer mapping remains BLOCKED. No current values have been inferred from the old snapshot.
