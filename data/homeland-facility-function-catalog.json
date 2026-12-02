@@ -1,7 +1,7 @@
 {
   "dataset_id": "homeland-facility-function-catalog",
   "as_of": "2026-12-02",
-  "status": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS",
+  "status": "IN PROGRESS",
   "methodology": {
     "principle": "Research each named facility/component by its actual function, outputs, work ability, work stages, unlocks, dependencies, range, upgrade and automation behaviour before deriving production or staffing optimizations.",
     "source_precedence": "Use the newest detailed system guide for current mechanics, individual facility guides for item-level behaviour, and structured database rows for recipe counts. Preserve older source snapshots and source-specific memberships instead of silently merging them.",
@@ -2074,5 +2074,6 @@
       "type": "individual facility guide",
       "supports": "crop recipe rows, four worker stages, crop-specific stage variation and temperature/light needs"
     }
-  ]
+  ],
+  "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS"
 }
