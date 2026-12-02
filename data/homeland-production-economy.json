@@ -3947,6 +3947,13 @@
       "checked": "2026-12-02",
       "scope": "Reports 61 Home Coins each and 8 Memory Lanternfruit per Farmland harvest; conflicts with AniimoTools Co-op sale statement",
       "confidence": "CONFLICTING"
+    },
+    {
+      "source_id": "AniimoPocket Home Season processed goods",
+      "url": "https://www.aniimopocket.com/items/magic-pumpkin-lantern/",
+      "checked": "2026-12-02",
+      "scope": "Sale values and input routes for Magic Pumpkin Lantern, Memory Lantern, Glowfruit Lantern Set, Sea Salt Roasted Pumpkin and Honey-Glazed Pumpkin Cup",
+      "confidence": "HIGH CONFIDENCE for processed outputs; raw seasonal crop prices separately conflicting"
     }
   ],
   "open_questions": [
@@ -4959,6 +4966,426 @@
       "source_urls": [
         "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
         "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "sea-salt-roasted-pumpkin",
+      "item": "Sea Salt Roasted Pumpkin",
+      "facility": "Claw Game Cooker",
+      "facility_tier": 1,
+      "inputs": [
+        {
+          "item": "Magic Pumpkin",
+          "quantity": 8,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        },
+        {
+          "item": "Sea Salt",
+          "quantity": 23,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sea Salt Roasted Pumpkin",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1180
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": null,
+      "derived_net_value_added_home_coins": null,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": 324,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Salt-Roasted Pumpkin",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+        "https://www.aniimopocket.com/items/sea-salt-roasted-pumpkin/"
+      ]
+    },
+    {
+      "recipe_id": "magic-pumpkin-lantern",
+      "item": "Magic Pumpkin Lantern",
+      "facility": "Crafting Table",
+      "facility_tier": 4,
+      "inputs": [
+        {
+          "item": "Magic Pumpkin",
+          "quantity": 8,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic Pumpkin Lantern",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 650
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": null,
+      "derived_net_value_added_home_coins": null,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": 162,
+      "workload_units": 68,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 68,
+      "worker_completion_seconds_at_level_4": 17,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 22.666666666666664,
+      "worker_plus_player_seconds_at_level_4": 11.333333333333332,
+      "player_alone_seconds": 34,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Magic Pumpkin Lantern",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/magic-pumpkin-lantern/"
+      ]
+    },
+    {
+      "recipe_id": "memory-lantern",
+      "item": "Memory Lantern",
+      "facility": "Crafting Table",
+      "facility_tier": 4,
+      "inputs": [
+        {
+          "item": "Memory Lanternfruit",
+          "quantity": 8,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        },
+        {
+          "item": "Cotton Thread",
+          "quantity": 1,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Memory Lantern",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1220
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": null,
+      "derived_net_value_added_home_coins": null,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": null,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Memory Lantern",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/memory-lantern/"
+      ]
+    },
+    {
+      "recipe_id": "golden-lantern-pumpkin-soup",
+      "item": "Golden Lantern Pumpkin Soup",
+      "facility": "Simmering Pot",
+      "facility_tier": 1,
+      "inputs": [
+        {
+          "item": "Magic Pumpkin",
+          "quantity": 8,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        },
+        {
+          "item": "Memory Lanternfruit",
+          "quantity": 8,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        },
+        {
+          "item": "Plain Fresh Water",
+          "quantity": 8,
+          "raw_unit_sell_value": 46,
+          "raw_opportunity_cost": 368
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Golden Lantern Pumpkin Soup",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1830
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": null,
+      "derived_net_value_added_home_coins": null,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": 486,
+      "workload_units": 203,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 203,
+      "worker_completion_seconds_at_level_4": 50.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 67.66666666666667,
+      "worker_plus_player_seconds_at_level_4": 33.833333333333336,
+      "player_alone_seconds": 101.5,
+      "e_mode_fixed_seconds_at_100_percent": 162,
+      "e_mode_fixed_seconds_at_120_percent": 135,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Lantern Pumpkin Soup",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://www.aniimopocket.com/items/golden-lantern-pumpkin-soup/"
+      ]
+    },
+    {
+      "recipe_id": "magic-pumpkin-cake",
+      "item": "Magic Pumpkin Cake",
+      "facility": "Blazing Stove",
+      "facility_tier": 1,
+      "inputs": [
+        {
+          "item": "Magic Pumpkin",
+          "quantity": 8,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        },
+        {
+          "item": "Milled Rice",
+          "quantity": 1,
+          "raw_unit_sell_value": null,
+          "raw_opportunity_cost": null
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Magic Pumpkin Cake",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1120
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": null,
+      "derived_net_value_added_home_coins": null,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": null,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Magic Pumpkin Cake",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/blazing-stove/",
+        "https://dailyaniimo.com/guides/homeland-part-2"
+      ]
+    },
+    {
+      "recipe_id": "glowfruit-lantern-set",
+      "item": "Glowfruit Lantern Set",
+      "facility": "Crafting Table",
+      "facility_tier": 5,
+      "inputs": [
+        {
+          "item": "Memory Lantern",
+          "quantity": 1,
+          "raw_unit_sell_value": 1220,
+          "raw_opportunity_cost": 1220
+        },
+        {
+          "item": "Magic Pumpkin Lantern",
+          "quantity": 1,
+          "raw_unit_sell_value": 650,
+          "raw_opportunity_cost": 650
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Glowfruit Lantern Set",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2710
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1870,
+      "derived_net_value_added_home_coins": 840,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": 840,
+      "workload_units": 243,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 243,
+      "worker_completion_seconds_at_level_4": 81,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 81,
+      "worker_plus_player_seconds_at_level_4": 48.6,
+      "player_alone_seconds": 121.5,
+      "e_mode_fixed_seconds_at_100_percent": 162,
+      "e_mode_fixed_seconds_at_120_percent": 135,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Glowfruit Lantern Set",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/glowfruit-lantern-set/"
+      ]
+    },
+    {
+      "recipe_id": "honey-glazed-pumpkin-cup",
+      "item": "Honey-Glazed Pumpkin Cup",
+      "facility": "Blazing Stove",
+      "facility_tier": 1,
+      "inputs": [
+        {
+          "item": "Sea Salt Roasted Pumpkin",
+          "quantity": 1,
+          "raw_unit_sell_value": 1180,
+          "raw_opportunity_cost": 1180
+        },
+        {
+          "item": "Candied Lanternfruit",
+          "quantity": 1,
+          "raw_unit_sell_value": 2260,
+          "raw_opportunity_cost": 2260
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Honey-Glazed Pumpkin Cup",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 4430
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 3440,
+      "derived_net_value_added_home_coins": 990,
+      "conditional_value_added_if_seasonal_crop_is_61_home_coins_each": 990,
+      "workload_units": 338,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 338,
+      "worker_completion_seconds_at_level_4": 84.5,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 112.66666666666667,
+      "worker_plus_player_seconds_at_level_4": 56.333333333333336,
+      "player_alone_seconds": 169,
+      "e_mode_fixed_seconds_at_100_percent": 270,
+      "e_mode_fixed_seconds_at_120_percent": 225,
+      "unlock_gates": [
+        {
+          "type": "formula_note",
+          "note": "Formula Notes - Honey-Glazed Pumpkin Cup",
+          "source": "Home Season Whimsy Shop",
+          "dream_spark_cost": null
+        },
+        {
+          "type": "seasonal_window",
+          "status": "active_as_of_2026-12-02",
+          "ends_on": "2026-12-09"
+        }
+      ],
+      "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
+      "confidence": "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/blazing-stove/",
+        "https://www.aniimopocket.com/items/honey-glazed-pumpkin-cup/"
       ]
     }
   ],
