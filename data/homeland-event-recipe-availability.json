@@ -182,7 +182,14 @@
         "https://www.reddit.com/r/Aniimo/comments/1xh3f24/removal_of_harvest_recipes/",
         "https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030"
       ],
-      "event_state": "ENDED"
+      "event_state": "ENDED",
+      "rerun_note": {
+        "official_notice": "The official season-transition notice says Lunar Crops and the Harvest Moon Set will return in future season events.",
+        "exact_return_date": null,
+        "recipe_note_reavailability": "Not specified; do not assume the crops' return guarantees every processed recipe note or recipe is restored.",
+        "source": "https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030",
+        "status": "PARTIALLY VERIFIED"
+      }
     },
     {
       "event_id": "magical-wonder-night-2026",
@@ -563,12 +570,45 @@
     "The Nov 5 Level 1 facility patch changes facility tier only; it does not unlock notes or extend event windows.",
     "Do not inflate unique recipe counts by counting Electric variants as independent recipes.",
     "468 current AniimoTools method rows and older 385/263/254/201 counts have different scopes.",
-    "AniimoVerse reports five seasonal Farmland growables. The current row set reconciles to two retired Harvest Moon crops, two current Magical Wonder Night crops and one collaboration crop (Captain Spud)."
+    "AniimoVerse reports five seasonal Farmland growables. The current row set reconciles to two retired Harvest Moon crops, two current Magical Wonder Night crops and one collaboration crop (Captain Spud).",
+    "AniimoTools' current 468-row page shows 19 unique event-limited recipe identities (34 method rows including Electric copies); Captain Spud is a 20th unique event output found in other catalogues but absent from the current AniimoTools Farmland table."
   ],
   "open_questions": [
     "Verify exact Magical Wonder Night cutoff in-client by server; sources disagree on displayed end time.",
     "Find exact acquisition route for Sea Salt Roasted Pumpkin and Candied Lanternfruit notes.",
     "Verify persistence/removal of owned Harvest Moon notes and remaining inventory after closure.",
     "Audit the full current 468-row recipe catalogue and all event archives for other event-limited Homeland recipes."
-  ]
+  ],
+  "source_coverage": {
+    "aniimotools_current_recipe_index": {
+      "total_rows": 468,
+      "unique_event_recipe_identities": 19,
+      "event_production_method_rows": 34,
+      "scope": "Current index visibly contains two ended Harvest Moon crop rows, two active Magical Wonder Night crop rows, six Harvest Moon processed recipes, and nine Magical Wonder Night processed formulas. Standard and Electric methods are separate rows for the 15 processed dishes."
+    },
+    "captain_spud": {
+      "included_in_aniimotools_468_index": false,
+      "found_in": [
+        "AniimoCamp 385-row catalogue",
+        "Metabot 263-row facility extraction",
+        "AniimoPocket item/recipe record",
+        "AniimoGameVault item record"
+      ],
+      "scope_note": "Do not silently assume the 468-row AniimoTools page includes Captain Spud; its current Farmland table shows 25 rows and omits Captain Spud."
+    },
+    "aniimoverse_seasonal_growables": {
+      "reported_count": 5,
+      "identity_reconciliation": [
+        "Moondew Radish",
+        "Waxing Moon Pepper",
+        "Magic Pumpkin",
+        "Memory Lanternfruit",
+        "Captain Spud"
+      ],
+      "scope_note": "The five comprise two ended Harvest Moon crops, two current Magical Wonder Night crops and one collaboration crop."
+    },
+    "total_unique_event_recipe_identities_across_reviewed_sources": 20,
+    "total_method_rows_if_standard_and_electric_are_separate": 35,
+    "confidence": "HIGH CONFIDENCE for AniimoTools page's visible 19 identities/34 method rows and source-specific Captain Spud inclusion difference; PROVISIONAL for global completeness across all event archives."
+  }
 }
