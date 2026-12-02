@@ -217,3 +217,12 @@ AniimoCamp also lists top power75 for both Bouncy Brew Keg and Blazing Stove, wh
 HPF-1A remains ACTIVE; no A–G gate is promoted to COMPLETE.
 
 Last updated: 2026-12-02.
+
+
+## Phonolfactory Table source-reconciliation checkpoint — 2026-12-02
+
+AniimoTools and AniimoPlay list 16 current Phonolfactory Table recipe identities through RV22/Level 7. The captured AniimoCamp section exposes 13 identities through Level 6 and omits three RV22 recipes: Coconut Milk Lotion, Gold Dust Sachet and Orange Flower Skin Balm. Each has Normal and Electric execution rows, localizing another 6 method rows. AniimoCamp's top power is 90, while the seven-level current sources reach 105.
+
+Combined station-level method-row gap localization is now 22 of 83 (Blazing Stove 10 + Bouncy Brew Keg 6 + Phonolfactory Table 6); 61 remain unresolved. HPF-1A remains ACTIVE and no A–G exit gate is promoted to COMPLETE.
+
+Last updated: 2026-12-02.
