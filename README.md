@@ -4,7 +4,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-02
 
-- Foundation completion: **85%** (qualitative project-management estimate; not a measured fraction of all possible game data). This is unchanged; the 83/83 source-row difference is now localized, but formal ingestion remains 0/468 AniimoTools rows and 0/385 Aniimo Camp rows.
+- Overall Aniimo foundation completion: **not yet calibrated**. The former 85% figure is retained as a historical project checkpoint only; it is not a defensible whole-game completion percentage until the foundation inventory and exit criteria are defined. Homeland facility coverage and HPF milestone gates remain separate branch-level measures.
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
 - Active submilestone: [HPF-1A — Canonical Recipe Catalogue & Dependency Graph](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md), with 0/7 full exit gates closed.
@@ -16,6 +16,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
 ## Research navigation
+
+- [Aniimo Foundation Architecture & Research Filing Standard](docs/foundations/aniimo-foundation-architecture-and-filing-standard-2026-12-02.md) — defines the Foundation → Subpage → Catalogue → Subsubject → Evidence hierarchy, maps the 11 initial game foundations, and locates HPF-1A/1B and build 4047363 correctly.
 
 - [Progression research index](docs/progression/README.md)
 - [Stage-based progression and min-max route](docs/progression/stage-based-progression.md)
