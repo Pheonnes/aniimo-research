@@ -26,7 +26,7 @@ For a work-based step:
 
 `completion minutes = workload units / effective work units per minute`
 
-The effective rate depends on the work category, required ability level, worker's exact ability level, matching personality, food state and any separately verified assistance or item effects.
+The effective rate depends on the work category, required ability level, worker's exact ability level, matching personality and food state. On most work steps where player assistance is supported, the player adds +120 work units/minute independently of the Aniimo's level, food and personality.
 
 **Processing work-rate matrix (kitchens, workshops, perfumery):**
 
@@ -47,11 +47,12 @@ The effective rate depends on the work category, required ability level, worker'
 The two matrices are not interchangeable. Mine/Well times must use the field matrix; processing stations use the processing matrix.
 
 Other source-reported modifiers:
-- Matching facility personality: 20% faster work where that facility has a personality match.
-- Empty food bowl: worker rate falls to one-fifth.
+- Matching facility personality: 20% faster Aniimo work rate where that facility has a personality match.
+- Empty food bowl: Aniimo work rate falls to one-fifth.
+- Player assistance: +120 work units/minute on most supported work steps, regardless of the Aniimo's level, food or personality. Apply this after modifying the Aniimo's own rate; do not apply the Aniimo's hunger/personality multiplier to the player's contribution. Player assistance affects the completion timer but does not count toward the station's Aniimo Work Efficiency.
 - Energizing Work Meal speeds up worked recipes.
 - Plant Growth Tonic shortens timed crop/tree recipes.
-- Player assistance, where supported, is recorded as a separate source-specific contribution; it is not a worker personality or ability-level bonus.
+- Player assistance does not shorten Electric-mode fixed timers or real-time crop/tree growth countdowns.
 
 ### Electric mode
 
