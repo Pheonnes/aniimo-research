@@ -125,6 +125,58 @@ def validate_aniimo_detail_records(payload: object, label: str = "Aniimo detail 
     return errors
 
 
+
+def validate_safari_patch_table(payload: object, label: str = "Safari patch table") -> list[str]:
+    """Validate the provisional Lv. 41–54 community table and keep mail payout unknown."""
+    errors: list[str] = []
+    try:
+        safari = payload["patches"][0]["changes"]["safari"]
+    except (TypeError, KeyError, IndexError):
+        return [f"{label}: missing patch Safari section"]
+    rows = safari.get("requirements_by_level")
+    if not isinstance(rows, list) or len(rows) != 14:
+        return [f"{label}: expected exactly 14 rows for levels 41–54"]
+    if safari.get("status") != "PARTIALLY VERIFIED":
+        errors.append(f"{label}: formal status must remain PARTIALLY VERIFIED")
+    if safari.get("status_label") != "PROVISIONAL (Community-Verified)":
+        errors.append(f"{label}: missing provisional community status label")
+    expected_levels = list(range(41, 55))
+    if [row.get("level") for row in rows] != expected_levels:
+        errors.append(f"{label}: levels must be contiguous from 41 through 54")
+    pre_total = post_total = 0
+    cumulative = safari.get("totals", {}).get("post_patch_cumulative_at_level_40")
+    for row in rows:
+        pre = row.get("pre_patch_safaris")
+        post = row.get("post_patch_safaris")
+        difference = row.get("difference_safaris")
+        if not all(isinstance(value, int) for value in (pre, post, difference)):
+            errors.append(f"{label}: level {row.get('level')} has non-integer requirements")
+            continue
+        if difference != post - pre:
+            errors.append(f"{label}: level {row.get('level')} difference does not reconcile")
+        pre_total += pre
+        post_total += post
+        cumulative += post
+        if row.get("post_patch_cumulative_safaris") != cumulative:
+            errors.append(f"{label}: level {row.get('level')} cumulative total does not reconcile")
+    totals = safari.get("totals", {})
+    if pre_total != totals.get("pre_patch_safaris"):
+        errors.append(f"{label}: pre-patch total does not reconcile")
+    if post_total != totals.get("post_patch_safaris"):
+        errors.append(f"{label}: post-patch total does not reconcile")
+    if post_total - pre_total != -totals.get("reduction_safaris"):
+        errors.append(f"{label}: total reduction does not reconcile")
+    progression = safari.get("compensation", {}).get("progression_compensation", {})
+    if progression.get("exact_per_level_mail_payout_formula") is not None:
+        errors.append(f"{label}: exact mail payout formula must remain unknown pending screenshot")
+    if progression.get("tracking_label") != "PENDING IN-GAME SCREENSHOT":
+        errors.append(f"{label}: mail payout evidence gap must remain explicitly pending")
+    maintenance = safari.get("compensation", {}).get("maintenance_reward", {})
+    if maintenance.get("item") != "Glimmer" or maintenance.get("quantity") != 500:
+        errors.append(f"{label}: 500 Glimmer maintenance reward must remain separately recorded")
+    return errors
+
+
 def validate_json_files(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
     for path in sorted(root.rglob("*.json")):
@@ -136,6 +188,8 @@ def validate_json_files(root: Path = ROOT) -> list[str]:
             errors.extend(validate_status_values(payload, str(path)))
             if path.name == "aniimo-detail-records.json":
                 errors.extend(validate_aniimo_detail_records(payload, str(path)))
+            if path.name == "patch-history.json":
+                errors.extend(validate_safari_patch_table(payload, str(path)))
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{path}: {exc}")
     return errors
