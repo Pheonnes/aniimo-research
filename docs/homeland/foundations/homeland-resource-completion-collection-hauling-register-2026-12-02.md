@@ -354,3 +354,17 @@ Dropbox Paper supplement: https://www.dropbox.com/scl/fi/l6jess8xcqhguxn9mxl1a/A
 Last updated: 2026-12-02.
 
 Dropbox Paper processor supplement: https://www.dropbox.com/scl/fi/l6jess8xcqhguxn9mxl1a/Aniimo-Homeland-Carousel-Mill-Woodworking-Bench-Chimney-Kiln-Production-Chains-2026-12-02.paper?rlkey=6j9f010qe5cirfmg8brk0v30m&dl=0
+
+## 14. Jukebox Dryer, Bouncy Brew Keg & Claw Game Cooker audit — 2026-12-02
+
+Third processor research pass: source-reconciled formula and lifecycle audit saved as a dedicated report. Jukebox Dryer: 14 formula rows, eight levels, RV4–21, two placements from RV11, Dark/Nimble. Bouncy Brew Keg: 20 formula rows, six levels, RV6–22, two placements from RV13, Water/Energetic. Claw Game Cooker: 16 fully itemized formula rows; AniimoPlay index says 17 while AniimoTools enumerates 16, leaving one row unresolved.
+
+The report captures each formula's inputs, output, workload, nominal Electric timer, sale snapshot, RV unlock, power draw, personality match, module/seasonal/Recipe Note gates and downstream dependency edges. All three list output cap 20 and Electric mode from RV12. E-mode time scales by grid supply; the facility personality bonus applies to staffed work only.
+
+Dropbox Paper audit: https://www.dropbox.com/scl/fi/p1te9i4xvbvt5uic6opbm/Aniimo-Homeland-Jukebox-Dryer-Bouncy-Brew-Keg-Claw-Game-Cooker-Audit-2026-12-02.paper?rlkey=9807kizvqap2u35tz69po7bzj&dl=0
+GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md
+Notion master register: https://app.notion.com/p/42a201aef3358147a46ace13c86f356e
+
+Live-client hauling capacity, trip timing, stock-cap semantics and Claw Game Cooker's unidentified 17th row remain open. No live stopwatch tests were performed.
+
+Last updated: 2026-12-02.
