@@ -1,0 +1,2631 @@
+{
+  "dataset_id": "homeland-production-economy",
+  "as_of": "2026-12-02",
+  "status": "IN PROGRESS",
+  "scope": {
+    "purpose": "Track complete Homeland raw production, processing chains, worker completion times, storage/hauling delays, and Home Coin economics.",
+    "source_checked_facilities": {
+      "farmland": {
+        "reported_recipe_rows": 23,
+        "transcribed_rows": 23,
+        "completeness": "SOURCE-ROW TRANSCRIPTION; independent reconciliation pending"
+      },
+      "woodland": {
+        "reported_recipe_rows": 17,
+        "transcribed_rows": 17,
+        "completeness": "SOURCE-ROW TRANSCRIPTION; independent reconciliation pending"
+      },
+      "mine": {
+        "reported_recipe_rows": 7,
+        "transcribed_rows": 7,
+        "completeness": "SOURCE-ROW TRANSCRIPTION; independent reconciliation pending"
+      },
+      "well": {
+        "reported_recipe_rows": 10,
+        "transcribed_rows": 10,
+        "completeness": "SOURCE-ROW TRANSCRIPTION; independent reconciliation pending"
+      },
+      "processing": {
+        "reported_recipe_rows": null,
+        "transcribed_rows": 1,
+        "completeness": "SAMPLE ONLY; full processing facilities not yet normalized"
+      }
+    },
+    "important_limits": [
+      "This is not yet the complete 263-row facility recipe catalogue.",
+      "Source-reported batch sale values are stored separately from derived unit values.",
+      "Byproduct sale prices must be captured independently; do not assume they are included in the primary output's sale value.",
+      "Farmland and Woodland base cycle durations are kept separate from Aniimo worker work rates until each stage's exact workload is mapped.",
+      "Mine and Well work-unit completion times are recorded separately from E-mode fixed batch timers.",
+      "Recipe Note requirements and Dream Spark costs are separate unlock metadata; unknown costs remain null."
+    ]
+  },
+  "production_timing_model": {
+    "work_formula": "completion_minutes = remaining_work_units / effective_work_units_per_minute",
+    "worker_rate_note": "Effective rate depends on the exact ability type, required ability level, worker ability level, food state, personality bonus where applicable, and any player assistance. Do not substitute combat level.",
+    "power_mode_note": "E-mode uses a fixed recipe timer divided by the delivered power supply rate; it is not calculated from Aniimo work units.",
+    "crop_tree_note": "Crop/tree cycle duration, planting/watering/harvest work stages, environmental speed penalties, and hauling are distinct. A nominal 40-minute growth cycle is not automatically the full start-to-warehouse cycle.",
+    "chain_formula": "A serial chain's elapsed time includes raw input availability plus processing stages; shared facilities, parallel stations, inventory and startup delays must be modeled as a capacity-constrained network rather than summing all recipe timers blindly."
+  },
+  "economy_model": {
+    "currency": "Home Coin",
+    "gross_batch_value": "sum(output_quantity * output_unit_sell_price) across all sellable outputs",
+    "raw_opportunity_cost": "sum(input_quantity * current_raw_item_unit_sell_price) for inputs that could otherwise be sold",
+    "net_processing_value_added": "processed_batch_gross_value - raw_input_opportunity_cost - additional_costs",
+    "net_coin_rate": "net_processing_value_added / elapsed_hours",
+    "raw_coin_rate": "raw_batch_gross_value / raw_production_elapsed_hours",
+    "byproduct_policy": "Value byproducts as separate outputs only when their own sell price and sale eligibility are supported by evidence.",
+    "caveats": [
+      "Keep raw unit price, processed unit price, batch gross, seed cost, module cost and facility construction/upgrade cost separate.",
+      "Do not treat facility purchase or upgrade cost as a per-batch ingredient cost; optionally amortize it in a separate long-run ROI model.",
+      "Do not value inputs at zero merely because they are self-produced.",
+      "Exclude mutations, orders, seasonal price changes and bonuses unless a scenario explicitly enables them."
+    ]
+  },
+  "raw_production": {
+    "farmland": [
+      {
+        "recipe_id": "farmland-01",
+        "item": "Wheat",
+        "facility": "Farmland",
+        "facility_level_required": 1,
+        "minimum_rv": 1,
+        "inputs": [
+          {
+            "item": "Wheat Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Wheat",
+            "quantity": 5,
+            "sell_value_batch_home_coins": 5,
+            "unit_sell_value_derived": 1,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 240,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-02",
+        "item": "Potato",
+        "facility": "Farmland",
+        "facility_level_required": 2,
+        "minimum_rv": 2,
+        "inputs": [
+          {
+            "item": "Potato Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Potato",
+            "quantity": 2,
+            "sell_value_batch_home_coins": 16,
+            "unit_sell_value_derived": 8,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 660,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-03",
+        "item": "Wheat",
+        "facility": "Farmland",
+        "facility_level_required": 2,
+        "minimum_rv": 2,
+        "inputs": [
+          {
+            "item": "Wheat Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Wheat",
+            "quantity": 42,
+            "sell_value_batch_home_coins": 42,
+            "unit_sell_value_derived": 1,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 1200,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 1,
+            "rv": 3
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-04",
+        "item": "Rice",
+        "facility": "Farmland",
+        "facility_level_required": 3,
+        "minimum_rv": 5,
+        "inputs": [
+          {
+            "item": "Rice Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Rice",
+            "quantity": 18,
+            "sell_value_batch_home_coins": 180,
+            "unit_sell_value_derived": 10,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-05",
+        "item": "Soybean",
+        "facility": "Farmland",
+        "facility_level_required": 3,
+        "minimum_rv": 5,
+        "inputs": [
+          {
+            "item": "Soybean Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Soybean",
+            "quantity": 16,
+            "sell_value_batch_home_coins": 176,
+            "unit_sell_value_derived": 11,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-06",
+        "item": "Rose",
+        "facility": "Farmland",
+        "facility_level_required": 4,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Rose Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Rose",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 312,
+            "unit_sell_value_derived": 39,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Cold -1",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-07",
+        "item": "Cotton",
+        "facility": "Farmland",
+        "facility_level_required": 4,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Cotton Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Cotton",
+            "quantity": 7,
+            "sell_value_batch_home_coins": 308,
+            "unit_sell_value_derived": 44,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-08",
+        "item": "Potato",
+        "facility": "Farmland",
+        "facility_level_required": 4,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Potato Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Potato",
+            "quantity": 46,
+            "sell_value_batch_home_coins": 368,
+            "unit_sell_value_derived": 8,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 3,
+            "rv": 8
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-09",
+        "item": "Strawberry",
+        "facility": "Farmland",
+        "facility_level_required": 5,
+        "minimum_rv": 9,
+        "inputs": [
+          {
+            "item": "Strawberry Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Strawberry",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 488,
+            "unit_sell_value_derived": 61,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Cold -1",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-10",
+        "item": "Lavender",
+        "facility": "Farmland",
+        "facility_level_required": 5,
+        "minimum_rv": 9,
+        "inputs": [
+          {
+            "item": "Lavender Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Lavender",
+            "quantity": 7,
+            "sell_value_batch_home_coins": 483,
+            "unit_sell_value_derived": 69,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Light",
+            "support": "Sunlamp",
+            "unconditioned_work": false
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-11",
+        "item": "Sugarcane",
+        "facility": "Farmland",
+        "facility_level_required": 5,
+        "minimum_rv": 9,
+        "inputs": [
+          {
+            "item": "Sugarcane Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Sugarcane",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 486,
+            "unit_sell_value_derived": 81,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-12",
+        "item": "Magic Pumpkin",
+        "facility": "Farmland",
+        "facility_level_required": 5,
+        "minimum_rv": 9,
+        "inputs": [
+          {
+            "item": "Magic Pumpkin Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Magic Pumpkin",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 488,
+            "unit_sell_value_derived": 61,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "recipe_note",
+            "note": "Formula Notes - Magic Pumpkin",
+            "dream_spark_cost": null,
+            "source": "Home Season Quests"
+          },
+          {
+            "type": "seasonal_window",
+            "status": "season-limited"
+          }
+        ],
+        "method": "seasonal",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-13",
+        "item": "Memory Lanternfruit",
+        "facility": "Farmland",
+        "facility_level_required": 5,
+        "minimum_rv": 9,
+        "inputs": [
+          {
+            "item": "Memory Lanternfruit Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Memory Lanternfruit",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 488,
+            "unit_sell_value_derived": 61,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "recipe_note",
+            "note": "Formula Notes - Remembrance Lampfruit",
+            "dream_spark_cost": null,
+            "source": "Home Season Quests"
+          },
+          {
+            "type": "seasonal_window",
+            "status": "season-limited"
+          }
+        ],
+        "method": "seasonal",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-14",
+        "item": "Ginseng",
+        "facility": "Farmland",
+        "facility_level_required": 6,
+        "minimum_rv": 12,
+        "inputs": [
+          {
+            "item": "Ginseng Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Ginseng",
+            "quantity": 3,
+            "sell_value_batch_home_coins": 840,
+            "unit_sell_value_derived": 280,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Cold -1",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-15",
+        "item": "Grapes",
+        "facility": "Farmland",
+        "facility_level_required": 6,
+        "minimum_rv": 12,
+        "inputs": [
+          {
+            "item": "Grapes Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Grapes",
+            "quantity": 9,
+            "sell_value_batch_home_coins": 837,
+            "unit_sell_value_derived": 93,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Light",
+            "support": "Sunlamp",
+            "unconditioned_work": false
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-16",
+        "item": "Premium Wheat",
+        "facility": "Farmland",
+        "facility_level_required": 6,
+        "minimum_rv": 12,
+        "inputs": [
+          {
+            "item": "Premium Wheat Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Premium Wheat",
+            "quantity": 15,
+            "sell_value_batch_home_coins": 780,
+            "unit_sell_value_derived": 52,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "premium",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-17",
+        "item": "Rice",
+        "facility": "Farmland",
+        "facility_level_required": 6,
+        "minimum_rv": 12,
+        "inputs": [
+          {
+            "item": "Rice Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Rice",
+            "quantity": 79,
+            "sell_value_batch_home_coins": 790,
+            "unit_sell_value_derived": 10,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 5,
+            "rv": 12
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-18",
+        "item": "Cranberry",
+        "facility": "Farmland",
+        "facility_level_required": 7,
+        "minimum_rv": 16,
+        "inputs": [
+          {
+            "item": "Cranberry Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Cranberry",
+            "quantity": 7,
+            "sell_value_batch_home_coins": 1470,
+            "unit_sell_value_derived": 210,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Cold -2",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-19",
+        "item": "Agave",
+        "facility": "Farmland",
+        "facility_level_required": 7,
+        "minimum_rv": 16,
+        "inputs": [
+          {
+            "item": "Agave Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Agave",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 1440,
+            "unit_sell_value_derived": 240,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-20",
+        "item": "Strawberry",
+        "facility": "Farmland",
+        "facility_level_required": 7,
+        "minimum_rv": 16,
+        "inputs": [
+          {
+            "item": "Strawberry Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Strawberry",
+            "quantity": 26,
+            "sell_value_batch_home_coins": 1586,
+            "unit_sell_value_derived": 61,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 7,
+            "rv": 17
+          },
+          {
+            "type": "environment",
+            "condition": "Cold -1",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-21",
+        "item": "Sorghum",
+        "facility": "Farmland",
+        "facility_level_required": 8,
+        "minimum_rv": 21,
+        "inputs": [
+          {
+            "item": "Sorghum Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Sorghum",
+            "quantity": 10,
+            "sell_value_batch_home_coins": 2480,
+            "unit_sell_value_derived": 248,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Light",
+            "support": "Sunlamp",
+            "unconditioned_work": false
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-22",
+        "item": "Premium Potato",
+        "facility": "Farmland",
+        "facility_level_required": 8,
+        "minimum_rv": 21,
+        "inputs": [
+          {
+            "item": "Premium Potato Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Premium Potato",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 2316,
+            "unit_sell_value_derived": 386,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "premium",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-23",
+        "item": "Agave",
+        "facility": "Farmland",
+        "facility_level_required": 8,
+        "minimum_rv": 21,
+        "inputs": [
+          {
+            "item": "Agave Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Agave",
+            "quantity": 10,
+            "sell_value_batch_home_coins": 2400,
+            "unit_sell_value_derived": 240,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_crop_cycle",
+        "required_ability_types": [
+          "Earth",
+          "Grass",
+          "Water"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 9,
+            "rv": null
+          },
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      }
+    ],
+    "woodland": [
+      {
+        "recipe_id": "woodland-01",
+        "item": "Willow Wood",
+        "facility": "Woodland",
+        "facility_level_required": 1,
+        "minimum_rv": 2,
+        "inputs": [
+          {
+            "item": "Willow Wood Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Willow Wood",
+            "quantity": 5,
+            "sell_value_batch_home_coins": 15,
+            "unit_sell_value_derived": 3,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 1,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 660,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-02",
+        "item": "Bamboo",
+        "facility": "Woodland",
+        "facility_level_required": 2,
+        "minimum_rv": 4,
+        "inputs": [
+          {
+            "item": "Bamboo Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Bamboo",
+            "quantity": 10,
+            "sell_value_batch_home_coins": 130,
+            "unit_sell_value_derived": 13,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 8,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-03",
+        "item": "Lemon",
+        "facility": "Woodland",
+        "facility_level_required": 2,
+        "minimum_rv": 4,
+        "inputs": [
+          {
+            "item": "Lemon Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Lemon",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 128,
+            "unit_sell_value_derived": 16,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 8,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-04",
+        "item": "Cherry Blossom",
+        "facility": "Woodland",
+        "facility_level_required": 3,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Cherry Blossom Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Cherry Blossom",
+            "quantity": 7,
+            "sell_value_batch_home_coins": 308,
+            "unit_sell_value_derived": 44,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 21,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +1",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-05",
+        "item": "Apple",
+        "facility": "Woodland",
+        "facility_level_required": 3,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Apple Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Apple",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 312,
+            "unit_sell_value_derived": 39,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 21,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Cold -1",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-06",
+        "item": "Maple Syrup",
+        "facility": "Woodland",
+        "facility_level_required": 3,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Maple Syrup Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Maple Syrup",
+            "quantity": 9,
+            "sell_value_batch_home_coins": 315,
+            "unit_sell_value_derived": 35,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 21,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Cold -2",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-07",
+        "item": "Bamboo",
+        "facility": "Woodland",
+        "facility_level_required": 3,
+        "minimum_rv": 7,
+        "inputs": [
+          {
+            "item": "Bamboo Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Bamboo",
+            "quantity": 23,
+            "sell_value_batch_home_coins": 299,
+            "unit_sell_value_derived": 13,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 21,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 2,
+            "rv": 7
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-08",
+        "item": "Palm Bark",
+        "facility": "Woodland",
+        "facility_level_required": 4,
+        "minimum_rv": 11,
+        "inputs": [
+          {
+            "item": "Palm Bark Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Palm Bark",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 720,
+            "unit_sell_value_derived": 120,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 47,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-09",
+        "item": "Chestnut",
+        "facility": "Woodland",
+        "facility_level_required": 4,
+        "minimum_rv": 11,
+        "inputs": [
+          {
+            "item": "Chestnut Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Chestnut",
+            "quantity": 7,
+            "sell_value_batch_home_coins": 700,
+            "unit_sell_value_derived": 100,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 47,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +1",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.8
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-10",
+        "item": "Walnut",
+        "facility": "Woodland",
+        "facility_level_required": 4,
+        "minimum_rv": 11,
+        "inputs": [
+          {
+            "item": "Walnut Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Walnut",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 720,
+            "unit_sell_value_derived": 120,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 47,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Light",
+            "support": "Sunlamp",
+            "unconditioned_work": false
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-11",
+        "item": "Lemon",
+        "facility": "Woodland",
+        "facility_level_required": 4,
+        "minimum_rv": 11,
+        "inputs": [
+          {
+            "item": "Lemon Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Lemon",
+            "quantity": 42,
+            "sell_value_batch_home_coins": 672,
+            "unit_sell_value_derived": 16,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 47,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 4,
+            "rv": 11
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-12",
+        "item": "Natural Rubber",
+        "facility": "Woodland",
+        "facility_level_required": 5,
+        "minimum_rv": 14,
+        "inputs": [
+          {
+            "item": "Natural Rubber Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Natural Rubber",
+            "quantity": 3,
+            "sell_value_batch_home_coins": 1110,
+            "unit_sell_value_derived": 370,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 75,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-13",
+        "item": "Coconut",
+        "facility": "Woodland",
+        "facility_level_required": 5,
+        "minimum_rv": 14,
+        "inputs": [
+          {
+            "item": "Coconut Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Coconut",
+            "quantity": 5,
+            "sell_value_batch_home_coins": 1100,
+            "unit_sell_value_derived": 220,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 75,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-14",
+        "item": "Maple Syrup",
+        "facility": "Woodland",
+        "facility_level_required": 5,
+        "minimum_rv": 14,
+        "inputs": [
+          {
+            "item": "Maple Syrup Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Maple Syrup",
+            "quantity": 30,
+            "sell_value_batch_home_coins": 1050,
+            "unit_sell_value_derived": 35,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 75,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 6,
+            "rv": 14
+          },
+          {
+            "type": "environment",
+            "condition": "Cold -2",
+            "support": "Cooling Unit",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-15",
+        "item": "Cocoa",
+        "facility": "Woodland",
+        "facility_level_required": 6,
+        "minimum_rv": 18,
+        "inputs": [
+          {
+            "item": "Cocoa Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Cocoa",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 1860,
+            "unit_sell_value_derived": 310,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 122,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-16",
+        "item": "Orange Flower",
+        "facility": "Woodland",
+        "facility_level_required": 6,
+        "minimum_rv": 18,
+        "inputs": [
+          {
+            "item": "Orange Flower Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Orange Flower",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 1840,
+            "unit_sell_value_derived": 230,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 122,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "environment",
+            "condition": "Light",
+            "support": "Sunlamp",
+            "unconditioned_work": false
+          }
+        ],
+        "method": "standard",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      },
+      {
+        "recipe_id": "woodland-17",
+        "item": "Coconut",
+        "facility": "Woodland",
+        "facility_level_required": 6,
+        "minimum_rv": 18,
+        "inputs": [
+          {
+            "item": "Coconut Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Coconut",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 1760,
+            "unit_sell_value_derived": 220,
+            "role": "primary"
+          },
+          {
+            "item": "Wood Block",
+            "quantity": 122,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "source_reported_tree_cycle",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth"
+        ],
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Ecological Module",
+            "level": 8,
+            "rv": 18
+          },
+          {
+            "type": "environment",
+            "condition": "Warmth +2",
+            "support": "Heat Furnace",
+            "unconditioned_speed": 0.5
+          }
+        ],
+        "method": "quick",
+        "mutation_eligible": false,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/woodland/"
+        ]
+      }
+    ],
+    "mine": [
+      {
+        "recipe_id": "mine-01",
+        "item": "Rock",
+        "facility": "Mine",
+        "facility_level_required": 1,
+        "minimum_rv": 3,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Rock",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 42,
+            "unit_sell_value_derived": 7,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 3,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 900,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 1,
+        "worker_completion_minutes_at_recommended_level": 15,
+        "worker_completion_minutes_at_level_4": 6,
+        "e_mode_fixed_minutes_at_100_percent": 15,
+        "e_mode_fixed_minutes_at_120_percent": 12.5,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      },
+      {
+        "recipe_id": "mine-02",
+        "item": "Clay",
+        "facility": "Mine",
+        "facility_level_required": 2,
+        "minimum_rv": 6,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Clay",
+            "quantity": 10,
+            "sell_value_batch_home_coins": 220,
+            "unit_sell_value_derived": 22,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 16,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 2250,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 2,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 16.6667,
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      },
+      {
+        "recipe_id": "mine-03",
+        "item": "Shell",
+        "facility": "Mine",
+        "facility_level_required": 3,
+        "minimum_rv": 9,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Shell",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 456,
+            "unit_sell_value_derived": 76,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 32,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 2250,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 2,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 16.6667,
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      },
+      {
+        "recipe_id": "mine-04",
+        "item": "Copper Ore",
+        "facility": "Mine",
+        "facility_level_required": 4,
+        "minimum_rv": 12,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Copper Ore",
+            "quantity": 5,
+            "sell_value_batch_home_coins": 800,
+            "unit_sell_value_derived": 160,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 56,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      },
+      {
+        "recipe_id": "mine-05",
+        "item": "Quartz Ore",
+        "facility": "Mine",
+        "facility_level_required": 5,
+        "minimum_rv": 15,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Quartz Ore",
+            "quantity": 4,
+            "sell_value_batch_home_coins": 1200,
+            "unit_sell_value_derived": 300,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 86,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      },
+      {
+        "recipe_id": "mine-06",
+        "item": "Gem",
+        "facility": "Mine",
+        "facility_level_required": 6,
+        "minimum_rv": 18,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Gem",
+            "quantity": 2,
+            "sell_value_batch_home_coins": 1700,
+            "unit_sell_value_derived": 850,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 122,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      },
+      {
+        "recipe_id": "mine-07",
+        "item": "Silver Ore",
+        "facility": "Mine",
+        "facility_level_required": 7,
+        "minimum_rv": 21,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Silver Ore",
+            "quantity": 2,
+            "sell_value_batch_home_coins": 2310,
+            "unit_sell_value_derived": 1155,
+            "role": "primary"
+          },
+          {
+            "item": "Mineral Sand",
+            "quantity": 165,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "byproduct"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Earth"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/"
+        ]
+      }
+    ],
+    "well": [
+      {
+        "recipe_id": "well-01",
+        "item": "Well Water",
+        "facility": "Well",
+        "facility_level_required": 1,
+        "minimum_rv": 4,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Well Water",
+            "quantity": 10,
+            "sell_value_batch_home_coins": 120,
+            "unit_sell_value_derived": 12,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 1800,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 1,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 12,
+        "method": "standard",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-02",
+        "item": "Well Water",
+        "facility": "Well",
+        "facility_level_required": 1,
+        "minimum_rv": 4,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Well Water",
+            "quantity": 15,
+            "sell_value_batch_home_coins": 180,
+            "unit_sell_value_derived": 12,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 1800,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 1,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 12,
+        "method": "quick",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Resource Detector",
+            "level": 1
+          }
+        ],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-03",
+        "item": "Plain Fresh Water",
+        "facility": "Well",
+        "facility_level_required": 2,
+        "minimum_rv": 8,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Plain Fresh Water",
+            "quantity": 8,
+            "sell_value_batch_home_coins": 368,
+            "unit_sell_value_derived": 46,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2250,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 2,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 16.6667,
+        "method": "standard",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-04",
+        "item": "Plain Fresh Water",
+        "facility": "Well",
+        "facility_level_required": 3,
+        "minimum_rv": 11,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Plain Fresh Water",
+            "quantity": 17,
+            "sell_value_batch_home_coins": 782,
+            "unit_sell_value_derived": 46,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "quick",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Resource Detector",
+            "level": 4
+          }
+        ],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-05",
+        "item": "Deep Rock Spring Water",
+        "facility": "Well",
+        "facility_level_required": 4,
+        "minimum_rv": 13,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Deep Rock Spring Water",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 900,
+            "unit_sell_value_derived": 150,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "standard",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-06",
+        "item": "Deep Rock Spring Water",
+        "facility": "Well",
+        "facility_level_required": 4,
+        "minimum_rv": 13,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Deep Rock Spring Water",
+            "quantity": 9,
+            "sell_value_batch_home_coins": 1350,
+            "unit_sell_value_derived": 150,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "quick",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Resource Detector",
+            "level": 6
+          }
+        ],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-07",
+        "item": "Natural Mineral Spring",
+        "facility": "Well",
+        "facility_level_required": 5,
+        "minimum_rv": 17,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Natural Mineral Spring",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 1500,
+            "unit_sell_value_derived": 250,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "standard",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-08",
+        "item": "Natural Mineral Spring",
+        "facility": "Well",
+        "facility_level_required": 5,
+        "minimum_rv": 17,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Natural Mineral Spring",
+            "quantity": 9,
+            "sell_value_batch_home_coins": 2250,
+            "unit_sell_value_derived": 250,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "quick",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Resource Detector",
+            "level": 7
+          }
+        ],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-09",
+        "item": "Snowmelt Cold Spring",
+        "facility": "Well",
+        "facility_level_required": 6,
+        "minimum_rv": 21,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Snowmelt Cold Spring",
+            "quantity": 6,
+            "sell_value_batch_home_coins": 2310,
+            "unit_sell_value_derived": 385,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "standard",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      },
+      {
+        "recipe_id": "well-10",
+        "item": "Snowmelt Cold Spring",
+        "facility": "Well",
+        "facility_level_required": 6,
+        "minimum_rv": 21,
+        "inputs": [],
+        "outputs": [
+          {
+            "item": "Snowmelt Cold Spring",
+            "quantity": 9,
+            "sell_value_batch_home_coins": 3465,
+            "unit_sell_value_derived": 385,
+            "role": "primary"
+          }
+        ],
+        "workload_units": 2700,
+        "timing_type": "worker_workload",
+        "required_ability_types": [
+          "Water"
+        ],
+        "required_ability_level": 3,
+        "worker_completion_minutes_at_recommended_level": 30,
+        "worker_completion_minutes_at_level_4": 22.5,
+        "method": "quick",
+        "e_mode_fixed_minutes_at_100_percent": 30,
+        "e_mode_fixed_minutes_at_120_percent": 25,
+        "unlock_gates": [
+          {
+            "type": "rv_module_tier",
+            "module": "Resource Detector",
+            "level": 10
+          }
+        ],
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/homeland/stations/well/"
+        ]
+      }
+    ]
+  },
+  "processing_examples": [
+    {
+      "recipe_id": "carousel-mill-wheatmeal",
+      "item": "Wheatmeal",
+      "facility": "Carousel Mill",
+      "facility_level_required": 1,
+      "minimum_rv": 2,
+      "inputs": [
+        {
+          "item": "Wheat",
+          "quantity": 50
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wheatmeal",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 70,
+          "unit_sell_value_derived": 70,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 54,
+      "timing_type": "worker_workload",
+      "fixed_elapsed_seconds": null,
+      "required_ability_types": [
+        "Wind"
+      ],
+      "required_ability_level": null,
+      "unlock_gates": [],
+      "economic_comparison_status": "INPUT_RAW_PRICE_AND_EXACT_WORK_RATE_REQUIRED",
+      "notes": "Source explicitly labels 54 as workload, not a timer; a five-minute figure on the optimizer page is illustrative only. The 50 Wheat input can instead be sold raw, so processing value-added must subtract its raw opportunity cost.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimofrance.com/en/homeland/recettes/",
+        "https://www.aniimoverse.com/guides/homeland"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "AniimoTools Farmland",
+      "url": "https://aniimotools.dev/systems/homeland/stations/farmland/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-28",
+      "scope": "23 source-listed Farmland recipes, inputs, outputs, times/work, work abilities, sale values, environment and unlock gates",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Woodland",
+      "url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-28",
+      "scope": "17 source-listed Woodland methods, seed inputs, crop outputs, Wood Block byproducts, timers, work abilities, sale values, environment and module gates",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Mine",
+      "url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-28",
+      "scope": "7 Mine recipes, primary outputs, Mineral Sand byproducts, workloads, ability levels, worker times, E-mode times and primary sale values",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Well",
+      "url": "https://aniimotools.dev/systems/homeland/stations/well/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-28",
+      "scope": "10 Well methods, outputs, workloads, worker times, E-mode times, sale values and Resource Detector gates",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoFrance recipe index",
+      "url": "https://aniimofrance.com/en/homeland/recettes/",
+      "checked": "2026-12-02",
+      "scope": "Cross-check of recipe names, facility levels, RV labels, output quantities, workload/timer labels and sale prices; 240 displayed methods/cards",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "source_id": "AniimoVerse Homeland guide",
+      "url": "https://www.aniimoverse.com/guides/homeland",
+      "checked": "2026-12-02",
+      "scope": "Full-chain timing interpretation, workload versus timer, raw/processed sale comparison and optimizer assumptions",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoVerse Homeland optimizer",
+      "url": "https://www.aniimoverse.com/homeland-optimizer",
+      "checked": "2026-12-02",
+      "scope": "Joint supply-chain economics, raw input opportunity cost, whole-facility constraints, first-batch lead time and module/note gates",
+      "confidence": "HIGH CONFIDENCE"
+    }
+  ],
+  "open_questions": [
+    "Reconcile the source-specific Farmland counts and all row IDs against the 263-row normalized facility recipe baseline.",
+    "Capture exact seed purchase costs and verify whether the sale-value table is current across all seed/season variants.",
+    "Map all exact worker stages and ability-specific work rates for Farmland and Woodland, including watering, planting, harvesting and any environmental delay.",
+    "Confirm whether Woodland Wood Block byproduct quantities are always generated at the listed rates and capture the byproduct's own sale price.",
+    "Capture Mineral Sand unit sale value separately from the Mine primary-product batch sale value.",
+    "Normalize every Well and Mine worker level, personality, food, player assistance and E-mode completion-time case.",
+    "Normalize the remaining processing facilities and all 263 source recipe rows, including inputs, quantities, workload, output, byproducts, sale values, and recipe-note costs.",
+    "Verify Dream Spark costs and acquisition/consumption action for every Recipe Note; Magic Pumpkin and Memory Lanternfruit are known note-gated seasonal Farmland formulas.",
+    "Add event lifecycle and owned-note state to the availability model so a past season is not conflated with a lost unlock."
+  ]
+}
