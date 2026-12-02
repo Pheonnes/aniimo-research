@@ -53,6 +53,6 @@ The current community catalog identifies 29 functional facility families across 
 
 ## Audit coverage
 
-Focused facility records exist for Farmland, Mine, Well, Woodland and Carousel Mill. The other 24 families remain unaudited at the detailed functional level. Do not infer recipe mechanics, worker slots, workloads or timings from category membership.
+Focused facility records exist for Farmland, Mine, Well, Woodland, Carousel Mill and Crafting Table. The other 23 families remain unaudited at the detailed functional level. Do not infer recipe mechanics, worker slots, workloads or timings from category membership.
 
 Sources: https://aniimoguide.com/homeland/facilities; https://www.aniimoverse.com/guides/homeland
