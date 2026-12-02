@@ -29,6 +29,10 @@ Community-reported progression snapshot, 22 RV levels:
 
 RV22 means facility caps reported earlier can be superseded. Maintain RV unlock, level cap by RV, upgrade cost, purchase cost and placement limits as distinct fields.
 
+## RV appearance is separate from RV progression
+
+The official 26 Nov 2026 update states the largest RV model unlocks at RV16 and RV skin changes become available from RV16. This is a visual-model/skin unlock, not evidence that RV progression ends at 16; the community progression source lists 22 levels.
+
 Modules to audit independently: Kitchen, Ecological, Crafting, Resource Detector, Plant Research, Power, Incubation Reaction, Signal Transmitter/Dispatch and Rest.
 
-Source: https://www.aniimoverse.com/guides/homeland (updated 14 Nov 2026). Community data; live verification required.
+Sources: https://www.aniimoverse.com/guides/homeland (updated 14 Nov 2026); https://store.steampowered.com/news/app/4126040/view/686396970470736784 (official 26 Nov 2026). Community progression data; live verification required.
