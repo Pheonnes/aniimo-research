@@ -18,7 +18,8 @@
     "facility_stock_capacity_by_level",
     "dream_spark_recipe_note_unlocks",
     "recipe_unlock_categories",
-    "power_system"
+    "power_system",
+    "environment_support"
   ],
   "properties": {
     "dataset_id": {
@@ -105,6 +106,9 @@
       "minItems": 5
     },
     "power_system": {
+      "type": "object"
+    },
+    "environment_support": {
       "type": "object"
     }
   },
