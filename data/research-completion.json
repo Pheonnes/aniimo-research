@@ -1,0 +1,93 @@
+{
+  "dataset_id": "aniimo-research-completion",
+  "as_of": "2026-12-02",
+  "status": "IN PROGRESS",
+  "metric_policy": {
+    "headline_metric": "detailed_aniimo_record_coverage",
+    "formula": "number of Aniimo with a structured detailed record / expanded catalogue target",
+    "numerator": 2,
+    "denominator": 265,
+    "percent": 0.75,
+    "rounding": "two decimal places",
+    "interpretation": "Conservative record-coverage proxy, not a claim that 0.75% of every research workstream is complete. A record is counted when a structured detailed record exists; verification quality is tracked separately.",
+    "exclusions": [
+      "Transcribed catalogue index rows are not counted as detailed records.",
+      "A source-reported catalogue count is not proof of complete identity reconciliation.",
+      "Partially verified records count as coverage but not as fully verified records.",
+      "Patch history, Pathfinder, Homeland and other non-species datasets are tracked separately and are not folded into the 265-form denominator."
+    ]
+  },
+  "measured_coverage": {
+    "expanded_catalogue_target": 265,
+    "detailed_aniimo_records_created": 2,
+    "detailed_record_coverage_percent": 0.75,
+    "detailed_records_by_status": {
+      "PARTIALLY VERIFIED": 2,
+      "VERIFIED": 0
+    },
+    "aniilog_index_source_rows_transcribed": 124,
+    "aniilog_index_source_rows_reported": 124,
+    "aniilog_index_transcription_percent": 100,
+    "index_row_partition": {
+      "numbered_main_roster": 86,
+      "whisperwake_roster": 29,
+      "special_or_additional_roster": 9
+    },
+    "index_identity_reconciliation": "IN PROGRESS",
+    "guide_only_records_reported": 18,
+    "guide_only_identity_matches_resolved": null
+  },
+  "workstream_status": [
+    {
+      "workstream": "Catalogue identity and scope",
+      "status": "IN PROGRESS",
+      "evidence": "124 source-index rows transcribed; 265 expanded target reported by Aniimoplay; identity/scope reconciliation outstanding."
+    },
+    {
+      "workstream": "Detailed Aniimo records",
+      "status": "IN PROGRESS",
+      "evidence": "2 structured records: Coraliz and Emberpup; both PARTIALLY VERIFIED."
+    },
+    {
+      "workstream": "Stats, elements, skills, traits and mobility",
+      "status": "IN PROGRESS",
+      "evidence": "Detailed schema exists; only two records extracted; base stats remain null where only level-60 projections exist."
+    },
+    {
+      "workstream": "Evolution and habitats",
+      "status": "IN PROGRESS",
+      "evidence": "Captured for the two detailed records; no complete roster coverage."
+    },
+    {
+      "workstream": "Resonance Training",
+      "status": "IN PROGRESS",
+      "evidence": "Captured for Coraliz and Emberpup only."
+    },
+    {
+      "workstream": "Patch history",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Official Nov 26 patch scope plus provisional community Safari level table recorded."
+    },
+    {
+      "workstream": "Whisperwake Pathfinder",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Pre-patch baseline catalogued; post-patch affected trainers and revised values unresolved."
+    },
+    {
+      "workstream": "Crescent Bay Legendary challenges",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Dreamfoam Ode prerequisites documented; individual challenge identities/objectives not exposed in sources checked."
+    },
+    {
+      "workstream": "Homeland economy and recipes",
+      "status": "CONFLICTING EVIDENCE",
+      "evidence": "Source totals differ (including 783, 640, 240 and 208) and require row-level reconciliation."
+    },
+    {
+      "workstream": "Validation and regression",
+      "status": "IN PROGRESS",
+      "evidence": "Schemas, JSON/status validator, detailed-record validation and regression tests exist; coverage metric is newly established."
+    }
+  ],
+  "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
+}
