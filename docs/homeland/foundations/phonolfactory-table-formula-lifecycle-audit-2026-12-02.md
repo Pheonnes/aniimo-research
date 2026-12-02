@@ -200,13 +200,16 @@ Last updated: 2026-12-02.
 2. **Gold Dust Sachet** — Dried Flowers ×1 + Gold Dust ×1.
 3. **Orange Flower Skin Balm** — Dried Orange Flower ×1 + Aromathyst ×8 + Snowmelt Cold Spring ×6.
 
-The three missing identities each have Normal and Electric execution rows in AniimoTools/AniimoPlay, accounting for **6 method rows**. AniimoCamp's captured section stops after Premium Mixed Perfume at Level 6 and reports top Electric power 90; AniimoTools/AniimoPlay include the seventh RV22 level and top power 105. This is consistent with incomplete RV22-tier capture in AniimoCamp, not proof that the underlying dataset intentionally excludes these recipes.
+The three identities each have Normal and Electric execution rows in AniimoTools/AniimoPlay (six source-native method rows). However, AniimoCamp's station grouping implies 16 records while the accessible text capture exposes only 13 identities. Therefore these six rows are a capture/display ambiguity, not a proven underlying dataset omission, and they are **not added to the net method-row gap** pending a complete source export. AniimoCamp's captured section stops after Premium Mixed Perfume at Level 6 and reports top Electric power 90; AniimoTools/AniimoPlay include the seventh RV22 level and top power 105.
 
-Combined method-row gap localization:
+Phonolfactory's three Level 7 identities are retained as a capture/display ambiguity and excluded from the net total. Current net method-row gap localization:
 - Blazing Stove: 10 rows.
 - Bouncy Brew Keg: 6 rows.
-- Phonolfactory Table: 6 rows.
-- **Total localized: 22 of 83; 61 remain unresolved** across other stations.
+- Pickling Jar: 2 rows.
+- Jukebox Dryer: 4 rows.
+- Joy Wheel Loom: 2 rows.
+- Tidewhisper Sandcastle: 2 rows.
+- **Total localized: 26 of 83; 57 remain unresolved** across other stations.
 
 Sources:
 - AniimoTools Phonolfactory Table, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/
