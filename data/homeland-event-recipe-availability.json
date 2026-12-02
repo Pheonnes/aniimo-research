@@ -1,0 +1,468 @@
+{
+  "dataset_id": "homeland-event-recipe-availability",
+  "as_of": "2026-12-01",
+  "status": "IN PROGRESS",
+  "scope": "Availability overlay for event-limited Homeland crops and facility recipes; not a replacement for the normalized permanent recipe dataset.",
+  "rules": [
+    "Recipe catalogues can retain historical rows after event production is disabled.",
+    "Track event status, recipe production status, note acquisition, input/seed availability, server region and end timestamp separately.",
+    "Do not assume owning a recipe note preserves production after event closure.",
+    "Standard and Electric methods are methods of one recipe identity, not separate unique recipes.",
+    "Facility level, worker ability level, RV/event eligibility and recipe-note ownership are independent gates."
+  ],
+  "events": [
+    {
+      "event_id": "harvest-moon-festival-2026",
+      "name": "Harvest Moon Festival",
+      "type": "Homeland season",
+      "status": "ENDED",
+      "start": "2026-09-16",
+      "end": "2026-10-28",
+      "access": "RV10",
+      "currency": "Moonray Wheat",
+      "production_status": "NOT_PRODUCIBLE_AFTER_EVENT",
+      "notes": "Two seasonal Farmland crops and six processed dishes. Current recipe index labels dishes ended/limited-window; archived planner says recipes cannot be made after closure. Player reports unlocked recipes were removed. Keep historical rows but exclude from current production.",
+      "recipes": [
+        {
+          "recipe_id": "harvest-moon-0",
+          "output": "Moondew Radish",
+          "facility": "Farmland",
+          "inputs": [
+            "Moondew Radish Seeds ×1"
+          ],
+          "recipe_kind": "seasonal_crop",
+          "standard_time": "40 minutes",
+          "output_quantity": 8,
+          "recipe_note": "Recipe Note: Moondew Radish",
+          "unlock": "Opening event quest note",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-1",
+          "output": "Waxing Moon Pepper",
+          "facility": "Farmland",
+          "inputs": [
+            "Waxing Moon Pepper Seeds ×1"
+          ],
+          "recipe_kind": "seasonal_crop",
+          "standard_time": "40 minutes",
+          "output_quantity": 8,
+          "recipe_note": "Recipe Note: Waxing Moon Pepper",
+          "unlock": "Opening event quest note",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-2",
+          "output": "Moondew Radish Slices",
+          "facility": "Blazing Stove",
+          "inputs": [
+            "Moondew Radish ×8",
+            "Rock Candy ×1"
+          ],
+          "recipe_kind": "season_recipe",
+          "standard_time": "3 minutes",
+          "output_quantity": 1,
+          "recipe_note": "Recipe Note: Moondew Radish Slices",
+          "unlock": "Opening event quest note",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-3",
+          "output": "Umbral Hot Pot",
+          "facility": "Blazing Stove",
+          "inputs": [
+            "Moondew Radish ×8",
+            "Waxing Moon Pepper ×8",
+            "Plain Fresh Water ×8"
+          ],
+          "recipe_kind": "season_recipe",
+          "standard_time": "3 minutes",
+          "output_quantity": 1,
+          "recipe_note": "Recipe Note: Umbral Hot Pot",
+          "unlock": "80 Moonray Wheat",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-4",
+          "output": "Roasted Waxing Moon Pepper",
+          "facility": "Claw Game Cooker",
+          "inputs": [
+            "Waxing Moon Pepper ×8",
+            "Sea Salt ×23"
+          ],
+          "recipe_kind": "season_recipe",
+          "standard_time": "3 minutes",
+          "output_quantity": 1,
+          "recipe_note": "Recipe Note: Roasted Waxing Moon Pepper",
+          "unlock": "Opening event quest note",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-5",
+          "output": "Harvest Platter",
+          "facility": "Crafting Table",
+          "inputs": [
+            "Roasted Waxing Moon Pepper ×1",
+            "Moondew Radish Slices ×1"
+          ],
+          "recipe_kind": "season_recipe",
+          "standard_time": "7 minutes",
+          "output_quantity": 1,
+          "recipe_note": "Recipe Note: Harvest Platter",
+          "unlock": "120 Moonray Wheat",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-6",
+          "output": "Umbral Pickle",
+          "facility": "Pickling Jar",
+          "inputs": [
+            "Moondew Radish ×8",
+            "Waxing Moon Pepper ×8",
+            "Cider Vinegar ×1"
+          ],
+          "recipe_kind": "season_recipe",
+          "standard_time": "3 minutes",
+          "output_quantity": 1,
+          "recipe_note": "Recipe Note: Umbral Pickle",
+          "unlock": "80 Moonray Wheat",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "harvest-moon-7",
+          "output": "Umbral Sweet Spicy Sauce",
+          "facility": "Simmering Pot",
+          "inputs": [
+            "Moondew Radish ×8",
+            "Waxing Moon Pepper ×8",
+            "Sea Salt ×23"
+          ],
+          "recipe_kind": "season_recipe",
+          "standard_time": "4 minutes",
+          "output_quantity": 1,
+          "recipe_note": "Recipe Note: Umbral Sweet and Spicy Sauce",
+          "unlock": "80 Moonray Wheat",
+          "status": "ARCHIVED_DISABLED",
+          "electric_method": true,
+          "confidence": "HIGH CONFIDENCE"
+        }
+      ],
+      "recipe_note_economy": {
+        "quest_notes": 4,
+        "paid_notes": 4,
+        "paid_total_moonray_wheat": 360
+      },
+      "sources": [
+        "https://aniimotools.dev/systems/recipes/",
+        "https://aniiland.wintira.win/field-library/harvest-moon",
+        "https://aniimo.kr/en/systems/season1-part1-end-checklist",
+        "https://www.hideoutgacha.com/games/aniimo/homeland-optimizer?a=2&h=8&w=24",
+        "https://www.reddit.com/r/Aniimo/comments/1xh3f24/removal_of_harvest_recipes/",
+        "https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030"
+      ]
+    },
+    {
+      "event_id": "magical-wonder-night-2026",
+      "name": "Magical Wonder Night",
+      "type": "Homeland season",
+      "status": "ACTIVE_AS_OF_2026-12-01",
+      "start": "2026-10-29",
+      "official_end_server_local": "2026-12-10T03:59:00",
+      "timezone_by_region": {
+        "Europe": "UTC+0",
+        "Americas": "UTC-4",
+        "Asia-Pacific": "UTC+8"
+      },
+      "other_end_reports": [
+        "MOANIIMO: 2026-12-10 09:00 KST for season and seed window",
+        "AniimoTools: through 2026-12-09 without time"
+      ],
+      "end_time_status": "CONFLICTING",
+      "access": "RV10 plus Home tutorial Act Seven: Festivals of Astra",
+      "crops": [
+        {
+          "name": "Magic Pumpkin",
+          "facility": "Farmland",
+          "seed_cost": 4,
+          "seed_currency": "Weird Jelly Beans",
+          "yield": 8,
+          "growth": "30 minutes"
+        },
+        {
+          "name": "Memory Lanternfruit",
+          "facility": "Farmland",
+          "seed_cost": 4,
+          "seed_currency": "Weird Jelly Beans",
+          "yield": 8,
+          "growth": "30 minutes"
+        }
+      ],
+      "formula_note_shop": {
+        "shop": "Whimsy Shop",
+        "notes": 7,
+        "total_cost": 600,
+        "currency": "Weird Jelly Beans",
+        "one_time": true,
+        "items": [
+          {
+            "recipe": "Honey-Glazed Pumpkin Cup",
+            "cost": 80
+          },
+          {
+            "recipe": "Magic Pumpkin Lantern",
+            "cost": 80
+          },
+          {
+            "recipe": "Memory Lantern",
+            "cost": 80
+          },
+          {
+            "recipe": "Glowfruit Lantern Set",
+            "cost": 120
+          },
+          {
+            "recipe": "Magic Pumpkin Cake",
+            "cost": 80
+          },
+          {
+            "recipe": "Gleam Fruit Nectar",
+            "cost": 80
+          },
+          {
+            "recipe": "Golden Lantern Pumpkin Soup",
+            "cost": 80
+          }
+        ],
+        "not_listed": [
+          "Sea Salt Roasted Pumpkin",
+          "Candied Lanternfruit"
+        ],
+        "unresolved": "Exact unlock source for these two notes not established."
+      },
+      "recipes": [
+        {
+          "recipe_id": "magical-night-0",
+          "output": "Honey-Glazed Pumpkin Cup",
+          "facility": "Blazing Stove",
+          "inputs": [
+            "Sea Salt Roasted Pumpkin ×1",
+            "Candied Lanternfruit ×1"
+          ],
+          "work_cost": 338,
+          "standard_time": "6 minutes",
+          "electric_time": "5 minutes",
+          "formula_note": "Formula Notes - Honey-Glazed Pumpkin Cup",
+          "note_cost_weird_jelly_beans": 80,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-1",
+          "output": "Magic Pumpkin Cake",
+          "facility": "Blazing Stove",
+          "inputs": [
+            "Magic Pumpkin ×8",
+            "Milled Rice ×1"
+          ],
+          "work_cost": 135,
+          "standard_time": "2 minutes",
+          "electric_time": "2 minutes",
+          "formula_note": "Formula Notes - Magic Pumpkin Cake",
+          "note_cost_weird_jelly_beans": 80,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-2",
+          "output": "Gleam Fruit Nectar",
+          "facility": "Bouncy Brew Keg",
+          "inputs": [
+            "Memory Lanternfruit ×8",
+            "Plain Fresh Water ×8"
+          ],
+          "work_cost": 135,
+          "standard_time": "2 minutes",
+          "electric_time": "2 minutes",
+          "formula_note": "Formula Notes - Gleam Fruit Nectar",
+          "note_cost_weird_jelly_beans": 80,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-3",
+          "output": "Sea Salt Roasted Pumpkin",
+          "facility": "Claw Game Cooker",
+          "inputs": [
+            "Magic Pumpkin ×8",
+            "Sea Salt ×23"
+          ],
+          "work_cost": 135,
+          "standard_time": "2 minutes",
+          "electric_time": "2 minutes",
+          "formula_note": null,
+          "note_cost_weird_jelly_beans": null,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-4",
+          "output": "Glowfruit Lantern Set",
+          "facility": "Crafting Table",
+          "inputs": [
+            "Memory Lantern ×1",
+            "Magic Pumpkin Lantern ×1"
+          ],
+          "work_cost": 243,
+          "standard_time": "4 minutes",
+          "electric_time": "3 minutes",
+          "formula_note": "Formula Notes - Glowfruit Lantern Set",
+          "note_cost_weird_jelly_beans": 120,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-5",
+          "output": "Magic Pumpkin Lantern",
+          "facility": "Crafting Table",
+          "inputs": [
+            "Magic Pumpkin ×8"
+          ],
+          "work_cost": 68,
+          "standard_time": "1 minute",
+          "electric_time": "54 seconds",
+          "formula_note": "Formula Notes - Magic Pumpkin Lantern",
+          "note_cost_weird_jelly_beans": 80,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-6",
+          "output": "Memory Lantern",
+          "facility": "Crafting Table",
+          "inputs": [
+            "Memory Lanternfruit ×8",
+            "Cotton Thread ×1"
+          ],
+          "work_cost": 135,
+          "standard_time": "2 minutes",
+          "electric_time": "2 minutes",
+          "formula_note": "Formula Notes - Memory Lantern",
+          "note_cost_weird_jelly_beans": 80,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-7",
+          "output": "Candied Lanternfruit",
+          "facility": "Pickling Jar",
+          "inputs": [
+            "Memory Lanternfruit ×8",
+            "Rock Candy ×1"
+          ],
+          "work_cost": 203,
+          "standard_time": "3 minutes",
+          "electric_time": "3 minutes",
+          "formula_note": null,
+          "note_cost_weird_jelly_beans": null,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        },
+        {
+          "recipe_id": "magical-night-8",
+          "output": "Golden Lantern Pumpkin Soup",
+          "facility": "Simmering Pot",
+          "inputs": [
+            "Magic Pumpkin ×8",
+            "Memory Lanternfruit ×8",
+            "Plain Fresh Water ×8"
+          ],
+          "work_cost": 203,
+          "standard_time": "3 minutes",
+          "electric_time": "3 minutes",
+          "formula_note": "Formula Notes - Lantern Pumpkin Soup",
+          "note_cost_weird_jelly_beans": 80,
+          "facility_level": "1 (Season Recipe patch)",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "confidence": "HIGH CONFIDENCE"
+        }
+      ],
+      "facility_level_rule": "After the 2026-11-05 patch, Level 1 facilities can run Season Recipes. This is facility upgrade level, not RV1 or worker ability level. Season still requires RV10 and tutorial. E-mode remains separately gated by RV12, Power Module, Generator and grid.",
+      "sources": [
+        "https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030",
+        "https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04",
+        "https://aniimotools.dev/systems/recipes/",
+        "https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes",
+        "https://aniimocamp.com/season-tools/"
+      ]
+    },
+    {
+      "event_id": "starflash-spud-buddies-assemble-2026",
+      "name": "Starflash Event, Spud Buddies Assemble",
+      "type": "Collaboration",
+      "status": "ACTIVE_AS_OF_2026-12-01",
+      "regional_end": {
+        "APAC": "2026-12-09",
+        "Europe": "2026-12-10",
+        "Americas": "2026-12-10"
+      },
+      "recipe": {
+        "output": "Captain Spud",
+        "facility": "Farmland",
+        "input": "Sweet Potato Seed ×1",
+        "yield": 5,
+        "growth_time": "800 seconds (13m20s)",
+        "note_aliases": [
+          "Recipe Note: Sweet Potato",
+          "Recipe Note: Little Sweet Potato"
+        ],
+        "note_acquisition": "RedNote/Xiaohongshu participation, approved post and redemption code",
+        "seed_shop_price": "1 Home Coin",
+        "seed_expiry": "Event end",
+        "status": "ACTIVE_LIMITED_WINDOW",
+        "region_note": "Region-specific; APAC cutoff is a day earlier than Europe/Americas."
+      },
+      "sources": [
+        "https://aniimo.gamevault.in/en/season/archive/starflash-event-spud-buddies-assemble/",
+        "https://www.aniimopocket.com/items/sweet-potato-seed/",
+        "https://www.aniimopocket.com/items/captain-spud/",
+        "https://www.aniimopocket.com/items/recipe-note-sweet-potato/",
+        "https://aniimocamp.com/library/system-recipes/"
+      ]
+    }
+  ],
+  "findings": [
+    "Exclude ended event recipes from current producible totals and permanent production optimization.",
+    "Event note ownership does not guarantee recipe availability after the event; Harvest Moon is the clearest observed case.",
+    "The Nov 5 Level 1 facility patch changes facility tier only; it does not unlock notes or extend event windows.",
+    "Do not inflate unique recipe counts by counting Electric variants as independent recipes.",
+    "468 current AniimoTools method rows and older 385/263/254/201 counts have different scopes."
+  ],
+  "open_questions": [
+    "Verify exact Magical Wonder Night cutoff in-client by server; sources disagree on displayed end time.",
+    "Find exact acquisition route for Sea Salt Roasted Pumpkin and Candied Lanternfruit notes.",
+    "Verify persistence/removal of owned Harvest Moon notes and remaining inventory after closure.",
+    "Audit the full current 468-row recipe catalogue and all event archives for other event-limited Homeland recipes."
+  ]
+}
