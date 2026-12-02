@@ -279,3 +279,44 @@ Evidence:
 - Aniimo Camp recipes: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
+
+
+## Blazing Stove — station-level source-native row reconciliation — 2026-12-02
+
+This is the first fully enumerated station-level localization of the 468-vs-385 source method-row difference.
+
+| Source | Blazing Stove identities / rows | Interpretation |
+|---|---:|---|
+| AniimoTools facility detail | 21 active formulas | Current facility count; includes 2 Magical Wonder Night limited-window formulas and the 3 RV22/Lv6 formulas |
+| AniimoTools Home Recipes index | 46 method rows | 23 identities × Normal/Electric; 21 active + 2 archived Harvest Moon identities |
+| AniimoPlay facility detail / recipe index | 23 recipe identities | 21 current + 2 archived Harvest Moon; six facility levels, RV22/Lv6, power 15→90 |
+| Aniiland Planner 3.1.7 | 23 recipe identities | 21 current + 2 archived Harvest Moon; 2 Magical Night formulas |
+| AniimoCamp Home Recipes | 18 identities / 36 method rows | 16 current + 2 archived; Normal and Electric are separate method rows |
+
+### Five current formulas missing from the AniimoCamp station section
+
+1. Honey-Glazed Pumpkin Cup — Lv2, Magical Wonder Night seasonal Formula Notes.
+2. Magic Pumpkin Cake — Lv2, Magical Wonder Night seasonal Formula Notes.
+3. Cranberry Soft Cake — Lv6, RV22.
+4. Orange Flower Rice Drink — Lv6, RV22, premium Formula Notes.
+5. Shredded Coconut Cake — Lv6, RV22.
+
+Each missing identity has both Normal and Electric execution rows in the source-native method tables. Therefore the five omitted identities account for **10 of the 83 method-row gap** between AniimoTools (468) and AniimoCamp (385). The remaining **73 method rows** are not yet localized and require station-by-station reconciliation.
+
+### Independent corroboration of incomplete AniimoCamp tier data
+
+AniimoCamp's Blazing Stove section lists Electric draw from 15 at Lv1 up to 75 at its top tier. AniimoTools and AniimoPlay list six levels, RV22/Lv6, and draw rising to 90. The missing three Lv6 formulas and the 75-vs-90 power ceiling are consistent with an incomplete/older Blazing Stove data slice in AniimoCamp; do not use its 18-identity count as the complete current formula catalogue.
+
+### Source-native row semantics
+
+Do not compare 468 and 385 as unique formula counts. Both pages count Normal and Electric execution variants separately. Compare identities after collapsing execution method, while preserving the two source-native method rows in the raw manifest. Current formula count remains 21; archived Harvest Moon identities remain separate historical rows.
+
+Sources:
+- AniimoTools recipe index: https://aniimotools.dev/systems/recipes/
+- AniimoTools Blazing Stove: https://aniimotools.dev/systems/homeland/stations/blazing-stove/
+- AniimoPlay Blazing Stove: https://aniimoplay.com/homeland/facilities/blazing-stove
+- AniimoPlay recipe index: https://aniimoplay.com/homeland/recipes
+- Aniiland cooking recipes, Planner 3.1.7: https://aniiland.pages.dev/field-library/recipes-cooking
+- AniimoCamp Home Recipes: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
