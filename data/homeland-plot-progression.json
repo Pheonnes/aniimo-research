@@ -1,0 +1,343 @@
+{
+  "dataset_id": "homeland-plot-progression",
+  "as_of": "2026-12-02",
+  "status": "PARTIALLY VERIFIED",
+  "scope": {
+    "definition": "Maximum placeable Farmland and Woodland plot counts at each RV level, not the number a player has actually purchased, placed, upgraded or staffed.",
+    "excluded_from_plot_totals": [
+      "Mines",
+      "Wells",
+      "Aniimo-material facilities",
+      "environmental support utilities",
+      "processing facilities"
+    ],
+    "distinction": "RV plot capacity, RV-upgrade placement requirements, facility-level unlocks, actual owned/placed plots and production capacity are separate mechanics."
+  },
+  "progression_pattern": {
+    "farmland": "Starts at 4 at RV1; +2 per RV from RV2 through RV19; no increase at RV20 or RV21; +2 at RV22.",
+    "woodland": "Unavailable at RV1; starts at 3 at RV2; +1 per RV from RV3 through RV19; no increase at RV20 or RV21; +1 at RV22.",
+    "plateau": "RV20 and RV21 preserve the RV19 caps of 40 Farmland and 20 Woodland.",
+    "endgame": "RV22 raises caps to 42 Farmland and 21 Woodland, 63 combined growable plots.",
+    "confidence": "HIGH CONFIDENCE",
+    "calculation": "Direct differences calculated from the 22-level source capacity table."
+  },
+  "rv_levels": [
+    {
+      "rv_level": 1,
+      "farmland_max_placements": 4,
+      "farmland_change_from_previous_rv": null,
+      "woodland_max_placements": null,
+      "woodland_change_from_previous_rv": null,
+      "total_growable_plots": 4
+    },
+    {
+      "rv_level": 2,
+      "farmland_max_placements": 6,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 3,
+      "woodland_change_from_previous_rv": 3,
+      "total_growable_plots": 9
+    },
+    {
+      "rv_level": 3,
+      "farmland_max_placements": 8,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 4,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 12
+    },
+    {
+      "rv_level": 4,
+      "farmland_max_placements": 10,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 5,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 15
+    },
+    {
+      "rv_level": 5,
+      "farmland_max_placements": 12,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 6,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 18
+    },
+    {
+      "rv_level": 6,
+      "farmland_max_placements": 14,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 7,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 21
+    },
+    {
+      "rv_level": 7,
+      "farmland_max_placements": 16,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 8,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 24
+    },
+    {
+      "rv_level": 8,
+      "farmland_max_placements": 18,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 9,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 27
+    },
+    {
+      "rv_level": 9,
+      "farmland_max_placements": 20,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 10,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 30
+    },
+    {
+      "rv_level": 10,
+      "farmland_max_placements": 22,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 11,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 33
+    },
+    {
+      "rv_level": 11,
+      "farmland_max_placements": 24,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 12,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 36
+    },
+    {
+      "rv_level": 12,
+      "farmland_max_placements": 26,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 13,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 39
+    },
+    {
+      "rv_level": 13,
+      "farmland_max_placements": 28,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 14,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 42
+    },
+    {
+      "rv_level": 14,
+      "farmland_max_placements": 30,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 15,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 45
+    },
+    {
+      "rv_level": 15,
+      "farmland_max_placements": 32,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 16,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 48
+    },
+    {
+      "rv_level": 16,
+      "farmland_max_placements": 34,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 17,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 51
+    },
+    {
+      "rv_level": 17,
+      "farmland_max_placements": 36,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 18,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 54
+    },
+    {
+      "rv_level": 18,
+      "farmland_max_placements": 38,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 19,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 57
+    },
+    {
+      "rv_level": 19,
+      "farmland_max_placements": 40,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 20,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 60
+    },
+    {
+      "rv_level": 20,
+      "farmland_max_placements": 40,
+      "farmland_change_from_previous_rv": 0,
+      "woodland_max_placements": 20,
+      "woodland_change_from_previous_rv": 0,
+      "total_growable_plots": 60
+    },
+    {
+      "rv_level": 21,
+      "farmland_max_placements": 40,
+      "farmland_change_from_previous_rv": 0,
+      "woodland_max_placements": 20,
+      "woodland_change_from_previous_rv": 0,
+      "total_growable_plots": 60
+    },
+    {
+      "rv_level": 22,
+      "farmland_max_placements": 42,
+      "farmland_change_from_previous_rv": 2,
+      "woodland_max_placements": 21,
+      "woodland_change_from_previous_rv": 1,
+      "total_growable_plots": 63
+    }
+  ],
+  "facility_level_unlocks": {
+    "farmland": {
+      "1": 1,
+      "2": 2,
+      "3": 5,
+      "4": 7,
+      "5": 9,
+      "6": 12,
+      "7": 16,
+      "8": 21
+    },
+    "woodland": {
+      "1": 2,
+      "2": 4,
+      "3": 7,
+      "4": 11,
+      "5": 14,
+      "6": 18
+    },
+    "note": "Facility level availability is independent of the plot-count progression. These unlock RVs are separately recorded in homeland-recipe-unlock-progression.json."
+  },
+  "upgrade_gate_requirements_sample": [
+    {
+      "target_rv": 2,
+      "farmland_plots": 4,
+      "woodland_plots": null,
+      "other_plot_requirements": [],
+      "quest": "The Wondrous RV"
+    },
+    {
+      "target_rv": 3,
+      "farmland_plots": 6,
+      "woodland_plots": 3,
+      "other_plot_requirements": [],
+      "quest": "Together with Aniimo"
+    },
+    {
+      "target_rv": 4,
+      "farmland_plots": 8,
+      "woodland_plots": 4,
+      "other_plot_requirements": [
+        {
+          "facility": "Mine",
+          "count": 2
+        }
+      ],
+      "quest": "Richer Yields"
+    },
+    {
+      "target_rv": 19,
+      "farmland_plots": 38,
+      "woodland_plots": 19,
+      "other_plot_requirements": [],
+      "habitability": 19000,
+      "title": "Wayfarer III"
+    },
+    {
+      "target_rv": 20,
+      "farmland_plots": 40,
+      "woodland_plots": 20,
+      "other_plot_requirements": [
+        {
+          "facility": "Mine",
+          "count": 10
+        }
+      ],
+      "habitability": 20000,
+      "quest": "Lucky Gift"
+    },
+    {
+      "target_rv": 21,
+      "farmland_plots": null,
+      "woodland_plots": null,
+      "other_plot_requirements": [],
+      "habitability": 22000,
+      "title": "Trailblazer I",
+      "quest": "RV to the Future"
+    },
+    {
+      "target_rv": 22,
+      "farmland_plots": 40,
+      "farmland_required_facility_level": 8,
+      "woodland_plots": null,
+      "other_plot_requirements": [
+        {
+          "facility": "Well",
+          "count": 4
+        }
+      ],
+      "habitability": 24000
+    }
+  ],
+  "interpretation_cautions": [
+    "Do not infer that the max placement count is a mandatory upgrade requirement; use the separately recorded gate fields.",
+    "The RV22 gate asks for 40 Farmland plots at facility level 8, while the post-upgrade RV22 placement cap is 42 Farmland. The gate is evaluated before the new RV22 capacity is granted.",
+    "RV20 and RV21 are genuine plot-capacity plateaus in the current source table, not missing data.",
+    "More plots do not guarantee equivalent throughput: facility level, recipe unlocks, Aniimo workers, food/energy, inputs, temperature, light, power and hauling may bind first.",
+    "The dataset does not claim every plot is purchased, placed, upgraded or usable on an individual account."
+  ],
+  "sources": [
+    {
+      "source_id": "aniiland-facility-unlocks",
+      "url": "https://aniiland.pages.dev/field-library/facility-unlocks",
+      "checked": "2026-12-02",
+      "source_updated": "2026-10-31",
+      "version": "Planner 3.1.7",
+      "scope": "Complete RV1-RV22 max placement table; author reports in-game testing, screenshots and game descriptions.",
+      "evidence_type": "community_reference_with_in_game_observation",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "aniimoguide-rv-levels",
+      "url": "https://aniimoguide.com/homeland/rv-levels",
+      "checked": "2026-12-02",
+      "source_updated": "2026-11-23",
+      "build": "1.1.3846247",
+      "scope": "RV1-RV22 progression, placement counts, next-RV gates and level unlocks; explicit RV19-RV22 checks cross-match.",
+      "evidence_type": "game_data_extraction",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "aniimoplay-rv-levels",
+      "url": "https://aniimoplay.com/homeland/rv-levels",
+      "checked": "2026-12-02",
+      "source_updated": "2026-10-29",
+      "build": "1.1.3846247",
+      "scope": "Independent RV1-RV22 progression and placement table; RV1-RV4 and RV22 cross-check.",
+      "evidence_type": "game_data_extraction",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "aniimotools-rv-levels",
+      "url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+      "checked": "2026-12-02",
+      "scope": "RV19-RV22 gate and plot-capacity deltas; corroborates RV19 +2/+1, RV20 plateau and RV22 +2/+1.",
+      "evidence_type": "community_game_data_reference",
+      "confidence": "HIGH CONFIDENCE"
+    }
+  ],
+  "cross_dataset_reference": "data/homeland-recipe-unlock-progression.json",
+  "next_research": "Capture every RV upgrade gate (not only sampled milestones), verify the live client after subsequent patches, and model plot capacity against formula-specific crop/tree schedules, climate coverage and staffing."
+}
