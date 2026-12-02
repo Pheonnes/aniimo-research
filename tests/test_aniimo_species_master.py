@@ -42,7 +42,7 @@ class AniimoSpeciesMasterTests(unittest.TestCase):
         names = {x["form_name"] for x in emberpup["forms"]}
         self.assertIn("Timberline Form", names)
         self.assertIn("Mountain Woods Form", names)
-        self.assertEqual(emberpup["evidence"]["forms"]["status"], "CONFLICTING")
+        self.assertEqual(emberpup["evidence"]["forms"]["status"], "CONFLICTING EVIDENCE")
 
     def test_form_count_units_remain_source_specific(self):
         sources = FORMS["morphology_snapshots"]
