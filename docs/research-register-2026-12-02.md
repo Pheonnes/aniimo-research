@@ -192,3 +192,33 @@ Sources:
    - Community patch digest; accessed 2026-12-02. Explicitly notes that affected Pathfinder Challenges are not named in the official notice.
 
 The formal Pathfinder workstream remains PARTIALLY VERIFIED overall; the post-November-26 affected-trainer mapping remains BLOCKED. No current values have been inferred from the old snapshot.
+
+## Bubbeep detailed record and source-conflict ledger — 2026-12-02
+
+Added the third structured detailed Aniimo record: Bubbeep Basic Form (local Whisperwake No.009; AniimoVerse global No.088). The record contains six base stats, a separate Level-60 projection, three skills with Might/EP/cooldown/effects, trait, mobility, Swim Lv.1, Homeland Grass/Water Lv.1, evolution, Crescent Bay habitat, and all seven Resonance Training stages/21 training levels.
+
+The current 450 base-stat block is supported by AniimoGuide's build 1.1.3846247 transcription and AniimoWiki.dev. A 2026-09-21 AniimoVerse-derived snapshot reports 467; retained as historical conflict, not silently overwritten. Additional conflicts preserved: Bubble Energy tick 4s versus 3s; Bubble Drift versus Cloud Float; current skill labels versus older Baa-Baa Healbubb/Baa-Baa Sweetbubb; Crescent Bay spawn counts 105 versus 97; and different Resonance gates across per-Aniimo profiles. No client verification is claimed.
+
+Bubbeep's profile-specific Resonance gates are 25/35/45/50/55/60. Coraliz and Emberpup each show 35/35/40/50/60/65. The data model must store Resonance requirements per Aniimo; the general table must not be applied universally.
+
+Sources: [AniimoGuide Bubbeep](https://aniimoguide.com/aniidex/bubbeep) (build 1.1.3846247; updated 2026-10-29); [AniimoWiki.dev Bubbeep](https://aniimowiki.dev/aniimo/bubbeep/); [AniimoVerse Bubbeep](https://www.aniimoverse.com/aniilog/bubbeep); [Aniimo.cc historical snapshot](https://aniimo.cc/aniimo/bubbeep) (reviewed 2026-09-21); [AniimoCodes pathfinding](https://aniimocodes.wiki/pathfinding/) (2026-09-05).
+
+## Skill count unit reconciliation — 2026-12-02
+
+The previous 355-versus-605 interpretation is corrected. AniimoVerse's dedicated page shows 355 unique named catalogue rows, with disjoint tabs of 282 Combat + 53 Ultimate + 20 Innate = 355. The 605 figure appears separately on the AniimoVerse home page with 124 Aniimo and 9 elements; its most likely unit is per-Aniimo skill assignments, not unique named records.
+
+This interpretation is provisionally supported by the historical AniimoCodes table: 459 Aniimo+Skill rows across 94 Aniimo. The average is 4.883 assignments per Aniimo, compared with 605/124 = 4.879 for the current header (difference 0.004). Direct summation of the 355 skill rows' user counts is still required to confirm 605.
+
+A separate identifier discrepancy remains: AniimoTools lists 384 ability records across 120 Aniimo (189 Physical, 146 Magical, 49 Support), while AniimoWiki.dev lists 385 skill IDs across 120 Aniimo (189 Physical, 146 Magical, 50 Support). The extra Support ID is unresolved. Aniimo.cc's 481 entries across 98 roster records are retained as another assignment-style source scope.
+
+New files: `data/skill-count-reconciliation.json`, `schemas/skill-count-reconciliation.schema.json`, and `docs/skill-count-reconciliation.md`. The validator now tests category arithmetic, assignment averages, the unresolved Support ID, and the prohibition on collapsing distinct counting units.
+
+Sources: [AniimoVerse skills](https://www.aniimoverse.com/skills); [AniimoVerse home](https://www.aniimoverse.com/); [AniimoTools skills](https://aniimotools.dev/db/skills/) (updated 2026-11-26); [AniimoWiki.dev skills](https://aniimowiki.dev/skills/); [AniimoCodes skills](https://aniimocodes.wiki/skills/) (2026-09-05); [Aniimo.cc about](https://aniimo.cc/legal/about-us).
+
+## Coverage recalculation — 2026-12-02 (current)
+
+Detailed Aniimo records: **3/265 = 1.13%**. This is detailed-record coverage only, not overall project completion. Record status counts: 2 PARTIALLY VERIFIED and 1 CONFLICTING EVIDENCE. Aniilog source-index transcription remains **124/124 = 100%**, while identity reconciliation remains IN PROGRESS. The 18 guide-only records remain separately tracked and are not added to the 265 denominator.
+
+## CI validator correction — 2026-12-02
+
+A failing Actions run exposed non-research operational labels stored under generic `status` keys in the Homeland production/economy dataset (for example, sale availability, recipe-note listing and time-bounded gate state). These are not research verification statuses. The dataset now uses semantic keys `availability_status`, `gate_status` and `listing_status`; formal `status` values remain restricted to the research evidence vocabulary. Regression tests cover the correction. CI rerun is pending after this batch.
