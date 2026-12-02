@@ -14,6 +14,7 @@
 - [Mine](facilities/mine.md)
 - [Well](facilities/well.md)
 - [Woodland](facilities/woodland.md)
+- [Carousel Mill](facilities/carousel-mill.md)
 
 ## Recipes and production
 - [Recipe Notes — Dream Spark Unlocks](recipes/recipe-notes-dream-sparks.md)
