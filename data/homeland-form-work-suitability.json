@@ -141,7 +141,11 @@
       ],
       "acquisition_note": "Early-game wild/basic form",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://www.aniimoverse.com/guides/homeland-staffing",
+        "https://aniimotools.dev/aniidex/emberpup"
+      ]
     },
     {
       "form_id": "emberpup-highland",
@@ -168,7 +172,11 @@
       ],
       "acquisition_note": "Regional form adds Earth while retaining Fire and Hauling",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://www.aniimoverse.com/guides/homeland-staffing",
+        "https://www.aniimo.gg/aniimo/emberpup-1005101/"
+      ]
     },
     {
       "form_id": "coraliz-basic",
@@ -195,7 +203,10 @@
       ],
       "acquisition_note": "Crescent Bay / Whisperwake access",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://www.aniimoverse.com/aniilog/coraliz"
+      ]
     },
     {
       "form_id": "coraliz-rainfall",
@@ -217,7 +228,10 @@
       ],
       "acquisition_note": "Rainfall form; loses Water and drops Earth/Hauling levels",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://gamewith.ai/aniimo/en/aniimo/coraliz-rainfall-form"
+      ]
     },
     {
       "form_id": "stellarys-basic",
@@ -239,7 +253,10 @@
       ],
       "acquisition_note": "Forest of Falling Stars",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimolab.com/form/1001200/"
+      ]
     },
     {
       "form_id": "stellarys-rainfall",
@@ -266,7 +283,10 @@
       ],
       "acquisition_note": "Rainfall adds Water",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://gamewith.ai/aniimo/en/aniimo/stellarys-rainfall-form"
+      ]
     },
     {
       "form_id": "stellarys-prismana",
@@ -293,7 +313,11 @@
       ],
       "acquisition_note": "Regional Prismana Flow / Pact / event egg",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimolab.com/form/1001200/",
+        "https://www.aniimoverse.com/guides/homeland-staffing"
+      ]
     },
     {
       "form_id": "luminelle-basic",
@@ -315,7 +339,10 @@
       ],
       "acquisition_note": "Evolve Veilfloat; Tideblossom Coast",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimolab.com/form/1014300/"
+      ]
     },
     {
       "form_id": "luminelle-rainfall",
@@ -342,7 +369,10 @@
       ],
       "acquisition_note": "Rainfall adds Water",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimolab.com/form/1014301/"
+      ]
     },
     {
       "form_id": "luminelle-prismana",
@@ -369,7 +399,10 @@
       ],
       "acquisition_note": "Regional Prismana Flow / Pact / egg",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimolab.com/form/1014300/"
+      ]
     },
     {
       "form_id": "lunara-special-starter",
@@ -391,7 +424,10 @@
       ],
       "acquisition_note": "Choose at opening story; special, not Legendary stage",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimotools.dev/guides/starters/"
+      ]
     },
     {
       "form_id": "helion-special-starter",
@@ -413,7 +449,10 @@
       ],
       "acquisition_note": "Choose at opening story; special, not Legendary stage",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimotools.dev/guides/starters/"
+      ]
     },
     {
       "form_id": "irisalis-legendary",
@@ -435,7 +474,11 @@
       ],
       "acquisition_note": "Legendary Journey: Student I + 99 Petals + Legendary Aniipod + Rift encounter",
       "status": "PARTIALLY VERIFIED",
-      "confidence": "HIGH CONFIDENCE"
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://lum.gg/aniimo/irisalis",
+        "https://www.aniimo.com/newslist/detail/100145"
+      ]
     }
   ],
   "source_scope": [
