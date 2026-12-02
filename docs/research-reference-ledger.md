@@ -38,7 +38,7 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 - Wikily's 201 is not directly comparable to 262/263: it explicitly normalizes each recipe to one card while exposing Aniimo-work, Electric and Quick methods. A 201 unique-card catalogue can coexist with a larger count of method/facility rows, but the exact mapping is not yet proven.
 - AniimoVerse's 783 vs 640: difference 143; 640/783 = 81.74%; 783 is 22.34% higher than 640. The page does not define the two counters, so neither should be silently selected as canonical.
 - Metabot's 39 hand-crafting recipes are a separate category from its 263 facility recipe rows. Do not add unless the requested metric explicitly includes hand-crafting.
-- Metabot's eight displayed job-group counts sum to 215 ability memberships (62+48+37+21+19+14+8+6), not 215 unique recipe rows. Do not subtract this from 263. Farmland demonstrates the mismatch: 26 recipe rows but 25 job memberships; some rows require multiple jobs and others display no job. Model jobs as many-to-many links to recipe rows, not as a one-row-per-job count.
+- Metabot's eight displayed job-group counts sum to 215 populated job memberships, not unique recipe rows or full game staffing coverage. Exact extraction-row arithmetic: 263 rows = 211 rows with a populated job field + 52 dash rows; 215 memberships = 211 populated rows +4 extra memberships from multi-job Farmland Wheat/Captain Spud/Quick Wheat. The 52 dashes are Farmland 5, Woodland 1, Well 10, Bouncy Brew Keg 20 and Phonolfactory Table 16. AniimoTools confirms Water/Perfumery and Farmland/Woodland abilities omitted by Metabot, so its 215 is incomplete game staffing evidence.
 
 ### Worker profiles and ability memberships
 - AniimoVerse reports 261 exact-form worker profiles across 13 abilities.
@@ -85,7 +85,7 @@ AniimoCamp's 385 count is a method-row count: its page visibly separates normal 
 
 ### Formula ability conflicts
 
-AniimoVerse's facility-wide list gives Farmland and Woodland Grass/Water/Dark/Earth, but Metabot's Farmland formula summary and AniimoGuide/Aniimoplay recipe rows show Grass/Dark/Earth only; no Water is listed. AniimoVerse lists Water for Well and Bouncy Brew Keg, while Metabot's recipe rows show a dash in the job column. These conflicts require current in-game Ability Distribution validation; facility-wide lists must not be substituted for formula-level requirements.
+AniimoTools' current in-game-checked station pages confirm Grass/Water/Earth/Dark for Farmland and Woodland, Water for Well and Bouncy Brew Keg, and Perfumery for Phonolfactory Table. Metabot's job column omits some of these, so the Metabot dashes are incomplete source fields. The exact per-recipe ability stages still require row-level mapping and client validation.
 
 ### Newly confirmed individual outputs
 
@@ -110,7 +110,7 @@ E-mode fixed timers can outperform a worker of exactly the required level, but a
 
 AniimoPocket's [Home builder](https://www.aniimopocket.com/homeland/builder/) reports 9×9 climate coverage, 11×11 Generator range, 7×7 Power Pole range, overlap-based grid links, and graded off-target climate speed (80% one step off, 50% two steps, 20% further away). It says some light-gated recipes can stop without light. AniimoVerse's guide says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements from other conditions. Retain source-specific rule types until formula rows are mapped.
 
-Metabot's Mine page lists seven outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln uses Mineral Sand, but Mineral Sand is absent from those seven recipe outputs. Its source/byproduct path remains unresolved and must not be invented.
+Metabot's Mine page lists seven primary recipe outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. AniimoTools' current Mine table confirms Mineral Sand as a secondary output/byproduct of every recipe; it is also obtainable from Dirt Mounds. It is not an eighth recipe.
 
 
 ## AniimoTools in-game station source added — 2026-12-02
@@ -152,3 +152,8 @@ AniimoTools' reported work-type pool sizes include Water 50, Wind 47, Artisanshi
 ### Sunlamp placement limit conflict
 
 AniimoVerse's 2026-11-14 guide says one Sunlamp per Homeland. AniimoTools' page checked in-game 2026-11-27 reports placement limits of 1 at RV9, 2 at RV13 and 3 at RV19. Preserve both source values and require a current client check before using a Sunlamp cap in a layout or optimization model.
+
+
+### Sunlamp and facility staffing corrections
+
+The AniimoTools source is newer than the AniimoVerse staffing guide for station work types. Use it to correct the interpretation of Metabot's dashes: they are missing work-type fields, not proof that no worker is needed. Keep the 215 total as a source-specific extraction count only. The Sunlamp placement limit remains conflicting: AniimoVerse says one, AniimoTools reports up to three at RV19.
