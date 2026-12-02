@@ -27,8 +27,8 @@
       },
       "processing": {
         "reported_recipe_rows": null,
-        "transcribed_rows": 1,
-        "completeness": "SAMPLE ONLY; full processing facilities not yet normalized"
+        "transcribed_rows": 8,
+        "completeness": "Eight chain-stage samples transcribed from Woodworking Bench and Chimney Kiln; full 468 method catalogue not yet normalized."
       }
     },
     "important_limits": [
@@ -2714,40 +2714,275 @@
   },
   "processing_examples": [
     {
-      "recipe_id": "carousel-mill-wheatmeal",
-      "item": "Wheatmeal",
-      "facility": "Carousel Mill",
-      "facility_level_required": 1,
-      "minimum_rv": 2,
+      "recipe_id": "woodworking-bench-rough-lumber",
+      "item": "Rough Lumber",
+      "facility": "Woodworking Bench",
+      "facility_level_required": null,
+      "minimum_rv": null,
       "inputs": [
         {
-          "item": "Wheat",
-          "quantity": 50
+          "item": "Wood Block",
+          "quantity": 8
         }
       ],
       "outputs": [
         {
-          "item": "Wheatmeal",
+          "item": "Rough Lumber",
           "quantity": 1,
-          "sell_value_batch_home_coins": 70,
-          "unit_sell_value_derived": 70,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
           "role": "primary"
         }
       ],
-      "workload_units": 54,
+      "workload_units": 34,
       "timing_type": "worker_workload",
-      "fixed_elapsed_seconds": null,
-      "required_ability_types": [
-        "Wind"
-      ],
-      "required_ability_level": null,
+      "required_ability_level": 2,
+      "worker_completion_minutes_at_required_level": 0.5666666666666667,
+      "worker_completion_seconds_at_level_4": 8.5,
+      "e_mode_fixed_seconds_at_100_percent": 27,
       "unlock_gates": [],
-      "economic_comparison_status": "INPUT_RAW_PRICE_AND_EXACT_WORK_RATE_REQUIRED",
-      "notes": "Source explicitly labels 54 as workload, not a timer; a five-minute figure on the optimizer page is illustrative only. The 50 Wheat input can instead be sold raw, so processing value-added must subtract its raw opportunity cost.",
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
-        "https://aniimofrance.com/en/homeland/recettes/",
-        "https://www.aniimoverse.com/guides/homeland"
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "woodworking-bench-standard-planks",
+      "item": "Standard Planks",
+      "facility": "Woodworking Bench",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Rough Lumber",
+          "quantity": 8
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Standard Planks",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 34,
+      "timing_type": "worker_workload",
+      "required_ability_level": 2,
+      "worker_completion_minutes_at_required_level": 0.5666666666666667,
+      "worker_completion_seconds_at_level_4": 8.5,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "woodworking-bench-laminated-beams",
+      "item": "Laminated Beams",
+      "facility": "Woodworking Bench",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Standard Planks",
+          "quantity": 8
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Laminated Beams",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 41,
+      "timing_type": "worker_workload",
+      "required_ability_level": 3,
+      "worker_completion_minutes_at_required_level": 0.6833333333333333,
+      "worker_completion_seconds_at_level_4": 13.666666666666666,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "woodworking-bench-densified-timber",
+      "item": "Densified Timber Component",
+      "facility": "Woodworking Bench",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Laminated Beams",
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Densified Timber Component",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 41,
+      "timing_type": "worker_workload",
+      "required_ability_level": 3,
+      "worker_completion_minutes_at_required_level": 0.6833333333333333,
+      "worker_completion_seconds_at_level_4": 13.666666666666666,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "chimney-kiln-coarse-sifted-ore",
+      "item": "Coarse-Sifted Ore",
+      "facility": "Chimney Kiln",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Mineral Sand",
+          "quantity": 8
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Coarse-Sifted Ore",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 34,
+      "timing_type": "worker_workload",
+      "required_ability_level": 2,
+      "worker_completion_minutes_at_required_level": 0.5666666666666667,
+      "worker_completion_seconds_at_level_4": 8.5,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "chimney-kiln-sintered-ore-brick",
+      "item": "Sintered Ore Brick",
+      "facility": "Chimney Kiln",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Coarse-Sifted Ore",
+          "quantity": 8
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sintered Ore Brick",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 34,
+      "timing_type": "worker_workload",
+      "required_ability_level": 2,
+      "worker_completion_minutes_at_required_level": 0.5666666666666667,
+      "worker_completion_seconds_at_level_4": 8.5,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "chimney-kiln-refined-ore",
+      "item": "Refined Ore",
+      "facility": "Chimney Kiln",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Sintered Ore Brick",
+          "quantity": 8
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Refined Ore",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 41,
+      "timing_type": "worker_workload",
+      "required_ability_level": 3,
+      "worker_completion_minutes_at_required_level": 0.6833333333333333,
+      "worker_completion_seconds_at_level_4": 13.666666666666666,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "chimney-kiln-microcrystalline-ore-plate",
+      "item": "Microcrystalline Ore Plate",
+      "facility": "Chimney Kiln",
+      "facility_level_required": null,
+      "minimum_rv": null,
+      "inputs": [
+        {
+          "item": "Refined Ore",
+          "quantity": 4
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Microcrystalline Ore Plate",
+          "quantity": 1,
+          "sell_value_batch_home_coins": null,
+          "unit_sell_value_derived": null,
+          "role": "primary"
+        }
+      ],
+      "workload_units": 41,
+      "timing_type": "worker_workload",
+      "required_ability_level": 3,
+      "worker_completion_minutes_at_required_level": 0.6833333333333333,
+      "worker_completion_seconds_at_level_4": 13.666666666666666,
+      "e_mode_fixed_seconds_at_100_percent": 27,
+      "unlock_gates": [],
+      "economic_comparison_status": "SALE_VALUE_AND_FULL_UPSTREAM_COST_REQUIRED",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/recipes/"
       ]
     }
   ],
@@ -2810,7 +3045,7 @@
       "url": "https://aniimotools.dev/systems/recipes/",
       "checked": "2026-12-02",
       "published_or_updated": "2026-11-20",
-      "scope": "468 method rows across 23 stations, including two ended seasonal Farmland crop rows; workload/time distinction; processing vs field/mine/well work-rate matrices; personality and hunger modifiers; timed crop recipes, worked recipes, family-only recipes, environmental constraints, Electric mode, Recipe Note and Formula Note gates",
+      "scope": "468 method rows across 23 stations, including two ended seasonal Farmland crop rows; workload/time distinction; processing vs field/mine/well work-rate matrices; personality and hunger modifiers; timed crop recipes, worked recipes, family-only recipes, environmental constraints, Electric mode, Recipe Note and Formula Note gates; processing chain stages for Woodworking Bench and Chimney Kiln",
       "confidence": "HIGH CONFIDENCE"
     },
     {
