@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 0 material processors + 1 item-production station. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B facility scope: 0 material processors + 0 item-production stations remaining. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
@@ -1130,5 +1130,29 @@ No new Camp method-row gap is added. Current global reconciliation remains **65/
 Gate B remaining: **0 material processors + 1 item-production station**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/aniipod-maker/ ; https://aniimoplay.com/homeland/facilities/aniipod-maker ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoguide.com/homeland/facilities/aniipod-maker ; https://gamewith.ai/aniimo/en/facilities/aniipod-maker ; https://aniimotools.dev/systems/homeland/stations/mine/.
+
+Last updated: 2026-12-02.
+
+
+## Dance Pad Polisher — source-level lifecycle closure and EXP-resource chain — 2026-12-02
+
+Dance Pad Polisher is source-level lifecycle complete. AniimoTools (in-game checked 19 Nov), AniimoPlay build 1.1.3846247, Aniimo Camp, GameWith, Wikily and Aniiland agree on the three recipes:
+- Growth Bud ×3 from Potato ×23; 1,200 work; Lightning Lv1.
+- Growth Flower ×2 from Soybean ×16; 3,000 work; Lightning Lv2.
+- Growth Fruit ×1 from Rose ×8; 5,400 work; Lightning Lv3.
+
+EXP values: Bud 1,000 each (3,000 per batch), Flower 5,000 each (10,000 per batch), Fruit 25,000 each (25,000 per batch). The item values are supported by Aniimo Pocket and EXP references; they are not Home Coin sale prices.
+
+Facility progression is RV2/5/7; costs 170/2,900/12,000; power 30/60/90; storage20; one placement; E-mode RV12. Lightning Lv4 staffed times are 8m / 22m13s / 45m. E-mode at 100% is 20m/40m/60m and at 120% is 16m40s/33m20s/50m. It frees the worker but is slower than Lightning Lv4 staffed mode for all three formulas.
+
+Raw crop opportunity-cost ratios: Growth Bud 16.30 EXP per raw crop coin; Growth Flower 56.82; Growth Fruit 80.13. These exclude seeds, crop growth/environment, labor, hauling and storage. Potato ×23 is an early bottleneck; Quick Potato at Ecological Module Lv3 yields ×46 per 40-minute cycle. Soybean ×16 and Rose ×8 each match one 40-minute harvest cycle; Growth Fruit's 45-minute Lightning Lv4 Polisher stage can become the slower stage.
+
+The current global method-row reconciliation remains **65/83 localized; 18 unresolved**. Dance Pad Polisher adds no source gap. All five material processors and both item-production facilities now have source-level lifecycle records.
+
+**Dance Pad Polisher: SOURCE-LEVEL LIFECYCLE COMPLETE.** Live checks remain for post-rain patch crop timing, Quick Potato output, current crop prices, EXP values, player assistance, sustained grid efficiency and full-buffer hauling.
+
+Gate B facility scope: **0 material processors + 0 item-production stations remaining**. Gate B is facility-catalog complete; cross-cutting validations and unresolved source-row work remain. HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/dance-pad-polisher/ ; https://aniimoplay.com/homeland/facilities ; https://aniimocamp.com/library/system-recipes/ ; https://gamewith.ai/aniimo/en/facilities/dance-pad-polisher ; https://wikily.gg/aniimo/homeland-crafting/facilities/dance-pad-polisher/ ; https://aniiland.wintira.win/field-library/recipes-crafting ; https://www.aniimopocket.com/items/recipes/.
 
 Last updated: 2026-12-02.
