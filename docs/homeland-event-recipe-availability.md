@@ -1,0 +1,74 @@
+# Homeland Event Recipe Availability — 2026-12-01
+
+## Why this dataset exists
+A recipe catalogue can preserve historical rows after the game has disabled production. Permanent recipe counts and current production capacity must therefore be calculated separately. This dataset overlays event windows, recipe-note acquisition, region, event expiry, seed availability and production status.
+
+## Confirmed event-limited Homeland recipe groups
+
+### Harvest Moon Festival — ended October 28, 2026
+Two seasonal Farmland crops and six event dishes were identified. The event guide reports four opening-quest notes; the other four cost 360 Moonray Wheat in total.
+
+| Output | Facility | Main inputs | Unlock |
+| --- | --- | --- | --- |
+| Moondew Radish | Farmland | Moondew Radish Seeds ×1 | Event note / quest |
+| Waxing Moon Pepper | Farmland | Waxing Moon Pepper Seeds ×1 | Event note / quest |
+| Moondew Radish Slices | Blazing Stove | Moondew Radish ×8 + Rock Candy ×1 | Opening quest note |
+| Umbral Hot Pot | Blazing Stove | Moondew Radish ×8 + Waxing Moon Pepper ×8 + Plain Fresh Water ×8 | 80 Moonray Wheat |
+| Roasted Waxing Moon Pepper | Claw Game Cooker | Waxing Moon Pepper ×8 + Sea Salt ×23 | Opening quest note |
+| Harvest Platter | Crafting Table | Roasted Waxing Moon Pepper ×1 + Moondew Radish Slices ×1 | 120 Moonray Wheat |
+| Umbral Pickle | Pickling Jar | Moondew Radish ×8 + Waxing Moon Pepper ×8 + Cider Vinegar ×1 | 80 Moonray Wheat |
+| Umbral Sweet Spicy Sauce | Simmering Pot | Moondew Radish ×8 + Waxing Moon Pepper ×8 + Sea Salt ×23 | 80 Moonray Wheat |
+
+Current recipe data labels these as ended/limited-window. An archived planner says Harvest Moon cannot currently be selected and its recipes cannot be made after closure. Keep these eight entries in the historical archive, but exclude them from current production calculations.
+
+### Magical Wonder Night — active as of December 1, 2026
+The season has two special Farmland crops, Magic Pumpkin and Memory Lanternfruit. Each seed costs 4 Weird Jelly Beans and yields 8 crops after 30 minutes. Season access requires RV10 and the Home tutorial.
+
+| Output | Facility | Inputs | Work / normal time | Electric time |
+| --- | --- | --- | ---: | ---: |
+| Honey-Glazed Pumpkin Cup | Blazing Stove | Sea Salt Roasted Pumpkin ×1 + Candied Lanternfruit ×1 | 338 / 6 min | 5 min |
+| Magic Pumpkin Cake | Blazing Stove | Magic Pumpkin ×8 + Milled Rice ×1 | 135 / 2 min | 2 min |
+| Gleam Fruit Nectar | Bouncy Brew Keg | Memory Lanternfruit ×8 + Plain Fresh Water ×8 | 135 / 2 min | 2 min |
+| Sea Salt Roasted Pumpkin | Claw Game Cooker | Magic Pumpkin ×8 + Sea Salt ×23 | 135 / 2 min | 2 min |
+| Glowfruit Lantern Set | Crafting Table | Memory Lantern ×1 + Magic Pumpkin Lantern ×1 | 243 / 4 min | 3 min |
+| Magic Pumpkin Lantern | Crafting Table | Magic Pumpkin ×8 | 68 / 1 min | 54 sec |
+| Memory Lantern | Crafting Table | Memory Lanternfruit ×8 + Cotton Thread ×1 | 135 / 2 min | 2 min |
+| Candied Lanternfruit | Pickling Jar | Memory Lanternfruit ×8 + Rock Candy ×1 | 203 / 3 min | 3 min |
+| Golden Lantern Pumpkin Soup | Simmering Pot | Magic Pumpkin ×8 + Memory Lanternfruit ×8 + Plain Fresh Water ×8 | 203 / 3 min | 3 min |
+
+Seven formula notes are sold once each in the Whimsy Shop for a total of 600 Weird Jelly Beans (six at 80 and Glowfruit Lantern Set at 120). Sea Salt Roasted Pumpkin and Candied Lanternfruit are not among those seven notes; their precise unlock path remains unresolved.
+
+The November 5 patch allows Season Recipes to run in Level 1 facilities. This is a facility upgrade level, not RV Level 1 and not the worker's ability level. The event itself still requires RV10/tutorial access. Electric methods remain separately gated by RV12, Power Module, Generator and a functioning grid.
+
+End-time conflict: official Steam notice says December 10 at 03:59 in each server's local timezone; MOANIIMO lists December 10 09:00 KST for the season and seed window; AniimoTools labels formula availability through December 9 without a time. Check the in-client countdown for the relevant server before relying on the final cutoff.
+
+### Starflash Event, Spud Buddies Assemble — collaboration
+Captain Spud is a separate Farmland output, not a permanent crop and not a normal RV-module unlock:
+- Sweet Potato Seed ×1 → Captain Spud ×5, about 13 minutes 20 seconds.
+- Seed Shop price: 1 Home Coin while the collaboration is active.
+- The recipe requires a collaboration note obtained via RedNote/Xiaohongshu participation, post approval and a redemption code.
+- Sources use both Recipe Note: Sweet Potato and Recipe Note: Little Sweet Potato; retain both aliases until client text is checked.
+- Event is region-specific: APAC sources show an earlier December 9 end; Europe and Americas show December 10.
+
+## Availability model
+Store event status, recipe production status, recipe-note availability/ownership, seed/input availability, region and server-local end timestamp separately. Keep facility level and worker ability level separate. Standard and Electric methods are variants of one recipe identity.
+
+Do not count archived/disabled event rows as current producible recipes. Do not delete them from the historical catalogue.
+
+## Sources and confidence
+- [AniimoTools Home Recipes](https://aniimotools.dev/systems/recipes/) — current recipe/method catalogue.
+- [Official season transition notice](https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030)
+- [Magical Wonder Night guide](https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04)
+- [November 5 Season Recipe patch explanation](https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes)
+- [Harvest Moon archive guide](https://aniiland.wintira.win/field-library/harvest-moon)
+- [Harvest Moon end checklist](https://aniimo.kr/en/systems/season1-part1-end-checklist)
+- [Spud Buddies event archive](https://aniimo.gamevault.in/en/season/archive/starflash-event-spud-buddies-assemble/)
+- [Sweet Potato Seed item record](https://www.aniimopocket.com/items/sweet-potato-seed/)
+
+Confidence: HIGH for Harvest Moon closure and current Magical Wonder Night recipe identities/inputs; PROVISIONAL for post-event note persistence, the two Magical Wonder Night non-shop unlocks, and regional cutoff reconciliation.
+
+## Remaining work
+- Audit the full 468-row AniimoTools recipe/method catalogue and all event archives for additional event-limited Homeland rows.
+- Reconcile each event output to its event, note, input availability, facility, standard/Electric method and exact server cutoff.
+- Test current client behaviour for previously unlocked but expired notes and inventory remaining at event transition.
+- Keep this availability overlay separate from permanent recipe totals and production optimizer inputs.
