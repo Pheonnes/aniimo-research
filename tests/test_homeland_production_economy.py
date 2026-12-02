@@ -101,6 +101,13 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertIsNone(pumpkin_lantern["derived_net_value_added_home_coins"])
         self.assertEqual(pumpkin_lantern["confidence"], "CONFLICTING INPUT PRICE; OUTPUT/RECIPE VERIFIED")
 
+    def test_family_only_resource_methods_are_complete_and_separate(self):
+        rows = self.data["family_resource_production"]
+        self.assertEqual(len(rows), 14)
+        self.assertTrue(all(x["family_only"] for x in rows))
+        self.assertTrue(all(x["work_ability"] == "Leisure" for x in rows))
+        self.assertTrue(all(x["exact_form_eligibility"].startswith("Species family is source-listed") for x in rows))
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
