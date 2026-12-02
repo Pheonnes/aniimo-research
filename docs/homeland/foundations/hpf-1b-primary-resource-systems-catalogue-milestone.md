@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-02 — Mine and Woodland byproduct classification advanced
 Status: ACTIVE — measurable submilestone beneath HPF-1A
 Parent: HPF-1 — Complete Homeland Production Intelligence Foundation
 Upstream milestone: HPF-1A — Canonical Recipe Catalogue & Dependency Graph
@@ -117,3 +117,13 @@ Current gate score: 2/5 complete; gates C and D have substantial partial evidenc
 5. Add full-cycle economics only after output, timer, seed, water, power, labour, hauling and storage coverage is complete.
 
 Last updated: 2026-12-02 — cross-source expansion and first dependency edges added.
+
+## HPF-1B research checkpoint — 2026-12-02
+
+Wood Block and Mineral Sand have been resolved as secondary outputs of the normal Woodland and Mine jobs, not independent planted/processed formulas. Woodland byproduct quantities are level-based: 1, 8, 21, 47, 75 and 122 at facility levels 1–6. All regular and Quick formulas at a given level share that quantity. Mine's seven primary formulas return Mineral Sand ×3, ×16, ×32, ×56, ×86, ×122 and ×165 respectively. Mineral Sand is not an eighth independent timed Mine formula.
+
+Mine storage is 120 at Lv1 and 200 at Lv2–Lv7. Electric draw is 30/60/90/120/150/180/210 by level; Electric mode opens at RV12; placement capacity reaches 10 at RV19. Downstream edges: Wood Block ×8 → Rough Lumber; Mineral Sand ×8 → Coarse-Sifted Ore.
+
+Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete. Gate D advances but remains IN PROGRESS because the full 23-station graph and aliases are not complete. Gate E remains OPEN pending live-client validation and complete operational timing/logistics. HPF-1B remains 2/5 fully closed gates; HPF-1A remains 0/7.
+
+Last updated: 2026-12-02.
