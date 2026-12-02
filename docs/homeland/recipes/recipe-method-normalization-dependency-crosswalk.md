@@ -243,3 +243,16 @@ Sources:
 - AniimoTools Crops & Facilities: https://aniimotools.dev/systems/homeland/crops-and-facilities/
 
 Last updated: 2026-12-02.
+
+
+## HPF-1A execution schema — 2026-12-02
+
+HPF-1A is now the active submilestone for canonical catalogue construction. Minimum normalized keys are canonical_formula_id; source_name/source_url/source_row_id/capture_date/update_date/build; source and canonical station; facility level/RV gate; output item and quantity; one input edge per ingredient; formula family/variant parent; execution method; workload/fixed timer/timer type; ability/recommended level; family/species; personality; tonic/meal; environment; module and Recipe Note/Formula Note; season/collaboration; availability/evidence/conflict/confidence; last verification and aliases.
+
+**Critical method rule:** Electric execution is a method/variant linked to the base formula unless inputs or outputs genuinely differ. It must be counted separately for source reconciliation but not automatically treated as a unique formula. Quick, Premium, family-specific, seasonal, collaboration and note-gated records likewise require explicit variant/gate fields.
+
+Latest source recheck: AniimoTools publishes 468 rows/23 stations and an Electric-mode view; Aniimo Camp publishes 385/23 and also displays Electric alternatives. Both expose method alternatives, so the 83-row difference is still unresolved. Do not assume it is solely Electric rows. AniimoTools counters: 24 Quick, 14 family-only, 31 climate-dependent. Aniimo Camp counters: 38 timed crops, 25 meal-accelerated worked, 11 species-specific, 25 environment-dependent. Definitions overlap and are not directly additive.
+
+HPF-1A GitHub milestone: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md
+
+Last updated: 2026-12-02.
