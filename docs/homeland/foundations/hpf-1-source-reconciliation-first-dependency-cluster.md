@@ -317,3 +317,26 @@ Sources:
 HPF-1A milestone: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md
 
 Last updated: 2026-12-02.
+
+
+## Farmland source-count correction — current AniimoTools row list — 2026-12-02
+
+A fresh line-level read of the current AniimoTools recipe table corrects the earlier 23-row Farmland statement. The live page currently labels Farmland **25** and lists 25 rows. Its 25-row list includes Moondew Radish and Waxing Moon Pepper (both marked ended 28 October 2026), but does not list Captain Spud. It includes additional seasonal Formula rows Magic Pumpkin and Memory Lanternfruit. The prior 23 count is stale and must not be used as the current AniimoTools Farmland count.
+
+The current AniimoPlay facility index also lists Farmland at 25 recipes and does not list Captain Spud in its 25-row Farmland facility data; Metabot lists 26 and includes Captain Spud alongside Moondew Radish and Waxing Moon Pepper. Therefore the previously localized 262/263 AniimoPlay/Metabot total difference remains Captain Spud at count level. Aniimo Camp's current recipe page includes Captain Spud, Moondew Radish and Waxing Moon Pepper in its Farmland list; its full station-level row count and exact set should be captured separately rather than assumed identical to AniimoPlay or AniimoTools.
+
+Current source-specific Farmland observations:
+- AniimoTools: 25 rows; Moondew Radish and Waxing Moon Pepper included; Captain Spud absent; Magic Pumpkin and Memory Lanternfruit appear as limited-window seasonal Formula rows.
+- AniimoPlay: 25 rows; Moondew Radish and Waxing Moon Pepper included; Captain Spud absent in its listed set.
+- Metabot: 26 rows; Captain Spud, Moondew Radish and Waxing Moon Pepper included.
+- Aniimo Camp: current page includes Captain Spud plus the two Harvest Moon crops; complete row set to be transcribed.
+
+This correction also reinforces the HPF-1A rule: never carry forward an old station count when the current source table exposes a newer row list. Preserve source snapshot dates and compare exact row identities.
+
+Evidence:
+- AniimoTools Farmland count and rows (current page updated 20 Nov 2026): https://aniimotools.dev/systems/recipes/
+- AniimoPlay facility index: https://aniimoplay.com/homeland/facilities
+- Metabot Farmland: https://metabot.gg/en/aniimo/homeland/facilities/farmland
+- Aniimo Camp recipes: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
