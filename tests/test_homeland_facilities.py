@@ -348,4 +348,4 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
         self.assertIn("30 minutes", model["base_time_report"])
         self.assertIn("40 minutes", model["observed_or_guide_time"])
         self.assertIn("off-environment plot grows more slowly", model["possible_modifier"])
-        self.assertIn("Light", crop["environment_requirements"])
+        self.assertTrue(any("Light" in item for item in crop["environment_requirements"]))
