@@ -249,3 +249,20 @@ The RV1/RV2 gate matters: RV1 is the manual starter loop; Home worker assignment
 A matching personality gives +20% Work Efficiency only at its mapped facility; it does not replace an ability or raise yield. The eight personality-to-facility mappings and ten no-bonus facilities are documented in the dataset. Personality is an individual Aniimo attribute, not a species default. Keep exact form, individual personality, acquisition route, RV, title, story, region, weather, event and egg/Pact flags as separate filters.
 
 Sources: [AniimoVerse exact-form staffing](https://www.aniimoverse.com/guides/homeland-staffing); [AniimoTools work ability index](https://aniimotools.dev/systems/homeland/aniimo-at-work/); [MOANIIMO form/personality mechanics](https://aniimo.kr/en/systems/camper-home-aniimo-assignment); [RV progression](https://aniimogame.wiki/homeland); [Prismana acquisition](https://www.aniimopocket.com/prismana/); [official Irisalis notice](https://www.aniimo.com/newslist/detail/100145); [official developer letter](https://www.aniimo.com/newslist/detail/100064); [starter guide](https://aniimotools.dev/guides/starters/).
+
+
+## Homeland plot progression — 2026-12-02
+
+The RV1–RV22 maximum placement series is now normalized in `data/homeland-plot-progression.json`, with schema `schemas/homeland-plot-progression.schema.json` and explanatory reference `docs/homeland-plot-progression.md`.
+
+- Farmland: 4 plots at RV1; +2 per RV from RV2 through RV19; 40 at RV19; no increase at RV20 or RV21; +2 to 42 at RV22.
+- Woodland: unavailable at RV1; 3 plots at RV2; +1 per RV from RV3 through RV19; 20 at RV19; no increase at RV20 or RV21; +1 to 21 at RV22.
+- Combined Farmland + Woodland capacity: 4 at RV1, 9 at RV2, 12 at RV3, 58 at RV19, 60 at RV20/RV21 and 63 at RV22.
+- Facility level unlocks are separate: Farmland levels unlock at RV1, 2, 5, 7, 9, 12, 16, 21; Woodland levels at RV2, 4, 7, 11, 14, 18.
+- Upgrade requirements are a third layer. Example: RV22 asks for 40 Farmland plots at Lv8 and 4 Wells before the RV22 capacity is granted; the post-upgrade cap is 42 Farmland and 21 Woodland. RV20/RV21 plateaus are intentional in the current tables.
+
+The complete placement series is supported by Aniiland Planner 3.1.7 (reviewed 2026-10-31), AniimoGuide (updated 2026-11-23, build 1.1.3846247), and Aniimoplay (updated 2026-10-29, same build). AniimoTools independently corroborates the late-game RV19–RV22 deltas and gates. Confidence HIGH for the published capacity series; this project has not yet performed a fresh in-client replication. The sampled gate records are not a complete gate-by-gate audit.
+
+Do not equate max placements with actual owned/placed plots or simultaneous production. Facility level, recipe, workers, food/energy, inputs, climate, sunlight, power and hauling can bind first.
+
+Sources: [Aniiland facility unlocks](https://aniiland.pages.dev/field-library/facility-unlocks); [AniimoGuide RV levels](https://aniimoguide.com/homeland/rv-levels); [Aniimoplay RV levels](https://aniimoplay.com/homeland/rv-levels); [AniimoTools RV levels](https://aniimotools.dev/systems/homeland/rv-levels/).
