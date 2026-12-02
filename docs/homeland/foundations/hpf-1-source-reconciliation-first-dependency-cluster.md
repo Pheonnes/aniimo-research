@@ -3,7 +3,7 @@
 Last updated: 2026-12-02
 Status: ACTIVE — first source reconciliation and sampled formula cluster; not full-catalogue completion.
 
-**Current checkpoint (2026-12-02):** Blazing Stove station matching accounts for 10 of the 83 method-row difference; 73 remain unresolved. This does not close any HPF-1A exit gate.
+**Current checkpoint (2026-12-02):** Blazing Stove and Bouncy Brew Keg station matching account for 16 of the 83 method-row difference; 67 remain unresolved. This does not close any HPF-1A exit gate.
 Milestone: [HPF-1 Production Intelligence Foundation](hpf-1-production-intelligence-milestone.md)
 
 ## 1. Source baseline reconciliation
@@ -381,5 +381,31 @@ Sources:
 - AniimoPlay recipe index: https://aniimoplay.com/homeland/recipes
 - Aniiland cooking recipes, Planner 3.1.7: https://aniiland.pages.dev/field-library/recipes-cooking
 - AniimoCamp Home Recipes: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
+
+
+## Bouncy Brew Keg — station-level source-native row reconciliation — 2026-12-02
+
+| Source | Current identities / rows | Interpretation |
+|---|---:|---|
+| AniimoTools Bouncy Brew Keg | 20 recipe identities / 40 method rows | Six facility levels through RV22; Normal and Electric methods |
+| AniimoPlay Bouncy Brew Keg | 20 recipe identities | Independent build 1.1.3846247 snapshot; same six-level ladder and 20 identities |
+| AniimoCamp Home Recipes | 17 identities visible / 34 method rows | Captured section ends after Level 5; Normal and Electric alternatives are separate rows |
+
+### Three Level 6 / RV22 identities absent from the captured AniimoCamp section
+
+1. **Cocoa Sweet Cone** — Sweet Cone ×2 + Cocoa Spread ×1; Level 6, RV22.
+2. **Red Sorghum Rice Drink** — Sorghum Fermented Mash ×1; Level 6, RV22.
+3. **Sugar Core Sweet Cone** — Sweet Cone ×2 + Agave Syrup ×1; Level 6, RV22.
+
+Each identity has Normal and Electric execution rows in AniimoTools/AniimoPlay. The three omitted identities therefore account for **6 method rows** in the source comparison. AniimoCamp's Blazing Stove and Bouncy Brew Keg sections both stop at a listed top power of 75, while AniimoTools/AniimoPlay show the Level 6 top power of 90; this is consistent with missing RV22-tier data in the captured AniimoCamp view.
+
+This is classified as a bounded source-capture coverage gap, not proof that AniimoCamp's underlying dataset intentionally excludes the recipes. The visible page may be stale, filtered or incompletely rendered; retain the limitation until a refreshed full capture confirms the rows.
+
+Sources:
+- AniimoTools Bouncy Brew Keg, checked in-game 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/
+- AniimoPlay Bouncy Brew Keg, build 1.1.3846247, checked 31 Oct 2026: https://aniimoplay.com/homeland/facilities/bouncy-brew-keg
+- AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
