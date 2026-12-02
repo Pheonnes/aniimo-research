@@ -6,9 +6,9 @@
     "purpose": "Track complete Homeland raw production, processing chains, worker completion times, storage/hauling delays, and Home Coin economics.",
     "source_checked_facilities": {
       "farmland": {
-        "reported_recipe_rows": 23,
+        "reported_recipe_rows": 25,
         "transcribed_rows": 23,
-        "completeness": "SOURCE-ROW TRANSCRIPTION; independent reconciliation pending"
+        "completeness": "23 permanent/current station rows transcribed from the station page; the broader 468-row method catalogue adds two ended seasonal Recipe Note-gated crop rows (Moondew Radish and Waxing Moon Pepper), pending separate row normalization."
       },
       "woodland": {
         "reported_recipe_rows": 17,
@@ -38,14 +38,101 @@
       "Farmland and Woodland base cycle durations are kept separate from Aniimo worker work rates until each stage's exact workload is mapped.",
       "Mine and Well work-unit completion times are recorded separately from E-mode fixed batch timers.",
       "Recipe Note requirements and Dream Spark costs are separate unlock metadata; unknown costs remain null."
-    ]
+    ],
+    "recipe_catalogue_source_count": {
+      "source": "AniimoTools Home Recipes",
+      "method_rows": 468,
+      "stations": 23,
+      "updated": "2026-11-20",
+      "includes_electric_mode_variants": true,
+      "unique_recipe_count": null,
+      "interpretation": "468 source rows/method variants, not 468 unique outputs. Standard and Electric-mode rows are separate methods."
+    }
   },
   "production_timing_model": {
-    "work_formula": "completion_minutes = remaining_work_units / effective_work_units_per_minute",
+    "work_formula": "worker_completion_minutes = workload_units / (base_work_rate_for_required_level_and_worker_level * applicable_modifiers). Keep the crop/tree real-time timer and E-mode fixed timer as separate timing types.",
     "worker_rate_note": "Effective rate depends on the exact ability type, required ability level, worker ability level, food state, personality bonus where applicable, and any player assistance. Do not substitute combat level.",
     "power_mode_note": "E-mode uses a fixed recipe timer divided by the delivered power supply rate; it is not calculated from Aniimo work units.",
     "crop_tree_note": "Crop/tree cycle duration, planting/watering/harvest work stages, environmental speed penalties, and hauling are distinct. A nominal 40-minute growth cycle is not automatically the full start-to-warehouse cycle.",
-    "chain_formula": "A serial chain's elapsed time includes raw input availability plus processing stages; shared facilities, parallel stations, inventory and startup delays must be modeled as a capacity-constrained network rather than summing all recipe timers blindly."
+    "chain_formula": "A serial chain's elapsed time includes raw input availability plus processing stages; shared facilities, parallel stations, inventory and startup delays must be modeled as a capacity-constrained network rather than summing all recipe timers blindly.",
+    "ability_work_rate_matrices": {
+      "processing": {
+        "scope": "Kitchens, workshops and perfumery",
+        "unit": "work units per minute",
+        "rows": [
+          {
+            "required_ability_level": 1,
+            "worker_level_1": 60,
+            "worker_level_2": 180,
+            "worker_level_3": 240,
+            "worker_level_4": 300
+          },
+          {
+            "required_ability_level": 2,
+            "worker_level_1": 45,
+            "worker_level_2": 60,
+            "worker_level_3": 180,
+            "worker_level_4": 240
+          },
+          {
+            "required_ability_level": 3,
+            "worker_level_1": 30,
+            "worker_level_2": 45,
+            "worker_level_3": 60,
+            "worker_level_4": 180
+          }
+        ]
+      },
+      "field_mine_well_play": {
+        "scope": "Farmland, Woodland, Mine, Well, play and Aniipod work",
+        "unit": "work units per minute",
+        "rows": [
+          {
+            "required_ability_level": 1,
+            "worker_level_1": 60,
+            "worker_level_2": 90,
+            "worker_level_3": 120,
+            "worker_level_4": 150
+          },
+          {
+            "required_ability_level": 2,
+            "worker_level_1": 45,
+            "worker_level_2": 75,
+            "worker_level_3": 105,
+            "worker_level_4": 135
+          },
+          {
+            "required_ability_level": 3,
+            "worker_level_1": 30,
+            "worker_level_2": 60,
+            "worker_level_3": 90,
+            "worker_level_4": 120
+          }
+        ]
+      }
+    },
+    "modifiers": [
+      {
+        "modifier": "matching_facility_personality",
+        "effect": "1.2x work rate",
+        "scope": "where the facility personality match applies"
+      },
+      {
+        "modifier": "empty_food_bowl",
+        "effect": "0.2x work rate",
+        "scope": "worker ability work"
+      },
+      {
+        "modifier": "Energizing Work Meal",
+        "effect": "speeds up worked recipes",
+        "scope": "34 worked recipes per source page; exact effect amount to be captured per mechanic"
+      },
+      {
+        "modifier": "Plant Growth Tonic",
+        "effect": "shortens timed crop/tree recipes",
+        "scope": "42 timed recipes per source page; exact effect amount to be captured per crop"
+      }
+    ]
   },
   "economy_model": {
     "currency": "Home Coin",
@@ -2621,17 +2708,140 @@
       "checked": "2026-12-02",
       "scope": "Joint supply-chain economics, raw input opportunity cost, whole-facility constraints, first-batch lead time and module/note gates",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Home Recipes full method catalogue",
+      "url": "https://aniimotools.dev/systems/recipes/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-20",
+      "scope": "468 method rows across 23 stations; workload/time distinction; processing vs field/mine/well work-rate matrices; personality and hunger modifiers; 42 timed crop recipes and 34 worked recipes; family-only recipes; environmental constraints; Electric mode; note gates",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoPocket Dream Spark",
+      "url": "https://www.aniimopocket.com/items/dream-spark/",
+      "checked": "2026-12-02",
+      "scope": "Dream Spark acquisition routes and one-time Dream Spark Exchange stock including six named Recipe Notes and one Formula Notes item",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "open_questions": [
+    "Normalize the newer AniimoTools 468-row method catalogue against the older 263 Metabot rows, separating unique outputs, standard methods, Electric-mode variants, quick methods, seasonal formulas and family-only recipes.",
+    "Capture batch sale prices for processed outputs and raw inputs from an independent item-price source; the AniimoTools 468-row recipe catalogue does not itself supply all sale values.",
+    "Map each Dream Spark Recipe Note to its exact processor recipe, acquisition route, one-time exchange limit and post-season producibility; the current Dream Spark Exchange lists six Recipe Notes at 1 Dream Spark each.",
+    "Keep Recipe Notes and Formula Notes as distinct unlock item types. Formula Notes may be event-quest rewards or Dream Spark Exchange items; determine the source per note.",
     "Reconcile the source-specific Farmland counts and all row IDs against the 263-row normalized facility recipe baseline.",
     "Capture exact seed purchase costs and verify whether the sale-value table is current across all seed/season variants.",
     "Map all exact worker stages and ability-specific work rates for Farmland and Woodland, including watering, planting, harvesting and any environmental delay.",
     "Confirm whether Woodland Wood Block byproduct quantities are always generated at the listed rates and capture the byproduct's own sale price.",
     "Capture Mineral Sand unit sale value separately from the Mine primary-product batch sale value.",
     "Normalize every Well and Mine worker level, personality, food, player assistance and E-mode completion-time case.",
-    "Normalize the remaining processing facilities and all 263 source recipe rows, including inputs, quantities, workload, output, byproducts, sale values, and recipe-note costs.",
     "Verify Dream Spark costs and acquisition/consumption action for every Recipe Note; Magic Pumpkin and Memory Lanternfruit are known note-gated seasonal Farmland formulas.",
     "Add event lifecycle and owned-note state to the availability model so a past season is not conflated with a lost unlock."
+  ],
+  "recipe_unlock_categories": [
+    {
+      "type": "rv_module_tier",
+      "description": "Quick recipe/formula unlocks via RV module tiers; independent of facility tier."
+    },
+    {
+      "type": "recipe_note",
+      "description": "Named Recipe Note item teaches a production recipe; some are obtained through the Dream Spark Exchange."
+    },
+    {
+      "type": "formula_note",
+      "description": "Named Formula Notes; acquisition can be event quest/reward or Dream Spark Exchange depending on the specific note."
+    },
+    {
+      "type": "seasonal_window",
+      "description": "Production may be limited to a defined event/season window even if the note/formula is owned."
+    },
+    {
+      "type": "facility_tier",
+      "description": "Station level gate; does not itself multiply base output."
+    }
+  ],
+  "dream_spark_recipe_note_unlocks": [
+    {
+      "note_type": "Recipe Note",
+      "note_name": "Recipe Note: Rose Griddle Cakes",
+      "unlocks_recipe": "Rose Shortbread",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Recipe Note",
+      "note_name": "Recipe Note: Potato Kvass",
+      "unlocks_recipe": "Potato Kvass",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Recipe Note",
+      "note_name": "Recipe Note: Ginseng Porridge",
+      "unlocks_recipe": "Ginseng Porridge",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Recipe Note",
+      "note_name": "Recipe Note: Strawberry Candy",
+      "unlocks_recipe": "Strawberry Candy",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Recipe Note",
+      "note_name": "Recipe Note: Flowers in a Bottle",
+      "unlocks_recipe": "Flowers in a Bottle",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Recipe Note",
+      "note_name": "Recipe Note: Lotion",
+      "unlocks_recipe": "Lotion",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Formula Notes",
+      "note_name": "Formula Notes - Orange Flower Rice Drink",
+      "unlocks_recipe": "Orange Flower Rice Drink",
+      "exchange_cost_dream_sparks": 1,
+      "exchange_limit": 1,
+      "source": "Dream Spark Exchange",
+      "status": "SOURCE LISTED"
+    },
+    {
+      "note_type": "Formula Notes",
+      "note_name": "Formula Notes - Magic Pumpkin",
+      "unlocks_recipe": "Magic Pumpkin",
+      "exchange_cost_dream_sparks": null,
+      "exchange_limit": null,
+      "source": "Home Season quest reward",
+      "status": "SOURCE LISTED; NOT A DREAM SPARK EXCHANGE COST"
+    },
+    {
+      "note_type": "Formula Notes",
+      "note_name": "Formula Notes - Remembrance Lampfruit",
+      "unlocks_recipe": "Memory Lanternfruit",
+      "exchange_cost_dream_sparks": null,
+      "exchange_limit": null,
+      "source": "Home Season quest reward",
+      "status": "SOURCE LISTED; NOT A DREAM SPARK EXCHANGE COST"
+    }
   ]
 }
