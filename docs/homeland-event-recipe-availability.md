@@ -40,7 +40,7 @@ Seven formula notes are sold once each in the Whimsy Shop for a total of 600 Wei
 
 The November 5 patch allows Season Recipes to run in Level 1 facilities. The nine Magical Wonder Night processing formulas are listed at T1; the two Farmland crop formulas are listed at T5. The patch wording specifically names Season Recipes, so do not assume it overrides the crop rows' T5 tier. Facility tier is not RV level or worker ability level. The event still requires RV10/tutorial access. Electric methods remain separately gated by RV12, Power Module, Generator and a functioning grid.
 
-End-time conflict: official Steam notice says December 10 at 03:59 in each server's local timezone; MOANIIMO lists December 10 09:00 KST for the season and seed window; AniimoTools labels formula availability through December 9 without a time. Check the in-client countdown for the relevant server before relying on the final cutoff.
+End-time conflict: the official notice, Aniimoplay and AniimoGuide use December 10 at 03:59 on each server's own clock (Europe UTC+0, Americas UTC-4, APAC UTC+8). MOANIIMO instead shows 07:59:59 on the UTC+8 game screen (09:00 KST), while AniimoVerse gives December 9 23:59 UTC as one worldwide instant. Those models differ by four hours for APAC/UTC conversion; AniimoTools only labels the date as December 9. Treat the in-client countdown on the user's server as authoritative until reconciled.
 
 ### Starflash Event, Spud Buddies Assemble — collaboration
 Captain Spud is a separate Farmland output, not a permanent crop and not a normal RV-module unlock:
