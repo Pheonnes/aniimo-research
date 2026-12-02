@@ -1,0 +1,181 @@
+{
+  "dataset_id": "homeland-production-yield-rules",
+  "as_of": "2026-12-02",
+  "status": "PARTIALLY VERIFIED",
+  "core_rules": [
+    {
+      "rule": "Facility level is an eligibility/unlock/capacity dimension, not a universal yield multiplier.",
+      "details": "Facility levels add recipe options and increase output storage capacity. Do not multiply an existing recipe's output merely because the facility level increased.",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimoplay.com/homeland/facilities/farmland",
+        "https://aniimoplay.com/homeland/facilities/woodland",
+        "https://aniimotools.dev/systems/homeland/stations/farmland/"
+      ]
+    },
+    {
+      "rule": "Recipe output is recipe/method-specific.",
+      "details": "Standard and Quick methods can consume the same seed but produce different base quantities and have different timers. Store each method as a distinct production record.",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://wikily.gg/aniimo/homeland-crafting/recipes/quick-formula-wheat-4020033",
+        "https://wikily.gg/aniimo/homeland-crafting/recipes/wheat-4001000"
+      ]
+    },
+    {
+      "rule": "RV modules are independent recipe-unlock gates.",
+      "details": "Ecological Module unlocks Quick Formulas for Farmland/Woodland crops; Resource Detector unlocks quick recipes for certain other facilities; Crafting Module and Kitchen Module unlock their own recipe families. Module level and facility level may both be required.",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://www.aniimo.gg/homeland/rv/",
+        "https://dailyaniimo.com/guides/modification-toolkits",
+        "https://gamewith.ai/aniimo/en/articles/rv-system-guide"
+      ]
+    },
+    {
+      "rule": "Plot/facility upgrades must be recorded for their actual effect, not assumed to change yield.",
+      "details": "Farmland facility levels add crop options and increase storage capacity (e.g. 5 at Lv1, 10 at Lv2, 15 at Lv3, etc.). A separate RV module unlocks Quick Formula: Wheat. The upgrade quest explicitly describes the module as enabling higher-yield wheat.",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://aniimoplay.com/homeland/facilities/farmland",
+        "https://aniimopocket.com/quests/act-two-a-richer-harvest/",
+        "https://aniimo.gg/homeland/rv/"
+      ]
+    },
+    {
+      "rule": "Quick does not necessarily mean a shorter real-time growth cycle.",
+      "details": "Quick Wheat: 42 output per Wheat Seed, 20-minute growth; standard Wheat: 5 output per seed, 4-minute growth. Quick Potato is 46 output per seed and 40-minute growth, while standard Potato is 2 output per seed and 10m40s. The label Quick denotes a distinct formula/method and should not be interpreted as faster elapsed time without checking the row.",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://wikily.gg/aniimo/homeland-crafting/recipes/quick-formula-wheat-4020033",
+        "https://wikily.gg/aniimo/homeland-furniture/farmland/",
+        "https://aniimocamp.com/library/system-recipes/"
+      ]
+    },
+    {
+      "rule": "Environmental modules/support systems and crop mutations are separate from base recipe yield.",
+      "details": "Ecological Module includes climate/light/humidity controls and Quick Formula unlocks; Plant Research Module unlocks mutation types and increases mutation odds. Do not merge base recipe output, mutation bonus, and environmental efficiency into one yield field.",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://www.aniimo.gg/homeland/rv/",
+        "https://gamewith.ai/aniimo/en/articles/rv-system-guide"
+      ]
+    }
+  ],
+  "worked_examples": [
+    {
+      "item": "Wheat",
+      "method": "Standard growing",
+      "seed_cost": 1,
+      "base_output": 5,
+      "base_timer_seconds": 240,
+      "facility_level_required": 1,
+      "rv_level_required": 1,
+      "module_unlock": null
+    },
+    {
+      "item": "Wheat",
+      "method": "Quick Formula",
+      "seed_cost": 1,
+      "base_output": 42,
+      "base_timer_seconds": 1200,
+      "facility_level_required": 2,
+      "rv_level_required": 2,
+      "module_unlock": {
+        "module": "Ecological Module",
+        "level": 1,
+        "rv_level": 3
+      }
+    },
+    {
+      "item": "Potato",
+      "method": "Standard growing",
+      "seed_cost": 1,
+      "base_output": 2,
+      "base_timer_seconds": 640,
+      "facility_level_required": 2,
+      "module_unlock": null
+    },
+    {
+      "item": "Potato",
+      "method": "Quick Recipe",
+      "seed_cost": 1,
+      "base_output": 46,
+      "base_timer_seconds": 2400,
+      "facility_level_required": 4,
+      "module_unlock": {
+        "module": "Ecological Module",
+        "level": 3,
+        "rv_level": 8
+      }
+    }
+  ],
+  "separate_fields_to_model": [
+    "facility_level_required",
+    "rv_level_required",
+    "module_name",
+    "module_level_required",
+    "recipe_or_method_id",
+    "method_label",
+    "seed_or_input_cost",
+    "base_output_quantity",
+    "base_timer_seconds",
+    "work_steps_and_ability_requirements",
+    "storage_capacity",
+    "environment_requirements",
+    "mutation_variants_and_probabilities",
+    "special_upgrade_effects",
+    "source_build_and_confidence"
+  ],
+  "cautions": [
+    "Quick recipe names do not guarantee shorter timers.",
+    "Facility level and module level are independent gates; both may be required.",
+    "Facility storage capacity affects when hauling is triggered and whether a plot becomes blocked, not the base amount produced by the recipe.",
+    "Do not model a universal facility-level yield multiplier.",
+    "The in-game Act Two quest text explicitly says Ecological Module Lv1 enables higher-yield wheat; the recipe table gives the method-specific output and timer."
+  ],
+  "sources": [
+    {
+      "source_id": "Aniimo RV modules",
+      "url": "https://www.aniimo.gg/homeland/rv/",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoPocket Act Two: A Richer Harvest",
+      "url": "https://www.aniimopocket.com/quests/act-two-a-richer-harvest/",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "Wikily Quick Wheat",
+      "url": "https://wikily.gg/aniimo/homeland-crafting/recipes/quick-formula-wheat-4020033",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "Wikily standard Wheat",
+      "url": "https://wikily.gg/aniimo/homeland-crafting/recipes/wheat-4001000",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "Wikily Farmland facility",
+      "url": "https://wikily.gg/aniimo/homeland-furniture/farmland/",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "Aniimoplay Farmland",
+      "url": "https://aniimoplay.com/homeland/facilities/farmland",
+      "checked": "2026-12-02",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "Daily Aniimo modification toolkits",
+      "url": "https://dailyaniimo.com/guides/modification-toolkits",
+      "checked": "2026-12-02",
+      "confidence": "PROVISIONAL"
+    }
+  ]
+}
