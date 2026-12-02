@@ -177,6 +177,65 @@ def validate_safari_patch_table(payload: object, label: str = "Safari patch tabl
     return errors
 
 
+
+def validate_skill_count_reconciliation(payload: object, label: str = "skill count reconciliation") -> list[str]:
+    """Keep named skills, skill IDs and Aniimo-skill assignments as separate units."""
+    errors: list[str] = []
+    if not isinstance(payload, dict):
+        return [f"{label}: expected an object"]
+    if payload.get("overall_status") not in ALLOWED_STATUSES:
+        errors.append(f"{label}: invalid overall status")
+    if payload.get("canonical_total") is not None:
+        errors.append(f"{label}: do not collapse source-specific skill units into one canonical total")
+    claims = payload.get("source_claims")
+    if not isinstance(claims, list):
+        return errors + [f"{label}: source_claims must be an array"]
+    by_id = {}
+    for claim in claims:
+        if not isinstance(claim, dict):
+            errors.append(f"{label}: source claim must be an object")
+            continue
+        source_id = claim.get("source_id")
+        if source_id in by_id:
+            errors.append(f"{label}: duplicate source_id {source_id!r}")
+        by_id[source_id] = claim
+        breakdown = claim.get("breakdown")
+        if isinstance(breakdown, dict):
+            total = sum(value for value in breakdown.values() if isinstance(value, int))
+            if total != claim.get("breakdown_total") or total != claim.get("displayed_total"):
+                errors.append(f"{label}: {source_id} breakdown does not reconcile to displayed_total")
+    named = by_id.get("aniimoverse-dedicated-skill-catalogue", {})
+    if named.get("displayed_total") != 355 or named.get("breakdown") != {"combat": 282, "ultimate": 53, "innate": 20}:
+        errors.append(f"{label}: 355 catalogue must retain disjoint 282 Combat + 53 Ultimate + 20 Innate sections")
+    assignments = by_id.get("aniimoverse-aniilog-header", {})
+    historical = by_id.get("aniimocodes-459-historical-assignments", {})
+    if assignments.get("displayed_total") != 605 or assignments.get("scope_aniimo_count") != 124:
+        errors.append(f"{label}: 605 header scope must remain 124 Aniimo")
+    if historical.get("displayed_total") != 459 or historical.get("scope_aniimo_count") != 94:
+        errors.append(f"{label}: historical 459 assignment baseline must remain 94 Aniimo")
+    if isinstance(assignments.get("scope_aniimo_count"), int) and isinstance(historical.get("scope_aniimo_count"), int):
+        current_average = assignments["displayed_total"] / assignments["scope_aniimo_count"]
+        historical_average = historical["displayed_total"] / historical["scope_aniimo_count"]
+        if abs(current_average - historical_average) >= 0.01:
+            errors.append(f"{label}: assignment-per-Aniimo averages no longer support the provisional unit crosswalk")
+    tools = by_id.get("aniimotools-384-combat-abilities", {})
+    wiki = by_id.get("aniimowiki-385-skill-ids", {})
+    if tools.get("displayed_total") != 384 or wiki.get("displayed_total") != 385:
+        errors.append(f"{label}: preserve the 384/385 source-specific identifier counts")
+    if (tools.get("breakdown") or {}).get("physical") != (wiki.get("breakdown") or {}).get("physical") or (tools.get("breakdown") or {}).get("magical") != (wiki.get("breakdown") or {}).get("magical"):
+        errors.append(f"{label}: Physical/Magical school counts should remain aligned across the 384/385 sources")
+    if (wiki.get("breakdown") or {}).get("support", 0) - (tools.get("breakdown") or {}).get("support", 0) != 1:
+        errors.append(f"{label}: the known one-record Support discrepancy changed")
+    crosswalks = {row.get("id"): row for row in payload.get("crosswalks", []) if isinstance(row, dict)}
+    if crosswalks.get("355-named-records-vs-605-assignments", {}).get("status") != "PARTIALLY VERIFIED":
+        errors.append(f"{label}: 355/605 unit interpretation must remain PARTIALLY VERIFIED")
+    if crosswalks.get("384-vs-385-skill-identifiers", {}).get("status") != "CONFLICTING EVIDENCE":
+        errors.append(f"{label}: 384/385 Support-ID mismatch must remain CONFLICTING EVIDENCE")
+    if not any("Do not treat Combat, Ultimate and Innate" in rule for rule in payload.get("extraction_rules", [])):
+        errors.append(f"{label}: preserve section-versus-school classification rule")
+    return errors
+
+
 def validate_json_files(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
     for path in sorted(root.rglob("*.json")):
@@ -190,6 +249,8 @@ def validate_json_files(root: Path = ROOT) -> list[str]:
                 errors.extend(validate_aniimo_detail_records(payload, str(path)))
             if path.name == "patch-history.json":
                 errors.extend(validate_safari_patch_table(payload, str(path)))
+            if path.name == "skill-count-reconciliation.json":
+                errors.extend(validate_skill_count_reconciliation(payload, str(path)))
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{path}: {exc}")
     return errors
