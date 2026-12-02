@@ -1,0 +1,169 @@
+# HPF-1A — Canonical Recipe Catalogue & Dependency Graph Milestone
+
+Last updated: 2026-12-02
+Status: ACTIVE — newly established execution milestone
+Parent milestone: HPF-1 — Complete Homeland Production Intelligence Foundation
+Ultimate objective: Full Aniimo research, documentation, validation and optimization completion
+
+# Goal
+
+Produce one canonical, source-traceable Homeland production dataset that reconciles every accessible recipe row, distinguishes formulas from execution variants, catalogs all relevant items and unlock conditions, and connects the production network into a usable dependency graph.
+
+This milestone is a measurable step toward full completion, not a declaration that the overall project is finished. HPF-1 remains the parent objective. Completion of HPF-1A should make later timing, staffing, logistics and profitability analysis substantially more efficient.
+
+# Why this milestone exists
+
+The current source collection contains several different totals and definitions:
+- AniimoTools: 468 rows across 23 production stations; its interface exposes Electric mode as a separate view and publishes 24 Quick rows, 14 family-only rows and 31 climate-dependent rows.
+- Aniimo Camp: 385 rows across 23 stations; its page also displays Electric-mode alternatives and separately reports 38 timed crop rows, 25 meal-accelerated worked rows, 11 species-specific rows and 25 environment-dependent rows.
+- Aniimo.gg / Beskor: 615 displayed production records; the underlying inclusion/build definition still needs capture.
+- AniimoPlay: 29 facility families, with 23 recipe-producing facilities; its displayed recipe-facility counts sum to 262.
+- Metabot: 263 facility recipes plus 39 hand-crafting recipes.
+- AniimoVerse: headline 783 and explanatory text 640; preserve as an internal source discrepancy.
+- AniimoFR: 240 entries; AniimoHomeland calculator: 208 output records; Wikily: 201 entries.
+
+These counts are not interchangeable. The exact 83-row AniimoTools/Aniimo Camp difference is still unresolved. Different treatment of Electric-mode alternatives, Quick/family/environment rows, source build timing and seasonal/collaboration variants are candidate explanations; none is accepted until the individual rows are matched. The 262/263 AniimoPlay/Metabot facility-row difference was localized to Farmland: Captain Spud is present in Metabot's 26-row Farmland list and absent from AniimoPlay's 25-row list; Moondew Radish and Waxing Moon Pepper are present in both but are seasonal.
+
+# Scope
+
+Included:
+1. All 23 recipe-producing Homeland stations/facilities and their source-listed rows.
+2. Farmland, Woodland, Mine, Well and special material-producing facilities.
+3. Raw inputs, seeds, crop/tree/ore/water outputs, gathered materials, Aniimo-specific materials, processed items, byproducts and aliases.
+4. Ordinary, Quick, Premium, family-specific, seasonal, collaboration, Recipe Note/Formula Note-gated, climate-gated and Electric-mode variants.
+5. Facility level, RV unlock, station/module gates, environment, staffing requirements, work units, real-time timers and execution methods.
+6. Upstream/downstream item relationships and shared bottlenecks.
+
+Out of scope for HPF-1A completion (but retained in the parent HPF-1 plan): complete live-client validation of every record, exhaustive worker roster optimization, final Home Coins/hour rankings, power-grid layouts, hauling/storage optimization, combat, progression and all non-Homeland research domains.
+
+# Canonical data model
+
+Every source row must retain its original identity and be mapped to a normalized record. Minimum fields:
+
+- canonical_formula_id
+- source_name, source_url, source_row_id, source_capture_date, source_update_date, source_build
+- source_native_station, canonical_station, facility_level, RV_gate
+- source_output_name, canonical_output_item_id, output_quantity, output_quality/grade
+- input_item_id, input_source_name, input_quantity (one row per input edge)
+- formula_family, variant_type, variant_parent_id
+- execution_method (staffed / Electric / other), work_units, fixed_timer, timer_type
+- required_ability, recommended_level, required_species/family, personality_bonus
+- meal_or_tonic_effect, environment_requirement, enforced_or_bonus
+- module_gate, Recipe_Note_or_Formula_Note_gate, seasonal_window, collaboration_gate
+- availability_status, evidence_class, conflict_status, confidence
+- last_verified_date, reviewer_notes, supersedes_or_aliases
+
+Use a stable formula key based on station + output + normalized input signature + relevant tier/unlock + variant identity. Do not use output name alone as a unique key. Keep Electric execution as a method/variant linked to the underlying formula unless the inputs or output genuinely differ. Preserve every source row even when classified as duplicate, alternate method, stale, archived or unresolved.
+
+# Work packages and exit gates
+
+## A — Source capture and row inventory
+- Capture the full accessible row lists for AniimoTools, Aniimo Camp, Aniimo.gg/Beskor, AniimoPlay and Metabot.
+- Record each source's native count, definition, update/build date and any known exclusions.
+- Create source-native row manifests before normalization.
+- If a source does not permit complete export, record the exact accessible coverage and mark the inaccessible remainder; do not imply 100% capture.
+
+Exit gate: every source has a reproducible row manifest or an explicit documented access limitation.
+
+## B — Row-level reconciliation
+- Match rows by station, output, inputs, quantities, tier, timer/workload and gate.
+- Explain the 83-row AniimoTools/Aniimo Camp difference row by row.
+- Count Electric-mode alternatives separately and determine whether each source includes them in its headline total.
+- Resolve the 262/263 facility discrepancy and reconcile special/seasonal/collaboration rows.
+- Classify every unmatched row as unique formula, execution variant, duplicate, renamed/aliased, archived, stale, source error or unresolved.
+
+Exit gate: zero unexplained count differences among the accessible captured rows. Every mismatch has a named disposition and evidence.
+
+## C — Canonical item catalogue
+- Normalize all inputs and outputs, including seeds, crop and woodland products, mine/well outputs, special Aniimo products, intermediate goods, final goods and byproducts.
+- Maintain source aliases and exact naming differences.
+- Connect raw and processed forms without conflating item identity, quality or quantity.
+
+Exit gate: every formula input/output points to a canonical item or an explicit unresolved-item record.
+
+## D — Formula and variant catalogue
+- Import all accessible formula rows.
+- Preserve facility/tier/RV gates and note, module, season, collaboration, family and environment requirements.
+- Separate unique formulas from Quick/Premium/family/seasonal variants and Electric execution.
+- Keep unavailable or archived rows catalogued with availability status rather than deleting them.
+
+Exit gate: 100% of accessible source rows are represented and classified; no unexplained dropped rows.
+
+## E — Dependency graph
+- Create directed item → formula → output edges.
+- Connect raw production to all processing consumers and final products to downstream recipes.
+- Identify shared input bottlenecks, multi-source ingredients, dead ends, byproducts and loops if any.
+- Include source/evidence metadata on every edge.
+
+Exit gate: every normalized formula has complete known input and output edges; missing upstream or downstream links are explicitly flagged.
+
+## F — Timing, staffing and unlock crosswalk
+- Preserve workload separately from elapsed time.
+- Add worker rate, ability level, personality, food status and applicable buffs.
+- Separate crop growth, gathering, staffed processing, Electric clock, queue time, preparation and logistics.
+- Record unlock and environmental gates.
+- Do not infer a fixed duration where a source gives only work units.
+
+Exit gate: every formula has its known execution method, timing model and gating metadata, or a clear unresolved field with the next verification action.
+
+## G — Verification and synchronized release
+- Recheck high-impact conflicts against at least two independent sources and the client where possible.
+- Maintain a short test queue for source disagreements, especially timers, E-mode behavior, recipe unlocks and yields.
+- Update source dates and document Last updated dates on every substantive change.
+- Synchronize GitHub, Notion and Dropbox in the same pass; verify each write by read-back.
+
+Exit gate: all milestone artefacts agree on status, counts, dates, links and unresolved issues. Any failed store write is marked UNSYNCED.
+
+# Priority order
+
+1. P0: acquire row-level source data and settle the 468/385 scope difference.
+2. P0: reconcile AniimoPlay/Metabot facility rows and special Farmland rows.
+3. P0: establish canonical formula and item schemas before mass ingestion.
+4. P1: capture all formula rows and source aliases.
+5. P1: build the dependency graph, prioritizing high-centrality inputs and multi-stage chains.
+6. P1: map Recipe Notes, Formula Notes, module, RV, season and environment gates.
+7. P2: complete workload, Electric, worker and fixed-timer normalization.
+8. P2: client-verify high-impact conflicts and release synchronized dataset.
+
+# Efficiency and quality controls
+
+- Research by facility batches and dependency clusters; avoid repeatedly re-reading unrelated pages.
+- Capture the full row inventory first, then normalize and reconcile; do not polish isolated records while the source denominator is unknown.
+- Prioritize shared inputs used by many downstream formulas, bottlenecks and high-value outputs.
+- Reuse one canonical item record across all chains; never duplicate the same item under each facility.
+- Do not infer ×1 output, missing prices, work units or timers.
+- Use screenshots only when the client is the only source or the mechanic is visually demonstrated; do not require screenshots for information reliably published elsewhere.
+- Keep evidence classes separate: official/client-observed, data-file-derived, community-reported, calculated, inferred and unverified.
+- Recompute progress from completed acceptance gates, not the number of pages or rows copied.
+
+# Completion scorecard
+
+| Deliverable | Starting state on 2026-12-02 | HPF-1A target |
+| --- | --- | --- |
+| Source definitions catalogued | 9 identified | All relevant accessible sources documented |
+| AniimoTools row ingestion | 0/468 formally validated | 468/468 captured and dispositioned, subject to source accessibility |
+| Aniimo Camp row ingestion | 0/385 formally validated | 385/385 captured and dispositioned, subject to source accessibility |
+| Aniimo.gg row ingestion | 615 displayed, no row manifest | Full manifest or explicit access limitation |
+| AniimoPlay/Metabot facility comparison | Count difference localized to Farmland | Every row matched or dispositioned |
+| Canonical item catalogue | Partial/sample | All formula inputs/outputs normalized |
+| Dependency graph | 26 sample formula rows | All accessible formula chains linked |
+| Unlock/variant crosswalk | Partial | All known gates and execution variants classified |
+| Timing/staffing model | Public work-rate tables captured; not client-validated | Every formula's known timer/work model represented |
+| Synchronized release | Existing records synchronized | HPF-1A artefacts verified in all three stores |
+
+# Definition of milestone completion
+
+HPF-1A is complete only when the exit gates A–G are satisfied, all accessible source rows are represented, every count mismatch is explained or explicitly documented as an inaccessible-source limitation, the canonical item/formula catalogue and dependency graph are usable, and GitHub, Notion and Dropbox have been read-back verified.
+
+A source that cannot be fully accessed does not block honest progress forever, but its coverage must be bounded and marked. It cannot be counted as fully ingested.
+
+# Current status and first actions
+
+- Status: ACTIVE.
+- Overall Aniimo foundation estimate remains 85% qualitative; HPF-1A does not automatically increase it.
+- First action: create source-native row manifests and reconcile AniimoTools 468 against Aniimo Camp 385 by station, with explicit accounting for Electric-mode variants.
+- Second action: reconcile Aniimo.gg 615 against the canonical station/formula list.
+- Third action: normalize the 23 recipe-producing facility families and all upstream raw-material outputs.
+- Full completion of Aniimo research remains the ultimate goal beyond HPF-1A.
+
+Last updated: 2026-12-02.
