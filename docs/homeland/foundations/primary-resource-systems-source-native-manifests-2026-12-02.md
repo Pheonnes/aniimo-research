@@ -418,7 +418,7 @@ These are community-maintained secondary sources, not official developer documen
 
 ### HPF-1B impact
 
-- Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete.
+- Gate C's earlier Mine-detail and Beskor Farmland visibility blockers are CLOSED by later source-index crosswalks: AniimoPlay's recipes index supplies all seven Mine jobs; Beskor Farmland is captured as Level5 16 + Level8 10. The facility-detail URL remains inaccessible but is not a row-level coverage blocker.
 - Gate D advances: Wood Block and Mineral Sand are canonically classified, with parent byproduct edges and downstream consumers. Remaining aliases and the full 23-station graph are unfinished.
 - Gate E remains OPEN: Mine capacity/byproduct baselines are documented, but live-client validation, environment effects, timer conflicts, complete staffing/throughput and end-to-end logistics remain.
 - HPF-1B remains 2/5 fully closed gates. HPF-1A remains 0/7.
@@ -443,3 +443,8 @@ Detailed conflict report and validation protocol:
 https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md
 
 Last updated: 2026-12-02.
+
+
+## Current source-access status correction — 2026-12-02
+
+Later cross-source work supersedes the earlier Gate C blocker sentence: the Mine row-level gap is closed through the AniimoPlay Homeland Recipes index (seven timed Mine jobs plus a separate searchable Mineral Sand byproduct record), and the Beskor Farmland capture is complete at 26 visible rows (Level5 16 + Level8 10). The AniimoPlay Mine facility-detail URL remains inaccessible, but that URL limitation no longer blocks row-level coverage. Detailed crosswalks are linked from the HPF-1B milestone.
