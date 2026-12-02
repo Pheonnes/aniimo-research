@@ -86,3 +86,72 @@ HPF-1 is complete only when every accessible baseline row is accounted for, ever
 - Aniimo France recipe index: https://aniimofr.com/
 - Metabot database: https://metaforge.app/aniimo/
 - Wikily Aniimo database: https://wikily.gg/aniimo/
+
+
+## Source inventory expansion and count-scope correction — 2026-12-02
+
+A fresh source pass found additional catalogue definitions and corrected the earlier interpretation of the 468/385 comparison. Keep all totals source-native; none is a deduplicated unique-formula denominator.
+
+| Source | Current published scope | Capture/build detail | Interpretation |
+| --- | ---: | --- | --- |
+| AniimoTools Home Recipes | 468 recipe rows; 23 production stations | Page updated 20 Nov 2026; checked 2 Dec | Recipe-row baseline A. Separately, its Home Stations page (28 Nov; in-game checked 27 Nov) says 27 stations take Aniimo. Its crops/facilities index describes 29 total facilities. These are three different structural counts, not a contradiction. |
+| Aniimo Camp Home Recipes | 385 rows; 23 stations | Checked 2 Dec 2026 | Recipe-row baseline B; 83 fewer rows than AniimoTools. |
+| Aniimo.gg Production Recipes | 615 shown | Current page crawl; no explicit build/capture definition visible | Separate source C. The page groups records by facility and includes repeated output names/variants; do not assume 615 unique canonical formulas. |
+| AniimoPlay facility index | 29 total facilities; 23 recipe-producing facilities | Game-data build 1.1.3846247; checked 31 Oct 2026 | The 23 listed recipe-facility counts sum to 262 (derived arithmetic). Six remaining facilities are auxiliary/Aniimo facilities without recipe counts. |
+| Metabot | 263 facility recipes + 39 hand-crafting recipes | Described as retail data | Close to AniimoPlay's derived 262 facility rows, but one-row difference remains unresolved; 39 hand-crafting is a separate scope. |
+| AniimoVerse Homeland database | Headline 783; explanatory text 640 | Checked 2 Dec 2026 | Internal source conflict; retain both, neither is a verified total. |
+| AniimoFR | 240 entries | Prior source snapshot | Scope still needs row-level comparison. |
+| AniimoHomeland calculator | 208 source outputs | Current page description; six upstream rows flagged unverified | Output catalogue, not equivalent to recipe rows. |
+| Wikily | 201 entries | Prior source snapshot | Different inclusion rules; row comparison pending. |
+
+### Structural-count correction
+
+AniimoTools' 468 recipe rows are explicitly described as covering 23 production stations. Its separate stations index says 27 stations of the Home take Aniimo, while the facility index describes 29 facility families overall. Aniimo Camp's 23-station count is therefore most safely read as its recipe-producing station groups, not as the complete count of every facility/work station in the Home. Do not compare these three numbers as if they measured the same thing.
+
+AniimoPlay's published 29-facility index lists 23 facilities with recipe counts. Summing those listed counts gives 262. Metabot independently states 263 facility recipe rows. This is a useful near-match for a narrower facility-recipe scope, but the one-row difference and build-date gap need row-level reconciliation before treating them as equivalent.
+
+### Category-counter comparison remains source-specific
+
+- AniimoTools: 24 Quick, 14 family-only, 31 environment-affected (9 light, 12 warm, 10 cool), 42 timed crop rows, 34 worked rows accelerated by Energizing Work Meal.
+- Aniimo Camp: 11 species-only, 25 environment rows, 38 timed crop rows, 25 meal-accelerated worked rows.
+- These counters may overlap within a source and are not additive. The differences are not explained by the total-row gap.
+
+### Aniimo.gg sample observations
+
+The current Aniimo.gg recipe page displays 615 records and facility-grouped counts including Crafting Table 33, Blazing Stove 20, Farmland 16, Simmering Pot 15, Claw Game Cooker 14, Carousel Mill 14, Bouncy Brew Keg 13, Pickling Jar 12, Jukebox Dryer 12, Woodland 11, and a second Farmland group 10. It displays repeated output names in some groups (for example Potato/Wheat and Bamboo/Lemon entries at different listed times). This confirms that output-name deduplication alone is unsafe; facility, tier, input signature, timer/workload and unlock state must remain part of the row key. The page's 615 counter is retained as a separate source count, not accepted as a canonical formula total.
+
+### Source-attribution correction
+
+A prior note described an earlier 615 count as an AniimoVerse navigation snapshot. The newly retrieved current 615 page is Aniimo.gg (Beskor), while AniimoVerse's current Homeland page independently exposes 783 in its headline and 640 in its explanatory text. Until the earlier 615 capture can be re-opened and attributed unambiguously, record it as an unverified historical attribution rather than using it as an AniimoVerse baseline.
+
+### Revised reconciliation tasks
+
+| ID | Priority | Task | Required evidence |
+| --- | --- | --- | --- |
+| HPF-SRC-007 | P0 | Compare AniimoPlay 262 derived facility rows with Metabot 263 facility rows | Stable row lists; explain one-row difference |
+| HPF-SRC-008 | P0 | Acquire Aniimo.gg 615 underlying row list | Export or stable per-row IDs; classify repeated outputs, tiers and variants |
+| HPF-SRC-009 | P1 | Reconcile AniimoTools 23 production / 27 Aniimo-work stations / 29 facilities | Facility taxonomy crosswalk; identify which six non-recipe facility groups are excluded from recipe counts |
+| HPF-SRC-010 | P1 | Correct historical 615 source attribution | Recover the exact prior source URL/snapshot or retain attribution as unknown |
+
+### Updated evidence register
+
+- AniimoTools recipe rows: https://aniimotools.dev/systems/recipes/
+- AniimoTools Home Stations: https://aniimotools.dev/systems/homeland/stations/
+- AniimoTools Crops & Facilities: https://aniimotools.dev/systems/homeland/crops-and-facilities/
+- Aniimo Camp Home Recipes: https://aniimocamp.com/library/system-recipes/
+- Aniimo.gg Production Recipes: https://www.aniimo.gg/homeland/recipes/
+- AniimoPlay facilities (build 1.1.3846247, checked 31 Oct): https://aniimoplay.com/homeland/facilities
+- Metabot Homeland facilities: https://metabot.gg/en/aniimo/homeland/facilities
+- AniimoVerse Homeland: https://www.aniimoverse.com/homeland
+
+### Current accounting
+
+- Public source definitions catalogued in this comparison: 9.
+- Distinct current recipe-row counters captured: 468, 385, 615, 262 (derived AniimoPlay facility sum), 263 facility + 39 hand-crafting, 783/640, 240, 208 and 201.
+- Exact row-level reconciliation: not complete.
+- Formal ingestion remains 0/468 AniimoTools and 0/385 Aniimo Camp validated rows; no claim of full ingestion is made for the other sources.
+- Sample dependency rows remain 26; direct processing-uplift examples remain 5.
+- Complete unique formula denominator: unknown.
+- HPF-1 remains ACTIVE.
+
+Last updated: 2026-12-02.
