@@ -23,6 +23,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
+- [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Facilities and focused audits](docs/homeland/facilities/README.md)
 - [Aniimo encyclopedia foundation](docs/aniimo/README.md)
 - [Aniimo roster census and dataset reconciliation](docs/aniimo/roster-census.md)
@@ -41,7 +42,6 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Repository conventions
 
 Use one subject per file. Use index pages for navigation only; avoid copying large source tables into multiple locations. Facility source data belongs in facility pages; recipe rows belong in the recipe catalog; cross-facility profitability belongs in economy/optimization pages. Combat team recommendations reference canonical Aniimo/form/skill records rather than duplicating full skill datasets.
-
 
 ## Research synchronization
 
