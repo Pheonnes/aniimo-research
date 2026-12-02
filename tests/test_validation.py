@@ -84,6 +84,14 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertEqual(data["post_november_26_update"]["status"], "BLOCKED")
         self.assertIsNone(data["post_november_26_update"]["revised_round_levels"])
 
+    def test_dreamfoam_badge_requirements_do_not_claim_challenge_names(self):
+        data = json.loads((ROOT / "data/pathfinder-whisperwake-baseline.json").read_text(encoding="utf-8"))
+        legendary = data["legendary_challenges"]
+        self.assertEqual(len(legendary["dreamfoam_ode_badge_requirements"]), 4)
+        self.assertEqual(legendary["reward_title"], "Poet")
+        self.assertIsNone(legendary["individual_challenge_names"])
+        self.assertEqual(legendary["status"], "BLOCKED")
+
 
 if __name__ == "__main__":
     unittest.main()
