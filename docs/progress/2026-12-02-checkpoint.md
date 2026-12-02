@@ -49,6 +49,6 @@
 6. Reconcile Homeland formula sources record-by-record.
 
 ## Final validation result
-- Latest feature-branch head at this checkpoint: `4614685f0f5db1c269b4acfb0ba72a603b206054`.
+- Latest validation-tested code head: `4614685f0f5db1c269b4acfb0ba72a603b206054`; subsequent documentation-only checkpoint commit: `2896caca5dbdbb6a539a244f30af1f145474b012`.
 - GitHub Actions: PASS — https://github.com/Pheonnes/aniimo-research/actions/runs/46785088363.
 - No merge to `main`.
