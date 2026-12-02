@@ -1,0 +1,122 @@
+name: Aniimo Codex Research Builder
+
+on:
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    outputs:
+      has_patch: ${{ steps.diff.outputs.has_patch }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Run Codex
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          permission-profile: ":workspace"
+          safety-strategy: drop-sudo
+          prompt: |
+            Establish the initial technical foundation for
+            the Aniimo research repository.
+
+            Inspect every existing repository file first.
+
+            Create a maintainable structure for:
+            Aniimo forms, skills, traits, mobility,
+            evolution, habitats, encounters, progression,
+            Homeland systems, sources, schemas, scripts,
+            and validation reports.
+
+            Create:
+            - Initial JSON schemas.
+            - A documented source provenance standard.
+            - A Python data validation script.
+            - A repository architecture README.
+            - A data import and quality-control guide.
+
+            Preserve all existing content.
+            Do not delete or overwrite existing research.
+            Do not invent Aniimo facts or catalogue records.
+            Mark unknown values as unknown.
+            Retain source references and evidence provenance.
+            Do not claim research is complete.
+
+            Build infrastructure only. Do not populate
+            unverified game data.
+
+      - name: Create patch
+        id: diff
+        run: |
+          git add -N .
+          git diff --binary HEAD > codex.patch
+          if [ -s codex.patch ]; then
+            echo "has_patch=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_patch=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Upload proposed changes
+        if: steps.diff.outputs.has_patch == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: aniimo-research-patch
+          path: codex.patch
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: generate
+    if: needs.generate.outputs.has_patch == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Download patch
+        uses: actions/download-artifact@v4
+        with:
+          name: aniimo-research-patch
+
+      - name: Apply patch and create branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.run_id }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+
+          git apply --check codex.patch
+          git apply --index codex.patch
+
+          branch="codex/aniimo-foundation-${RUN_ID}"
+          git switch -c "$branch"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git commit -m "Build Aniimo research foundation"
+          git push origin "$branch"
+
+          gh pr create \
+            --repo "$REPOSITORY" \
+            --base main \
+            --head "$branch" \
+            --title "Build Aniimo research foundation" \
+            --body "Codex-generated infrastructure proposal. Review all files before merging." \
+            --draft
