@@ -163,5 +163,19 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertTrue(any("unclassified section" in error for error in errors))
 
 
+    def test_whisperwake_independent_guide_crosscheck_is_historical_only(self):
+        data = json.loads((ROOT / "data/pathfinder-whisperwake-roster.json").read_text(encoding="utf-8"))
+        guide = next(source for source in data["sources"] if source["source_id"] == "aniimoguide-whisperwake-pathfinder-crosscheck-2026-11-02")
+        self.assertEqual(guide["published_on"], "2026-11-02")
+        self.assertEqual(guide["status"], "PARTIALLY VERIFIED")
+        self.assertIn("pre-patch", guide["limitations"].lower())
+        self.assertEqual(data["marker_reconciliation"]["independent_trainer_count_crosscheck"]["aniimoguide_whisperwake_category_count"], 14)
+        post = data["post_november_26_update"]
+        self.assertEqual(post["status"], "BLOCKED")
+        self.assertEqual(post["official_notice_url"], "https://www.aniimo.com/newslist/detail/100312")
+        self.assertIsNone(post["affected_trainers"])
+        self.assertIsNone(post["revised_round_levels"])
+        self.assertIn("historical baseline", post["evidence_rule"])
+
 if __name__ == "__main__":
     unittest.main()
