@@ -23,7 +23,7 @@ The Keg has one worker slot and 20 output storage. Once the output buffer is ful
 
 | Facility level | RV unlock | Upgrade cost | Cumulative purchase cost | Power draw | Output storage | Recipes listed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | 6 | Initial build 4,200 | 4,200 | 15 | 20 | 2 core entries |
+| 1 | 6 | Initial build 4,200 | 4,200 | 15 | 20 | 2 recipes in the ledger; source index count differs |
 | 2 | 9 | 14,000 | 18,200 | 30 | 20 | 7 total entries incl. seasonal |
 | 3 | 13 | 61,000 | 79,200 | 45 | 20 | 11 total |
 | 4 | 17 | 270,000 | 349,200 | 60 | 20 | 13 total |
@@ -159,7 +159,7 @@ The chain table is a dependency map, not a complete timing schedule. For min-max
 
 **Corroborated by data-file snapshot (AniimoPlay, build 1.1.3846247; checked 2026-10-31):**
 - 20 recipe rows including Gleam Fruit Nectar, sale values and exact E-mode batch times.
-- Placement count: one at RV1 and two from RV13.
+- Placement-count extraction is ambiguous: the page's widget text includes `RV1: 1` and a second placement from RV13. Since the facility unlocks at RV6, the first value is not treated as a literal RV1 unlock; verify the current placement cap in the client.
 
 **Corroborated by item/shop listing (Aniimo Pocket, current page snapshot):**
 - Recipe Note: Potato Kvass costs 1 Dream Spark in the Dream Spark Exchange, up to one total purchase; verify current shop stock in client.
