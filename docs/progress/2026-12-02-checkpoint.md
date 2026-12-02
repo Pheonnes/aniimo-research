@@ -1,0 +1,48 @@
+# Research Progress — 2026-12-02
+
+## Branch and safety
+- Repository: https://github.com/Pheonnes/aniimo-research
+- Working branch: `infra/foundation-2026-12-01`
+- No changes made to `main`; no merge or pull request created.
+- All repository writes in this checkpoint were non-destructive feature-branch commits.
+
+## Completed this checkpoint
+- Added architecture and provenance schemas.
+- Added catalogue scope ledger keeping 124 base forms, 141 reported variants, 265 expanded entries, and 18 guide-only records separate.
+- Added structured November 26 patch history with explicit unknowns for Safari counts/compensation and Pathfinder trainer changes.
+- Added pre-patch Whisperwake Pathfinder baseline for all eight Crescent Bay trainers.
+- Added Crescent Bay three-Legendary-challenge requirement as a blocked research item pending in-game challenge detail evidence.
+- Added dependency-free JSON/status validation and skill-section normalization.
+- Added regression tests for Combat, Innate, Traits, Mobility, legacy headings, unknown headings, catalogue count boundaries, and patch unknowns.
+- Updated GitHub Actions to run on `infra/**` feature branches, validate JSON/status values, run unit tests, and compile Python scripts.
+- Read back all created schemas, data files, scripts, tests, and workflow. All four JSON files fetched in this checkpoint parse successfully.
+
+## Key evidence findings
+- Official November 26 notice confirms reduced Safari requirements for levels 41–54 and in-game mail compensation, but gives no revised per-level counts or compensation quantity.
+- Official notice confirms some Whisperwake Pathfinder levels/difficulty were reduced, but names no affected trainers and gives no new round levels.
+- Pre-patch Pathfinder guide reports 14 Whisperwake trainers. The SenseOS map reports 13 Pathfinder Challenge markers and 2 separate Elite Challenge markers. Counts use different source taxonomies; trainer-to-marker reconciliation remains unresolved.
+- Crescent Bay region catalogue reports 8 NPC duels: Kiko, Fina, Orso, Challenge Robot 1, Antara, Kaliga, Nicoletta, and Challenge Robot 2.
+- Crescent Bay Dreamfoam Ode badge source confirms three Legendary challenges are required after the Gold Crescent Glow badge, but public source does not identify the individual three challenge objectives.
+- Aniimoplay Aniidex reports 124 numbered base Aniimo plus 141 regional/Prismana/combat forms = 265. AniimoVerse reports 124 base records. Row-level reconciliation and the 18 guide-only records remain open.
+- AniimoVerse Homeland has conflicting formula counts (783 in search metadata vs 640 on detailed page); Aniimo France reports 240 recipes across 22 facilities. Do not normalize these into one count without matching records.
+
+## Validation
+- GitHub Actions run https://github.com/Pheonnes/aniimo-research/actions/runs/46784883751 completed successfully on the workflow-update commit before the final data/test commits.
+- The run executed JSON/status validation, regression tests, and Python compilation successfully.
+- All newly created JSON files were fetched back from GitHub and passed JSON parsing in the connected execution.
+- A fresh Actions run is being triggered by the final workflow checkpoint commit; record its result after completion.
+
+## Open blockers
+- Safari exact requirements and mail compensation: BLOCKED pending client progression screenshots or mail evidence.
+- Post-patch Whisperwake trainer identity/levels: BLOCKED pending client challenge screens or a reliable updated source.
+- Crescent Bay individual Legendary challenge objectives: BLOCKED pending in-game Dreamfoam Ode badge details.
+- Full 265-form identity matching, skills/stats/habitats/evolution/Resonance Training: IN PROGRESS.
+- Homeland formula and RV-cost conflicts: CONFLICTING EVIDENCE.
+
+## Next priorities
+1. Reconcile the 14 trainer records against the 13 Pathfinder markers and 2 Elite markers using map coordinates and exact named NPC records.
+2. Obtain post-patch client evidence for affected Whisperwake challenge rounds.
+3. Obtain Safari level 41–54 progression and mail compensation evidence.
+4. Capture Dreamfoam Ode's three Legendary challenge details from the game.
+5. Begin row-level Aniimo identity catalogue and skill extraction with provenance.
+6. Reconcile Homeland formula sources record-by-record.
