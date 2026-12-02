@@ -378,3 +378,17 @@ A separate conflict remains: Sea Salt Roasted Pumpkin is assigned to Claw Game C
 The dedicated report has been corrected in GitHub and Dropbox. Notion checkpoint updated. Dropbox Paper report revision 4.
 
 Last updated: 2026-12-02.
+
+## 16. Simmering Pot formula & lifecycle audit — 2026-12-02
+
+Source reconciliation: **17 current formulas + 1 archived Harvest Moon formula**. AniimoTools enumerates 17 current rows; AniimoPlay and Aniiland expose the archived Umbral Sweet Spicy Sauce as an additional historical row. Golden Lantern Pumpkin Soup is the Magical Wonder Night seasonal formula.
+
+Facility profile: RV5 unlock; seven levels through RV21; two placements from RV12; output cap 20; Electric mode from RV12; power 15–105; Fire staffing with Tenacious +20%.
+
+The audit records all 17 current formulas plus archived Umbral Sweet Spicy Sauce separately, with exact ingredients, yields, workloads, E-mode timers, sale snapshots, unlock gates and dependency edges. Stockpile-to-Hauling-to-Warehouse lifecycle and unresolved live-client hauling metrics are documented.
+
+Dropbox Paper: https://www.dropbox.com/scl/fi/i0mka8he4ple6g7vi3iil/Aniimo-Homeland-Simmering-Pot-Formula-Lifecycle-Audit-2026-12-02.paper?rlkey=e1felvuvbzl1y38eji34ybq0d&dl=0
+GitHub report: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/simmering-pot-formula-lifecycle-audit-2026-12-02.md
+Notion master register: https://app.notion.com/p/42a201aef3358147a46ace13c86f356e
+
+No live-client stopwatch or hauling-capacity test was performed. Last updated: 2026-12-02.
