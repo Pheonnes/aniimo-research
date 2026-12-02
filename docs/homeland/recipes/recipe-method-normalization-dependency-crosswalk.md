@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4) and Joy Wheel Loom (2) localize 24 of the 83 AniimoTools-vs-AniimoCamp net method-row difference; 59 remain unresolved. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
+**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2) and Tidewhisper Sandcastle (2) localize 26 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row difference; 57 remain unresolved. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
 
 ## 1. Scope and source-count reconciliation
 
@@ -612,5 +612,39 @@ Sources:
 - Aniiland: https://aniiland.pages.dev/field-library/recipes-crafting
 - Aniimo Camp: https://aniimocamp.com/library/system-recipes/
 - Aniiland RV21 roadmap: https://aniiland.wintira.win/field-library/rv-level-roadmap
+
+Last updated: 2026-12-02.
+
+
+## Tidewhisper Sandcastle — Quick Pearl and Sweet Cone capture gap — 2026-12-02
+
+Source-native comparison:
+- AniimoTools: 5 recipe identities.
+- AniimoPlay: 5 identities.
+- Aniiland 3.1.7: 5 identities.
+- Aniimo Camp accessible station capture: 3 visible identities; section ends after Pearl ×2 at Level 3.
+
+The three visible Camp entries agree with the other sources: Sea Salt ×10, Quick Sea Salt ×23 and Pearl ×2. Two current formulas are not exposed in the accessible Camp station section:
+- Quick Pearl ×4 — Pearl family (Sherro, Sheldon or Shelly); 2,700 work; Leisure Lv3; Resource Detector Lv9; RV20 / Sandcastle Level 4; sale 1,800 total.
+- Sweet Cone ×2 — Sugarfish family (Sugartini, Sugarslime or Sugarfish); 2,700 work; Leisure Lv3; Freeze −2 / Cooling Unit; RV22 / Sandcastle Level 5; sale 2,532 total.
+
+These are separate output-quantity formulas, not Electric variants. The two missing identities localize 2 net recipe rows in the AniimoTools-vs-Aniimo Camp comparison. Treat the omission as a bounded station-section capture gap, not proof of underlying dataset absence.
+
+Dependency significance:
+- Sea Salt feeds Pickling Jar and Claw Game Cooker recipes.
+- Sweet Cone ×2 is consumed by RV22 Bouncy Brew Keg Cocoa Sweet Cone and Sugar Core Sweet Cone.
+- Sweet Cone production requires a Sugarfish-family worker and Cooling Unit Freeze −2 support.
+- Quick Pearl requires Pearl-family worker and Resource Detector Lv9; it doubles Pearl output at unchanged workload.
+
+No Electric methods apply to this Leisure facility. The two absent formulas are two net recipe rows.
+
+Updated net reconciliation: 26 of 83 localized; 57 unexplained. Localized: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4, Joy Wheel Loom 2, Tidewhisper Sandcastle 2. Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked at 4 rows each. Phonolfactory capture/field conflicts remain uncounted.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/tidewhisper-sandcastle and https://aniimoplay.com/homeland/recipes
+- Aniiland: https://aniiland.wintira.win/field-library/recipes-aniimo-materials
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+- Aniiland RV22 roadmap: https://aniiland.wintira.win/field-library/rv-level-roadmap
 
 Last updated: 2026-12-02.
