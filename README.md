@@ -33,6 +33,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Primary resource systems source-native manifests](docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
 - [Primary resource co-output classification correction — Woodland and Mine](docs/homeland/foundations/primary-resource-co-output-classification-correction-2026-12-02.md). Wood Block and Mineral Sand are co-outputs of the same resource batches, not separate timed jobs; calculations unchanged, graph semantics corrected.
 - [Farmland cross-source scope reconciliation — 2026-12-02](docs/homeland/foundations/farmland-cross-source-scope-reconciliation-2026-12-02.md). Beskor's previously partial section is now captured across Level 5 and Level 8 (26 rows); Tools/Camp/Metabot counts are reconciled by page scope and seasonal status.
+- [AniimoPlay primary-resource recipe index crosswalk — 2026-12-02](docs/homeland/foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md). Its recipe index supplies all seven Mine outputs and co-output quantities; separate Wood Block/Mineral Sand index rows are not extra timed jobs.
 - [HPF-1 source reconciliation and first dependency cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
