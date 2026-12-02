@@ -15,7 +15,8 @@ Beskor patch tracker compares 18 Nov build 3973445 with 26 Nov build 4047363 and
 Source: https://www.aniimo.gg/patch-changes/
 
 ## Review routing
-- Re-check Water requirements per Farmland formula after the rain change; preserve pre-patch observations.
+- Farmland: 25 recipe rows in the pre-patch community table need targeted check; capture live Ability Distribution and distinguish Quick Formulas from base crops.
+- Re-test Water requirements per Farmland formula after rain change; preserve pre-patch observations.
 - Test whether rain changes watering stage duration, crop growth timer or only watering source. Do not assume a fixed percentage/time change.
 - Retain 22-level RV progression snapshot unless contradicted; record RV16 as a visual model/skin unlock.
 - Inspect the 28 flagged formula diffs and update only changed recipe rows.
