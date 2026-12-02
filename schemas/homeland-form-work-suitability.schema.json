@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/schemas/homeland-form-work-suitability.schema.json",
+  "title": "Homeland exact-form work suitability and progression",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "as_of",
+    "status",
+    "model",
+    "form_profiles",
+    "source_scope"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-exact-form-work-suitability-and-progression"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string"
+    },
+    "model": {
+      "type": "object"
+    },
+    "form_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "form_id",
+          "species",
+          "form",
+          "form_type",
+          "elements",
+          "homeland_abilities",
+          "acquisition_note",
+          "status"
+        ],
+        "properties": {
+          "form_id": {
+            "type": "string"
+          },
+          "species": {
+            "type": "string"
+          },
+          "form": {
+            "type": "string"
+          },
+          "form_type": {
+            "type": "string"
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "homeland_abilities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "ability",
+                "level"
+              ],
+              "properties": {
+                "ability": {
+                  "type": "string",
+                  "enum": [
+                    "Fire",
+                    "Grass",
+                    "Water",
+                    "Earth",
+                    "Lightning",
+                    "Ice",
+                    "Wind",
+                    "Dark",
+                    "Light",
+                    "Hauling",
+                    "Artisanship",
+                    "Leisure",
+                    "Perfumery"
+                  ]
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "acquisition_note": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "source_scope": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "scope"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "scope": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
