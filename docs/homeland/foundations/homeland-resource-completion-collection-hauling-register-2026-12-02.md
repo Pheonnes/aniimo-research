@@ -433,3 +433,21 @@ GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homelan
 Notion audit: https://app.notion.com/p/42a201aef33581a484d5d720b506d88d
 
 Focused audit content is mirrored in all three stores. Live-client recipe-panel confirmation remains open. Last updated: 2026-12-02.
+
+
+## 20. Carousel Mill source reconciliation — 2026-12-02
+
+AniimoTools (checked 27 Nov 2026), AniimoPlay (build 1.1.3846247 checked 31 Oct 2026) and Aniiland Planner 3.1.7 (updated 31 Oct 2026) agree on the current 14-formula inventory, seven levels, RV unlocks RV2/5/9/13/16/18/21, 20 output capacity, placement one from RV2 / two from RV9, E-mode RV12 and power draw 15–105. Tenacious is the matching personality (+20% staffed work).
+
+The Level 7 direct-purchase price is listed as 3,506,970 Home Coins by AniimoTools and AniimoPlay. Summing the listed sequential upgrade costs yields 3,508,970, a 2,000-coin discrepancy. Keep the source-reported purchase price and arithmetic upgrade sum separate pending live Furniture Store verification.
+
+The three-source formula cross-check supports recipe inputs, workloads, outputs and sale snapshots. The pre-existing Source gross/hour column remains attributed only to Aniimoguide's 23 Nov 2026 snapshot and is not independently validated by the three sources. Natural Mineral Spring / Natural Mineral Spring Water is normalized to the canonical Well resource alias.
+
+Dropbox Paper consolidated audit: https://www.dropbox.com/scl/fi/bj7zzp7qvytn6q3c14eew/Carousel-Mill-Consolidated-Facility-Audit-2026-12-02.paper?rlkey=e9n0b9bkqmkescfwg78u4ru1q&dl=0
+GitHub facility index: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/facilities/carousel-mill.md
+Notion facility record: https://app.notion.com/p/42a201aef33581c4bed8cdade635008c
+Notion upgrades: https://app.notion.com/p/42a201aef3358184899cd77e107840de
+Notion recipes: https://app.notion.com/p/42a201aef335818a9c7cd7d83b0442d3
+Notion timing: https://app.notion.com/p/42a201aef33581419825eb97568c5c6b
+
+Last updated: 2026-12-02.
