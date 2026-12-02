@@ -519,7 +519,9 @@
     "Metabot's Mine page lists seven recipe outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Mineral Sand is not a recipe row; its item record identifies it as a Mine byproduct and also obtainable from Dirt Mounds. This resolves the Chimney Kiln upstream-source question at the byproduct level.",
     "E-mode is a separate production method available to 16 facilities from RV 12 with the Power Module. It uses fixed timers, still requires Hauling, and draws power only when a recipe is set, the facility is switched on and E-mode is active. Generator outputs, draw rates and worker comparisons are documented in the facility function catalogue as provisional community evidence.",
     "AniimoTools' current in-game station census (published Nov 28, checked Nov 27) lists 27 staffed stations: 23 recipe-bearing plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp. It excludes Storage Unit, Power Pole and Hatchinator from the staffed-station count, so this is a different scope from 29 functional families/30 named components.",
-    "AniimoTools reports 254 recipe rows across its 23 station overview counts, versus Metabot 263 and AniimoGuide/Aniimoplay 262. Differences from Metabot are Farmland -3, Crafting Table -1, Claw Game Cooker -1, Simmering Pot -1, Blazing Stove -2 and Pickling Jar -1. AniimoTools level tables show plus notation not defined by the source; preserve counts separately."
+    "AniimoTools reports 254 recipe rows across its 23 station overview counts, versus Metabot 263 and AniimoGuide/Aniimoplay 262. Differences from Metabot are Farmland -3, Crafting Table -1, Claw Game Cooker -1, Simmering Pot -1, Blazing Stove -2 and Pickling Jar -1. AniimoTools level tables show plus notation not defined by the source; preserve counts separately.",
+    "AniimoTools current in-game pages confirm Heat Furnace (Fire Lv.1), Cooling Unit (Ice Lv.1–2) and Sunlamp (Light Lv.1) are each single-level 9×9 climate stations and provide climate only while staffed. Crackle Generator is a staffed Lightning station; Power Pole is distribution, not a separate staffed station.",
+    "AniimoTools' 27 staffed-station scope excludes Storage Unit, Power Pole and Hatchinator. AniimoVerse associates Storage Unit with Hauling; whether Hauling is a station assignment or global transport role remains unresolved."
   ],
   "sources": [
     {
@@ -574,6 +576,34 @@
       "published": "2026-11-28",
       "data_checked": "2026-11-27",
       "supports": "27 staffed stations, 254 recipe rows by station overview, work type levels and 19 personality bonuses."
+    },
+    {
+      "name": "AniimoTools Crackle Generator",
+      "url": "https://aniimotools.dev/systems/homeland/stations/crackle-generator/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "five generator levels, output watts, Lightning worker and placement limits"
+    },
+    {
+      "name": "AniimoTools Heat Furnace",
+      "url": "https://aniimotools.dev/systems/homeland/stations/heat-furnace/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Fire worker, 9×9 climate range, active while staffed"
+    },
+    {
+      "name": "AniimoTools Cooling Unit",
+      "url": "https://aniimotools.dev/systems/homeland/stations/cooling-unit/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Ice worker, 9×9 climate range, active while staffed"
+    },
+    {
+      "name": "AniimoTools Sunlamp",
+      "url": "https://aniimotools.dev/systems/homeland/stations/sunlamp/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "Light worker, 9×9 climate range, active while staffed"
     }
   ],
   "next_actions": [
