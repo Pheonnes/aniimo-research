@@ -20,9 +20,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Chimney Kiln](chimney-kiln.md) — complete four-recipe, Fire, E-mode and RV6–22 ore-chain audit
 - [Joy Wheel Loom](joy-wheel-loom.md) — complete five-level, seven-recipe Wind, Faithful, E-mode and textile-chain audit
 - [Blazing Stove](blazing-stove.md) — complete six-level, 21-current-recipe Fire cooking audit with seasonal/archive reconciliation
+- [Pickling Jar](pickling-jar.md) — complete six-level, 12-current-recipe Dark processing audit with seasonal/archive reconciliation
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Fifteen families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom and Blazing Stove. The other 14 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Sixteen families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove and Pickling Jar. The other 13 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
