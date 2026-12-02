@@ -158,7 +158,25 @@
       },
       "named_component_union_count": 30,
       "union_calculation": "23 recipe-bearing facilities + Storage Unit + Heat Furnace + Cooling Unit + Sunlamp + Crackle Generator + Crackle Power Pole + Hatchinator = 30 named components.",
-      "conclusion": "The 29 total is not a canonical 29-name physical-object list. It is a functional-family grouping whose membership changes by source taxonomy."
+      "conclusion": "The 29 total is not a canonical 29-name physical-object list. It is a functional-family grouping whose membership changes by source taxonomy.",
+      "aniimotools": {
+        "staffed_station_count": 27,
+        "recipe_bearing_stations": 23,
+        "staffed_auxiliary_stations": [
+          "Crackle Generator",
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp"
+        ],
+        "omitted_from_station_count": [
+          "Storage Unit",
+          "Crackle Power Pole",
+          "Hatchinator"
+        ],
+        "url": "https://aniimotools.dev/systems/homeland/stations/",
+        "published": "2026-11-28",
+        "data_checked": "2026-11-27"
+      }
     }
   },
   "worker_model": {
@@ -491,7 +509,7 @@
     "The 29 functional-family count and the 23 recipe-bearing count are useful category totals, but the source membership is not identical: AniimoVerse includes Storage Unit and groups Generator + Power Pole as one family, while AniimoGuide/Daily Aniimo split Generator and Power Pole and omit Storage Unit from their displayed 29-name lists. The union contains 30 named components. Facility roles must be profiled individually; do not treat the category count as a complete operational model.",
     "AniimoGuide and Aniimoplay each report 262 facility recipe rows and list 25 Farmland recipes. Metabot reports 263 normalized facility rows and 26 Farmland recipes, including Captain Spud, which is absent from the 25-row lists but present in the newer AniimoVerse seasonal crop catalogue. This is a source-inclusion difference, not a proven overview arithmetic defect; the remaining 22 facility lists still need row-level diffing.",
     "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
-    "Metabot's 263 recipe rows and 215 job memberships reconcile at the extraction-row level: 211 rows have at least one job value, 52 rows show a dash, and four additional memberships come from multi-job Farmland Wheat, Captain Spud and Quick Wheat. Thus 263−215=48 is the net of 52 dash rows minus 4 extra memberships, not a missing-recipe deficit. A dash is not proof that the in-game recipe requires no worker; Water/Perfumery conflicts remain.",
+    "Metabot's 215 job memberships reconcile only its populated job fields (211 rows with a job value plus four extra memberships from multi-job Farmland recipes; 52 rows show dashes). AniimoTools current in-game pages confirm Water on Farmland/Woodland/Well/Bouncy Brew Keg and Perfumery on Phonolfactory Table, which Metabot omits; the 215 count is not complete gameplay staffing coverage.",
     "Staffing must be modeled by exact form and selected recipe, not only species or facility.",
     "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect.",
     "Facility-level research shows distinct production, logistics, environment, electrical and incubation roles. Storage requires Hauling; Heat Furnace requires Fire; Cooling Unit requires Ice; Sunlamp requires Light; only Crackle Generator requires Lightning within the power network; Power Poles distribute power without a separate worker assignment; Hatchinator uses an egg timer rather than worker workload.",
@@ -499,7 +517,9 @@
     "Environmental mechanics are not a single binary rule: AniimoVerse says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements; AniimoPocket reports graded speed penalties and climate/power ranges; AniimoFrance documents climate-overlap outcomes. Reconcile by exact formula and current client panel.",
     "Starfall Hammock and Tidewhisper Sandcastle have more output diversity than the initial profiles captured: Starfall makes Star (Celestis) and Gold-Speck Cap (Coinwisp); Tidewhisper makes Sea Salt (Susuta), Pearl (Shelly) and Sweet Cone (Sugarfish), with different reported climate conditions.",
     "Metabot's Mine page lists seven recipe outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Mineral Sand is not a recipe row; its item record identifies it as a Mine byproduct and also obtainable from Dirt Mounds. This resolves the Chimney Kiln upstream-source question at the byproduct level.",
-    "E-mode is a separate production method available to 16 facilities from RV 12 with the Power Module. It uses fixed timers, still requires Hauling, and draws power only when a recipe is set, the facility is switched on and E-mode is active. Generator outputs, draw rates and worker comparisons are documented in the facility function catalogue as provisional community evidence."
+    "E-mode is a separate production method available to 16 facilities from RV 12 with the Power Module. It uses fixed timers, still requires Hauling, and draws power only when a recipe is set, the facility is switched on and E-mode is active. Generator outputs, draw rates and worker comparisons are documented in the facility function catalogue as provisional community evidence.",
+    "AniimoTools' current in-game station census (published Nov 28, checked Nov 27) lists 27 staffed stations: 23 recipe-bearing plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp. It excludes Storage Unit, Power Pole and Hatchinator from the staffed-station count, so this is a different scope from 29 functional families/30 named components.",
+    "AniimoTools reports 254 recipe rows across its 23 station overview counts, versus Metabot 263 and AniimoGuide/Aniimoplay 262. Differences from Metabot are Farmland -3, Crafting Table -1, Claw Game Cooker -1, Simmering Pot -1, Blazing Stove -2 and Pickling Jar -1. AniimoTools level tables show plus notation not defined by the source; preserve counts separately."
   ],
   "sources": [
     {
@@ -547,6 +567,13 @@
       "url": "https://metabot.gg/en/aniimo/items/mineral-sand",
       "updated": "2026-10-05",
       "supports": "Mineral Sand is a Mine byproduct and also obtainable from Dirt Mounds; it feeds Chimney Kiln."
+    },
+    {
+      "name": "AniimoTools Home stations",
+      "url": "https://aniimotools.dev/systems/homeland/stations/",
+      "published": "2026-11-28",
+      "data_checked": "2026-11-27",
+      "supports": "27 staffed stations, 254 recipe rows by station overview, work type levels and 19 personality bonuses."
     }
   ],
   "next_actions": [
@@ -620,6 +647,12 @@
         "count": 640,
         "unit": "descriptive production formula count",
         "status": "CONFLICTING EVIDENCE"
+      },
+      {
+        "source": "AniimoTools",
+        "count": 254,
+        "unit": "sum of 23 station overview headline recipe counts; individual level tables use undefined plus notation",
+        "status": "PARTIALLY VERIFIED"
       }
     ],
     "calculations": {
@@ -722,16 +755,18 @@
         "Farmland",
         "Woodland"
       ],
-      "status": "CONFLICTING EVIDENCE",
-      "summary": "Facility guide lists Grass/Water/Dark/Earth; formula rows show Grass/Dark/Earth only."
+      "status": "PARTIALLY VERIFIED",
+      "summary": "Facility guide lists Grass/Water/Dark/Earth; formula rows show Grass/Dark/Earth only.",
+      "aniimotools_cross_check": "AniimoTools current in-game station pages checked 2026-11-27 confirm the facility work types; Metabot job dashes are incomplete source fields. Formula-level row mapping remains in progress."
     },
     {
       "facilities": [
         "Well",
         "Bouncy Brew Keg"
       ],
-      "status": "CONFLICTING EVIDENCE",
-      "summary": "AniimoVerse lists Water; Metabot recipe rows show a dash."
+      "status": "PARTIALLY VERIFIED",
+      "summary": "AniimoVerse lists Water; Metabot recipe rows show a dash.",
+      "aniimotools_cross_check": "AniimoTools current in-game station pages checked 2026-11-27 confirm the facility work types; Metabot job dashes are incomplete source fields. Formula-level row mapping remains in progress."
     },
     {
       "facilities": [
@@ -745,8 +780,9 @@
       "facilities": [
         "Phonolfactory Table"
       ],
-      "status": "CONFLICTING EVIDENCE",
-      "summary": "AniimoVerse staffing guide lists Perfumery, while all 16 Metabot recipe rows show a dash in the job column; preserve as a source conflict."
+      "status": "PARTIALLY VERIFIED",
+      "summary": "AniimoVerse staffing guide lists Perfumery, while all 16 Metabot recipe rows show a dash in the job column; preserve as a source conflict.",
+      "aniimotools_cross_check": "AniimoTools current in-game station pages checked 2026-11-27 confirm the facility work types; Metabot job dashes are incomplete source fields. Formula-level row mapping remains in progress."
     }
   ],
   "job_count_reconciliation": {
