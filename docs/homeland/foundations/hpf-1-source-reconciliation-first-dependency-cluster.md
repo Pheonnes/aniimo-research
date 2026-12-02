@@ -3,7 +3,7 @@
 Last updated: 2026-12-02
 Status: ACTIVE — first source reconciliation and sampled formula cluster; not full-catalogue completion.
 
-**Current checkpoint (2026-12-02):** Blazing Stove and Bouncy Brew Keg station matching account for 16 of the 83 method-row difference; 67 remain unresolved. This does not close any HPF-1A exit gate.
+**Current checkpoint (2026-12-02):** Blazing Stove, Bouncy Brew Keg and Phonolfactory Table station matching account for 22 of the 83 method-row difference; 61 remain unresolved. This does not close any HPF-1A exit gate.
 Milestone: [HPF-1 Production Intelligence Foundation](hpf-1-production-intelligence-milestone.md)
 
 ## 1. Source baseline reconciliation
@@ -406,6 +406,36 @@ This is classified as a bounded source-capture coverage gap, not proof that Anii
 Sources:
 - AniimoTools Bouncy Brew Keg, checked in-game 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/
 - AniimoPlay Bouncy Brew Keg, build 1.1.3846247, checked 31 Oct 2026: https://aniimoplay.com/homeland/facilities/bouncy-brew-keg
+- AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
+
+
+## Phonolfactory Table — station-level source-native row reconciliation — 2026-12-02
+
+| Source | Recipe identities / method rows | Interpretation |
+|---|---:|---|
+| AniimoTools facility detail | 16 current recipes | Seven levels through RV22/Lv7; power 15→105 |
+| AniimoPlay facility detail | 16 current recipes | Independent build 1.1.3846247 snapshot corroborates the 16 named recipes and RV22 tier |
+| AniimoCamp Home Recipes | 13 visible identities / 26 method rows | Captured section ends at Level 6; Normal and Electric variants are separate rows; top power 90 |
+
+### Three RV22 / Level 7 identities absent from the captured AniimoCamp section
+
+1. **Coconut Milk Lotion** — Coconut Milk ×1 + Aromathyst ×8.
+2. **Gold Dust Sachet** — Dried Flowers ×1 + Gold Dust ×1.
+3. **Orange Flower Skin Balm** — Dried Orange Flower ×1 + Aromathyst ×8 + Snowmelt Cold Spring ×6.
+
+The three missing identities each have Normal and Electric execution rows in AniimoTools/AniimoPlay, accounting for **6 method rows**. AniimoCamp's captured section stops after Premium Mixed Perfume at Level 6 and reports top Electric power 90; AniimoTools/AniimoPlay include the seventh RV22 level and top power 105. This is consistent with incomplete RV22-tier capture in AniimoCamp, not proof that the underlying dataset intentionally excludes these recipes.
+
+Combined method-row gap localization:
+- Blazing Stove: 10 rows.
+- Bouncy Brew Keg: 6 rows.
+- Phonolfactory Table: 6 rows.
+- **Total localized: 22 of 83; 61 remain unresolved** across other stations.
+
+Sources:
+- AniimoTools Phonolfactory Table, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/
+- AniimoPlay Phonolfactory Table, build 1.1.3846247: https://aniimoplay.com/homeland/facilities/phonolfactory-table
 - AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
