@@ -87,6 +87,7 @@ The November 14 AniimoVerse guide reports 26 gated formulas: 18 temperature-gate
 
 ## Recipe count units remain separate
 
+- AniimoTools: 254 base recipe rows across 23 recipe-bearing stations; it reports 27 staffed stations total (the 23 recipe stations plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp).
 - AniimoGuide: 262 facility rows; its Farmland page lists 25 recipes.
 - Aniimoplay: 262 facility rows; its Farmland page also lists 25 recipes.
 - Metabot: 263 normalized facility recipe rows; its Farmland page lists 26, including Captain Spud. Metabot says a powered copy is merged into the same row with both times.
@@ -94,7 +95,7 @@ The November 14 AniimoVerse guide reports 26 gated formulas: 18 temperature-gate
 - Wikily: 201 unique recipe cards, with methods compared within each card.
 - AniimoVerse: 783 headline formulas versus 640 in descriptive text.
 
-The 262/263 difference is therefore a source-inclusion difference, not a proven summary arithmetic defect. Captain Spud is the strongest candidate for the one-row Farmland delta: it appears in Metabot and the newer AniimoVerse seasonal list, but not in the 25-row AniimoGuide/Aniimoplay lists. Confirm the remaining 22 facilities before treating the one-row explanation as final. Never sum or subtract these different units.
+The 262/263 difference remains a source-inclusion difference, not a proven summary arithmetic defect. Captain Spud is the strongest candidate for the one-row Farmland delta between Metabot and the 25-row AniimoGuide/Aniimoplay pages. AniimoTools adds another scope: 254 base rows, with lower counts at Farmland, Crafting Table, Claw Game Cooker, Simmering Pot, Blazing Stove and Pickling Jar. Its Farmland page lists 23 recipes but its level table shows raw plus notation (23+3 at max); do not interpret the plus component without source definition. Never sum or subtract these different units.
 
 ## Source register
 
@@ -159,3 +160,25 @@ Metabot's 263 recipe rows and its 215 displayed job memberships can now be recon
 - The 52 dash rows are Farmland 5, Woodland 1, Well 10, Bouncy Brew Keg 20 and Phonolfactory Table 16.
 
 Therefore, 263 − 215 = 48 is not a missing-recipe deficit; it is 52 dash rows offset by 4 extra memberships. A dash is a source-field state, not proof that the in-game recipe requires no worker. The AniimoVerse facility-wide guide lists Water/Perfumery for several of these facilities, so the actual game Ability Distribution remains unresolved for those rows.
+
+
+## Current in-game station census — AniimoTools, checked 2026-11-27
+
+[AniimoTools Home stations](https://aniimotools.dev/systems/homeland/stations/) reports 27 stations that take Aniimo: 23 recipe-bearing stations plus four staffed support stations (Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp). It does not include Storage Unit, Crackle Power Pole or Hatchinator in that 27-station count. This is a staffing-scope count, not the 29 functional-family count or 30 named-component union.
+
+Its 23 recipe-bearing station pages sum to 254 base recipe rows. Per-facility counts are stored as `aniimotools_recipe_rows` in the JSON catalogue. Compared with Metabot's 263, AniimoTools is nine lower: Farmland −3, Crafting Table −1, Claw Game Cooker −1, Simmering Pot −1, Blazing Stove −2 and Pickling Jar −1. Its individual level tables use plus notation; preserve that raw notation instead of assuming the headline count is exhaustive.
+
+The AniimoTools work-type and personality matrix confirms:
+- Farmland/Woodland: Grass, Water, Earth and Dark (all recommended Lv.1).
+- Well/Bouncy Brew Keg: Water; Phonolfactory Table: Perfumery.
+- Other recipe stations: Mine Earth; Leisure stations Leisure; Carousel/Joy Wind; Crafting/Woodworking Artisanship; cooking/smelting Fire; drying/pickling Dark; Aniipod/Dance Pad Lightning.
+- The four staffed auxiliary stations are Generator (Lightning), Heat Furnace (Fire), Cooling Unit (Ice) and Sunlamp (Light).
+- The same source confirms the 19 personality bonuses already mapped.
+
+## Farmland and Woodland details from current station pages
+
+Farmland (RV1–21, 8 levels) has output storage 5/10/15/20/25/30/35/40 and 23 listed recipe rows; its max-level table shows raw notation 23+3. It recommends level-1 workers and reports workload 60/90/120/150 per minute at Aniimo levels 1–4; an empty food bowl multiplies work by 0.2. Its recipe-level work requirements vary: some recipes use Grass/Water/Dark, some add Earth, and some do not require Dark. Environmental examples include Rose/Strawberry Cold −1 at 80% without cooling, Cranberry Cold −2 at 50%, Sugarcane/Agave Warmth +2 at 50%, and mandatory Sunlamp for Lavender/Grapes/Sorghum and listed seasonal formulas.
+
+Woodland (RV2–18, 6 levels) has output storage 8/12/16/20/24/28. Its 17 recipe rows produce Wood Block as a byproduct, with quantity varying by recipe. Its recipe rows use combinations of Grass/Water/Earth/Dark; it is not simply a Dark-only timber station. Environment examples include Warm/Cold modifiers and Walnut's mandatory Sunlamp condition.
+
+Source pages: [Farmland](https://aniimotools.dev/systems/homeland/stations/farmland/) and [Woodland](https://aniimotools.dev/systems/homeland/stations/woodland/), both published 2026-11-28 and checked in-game 2026-11-27.
