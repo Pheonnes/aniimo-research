@@ -567,3 +567,29 @@ Model links:
 - Dropbox: https://www.dropbox.com/scl/fi/su0zng8mxtnb57ypa5x7r/RV6-22-Dual-Chain-Production-Model-Woodworking-Ore-Processing-2026-12-02.paper?rlkey=j82kt365dy2w7h7tu7rsltgx4&dl=0
 
 Last updated: 2026-12-02.
+
+
+## 25. RV2–22 phased resource supply and upgrade-gate model — 2026-12-02
+
+The new phased model replaces the earlier RV22 maximum-layout shortcut with a level-by-level JIT resource gate calculation. It uses the Woodland/Mine levels and placement caps available before each target upgrade, and credits plot-clearance refunds only after the plot becomes available.
+
+Key results:
+- RV2–22 direct and recursive material demand is converted to raw Wood Blocks and Mineral Sand.
+- All 15 listed plot refunds total 25,800 Wood Blocks and 12,900 Mineral Sand.
+- The 21st Woodland plot is unlocked only after RV22; the pre-RV22 cap is 20.
+- Four-source RV21/RV22 plate scenario: 460 / 1,320.
+- Combined sequential JIT material-gate floor: 114.60 days with Woodland climate supported and recommended-level Playful Mine staffing / E-mode 120%.
+- Optimized Earth Lv4 Playful Mine staffing: 113.73 days (the Wood chain becomes the limiting path).
+- No level-5/6 Woodland climate support fallback: 197.58 days.
+- Aniiland / AniimoWiki higher RV21/RV22 plate scenarios: 401.48 / 403.20 days under baseline Mine assumptions.
+- RV2 Wood Block ×3 bootstrap source remains unresolved; player inventory/quest acquisition must be checked.
+- These are theoretical resource-gate floors, not player ETAs; inventory, stockpiling, hauling, storage, workers, power, quests, habitability, facility costs and construction overlap remain excluded.
+
+Full model:
+- GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md
+- Notion: https://app.notion.com/p/42a201aef335810bb35fd0ca7b43c70e
+- Dropbox: https://www.dropbox.com/scl/fi/dx49za49rxy7rm11r7r1w/Aniimo-RV2-22-Phased-Resource-Supply-Upgrade-Gate-Model-2026-12-02.paper?rlkey=laff9rpf691cil21qvlxeqak5&dl=0
+
+HPF-1B remains 2/5 gates complete (A/B complete, C/D in progress, E open). HPF-1A remains 0/7 fully closed. Overall foundation estimate remains 85% qualitative and unchanged.
+
+Last updated: 2026-12-02.
