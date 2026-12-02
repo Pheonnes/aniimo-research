@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2) and Jukebox Dryer (4) localize 22 of the 83 AniimoTools-vs-AniimoCamp net method-row difference; 61 remain unresolved. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
+**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4) and Joy Wheel Loom (2) localize 24 of the 83 AniimoTools-vs-AniimoCamp net method-row difference; 59 remain unresolved. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
 
 ## 1. Scope and source-count reconciliation
 
@@ -586,5 +586,31 @@ Sources:
 - AniimoPlay: https://aniimoplay.com/homeland/facilities/crafting-table and https://aniimoplay.com/homeland/recipes
 - Aniiland: https://aniiland.wintira.win/field-library/recipes-crafting
 - Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
+
+
+## Joy Wheel Loom — Level 5 capture gap and downstream dependency — 2026-12-02
+
+Source-native comparison:
+- AniimoTools: 7 formula identities / 14 Normal + Electric method rows.
+- AniimoPlay: 7 identities / 14 rows.
+- Aniiland 3.1.7: 7 identities, including Level 5 Sisal Plush Mat at RV21.
+- Aniimo Camp accessible station capture: 6 visible formulas / 12 rows; section ends after Dyed Cotton Fabric at Level 4.
+
+The six visible Camp identities agree with the other sources. The missing Level 5 formula is Sisal Plush Mat — Agave Fiber ×1 + Woolen Yarn ×1; 162 work; Wind Lv3; sale 4,680; RV21 / facility Level 5. Normal and Electric methods are both present in AniimoTools/AniimoPlay but absent from the accessible Camp station section. This localizes 2 net method rows. Treat it as a bounded station-section capture gap, not proof of underlying dataset omission.
+
+Power: AniimoTools/AniimoPlay list Level 5 draw 75; Aniimo Camp lists 60. Retain 75 as better corroborated pending live-client verification.
+
+Dependency chain: Farmland Agave ×6 → Jukebox Dryer Agave Fiber ×1; Nimbus Bed Wool ×4 → Joy Wheel Loom Woolen Yarn ×1; Joy Wheel Loom Level 5 combines Agave Fiber + Woolen Yarn into Sisal Plush Mat; Crafting Table Level 9 / RV22 combines Sisal Plush Mat + Dried Orange Flower into Orange Flower Scented Mat. Stocking Sisal Plush Mat before RV22 can reduce the late-game wait; throughput depends on crop, dryer, Nimbus Bed and Loom capacity.
+
+Updated net method-row reconciliation: 24 of 83 localized; 59 unexplained. Localized stations: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4, Joy Wheel Loom 2. Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked at 4 rows each. Phonolfactory source-capture/field conflicts remain uncounted.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/joy-wheel-loom
+- Aniiland: https://aniiland.pages.dev/field-library/recipes-crafting
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+- Aniiland RV21 roadmap: https://aniiland.wintira.win/field-library/rv-level-roadmap
 
 Last updated: 2026-12-02.
