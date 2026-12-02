@@ -108,3 +108,7 @@
 
 ### Next focus
 Continue identity-first detailed records from the remaining Whisperwake roster, using the same six-stat/skill/form/Resonance extraction standard. Keep Pathfinder post-patch trainer details and the three Crescent Bay Legendary challenge cards blocked until the individual in-game screens or equivalent current evidence are available.
+
+### CI correction — 2026-12-02
+- The Actions run on parent commit 5d0a066 failed before testing the Reefish commit because the skill-count validator required an older wording for a rule that the dataset already expressed correctly. Updated the validator to accept the current explicit section-versus-school wording as well as the older phrasing.
+- Completed Reefish's structured Aniilog progression: 16 milestones/160 points across four goals, four accessory-slot research levels, and the Epidermis Field Note. This closes the missing structured fields referenced by the Reefish regression test.

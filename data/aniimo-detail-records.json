@@ -2079,7 +2079,88 @@
           "limitations": "General system guide uses a different example Aniimo and gives gates 35/35/40/50/60/65; do not override Reefish's individual profile table, which lists 25/35/45/50/55/60."
         }
       ],
-      "notes": "The 453 base-stat block is independently repeated by AniimoGuide and AniimoWiki.dev (HP 83, ATK 82, P.DEF/DEF 75, M.DEF 79, REGEN 84, BREAK 50). AniimoRun preserves a 486 historical model with P.ATK/M.ATK fields; do not silently normalize or combine the two taxonomies. AniimoVerse's Level-60 projection (HP 4,815; ATK 154; P.DEF 131; REGEN 143; M.DEF 138; BREAK 255; total 5,636) is stored separately from base stats, with Base Magic Attack 66 kept as its own field. Trait naming/effect differs (Coral Cluster Reef fixed 4 EP versus Overcharged Coral 4–6 EP and REGEN scaling). Skill names/effects differ (Coral Thicket/Quicksand Trap with Stun 3s and 18s cooldown versus Coral Trap/Quicksand Slam with Imprisonment 2s and 10s cooldown). Evolution gate differs (Lv.53 versus Lv.57). The alternate form is called Rainstorm by AniimoGuide/AniimoVerse and Rainfall by AniimoWiki.dev; its element is Earth rather than the Basic Form's Earth/Water. AniimoVerse's profile Resonance gates (25/35/45/50/55/60) differ from its generic Resonance guide (35/35/40/50/60/65); retain both and require direct in-client verification before declaring one universal. AniimoVerse lists the legacy main-roster No.084, while the Whisperwake regional roster lists No.001. No exact spawn coordinates or direct client captures were available."
+      "notes": "The 453 base-stat block is independently repeated by AniimoGuide and AniimoWiki.dev (HP 83, ATK 82, P.DEF/DEF 75, M.DEF 79, REGEN 84, BREAK 50). AniimoRun preserves a 486 historical model with P.ATK/M.ATK fields; do not silently normalize or combine the two taxonomies. AniimoVerse's Level-60 projection (HP 4,815; ATK 154; P.DEF 131; REGEN 143; M.DEF 138; BREAK 255; total 5,636) is stored separately from base stats, with Base Magic Attack 66 kept as its own field. Trait naming/effect differs (Coral Cluster Reef fixed 4 EP versus Overcharged Coral 4–6 EP and REGEN scaling). Skill names/effects differ (Coral Thicket/Quicksand Trap with Stun 3s and 18s cooldown versus Coral Trap/Quicksand Slam with Imprisonment 2s and 10s cooldown). Evolution gate differs (Lv.53 versus Lv.57). The alternate form is called Rainstorm by AniimoGuide/AniimoVerse and Rainfall by AniimoWiki.dev; its element is Earth rather than the Basic Form's Earth/Water. AniimoVerse's profile Resonance gates (25/35/45/50/55/60) differ from its generic Resonance guide (35/35/40/50/60/65); retain both and require direct in-client verification before declaring one universal. AniimoVerse lists the legacy main-roster No.084, while the Whisperwake regional roster lists No.001. No exact spawn coordinates or direct client captures were available.",
+      "research_progression": {
+        "total_milestones": 16,
+        "total_points": 160,
+        "research_levels": [
+          {
+            "level": 1,
+            "reward": "Accessory slot +1"
+          },
+          {
+            "level": 2,
+            "reward": "Accessory slot +1"
+          },
+          {
+            "level": 3,
+            "reward": "Accessory slot +1"
+          },
+          {
+            "level": 4,
+            "reward": "Accessory slot +1"
+          }
+        ],
+        "goals": [
+          {
+            "name": "Defeat Reefish",
+            "unit": "defeats",
+            "thresholds": [
+              5,
+              10,
+              20,
+              40
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          },
+          {
+            "name": "Defeat Reefish using a Grass skill",
+            "unit": "defeats",
+            "thresholds": [
+              1,
+              2,
+              5,
+              10
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          },
+          {
+            "name": "Complete the evolution of Reefish",
+            "unit": "evolutions",
+            "thresholds": [
+              1,
+              2,
+              4,
+              8
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          },
+          {
+            "name": "Catch Reefish",
+            "unit": "catches",
+            "thresholds": [
+              2,
+              5,
+              10,
+              20
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          }
+        ],
+        "status": "PARTIALLY VERIFIED"
+      },
+      "field_notes": [
+        {
+          "clue_title": "Coral You Can't Pick",
+          "unlock_task": "Take a photo of a Reefish buried in the sand.",
+          "reward_title": "Epidermis",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ]
     }
   ]
 }

@@ -279,7 +279,7 @@ def validate_skill_count_reconciliation(payload: object, label: str = "skill cou
         errors.append(f"{label}: 355/605 unit interpretation must remain PARTIALLY VERIFIED")
     if crosswalks.get("384-vs-385-skill-identifiers", {}).get("status") != "CONFLICTING EVIDENCE":
         errors.append(f"{label}: 384/385 Support-ID mismatch must remain CONFLICTING EVIDENCE")
-    if not any("Do not treat Combat, Ultimate and Innate" in rule for rule in payload.get("extraction_rules", [])):
+    if not any(("Do not treat Combat, Ultimate and Innate" in rule) or ("Keep Combat, Ultimate and Innate section labels separate" in rule) for rule in payload.get("extraction_rules", [])):
         errors.append(f"{label}: preserve section-versus-school classification rule")
     return errors
 
