@@ -491,7 +491,7 @@
     "The 29 functional-family count and the 23 recipe-bearing count are useful category totals, but the source membership is not identical: AniimoVerse includes Storage Unit and groups Generator + Power Pole as one family, while AniimoGuide/Daily Aniimo split Generator and Power Pole and omit Storage Unit from their displayed 29-name lists. The union contains 30 named components. Facility roles must be profiled individually; do not treat the category count as a complete operational model.",
     "AniimoGuide and Aniimoplay each report 262 facility recipe rows and list 25 Farmland recipes. Metabot reports 263 normalized facility rows and 26 Farmland recipes, including Captain Spud, which is absent from the 25-row lists but present in the newer AniimoVerse seasonal crop catalogue. This is a source-inclusion difference, not a proven overview arithmetic defect; the remaining 22 facility lists still need row-level diffing.",
     "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
-    "Metabot's eight displayed job-group counts sum to 215 memberships, not unique recipe rows or all Homeland abilities. The displayed groups are Fire 62, Dark 48, Artisanship 37, Wind 21, Grass 19, Leisure 14, Earth 8 and Lightning 6; Water, Ice, Light, Perfumery and Hauling are absent. Do not interpret this as a missing recipe count or subtract it from 263.",
+    "Metabot's 263 recipe rows and 215 job memberships reconcile at the extraction-row level: 211 rows have at least one job value, 52 rows show a dash, and four additional memberships come from multi-job Farmland Wheat, Captain Spud and Quick Wheat. Thus 263−215=48 is the net of 52 dash rows minus 4 extra memberships, not a missing-recipe deficit. A dash is not proof that the in-game recipe requires no worker; Water/Perfumery conflicts remain.",
     "Staffing must be modeled by exact form and selected recipe, not only species or facility.",
     "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect.",
     "Facility-level research shows distinct production, logistics, environment, electrical and incubation roles. Storage requires Hauling; Heat Furnace requires Fire; Cooling Unit requires Ice; Sunlamp requires Light; only Crackle Generator requires Lightning within the power network; Power Poles distribute power without a separate worker assignment; Hatchinator uses an egg timer rather than worker workload.",
@@ -748,5 +748,26 @@
       "status": "CONFLICTING EVIDENCE",
       "summary": "AniimoVerse staffing guide lists Perfumery, while all 16 Metabot recipe rows show a dash in the job column; preserve as a source conflict."
     }
-  ]
+  ],
+  "job_count_reconciliation": {
+    "recipe_rows": 263,
+    "rows_with_job_field": 211,
+    "rows_with_dash_job_field": 52,
+    "job_memberships": 215,
+    "extra_memberships_from_multijob_rows": 4,
+    "equation": "263 = 211 + 52; 215 = 211 + 4; 263 - 215 = 52 - 4 = 48 (not a recipe deficit).",
+    "dash_rows_by_facility": {
+      "Farmland": 5,
+      "Woodland": 1,
+      "Well": 10,
+      "Bouncy Brew Keg": 20,
+      "Phonolfactory Table": 16
+    },
+    "multi_job_rows": [
+      "Farmland Wheat (Grass + Dark)",
+      "Farmland Captain Spud (Earth + Grass + Dark)",
+      "Farmland Quick Wheat (Grass + Dark)"
+    ],
+    "caveat": "A dash in Metabot's job field is not proof of no worker requirement."
+  }
 }
