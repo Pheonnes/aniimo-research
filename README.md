@@ -4,12 +4,12 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-02
 
-- Foundation completion: **85%** (qualitative project-management estimate; current milestone reached after completion of the 29/29 focused Homeland facility audits and cross-store synchronization).
-- Homeland facility audits: **29 of 29** focused facility records complete; no facility families remain unaudited in the current working index. This is a separate count from overall foundation completion.
-- Complete facility navigation: [Homeland Facilities Index](docs/homeland/facilities/README.md) — all 29 facility families now have focused records, including the six consolidated production-facility records and all processing, item-production and auxiliary facilities.
-- Active next milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md) — row-level source reconciliation, canonical items, full formula ingestion, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics and client validation.
-- Last updated: **2026-12-02**. Substantive revisions refresh the current document date while original source/creation dates remain in version history.
-- Remaining foundation work: live-client validation of open source conflicts, exact timing/output measurements, full recipe-chain economics, hauling/storage throughput, patch impact review, and cross-domain integration with Aniimo roster, combat, progression and endgame optimization.
+- Foundation completion: **85%** (qualitative project-management estimate; not a measured fraction of all possible game data).
+- Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
+- Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
+- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). AniimoTools currently lists 468 rows; Aniimo Camp lists 385; AniimoVerse headline/detail differ (783/640). These are distinct source scopes awaiting row-level reconciliation.
+- Last updated: **2026-12-02**.
+- Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
 ## Research navigation
 
@@ -25,12 +25,13 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
 - [HPF-1 production intelligence milestone](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md)
+- [HPF-1 source reconciliation and first dependency cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
-- [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md) — canonical item/formula/method model, 468-row source scope, 31 environment-affected rows, method deduplication rules and validation queue.
+- [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
 - [Facilities and focused audits](docs/homeland/facilities/README.md)
 - [Aniimo encyclopedia foundation](docs/aniimo/README.md)
 - [Aniimo roster census and dataset reconciliation](docs/aniimo/roster-census.md)
-- [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md) — seven Dream Spark exchange entries, quest/story gates and seven current seasonal Formula Notes with dependency chains.
+- [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md)
 - [26 November 2026 patch impact](docs/version-history/2026-11-26-patch-impact.md)
 
 ## Evidence and change-control policy
@@ -39,16 +40,16 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Label evidence as official, client-observed, data-file-derived, community-reported, calculated, or unverified.
 - Every time-sensitive record should carry a source date/build and last-checked date.
 - Never turn a model estimate into a claim of in-client verification.
-- Update the narrowest affected page; preserve the previous state in Git history and record material changes in a dated change log.
-- Keep workload, growth, preparation, hauling, storage transfer and total cycle time as separate fields.
+- Update the narrowest affected page; preserve prior states in Git history.
+- Keep workload, growth, preparation, hauling, storage transfer and total cycle time separate.
 
 ## Repository conventions
 
-Use one subject per file. Use index pages for navigation only; avoid copying large source tables into multiple locations. Facility source data belongs in facility pages; recipe rows belong in the recipe catalog; cross-facility profitability belongs in economy/optimization pages. Combat team recommendations reference canonical Aniimo/form/skill records rather than duplicating full skill datasets.
+Use one subject per file. Use index pages for navigation only; avoid copying large source tables into multiple locations. Facility source data belongs in facility pages; recipe rows belong in the recipe catalogue; cross-facility profitability belongs in economy/optimization pages.
 
 ## Research synchronization
 
-- [Current Dropbox Sync Index — 2026-12-02](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp/Aniimo-Research-Current-Dropbox-Sync-Index-2026-12-02.paper?rlkey=ksihc78y592rz8j5x900jrscp&dl=0) — active Dropbox mirror map and cross-store synchronization rule.
+- [Current Dropbox Sync Index — 2026-12-02](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp/Aniimo-Research-Current-Dropbox-Sync-Index-2026-12-02.paper?rlkey=ksihc78y592rz8j5x900jrscp&dl=0)
 - Current Notion hub: https://app.notion.com/p/429201aef335816bb346c1404400f387
 
-Substantive research changes must be mirrored across GitHub, Notion and Dropbox in the same work pass. If any store write fails, mark the record UNSYNCED and do not report the update as fully synchronized.
+Substantive research changes must be mirrored across GitHub, Notion and Dropbox in the same work pass. If any store write fails, mark the record UNSYNCED and do not report it as synchronized.
