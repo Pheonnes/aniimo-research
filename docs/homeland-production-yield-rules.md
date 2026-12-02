@@ -65,3 +65,16 @@ Confidence HIGH for the Wheat/Potato examples and the separation of facility/mod
 - **Rest Module and Incubation Reaction Module:** non-production utility modules; no recipe unlock is established in this research pass.
 
 Keep module gates, facility-level gates, RV gates, Recipe Note/Dream Spark gates, Formula Note gates, event/season gates and quest gates as separate fields. The recipe/method determines batch quantity and timer. A Quick Formula may yield more per batch while taking longer; "Quick" is not a guaranteed shorter elapsed timer.
+
+
+## Current module unlock coverage
+
+The current crosswalk records **33 production-recipe module gates**:
+- Ecological Module: 9 Quick Farmland/Woodland formula unlocks.
+- Resource Detector: 10 Quick Well/family-resource formula unlocks.
+- Kitchen Module: 6 Premium cooking recipe unlocks.
+- Crafting Module: 8 Premium/Advanced crafting and perfumery unlocks.
+
+The module tier and facility tier are independent gates. Example: Premium Mixed Perfume needs Crafting Module tier 7 (module gate RV19) and Phonolfactory Table level 7 (facility gate RV22), so the effective RV is 22.
+
+Dream Spark exchange coverage records six one-time Recipe Notes at 1 Dream Spark each: Rose Shortbread, Potato Kvass, Ginseng Porridge, Strawberry Candy, Flowers in a Bottle and Lotion. Formula Notes are separate: Orange Flower Rice Drink costs 1 Dream Spark; Magic Pumpkin and Remembrance Lampfruit Formula Notes are Home Season quest rewards. Do not assign those seasonal notes a Dream Spark cost.
