@@ -1229,3 +1229,12 @@ The three Phonolfactory Level7 formulas are confirmed visible-capture gaps: Tool
 **Result: 83/83 source-row differences localized; 0 unassigned.** This does not mean all 468 Tools rows or 385 Camp rows have been transcribed into the structured master. Formal ingestion remains 0/468 and 0/385; live-client verification remains open. Symmetric identity conflicts (Simmering Pot 4 rows, Pickling Jar 6 rows, Claw Game Cooker 4 rows) remain a separate axis and are not added to the 83.
 
 Last updated: 2026-12-02.
+
+
+## Build 4047363 item-attribution correction and source-scope audit — 2026-12-02
+
+A separate source-scope audit is now recorded at [Homeland source-scope and build 4047363 attribution audit](../foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md). It preserves the current source-native attribute subtotals without adding overlapping tags, records AniimoVerse's 783 headline / 640 paragraph conflict, and keeps AniimoPlay's 262 facility-index sum vs 264 recipe-page total and 256+6 arithmetic as separate unresolved discrepancies.
+
+The November 26 build 4047363 patch diff corrected four processed-good descriptions: Coconut Milk Lotion (4010204), Gold Dust Sachet (4010206), and Orange Flower Skin Balm (4010205) now identify Phonolfactory Table; Sisal Plush Mat (4010221) now identifies Joy Wheel Loom. The older Joy Wheel Loom/Crafting Table descriptions are superseded historical text, not current attribution. AniiLogs reports the `formula_explict_data` table version changed but its rows read the same, so this is not evidence of 28 formula rebalances. These four attribution corrections do not change the 83-row Tools/Camp gap or the formal ingestion status (0/468 and 0/385).
+
+Last updated: 2026-12-02.
