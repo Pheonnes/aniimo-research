@@ -189,6 +189,12 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(generator["aniimotools_level_details"]["output_watts"], [600,800,1000,1200,1500])
         self.assertTrue(heat["aniimotools_level_details"]["active_only_while_worker_assigned"])
 
+    def test_sunlamp_placement_limit_conflict_is_preserved(self):
+        sunlamp = next(f for f in self.data["facilities"] if f["facility_id"] == "sunlamp")
+        self.assertEqual(sunlamp["placement_limit_by_source"]["aniimoverse_2026_11_14"], "One per Homeland")
+        self.assertIn("3 at RV19", sunlamp["placement_limit_by_source"]["aniimotools_checked_2026_11_27"])
+        self.assertEqual(sunlamp["source_status"], "CONFLICTING EVIDENCE")
+
 
 if __name__ == "__main__":
     unittest.main()
