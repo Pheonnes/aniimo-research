@@ -164,6 +164,13 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(phono["aniimotools_work_type_levels"][0]["work_type"], "Perfumery")
         self.assertEqual(woodland["byproducts"][0]["item"], "Wood Block")
 
+    def test_mine_byproduct_and_work_rates_are_level_specific(self):
+        mine = next(f for f in self.data["facilities"] if f["facility_id"] == "mine")
+        self.assertEqual(mine["byproducts"][0]["quantities_by_level"], [3,16,32,56,86,122,165])
+        self.assertEqual(mine["facility_level_details"]["recommended_earth_level_by_recipe"], [1,2,2,3,3,3,3])
+        self.assertEqual(self.data["worker_rules"]["work_rate_by_required_ability_level"]["level_3"], [30,60,90,120])
+        self.assertEqual(self.data["worker_rules"]["empty_food_bowl_multiplier"], 0.2)
+
 
 if __name__ == "__main__":
     unittest.main()
