@@ -22,3 +22,19 @@ E-mode unlocks at RV12 with Crackle power, runs without Aniimo at listed batch t
 Power draw by level 1–9: 15, 30, 45, 60, 75, 90, 105, 120, 135. Track generator/pole network and interruptions separately.
 
 Source: https://aniimoguide.com/homeland/facilities/crafting-table and https://aniimoguide.com/homeland/recipes — build 1.1.3846247, checked 23 Nov 2026. Community-maintained.
+
+
+## 2026-12-02 source reconciliation update
+
+Premium Rose Freshener's required work ability is disputed: AniimoPlay and Aniiland list Perfumery Lv2; AniimoTools lists Artisanship Lv2. Use Perfumery Lv2 provisionally on two-source agreement and verify the live recipe panel before assigning a worker.
+
+AniimoTools Artisanship work rates:
+- Recipe recommends Lv1: Artisanship Lv1/2/3/4 = 60/180/240/300 work/min.
+- Recipe recommends Lv2: 45/60/180/240 work/min.
+- Recipe recommends Lv3: 30/45/60/180 work/min.
+- Judicious personality multiplies staffed work by 1.2; empty food bowl multiplies it by 0.2.
+- Player assistance adds 120 work/min on most steps and is separate from Aniimo Work Efficiency.
+
+The Crafting Table source set contains 32 active formulas plus archived Harvest Platter; current season formula facility-tier conflicts are documented in the Recipes & Processing Chains branch.
+
+Last updated: 2026-12-02.
