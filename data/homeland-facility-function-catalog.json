@@ -2443,7 +2443,8 @@
       "facility_recipe_rows_source": null,
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/storage-unit/",
       "aniimotools_checked": "2026-11-27",
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open."
     },
     {
       "facility_id": "heat-furnace",
@@ -2500,7 +2501,18 @@
           "level": 1
         }
       ],
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_level_details": {
+        "level_count": 1,
+        "rv_unlock": 7,
+        "place_limit": "1 at RV7, 2 at RV12, 3 at RV17",
+        "coverage": "9×9",
+        "work_type": "Fire Lv.1 required",
+        "available_work_forms": 25,
+        "active_only_while_worker_assigned": true,
+        "personality_bonus": null,
+        "source": "https://aniimotools.dev/systems/homeland/stations/heat-furnace/"
+      }
     },
     {
       "facility_id": "cooling-unit",
@@ -2557,7 +2569,18 @@
           "level": "1–2"
         }
       ],
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_level_details": {
+        "level_count": 1,
+        "rv_unlock": 7,
+        "place_limit": "1 at RV7, 2 at RV13, 3 at RV17",
+        "coverage": "9×9",
+        "work_type": "Ice Lv.1–2 required",
+        "available_work_forms": 30,
+        "active_only_while_worker_assigned": true,
+        "personality_bonus": null,
+        "source": "https://aniimotools.dev/systems/homeland/stations/cooling-unit/"
+      }
     },
     {
       "facility_id": "sunlamp",
@@ -2614,7 +2637,18 @@
           "level": 1
         }
       ],
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_level_details": {
+        "level_count": 1,
+        "rv_unlock": 9,
+        "place_limit": "1 at RV9, 2 at RV13, 3 at RV19",
+        "coverage": "9×9",
+        "work_type": "Light Lv.1 required",
+        "available_work_forms": 11,
+        "active_only_while_worker_assigned": true,
+        "personality_bonus": null,
+        "source": "https://aniimotools.dev/systems/homeland/stations/sunlamp/"
+      }
     },
     {
       "facility_id": "crackle-power-network",
@@ -2684,7 +2718,34 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_level_details": {
+        "generator_level_count": 5,
+        "power_module_unlock_levels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "output_watts": [
+          600,
+          800,
+          1000,
+          1200,
+          1500
+        ],
+        "lightning_work_type": "Lv.1–3",
+        "available_lightning_forms": 24,
+        "place_limit": "1 at RV12, 2 at RV15, 3 at RV18",
+        "personality_bonus": null,
+        "source": "https://aniimotools.dev/systems/homeland/stations/crackle-generator/"
+      },
+      "component_scope": {
+        "generator": "Staffed by one Lightning Aniimo per generator; produces grid power.",
+        "power_pole": "Distribution only; not listed as a staffed Aniimo station and no separate worker requirement identified."
+      },
+      "aniimotools_scope_note": "AniimoTools counts Crackle Generator as a staffed station; Power Pole is not a separately staffed station."
     },
     {
       "facility_id": "hatchinator",
@@ -2731,7 +2792,8 @@
       "facility_recipe_rows_source": null,
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/hatchinator/",
       "aniimotools_checked": "2026-11-27",
-      "aniimotools_personality": null
+      "aniimotools_personality": null,
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type."
     }
   ],
   "named_components": [
@@ -3586,6 +3648,15 @@
       ],
       "recipe_rows": "No recipe rows; generator is staffed, pole is distribution.",
       "observation": "AniimoVerse groups the pair under Lightning; MOANIIMO specifies one Lightning worker per Generator, while the individual Pole guide does not identify a separate worker."
+    },
+    {
+      "facilities": [
+        "Storage Unit"
+      ],
+      "status": "PARTIALLY VERIFIED",
+      "aniimoverse_claim": "Storage Unit is associated with Hauling.",
+      "aniimotools_scope": "Storage Unit is omitted from the 27 staffed-station list and Hauling is not listed as a station work type.",
+      "note": "Clarify whether Hauling is assigned to a station, is a global transport ability, or is represented differently by the sources."
     }
   ],
   "job_count_scope": {
@@ -3720,5 +3791,17 @@
       "Hatchinator"
     ],
     "note": "AniimoTools says 27 Home stations take Aniimo. This is a staffing-scope count, not the full functional-facility count."
+  },
+  "aniimotools_work_type_pool_counts": {
+    "Water": 50,
+    "Wind": 47,
+    "Artisanship": 47,
+    "Dark": 46,
+    "Fire": 25,
+    "Lightning": 24,
+    "Perfumery": 2,
+    "Ice": 30,
+    "Light": 11,
+    "note": "Counts are AniimoTools' current forms carrying the named work type; no pool count copied for Grass, Earth or Leisure where the page did not state one."
   }
 }
