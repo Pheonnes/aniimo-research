@@ -55,7 +55,7 @@ This closes only the two named sources and four named systems. It does not imply
 ### C — Cross-source expansion and source-scope reconciliation — IN PROGRESS
 - AniimoPlay, Metabot, Aniimo.gg/Beskor and Aniiland station-level source groups have now been captured to the accessible extent.
 - AniimoPlay Mine detail URL remains inaccessible, but the separate Homeland Recipes index exposes all seven timed mining jobs and their Mineral Sand co-output quantities. The extra Mineral Sand index row is a searchable byproduct record, not an eighth timed job. Beskor Farmland is fully captured at 26 rows across Level5 and Level8.
-- Beskor's Farmland section is visibly partial (16 entries) despite the 615 overall displayed count; full station section enumeration remains outstanding.
+- Beskor's Farmland section is fully captured in the current index: Level5 16 + Level8 10 = 26 rows, matching Metabot's 26-recipe count. The earlier 16-row-only capture is superseded.
 - Reconcile aliases, seasonal/collaboration rows, facility-level counts and all unmatched rows.
 - Retain AniimoFR, AniimoVerse, calculator and Wikily scopes as separate source definitions.
 
@@ -63,7 +63,7 @@ Exit gate: every accessible source row for these four systems has a match or nam
 
 ### D — Canonical items, yields and dependency edges — IN PROGRESS
 - Assign canonical item IDs to every seed, crop, tree product, ore, water output and Quick/Premium/seasonal variant. Not yet complete.
-- Normalize yields using AniimoPlay/Aniiland data where exposed; Quick quantities have been added to the companion manifest. Wood Block and Mineral Sand remain unresolved special rows.
+- Normalize yields using AniimoPlay/Aniiland data where exposed; Quick quantities have been added to the companion manifest. Wood Block and Mineral Sand are classified as co-outputs of the same Woodland/Mine batch, not separate timed jobs; full canonical item IDs and graph edges remain outstanding.
 - First direct downstream dependency edges have been captured in the companion manifest. Full 23-station graph remains outstanding.
 - Identify shared bottlenecks, multi-source ingredients and missing upstream inputs.
 
