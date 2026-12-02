@@ -157,3 +157,16 @@ AniimoVerse's 2026-11-14 guide says one Sunlamp per Homeland. AniimoTools' page 
 ### Sunlamp and facility staffing corrections
 
 The AniimoTools source is newer than the AniimoVerse staffing guide for station work types. Use it to correct the interpretation of Metabot's dashes: they are missing work-type fields, not proof that no worker is needed. Keep the 215 total as a source-specific extraction count only. The Sunlamp placement limit remains conflicting: AniimoVerse says one, AniimoTools reports up to three at RV19.
+
+
+## Recipe-level unlock progression added — 2026-12-02
+
+New structured file: `data/homeland-recipe-unlock-progression.json`. It records the 23 recipe-bearing facilities' facility-level-to-RV crosswalk, RV module gates for Quick/Premium variants, E-mode RV12 + Power Module requirement, and initial exact recipe unlock examples.
+
+Key correction: facility construction RV is not the same as a recipe's minimum RV. A recipe's listed Lv N means facility level N; translate it using that facility's own level-to-RV progression, then apply any separate module gate. Example: Quick Wheat requires Farmland Lv2 (available at RV2) plus Ecological Module tier1 (RV3), so effective minimum RV is RV3. Quick Potato requires Farmland Lv4 (RV7) plus Ecological tier3 (RV8), so RV8. Premium Mixed Perfume has Crafting Module tier7 at RV19 but Phonolfactory Table Lv7 only at RV22; effective minimum RV is RV22.
+
+Module gates captured from the RV source: Ecological tiers 1–9 unlock Quick Wheat/Bamboo/Potato/Lemon/Rice/Maple Syrup/Strawberry/Coconut/Agave at RV3/7/8/11/12/14/17/18/21. Resource Detector tiers 1–10 unlock Quick Well Water/Sea Salt/Aromathyst/Fresh Water/Wool/Deep Rock Spring Water/Natural Mineral Spring/Scales/Pearl/Snowmelt Cold Spring at RV5/8/11/12/13/15/17/19/20/22. Kitchen tiers 2–7 unlock Premium Bread/Potato Soup/Sweet Rice Wine/Salted Lemon/Jello/Berry Chocolate Coconut Pudding at RV4/8/10/13/16/19. Crafting tiers 1–8 unlock Premium River-Washed Stones/Rose Freshener/Advanced Lemon Incense/Wind Chime/Soap/Gemstone Dust/Mixed Perfume/Quicksilver Springstone at RV5/7/10/12/17/18/19/22.
+
+Source counts remain different scopes: Metabot 263 facility rows; Wikily 201 unique recipe cards with methods compared; AniimoTools 254 overview rows. Do not collapse these into one total. The full row-level normalization is still open.
+
+Sources: [AniimoGuide facilities](https://aniimoguide.com/homeland/facilities), [Beskor RV modules](https://aniimo.gg/homeland/rv/), [Metabot recipe table](https://metabot.gg/en/aniimo/homeland/facilities), [Wikily crafting](https://wikily.gg/aniimo/homeland-crafting).
