@@ -107,6 +107,11 @@
       "workstream": "Homeland RV plot progression",
       "status": "PARTIALLY VERIFIED",
       "evidence": "Created data/homeland-plot-progression.json and docs/schema. Three current community/game-data references corroborate RV1-RV22 Farmland/Woodland maximum placements. Farmland: 4 at RV1, +2/RV2-RV19, plateau 40 at RV20-RV21, +2 to 42 at RV22. Woodland: unavailable RV1, 3 at RV2, +1/RV3-RV19, plateau 20 at RV20-RV21, +1 to 21 at RV22. Combined growable plot capacity is 63 at RV22. RV upgrade gates and facility-level unlocks are separately represented; complete gate-by-gate capture and fresh direct-client replication remain outstanding. Additional base-mechanics audit found an AniimoGuide Woodland-detail internal anomaly ('RV1:3') contradicted by its own RV table and independent Aniiland table; dataset preserves and resolves this as RV2=3. Added constraints explaining plot capacity is not worker capacity: RV2 Home cap is 8 Aniimo, and Farmland uses four of the five early job roles; unstaffed facilities do not produce. Regression tests cover progression, plateaus, source conflict and staffing distinction."
+    },
+    {
+      "workstream": "Homeland production yield rules — facility levels versus RV modules",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Corrected the production model: facility levels add recipe options and storage capacity, not a universal yield multiplier. RV modules are independent recipe unlock gates. Ecological Module unlocks crop/tree Quick Formulas; Resource Detector unlocks selected quick recipes at other facilities; Crafting and Kitchen Modules unlock their own recipe families; Plant Research Module unlocks mutations and raises odds. Wheat example: standard 5 per seed/4 min at Farmland Lv1; Quick Formula 42 per seed/20 min, Farmland Lv2 + Ecological Module Lv1. Potato example: standard 2/10m40 at Farmland Lv2; Quick Recipe 46/40m at Farmland Lv4 + Ecological Module Lv3. Quick does not necessarily mean faster elapsed time. Complete module-to-recipe mapping across all facilities remains in progress."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
