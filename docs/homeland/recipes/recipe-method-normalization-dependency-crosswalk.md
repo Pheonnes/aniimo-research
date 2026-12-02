@@ -524,3 +524,38 @@ Sources:
 - AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
+
+
+## Jukebox Dryer — Level 8 capture gap and source conflicts — 2026-12-02
+
+Cross-source comparison:
+- AniimoTools: 14 formula identities / 28 Normal + Electric method rows.
+- AniimoPlay: 14 identities / 28 rows.
+- Aniimo Camp accessible station text: 12 identities / 24 visible rows; section stops after Dried Flowers at Level 7.
+- AniimoGuide baseline: 14 identities.
+
+The two Level 8 formulas absent from the accessible Camp station text are Agave Fiber (Agave ×6; 81 work; Dark Lv3; sale 2,280) and Dried Orange Flower (Orange Flower ×8; 81 work; Dark Lv3; sale 2,660). Each has Normal and Electric methods. The 12 visible Camp formulas agree with the other sources. Classify this as a station-section capture/truncation gap, not a proven underlying dataset omission.
+
+Power ceiling: AniimoTools and AniimoPlay list 120 at Level 8; Aniimo Camp's header says 105. Retain 120 as better corroborated, with client verification open.
+
+Level 8 direct-purchase anomaly: both AniimoTools and AniimoPlay report 2,658,530 Home Coins. The eight sequential listed upgrade costs total 3,579,540, a 921,010 difference. Keep source purchase value and arithmetic sum separate until checked in the live Furniture Store.
+
+Dependency edges:
+- Dried Ginseng → Bouncy Brew Keg Ginseng Water.
+- Nuts → Claw Game Cooker Caramel Nut Chips.
+- Shredded Coconut → Claw Game Cooker Coconut Cookie.
+- Dried Cranberries → Claw Game Cooker Cranberry Chocolate.
+- Dried Flowers → Phonolfactory mixed perfumes; Joy Wheel Loom Flowers in a Bottle.
+- Dried Orange Flower → Phonolfactory Orange Flower Skin Balm.
+- Dried Bean Curd → input Tofu from Carousel Mill.
+- Walnut and Chestnut inputs are Woodland tree outputs; Orange Flower is a Woodland output; Agave is a Farmland output. Keep crop/tree environmental requirements on the source production nodes, not on the dryer processing step.
+
+Updated net method-row reconciliation: 22 of 83 localized; 61 unexplained. Localized: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4. Simmering Pot and Claw Game Cooker identity swaps remain separately tracked (4 symmetric rows each). Phonolfactory source-capture and field conflicts remain uncounted until net omissions are established.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/jukebox-dryer
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+- AniimoGuide: https://aniimoguide.com/homeland/facilities/jukebox-dryer
+
+Last updated: 2026-12-02.
