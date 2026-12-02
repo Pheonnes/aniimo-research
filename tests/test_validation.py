@@ -143,12 +143,13 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertEqual(record["resonance_training"]["stage_count"], 7)
         self.assertEqual(record["resonance_training"]["level_count"], 21)
 
-    def test_emberpup_detail_record_keeps_level_projection_separate_from_base_stats(self):
+    def test_emberpup_detail_record_keeps_base_stats_and_level_projection_separate(self):
         data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
         record = next(item for item in data["records"] if item["name"] == "Emberpup")
-        self.assertIsNone(record["stats"]["base_stats"])
+        self.assertEqual(record["stats"]["base_stats"]["hp"], 67)
+        self.assertEqual(record["stats"]["base_stats"]["break"], 40)
         self.assertEqual(record["stats"]["observed_snapshots"][0]["level"], 60)
-        self.assertEqual(len(record["forms"]), 3)
+        self.assertEqual(len(record["forms"]), 4)
         self.assertEqual(len(record["skills"]), 4)
         self.assertEqual(record["resonance_training"]["level_count"], 21)
 
