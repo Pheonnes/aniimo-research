@@ -38,7 +38,7 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 - Wikily's 201 is not directly comparable to 262/263: it explicitly normalizes each recipe to one card while exposing Aniimo-work, Electric and Quick methods. A 201 unique-card catalogue can coexist with a larger count of method/facility rows, but the exact mapping is not yet proven.
 - AniimoVerse's 783 vs 640: difference 143; 640/783 = 81.74%; 783 is 22.34% higher than 640. The page does not define the two counters, so neither should be silently selected as canonical.
 - Metabot's 39 hand-crafting recipes are a separate category from its 263 facility recipe rows. Do not add unless the requested metric explicitly includes hand-crafting.
-- Metabot's eight displayed job-group counts sum to 215 (62+48+37+21+19+14+8+6), leaving 48/263 = 18.25% of its reported facility rows outside those displayed group totals. The source does not explain whether this is omitted jobs, unmapped rows or another scope.
+- Metabot's eight displayed job-group counts sum to 215 ability memberships (62+48+37+21+19+14+8+6), not 215 unique recipe rows. Do not subtract this from 263. Farmland demonstrates the mismatch: 26 recipe rows but 25 job memberships; some rows require multiple jobs and others display no job. Model jobs as many-to-many links to recipe rows, not as a one-row-per-job count.
 
 ### Worker profiles and ability memberships
 - AniimoVerse reports 261 exact-form worker profiles across 13 abilities.
@@ -68,7 +68,7 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 ## Targeted next work — do not restart broad discovery
 1. Enumerate Metabot's 263 facility rows and Wikily's 201 unique cards; diff normalized output, facility, inputs, unlock level and methods.
 2. Inspect AniimoVerse's formula rows or data endpoint to establish whether 783 is a stale counter, a broader method count, or another scope.
-3. Map the 48 Metabot rows not represented by its eight displayed job totals using all recipe rows and all 13 abilities.
+3. Normalize Metabot job labels as many-to-many links to recipe rows, preserving multi-job requirements and rows with no displayed job.
 4. Extract the 261 exact-form worker profiles and store ability memberships as many-to-many rows.
 
 ## Stop rule
