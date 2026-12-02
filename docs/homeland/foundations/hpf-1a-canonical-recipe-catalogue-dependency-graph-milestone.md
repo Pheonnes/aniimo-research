@@ -181,3 +181,19 @@ Last updated: 2026-12-02.
 - Next concrete action: build source-native station manifests, beginning with Farmland, Woodland, Mine and Well, then reconcile each production station and Electric method separately.
 
 Last updated: 2026-12-02.
+
+
+## New child milestone — HPF-1B — 2026-12-02
+
+HPF-1B — Primary Resource Systems Catalogue & Yield Baselines — has been created as a focused measurable submilestone beneath HPF-1A. It covers Farmland, Woodland, Mine and Well source manifests, row reconciliation, canonical items, yield/timing baselines and downstream dependency edges.
+
+- GitHub milestone: [HPF-1B](hpf-1b-primary-resource-systems-catalogue-milestone.md)
+- GitHub source-native manifests: [Farmland, Woodland, Mine and Well](primary-resource-systems-source-native-manifests-2026-12-02.md)
+- Notion milestone: https://app.notion.com/p/42a201aef33581a79c27da623df38ec1
+- Notion source-native manifests: https://app.notion.com/p/42a201aef33581b983ecd12033b78f06
+- Dropbox milestone: https://www.dropbox.com/scl/fi/uhcis1kboaers82w5rgle/Aniimo-HPF-1B-Primary-Resource-Systems-Catalogue-Yield-Baselines-2026-12-02.paper?rlkey=c6tkr78zutod93kdsfusql2su&dl=0
+- Dropbox source-native manifests: https://www.dropbox.com/scl/fi/rz3mcwb9qdpsnmk96re23/Aniimo-Primary-Resource-Systems-Source-Native-Manifests-2026-12-02.paper?rlkey=1bfq0tj3c2goz48q9yjzngkwk&dl=0
+
+HPF-1B status: ACTIVE, 2/5 gates complete (bounded to AniimoTools and Aniimo Camp for the four systems). HPF-1A remains ACTIVE with 0/7 fully closed exit gates. Overall foundation estimate remains 85% qualitative and unchanged.
+
+Last updated: 2026-12-02.
