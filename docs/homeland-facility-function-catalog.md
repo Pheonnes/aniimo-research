@@ -203,3 +203,19 @@ Sources: [Mine](https://aniimotools.dev/systems/homeland/stations/mine/), [Woodl
 ### Work-rate exception retained
 
 AniimoTools' Phonolfactory Table and Bouncy Brew Keg pages show different work-rate values from the general Mine/Well progression for required ability levels 2 and 3. Both pages report Lv.2 requirement 45/60/180/240 and Lv.3 requirement 30/45/60/180 (Aniimo worker levels 1–4), while the general progression is 45/75/105/135 and 30/60/90/120. This is a source-internal discrepancy. Preserve the station-specific values, but do not use them in optimization until checked in-game.
+
+
+## Staffed support facilities and the storage-scope conflict
+
+AniimoTools' current station pages confirm four staffed support facilities beyond the 23 recipe-bearing stations:
+
+- **Crackle Generator:** 5 levels, Power Module levels 1–5, outputs 600/800/1000/1200/1500 W. Requires a Lightning Aniimo (Lv.1–3); 24 current forms carry Lightning. Placement limits: 1 at RV12, 2 at RV15, 3 at RV18. Each Generator is staffed; Power Pole is distribution, not a separate staffed station.
+- **Heat Furnace:** one level, RV7, Fire Lv.1 required, 25 Fire forms; covers 9×9 and gives its climate only while a worker is assigned. Placement limits 1 at RV7, 2 at RV12, 3 at RV17.
+- **Cooling Unit:** one level, RV7, Ice Lv.1–2 required, 30 Ice forms; covers 9×9 and is active only while staffed. Placement limits 1 at RV7, 2 at RV13, 3 at RV17.
+- **Sunlamp:** one level, RV9, Light Lv.1 required, 11 Light forms; covers 9×9 and is active only while staffed. Placement limits 1 at RV9, 2 at RV13, 3 at RV19.
+
+AniimoTools' 27 staffed-station count is exactly 23 recipe stations plus these four support stations. It excludes Storage Unit, Power Pole and Hatchinator. AniimoVerse separately associates Storage Unit with Hauling, so the Storage Unit/Hauling relationship remains a source-scope question: determine whether Hauling is a station assignment or a global transport role. Hatchinator is module-driven rather than a staffed station. Power Pole distributes Generator power and is not separately staffed in the current station index.
+
+AniimoTools reports current work-type pool sizes for some abilities: Water 50, Wind 47, Artisanship 47, Dark 46, Fire 25, Lightning 24, Perfumery 2, Ice 30 and Light 11. Do not infer counts for Grass, Earth or Leisure where the page did not state one.
+
+Sources: [Crackle Generator](https://aniimotools.dev/systems/homeland/stations/crackle-generator/), [Heat Furnace](https://aniimotools.dev/systems/homeland/stations/heat-furnace/), [Cooling Unit](https://aniimotools.dev/systems/homeland/stations/cooling-unit/), [Sunlamp](https://aniimotools.dev/systems/homeland/stations/sunlamp/).
