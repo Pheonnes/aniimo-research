@@ -1,0 +1,136 @@
+{
+  "dataset_id": "aniimo-form-index",
+  "as_of": "2026-12-02",
+  "status": "CONFLICTING EVIDENCE",
+  "purpose": "Source-specific morphology and modifier register. Form counts are not merged until identity-level reconciliation.",
+  "morphology_snapshots": [
+    {
+      "source_id": "aniimoverse-aniilog",
+      "url": "https://www.aniimoverse.com/aniilog",
+      "reported_total_forms": 277,
+      "reported_form_variants": 141,
+      "morphology_count": 20,
+      "counts": {
+        "Bay Form": 2,
+        "Beach Form": 6,
+        "Cloudmist Form": 2,
+        "Forest Form": 6,
+        "Grassland Form": 2,
+        "Highland Form": 15,
+        "Mountain Form": 6,
+        "Mountain Woods Form": 12,
+        "Mudflat Form": 2,
+        "Nighttime Form": 9,
+        "Plateau Form": 4,
+        "Prismana Form": 37,
+        "Rainfall Form": 2,
+        "Rainstorm Form": 6,
+        "Sea of Flowers Form": 9,
+        "Snowfield Form": 11,
+        "Tempest Form": 3,
+        "Thunderstorm Form": 3,
+        "Towerwood Form": 2,
+        "Waterfall Form": 2
+      },
+      "note": "The same AniimoVerse page reports 277 forms and 141 form variants. The 20 morphology counts sum to 141; 277 is retained as a separate headline counter."
+    },
+    {
+      "source_id": "aniimoplay-aniidex",
+      "url": "https://aniimoplay.com/aniidex",
+      "published_on": "2026-11-02",
+      "reported_base_numbered_aniimo": 124,
+      "reported_variants": 141,
+      "reported_total": 265,
+      "note": "Regional, Prismana and combat forms grouped together; the page also has 261 and 126 collection counters that need unit clarification."
+    },
+    {
+      "source_id": "aniimodex-official-wiki-snapshot",
+      "url": "https://aniimodex.com/en/guide/aniimo-forms-explained/",
+      "snapshot_date": "2026-10-23",
+      "basic_form_pages": 86,
+      "prismana_links": 25,
+      "other_morphologies": 16,
+      "note": "Older snapshot and smaller index scope; not additive to later counts."
+    }
+  ],
+  "modifier_taxonomy": [
+    {
+      "name": "Sparkling",
+      "classification": "appearance/style modifier",
+      "count_as_form": false,
+      "source_url": "https://aniimodex.com/en/guide/aniimo-forms-explained/"
+    },
+    {
+      "name": "Umbral",
+      "classification": "catch/individual state",
+      "count_as_form": false,
+      "source_url": "https://aniimodex.com/en/guide/aniimo-forms-explained/"
+    },
+    {
+      "name": "Shiny/Demonic",
+      "classification": "encounter rarity or individual modifier as source-defined",
+      "count_as_form": false,
+      "source_url": "https://aniimoplay.com/aniidex"
+    },
+    {
+      "name": "Potential grade",
+      "classification": "individual stat quality axis",
+      "count_as_form": false,
+      "source_url": "https://www.aniimoverse.com/aniilog"
+    }
+  ],
+  "known_form_rows": [
+    {
+      "species": "Emberpup",
+      "source_form_names": [
+        {
+          "name": "Basic Form",
+          "source": "AniimoVerse and Aniimoplay"
+        },
+        {
+          "name": "Highland Form",
+          "source": "AniimoVerse and Aniimoplay"
+        },
+        {
+          "name": "Timberline Form",
+          "source": "AniimoVerse"
+        },
+        {
+          "name": "Mountain Woods Form",
+          "source": "Aniimoplay"
+        }
+      ],
+      "status": "CONFLICTING NAMING",
+      "note": "Timberline vs Mountain Woods may be a naming or version difference; do not collapse until official morphology page/client confirms.",
+      "sources": [
+        "https://www.aniimoverse.com/aniilog/emberpup",
+        "https://aniimoplay.com/aniidex/emberpup"
+      ]
+    },
+    {
+      "species": "Coraliz",
+      "source_form_names": [
+        {
+          "name": "Basic Form",
+          "source": "AniimoVerse"
+        },
+        {
+          "name": "Rainfall Form",
+          "source": "AniimoVerse"
+        }
+      ],
+      "status": "PARTIALLY VERIFIED",
+      "sources": [
+        "https://www.aniimoverse.com/aniilog/coraliz"
+      ]
+    }
+  ],
+  "unreleased_content_boundary": {
+    "source_url": "https://www.aniimoverse.com/aniilog",
+    "reported_unreleased_portraits": 16,
+    "reported_unreleased_alternate_forms": 17,
+    "classification": "CLIENT PORTRAITS ONLY",
+    "include_in_released_roster": false,
+    "note": "Source states these portraits have no journal entry, stats, skills or spawn data. Keep as separate unreleased asset observations."
+  }
+}
