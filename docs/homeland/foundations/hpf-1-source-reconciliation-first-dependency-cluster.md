@@ -3,7 +3,7 @@
 Last updated: 2026-12-02
 Status: ACTIVE — first source reconciliation and sampled formula cluster; not full-catalogue completion.
 
-**Current checkpoint (2026-12-02):** Blazing Stove, Bouncy Brew Keg and Phonolfactory Table station matching account for 22 of the 83 method-row difference; 61 remain unresolved. This does not close any HPF-1A exit gate.
+**Current checkpoint (2026-12-02):** Blazing Stove, Bouncy Brew Keg, Pickling Jar, Jukebox Dryer, Joy Wheel Loom and Tidewhisper Sandcastle station matching account for 26 of the 83 method-row difference; 57 remain unresolved. Phonolfactory's three Level 7 rows remain a capture ambiguity and are not counted. This does not close any HPF-1A exit gate.
 Milestone: [HPF-1 Production Intelligence Foundation](hpf-1-production-intelligence-milestone.md)
 
 ## 1. Source baseline reconciliation
