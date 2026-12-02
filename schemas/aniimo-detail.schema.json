@@ -414,6 +414,100 @@
               "string",
               "null"
             ]
+          },
+          "homeland_abilities": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "description": "Exact-form Homeland work abilities. Null means not yet verified for this form; do not inherit species-level values.",
+            "items": {
+              "type": "object",
+              "required": [
+                "ability",
+                "level"
+              ],
+              "properties": {
+                "ability": {
+                  "type": "string",
+                  "enum": [
+                    "Fire",
+                    "Grass",
+                    "Water",
+                    "Earth",
+                    "Lightning",
+                    "Ice",
+                    "Wind",
+                    "Dark",
+                    "Light",
+                    "Hauling",
+                    "Artisanship",
+                    "Leisure",
+                    "Perfumery"
+                  ]
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "acquisition": {
+            "type": "object",
+            "description": "Exact-form acquisition requirements; record independent gates rather than assuming a single RV threshold.",
+            "properties": {
+              "method": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "earliest_known_gate": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rv_requirement": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1,
+                "maximum": 22
+              },
+              "story_or_title_requirement": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "region_or_weather_requirement": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "event_or_reward_requirement": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "status": {
+                "enum": [
+                  "VERIFIED",
+                  "HIGH CONFIDENCE",
+                  "PROVISIONAL",
+                  "CONFLICTING",
+                  "UNKNOWN"
+                ]
+              }
+            },
+            "additionalProperties": false
           }
         },
         "additionalProperties": false
