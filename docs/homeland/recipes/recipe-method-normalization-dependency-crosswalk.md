@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize **77 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **6 remain candidate/unconfirmed**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (8), Pickling Jar (4), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18), Well (4), Farmland (4), Mine (2) and Claw Game Cooker (2). Phonolfactory's three Level7 formulas × Normal/Electric remain the six candidate capture rows outside confirmed progress. Symmetric identity conflicts remain separate from the net total: Simmering Pot 4 rows, Pickling Jar 6 rows and Claw Game Cooker 4 rows.
+**Current source-row gap checkpoint (2026-12-02):** The station-by-station comparison now localizes **83 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **0 remain unassigned**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (8), Pickling Jar (4), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18), Well (4), Farmland (4), Mine (2), Claw Game Cooker (2) and Phonolfactory Table (6). Phonolfactory's three Level7 formulas × Normal/Electric are confirmed Camp-visible capture gaps. Symmetric identity conflicts remain separate from the net total: Simmering Pot 4 rows, Pickling Jar 6 rows and Claw Game Cooker 4 rows.
 
 ## 1. Scope and source-count reconciliation
 
@@ -1182,5 +1182,18 @@ Sources:
 - Aniimo Camp current Home Recipes: https://aniimocamp.com/library/system-recipes/
 - AniimoTools Mine: https://aniimotools.dev/systems/homeland/stations/mine/
 - AniimoTools Farmland: https://aniimotools.dev/systems/homeland/stations/farmland/
+
+Last updated: 2026-12-02.
+
+
+## Final source-row localization — Phonolfactory six confirmed — 2026-12-02
+
+The remaining six rows are now confirmed, not candidate. AniimoTools lists Coconut Milk Lotion, Gold Dust Sachet and Orange Flower Skin Balm at Level7, each with a Normal and Electric method. The accessible Aniimo Camp Phonolfactory section ends at Level6 and 90 power; it does not list the three Level7 identities. Current Tools/Play facility sources show Level7 and 105 power.
+
+The earlier exclusion based on Camp's page-wide 385/385 counter is superseded. That counter describes the Camp catalogue's own count; it does not establish station-by-station parity with the current Tools list. The six methods are now included in the confirmed net difference.
+
+**Final result: 83/83 source-row differences localized; 0 unassigned.** This is not full structured ingestion of the 468 Tools rows or 385 Camp rows (still 0/468 and 0/385 in the master-ingestion ledger), and it is not live-client verification. The 23-station source-row gap is closed; cross-cutting live validation remains open. Gate B facility scope is complete; HPF-1C remains 1/5 fully closed gates; overall foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/recipes/ ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/facilities/phonolfactory-table/.
 
 Last updated: 2026-12-02.
