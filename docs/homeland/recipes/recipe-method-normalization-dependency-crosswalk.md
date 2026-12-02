@@ -1197,3 +1197,35 @@ The earlier exclusion based on Camp's page-wide 385/385 counter is superseded. T
 Sources: https://aniimotools.dev/systems/recipes/ ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/facilities/phonolfactory-table/.
 
 Last updated: 2026-12-02.
+
+
+## Complete 83-row source-gap ledger — 2026-12-02
+
+This ledger enumerates every localized net difference between the current AniimoTools index (468 method rows) and Aniimo Camp (385). A “row” is a method row, not always a formula identity. Most production formulas have Normal + Electric methods; leisure facilities and Farmland have single timed/producer rows.
+
+| Facility | Tools-only identities absent from Camp's visible station section | Camp-only / offset | Net rows |
+|---|---|---|---:|
+| Blazing Stove | Honey-Glazed Pumpkin Cup; Magic Pumpkin Cake; Cranberry Soft Cake; Orange Flower Rice Drink; Shredded Coconut Cake | — | 10 |
+| Bouncy Brew Keg | Gleam Fruit Nectar; Cocoa Sweet Cone; Red Sorghum Rice Drink; Sugar Core Sweet Cone | — | 8 |
+| Simmering Pot | Golden Lantern Pumpkin Soup; Orange Flower Syrup; Potato Starch; Sorghum Porridge | — | 8 |
+| Pickling Jar | Candied Lanternfruit; Sorghum Fermented Mash | — | 4 |
+| Jukebox Dryer | Agave Fiber; Dried Orange Flower | — | 4 |
+| Joy Wheel Loom | Sisal Plush Mat | — | 2 |
+| Tidewhisper Sandcastle | Quick Pearl; Sweet Cone | — | 2 |
+| Carousel Mill | Pearl Powder; Bright Silver Powder; Gold Dust; Sorghum Flour | — | 8 |
+| Starfall Hammock | Gold-Speck Cap | — | 1 |
+| Crafting Table | Magic Pumpkin Lantern; Memory Lantern; Glowfruit Lantern Set; Star Diamond; Pearl Face Cream; Glitter Powder; Orange Flower Scented Mat; Premium Quicksilver Springstone; Quicksilver Springstone | — | 18 |
+| Well | Quick Formula - Snowmelt Cold Spring; Snowmelt Cold Spring | — | 4 |
+| Farmland | Magic Pumpkin; Memory Lanternfruit; Premium Potato; Quick Agave; Sorghum | Captain Spud (Camp-only) | 4 |
+| Mine | Silver Ore | — | 2 |
+| Claw Game Cooker | Sea Salt Roasted Pumpkin | — | 2 |
+| Phonolfactory Table | Coconut Milk Lotion; Gold Dust Sachet; Orange Flower Skin Balm | — | 6 |
+| **Total** | | | **83** |
+
+Each missing production-station formula contributes Normal + Electric methods. Tidewhisper's two missing producer rows and Starfall's Gold-Speck Cap are single rows. Farmland's five Tools-only timed crop rows are offset by Camp-only Captain Spud, leaving four net rows.
+
+The three Phonolfactory Level7 formulas are confirmed visible-capture gaps: Tools lists them at Level7 with Normal/Electric methods; Camp's station section ends at Level6/90 power. Camp's page-wide 385/385 count is an internal count and does not override the station-specific comparison.
+
+**Result: 83/83 source-row differences localized; 0 unassigned.** This does not mean all 468 Tools rows or 385 Camp rows have been transcribed into the structured master. Formal ingestion remains 0/468 and 0/385; live-client verification remains open. Symmetric identity conflicts (Simmering Pot 4 rows, Pickling Jar 6 rows, Claw Game Cooker 4 rows) remain a separate axis and are not added to the 83.
+
+Last updated: 2026-12-02.
