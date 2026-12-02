@@ -625,3 +625,16 @@ Sources:
 - Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
 
 Last updated: 2026-12-02.
+
+
+## 26. Blazing Stove source-row reconciliation — 2026-12-02
+
+Blazing Stove now provides a station-level localization of 10 of the 83 method-row difference between AniimoTools 468 and AniimoCamp 385. AniimoTools has 46 method rows (23 identities × Normal/Electric); AniimoPlay/Aniiland have 23 identities (21 current + 2 archived); AniimoCamp has 18 identities (16 current + 2 archived), missing five current formulas and their Electric variants. AniimoCamp also omits the RV22/Lv6 tier and lists power only to 75 rather than 90. The remaining 73 method rows remain unresolved.
+
+- GitHub crosswalk: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md
+- Notion recipe hub: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
+- Dropbox crosswalk: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
+
+HPF-1A remains ACTIVE with 0/7 fully closed gates. This checkpoint advances row-level reconciliation but does not close the full inventory or dependency graph.
+
+Last updated: 2026-12-02.
