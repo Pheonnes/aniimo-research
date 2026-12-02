@@ -152,9 +152,9 @@ These are calculated conversion requirements, not additional RV screen costs. Th
 
 ## 8. Mineral Sand supply — Mine dependency
 
-Mineral Sand is a byproduct of Mine work, not a separate raw resource that the Kiln creates. The existing Mine audit records the Level 7 Silver Ore job as yielding 165 Mineral Sand per batch at 2,700 workload. The Mine can reach 10 placements by the endgame RV progression.
+Mineral Sand is a byproduct of Mine work, not a separate raw resource that the Kiln creates. The existing Mine audit records the Level 7 Silver Ore job as yielding 165 Mineral Sand per batch at 2,700 workload. The Mine can reach 10 placements from RV19; Mine Level 7 itself unlocks at RV21.
 
-**Theoretical staffed supply scenarios for the full 5,548,480 Mineral Sand demand:**
+**Endgame capacity benchmark once Mine Level 7 and all 10 Mine placements are unlocked at RV21:** The following is not a retroactive estimate for earlier RV stages, when fewer/lower-level Mines are available. It compares endgame sustained output against the cumulative RV6–22 Mineral Sand demand.
 
 | Mine staffing assumption | One Mine batch time | Mineral Sand per Mine per minute | Ten-Mine supply | Time to supply full demand |
 | --- | ---: | ---: | ---: | ---: |
@@ -163,7 +163,7 @@ Mineral Sand is a byproduct of Mine work, not a separate raw resource that the K
 | Earth Lv4 + Playful personality | 18m 45s | 8.8 | 88/min | about 43.8 days |
 | Mine E-mode at 120% supply | 25m | 6.6 | 66/min | about 70.0 days |
 
-These calculations assume ten Mine placements, all at Level 7, all continuously producing the Mineral Sand-yielding batch, one batch per Mine per listed time, and no downtime/hauling/storage bottlenecks. The Playful + Earth Lv4 row is the fastest listed staffed scenario; E-mode frees workers but is slower for this particular output and would require 2,100 power for ten Level 7 Mines (10 × 210).
+These calculations assume ten Mine placements (available from RV19), all at Level 7 (available from RV21), all continuously producing the Mineral Sand-yielding batch, one batch per Mine per listed time, and no downtime/hauling/storage bottlenecks. The actual RV6–22 progression timeline is longer or otherwise different because early RV stages cannot use this full endgame Mine configuration. The Playful + Earth Lv4 row is the fastest listed staffed scenario; E-mode frees workers but is slower for this particular output and would require 2,100 power for ten Level 7 Mines (10 × 210).
 
 ## 9. End-to-end smelting throughput and bottleneck
 
