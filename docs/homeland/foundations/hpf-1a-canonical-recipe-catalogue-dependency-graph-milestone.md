@@ -275,3 +275,12 @@ Detailed audit:
 https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md
 
 Last updated: 2026-12-02.
+
+
+## Aniimax unverified output-row disposition — 2026-12-02
+
+The six upstream-unverified AniimoHomeland calculator rows have been individually identified from Aniimax commit 25857d170881c1792b32c6d9cded298c1d883345: Nimbus Bed (Wool, Quick Wool, Petals), Starfall Hammock (Star), Floral Windmill (Scales, Quick Scales). Their source-native yields, workloads, facility levels and stated module/environment gates are captured in the dedicated register. Aniimax's README states these three facility families have not been checked in game; all six remain UNVERIFIED and excluded from numeric planning. Do not conflate them with missing or unavailable in-game recipes.
+
+Register: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md
+
+Last updated: 2026-12-02.
