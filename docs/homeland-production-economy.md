@@ -63,7 +63,7 @@ A production chain includes raw material availability, the processor's work or f
 
 ## Seed costs and net raw value
 
-The Seed Shop has a cost per seed, which must be charged on every Farmland/Woodland cycle. The current source lists Wheat Seed at 0 Home Coins, Potato and Willow seeds at 1, Bamboo and Lemon at 8, Rice and Soybean at 12, Cotton/Rose/Maple/Apple/Cherry at 21, Sugarcane/Strawberry/Lavender at 32, Palm/Walnut/Chestnut at 47, Grape/Ginseng at 56, Rubber/Coconut at 75, Agave/Cranberry at 97, Cocoa/Bitter Orange at 122 and Sorghum at 165. Premium Wheat and Premium Potato use the base Wheat/Potato seed, not a separate premium seed. Magic Pumpkin and Memory Lanternfruit use seasonal seed formulas; their acquisition cost is not treated as a regular Seed Shop price.
+The Seed Shop has a cost per seed, which must be charged on every Farmland/Woodland cycle. The current source lists Wheat Seed at 0 Home Coins, Potato and Willow seeds at 1, Bamboo and Lemon at 8, Rice and Soybean at 12, Cotton/Rose/Maple/Apple/Cherry at 21, Sugarcane/Strawberry/Lavender at 32, Palm/Walnut/Chestnut at 47, Grape/Ginseng at 56, Rubber/Coconut at 75, Agave/Cranberry at 97, Cocoa/Bitter Orange at 122 and Sorghum at 165. Premium Wheat and Premium Potato use the base Wheat/Potato seed, not a separate premium seed. Magic Pumpkin and Memory Lanternfruit use seasonal seed formulas costing 4 Weird Jelly Beans each (not Home Coins); their event-currency opportunity cost is tracked separately from ordinary Seed Shop prices.
 
 For crop/tree rows, report both gross crop Coin/hour and net crop Coin/hour after seed cost. Both rates still exclude worker stages, climate slowdown, harvesting, hauling and byproduct sale value.
 
