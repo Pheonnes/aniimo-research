@@ -696,7 +696,8 @@
         {
           "source": "AniimoVerse guide updated 2026-11-14",
           "reported": "2026-12-09 23:59 UTC; says one clock is shared across servers",
-          "url": "https://www.aniimoverse.com/guides/wonder-night-home-season"
+          "url": "https://www.aniimoverse.com/guides/wonder-night-home-season",
+          "scope_note": "Potential scope confusion: the official notice separately lists the wider Season 1 Part 2 end as Dec 9 23:59 Europe time and the Home Season end as Dec 10 03:59 local. Do not treat these as the same event."
         },
         {
           "source": "AniimoTools recipe index",
@@ -704,7 +705,7 @@
           "url": "https://aniimotools.dev/systems/recipes/"
         }
       ],
-      "end_time_note": "Official notice, Aniimoplay and AniimoGuide use 03:59 on each server's own clock; MOANIIMO shows 07:59:59 UTC+8 (09:00 KST) and AniimoVerse shows 2026-12-09 23:59 UTC as one worldwide instant. These models differ by four hours for APAC/UTC conversion. The exact client countdown for the user's server is authoritative until this conflict is reconciled."
+      "end_time_note": "Primary authority: the official 2026-10-27 update notice explicitly lists the Home Season end as 2026-12-10 03:59 on each server's own clock (Europe UTC+0, Americas UTC-4, APAC UTC+8). Aniimoplay and AniimoGuide agree. MOANIIMO instead shows 07:59:59 on the UTC+8 game screen (09:00 KST), a four-hour conflict. AniimoVerse's 2026-12-09 23:59 UTC may be a scope mix-up with the overall Season 1 Part 2 end: the official notice distinguishes the Home Season end from the wider Part 2 end. Keep the discrepancy, but use the official Home Season cutoff unless the in-client timer shows otherwise."
     },
     {
       "event_id": "starflash-spud-buddies-assemble-2026",
