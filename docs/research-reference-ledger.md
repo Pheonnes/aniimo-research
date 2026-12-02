@@ -126,3 +126,10 @@ Farmland page: 8 levels, RV1/2/5/7/9/12/16/21 unlocks, output storage 5/10/15/20
 Woodland page: 6 levels, RV2/4/7/11/14/18 unlocks, output storage 8/12/16/20/24/28, 17 listed recipe rows, and Wood Block byproducts. Its recipes use combinations of Grass/Water/Earth/Dark. Walnut requires Sunlamp; other tree outputs have specific Heat/Cooling modifiers.
 
 Individual page sources: https://aniimotools.dev/systems/homeland/stations/farmland/ and https://aniimotools.dev/systems/homeland/stations/woodland/.
+
+
+### Mine byproduct and worker-rate data
+
+AniimoTools' Mine page (in-game data checked 2026-11-27) confirms seven primary outputs plus Mineral Sand as a secondary output: Rock×6 + Sand×3, Clay×10 + Sand×16, Shell×6 + Sand×32, Copper Ore×5 + Sand×56, Quartz Ore×4 + Sand×86, Gem×2 + Sand×122, Silver Ore×2 + Sand×165. Facility levels unlock at RV3/6/9/12/15/18/21; storage capacity is 120 at level 1 and 200 at levels 2–7. Earth requirements are 1/2/2/3/3/3/3; work amounts 900/2250/2250/2700/2700/2700/2700; power draw 30/60/90/120/150/180/210 W. The source lists Playful personality (+20%).
+
+AniimoTools reports worker work rates (work units/minute) by required ability level for Aniimo levels 1–4: Lv.1 requirement 60/90/120/150; Lv.2 45/75/105/135; Lv.3 30/60/90/120. An empty food bowl multiplies work by 0.2. Player assistance adds 120 work units/minute on most steps; do not assume this applies to every station or to E-mode timers.
