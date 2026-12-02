@@ -5,10 +5,12 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Research navigation
 
 - [Homeland — research index](docs/homeland/README.md)
+- [Homeland foundations](docs/homeland/foundations/README.md)
 - [Facilities](docs/homeland/facilities/README.md)
 - [Mine](docs/homeland/facilities/mine.md)
 - [Well](docs/homeland/facilities/well.md)
 - [Woodland](docs/homeland/facilities/woodland.md)
+- [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md)
 
 ## Evidence and change-control policy
 
