@@ -155,3 +155,12 @@ The six rows are now enumerated directly from Aniimax commit 25857d170881c1792b3
 Upstream data/unverified.csv names exactly these six. Its README states these three facility families' recipes have not been checked in game. Keep all fields provisional and blocked from numeric planning; do not infer missing inputs or treat the CSV values as client-verified.
 
 Detailed register: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md
+
+
+## RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict — 2026-12-02
+
+A fresh cross-source audit found a major cost disagreement. AniimoTools (28 Nov), aniimo.th.gl, MOANIIMO and Metabot list RV20→21 = 460 plates and RV21→22 = 1,320 plates. AniimoPlay/AniimoGuide list 3,720 and 10,580; Aniiland lists 3,720 and 10,500. AniimoPlay/AniimoGuide are treated as one related lineage, not two independent confirmations. Source dates/builds and exact counts are recorded in [the RV21/RV22 cost conflict report](rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md).
+
+The prior wording that 3,720 / 10,500 were corrected/current settled values is withdrawn. The disputed two-upgrade total is 1,780 plates in the lower-cost cluster, 14,300 in the AniimoPlay/AniimoGuide cluster, or 14,220 in Aniiland. With the 2,048 raw Mineral Sand expansion per plate, the corresponding raw ore scenarios are 3,645,440 / 29,286,400 / 29,122,560. These are derived theoretical material totals, not player ETAs. Keep the conflict open and require current in-client RV20→21 and RV21→22 upgrade-screen captures before selecting one value.
+
+Overall foundation remains 85% qualitative; this reopened a previously overconfident conclusion and does not justify an increase.
