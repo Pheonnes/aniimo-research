@@ -746,13 +746,37 @@
             "sell_value_batch_home_coins": null,
             "unit_sell_value_derived": null,
             "role": "primary",
-            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
+            "sell_price_source_url": null,
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "HIGH CONFIDENCE",
+            "sell_price_confidence": "CONFLICTING",
             "conflicting_reported_sale_value_home_coins": 488,
             "conflicting_reported_sale_source_url": "https://dailyaniimo.com/homeland/home-coins",
-            "sell_price_status": "NOT SOLD AT CO-OP STORE",
-            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
+            "sell_price_status": "CONFLICTING",
+            "conflict_note": "AniimoPocket item page reports 61 Home Coins each and 8 per harvest (488 per batch); Daily Aniimo reports 488 per harvest; AniimoTools' 2026-11-28 in-game-checked crop guide says the item is not sold at the Co-op Store. No value is selected until in-game sale behavior is verified.",
+            "reported_sale_values": [
+              {
+                "source": "AniimoPocket item page",
+                "unit_home_coins": 61,
+                "batch_home_coins": 488,
+                "quantity_per_harvest": 8,
+                "url": "https://www.aniimopocket.com/items/magic-pumpkin/"
+              },
+              {
+                "source": "Daily Aniimo crop value table",
+                "unit_home_coins": null,
+                "batch_home_coins": 488,
+                "quantity_per_harvest": 8,
+                "url": "https://dailyaniimo.com/homeland/home-coins"
+              },
+              {
+                "source": "AniimoTools in-game-checked crop guide",
+                "unit_home_coins": null,
+                "batch_home_coins": null,
+                "quantity_per_harvest": null,
+                "status": "not sold at Co-op Store",
+                "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/"
+              }
+            ]
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -781,7 +805,7 @@
         "source_urls": [
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
-        "nominal_home_coins_per_growth_hour": 732,
+        "nominal_home_coins_per_growth_hour": null,
         "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
         "seed_cost_home_coins": null,
         "net_home_coins_per_growth_hour_after_seed_cost": null,
@@ -813,13 +837,37 @@
             "sell_value_batch_home_coins": null,
             "unit_sell_value_derived": null,
             "role": "primary",
-            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
+            "sell_price_source_url": null,
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "HIGH CONFIDENCE",
+            "sell_price_confidence": "CONFLICTING",
             "conflicting_reported_sale_value_home_coins": 488,
             "conflicting_reported_sale_source_url": "https://dailyaniimo.com/homeland/home-coins",
-            "sell_price_status": "NOT SOLD AT CO-OP STORE",
-            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
+            "sell_price_status": "CONFLICTING",
+            "conflict_note": "AniimoPocket item page reports 61 Home Coins each and 8 per harvest (488 per batch); Daily Aniimo reports 488 per harvest; AniimoTools' 2026-11-28 in-game-checked crop guide says the item is not sold at the Co-op Store. No value is selected until in-game sale behavior is verified.",
+            "reported_sale_values": [
+              {
+                "source": "AniimoPocket item page",
+                "unit_home_coins": 61,
+                "batch_home_coins": 488,
+                "quantity_per_harvest": 8,
+                "url": "https://www.aniimopocket.com/items/memory-lanternfruit/"
+              },
+              {
+                "source": "Daily Aniimo crop value table",
+                "unit_home_coins": null,
+                "batch_home_coins": 488,
+                "quantity_per_harvest": 8,
+                "url": "https://dailyaniimo.com/homeland/home-coins"
+              },
+              {
+                "source": "AniimoTools in-game-checked crop guide",
+                "unit_home_coins": null,
+                "batch_home_coins": null,
+                "quantity_per_harvest": null,
+                "status": "not sold at Co-op Store",
+                "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/"
+              }
+            ]
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -848,7 +896,7 @@
         "source_urls": [
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
         ],
-        "nominal_home_coins_per_growth_hour": 732,
+        "nominal_home_coins_per_growth_hour": null,
         "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
         "seed_cost_home_coins": null,
         "net_home_coins_per_growth_hour_after_seed_cost": null,
@@ -1412,9 +1460,9 @@
             "role": "primary",
             "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "UNKNOWN",
-            "sell_price_status": "NOT SOLD AT CO-OP STORE",
-            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
+            "sell_price_confidence": "PROVISIONAL",
+            "sell_price_status": "NOT SOLD AT CO-OP STORE (SINGLE SOURCE)",
+            "conflict_note": "AniimoTools' 2026-11-28 in-game-checked crop guide reports that this seasonal crop is not sold at the Co-op Store; no independent sale-price page was found in this pass."
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1472,9 +1520,9 @@
             "role": "primary",
             "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "UNKNOWN",
-            "sell_price_status": "NOT SOLD AT CO-OP STORE",
-            "conflict_note": "Daily Aniimo's 2026-10-14 crop table listed 488 Home Coins/harvest for Magic Pumpkin and Memory Lanternfruit; AniimoTools' in-game checked 2026-11-28 guide explicitly says Magic Pumpkin, Memory Lanternfruit, Moondew Radish and Waxing Moon Pepper are not sold at the Co-op Store. Current baseline therefore treats sale value as unavailable, preserving the older reported value as a conflict."
+            "sell_price_confidence": "PROVISIONAL",
+            "sell_price_status": "NOT SOLD AT CO-OP STORE (SINGLE SOURCE)",
+            "conflict_note": "AniimoTools' 2026-11-28 in-game-checked crop guide reports that this seasonal crop is not sold at the Co-op Store; no independent sale-price page was found in this pass."
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -3885,6 +3933,20 @@
       "checked": "2026-12-02",
       "scope": "Player assistance +120 work units/min on supported processing steps; source reports combined worker+player and player-only completion times",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoPocket Magic Pumpkin item page",
+      "url": "https://www.aniimopocket.com/items/magic-pumpkin/",
+      "checked": "2026-12-02",
+      "scope": "Reports 61 Home Coins each and 8 Magic Pumpkin per Farmland harvest; conflicts with AniimoTools Co-op sale statement",
+      "confidence": "CONFLICTING"
+    },
+    {
+      "source_id": "AniimoPocket Memory Lanternfruit item page",
+      "url": "https://www.aniimopocket.com/items/memory-lanternfruit/",
+      "checked": "2026-12-02",
+      "scope": "Reports 61 Home Coins each and 8 Memory Lanternfruit per Farmland harvest; conflicts with AniimoTools Co-op sale statement",
+      "confidence": "CONFLICTING"
     }
   ],
   "open_questions": [
