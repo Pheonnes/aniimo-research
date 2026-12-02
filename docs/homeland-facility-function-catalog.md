@@ -198,3 +198,8 @@ The same AniimoTools source gives worker rates by required ability level (work u
 - Player assistance adds 120 work units/minute on most steps; this is not assumed universal and does not apply to fixed E-mode timers without evidence.
 
 Sources: [Mine](https://aniimotools.dev/systems/homeland/stations/mine/), [Woodland](https://aniimotools.dev/systems/homeland/stations/woodland/), and [AniimoTools station index](https://aniimotools.dev/systems/homeland/stations/).
+
+
+### Work-rate exception retained
+
+AniimoTools' Phonolfactory Table and Bouncy Brew Keg pages show different work-rate values from the general Mine/Well progression for required ability levels 2 and 3. Both pages report Lv.2 requirement 45/60/180/240 and Lv.3 requirement 30/45/60/180 (Aniimo worker levels 1–4), while the general progression is 45/75/105/135 and 30/60/90/120. This is a source-internal discrepancy. Preserve the station-specific values, but do not use them in optimization until checked in-game.
