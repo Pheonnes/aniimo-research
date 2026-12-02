@@ -519,7 +519,8 @@ Current net method-row count reconciliation:
 - Jukebox Dryer: 4 rows.
 - Joy Wheel Loom: 2 rows.
 - Tidewhisper Sandcastle: 2 rows.
-- **Total localized: 26 of 83; 57 remain unresolved** across other stations.
+- Carousel Mill: 8 rows.
+- **Total localized: 34 of 83; 49 remain unresolved** across other stations.
 
 Phonolfactory Table's three Level 7 rows (six Normal/Electric methods) are a capture/display ambiguity and are deliberately **not** counted in the net total until a complete source export confirms whether the underlying AniimoCamp dataset contains them.
 
@@ -669,5 +670,33 @@ The confirmed net localization is therefore:
 - **Confirmed total: 26 of 83; 57 remain unexplained.**
 
 Simmering Pot and Claw Game Cooker each have four symmetric identity-conflict rows; these are not net count progress. Phonolfactory's six candidate rows remain outside the confirmed total.
+
+Last updated: 2026-12-02.
+
+
+## Carousel Mill — station-level source-native row reconciliation — 2026-12-02
+
+| Source | Recipe identities / method rows | Interpretation |
+|---|---:|---|
+| AniimoTools facility detail | 14 current recipes / 28 method rows | Seven levels through RV21/Lv7; Normal and Electric variants |
+| AniimoPlay facility detail and recipe index | 14 current recipes | Independent build 1.1.3846247 snapshot; seven levels, top power105 |
+| AniimoCamp Home Recipes | 10 visible identities / 20 method rows | Captured section ends after Coconut Milk at Level6; top power90 |
+
+### Four current formulas absent from the captured AniimoCamp section
+
+1. **Pearl Powder** — Pearl ×2; Level6.
+2. **Bright Silver Powder** — Silver Ore ×2; Level7 / RV21.
+3. **Gold Dust** — Gold-Speck Cap ×8; Level7 / RV21.
+4. **Sorghum Flour** — Sorghum ×10; Level7 / RV21.
+
+All four are present in AniimoTools and AniimoPlay and absent from the accessible AniimoCamp Carousel Mill section. Each has Normal and Electric execution rows, accounting for **8 method rows**. The 10 visible Camp identities agree with the other sources; no Camp-only Carousel Mill identities were found in the captured section. AniimoCamp's top power is 90 versus 105 in AniimoTools/AniimoPlay, consistent with incomplete Level7/RV21 coverage.
+
+This is a bounded source-section coverage gap and contributes 8 to the 468-vs-385 net method-row reconciliation.
+
+Sources:
+- AniimoTools Carousel Mill, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/carousel-mill/
+- AniimoPlay Carousel Mill, build 1.1.3846247: https://aniimoplay.com/homeland/facilities/carousel-mill
+- AniimoPlay recipe index: https://aniimoplay.com/homeland/recipes
+- AniimoCamp Home Recipes: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
