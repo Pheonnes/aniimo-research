@@ -33,3 +33,11 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Repository conventions
 
 Use one subject per file. Use index pages for navigation only; avoid copying large source tables into multiple locations. Facility source data belongs in facility pages; recipe rows belong in the recipe catalog; cross-facility profitability belongs in economy/optimization pages. Combat team recommendations reference canonical Aniimo/form/skill records rather than duplicating full skill datasets.
+
+
+## Research synchronization
+
+- [Current Dropbox Sync Index — 2026-12-02](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp/Aniimo-Research-Current-Dropbox-Sync-Index-2026-12-02.paper?rlkey=ksihc78y592rz8j5x900jrscp&dl=0) — active Dropbox mirror map and cross-store synchronization rule.
+- Current Notion hub: https://app.notion.com/p/429201aef335816bb346c1404400f387
+
+Substantive research changes must be mirrored across GitHub, Notion and Dropbox in the same work pass. If any store write fails, mark the record UNSYNCED and do not report the update as fully synchronized.
