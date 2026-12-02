@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 1 material processor + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 0 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
@@ -1085,5 +1085,28 @@ The current global reconciliation remains **65/83 localized; 18 unresolved**. Wo
 Gate B remaining: **1 material processor + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/woodworking-bench/ ; https://aniimotools.dev/systems/homeland/stations/woodland/ ; https://aniimotools.dev/systems/homeland/rv-levels/ ; https://aniimoplay.com/homeland/facilities ; https://aniimocamp.com/library/system-recipes/ ; https://wikily.gg/aniimo/homeland-furniture/woodworking-bench/.
+
+Last updated: 2026-12-02.
+
+
+## Chimney Kiln — source-level lifecycle closure and RV ore-chain checkpoint — 2026-12-02
+
+Chimney Kiln is source-level lifecycle complete. AniimoTools (in-game checked 27 Nov), AniimoPlay, Wikily and Aniimo Camp agree on the four current formulas:
+- Coarse-Sifted Ore: Mineral Sand ×8 → ×1; 34 work; Fire Lv2.
+- Sintered Ore Brick: Coarse-Sifted Ore ×8 → ×1; 34 work; Fire Lv2.
+- Refined Ore: Sintered Ore Brick ×8 → ×1; 41 work; Fire Lv3.
+- Microcrystalline Ore Plate: Refined Ore ×4 → ×1; 41 work; Fire Lv3.
+
+Facility progression: RV6/10/14/18; upgrade costs 4,200/16,300/75,000/340,000; power 15/30/45/60; storage20; E-mode RV12; placement1/2/3/4; footprint5.5×5.5; Habitability+10. Fire ability with Practical +20%; 25 Fire forms, including four Lv4 forms. E-mode 27s at 100% supply / 22.5s at 120%; four Level4 Kilns draw 240 power.
+
+RV6→22 ore conversion requires 792,440 Kiln batches and 5,548,480 Mineral Sand. Add 1,070 direct Mineral Sand in RV3→6 for 5,549,550 total from scratch. The four-source RV21/RV22 Microcrystalline Ore Plate consensus remains 460 and 1,320; Aniiland/AniimoWiki higher outliers are retained in the errata. Mine and Kiln throughput figures are theoretical steady-state comparisons, not a phased progression ETA.
+
+All four recipes match the accessible Camp listing; no new method-row gap is added. The current global reconciliation remains **65/83 localized; 18 unresolved**. Phonolfactory's six Level7 rows remain candidate-only and excluded.
+
+**Chimney Kiln: SOURCE-LEVEL LIFECYCLE COMPLETE.** Live checks remain for actual RV upgrade counts, Mineral Sand yields, output sellability, full-buffer behavior, hauling and sustained 120% power.
+
+Gate B remaining: **0 material processors + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/chimney-kiln/ ; https://aniimoplay.com/homeland/facilities ; https://aniimocamp.com/library/system-recipes/ ; https://wikily.gg/aniimo/homeland-furniture/chimney-kiln/ ; https://aniimotools.dev/systems/homeland/stations/mine/ ; https://aniimotools.dev/systems/homeland/rv-levels/.
 
 Last updated: 2026-12-02.
