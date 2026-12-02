@@ -1,65 +1,141 @@
-# Recipe Notes — Dream Spark Unlocks
+# Recipe Note & Seasonal Formula Unlock Catalogue
 
-## Core rule
+Last updated: 2026-12-02
+Evidence cutoff: 2026-12-02
+Status: source-reconciled catalogue; unlock mappings and client permanence remain partially unverified.
 
-A Recipe Note or Formula Note is an unlock item used to learn a recipe; it is not normally a per-batch ingredient. The note's acquisition source varies. Some notes are bought with Dream Sparks; others are quest rewards. Do not assume every note costs Dream Sparks.
+## 1. Unlock model
 
-## Dream Spark Exchange — source snapshot
+A Recipe Note or Formula Note is an unlock item, not a recurring production ingredient. Keep one-time acquisition cost separate from per-batch ingredient cost. The acquisition channel varies:
+- Dream Spark Exchange purchase.
+- Quest/story reward.
+- Seasonal event shop purchase using event currency.
+- Other source, if directly verified.
 
-The Dream Spark Exchange catalogue lists these note items at 1 Dream Spark each, limit one per item in the captured shop listing:
+Facility level, RV level, seasonal window and note ownership are independent gates. A formula can appear in the recipe index at T1 while remaining unavailable until its note is obtained. Never infer note acquisition from facility tier alone.
 
-| Note | Dream Spark cost | Unlock mapping |
-| --- | ---: | --- |
-| Recipe Note: Rose Griddle Cakes | 1 | Source maps to Rose Shortbread; name mismatch requires client confirmation |
-| Recipe Note: Potato Kvass | 1 | Mapping to confirm |
-| Recipe Note: Ginseng Porridge | 1 | Mapping to confirm |
-| Recipe Note: Strawberry Candy | 1 | Mapping to confirm |
-| Recipe Note: Flowers in a Bottle | 1 | Mapping to confirm |
-| Recipe Note: Lotion | 1 | Mapping to confirm |
-| Formula Notes: Orange Flower Rice Drink | 1 | Mapping to confirm |
+## 2. Dream Spark Exchange note snapshot
 
-This is a community snapshot, not a guarantee of current shop stock/rotation. The Exchange also lists non-recipe items; not every Dream Spark purchase is a recipe unlock.
+The captured Dream Spark Exchange catalogue lists seven recipe/formula-note entries at 1 Dream Spark each, one per item in that snapshot.
 
-## Quest-reward notes identified
+| Exchange note | Cost | Recipe mapping in current evidence | Confidence / open point |
+| --- | ---: | --- | --- |
+| Recipe Note: Rose Griddle Cakes | 1 Dream Spark | Rose Shortbread (AniimoTools label) | Name mismatch; verify exact client note/output |
+| Recipe Note: Potato Kvass | 1 Dream Spark | Potato Kvass | Recipe table confirms note gate |
+| Recipe Note: Ginseng Porridge | 1 Dream Spark | Ginseng Porridge | Recipe table confirms note gate |
+| Recipe Note: Strawberry Candy | 1 Dream Spark | Strawberry Candy | Recipe table confirms note gate |
+| Recipe Note: Flowers in a Bottle | 1 Dream Spark | Flowers in a Bottle | Facility recipe exists; verify exact mapping and current note stock |
+| Recipe Note: Lotion | 1 Dream Spark | Lotion | Verify exact facility/output mapping |
+| Formula Notes: Orange Flower Rice Drink | 1 Dream Spark | Orange Flower Rice Drink | Recipe table/season source mapping needs client confirmation |
 
-These Farmland notes are recorded as quest rewards, not Dream Spark Exchange purchases:
+This is a source snapshot, not proof of current shop rotation or availability. Do not assign one Spark to every note globally; only the seven listed entries have this exchange price in the cited snapshot.
 
-| Note | Recipe unlocked | Acquisition source |
-| --- | --- | --- |
-| Recipe Note: Moondew Radish | Moondew Radish | Harvest Under the Moon quest |
-| Recipe Note: Waxing Moon Pepper | Waxing Moon Pepper | Harvest Under the Moon quest |
-| Formula Notes · Magic Pumpkin | Magic Pumpkin | The Pumpkin God's Journey quest |
-| Formula Notes - Remembrance Lampfruit | Memory Lanternfruit | The Pumpkin God's Journey quest |
+## 3. Quest/story reward note gates
 
-## Dream Spark sources
+| Note / formula note | Unlock | Acquisition | Status |
+| --- | --- | --- | --- |
+| Recipe Note: Moondew Radish | Moondew Radish crop formula | Harvest Under the Moon quest | Community item-source listing; Harvest Moon season has ended |
+| Recipe Note: Waxing Moon Pepper | Waxing Moon Pepper crop formula | Harvest Under the Moon quest | Community item-source listing; Harvest Moon season has ended |
+| Formula Notes · Magic Pumpkin | Magic Pumpkin crop formula | The Pumpkin God's Journey | Seasonal crop gate; current season ends Dec 9 |
+| Formula Notes - Remembrance Lampfruit | Memory Lanternfruit crop formula | The Pumpkin God's Journey | Source calls item Remembrance Lampfruit; recipe index calls output Memory Lanternfruit; preserve alias pending client confirmation |
 
-Item references list Home Index completion, RV level-up rewards, Bubble Gachapon and Home Tilling Chest; seasonal rewards may also appear. Record source, repeatability, cap and event window separately.
+The two Harvest Moon crop formulas and their downstream dishes are marked ended 28 October 2026 in the current recipe index. Keep them archived rather than active-production recommendations unless a future rerun is confirmed.
 
-## Economic boundary
+## 4. Magical Wonder Night — active seasonal formula notes
 
-Keep one-time note acquisition/unlock cost separate from per-batch seed/ingredient costs. Unknown or unverified prices are not zero. If a note is earned from a quest, record its acquisition as quest-gated rather than assigning a Spark cost.
+The current seasonal shop lists seven purchasable Formula Notes. Six cost 80 Weird Jelly Beans each; Glowfruit Lantern Set costs 120. Total for all seven = 600 Weird Jelly Beans.
 
-## Required fields
+| Formula Note | Unlocks | Facility | Event currency cost |
+| --- | --- | --- | ---: |
+| Honey-Glazed Pumpkin Cup | Honey-Glazed Pumpkin Cup | Blazing Stove Lv2 | 80 |
+| Magic Pumpkin Lantern | Magic Pumpkin Lantern | Crafting Table Lv4 | 80 |
+| Memory Lantern | Memory Lantern | Crafting Table Lv4 | 80 |
+| Glowfruit Lantern Set | Glowfruit Lantern Set | Crafting Table | 120 |
+| Magic Pumpkin Cake | Magic Pumpkin Cake | Blazing Stove Lv2 | 80 |
+| Gleam Fruit Nectar | Gleam Fruit Nectar | Bouncy Brew Keg Lv2 | 80 |
+| Lantern Pumpkin Soup | Golden Lantern Pumpkin Soup | Simmering Pot Lv3 | 80 |
 
-- Exact note name and type
-- Canonical recipe/output and variant unlocked
-- Facility and required facility level
-- Acquisition source and currency cost
-- Dream Spark quantity, where applicable
-- RV, module, event, quest or other prerequisites
-- Repeatability, purchase limit and time gates
-- Unlock permanence and facility/account restrictions
-- Per-batch ingredients, separately recorded
-- Evidence, source build/date and confidence
+Two additional event products are identified as starter formulas rather than part of the seven-note purchase list:
+- Sea Salt Roasted Pumpkin — Claw Game Cooker Lv4; Magic Pumpkin ×8 + Sea Salt ×23.
+- Candied Lanternfruit — Pickling Jar Lv2; Memory Lanternfruit ×8 + Rock Candy ×1.
+
+Season dates: Magical Wonder Night began 29 October 2026 and runs through 9 December 2026 (some regional schedule references express the cutoff as 10 December 09:00 KST). On 2 December, the Pumpkin God's Thank-You Gift phase begins. Verify local/server cutoff before planning the final submission window.
+
+## 5. Seasonal production dependency map
+
+### Magic Pumpkin branch
+- Magic Pumpkin ×8 → Magic Pumpkin Lantern (Crafting Table; Formula Note).
+- Magic Pumpkin ×8 + Milled Rice ×1 → Magic Pumpkin Cake (Blazing Stove; Formula Note).
+- Magic Pumpkin ×8 + Sea Salt ×23 → Sea Salt Roasted Pumpkin (Claw Game Cooker; starter formula).
+- Magic Pumpkin ×8 + Memory Lanternfruit ×8 + Plain Fresh Water ×8 → Golden Lantern Pumpkin Soup (Simmering Pot; Formula Note).
+
+### Memory Lanternfruit branch
+- Memory Lanternfruit ×8 + Cotton Thread ×1 → Memory Lantern (Crafting Table; Formula Note).
+- Memory Lanternfruit ×8 + Plain Fresh Water ×8 → Gleam Fruit Nectar (Bouncy Brew Keg; Formula Note).
+- Memory Lanternfruit ×8 + Rock Candy ×1 → Candied Lanternfruit (Pickling Jar; starter formula).
+
+### Combined event outputs
+- Memory Lantern + Magic Pumpkin Lantern → Glowfruit Lantern Set (Crafting Table; Formula Note).
+- Sea Salt Roasted Pumpkin + Candied Lanternfruit → Honey-Glazed Pumpkin Cup (Blazing Stove; Formula Note).
+
+All seasonal outputs above are time-gated. The seven note purchases unlock production but do not themselves supply crop inputs, processed intermediates or event currency for seeds.
+
+## 6. Seasonal order and currency implications
+
+The current event source lists nine season-order dishes; two orders are offered per day. Rewards vary by dish: 300 or 500 Weird Jelly Beans plus Home Coins, Credits and Windborn Stamps. Do not model each order as a guaranteed 500-bean reward.
+
+The seven Formula Notes cost 600 Weird Jelly Beans total. Seeds cost 4 Weird Jelly Beans each and yield eight crops per seed in the source tables. Budget notes before optional furniture if the goal is to unlock all seven event formulas. The two starter formulas are useful because they can supply season orders without buying a note, but their processing inputs still have opportunity costs.
+
+The event currency and Whimsy Point tracks are distinct:
+- Weird Jelly Beans buy seeds, notes and shop items.
+- Whimsy Points are earned by collecting/producing seasonal goods and buying/placing eligible seasonal items.
+- Dream Sparks are separate account progression currency; do not conflate them with Weird Jelly Beans.
+
+## 7. Timing and source conflict log
+
+| Item | Source A | Source B | Working treatment |
+| --- | --- | --- | --- |
+| Magical crop cycle | AniimoTools and Daily Aniimo: about 40 min | MOANIIMO: 30 min | Use 40 min provisionally; timed in-client test required |
+| Event end | Daily Aniimo: Dec 9 | MOANIIMO: Dec 10 09:00 KST | Treat as same regional cutoff; confirm server timezone |
+| Crop unlock label | Remembrance Lampfruit | Memory Lanternfruit | Preserve source alias; verify exact client item label |
+| Note acquisition | Dream Spark exchange snapshot vs seasonal/quest shops | Different currencies and channels | Keep channels and currency fields separate |
+
+AniimoTools marks seasonal formulas as available until 9 December 2026. Older Harvest Moon recipes are explicitly marked ended 28 October 2026. Do not merge archived Harvest Moon formulas into the active Magical Wonder Night set.
+
+## 8. Dream Spark source inventory — non-recipe sources
+
+Current community references identify Dream Spark rewards from the Homeland Index, RV level-up rewards, Bubble Gachapon and Home Tilling Chest; seasonal milestone rewards can add further Sparks. Record each source with one-time/repeatable status, cap, exact trigger and date. The Homeland Index source specifically lists Sparks at 2,000, 7,500 and 16,000 collection grade, while Magical Wonder Night's mutation index and Whimsy track also provide Sparks at their listed milestones. These are account reward sources, not recipe-note prices.
+
+## 9. Validation queue
+
+P0:
+1. Open current client Dream Spark Exchange and confirm the seven listed note names, one-Spark prices and purchase limits.
+2. Confirm Rose Griddle Cakes note → Rose Shortbread output mapping.
+3. Confirm exact Orange Flower Rice Drink, Flowers in a Bottle and Lotion output/facility mappings.
+4. Confirm seasonal shop stock, event cutoff timezone and all seven Formula Note prices.
+5. Record whether each note unlock is permanent account-wide or has restrictions.
+
+P1:
+1. Time Magical crop growth over three cycles and resolve 30 vs 40 minute conflict.
+2. Verify the four seasonal crop/note item labels in the live client.
+3. Verify starter formula status for Sea Salt Roasted Pumpkin and Candied Lanternfruit.
+4. Verify exact order pool, order frequencies and per-dish rewards.
+
+P2:
+1. Add all note-gated formulas to the normalized 468-row recipe catalogue.
+2. Attach each note gate to dependency graph and cost model.
+3. Include event-only ingredient supply and event currency shadow price in net-return analysis.
 
 ## Sources
 
-- https://metaforge.app/aniimo/database/shops/dream-spark-exchange
-- https://www.aniimopocket.com/items/dream-spark/
-- https://aniimo.gamevault.in/en/items/recipe-note-rose-griddle-cakes/
-- https://aniimo.gamevault.in/en/items/formula-notes-magic-pumpkin/
-- https://aniimo.gamevault.in/en/items/recipe-note-moondew-radish/
-- https://aniimo.gamevault.in/en/items/recipe-note-waxing-moon-pepper/
-- https://www.aniimopocket.com/items/formula-notes-remembrance-lampfruit/
+- AniimoTools Home Recipes (updated 20 Nov 2026): https://aniimotools.dev/systems/recipes/
+- AniimoTools Magical Wonder Night: https://aniimotools.dev/systems/homeland/home-season/
+- MOANIIMO Magical Wonder Night guide (updated 12 Nov 2026): https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04
+- AniimoPocket Magical Wonder Night guide: https://www.aniimopocket.com/blog/magical-wonder-night-guide/
+- Daily Aniimo Homeland Part 2 (updated 14 Nov 2026): https://dailyaniimo.com/guides/homeland-part-2
+- Daily Aniimo event dates: https://dailyaniimo.com/events/magical-night
+- AniimoVerse Homeland Index (updated 14 Nov 2026): https://www.aniimoverse.com/guides/homeland-index
+- Dream Spark Exchange snapshot: https://metaforge.app/aniimo/database/shops/dream-spark-exchange
+- Dream Spark item: https://www.aniimopocket.com/items/dream-spark/
 
-Status: seven Dream Spark Exchange note entries identified in one shop snapshot; four Farmland quest-reward notes identified. Full note inventory, exact client labels and current availability remain under research.
+Evidence classification: third-party recipe extraction, community event/shop databases and source-reported event schedules. Not a live-client confirmation.
