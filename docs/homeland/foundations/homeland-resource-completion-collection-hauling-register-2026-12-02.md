@@ -352,3 +352,5 @@ All three processors have a listed output cap of 20. Stock-cap unit semantics an
 Dropbox Paper supplement: https://www.dropbox.com/scl/fi/l6jess8xcqhguxn9mxl1a/Aniimo-Homeland-Carousel-Mill-Woodworking-Bench-Chimney-Kiln-Production-Chains-2026-12-02.paper?rlkey=6j9f010qe5cirfmg8brk0v30m&dl=0
 
 Last updated: 2026-12-02.
+
+Dropbox Paper processor supplement: https://www.dropbox.com/scl/fi/l6jess8xcqhguxn9mxl1a/Aniimo-Homeland-Carousel-Mill-Woodworking-Bench-Chimney-Kiln-Production-Chains-2026-12-02.paper?rlkey=6j9f010qe5cirfmg8brk0v30m&dl=0
