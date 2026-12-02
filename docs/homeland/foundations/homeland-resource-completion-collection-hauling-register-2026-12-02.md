@@ -335,3 +335,5 @@ Sources:
 - AniimoTools full recipe catalogue: https://aniimotools.dev/systems/recipes/
 
 Last updated: 2026-12-02.
+
+Dropbox Paper supplement: https://www.dropbox.com/scl/fi/eesf1f5xo0cl8z9qz1weg/Aniimo-Homeland-Well-Leisure-Resource-Producer-Lifecycle-Audit-2026-12-02.paper?rlkey=nvwckqkwzoi8ddi06vp5l3y5p&dl=0
