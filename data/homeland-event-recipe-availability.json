@@ -711,11 +711,6 @@
       "name": "Starflash Event, Spud Buddies Assemble",
       "type": "Collaboration",
       "status": "PARTIALLY VERIFIED",
-      "regional_end": {
-        "APAC": "2026-12-09",
-        "Europe": "2026-12-10",
-        "Americas": "2026-12-10"
-      },
       "recipe": {
         "output": "Captain Spud",
         "facility": "Farmland",
@@ -740,7 +735,27 @@
         "https://www.aniimopocket.com/items/recipe-note-sweet-potato/",
         "https://aniimocamp.com/library/system-recipes/"
       ],
-      "event_state": "ACTIVE_AS_OF_2026-12-01"
+      "event_state": "ACTIVE_AS_OF_2026-12-01",
+      "planned_end_slots_utc": [
+        {
+          "slot": 1,
+          "end": "2026-12-09T19:59:00Z"
+        },
+        {
+          "slot": 2,
+          "end": "2026-12-10T03:59:00Z"
+        },
+        {
+          "slot": 3,
+          "end": "2026-12-10T07:59:00Z"
+        },
+        {
+          "slot": 4,
+          "end": "2026-12-09T19:59:00Z"
+        }
+      ],
+      "region_mapping_status": "UNCONFIRMED",
+      "schedule_caveat": "The event archive explicitly labels these as planned dates, not a live schedule, and says slots 1–4 are probably server regions but does not confirm the mapping. AniimoPocket separately says the seed disappears on December 9 without specifying a server/time. Do not map slot numbers to APAC/Europe/Americas without an in-client check."
     }
   ],
   "findings": [
