@@ -64,3 +64,13 @@ https://www.aniimo.com/newslist/detail/100312
 4. Compare the 141 Aniimoplay variant rows with the 277 AniimoVerse forms and map the 18 guide-only records without forcing totals.
 5. Continue Homeland formula, facility, worker, and RV component row-level reconciliation.
 6. Keep Safari compensation, post-patch trainer changes, and Dreamfoam Ode challenge objectives blocked until direct evidence appears.
+
+## Dreamfoam Ode follow-up
+- Added the four published Dreamfoam Ode badge requirements: unlock Legendary Crescent Glow; own one Sparkling Prismana Gachapus; reach Prismatic research tier for Bubbeep; reach Prismatic research tier for Popapus.
+- Recorded that Dreamfoam Ode awards title Poet and the Heart Bond skill.
+- The individual three Legendary Crescent Bay challenge names/objectives needed to unlock Legendary Crescent Glow remain unavailable in public sources and remain BLOCKED.
+- Sources: https://aniimo.gamevault.in/en/achievements/badges/dreamfoam-ode/ and https://aniimotools.dev/achievements/
+- Updated `data/pathfinder-whisperwake-baseline.json` and added a regression test preventing the four badge requirements from being misrepresented as the three challenge names.
+- Additional commits:
+  - `42bf898d6955cd7356148a1dbd2d4f5a2d4c2d2e` — Dreamfoam Ode badge requirements and provenance.
+  - `70e20518fa306c857fc1eeb25d23d5711c19b924` — regression test for the unresolved challenge names.
