@@ -48,21 +48,67 @@
     {
       "source_id": "aniimoverse-skills-index",
       "url": "https://www.aniimoverse.com/skills",
-      "accessed_on": "2026-12-01",
+      "accessed_on": "2026-12-02",
       "total_skill_records": 355,
       "combat": 282,
       "ultimate": 53,
       "innate": 20,
       "status": "PARTIALLY VERIFIED",
-      "interpretation": "282 combat + 20 innate = 302; the 53 Ultimate tab appears to be a combat subset, not an additional disjoint category. Confirm category semantics before summing."
+      "interpretation": "355 is the dedicated skill page's unique named skill catalogue-row count. The three visible tabs are disjoint: 282 Combat + 53 Ultimate + 20 Innate = 355. Each row lists how many Aniimo use it, so this is not a per-Aniimo assignment total."
     },
     {
       "source_id": "aniimoverse-aniilog-summary",
       "url": "https://www.aniimoverse.com/aniilog",
-      "accessed_on": "2026-12-01",
+      "accessed_on": "2026-12-02",
       "total_skill_count_displayed": 605,
-      "status": "CONFLICTING EVIDENCE",
-      "interpretation": "605 is displayed on the Aniilog page while the dedicated skills index says 355 skill records. Preserve both figures and investigate whether 605 counts Aniimo-to-skill assignments, enhancements, or another scope; do not assume."
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The home page displays 605 skills alongside 124 Aniimo and 9 elements. The most likely unit is per-Aniimo skill assignments, not unique named skill records: 605/124 = 4.879, nearly matching the historical 459/94 = 4.883 assignment average. Direct summation of the 355 rows' user counts is still pending."
+    },
+    {
+      "source_id": "aniimotools-384-combat-abilities",
+      "url": "https://aniimotools.dev/db/skills/",
+      "accessed_on": "2026-12-02",
+      "updated_on": "2026-11-26",
+      "total_ability_records": 384,
+      "aniimo_count": 120,
+      "physical": 189,
+      "magical": 146,
+      "support": 49,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "Distinct combat-ability records; school breakdown sums to 384. Not the same unit as AniimoVerse's unique named skill rows or per-Aniimo assignments."
+    },
+    {
+      "source_id": "aniimowiki-385-skill-ids",
+      "url": "https://aniimowiki.dev/skills/",
+      "accessed_on": "2026-12-02",
+      "total_skill_ids": 385,
+      "aniimo_count": 120,
+      "physical": 189,
+      "magical": 146,
+      "support": 50,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "Distinct skill IDs. Physical and Magical match AniimoTools; Support is one higher (50 vs49). Exact extra Support ID unresolved."
+    },
+    {
+      "source_id": "aniimocodes-459-historical-assignments",
+      "url": "https://aniimocodes.wiki/skills/",
+      "accessed_on": "2026-12-02",
+      "published_on": "2026-09-05",
+      "total_skill_entries": 459,
+      "aniimo_count": 94,
+      "combat": 313,
+      "innate": 146,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "Historical table is Aniimo + Skill rows, so 459 is an assignment-style count across 94 Aniimo. Average 4.883 entries per Aniimo."
+    },
+    {
+      "source_id": "aniimo-cc-481-profile-entries",
+      "url": "https://aniimo.cc/legal/about-us",
+      "accessed_on": "2026-12-02",
+      "total_skill_entries": 481,
+      "aniimo_count": 98,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "Site states 481 skill entries across 98 roster records. Likely per-profile assignments; average 4.908. Different roster scope and no row-level crosswalk."
     }
   ],
   "other_mechanics_coverage": [
@@ -520,5 +566,6 @@
       "Extract all 261 exact-form worker profiles and 13 abilities.",
       "Capture RV unlocks, recipe levels, ingredients, outputs, workloads, power and hauling rules."
     ]
-  }
+  },
+  "skill_count_reconciliation_dataset": "data/skill-count-reconciliation.json"
 }
