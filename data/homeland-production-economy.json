@@ -3974,6 +3974,13 @@
       "checked": "2026-12-02",
       "scope": "Co-op sell prices and downstream uses for Aromathyst, Scales, Wool, Petals, Star, Gold-Speck Cap, Sea Salt, Pearl and Sweet Cone",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools processing station pages — family-resource conversion samples",
+      "url": "https://aniimotools.dev/systems/recipes/",
+      "checked": "2026-12-02",
+      "scope": "Selected processing examples from Joy Wheel Loom, Carousel Mill, Jukebox Dryer, Crafting Table, Bouncy Brew Keg and Claw Game Cooker; inputs, work, worker timing, Electric timers and sale values",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "open_questions": [
@@ -5406,6 +5413,1464 @@
       "source_urls": [
         "https://aniimotools.dev/systems/homeland/stations/blazing-stove/",
         "https://www.aniimopocket.com/items/honey-glazed-pumpkin-cup/"
+      ]
+    },
+    {
+      "recipe_id": "woolen-yarn",
+      "item": "Woolen Yarn",
+      "facility": "Joy Wheel Loom",
+      "facility_tier": 2,
+      "minimum_rv": 4,
+      "inputs": [
+        {
+          "item": "Wool",
+          "quantity": 4,
+          "raw_unit_sell_value": 140,
+          "raw_opportunity_cost": 560
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Woolen Yarn",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 760
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 560,
+      "derived_net_value_added_home_coins": 200,
+      "workload_units": 68,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 68,
+      "worker_completion_seconds_at_level_4": 17,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 22.666666666666664,
+      "worker_plus_player_seconds_at_level_4": 11.333333333333332,
+      "player_alone_seconds": 34,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "wool-fabric",
+      "item": "Wool Fabric",
+      "facility": "Joy Wheel Loom",
+      "facility_tier": 3,
+      "minimum_rv": 4,
+      "inputs": [
+        {
+          "item": "Woolen Yarn",
+          "quantity": 1,
+          "raw_unit_sell_value": 760,
+          "raw_opportunity_cost": 760
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wool Fabric",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1190
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 760,
+      "derived_net_value_added_home_coins": 430,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "palm-rope",
+      "item": "Palm Rope",
+      "facility": "Joy Wheel Loom",
+      "facility_tier": 3,
+      "minimum_rv": 4,
+      "inputs": [
+        {
+          "item": "Palm Bark",
+          "quantity": 6,
+          "raw_unit_sell_value": 120,
+          "raw_opportunity_cost": 720
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Palm Rope",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1150
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 720,
+      "derived_net_value_added_home_coins": 430,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "pearl-powder",
+      "item": "Pearl Powder",
+      "facility": "Carousel Mill",
+      "facility_tier": 6,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Pearl",
+          "quantity": 2,
+          "raw_unit_sell_value": 450,
+          "raw_opportunity_cost": 900
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pearl Powder",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1810
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 900,
+      "derived_net_value_added_home_coins": 910,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "gold-dust",
+      "item": "Gold Dust",
+      "facility": "Carousel Mill",
+      "facility_tier": 7,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Gold-Speck Cap",
+          "quantity": 8,
+          "raw_unit_sell_value": 289,
+          "raw_opportunity_cost": 2312
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Gold Dust",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3140
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2312,
+      "derived_net_value_added_home_coins": 828,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "bright-silver-powder",
+      "item": "Bright Silver Powder",
+      "facility": "Carousel Mill",
+      "facility_tier": 7,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Silver Ore",
+          "quantity": 2,
+          "raw_unit_sell_value": 1155,
+          "raw_opportunity_cost": 2310
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Bright Silver Powder",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3140
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2310,
+      "derived_net_value_added_home_coins": 830,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "dried-flowers",
+      "item": "Dried Flowers",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 7,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Petals",
+          "quantity": 6,
+          "raw_unit_sell_value": 230,
+          "raw_opportunity_cost": 1380
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dried Flowers",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1990
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1380,
+      "derived_net_value_added_home_coins": 610,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "dried-ginseng",
+      "item": "Dried Ginseng",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 5,
+      "minimum_rv": 12,
+      "inputs": [
+        {
+          "item": "Ginseng",
+          "quantity": 3,
+          "raw_unit_sell_value": 280,
+          "raw_opportunity_cost": 840
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dried Ginseng",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1120
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 840,
+      "derived_net_value_added_home_coins": 280,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "dried-cranberries",
+      "item": "Dried Cranberries",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 7,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Cranberry",
+          "quantity": 7,
+          "raw_unit_sell_value": 210,
+          "raw_opportunity_cost": 1470
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dried Cranberries",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2080
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1470,
+      "derived_net_value_added_home_coins": 610,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "agave-fiber",
+      "item": "Agave Fiber",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 8,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Agave",
+          "quantity": 6,
+          "raw_unit_sell_value": 240,
+          "raw_opportunity_cost": 1440
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Agave Fiber",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2280
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1440,
+      "derived_net_value_added_home_coins": 840,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "dried-grapes",
+      "item": "Dried Grapes",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 6,
+      "minimum_rv": 14,
+      "inputs": [
+        {
+          "item": "Grapes",
+          "quantity": 9,
+          "raw_unit_sell_value": 93,
+          "raw_opportunity_cost": 837
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dried Grapes",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1210
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 837,
+      "derived_net_value_added_home_coins": 373,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "shredded-coconut",
+      "item": "Shredded Coconut",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 6,
+      "minimum_rv": 14,
+      "inputs": [
+        {
+          "item": "Coconut",
+          "quantity": 5,
+          "raw_unit_sell_value": 220,
+          "raw_opportunity_cost": 1100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Shredded Coconut",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1470
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1100,
+      "derived_net_value_added_home_coins": 370,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "dried-orange-flower",
+      "item": "Dried Orange Flower",
+      "facility": "Jukebox Dryer",
+      "facility_tier": 8,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Orange Flower",
+          "quantity": 8,
+          "raw_unit_sell_value": 230,
+          "raw_opportunity_cost": 1840
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dried Orange Flower",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2660
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1840,
+      "derived_net_value_added_home_coins": 820,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "gemstone-dust",
+      "item": "Gemstone Dust",
+      "facility": "Crafting Table",
+      "facility_tier": 7,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Gem",
+          "quantity": 2,
+          "raw_unit_sell_value": 850,
+          "raw_opportunity_cost": 1700
+        },
+        {
+          "item": "Scales",
+          "quantity": 8,
+          "raw_unit_sell_value": 210,
+          "raw_opportunity_cost": 1680
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Gemstone Dust",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 4600
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 3380,
+      "derived_net_value_added_home_coins": 1220,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "premium-gemstone-dust",
+      "item": "Premium Gemstone Dust",
+      "facility": "Crafting Table",
+      "facility_tier": 7,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Gem",
+          "quantity": 2,
+          "raw_unit_sell_value": 850,
+          "raw_opportunity_cost": 1700
+        },
+        {
+          "item": "Scales",
+          "quantity": 8,
+          "raw_unit_sell_value": 210,
+          "raw_opportunity_cost": 1680
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Premium Gemstone Dust",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 5210
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 3380,
+      "derived_net_value_added_home_coins": 1830,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Crafting Module",
+          "level": 6
+        }
+      ],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "dye",
+      "item": "Dye",
+      "facility": "Crafting Table",
+      "facility_tier": 7,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Petals",
+          "quantity": 6,
+          "raw_unit_sell_value": 230,
+          "raw_opportunity_cost": 1380
+        },
+        {
+          "item": "Scales",
+          "quantity": 8,
+          "raw_unit_sell_value": 210,
+          "raw_opportunity_cost": 1680
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Dye",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 4280
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 3060,
+      "derived_net_value_added_home_coins": 1220,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "star-diamond",
+      "item": "Star Diamond",
+      "facility": "Crafting Table",
+      "facility_tier": 8,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Gem",
+          "quantity": 2,
+          "raw_unit_sell_value": 850,
+          "raw_opportunity_cost": 1700
+        },
+        {
+          "item": "Star",
+          "quantity": 2,
+          "raw_unit_sell_value": 390,
+          "raw_opportunity_cost": 780
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Star Diamond",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3990
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2480,
+      "derived_net_value_added_home_coins": 1510,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "wind-chime",
+      "item": "Wind Chime",
+      "facility": "Crafting Table",
+      "facility_tier": 5,
+      "minimum_rv": 12,
+      "inputs": [
+        {
+          "item": "Copper Ore",
+          "quantity": 5,
+          "raw_unit_sell_value": 160,
+          "raw_opportunity_cost": 800
+        },
+        {
+          "item": "Woolen Yarn",
+          "quantity": 1,
+          "raw_unit_sell_value": 760,
+          "raw_opportunity_cost": 760
+        },
+        {
+          "item": "Star",
+          "quantity": 2,
+          "raw_unit_sell_value": 390,
+          "raw_opportunity_cost": 780
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wind Chime",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3180
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2340,
+      "derived_net_value_added_home_coins": 840,
+      "workload_units": 243,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 243,
+      "worker_completion_seconds_at_level_4": 81,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 81,
+      "worker_plus_player_seconds_at_level_4": 48.6,
+      "player_alone_seconds": 121.5,
+      "e_mode_fixed_seconds_at_100_percent": 162,
+      "e_mode_fixed_seconds_at_120_percent": 135,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "advanced-wind-chime",
+      "item": "Advanced Wind Chime",
+      "facility": "Crafting Table",
+      "facility_tier": 5,
+      "minimum_rv": 12,
+      "inputs": [
+        {
+          "item": "Copper Ore",
+          "quantity": 5,
+          "raw_unit_sell_value": 160,
+          "raw_opportunity_cost": 800
+        },
+        {
+          "item": "Woolen Yarn",
+          "quantity": 1,
+          "raw_unit_sell_value": 760,
+          "raw_opportunity_cost": 760
+        },
+        {
+          "item": "Star",
+          "quantity": 2,
+          "raw_unit_sell_value": 390,
+          "raw_opportunity_cost": 780
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Advanced Wind Chime",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3600
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2340,
+      "derived_net_value_added_home_coins": 1260,
+      "workload_units": 243,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 243,
+      "worker_completion_seconds_at_level_4": 81,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 81,
+      "worker_plus_player_seconds_at_level_4": 48.6,
+      "player_alone_seconds": 121.5,
+      "e_mode_fixed_seconds_at_100_percent": 162,
+      "e_mode_fixed_seconds_at_120_percent": 135,
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Crafting Module",
+          "level": 4
+        }
+      ],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "star-wish-lantern",
+      "item": "Star Wish Lantern",
+      "facility": "Crafting Table",
+      "facility_tier": 5,
+      "minimum_rv": 12,
+      "inputs": [
+        {
+          "item": "Copper Ore",
+          "quantity": 5,
+          "raw_unit_sell_value": 160,
+          "raw_opportunity_cost": 800
+        },
+        {
+          "item": "Star",
+          "quantity": 2,
+          "raw_unit_sell_value": 390,
+          "raw_opportunity_cost": 780
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Star Wish Lantern",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2140
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1580,
+      "derived_net_value_added_home_coins": 560,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "pearl-necklace",
+      "item": "Pearl Necklace",
+      "facility": "Crafting Table",
+      "facility_tier": 6,
+      "minimum_rv": 14,
+      "inputs": [
+        {
+          "item": "Pearl",
+          "quantity": 2,
+          "raw_unit_sell_value": 450,
+          "raw_opportunity_cost": 900
+        },
+        {
+          "item": "Palm Rope",
+          "quantity": 1,
+          "raw_unit_sell_value": 1150,
+          "raw_opportunity_cost": 1150
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Pearl Necklace",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3210
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2050,
+      "derived_net_value_added_home_coins": 1160,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "doll",
+      "item": "Doll",
+      "facility": "Crafting Table",
+      "facility_tier": 8,
+      "minimum_rv": 21,
+      "inputs": [
+        {
+          "item": "Dyed Cotton Fabric",
+          "quantity": 1,
+          "raw_unit_sell_value": 6920,
+          "raw_opportunity_cost": 6920
+        },
+        {
+          "item": "Wool Fabric",
+          "quantity": 1,
+          "raw_unit_sell_value": 1190,
+          "raw_opportunity_cost": 1190
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Doll",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 11110
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 8110,
+      "derived_net_value_added_home_coins": 3000,
+      "workload_units": 324,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 324,
+      "worker_completion_seconds_at_level_4": 108,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 108,
+      "worker_plus_player_seconds_at_level_4": 64.80000000000001,
+      "player_alone_seconds": 162,
+      "e_mode_fixed_seconds_at_100_percent": 216,
+      "e_mode_fixed_seconds_at_120_percent": 180,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "cocoa-sweet-cone",
+      "item": "Cocoa Sweet Cone",
+      "facility": "Bouncy Brew Keg",
+      "facility_tier": 6,
+      "minimum_rv": 16,
+      "inputs": [
+        {
+          "item": "Sweet Cone",
+          "quantity": 2,
+          "raw_unit_sell_value": 1266,
+          "raw_opportunity_cost": 2532
+        },
+        {
+          "item": "Cocoa Spread",
+          "quantity": 1,
+          "raw_unit_sell_value": 8350,
+          "raw_opportunity_cost": 8350
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cocoa Sweet Cone",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 15380
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 10882,
+      "derived_net_value_added_home_coins": 4498,
+      "workload_units": 405,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 405,
+      "worker_completion_seconds_at_level_4": 135,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 135,
+      "worker_plus_player_seconds_at_level_4": 81,
+      "player_alone_seconds": 202.5,
+      "e_mode_fixed_seconds_at_100_percent": 270,
+      "e_mode_fixed_seconds_at_120_percent": 225,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "sugar-core-sweet-cone",
+      "item": "Sugar Core Sweet Cone",
+      "facility": "Bouncy Brew Keg",
+      "facility_tier": 6,
+      "minimum_rv": 16,
+      "inputs": [
+        {
+          "item": "Sweet Cone",
+          "quantity": 2,
+          "raw_unit_sell_value": 1266,
+          "raw_opportunity_cost": 2532
+        },
+        {
+          "item": "Agave Syrup",
+          "quantity": 1,
+          "raw_unit_sell_value": 3080,
+          "raw_opportunity_cost": 3080
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Sugar Core Sweet Cone",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 8340
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 5612,
+      "derived_net_value_added_home_coins": 2728,
+      "workload_units": 243,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 243,
+      "worker_completion_seconds_at_level_4": 81,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 81,
+      "worker_plus_player_seconds_at_level_4": 48.6,
+      "player_alone_seconds": 121.5,
+      "e_mode_fixed_seconds_at_100_percent": 162,
+      "e_mode_fixed_seconds_at_120_percent": 135,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "grape-lemon-drink",
+      "item": "Grape Lemon Drink",
+      "facility": "Bouncy Brew Keg",
+      "facility_tier": 3,
+      "minimum_rv": 11,
+      "inputs": [
+        {
+          "item": "Grapes",
+          "quantity": 9,
+          "raw_unit_sell_value": 93,
+          "raw_opportunity_cost": 837
+        },
+        {
+          "item": "Lemon",
+          "quantity": 16,
+          "raw_unit_sell_value": 16,
+          "raw_opportunity_cost": 256
+        },
+        {
+          "item": "Deep Rock Spring Water",
+          "quantity": 6,
+          "raw_unit_sell_value": 150,
+          "raw_opportunity_cost": 900
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Grape Lemon Drink",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2970
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1993,
+      "derived_net_value_added_home_coins": 977,
+      "workload_units": 243,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 243,
+      "worker_completion_seconds_at_level_4": 81,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 81,
+      "worker_plus_player_seconds_at_level_4": 48.6,
+      "player_alone_seconds": 121.5,
+      "e_mode_fixed_seconds_at_100_percent": 162,
+      "e_mode_fixed_seconds_at_120_percent": 135,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "coconut-milk",
+      "item": "Coconut Milk",
+      "facility": "Carousel Mill",
+      "facility_tier": 6,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Coconut",
+          "quantity": 5,
+          "raw_unit_sell_value": 220,
+          "raw_opportunity_cost": 1100
+        },
+        {
+          "item": "Natural Mineral Spring",
+          "quantity": 6,
+          "raw_unit_sell_value": 250,
+          "raw_opportunity_cost": 1500
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Coconut Milk",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3820
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2600,
+      "derived_net_value_added_home_coins": 1220,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "maple-candy-star",
+      "item": "Maple Candy Star",
+      "facility": "Claw Game Cooker",
+      "facility_tier": 6,
+      "minimum_rv": 19,
+      "inputs": [
+        {
+          "item": "Maple Sugar Chunk",
+          "quantity": 1,
+          "raw_unit_sell_value": 1060,
+          "raw_opportunity_cost": 1060
+        },
+        {
+          "item": "Star",
+          "quantity": 2,
+          "raw_unit_sell_value": 390,
+          "raw_opportunity_cost": 780
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple Candy Star",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2810
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1840,
+      "derived_net_value_added_home_coins": 970,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "wheatmeal",
+      "item": "Wheatmeal",
+      "facility": "Carousel Mill",
+      "facility_tier": 1,
+      "minimum_rv": 3,
+      "inputs": [
+        {
+          "item": "Wheat",
+          "quantity": 50,
+          "raw_unit_sell_value": 1,
+          "raw_opportunity_cost": 50
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Wheatmeal",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 70
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 50,
+      "derived_net_value_added_home_coins": 20,
+      "workload_units": 54,
+      "required_ability_level": 1,
+      "worker_completion_seconds_at_required_level": 54,
+      "worker_completion_seconds_at_level_4": 10.799999999999999,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 18,
+      "worker_plus_player_seconds_at_level_4": 7.7142857142857135,
+      "player_alone_seconds": 27,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "tofu",
+      "item": "Tofu",
+      "facility": "Carousel Mill",
+      "facility_tier": 2,
+      "minimum_rv": 5,
+      "inputs": [
+        {
+          "item": "Soybean",
+          "quantity": 16,
+          "raw_unit_sell_value": 11,
+          "raw_opportunity_cost": 176
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Tofu",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 230
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 176,
+      "derived_net_value_added_home_coins": 54,
+      "workload_units": 54,
+      "required_ability_level": 1,
+      "worker_completion_seconds_at_required_level": 54,
+      "worker_completion_seconds_at_level_4": 10.799999999999999,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 18,
+      "worker_plus_player_seconds_at_level_4": 7.7142857142857135,
+      "player_alone_seconds": 27,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "milled-rice",
+      "item": "Milled Rice",
+      "facility": "Carousel Mill",
+      "facility_tier": 2,
+      "minimum_rv": 5,
+      "inputs": [
+        {
+          "item": "Rice",
+          "quantity": 18,
+          "raw_unit_sell_value": 10,
+          "raw_opportunity_cost": 180
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Milled Rice",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 240
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 180,
+      "derived_net_value_added_home_coins": 60,
+      "workload_units": 54,
+      "required_ability_level": 1,
+      "worker_completion_seconds_at_required_level": 54,
+      "worker_completion_seconds_at_level_4": 10.799999999999999,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 18,
+      "worker_plus_player_seconds_at_level_4": 7.7142857142857135,
+      "player_alone_seconds": 27,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "cocoa-powder",
+      "item": "Cocoa Powder",
+      "facility": "Carousel Mill",
+      "facility_tier": 6,
+      "minimum_rv": 18,
+      "inputs": [
+        {
+          "item": "Cocoa",
+          "quantity": 6,
+          "raw_unit_sell_value": 310,
+          "raw_opportunity_cost": 1860
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Cocoa Powder",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2470
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1860,
+      "derived_net_value_added_home_coins": 610,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
+      ]
+    },
+    {
+      "recipe_id": "coconut-oil",
+      "item": "Coconut Oil",
+      "facility": "Carousel Mill",
+      "facility_tier": 5,
+      "minimum_rv": 15,
+      "inputs": [
+        {
+          "item": "Coconut",
+          "quantity": 5,
+          "raw_unit_sell_value": 220,
+          "raw_opportunity_cost": 1100
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Coconut Oil",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1580
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1100,
+      "derived_net_value_added_home_coins": 480,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Batch value-added calculation using supported Co-op item values for inputs; excludes labor, power, facility capital, upstream time, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+        "https://www.aniimopocket.com/items/"
       ]
     }
   ],
