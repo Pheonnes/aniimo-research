@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize **65 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **18 remain unresolved**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18) and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Symmetric identity conflicts remain separate from the net total: Simmering Pot 4 rows, Pickling Jar 6 rows and Claw Game Cooker 4 rows.
+**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize **77 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **6 remain candidate/unconfirmed**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (8), Pickling Jar (4), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18), Well (4), Farmland (4), Mine (2) and Claw Game Cooker (2). Phonolfactory's three Level7 formulas × Normal/Electric remain the six candidate capture rows outside confirmed progress. Symmetric identity conflicts remain separate from the net total: Simmering Pot 4 rows, Pickling Jar 6 rows and Claw Game Cooker 4 rows.
 
 ## 1. Scope and source-count reconciliation
 
@@ -1154,5 +1154,33 @@ The current global method-row reconciliation remains **65/83 localized; 18 unres
 Gate B facility scope: **0 material processors + 0 item-production stations remaining**. Gate B is facility-catalog complete; cross-cutting validations and unresolved source-row work remain. HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/dance-pad-polisher/ ; https://aniimoplay.com/homeland/facilities ; https://aniimocamp.com/library/system-recipes/ ; https://gamewith.ai/aniimo/en/facilities/dance-pad-polisher ; https://wikily.gg/aniimo/homeland-crafting/facilities/dance-pad-polisher/ ; https://aniiland.wintira.win/field-library/recipes-crafting ; https://www.aniimopocket.com/items/recipes/.
+
+Last updated: 2026-12-02.
+
+
+## Full source-row reconciliation refresh — 2026-12-02
+
+Reopened the current AniimoTools recipe index and the current Aniimo Camp Home Recipes page. The current totals remain 468 Tools method rows and 385 Camp rows across 23 stations: an 83-row net difference. The previous 65/83, 18-unresolved checkpoint is superseded by this refreshed facility comparison: **77/83 localized; 6 candidate/unconfirmed**.
+
+Newly localized current Camp capture gaps:
+- **Farmland: +4 net rows.** Tools lists 25; Camp exposes 21. Five Tools-only crop identities are Magic Pumpkin, Memory Lanternfruit, Premium Potato, Quick Agave and Sorghum; Camp-only Captain Spud offsets one, leaving four net rows.
+- **Mine: +2 rows.** Tools lists 14 methods; Camp exposes 12. Silver Ore ×2 and its Electric method are absent from the visible Camp Mine section.
+- **Pickling Jar: +4 rows.** Tools lists 26 methods; Camp exposes 22. Candied Lanternfruit and Sorghum Fermented Mash are absent, two methods each. This supersedes the older two-row contribution.
+- **Simmering Pot: +8 rows.** Tools lists 36 methods; Camp exposes 28. Missing identities are Golden Lantern Pumpkin Soup, Orange Flower Syrup, Potato Starch and Sorghum Porridge, two methods each. This supersedes the older six-row contribution. Umbral Sweet Spicy Sauce remains visible in Camp; the older seasonal identity conflict is separately tracked.
+- **Claw Game Cooker: +2 rows.** Tools lists 34 methods; Camp exposes 32. Sea Salt Roasted Pumpkin and its Electric method are absent from the visible Camp section. Preserve the separate historical seasonal identity-conflict record.
+- Existing Tidewhisper Sandcastle gap remains two rows: Quick Pearl and Sweet Cone are absent from the visible Camp section.
+
+Updated confirmed ledger:
+Blazing Stove 10; Bouncy Brew Keg 8; Simmering Pot 8; Pickling Jar 4; Jukebox Dryer 4; Joy Wheel Loom 2; Tidewhisper Sandcastle 2; Carousel Mill 8; Starfall Hammock 1; Crafting Table 18; Well 4; Farmland 4; Mine 2; Claw Game Cooker 2 = **77**.
+
+The remaining six rows are the three Phonolfactory Table Level7 formulas (Coconut Milk Lotion, Gold Dust Sachet and Orange Flower Skin Balm) × Normal/Electric. Camp's visible section ends at Level6/90 power while the current Tools and AniimoPlay sources list Level7/105 power; Camp's global 385/385 counter prevents treating the visible omission as definitive. Keep those six candidate rows outside the confirmed 77 pending a complete source-native Camp export or live-client evidence.
+
+Gate B facility scope is complete: all five material processors and both item-production facilities have source-level lifecycle records. Gate B acceptance still requires cross-cutting live validation. HPF-1C remains 1/5 fully closed gates; overall foundation remains 85%.
+
+Sources:
+- AniimoTools current recipe index: https://aniimotools.dev/systems/recipes/
+- Aniimo Camp current Home Recipes: https://aniimocamp.com/library/system-recipes/
+- AniimoTools Mine: https://aniimotools.dev/systems/homeland/stations/mine/
+- AniimoTools Farmland: https://aniimotools.dev/systems/homeland/stations/farmland/
 
 Last updated: 2026-12-02.
