@@ -34,7 +34,7 @@
 | Orange Flower Scented Mat | 9 | 22 | 1 Dried Orange Flower + 1 Sisal Plush Mat | 243 | Artisanship 3 | 1 | 10,050 | 60,222 |
 | Premium Quicksilver Springstone | 9 | 22 | 2 Silver Ore + 6 Snowmelt Cold Spring | 162 | Artisanship 3 | 1 | 7,330 | 90,333 |
 | Quicksilver Springstone | 9 | 22 | 2 Silver Ore + 6 Snowmelt Cold Spring | 162 | Artisanship 3 | 1 | 6,430 | 60,333 |
-| Harvest Platter | 1 | Season | 1 Roasted Waxing Moon Pepper + 1 Moondew Radish Slices | 405 | Artisanship 3 | 1 | 5,290 | 18,667 |
+| Harvest Platter | 1 | Harvest Moon archive (ended) | 1 Roasted Waxing Moon Pepper + 1 Moondew Radish Slices | 405 | Artisanship 3 | 1 | 5,290 | 18,667 |
 
 Gross/hour is a source model, not net profit. Deduct input opportunity cost and include upstream supply, module costs, staffing, power and logistics.
 
@@ -43,3 +43,30 @@ Module/unlock gates: Premium River-Washed Stones Crafting Module Lv1; Premium Ro
 Dependency highlights: Mine Rock/Clay/Shell/Copper Ore/Quartz Ore/Gem/Silver Ore; Well water types; Woodland outputs; Tidewhisper Pearl; Starfall Star; Nimbus Wool/Petals; Floral Windmill Scales. Recipe chains include Rose Incense, Cotton Fabric/Thread, Woolen Yarn/Fabric, Palm Rope, Porcelain, Dried Flowers and Sisal Plush Mat.
 
 Source: https://aniimoguide.com/homeland/recipes — updated 23 Nov 2026; game-data build 1.1.3846247. Community-maintained.
+
+
+## 2026-12-02 source reconciliation
+
+Current working inventory: **32 active formulas** (29 regular + three Magical Wonder Night formulas) and **one archived Harvest Moon formula** (Harvest Platter). The count differences are source-scope differences:
+- AniimoTools: 32 active formulas, including Magic Pumpkin Lantern, Memory Lantern and Glowfruit Lantern Set; it does not include Harvest Platter in its current recipe total.
+- AniimoPlay: 33 displayed rows, comprising 32 active formulas plus archived Harvest Platter.
+- Aniiland: 32 displayed rows, comprising 31 active formulas plus archived Harvest Platter; its current table omits Glowfruit Lantern Set.
+
+Seasonal formula tier conflicts:
+- Magic Pumpkin Lantern and Memory Lantern are listed at Crafting Table Lv4 by AniimoPlay and Aniiland, while AniimoTools places them in its Level 1 section.
+- Glowfruit Lantern Set is listed at Lv5 by AniimoPlay; AniimoTools places it in its Level 1 section; Aniiland does not list it in its current table.
+Use AniimoPlay's Lv4/Lv5 tiers provisionally for planning, preserve the AniimoTools disagreement, and require live-client confirmation.
+
+Premium Rose Freshener ability conflict:
+- AniimoPlay and Aniiland list Perfumery Lv2.
+- AniimoTools lists Artisanship Lv2.
+Use Perfumery Lv2 provisionally on two-source agreement; confirm the live formula ability before staffing.
+
+Flowers in a Bottle note acquisition conflict:
+- AniimoTools identifies Recipe Note: Flowers in a Bottle as purchasable from the Home Shop bot.
+- The prior Recipe Note catalogue captured a Dream Spark Exchange entry, but the mapping/acquisition channel was not independently verified.
+Keep the channel unresolved pending live shop verification.
+
+Source gross/hour values in the existing table remain attributed to Aniimoguide's 23 Nov 2026 snapshot. The three-source cross-check does not independently validate that gross/hour model; it is not net profit.
+
+Last updated: 2026-12-02.
