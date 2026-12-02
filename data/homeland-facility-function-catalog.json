@@ -244,7 +244,16 @@
           "Earth": 1
         },
         "metabot_formula_rows_show_water": false,
-        "conflict": "AniimoVerse staffing guide lists Water as a Farmland facility ability, but Metabot's formula-level summary and AniimoGuide/Aniimoplay Farmland rows show Grass/Dark/Earth only, with some no-job rows. Use the selected in-game formula Ability Distribution as authority; do not assign Water to Farmland based only on the facility-wide list."
+        "conflict": "AniimoVerse staffing guide lists Water as a Farmland facility ability, but Metabot's formula-level summary and AniimoGuide/Aniimoplay Farmland rows show Grass/Dark/Earth only, with some no-job rows. Use the selected in-game formula Ability Distribution as authority; do not assign Water to Farmland based only on the facility-wide list.",
+        "metabot_recipe_rows_with_no_job": [
+          "Moondew Radish",
+          "Waxing Moon Pepper",
+          "Magic Pumpkin",
+          "Memory Lanternfruit",
+          "Quick Agave"
+        ],
+        "metabot_job_membership_count": 25,
+        "recipe_row_count": 26
       },
       "facility_level_details": {
         "levels": [
@@ -336,13 +345,16 @@
           "Dark",
           "Earth"
         ],
-        "aniimoplay_recipe_rows_show": [
-          "Grass",
-          "Dark",
-          "Earth"
+        "metabot_recipe_job_summary": {
+          "Dark": 8,
+          "Grass": 8
+        },
+        "metabot_recipe_rows_with_no_job": [
+          "Quick Coconut"
         ],
-        "aniimoplay_recipe_rows_show_water": false,
-        "conflict": "AniimoVerse staffing guide lists Water as a Woodland facility ability, but Aniimoplay's individual recipe rows show Grass/Dark/Earth only. The current formula Ability Distribution must decide whether Water is needed."
+        "metabot_recipe_rows_show_water": false,
+        "metabot_recipe_rows_show_earth": false,
+        "conflict": "AniimoVerse staffing guide lists Water and Earth as Woodland facility abilities, but Metabot's 17 individual recipe rows show Dark 8, Grass 8 and one no-job row; no Water or Earth is listed. The selected in-game formula Ability Distribution remains authoritative."
       }
     },
     {
@@ -374,8 +386,8 @@
       "typical_inputs_or_conditions": [],
       "downstream_uses": [
         "Aniipod Maker: Rock/Clay/Shell inputs",
-        "RV upgrade material chains",
-        "Chimney Kiln uses Mineral Sand, but Metabot's seven Mine recipe rows do not list Mineral Sand; acquisition/byproduct relationship remains unresolved"
+        "Chimney Kiln: Mineral Sand byproduct is the first-stage input",
+        "RV upgrade material chains"
       ],
       "source_status": "PROVISIONAL",
       "sources": [
@@ -397,7 +409,21 @@
       ],
       "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
       "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/mine",
-      "unresolved_input_question": "Chimney Kiln consumes Mineral Sand, but Metabot's seven Mine recipes list Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Determine whether Mineral Sand is a Mine byproduct, a separate gathering drop, or another facility output."
+      "unresolved_input_question": null,
+      "byproducts": [
+        {
+          "item": "Mineral Sand",
+          "source": "Mine in Home; also Dirt Mound exploration",
+          "note": "Metabot item page quotes the game description: byproducts produced by Mines in your Home."
+        }
+      ],
+      "byproduct_evidence": {
+        "status": "PARTIALLY VERIFIED",
+        "source": "https://metabot.gg/en/aniimo/items/mineral-sand",
+        "source_build": "1.0.3634150",
+        "updated": "2026-10-05",
+        "source_text_scope": "Metabot item page attributes Mineral Sand to Mine byproduct and Dirt Mound exploration."
+      }
     },
     {
       "facility_id": "well",
@@ -454,7 +480,8 @@
           "Water"
         ],
         "metabot_recipe_rows_job_value": "— on all 10 recipe rows",
-        "conflict": "AniimoVerse staffing guide says Well uses Water, but Metabot's ten recipe rows display no job. Do not interpret the dash as proof that no worker is needed; verify the current in-game Ability Distribution."
+        "conflict": "AniimoVerse staffing guide says Well uses Water, but Metabot's ten recipe rows display no job. Do not interpret the dash as proof that no worker is needed; verify the current in-game Ability Distribution.",
+        "metabot_recipe_rows_with_no_job": 10
       },
       "facility_level_details": {
         "levels": [
@@ -1300,7 +1327,8 @@
           "Water"
         ],
         "metabot_recipe_rows_job_value": "— across the displayed Bouncy Brew Keg rows",
-        "conflict": "AniimoVerse staffing guide says Bouncy Brew Keg uses Water, while Metabot's recipe table displays a dash for the recipe job field. Treat the selected in-game Ability Distribution as authoritative."
+        "conflict": "AniimoVerse staffing guide says Bouncy Brew Keg uses Water, while Metabot's recipe table displays a dash for the recipe job field. Treat the selected in-game Ability Distribution as authoritative.",
+        "metabot_recipe_rows_with_no_job": 20
       }
     },
     {
@@ -1583,7 +1611,14 @@
         }
       ],
       "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
-      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/phonolfactory-table"
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/phonolfactory-table",
+      "formula_ability_evidence": {
+        "facility_guide_ability_list": [
+          "Perfumery"
+        ],
+        "metabot_recipe_rows_with_no_job": 16,
+        "conflict": "AniimoVerse staffing guide lists Perfumery for Phonolfactory Table, but Metabot's 16 recipe rows display a dash in the job column. Do not interpret the extraction dash as proof that Perfumery is unnecessary."
+      }
     },
     {
       "facility_id": "woodworking-bench",
@@ -2698,48 +2733,92 @@
       "updated": "2026-11-12",
       "type": "community mechanics guide with in-game measurements",
       "supports": "generator watts, machine draw and powered speed model"
+    },
+    {
+      "source_id": "metabot-mineral-sand-item",
+      "url": "https://metabot.gg/en/aniimo/items/mineral-sand",
+      "updated": "2026-10-05",
+      "build": "1.0.3634150",
+      "type": "structured item record quoting the in-game description",
+      "supports": "Mineral Sand is a Mine byproduct and can also be obtained from Dirt Mounds; it is used by Chimney Kiln."
     }
   ],
   "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS",
   "ability_source_conflicts": [
     {
       "facilities": [
-        "Farmland",
-        "Woodland"
+        "Farmland"
       ],
-      "guide_ability_list": [
+      "status": "CONFLICTING EVIDENCE",
+      "facility_guide_ability_list": [
         "Grass",
         "Water",
         "Dark",
         "Earth"
       ],
-      "row_level_observation": "AniimoGuide/Aniimoplay recipe rows and Metabot formula summaries show Grass/Dark/Earth only; no Water in listed rows.",
+      "recipe_rows": {
+        "Dark": 13,
+        "Grass": 11,
+        "Earth": 1,
+        "no_job_rows": 5
+      },
+      "observation": "No Water appears in Metabot/AniimoGuide/Aniimoplay recipe rows."
+    },
+    {
+      "facilities": [
+        "Woodland"
+      ],
       "status": "CONFLICTING EVIDENCE",
-      "rule": "Do not assume the facility-wide ability list is the exact requirement for every recipe. The selected in-game Ability Distribution is authoritative."
+      "facility_guide_ability_list": [
+        "Grass",
+        "Water",
+        "Dark",
+        "Earth"
+      ],
+      "recipe_rows": {
+        "Dark": 8,
+        "Grass": 8,
+        "no_job_rows": 1
+      },
+      "observation": "No Water or Earth appears in Metabot recipe rows."
     },
     {
       "facilities": [
         "Well",
         "Bouncy Brew Keg"
       ],
-      "guide_ability_list": [
+      "status": "CONFLICTING EVIDENCE",
+      "facility_guide_ability_list": [
         "Water"
       ],
-      "row_level_observation": "Metabot recipe rows show a dash in the job column, while AniimoVerse staffing lists Water.",
+      "recipe_rows": {
+        "Well": "10 rows all job dash",
+        "BouncyBrewKeg": "20 rows all job dash"
+      },
+      "observation": "Metabot rows do not assign Water despite the staffing guide's Water role."
+    },
+    {
+      "facilities": [
+        "Phonolfactory Table"
+      ],
       "status": "CONFLICTING EVIDENCE",
-      "rule": "A dash in the extraction is not proof that the in-game recipe needs no worker; verify current panels."
+      "facility_guide_ability_list": [
+        "Perfumery"
+      ],
+      "recipe_rows": "16 rows all job dash",
+      "observation": "Metabot rows do not assign Perfumery despite the staffing guide's Perfumery role."
     },
     {
       "facilities": [
         "Crackle Generator",
         "Crackle Power Pole"
       ],
-      "guide_ability_list": [
+      "status": "PARTIALLY VERIFIED",
+      "facility_guide_ability_list": [
         "Lightning"
       ],
-      "row_level_observation": "Daily Aniimo's individual Power Pole page does not identify a separate worker; staffing guide groups the two as one Lightning family.",
-      "status": "PARTIALLY VERIFIED",
-      "rule": "Assign Lightning to the Generator in the model; keep separate Pole assignment unresolved."
+      "recipe_rows": "No recipe rows; generator is staffed, pole is distribution.",
+      "observation": "AniimoVerse groups the pair under Lightning; MOANIIMO specifies one Lightning worker per Generator, while the individual Pole guide does not identify a separate worker."
     }
   ],
   "job_count_scope": {
@@ -2754,7 +2833,7 @@
       "Lightning": 6
     },
     "sum": 215,
-    "limitation": "These are the eight job groups displayed on Metabot's facility page, not all 13 Homeland abilities. Water, Ice, Light, Perfumery and Hauling are absent from this displayed grouping; recipe rows for Well/Bouncy Brew Keg also show a dash despite Water in the staffing guide.",
+    "limitation": "These are the eight job groups displayed on Metabot's facility page, not all 13 Homeland abilities. Water, Ice, Light, Perfumery and Hauling are absent from this displayed grouping. Metabot's individual rows show all job values as dashes for Well (10), Bouncy Brew Keg (20) and Phonolfactory Table (16), despite the staffing guide assigning Water/Perfumery. Farmland and Woodland also omit some facility-wide listed abilities from formula rows.",
     "status": "PARTIALLY VERIFIED"
   }
 }
