@@ -5,7 +5,8 @@
   "methodology": {
     "principle": "Research each named facility/component by its actual function, outputs, work ability, work stages, unlocks, dependencies, range, upgrade and automation behaviour before deriving production or staffing optimizations.",
     "source_precedence": "Use the newest detailed system guide for current mechanics, individual facility guides for item-level behaviour, and structured database rows for recipe counts. Preserve older source snapshots and source-specific memberships instead of silently merging them.",
-    "evidence_boundary": "Community sources are not direct game-client verification. Facility roles are provisionally supported by cross-source agreement; current exact recipe rows, range radii, power draw and some environmental conditions remain to be validated."
+    "evidence_boundary": "Community sources are not direct game-client verification. Facility roles are provisionally supported by cross-source agreement; current exact recipe rows, range radii, power draw and some environmental conditions remain to be validated.",
+    "environmental_rule": "Heat Furnace, Cooling Unit and Sunlamp are staffed environmental-support stations, not production facilities. They produce no recipe items. They set local temperature/light conditions for formula-specific Farmland and Woodland requirements (and some Aniimo-derived outputs). Full nominal environmental efficiency requires the correct condition for each selected formula within support coverage; do not assign a universal temperature/light requirement to all plots."
   },
   "scope_reconciliation": {
     "recipe_bearing_families": 23,
@@ -219,8 +220,9 @@
       "personality_bonus_letter": null,
       "electric_mode_eligible": false,
       "environmental_or_system_dependencies": [
-        "Some crops require Warm/Scorching, Cool/Freezing or artificial light; recipe-specific setting must be checked",
-        "The current AV guide lists 21 Farmland growables, five seasonal; level 8 unlocks at RV21"
+        "Recipe-specific Warm/Scorching or Cool/Freeze temperature where listed; some outputs have no temperature requirement",
+        "Sunlamp light where the formula is light-gated; no production without required light for those formulas",
+        "Heat Furnace/Cooling Unit/Sunlamp support plots only within coverage; match the selected formula to target 100% environmental efficiency"
       ],
       "typical_inputs_or_conditions": [
         "Seeds",
@@ -372,7 +374,50 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 8,
-      "aniimotools_unlock_range": "RV1–RV21"
+      "aniimotools_unlock_range": "RV1–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Wheat",
+        "Potato",
+        "Rice",
+        "Soybean",
+        "Cotton",
+        "Rose",
+        "Lavender",
+        "Strawberry",
+        "Sugarcane",
+        "Ginseng",
+        "Grapes",
+        "Cranberry",
+        "Agave",
+        "Premium Wheat",
+        "Premium Potato",
+        "Sorghum",
+        "Moondew Radish",
+        "Waxing Moon Pepper",
+        "Captain Spud",
+        "Magic Pumpkin",
+        "Memory Lanternfruit",
+        "Quick Formula variants"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work.",
+      "environmental_efficiency": {
+        "purpose": "Environmental support does not create a harvest item. It brings covered production plots into the climate/light condition required by the selected crop/tree formula so the operation can run at its full nominal environmental efficiency.",
+        "full_efficiency_rule": "Match every condition stated on the selected crop/tree formula. There is no single universal temperature or light setting for all plots; different outputs require different conditions. A condition that is not required by a formula should not be imposed as a universal requirement.",
+        "support_components": [
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp"
+        ],
+        "coverage_note": "Support only applies within the effective coverage. Current AniimoTools facility pages report 9×9 coverage for each unit; edge/footprint interpretation remains subject to current-client validation.",
+        "source_status": "PROVISIONAL",
+        "caveats": [
+          "Temperature penalties and hard light gates are formula-specific.",
+          "A source-reported speed percentage is not automatically a yield multiplier.",
+          "Do not infer every Woodland output needs climate support merely because some do."
+        ]
+      }
     },
     {
       "facility_id": "woodland",
@@ -408,7 +453,12 @@
       "facility_recipe_rows": 17,
       "personality_bonus_letter": null,
       "electric_mode_eligible": false,
-      "environmental_or_system_dependencies": [],
+      "environmental_or_system_dependencies": [
+        "Recipe-specific Warm/Scorching or Cool/Freeze temperature where listed",
+        "Sunlamp light where the formula is light-gated (e.g. Walnut reported in AniimoTools formula notes)",
+        "Heat Furnace/Cooling Unit/Sunlamp support plots only within coverage; match the selected formula to target 100% environmental efficiency",
+        "Wood Block is a secondary output from Woodland recipes"
+      ],
       "typical_inputs_or_conditions": [
         "Tree/plant inputs and required temperature/light"
       ],
@@ -540,7 +590,41 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 6,
-      "aniimotools_unlock_range": "RV2–RV18"
+      "aniimotools_unlock_range": "RV2–RV18",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Willow Wood",
+        "Bamboo",
+        "Chestnut",
+        "Lemon",
+        "Coconut",
+        "Maple Syrup",
+        "Palm Bark",
+        "Natural Rubber",
+        "Walnut",
+        "Cherry Blossom",
+        "Apple",
+        "Cocoa",
+        "Orange Flower"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work.",
+      "environmental_efficiency": {
+        "purpose": "Environmental support does not create a harvest item. It brings covered production plots into the climate/light condition required by the selected crop/tree formula so the operation can run at its full nominal environmental efficiency.",
+        "full_efficiency_rule": "Match every condition stated on the selected crop/tree formula. There is no single universal temperature or light setting for all plots; different outputs require different conditions. A condition that is not required by a formula should not be imposed as a universal requirement.",
+        "support_components": [
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp"
+        ],
+        "coverage_note": "Support only applies within the effective coverage. Current AniimoTools facility pages report 9×9 coverage for each unit; edge/footprint interpretation remains subject to current-client validation.",
+        "source_status": "PROVISIONAL",
+        "caveats": [
+          "Temperature penalties and hard light gates are formula-specific.",
+          "A source-reported speed percentage is not automatically a yield multiplier.",
+          "Do not infer every Woodland output needs climate support merely because some do."
+        ]
+      }
     },
     {
       "facility_id": "mine",
@@ -721,7 +805,19 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 7,
-      "aniimotools_unlock_range": "RV3–RV21"
+      "aniimotools_unlock_range": "RV3–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Rock",
+        "Clay",
+        "Shell",
+        "Copper Ore",
+        "Quartz Ore",
+        "Gem",
+        "Silver Ore"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "well",
@@ -853,7 +949,17 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 6,
-      "aniimotools_unlock_range": "RV4–RV21"
+      "aniimotools_unlock_range": "RV4–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Well Water",
+        "Plain Fresh Water",
+        "Deep Rock Spring Water",
+        "Natural Mineral Spring",
+        "Snowmelt Cold Spring"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "nimbus-bed",
@@ -957,7 +1063,15 @@
       "aniimotools_personality": "Judicious",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 3,
-      "aniimotools_unlock_range": "RV10–RV16"
+      "aniimotools_unlock_range": "RV10–RV16",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Wool",
+        "Quick Wool",
+        "Petals"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "tidewhisper-sandcastle",
@@ -1085,7 +1199,17 @@
       "aniimotools_personality": "Judicious",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 5,
-      "aniimotools_unlock_range": "RV5–RV22"
+      "aniimotools_unlock_range": "RV5–RV22",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Sea Salt",
+        "Pearl",
+        "Sweet Cone",
+        "Quick Sea Salt",
+        "Quick Pearl"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "dewy-house",
@@ -1174,7 +1298,14 @@
       "aniimotools_personality": "Instinctive",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 2,
-      "aniimotools_unlock_range": "RV6–RV11"
+      "aniimotools_unlock_range": "RV6–RV11",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Aromathyst",
+        "Quick Aromathyst"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "starfall-hammock",
@@ -1271,7 +1402,14 @@
       "aniimotools_personality": "Faithful",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 2,
-      "aniimotools_unlock_range": "RV12–RV21"
+      "aniimotools_unlock_range": "RV12–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Star",
+        "Gold-Speck Cap"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "floral-windmill",
@@ -1362,7 +1500,14 @@
       "aniimotools_personality": "Nimble",
       "aniimotools_page_published": "2026-11-27",
       "aniimotools_level_count": 1,
-      "aniimotools_unlock_range": "RV18"
+      "aniimotools_unlock_range": "RV18",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Scales",
+        "Quick Scales"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "crafting-table",
@@ -1439,7 +1584,30 @@
       "aniimotools_personality": "Judicious",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 9,
-      "aniimotools_unlock_range": "RV3–RV22"
+      "aniimotools_unlock_range": "RV3–RV22",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Wood Sculpture",
+        "Harvest Platter",
+        "Bamboo Ware",
+        "Rose Freshener",
+        "Pottery",
+        "Bouquet",
+        "Shell Ornament",
+        "Wind Chime",
+        "Star Wish Lantern",
+        "Dream Catcher",
+        "Rubber Duck",
+        "Pearl Necklace",
+        "Woven Toy",
+        "Porcelain",
+        "Dye",
+        "Gemstone Dust",
+        "Flowers in a Bottle",
+        "Doll"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "blazing-stove",
@@ -1514,7 +1682,27 @@
       "aniimotools_personality": "Nimble",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 6,
-      "aniimotools_unlock_range": "RV8–RV22"
+      "aniimotools_unlock_range": "RV8–RV22",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Cherry Blossom Rice Ball",
+        "Creamy Potato Soup",
+        "Soy Sauce Fried Rice",
+        "Umbral Hot Pot",
+        "Soy Sauce Tofu",
+        "Sugar-Roasted Chestnuts",
+        "Tanghulu",
+        "Walnut Cake",
+        "Ginseng Chestnut Cake",
+        "Steamed Vermicelli Roll",
+        "Jello",
+        "Rich Grape Compote",
+        "Strawberry Candy",
+        "Strawberry Cream Puff",
+        "Cranberry Chocolate"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "claw-game-cooker",
@@ -1588,7 +1776,26 @@
       "aniimotools_personality": "Practical",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 7,
-      "aniimotools_unlock_range": "RV4–RV19"
+      "aniimotools_unlock_range": "RV4–RV19",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Bread",
+        "Roasted Waxing Moon Pepper",
+        "Roasted Soybeans",
+        "Maple Candy Roasted Potatoes",
+        "Apple Tart",
+        "Rose Shortbread",
+        "Lavender Cookies",
+        "Apple Candy",
+        "Grape Candy",
+        "Caramel Nut Chips",
+        "Maple Candy Star",
+        "Coconut Cookie",
+        "Flower Bread",
+        "Berry Chocolate Coconut Pudding"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "simmering-pot",
@@ -1661,7 +1868,26 @@
       "aniimotools_personality": "Tenacious",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 7,
-      "aniimotools_unlock_range": "RV5–RV21"
+      "aniimotools_unlock_range": "RV5–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Plain Rice Porridge",
+        "Umbral Sweet Spicy Sauce",
+        "Rose Concentrate",
+        "Rock Candy",
+        "Strawberry Jam",
+        "Maple Candy Apple Jam",
+        "Chestnut Purée",
+        "Grape Jam",
+        "Ginseng Porridge",
+        "Maple Sugar Chunk",
+        "Malt Sugar",
+        "Cocoa Spread",
+        "Cranberry Jam",
+        "Agave Syrup"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "chimney-kiln",
@@ -1724,7 +1950,16 @@
       "aniimotools_personality": "Practical",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 4,
-      "aniimotools_unlock_range": "RV6–RV18"
+      "aniimotools_unlock_range": "RV6–RV18",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Coarse-Sifted Ore",
+        "Sintered Ore Brick",
+        "Refined Ore",
+        "Microcrystalline Ore Plate"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "bouncy-brew-keg",
@@ -1865,7 +2100,31 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 6,
-      "aniimotools_unlock_range": "RV6–RV22"
+      "aniimotools_unlock_range": "RV6–RV22",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Toasted Rice Green Tea",
+        "Wheat Tea",
+        "Apple Juice",
+        "Potato Kvass",
+        "Strawberry Juice",
+        "Sugarcane Juice",
+        "Ginseng Water",
+        "Grape Juice",
+        "Grape Lemon Drink",
+        "Walnut Milk",
+        "Coconut Cooler",
+        "Cranberry Juice",
+        "Agave Drink",
+        "Coconut Cocoa",
+        "Hot Cocoa",
+        "Orange Flower Dew",
+        "Cocoa Sweet Cone",
+        "Red Sorghum Rice Drink",
+        "Sugar Core Sweet Cone"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "pickling-jar",
@@ -1934,7 +2193,22 @@
       "aniimotools_personality": "Playful",
       "aniimotools_page_published": "2026-11-27",
       "aniimotools_level_count": 6,
-      "aniimotools_unlock_range": "RV8–RV21"
+      "aniimotools_unlock_range": "RV8–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Salted Cherry Blossom",
+        "Soy Sauce",
+        "Umbral Pickle",
+        "Sweet Rice Drink",
+        "Cider Vinegar",
+        "Sweet Rice Wine",
+        "Rice Vinegar",
+        "Salted Lemon",
+        "Candied Strawberries",
+        "Candied Orange Flower"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "jukebox-dryer",
@@ -2005,7 +2279,24 @@
       "aniimotools_personality": "Nimble",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 8,
-      "aniimotools_unlock_range": "RV4–RV21"
+      "aniimotools_unlock_range": "RV4–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Potato Chips",
+        "Dried Lemon Slices",
+        "Dried Cherry Blossom",
+        "Dried Bean Curd",
+        "Dried Apple Slices",
+        "Dried Strawberries",
+        "Nuts",
+        "Dried Ginseng",
+        "Dried Grapes",
+        "Shredded Coconut",
+        "Dried Cranberries",
+        "Dried Flowers"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "carousel-mill",
@@ -2078,7 +2369,26 @@
       "aniimotools_personality": "Tenacious",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 7,
-      "aniimotools_unlock_range": "RV2–RV21"
+      "aniimotools_unlock_range": "RV2–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Wheatmeal",
+        "Tofu",
+        "Milled Rice",
+        "Lavender Powder",
+        "Rice Drink",
+        "Ginseng Powder",
+        "Refined Flour",
+        "Coconut Oil",
+        "Cocoa Powder",
+        "Coconut Milk",
+        "Pearl Powder",
+        "Bright Silver Powder",
+        "Gold Dust",
+        "Sorghum Flour"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "joy-wheel-loom",
@@ -2143,7 +2453,18 @@
       "aniimotools_personality": "Faithful",
       "aniimotools_page_published": "2026-11-27",
       "aniimotools_level_count": 5,
-      "aniimotools_unlock_range": "RV7–RV21"
+      "aniimotools_unlock_range": "RV7–RV21",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Cotton Thread",
+        "Woolen Yarn",
+        "Cotton Fabric",
+        "Wool Fabric",
+        "Palm Rope",
+        "Dyed Cotton Fabric"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "phonolfactory-table",
@@ -2278,7 +2599,22 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 7,
-      "aniimotools_unlock_range": "RV6–RV22"
+      "aniimotools_unlock_range": "RV6–RV22",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Bamboo Joss Stick",
+        "Rose Incense",
+        "Cherry Incense",
+        "Lavender Incense",
+        "Lemon Incense",
+        "Herbal Ginseng Aroma",
+        "Soap",
+        "Mixed Perfume",
+        "Orange Flower Incense",
+        "Lotion"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "woodworking-bench",
@@ -2341,7 +2677,16 @@
       "aniimotools_personality": "Energetic",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 4,
-      "aniimotools_unlock_range": "RV6–RV18"
+      "aniimotools_unlock_range": "RV6–RV18",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Rough Lumber",
+        "Standard Planks",
+        "Laminated Beams",
+        "Densified Timber Component"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "aniipod-maker",
@@ -2403,7 +2748,15 @@
       "aniimotools_personality": null,
       "aniimotools_page_published": "2026-11-20",
       "aniimotools_level_count": 3,
-      "aniimotools_unlock_range": "RV3–RV9"
+      "aniimotools_unlock_range": "RV3–RV9",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Aniipod",
+        "Aniipod Pro",
+        "Aniipod Mega"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "dance-pad-polisher",
@@ -2465,7 +2818,15 @@
       "aniimotools_personality": null,
       "aniimotools_page_published": "2026-11-25",
       "aniimotools_level_count": 3,
-      "aniimotools_unlock_range": "RV2–RV7"
+      "aniimotools_unlock_range": "RV2–RV7",
+      "operational_class": "production",
+      "produces_items": true,
+      "production_outputs": [
+        "Growth Bud",
+        "Growth Flower",
+        "Growth Fruit"
+      ],
+      "output_list_completeness": "Named outputs currently captured as a baseline; not yet a fully reconciled recipe-row export. Exact variants, inputs, batch yields, unlock level and method remain row-level work."
     },
     {
       "facility_id": "storage-unit",
@@ -2511,7 +2872,11 @@
       ],
       "facility_recipe_rows_source": null,
       "aniimotools_personality": null,
-      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open."
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open.",
+      "operational_class": "output_logistics",
+      "produces_items": false,
+      "production_outputs": [],
+      "output_list_completeness": "No product recipe/output. This component supports environmental conditions, logistics, power distribution or incubation."
     },
     {
       "facility_id": "heat-furnace",
@@ -2582,7 +2947,29 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 1,
-      "aniimotools_unlock_range": "RV7"
+      "aniimotools_unlock_range": "RV7",
+      "operational_class": "environmental_support",
+      "produces_items": false,
+      "production_outputs": [],
+      "output_list_completeness": "No product recipe/output. This component supports environmental conditions, logistics, power distribution or incubation.",
+      "environmental_support": {
+        "produces_items": false,
+        "recipe_outputs": [],
+        "function": "Set local Warm or Scorching temperature for compatible plots/formulas.",
+        "improves": [
+          "Farmland crop efficiency when the selected crop formula requires this condition",
+          "Woodland tree/plant efficiency when the selected formula requires this condition"
+        ],
+        "does_not_do": [
+          "Does not harvest crops or trees",
+          "Does not create saleable items or recipe ingredients",
+          "Does not replace the Aniimo work stages assigned to Farmland or Woodland"
+        ],
+        "unlocks_and_worker": "RV7; Fire Lv.1 worker; active only while staffed.",
+        "coverage": "9×9 reported by AniimoTools; exact footprint edge rules require client validation.",
+        "limit_conflict": null,
+        "source_status": "PROVISIONAL"
+      }
     },
     {
       "facility_id": "cooling-unit",
@@ -2653,7 +3040,29 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 1,
-      "aniimotools_unlock_range": "RV7"
+      "aniimotools_unlock_range": "RV7",
+      "operational_class": "environmental_support",
+      "produces_items": false,
+      "production_outputs": [],
+      "output_list_completeness": "No product recipe/output. This component supports environmental conditions, logistics, power distribution or incubation.",
+      "environmental_support": {
+        "produces_items": false,
+        "recipe_outputs": [],
+        "function": "Set local Cool or Freeze temperature for compatible plots/formulas.",
+        "improves": [
+          "Farmland crop efficiency when the selected crop formula requires this condition",
+          "Woodland tree/plant efficiency when the selected formula requires this condition"
+        ],
+        "does_not_do": [
+          "Does not harvest crops or trees",
+          "Does not create saleable items or recipe ingredients",
+          "Does not replace the Aniimo work stages assigned to Farmland or Woodland"
+        ],
+        "unlocks_and_worker": "RV7; Ice Lv.1–2 worker; active only while staffed.",
+        "coverage": "9×9 reported by AniimoTools; exact footprint edge rules require client validation.",
+        "limit_conflict": null,
+        "source_status": "PROVISIONAL"
+      }
     },
     {
       "facility_id": "sunlamp",
@@ -2729,6 +3138,28 @@
         "aniimoverse_2026_11_14": "One per Homeland",
         "aniimotools_checked_2026_11_27": "1 at RV9, 2 at RV13, 3 at RV19",
         "interpretation": "The newer in-game-checked AniimoTools page conflicts with the earlier AniimoVerse limit. Do not hard-code a one-lamp cap until checked in the current client."
+      },
+      "operational_class": "environmental_support",
+      "produces_items": false,
+      "production_outputs": [],
+      "output_list_completeness": "No product recipe/output. This component supports environmental conditions, logistics, power distribution or incubation.",
+      "environmental_support": {
+        "produces_items": false,
+        "recipe_outputs": [],
+        "function": "Provide artificial light for light-gated plots/formulas.",
+        "improves": [
+          "Farmland crop efficiency when the selected crop formula requires this condition",
+          "Woodland tree/plant efficiency when the selected formula requires this condition"
+        ],
+        "does_not_do": [
+          "Does not harvest crops or trees",
+          "Does not create saleable items or recipe ingredients",
+          "Does not replace the Aniimo work stages assigned to Farmland or Woodland"
+        ],
+        "unlocks_and_worker": "RV9; Light Lv.1 worker; active only while staffed.",
+        "coverage": "9×9 reported by AniimoTools; exact footprint edge rules require client validation.",
+        "limit_conflict": "AniimoTools reports placement limit 1 at RV9, 2 at RV13, 3 at RV19; AniimoVerse guide reports one per Homeland. Preserve both until current-client verification.",
+        "source_status": "PROVISIONAL"
       }
     },
     {
@@ -2829,7 +3260,11 @@
       "aniimotools_scope_note": "AniimoTools counts Crackle Generator as a staffed station; Power Pole is not a separately staffed station.",
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 5,
-      "aniimotools_unlock_range": "Power Module Lv.1–5"
+      "aniimotools_unlock_range": "Power Module Lv.1–5",
+      "operational_class": "power_generation_and_distribution",
+      "produces_items": false,
+      "production_outputs": [],
+      "output_list_completeness": "No product recipe/output. This component supports environmental conditions, logistics, power distribution or incubation."
     },
     {
       "facility_id": "hatchinator",
@@ -2875,7 +3310,11 @@
       ],
       "facility_recipe_rows_source": null,
       "aniimotools_personality": null,
-      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type."
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type.",
+      "operational_class": "incubation",
+      "produces_items": false,
+      "production_outputs": [],
+      "output_list_completeness": "No product recipe/output. This component supports environmental conditions, logistics, power distribution or incubation."
     }
   ],
   "named_components": [
@@ -3920,5 +4359,6 @@
     "Ice": 30,
     "Light": 11,
     "note": "Counts are AniimoTools' current forms carrying the named work type; no pool count copied for Grass, Earth or Leisure where the page did not state one."
-  }
+  },
+  "last_scope_update": "2026-12-02 — clarified production outputs versus environmental support; environmental-support units explicitly have no product outputs."
 }
