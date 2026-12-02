@@ -229,7 +229,12 @@
           "growth_time_status": "CONFLICTING",
           "facility_tier": "T5",
           "recipe_note": "Formula Notes · Magic Pumpkin",
-          "availability": "Until season closure"
+          "availability": "Until season closure",
+          "growth_time_preferred": "40 minutes (AniimoTools and AniimoVerse agree)",
+          "environment_requirements": [
+            "Light required"
+          ],
+          "note_acquisition": "The Pumpkin God's Journey, Step 3"
         },
         {
           "name": "Memory Lanternfruit",
@@ -253,7 +258,12 @@
             "Formula Notes - Remembrance Lampfruit",
             "Formula Notes - Memory Lanternfruit"
           ],
-          "availability": "Until season closure"
+          "availability": "Until season closure",
+          "growth_time_preferred": "40 minutes (AniimoTools and AniimoVerse agree)",
+          "environment_requirements": [
+            "Light required"
+          ],
+          "note_acquisition": "The Pumpkin God's Journey, Step 3"
         }
       ],
       "formula_note_shop": {
@@ -296,7 +306,37 @@
           "Sea Salt Roasted Pumpkin",
           "Candied Lanternfruit"
         ],
-        "unresolved": "Exact unlock source for these two notes not established."
+        "unresolved": null,
+        "quest_reward": {
+          "quest": "The Pumpkin God's Journey",
+          "step": 3,
+          "notes": [
+            {
+              "note": "Formula Notes · Magic Pumpkin",
+              "unlocks": "Magic Pumpkin"
+            },
+            {
+              "note": "Formula Notes - Remembrance Lampfruit",
+              "alias": "Formula Notes · Memoryglow Fruit",
+              "unlocks": "Memory Lanternfruit"
+            },
+            {
+              "note": "Formula Notes - Salt-Roasted Pumpkin",
+              "unlocks": "Sea Salt Roasted Pumpkin"
+            },
+            {
+              "note": "Formula Notes - Candied Lanternfruit",
+              "unlocks": "Candied Lanternfruit"
+            }
+          ],
+          "additional_reward": "100 Weird Jelly Beans",
+          "confidence": "HIGH CONFIDENCE based on quest step and item reward records"
+        },
+        "not_listed_in_shop": [
+          "Sea Salt Roasted Pumpkin",
+          "Candied Lanternfruit"
+        ],
+        "not_listed_in_shop_note": "These two are not shop purchases because their formula notes are rewards from The Pumpkin God's Journey, Step 3. The two crop formula notes are also granted by the same quest step."
       },
       "recipes": [
         {
@@ -323,7 +363,13 @@
             }
           ],
           "confidence": "CONFLICTING",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "note_acquisition": "The Pumpkin God's Journey, Step 3",
+          "environment_requirements": [
+            "Light required"
+          ],
+          "facility_level_requirement": "Farmland T5",
+          "growth_time_preferred": "40 minutes (AniimoTools and AniimoVerse agree)"
         },
         {
           "recipe_id": "magical-night-memory-lanternfruit-crop",
@@ -337,7 +383,7 @@
           "facility_tier": "T5",
           "recipe_note_aliases": [
             "Formula Notes - Remembrance Lampfruit",
-            "Formula Notes - Memory Lanternfruit"
+            "Formula Notes · Memoryglow Fruit"
           ],
           "status": "PARTIALLY VERIFIED",
           "growth_time_status": "CONFLICTING",
@@ -352,7 +398,13 @@
             }
           ],
           "confidence": "CONFLICTING",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "note_acquisition": "The Pumpkin God's Journey, Step 3",
+          "environment_requirements": [
+            "Light required"
+          ],
+          "facility_level_requirement": "Farmland T5",
+          "growth_time_preferred": "40 minutes (AniimoTools and AniimoVerse agree)"
         },
         {
           "recipe_id": "magical-night-0",
@@ -424,7 +476,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "note": "Formula Notes - Salt-Roasted Pumpkin",
+          "note_acquisition": "The Pumpkin God's Journey, Step 3",
+          "historical_pre_patch_facility_level": "4 (GameVault page updated 2026-10-30)",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-4",
@@ -495,7 +551,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "note": "Formula Notes - Candied Lanternfruit",
+          "note_acquisition": "The Pumpkin God's Journey, Step 3",
+          "historical_pre_patch_facility_level": "2 (GameVault page updated 2026-10-30)",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-8",
@@ -523,7 +583,31 @@
         "https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04",
         "https://aniimotools.dev/systems/recipes/",
         "https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes",
-        "https://aniimocamp.com/season-tools/"
+        "https://aniimocamp.com/season-tools/",
+        {
+          "url": "https://aniimo.gamevault.in/en/quests/the-pumpkin-gods-journey/",
+          "role": "Quest Step 3 reward list: four formula notes plus 100 Weird Jelly Beans."
+        },
+        {
+          "url": "https://aniimo.gamevault.in/en/items/formula-notes-salt-roasted-pumpkin/",
+          "role": "Salt-Roasted Pumpkin note is a reward from The Pumpkin God's Journey."
+        },
+        {
+          "url": "https://aniimo.gamevault.in/en/items/formula-notes-candied-lanternfruit/",
+          "role": "Candied Lanternfruit note is a reward from The Pumpkin God's Journey, Step 3."
+        },
+        {
+          "url": "https://aniimo.gamevault.in/en/items/formula-notes-magic-pumpkin/",
+          "role": "Magic Pumpkin note is a reward from The Pumpkin God's Journey, Step 3."
+        },
+        {
+          "url": "https://www.aniimopocket.com/items/formula-notes-remembrance-lampfruit/",
+          "role": "Remembrance Lampfruit note unlocks Memory Lanternfruit and is a Pumpkin God quest reward."
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/wonder-night-home-season",
+          "role": "Confirms Farmland T5, 40-minute crop growth, Light requirement and Plant Growth Tonic acceleration."
+        }
       ],
       "event_state": "ACTIVE_AS_OF_2026-12-01"
     },
@@ -571,7 +655,8 @@
     "Do not inflate unique recipe counts by counting Electric variants as independent recipes.",
     "468 current AniimoTools method rows and older 385/263/254/201 counts have different scopes.",
     "AniimoVerse reports five seasonal Farmland growables. The current row set reconciles to two retired Harvest Moon crops, two current Magical Wonder Night crops and one collaboration crop (Captain Spud).",
-    "AniimoTools' current 468-row page shows 19 unique event-limited recipe identities (34 method rows including Electric copies); Captain Spud is a 20th unique event output found in other catalogues but absent from the current AniimoTools Farmland table."
+    "AniimoTools' current 468-row page shows 19 unique event-limited recipe identities (34 method rows including Electric copies); Captain Spud is a 20th unique event output found in other catalogues but absent from the current AniimoTools Farmland table.",
+    "Magical Wonder Night's four non-shop formula notes (Magic Pumpkin, Remembrance Lampfruit/Memoryglow Fruit, Salt-Roasted Pumpkin, Candied Lanternfruit) are quest rewards from The Pumpkin God's Journey, Step 3. This resolves the previously open unlock path for Sea Salt Roasted Pumpkin and Candied Lanternfruit."
   ],
   "open_questions": [
     "Verify exact Magical Wonder Night cutoff in-client by server; sources disagree on displayed end time.",
