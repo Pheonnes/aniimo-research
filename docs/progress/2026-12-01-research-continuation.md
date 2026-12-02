@@ -85,3 +85,18 @@ https://www.aniimo.com/newslist/detail/100312
 - Additional commits:
   - `9e1bdd2eeeb154fba49c7965148d843bd4bc0fa1` — 124-row source identity index.
   - `e3b24cc2272f3a911c67077080a16af31d72ec20` — index partition regression test.
+
+## Detailed Aniimo extraction pilot
+- Added `schemas/aniimo-detail.schema.json` to represent separate base stats versus observed level projections, full skill records, forms/evolution, field data, Homeland abilities, traits, mobility, habitats and Resonance Training.
+- Added `data/aniimo-detail-records.json` with the first detailed record: Coraliz.
+- Coraliz record includes Earth/Water elements, Nova/REGEN role, level-60 observed six-stat projection, Water Lv.2 / Earth Lv.3 / Hauling Lv.3 Homeland abilities, Coral Cluster Reef trait, Swim Lv.1, five skill entries (three combat, one innate, one ultimate), two forms, Reefish evolution requirements, Crescent Bay habitat evidence, and all seven Resonance Training stages / 21 training levels.
+- Base stats remain null because the source's visible values are a Level 60 projection, not an unambiguous base-stat block. No values were promoted to base stats.
+- Updated skill-section normalization to classify `Ultimate` / `Ultimate Skills` separately from Combat and Innate; added regression coverage against the previous classification defect.
+- Extended source provenance schema to support `community_map` source records.
+- Sources: https://www.aniimoverse.com/aniilog/coraliz and https://aniimo.gamevault.in/en/world/crescent-bay/ (accessed 2026-12-01).
+- Additional commits:
+  - `a4c0a32997b0f79069de7ce093ee31e1c31873c4` — detailed Aniimo record schema.
+  - `d5e782b183b8326325d65e73accc3f97053be117` — provenance schema supports map sources.
+  - `6916a0e62aeae1a1b7a271a0c1968b80e03b4a7b` — first detailed Coraliz record.
+  - `deb306671e9ac1b88ac7eef4482e5c0a48cbbf49` — explicit Ultimate section classification.
+  - `07edd467940f4d7e332653288f3d98fd34add142` — regression tests for Ultimate and detailed extraction.
