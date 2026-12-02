@@ -4394,6 +4394,470 @@
       "worker_completion_seconds_at_level_4": 135,
       "source_reported_time_at_required_level_seconds": 420,
       "source_reported_time_at_level_4_seconds": 120
+    },
+    {
+      "recipe_id": "rose-concentrate",
+      "item": "Rose Concentrate",
+      "facility": "Simmering Pot",
+      "facility_tier": 2,
+      "inputs": [
+        {
+          "item": "Rose",
+          "quantity": 12,
+          "raw_unit_sell_value": 39,
+          "raw_opportunity_cost": 468
+        },
+        {
+          "item": "Well Water",
+          "quantity": 8,
+          "raw_unit_sell_value": 12,
+          "raw_opportunity_cost": 96
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rose Concentrate",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 770
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 564,
+      "derived_net_value_added_home_coins": 206,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "rock-candy",
+      "item": "Rock Candy",
+      "facility": "Simmering Pot",
+      "facility_tier": 3,
+      "inputs": [
+        {
+          "item": "Sugarcane",
+          "quantity": 6,
+          "raw_unit_sell_value": 81,
+          "raw_opportunity_cost": 486
+        },
+        {
+          "item": "Plain Fresh Water",
+          "quantity": 8,
+          "raw_unit_sell_value": 46,
+          "raw_opportunity_cost": 368
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rock Candy",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1180
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 854,
+      "derived_net_value_added_home_coins": 326,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "strawberry-jam",
+      "item": "Strawberry Jam",
+      "facility": "Simmering Pot",
+      "facility_tier": 3,
+      "inputs": [
+        {
+          "item": "Strawberry",
+          "quantity": 8,
+          "raw_unit_sell_value": 61,
+          "raw_opportunity_cost": 488
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Strawberry Jam",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 650
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 488,
+      "derived_net_value_added_home_coins": 162,
+      "workload_units": 68,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 68,
+      "worker_completion_seconds_at_level_4": 17,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 22.666666666666664,
+      "worker_plus_player_seconds_at_level_4": 11.333333333333332,
+      "player_alone_seconds": 34,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "maple-candy-apple-jam",
+      "item": "Maple Candy Apple Jam",
+      "facility": "Simmering Pot",
+      "facility_tier": 3,
+      "inputs": [
+        {
+          "item": "Maple Syrup",
+          "quantity": 9,
+          "raw_unit_sell_value": 35,
+          "raw_opportunity_cost": 315
+        },
+        {
+          "item": "Apple",
+          "quantity": 8,
+          "raw_unit_sell_value": 39,
+          "raw_opportunity_cost": 312
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Maple Candy Apple Jam",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 950
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 627,
+      "derived_net_value_added_home_coins": 323,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "potato-soup",
+      "item": "Creamy Potato Soup",
+      "facility": "Blazing Stove",
+      "facility_tier": 1,
+      "inputs": [
+        {
+          "item": "Potato",
+          "quantity": 15,
+          "raw_unit_sell_value": 8,
+          "raw_opportunity_cost": 120
+        },
+        {
+          "item": "Plain Fresh Water",
+          "quantity": 8,
+          "raw_unit_sell_value": 46,
+          "raw_opportunity_cost": 368
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Creamy Potato Soup",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 750
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 488,
+      "derived_net_value_added_home_coins": 262,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/blazing-stove/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "premium-potato-soup",
+      "item": "Premium Potato Soup",
+      "facility": "Blazing Stove",
+      "facility_tier": 1,
+      "inputs": [
+        {
+          "item": "Potato",
+          "quantity": 15,
+          "raw_unit_sell_value": 8,
+          "raw_opportunity_cost": 120
+        },
+        {
+          "item": "Plain Fresh Water",
+          "quantity": 8,
+          "raw_unit_sell_value": 46,
+          "raw_opportunity_cost": 368
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Premium Potato Soup",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 880
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 488,
+      "derived_net_value_added_home_coins": 392,
+      "workload_units": 135,
+      "required_ability_level": 2,
+      "worker_completion_seconds_at_required_level": 135,
+      "worker_completion_seconds_at_level_4": 33.75,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 45,
+      "worker_plus_player_seconds_at_level_4": 22.5,
+      "player_alone_seconds": 67.5,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [
+        {
+          "type": "rv_module_tier",
+          "module": "Kitchen Module",
+          "level": 3
+        }
+      ],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/blazing-stove/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "agave-syrup",
+      "item": "Agave Syrup",
+      "facility": "Simmering Pot",
+      "facility_tier": 6,
+      "inputs": [
+        {
+          "item": "Agave",
+          "quantity": 6,
+          "raw_unit_sell_value": 240,
+          "raw_opportunity_cost": 1440
+        },
+        {
+          "item": "Plain Fresh Water",
+          "quantity": 9,
+          "raw_unit_sell_value": 46,
+          "raw_opportunity_cost": 414
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Agave Syrup",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 3080
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1854,
+      "derived_net_value_added_home_coins": 1226,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "potato-starch",
+      "item": "Potato Starch",
+      "facility": "Simmering Pot",
+      "facility_tier": 7,
+      "inputs": [
+        {
+          "item": "Premium Potato",
+          "quantity": 6,
+          "raw_unit_sell_value": 386,
+          "raw_opportunity_cost": 2316
+        },
+        {
+          "item": "Snowmelt Cold Spring",
+          "quantity": 6,
+          "raw_unit_sell_value": 385,
+          "raw_opportunity_cost": 2310
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Potato Starch",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 6280
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 4626,
+      "derived_net_value_added_home_coins": 1654,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "porcelain",
+      "item": "Porcelain",
+      "facility": "Crafting Table",
+      "facility_tier": 3,
+      "inputs": [
+        {
+          "item": "Quartz Ore",
+          "quantity": 4,
+          "raw_unit_sell_value": 300,
+          "raw_opportunity_cost": 1200
+        },
+        {
+          "item": "Deep Rock Spring Water",
+          "quantity": 6,
+          "raw_unit_sell_value": 150,
+          "raw_opportunity_cost": 900
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Porcelain",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 2960
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 2100,
+      "derived_net_value_added_home_coins": 860,
+      "workload_units": 162,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 54,
+      "worker_plus_player_seconds_at_level_4": 32.400000000000006,
+      "player_alone_seconds": 81,
+      "e_mode_fixed_seconds_at_100_percent": 108,
+      "e_mode_fixed_seconds_at_120_percent": 90,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
+    },
+    {
+      "recipe_id": "rubber-duck",
+      "item": "Rubber Duck",
+      "facility": "Crafting Table",
+      "facility_tier": 6,
+      "inputs": [
+        {
+          "item": "Natural Rubber",
+          "quantity": 3,
+          "raw_unit_sell_value": 370,
+          "raw_opportunity_cost": 1110
+        }
+      ],
+      "outputs": [
+        {
+          "item": "Rubber Duck",
+          "quantity": 1,
+          "sell_value_batch_home_coins": 1540
+        }
+      ],
+      "raw_input_opportunity_cost_home_coins": 1110,
+      "derived_net_value_added_home_coins": 430,
+      "workload_units": 81,
+      "required_ability_level": 3,
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 27,
+      "worker_plus_player_seconds_at_level_4": 16.200000000000003,
+      "player_alone_seconds": 40.5,
+      "e_mode_fixed_seconds_at_100_percent": 54,
+      "e_mode_fixed_seconds_at_120_percent": 45,
+      "unlock_gates": [],
+      "net_value_note": "Subtracts only the supported Co-op Store opportunity value of the raw inputs; excludes labor, power, facility capital, storage/hauling and any unpriced intermediate costs.",
+      "confidence": "HIGH CONFIDENCE",
+      "source_urls": [
+        "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+        "https://aniimotools.dev/systems/recipes/"
+      ]
     }
   ],
   "facility_stock_capacity_by_level": {
