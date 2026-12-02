@@ -147,3 +147,15 @@ Mineral Sand is not an eighth Mine recipe. Its [Metabot item record](https://met
 ## Additional formula-job omissions
 
 Metabot's individual facility pages show dashes in the job column for all 16 Phonolfactory Table recipes, as well as all 10 Well and 20 Bouncy Brew Keg recipes, while the AniimoVerse staffing guide lists Perfumery for Phonolfactory and Water for Well/Bouncy. Keep those formula job fields unresolved until current in-game Ability Distribution panels are captured.
+
+
+## Exact reconciliation of the 215 job memberships
+
+Metabot's 263 recipe rows and its 215 displayed job memberships can now be reconciled at the extraction-row level:
+
+- 263 recipe rows = 211 rows with at least one job value + 52 rows with a dash in the job field.
+- 215 job memberships = 211 job-bearing rows + 4 additional memberships from multi-job recipes.
+- The 4 extra memberships are on Farmland Wheat (Grass + Dark), Captain Spud (Earth + Grass + Dark) and Quick Wheat (Grass + Dark).
+- The 52 dash rows are Farmland 5, Woodland 1, Well 10, Bouncy Brew Keg 20 and Phonolfactory Table 16.
+
+Therefore, 263 − 215 = 48 is not a missing-recipe deficit; it is 52 dash rows offset by 4 extra memberships. A dash is a source-field state, not proof that the in-game recipe requires no worker. The AniimoVerse facility-wide guide lists Water/Perfumery for several of these facilities, so the actual game Ability Distribution remains unresolved for those rows.
