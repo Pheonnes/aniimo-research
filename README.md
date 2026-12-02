@@ -26,7 +26,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Complete Held Item catalogue — 28 equipment types](docs/aniimo/held-item-catalog.md)
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
-- [Complete facility index](docs/homeland/foundations/facility-index.md)
+- [Complete facility index](docs/homeland/facilities/README.md)
 - [HPF-1 production intelligence milestone](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md)
 - [HPF-1A canonical recipe catalogue & dependency graph milestone](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
 - [HPF-1B primary resource systems catalogue & yield baselines](docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md)
@@ -39,6 +39,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Aniimo roster census and dataset reconciliation](docs/aniimo/roster-census.md)
 - [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md)
 - [26 November 2026 patch impact](docs/version-history/2026-11-26-patch-impact.md)
+- [Season 1 → Season 2 transition and December 1 hotfix delta](docs/version-history/2026-12-02-season-transition-and-hotfix.md)
 
 ## Evidence and change-control policy
 
