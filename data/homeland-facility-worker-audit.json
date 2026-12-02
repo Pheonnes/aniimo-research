@@ -111,6 +111,54 @@
       "collection_handbook_items": 414,
       "rv_levels": 22,
       "work_abilities": 13
+    },
+    "taxonomy_reconciliation": {
+      "status": "CONFLICTING EVIDENCE",
+      "functional_family_count": 29,
+      "recipe_bearing_families": 23,
+      "aniimoverse_membership": {
+        "url": "https://www.aniimoverse.com/guides/homeland",
+        "auxiliary_families": [
+          "Storage Unit",
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp",
+          "Crackle Generator + Crackle Power Pole"
+        ],
+        "aniimo_facility": [
+          "Hatchinator"
+        ],
+        "note": "Generator and Power Pole are grouped as one functional power-network family."
+      },
+      "aniimoguide_membership": {
+        "url": "https://aniimoguide.com/homeland/facilities",
+        "non_recipe_entries": [
+          "Crackle Generator",
+          "Crackle Power Pole",
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp",
+          "Hatchinator"
+        ],
+        "omitted_component": "Storage Unit",
+        "note": "Generator and Power Pole are counted separately; Storage Unit is not in the displayed 29-name catalogue."
+      },
+      "dailyaniimo_membership": {
+        "url": "https://dailyaniimo.com/homeland/facilities",
+        "non_recipe_entries": [
+          "Hatchinator",
+          "Cooling Unit",
+          "Heat Furnace",
+          "Sunlamp",
+          "Crackle Generator",
+          "Crackle Power Pole"
+        ],
+        "omitted_component": "Storage Unit",
+        "note": "Generator and Power Pole are counted separately; Storage Unit is covered in wider Homeland logistics guidance."
+      },
+      "named_component_union_count": 30,
+      "union_calculation": "23 recipe-bearing facilities + Storage Unit + Heat Furnace + Cooling Unit + Sunlamp + Crackle Generator + Crackle Power Pole + Hatchinator = 30 named components.",
+      "conclusion": "The 29 total is not a canonical 29-name physical-object list. It is a functional-family grouping whose membership changes by source taxonomy."
     }
   },
   "worker_model": {
@@ -360,18 +408,6 @@
     },
     {
       "facilities": [
-        "Crackle Generator",
-        "Crackle Power Pole"
-      ],
-      "jobs": [
-        "Lightning"
-      ],
-      "stages": [
-        "Power generation and distribution"
-      ]
-    },
-    {
-      "facilities": [
         "Storage Unit"
       ],
       "jobs": [
@@ -380,15 +416,45 @@
       "stages": [
         "Moving completed stacks to Home storage"
       ]
+    },
+    {
+      "facilities": [
+        "Crackle Generator"
+      ],
+      "jobs": [
+        "Lightning"
+      ],
+      "stages": [
+        "Generating electrical supply; requires Power Module"
+      ]
+    },
+    {
+      "facilities": [
+        "Crackle Power Pole"
+      ],
+      "jobs": [],
+      "stages": [
+        "Distributing generator power; no separate Aniimo work ability identified"
+      ]
+    },
+    {
+      "facilities": [
+        "Hatchinator"
+      ],
+      "jobs": [],
+      "stages": [
+        "Egg incubation on a real-time timer; no worker ability identified"
+      ]
     }
   ],
   "findings": [
-    "29 vs 23 facility scope is provisionally explained: AniimoGuide's broader 29 includes six auxiliary/Aniimo facilities without recipe counts; the 23 recipe-bearing families align with Metabot's 23 recipe facilities.",
+    "The 29 functional-family count and the 23 recipe-bearing count are useful category totals, but the source membership is not identical: AniimoVerse includes Storage Unit and groups Generator + Power Pole as one family, while AniimoGuide/Daily Aniimo split Generator and Power Pole and omit Storage Unit from their displayed 29-name lists. The union contains 30 named components. Facility roles must be profiled individually; do not treat the category count as a complete operational model.",
     "AniimoGuide's 23 displayed facility counts sum to 262, one below Metabot's 263 facility recipes. Different data builds and update dates may contribute; exact missing recipe is unidentified.",
     "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
     "Metabot's eight displayed job-group counts sum to 215 ability memberships, not 263 unique recipe rows. Farmland alone demonstrates the unit mismatch: 26 recipe rows, 25 displayed job memberships, with some rows assigned multiple jobs and others showing no job. Do not interpret 48 as a missing-row deficit.",
     "Staffing must be modeled by exact form and selected recipe, not only species or facility.",
-    "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect."
+    "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect.",
+    "Facility-level research shows distinct production, logistics, environment, electrical and incubation roles. Storage requires Hauling; Heat Furnace requires Fire; Cooling Unit requires Ice; Sunlamp requires Light; only Crackle Generator requires Lightning within the power network; Power Poles distribute power without a separate worker assignment; Hatchinator uses an egg timer rather than worker workload."
   ],
   "sources": [
     {
@@ -409,19 +475,23 @@
     }
   ],
   "next_actions": [
+    "Use data/homeland-facility-function-catalog.json as the facility-level baseline; validate every facility/component's function, dependencies, unlocks, staffing and automation against recipe rows and current client evidence.",
     "Diff the 263 Metabot recipe rows against the 262 AniimoGuide per-facility sum by output, inputs, unlock level and job.",
     "Identify why Metabot job groups sum to 215 rather than 263.",
     "Inspect AniimoVerse's 783 and 640 formula datasets to identify their different scopes.",
     "Extract all 261 exact-form worker profiles and 13 abilities.",
-    "Capture RV unlocks, recipe levels, ingredients, outputs, workloads, power and hauling rules."
+    "Capture RV unlocks, recipe levels, ingredients, outputs, workloads, power and hauling rules.",
+    "Resolve environmental support summary counts against itemized formula rows: current guide summary says Heat 9/Cooling 7/Sunlamp 5 while tables list 10/8/8 distinct output names."
   ],
   "derived_reconciliation": {
     "evidence_policy": "Recent community sources updated within six months are usable evidence when scope/date/build are captured; conflicts narrow the question and do not halt unrelated calculations.",
     "facility_scope": {
       "broad_functional_facility_families": 29,
       "recipe_bearing_facilities": 23,
-      "confidence": "HIGH",
-      "interpretation": "29 is the functional family scope; 23 is the recipe-bearing subset. Auxiliary facilities serve nearby production and do not each own a recipe list."
+      "confidence": "CONFLICTING",
+      "interpretation": "The 29 family total and 23 recipe-bearing subset are useful source groupings, but membership differs by taxonomy. AniimoVerse includes Storage Unit and groups Generator + Power Pole as one functional family; AniimoGuide and Daily Aniimo list Generator and Power Pole separately and omit Storage Unit. The source union contains 30 named components. Use the new facility-by-facility catalogue, not the total alone, to model operational roles.",
+      "named_component_union_count": 30,
+      "status": "CONFLICTING EVIDENCE"
     },
     "recipe_count_units": [
       {
@@ -546,5 +616,13 @@
       "remaining_caveat": "The discrepancy is resolved at the displayed count/row level; a direct game-client capture is still not available."
     },
     "job_count_interpretation": "Do not subtract 215 from 263. A recipe can require multiple jobs, and some rows display no job. Farmland has 26 recipe rows but 25 job memberships, proving the units are not a simple one-to-one row census."
+  },
+  "facility_function_catalogue": {
+    "path": "data/homeland-facility-function-catalog.json",
+    "documentation": "docs/homeland-facility-function-catalog.md",
+    "functional_families": 29,
+    "recipe_bearing_families": 23,
+    "named_components": 30,
+    "status": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS"
   }
 }
