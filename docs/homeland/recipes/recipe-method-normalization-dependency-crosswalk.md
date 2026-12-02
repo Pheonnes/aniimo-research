@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 2 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 1 material processor + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
@@ -1066,5 +1066,24 @@ Phonolfactory Table is source-level lifecycle complete. Its 16-formula catalogue
 Gate B remaining: **2 material processors + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/ ; https://aniimoplay.com/homeland/facilities/phonolfactory-table ; https://aniiland.pages.dev/field-library/recipes-crafting ; https://www.aniimopocket.com/items/phonolfactory-table-level-7/ ; https://aniimocamp.com/library/system-recipes/.
+
+Last updated: 2026-12-02.
+
+
+## Woodworking Bench — source-level closure and RV wood-chain checkpoint — 2026-12-02
+
+Woodworking Bench is source-level lifecycle complete. AniimoTools (in-game checked 27 Nov), AniimoPlay build 1.1.3846247, Aniimo Camp and Wikily agree on the four current formulas: Rough Lumber (Wood Block ×8, 34 work), Standard Planks (Rough Lumber ×8, 34), Laminated Beams (Standard Planks ×8, 41) and Densified Timber Component (Laminated Beams ×4, 41). Required Artisanship is Lv2 for the first two and Lv3 for the latter two; Energetic adds 20% staffed efficiency.
+
+Facility progression is RV6/10/14/18; upgrade costs 4,200/16,300/75,000/340,000; power 15/30/45/60; 20-item storage; E-mode RV12; placement 1/2/3/4 from RV6/10/14/18. E-mode is 27s at 100% grid supply and 22.5s at 120%. Four Level4 benches draw 240 power.
+
+The full RV6→22 material conversion requirement is 929,470 Rough Lumber, 115,570 Standard Planks, 13,940 Laminated Beams and 2,910 Densified Timber Components: 1,061,890 Bench batches and 7,435,760 Wood Blocks if all inputs are produced from scratch. Level6 Woodland yields 122 Wood Blocks per 40-minute cycle; at 21 plots, theoretical maximum is 2,562 per cycle (64.05/min). This is a theoretical feedstock ceiling, not a guaranteed live rate.
+
+No source-listed Co-op Store sale price was found for the four processed wood products. Do not assume they are unsellable or worth zero; live client verification remains open. Full-buffer behavior, hauling capacity and sustained 120% power with four benches also remain live checks.
+
+The current global reconciliation remains **65/83 localized; 18 unresolved**. Woodworking Bench adds no new Camp source-row difference. Phonolfactory's six Level7 rows remain candidate-only and excluded.
+
+Gate B remaining: **1 material processor + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/woodworking-bench/ ; https://aniimotools.dev/systems/homeland/stations/woodland/ ; https://aniimotools.dev/systems/homeland/rv-levels/ ; https://aniimoplay.com/homeland/facilities ; https://aniimocamp.com/library/system-recipes/ ; https://wikily.gg/aniimo/homeland-furniture/woodworking-bench/.
 
 Last updated: 2026-12-02.
