@@ -599,7 +599,7 @@ Last updated: 2026-12-02.
 
 The RV2 bootstrap is now resolved. **Prologue: The Wondrous RV** awards Wood Block ×5 at the “Collect your RV” step, before the RV2 upgrade. RV2 consumes ×3 and leaves ×2. After RV2, Plot 2 returns ×40; RV3 consumes ×25 and Plot 3 then returns ×80. This leaves ×97 before RV4, so the RV4 Wood Block ×100 gate has a residual deficit of **×3**, not ×5. The phased table and Wood chain duration were corrected; the combined four-source JIT floor remains 114.60 days to two decimals.
 
-A separate Home Quest, **Clear the Plot** (festival-ground debris step in “Moonlight, Harvest, and Gathering”), awards Wood Block ×1,000 and Mineral Sand ×500. This is not the numbered Plot 2–16 clearance refund. It is a conditional one-time quest reward, and its availability timing is not established, so it remains excluded from the baseline. If claimed before the relevant gates, it reduces cumulative raw material requirements by 1,000 Wood Blocks and 500 Mineral Sand. World pickups, variable Home Order rewards and finite 1:1 Resource Exchange options are also documented as optional sources, not baseline production.
+A separate Home Quest, **Clear the Plot** (festival-ground debris step in “Moonlight, Harvest, and Gathering”), awards Wood Block ×1,000 and Mineral Sand ×500. This is not the numbered Plot 2–16 clearance refund. It is a conditional one-time quest reward, and it is a post-RV20 optional reward, so it remains excluded from the baseline. If claimed before the relevant gates, it reduces cumulative raw material requirements by 1,000 Wood Blocks and 500 Mineral Sand. World pickups, variable Home Order rewards and finite 1:1 Resource Exchange options are also documented as optional sources, not baseline production.
 
 Corrected baseline raw-material totals for the four-source RV21/RV22 scenario:
 - Net Wood Blocks: 7,411,933 (recursive woodworking chain + direct RV2–6 costs − plot refunds − Prologue ×5).
@@ -611,5 +611,17 @@ Source links:
 - Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
 - Wood Block source register: https://aniimo.gg/item/wood-block/
 - Mineral Sand source register: https://www.aniimo.gg/item/mineral-sand/
+
+Last updated: 2026-12-02.
+
+
+## Clear the Plot quest availability bound — 2026-12-02
+
+The one-time Home Quest reward of Wood Block ×1,000 and Mineral Sand ×500 is now bounded to the post-RV20 part of progression. The quest belongs to “Moonlight, Harvest, and Gathering,” which follows “The World Inside the RV”; that chapter's final milestone asks for RV20 with an Aniimo. Therefore this reward cannot fund RV2–20 gates. If claimed before RV21/RV22, it can offset raw inputs for those final processed-material requirements. In the baseline rate model, allocating the 1,000 Wood Blocks to RV21 and 500 Mineral Sand to RV22 saves approximately 24 minutes total; this does not change the rounded baseline because the reward remains excluded from the 114.60-day headline.
+
+Sources:
+- The World Inside the RV, final RV20 milestone and next chapter: https://aniimo.guide/en/quests/the-world-inside-the-rv
+- Moonlight, Harvest, and Gathering: https://aniimo.guide/en/quests/moonlight-harvest-and-gathering
+- Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
 
 Last updated: 2026-12-02.
