@@ -6,10 +6,24 @@ Stage-based player guidance, first-clear optimization, currency priorities and e
 - [Pathfinder Challenges — encounter and reward optimization](pathfinder-challenges.md)
 - [Currencies and resource economy](currency-economy.md)
 
+## Current research baseline — 2026-12-01
+
+- Current patch baseline: official November 26 update; Season 2 is announced for December 10 and is not yet live as of this snapshot.
+- Progression gates, event windows and qualitative difficulty changes are taken from the official November 26 notice.
+- Pathfinder levels/rewards and currency prices are community-database/guide transcriptions unless explicitly identified as official.
+- Current Isles Pathfinder replacement levels remain unknown because the official update confirms reductions but does not publish per-trainer values.
+- Currency values such as Primegy cap/regeneration and Glimmer shop prices are dated guide values and require live-client confirmation before precise optimization.
+
 ## Research principles
 
 - Separate Pathfinder Safaris from Aniimo EXP and advancement materials.
 - Distinguish first-clear rewards from repeatable farming.
-- Clear title-scaled regular Pathfinders before promotion when feasible.
-- Never claim a fastest EXP route without timed, repeatable wall-clock trials.
+- Clear title-scaled regular Pathfinders before promotion when feasible; do not apply this rule to fixed-level Elite encounters.
+- Track Elite badge status, fixed-level/high-end classification and Besauce Fragment eligibility as separate fields.
+- Never claim a fastest EXP or currency route without timed, repeatable wall-clock trials and a complete reward/input ledger.
 - Preserve pre-patch values as historical when an official update changes mechanics but omits replacement numbers.
+- Keep upcoming Season 2 content separate from currently obtainable content until release verification.
+
+## Latest changes
+
+The December 1 audit reconciled the 9 badge-holding Elite count against an 11-name fixed-level/high-end Pathfinder list, added the official November 26 progression gates and limited-time Fantasy Resonance acquisition route, and added conditional Primegy arithmetic plus currency-token taxonomy rules. See the individual records for evidence and unresolved questions.
