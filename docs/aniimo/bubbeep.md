@@ -28,14 +28,14 @@ The 450 block is the newer dated community transcription and is the current work
 
 | Skill | Section | Type | Might | EP | Cooldown | Evidence |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| Ripples of Floating Duckweed | Combat | Grass Support / healing | 0 | 15 | 20s | PARTIALLY VERIFIED |
+| Ripples of Floating Duckweed | Combat | Grass Physical (AniimoWiki.dev) / Grass Support (AniimoGuide) | 0 | 15 | 20s | CONFLICTING EVIDENCE |
 | Baa Bubble Wave | Combat | Water Magical / shield support | 50 | 20 | 10s | CONFLICTING EVIDENCE |
-| ATK | Innate | Grass Magical ranged | 6 | 0 | 0.3s | PARTIALLY VERIFIED |
+| ATK | Innate | Grass Magical ranged | 6 | 0 | 0.3s (0.1s historical) | CONFLICTING EVIDENCE |
 
 - Ripples of Floating Duckweed heals allies in its moving area over 6s; Energy Full doubles the listed healing from 12% to 24% of caster Max HP.
 - Baa Bubble Wave damages targets and shields allies along its path for 10s; Energy Full doubles the listed shield from 7% to 14% of caster Max HP.
 - The older AniimoVerse label set calls these two skills **Baa-Baa Healbubb** and **Baa-Baa Sweetbubb**. The newer names are retained as current working labels because AniimoGuide and AniimoWiki.dev agree on them.
-- BREAK units conflict: AniimoGuide prints raw BREAK values (25 for Baa Bubble Wave and 0.8 for ATK), while older AniimoVerse data prints percentage values. The record leaves `break_percent` null rather than converting unlike units.
+- BREAK units conflict: AniimoGuide prints raw BREAK values (25 for Baa Bubble Wave and 0.8 for ATK), while older AniimoVerse data prints percentage values. The record leaves `break_percent` null rather than converting unlike units. Ripples is classified as Grass Physical by AniimoWiki.dev but Grass Support by AniimoGuide. ATK cooldown is 0.3s in the newer sources versus 0.1s in the 2026-09-21 snapshot.
 
 ## Trait and mobility conflicts
 
@@ -68,6 +68,27 @@ AniimoVerse's Bubbeep page lists seven stages and 21 training levels. Training m
 The 21 training-level rewards repeat the same ladder within each stage: ATK +10/BREAK +5; P.DEF +5/M.DEF +5; HP +320/REGEN +8; P.DEF +5/M.DEF +5; ATK +10/BREAK +5; HP +320/REGEN +8. Dewdrop Crystal costs by level are ×20, ×25, ×30, ×40, ×50 and ×60.
 
 **Do not apply a universal Resonance gate table.** Coraliz and Emberpup profiles each list gates 35/35/40/50/60/65, while Bubbeep's profile lists 25/35/45/50/55/60. AniimoWiki.dev's abbreviated Bubbeep summary gives Stage 6/7 gates 60/65, so the per-species values remain conflicting pending in-client confirmation.
+
+
+## Aniilog research goals and Field Notes
+
+AniimoWiki.dev reports **16 research milestones worth 160 points**. Research levels 1–4 each grant one additional accessory slot.
+
+| Research goal | Milestone thresholds | Points per milestone | Total |
+| --- | --- | ---: | ---: |
+| Defeat Bubbeep | 5, 10, 20, 40 defeats | 10 | 40 |
+| Defeat Bubbeep using a Lightning skill | 1, 2, 5, 10 defeats | 10 | 40 |
+| Complete the evolution of Bubbeep | 1, 2, 4, 8 evolutions | 10 | 40 |
+| Catch Bubbeep | 2, 5, 10, 20 catches | 10 | 40 |
+
+Field Notes listed on the profile:
+
+| Clue | Unlock task | Field Note title |
+| --- | --- | --- |
+| Where Do Those Drifting Bubbles Come From? | Take a photo of Bubbeep blowing bubbles | Bubble Maker |
+| Let’s Soak Up the Sun Together! | Blend in among sun-bathing Bubbeep | Photosynthesis |
+
+These progression and Field Note values are single-source community transcription, PARTIALLY VERIFIED; no in-client capture was available.
 
 ## Provenance
 
