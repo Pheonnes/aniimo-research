@@ -259,3 +259,30 @@ The 27-station count excludes Storage Unit, Crackle Power Pole and Hatchinator. 
 ### Sunlamp placement limit conflict
 
 AniimoVerse's 2026-11-14 guide says one Sunlamp per Homeland. AniimoTools' page checked in-game 2026-11-27 reports placement limits of 1 at RV9, 2 at RV13 and 3 at RV19. The newer source is more recent, but the current client must settle the conflict; do not hard-code a one-lamp cap.
+
+
+## Production outputs versus environmental support — clarified 2026-12-02
+
+The three climate/light stations are **not product-producing facilities**. Heat Furnace, Cooling Unit and Sunlamp have no recipe outputs, no harvest outputs and no saleable-item production. They are staffed environmental-support stations whose job is to create the local condition required by selected production formulas.
+
+| Support station | Environmental function | Worker requirement | Output items |
+| --- | --- | --- | --- |
+| Heat Furnace | Warm / Scorching temperature | Fire Lv.1 | None |
+| Cooling Unit | Cool / Freeze temperature | Ice Lv.1–2 | None |
+| Sunlamp | Artificial light | Light Lv.1 | None |
+
+AniimoTools' current station pages report 9×9 coverage and that each station is active only while its required worker is assigned. The placement cap for Sunlamp remains conflicting: AniimoTools reports 1 at RV9, 2 at RV13 and 3 at RV19; AniimoVerse reports one per Homeland. Keep both values until checked in the current client.
+
+### What “100% efficiency” means for Farmland and Woodland
+
+Farmland and Woodland must be treated as formula-specific environmental production systems. The correct condition is the one listed for the selected crop/tree output; there is no single temperature or light setting that makes every plot optimal. Some formulas require Warm/Scorching, others Cool/Freeze, and some require Sunlamp light. Some formulas have no environmental requirement. If a required condition is missing, reported speed penalties or a hard stop may apply depending on the formula. The support station changes the local condition; it does not perform planting, watering, harvesting, collecting, logging or reclaiming.
+
+The 100% target therefore means: **all environmental conditions required by that specific formula are satisfied within effective support coverage**. It does not mean every plot should be heated, cooled and illuminated simultaneously, and it does not imply an increase to item yield beyond the formula's stated output.
+
+### Production facility baseline and output-catalogue boundary
+
+The 23 recipe-bearing facilities remain grouped by actual role: 9 raw/Aniimo-material production, 12 materials processing and 2 item-production facilities. Their current known output names are recorded in the structured JSON under production_outputs. The lists are a baseline of named outputs, not yet a certified exhaustive recipe export: Quick/Electric variants, all input quantities, batch yields, unlock levels and per-recipe worker stages still require row-level reconciliation. Do not treat a count of output names as a recipe count.
+
+The other named components have distinct non-production roles: Storage Unit transfers completed stacks (Hauling); Crackle Generator creates power and Power Poles distribute it; Hatchinator incubates eggs. These components also have no recipe-product outputs.
+
+**Sources checked:** [AniimoTools crops and facilities](https://aniimotools.dev/systems/homeland/crops-and-facilities/) (facility list, current plot outputs, environmental station section and station placement); [AniimoTools Heat Furnace](https://aniimotools.dev/systems/homeland/stations/heat-furnace/); [Cooling Unit](https://aniimotools.dev/systems/homeland/stations/cooling-unit/); [Sunlamp](https://aniimotools.dev/systems/homeland/stations/sunlamp/); [AniimoVerse Homeland guide](https://www.aniimoverse.com/guides/homeland) (facility environmental mechanics); [AniimoVerse staffing guide](https://www.aniimoverse.com/guides/homeland-staffing) (support-station work abilities). Evidence remains provisional pending current-client checks of condition thresholds, coverage edges and Sunlamp placement limit.
