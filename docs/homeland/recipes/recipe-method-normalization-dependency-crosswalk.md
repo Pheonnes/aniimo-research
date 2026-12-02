@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** The named station contributions now localize 57 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row differences; 26 remain unresolved. Contributions: Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18), and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
+**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize 59 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row differences; 24 remain unresolved. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18) and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked and are not added to the net total.
 
 ## 1. Scope and source-count reconciliation
 
@@ -326,13 +326,13 @@ Last updated: 2026-12-02.
 
 ## Bouncy Brew Keg — station-level source-native row reconciliation — 2026-12-02
 
-This comparison localizes a further 6 of the 83 AniimoTools/Aniimo Camp method-row difference.
+This comparison localizes a further **8 of the 83** AniimoTools/Aniimo Camp method-row difference; the earlier six-row count is superseded.
 
 | Source | Current identities / rows | Interpretation |
 |---|---:|---|
 | AniimoTools Bouncy Brew Keg | 20 recipe identities | Six facility levels through RV22; three Level 6 formulas are included |
 | AniimoPlay Bouncy Brew Keg | 20 recipe identities | Independent build 1.1.3846247 snapshot; same six-level ladder and 20 identities |
-| AniimoCamp Home Recipes | 17 identities visible in the captured station section | Lists rows through Level 5 and their Electric alternatives; captured section ends after Orange Flower Dew |
+| AniimoCamp Home Recipes | 16 identities visible in the captured station section | Lists rows through Level 5 and their Electric alternatives; captured section ends after Orange Flower Dew |
 
 ### Three Level 6 / RV22 identities absent from the captured AniimoCamp section
 
@@ -340,7 +340,7 @@ This comparison localizes a further 6 of the 83 AniimoTools/Aniimo Camp method-r
 2. Red Sorghum Rice Drink — Sorghum Fermented Mash ×1.
 3. Sugar Core Sweet Cone — Sweet Cone ×2 + Agave Syrup ×1.
 
-Each identity has a Normal and Electric method in the AniimoTools/AniimoPlay data. The three missing identities therefore account for 6 method rows in the current source comparison.
+Each identity has a Normal and Electric method in AniimoTools/AniimoPlay. Four identities are absent from the captured Camp section—Gleam Fruit Nectar plus the three Level 6/RV22 recipes—accounting for **8 method rows**, not six.
 
 This is classified as a bounded source-capture coverage gap, not proof that Aniimo Camp's underlying dataset intentionally excludes the recipes. The visible page may be stale, filtered or incompletely rendered; retain the limitation until a refreshed full capture confirms the rows.
 
@@ -360,7 +360,7 @@ Last updated: 2026-12-02.
 |---|---:|---|
 | AniimoTools Bouncy Brew Keg | 20 recipe identities / 40 method rows | Six facility levels through RV22; Normal and Electric methods |
 | AniimoPlay Bouncy Brew Keg | 20 recipe identities | Independent build 1.1.3846247 snapshot; same six-level ladder and 20 identities |
-| AniimoCamp Home Recipes | 17 identities visible / 34 method rows | Captured section ends after Level 5; Normal and Electric alternatives are separate rows |
+| AniimoCamp Home Recipes | 16 identities visible / 32 method rows | Captured section ends after Level 5; Normal and Electric alternatives are separate rows |
 
 ### Three Level 6 / RV22 identities absent from the captured AniimoCamp section
 
@@ -368,7 +368,7 @@ Last updated: 2026-12-02.
 2. **Red Sorghum Rice Drink** — Sorghum Fermented Mash ×1; Level 6, RV22.
 3. **Sugar Core Sweet Cone** — Sweet Cone ×2 + Agave Syrup ×1; Level 6, RV22.
 
-Each identity has Normal and Electric execution rows in AniimoTools/AniimoPlay. The three omitted identities therefore account for **6 method rows** in the source comparison. AniimoCamp's Blazing Stove and Bouncy Brew Keg sections both stop at a listed top power of 75, while AniimoTools/AniimoPlay show the Level 6 top power of 90; this is consistent with missing RV22-tier data in the captured AniimoCamp view.
+AniimoCamp omits four identities from its accessible Keg section: Gleam Fruit Nectar plus the three Level 6/RV22 formulas. Each has Normal and Electric execution rows, accounting for **8 method rows**, not six. AniimoCamp's Blazing Stove and Bouncy Brew Keg sections both stop at a listed top power of 75, while AniimoTools/AniimoPlay show the Level 6 top power of 90; this is consistent with missing RV22-tier data in the captured AniimoCamp view.
 
 This is classified as a bounded source-capture coverage gap, not proof that AniimoCamp's underlying dataset intentionally excludes the recipes. The visible page may be stale, filtered or incompletely rendered; retain the limitation until a refreshed full capture confirms the rows.
 
@@ -514,7 +514,7 @@ The three identities each have Normal and Electric execution rows in AniimoTools
 
 Current net method-row count reconciliation:
 - Blazing Stove: 10 rows.
-- Bouncy Brew Keg: 6 rows.
+- Bouncy Brew Keg: 8 rows (corrected from 6; four identities absent from the captured Camp section).
 - Pickling Jar: 2 rows.
 - Jukebox Dryer: 4 rows.
 - Joy Wheel Loom: 2 rows.
@@ -872,3 +872,28 @@ Sources:
 
 Last updated: 2026-12-02.
 
+
+
+## Bouncy Brew Keg — corrected source capture, seasonal tier and power reconciliation — 2026-12-02
+
+The earlier Bouncy Brew Keg comparison incorrectly counted 17 visible AniimoCamp identities and six missing method rows. A fresh recount shows **16 visible identities** in the captured station section: Toasted Rice Green Tea, Wheat Tea, Apple Juice, Potato Kvass, Strawberry Juice, Sugarcane Juice, Ginseng Water, Grape Juice, Grape Lemon Drink, Walnut Milk, Coconut Cooler, Cranberry Juice, Agave Drink, Coconut Cocoa, Hot Cocoa and Orange Flower Dew.
+
+Four identities are absent from the accessible Camp section: **Gleam Fruit Nectar** plus the three Level 6/RV22 formulas **Cocoa Sweet Cone**, **Red Sorghum Rice Drink** and **Sugar Core Sweet Cone**. Each has Normal and Electric execution methods, so Bouncy Brew Keg contributes **8 method rows**, not six. This supersedes the earlier count. It is a bounded accessible-section capture gap, not proof of an underlying database omission.
+
+### Gleam Fruit Nectar tier
+
+Gleam Fruit Nectar consumes Memory Lanternfruit ×8 and Plain Fresh Water ×8. AniimoPlay and Aniiland classify it as Level 2 / Magical Night; AniimoTools places it in its Level 1 section. Use Level 2 as the working tier based on the two-source agreement, while retaining the AniimoTools section placement as an unresolved source-label conflict. Formula Notes are an unlock requirement, not a batch ingredient.
+
+### Electric power ceiling and timer basis
+
+AniimoCamp's captured Keg section lists top power 75; AniimoTools (page dated 28 Nov, in-game checked 27 Nov) and AniimoPlay (build 1.1.3846247) list Level 6 draw 90. Use 90 as the current working value and record 75 as a stale/incomplete capture conflict.
+
+AniimoTools distinguishes grid supply rate in its derived timer table: 135 work = 1m48s at 100% and 1m30s at 120%; 243 work = 2m42s at 100% and 2m15s at 120%; 405 work = 4m30s at 100% and 3m45s at 120%. AniimoPlay's published 1m48s / 2m42s / 4m30s values align with the 100% baseline; its page notes up to 20% faster at full efficiency. AniimoCamp's rounded 2m / 3m / 5m values are also consistent with rounding the 100% baseline. Do not treat the 120%-versus-100% figures as a disagreement. Stopwatch verification remains open.
+
+### Corrected global total
+
+The corrected station contribution is Bouncy Brew Keg 8. Before Well, named station contributions total 55 (Blazing Stove 10 + Bouncy Brew Keg 8 + Pickling Jar 2 + Jukebox Dryer 4 + Joy Wheel Loom 2 + Tidewhisper Sandcastle 2 + Carousel Mill 8 + Starfall Hammock 1 + Crafting Table 18). Adding Well's four missing method rows gives **59 of 83 localized; 24 remain unexplained**. Source counts remain 468 AniimoTools rows versus 385 AniimoCamp rows; this is row-difference localization, not a deduplicated formula total. Phonolfactory's six Level 7 candidate rows remain excluded; symmetric identity conflicts remain separately tracked.
+
+Sources: AniimoTools Bouncy Brew Keg (https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/); AniimoPlay Bouncy Brew Keg (https://aniimoplay.com/homeland/facilities/bouncy-brew-keg); AniimoCamp Home Recipes (https://aniimocamp.com/library/system-recipes/); Aniiland cooking and processing recipes, Planner 3.1.7 (https://aniiland.wintira.win/field-library/recipes-cooking).
+
+Last updated: 2026-12-02.
