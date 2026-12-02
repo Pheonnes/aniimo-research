@@ -85,7 +85,7 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(counts["metabot_facility_recipe_rows"], 263)
         self.assertEqual(counts["aniimocamp_recipe_method_rows"], 385)
         self.assertIn("Captain Spud", counts["reconciliation"])
-        self.assertIn("standard and Electric", counts["normalized_units"])
+        self.assertIn("normal and Electric", counts["normalized_units"])
 
     def test_farmland_water_ability_conflict_is_preserved(self):
         farmland = next(f for f in self.data["facilities"] if f["facility_id"] == "farmland")
