@@ -389,8 +389,7 @@
         "Cherry Blossom",
         "Apple",
         "Cocoa",
-        "Orange Flower",
-        "Wood Blocks"
+        "Orange Flower"
       ],
       "required_abilities": [
         "Grass",
@@ -478,8 +477,8 @@
       "byproducts": [
         {
           "item": "Wood Block",
-          "source": "Woodland recipe output side-product",
-          "note": "Each Woodland recipe row yields Wood Blocks alongside its primary plant/tree output; quantities vary by recipe and facility level."
+          "source": "Secondary output of Woodland recipes",
+          "note": "Each Woodland recipe row yields Wood Block alongside its primary plant/tree output; quantity varies by recipe and facility level."
         }
       ],
       "aniimotools_level_details": {
@@ -530,6 +529,11 @@
           "Willow Wood and Bamboo use Earth/Grass/Water/Dark; Lemon uses Earth/Grass/Water; Walnut requires Sunlamp; temperature-gated tree crops have recipe-specific Heat/Cooling conditions."
         ],
         "byproduct": "Wood Block; quantities vary by recipe."
+      },
+      "byproduct_evidence": {
+        "status": "PARTIALLY VERIFIED",
+        "source": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+        "data_checked": "2026-11-27"
       }
     },
     {
@@ -588,16 +592,27 @@
       "byproducts": [
         {
           "item": "Mineral Sand",
-          "source": "Mine in Home; also Dirt Mound exploration",
-          "note": "Metabot item page quotes the game description: byproducts produced by Mines in your Home."
+          "source": "Secondary output of each Mine recipe; also obtainable from Dirt Mounds",
+          "quantities_by_level": [
+            3,
+            16,
+            32,
+            56,
+            86,
+            122,
+            165
+          ],
+          "note": "The current AniimoTools Mine table lists Mineral Sand alongside the seven primary outputs; Metabot's item record describes it as a Mine byproduct."
         }
       ],
       "byproduct_evidence": {
         "status": "PARTIALLY VERIFIED",
-        "source": "https://metabot.gg/en/aniimo/items/mineral-sand",
-        "source_build": "1.0.3634150",
-        "updated": "2026-10-05",
-        "source_text_scope": "Metabot item page attributes Mineral Sand to Mine byproduct and Dirt Mound exploration."
+        "sources": [
+          "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "https://metabot.gg/en/aniimo/items/mineral-sand"
+        ],
+        "source_build": "AniimoTools in-game data checked 2026-11-27; Metabot item record build 1.0.3634150",
+        "note": "Mineral Sand is yielded alongside each Mine recipe's primary output and can also be obtained from Dirt Mounds."
       },
       "aniimotools_recipe_rows": 7,
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
@@ -608,7 +623,96 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Playful"
+      "aniimotools_personality": "Playful",
+      "facility_level_details": {
+        "level_unlock_rv": [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21
+        ],
+        "output_storage_capacity_by_level": [
+          120,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "recipe_primary_outputs": [
+          "Rock×6",
+          "Clay×10",
+          "Shell×6",
+          "Copper Ore×5",
+          "Quartz Ore×4",
+          "Gem×2",
+          "Silver Ore×2"
+        ],
+        "mineral_sand_byproduct_by_level": [
+          3,
+          16,
+          32,
+          56,
+          86,
+          122,
+          165
+        ],
+        "work_amount_by_level": [
+          900,
+          2250,
+          2250,
+          2700,
+          2700,
+          2700,
+          2700
+        ],
+        "recommended_earth_level_by_recipe": [
+          1,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        "power_draw_watts_by_level": [
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210
+        ],
+        "place_limit": "2 at RV3 to 10 at RV19",
+        "work_rate_per_minute": {
+          "required_level_1": [
+            60,
+            90,
+            120,
+            150
+          ],
+          "required_level_2": [
+            45,
+            75,
+            105,
+            135
+          ],
+          "required_level_3": [
+            30,
+            60,
+            90,
+            120
+          ]
+        },
+        "empty_food_bowl_multiplier": 0.2,
+        "personality": "Playful +20% work efficiency",
+        "source": "https://aniimotools.dev/systems/homeland/stations/mine/"
+      }
     },
     {
       "facility_id": "well",
@@ -3000,7 +3104,33 @@
     },
     "assigned_workers_leave_field_roster": true,
     "food_effect": "The current staffing guide says an unfed worker's workload contribution falls to 20% of normal; food is therefore a throughput condition, not merely a convenience.",
-    "source_url": "https://www.aniimoverse.com/guides/homeland-staffing"
+    "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+    "work_rate_by_required_ability_level": {
+      "level_1": [
+        60,
+        90,
+        120,
+        150
+      ],
+      "level_2": [
+        45,
+        75,
+        105,
+        135
+      ],
+      "level_3": [
+        30,
+        60,
+        90,
+        120
+      ],
+      "unit": "work units per minute for Aniimo worker levels 1–4"
+    },
+    "empty_food_bowl_multiplier": 0.2,
+    "player_assist": {
+      "amount": "120 work units per minute added to the assigned Aniimo's work on most steps",
+      "caveat": "The source says most steps; do not apply to every facility or E-mode timer without verification."
+    }
   },
   "recipe_count_context": {
     "metabot_facility_recipe_rows": 263,
