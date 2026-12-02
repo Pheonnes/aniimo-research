@@ -113,7 +113,9 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         mine = next(f for f in self.data["facilities"] if f["facility_id"] == "mine")
         self.assertIn("Silver Ore", mine["output_examples"])
         self.assertNotIn("Mineral Sand", mine["output_examples"])
-        self.assertIn("Mineral Sand", mine["unresolved_input_question"])
+        self.assertIsNone(mine["unresolved_input_question"])
+        self.assertEqual(mine["byproducts"][0]["item"], "Mineral Sand")
+        self.assertIn("Dirt Mound", mine["byproducts"][0]["source"])
 
     def test_e_mode_has_fixed_time_and_still_needs_hauling(self):
         power = self.data["power_system"]
@@ -121,6 +123,17 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertTrue(power["e_mode_time_model"]["hauling_still_required"])
         self.assertEqual(power["generator_level_details"][4]["lightning_level_for_full_output"], 3)
         self.assertEqual(len(power["eligible_facility_ids"]), 16)
+
+    def test_formula_job_dashes_are_not_silently_promoted_to_no_worker(self):
+        woodland = next(f for f in self.data["facilities"] if f["facility_id"] == "woodland")
+        well = next(f for f in self.data["facilities"] if f["facility_id"] == "well")
+        bouncy = next(f for f in self.data["facilities"] if f["facility_id"] == "bouncy-brew-keg")
+        phono = next(f for f in self.data["facilities"] if f["facility_id"] == "phonolfactory-table")
+        self.assertFalse(woodland["formula_ability_evidence"]["metabot_recipe_rows_show_water"])
+        self.assertFalse(woodland["formula_ability_evidence"]["metabot_recipe_rows_show_earth"])
+        self.assertEqual(well["formula_ability_evidence"]["metabot_recipe_rows_with_no_job"], 10)
+        self.assertEqual(bouncy["formula_ability_evidence"]["metabot_recipe_rows_with_no_job"], 20)
+        self.assertEqual(phono["formula_ability_evidence"]["metabot_recipe_rows_with_no_job"], 16)
 
 
 if __name__ == "__main__":
