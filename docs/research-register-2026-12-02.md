@@ -292,3 +292,27 @@ Sources:
 - [AniimoGuide — Whisperwake Isles, updated 2026-11-30](https://aniimo.guide/en/guides/whisperwake-isles-what-to-do) (1.1 client-file map extraction dated 2026-11-30).
 - [Sargeeva — Aniimo badge guide source data](https://github.com/sargeeva/aniimo-guides/blob/main/badges/index.html) (badge data from 2026-10-30 build).
 - [Official Nov 26 update notice](https://www.aniimo.com/newslist/detail/100312) (published 2026-11-23; deployed 2026-11-26).
+## Reefish base-form dossier — 2026-12-02
+
+Added the fifth structured detailed Aniimo record: Whisperwake No.001 Reefish. The record captures Earth/Water, Lumin, REGEN; base stats HP83, ATK82, DEF/P.DEF75, M.DEF79, REGEN84, BREAK50 (total 453); separate AniimoVerse Level-60 projection; Base Magic Attack 66; two forms; Earth/Water Homeland Lv1; Swim Lv1; two combat skills plus innate ATK; habitats; evolution; seven Resonance stages/21 Star-Ups; 16 Aniilog research milestones/160 points; and one Field Note.
+
+The record remains **CONFLICTING EVIDENCE**. Key source differences retained rather than flattened:
+- 453 current six-stat model versus AniimoRun's historical 486 P.ATK/M.ATK model.
+- Coral Cluster Reef (fixed 4 EP per Earth teammate) versus Overcharged Coral (4–6 EP, REGEN scaling).
+- Coral Thicket / Quicksand Trap (Stun 3s, 18s cooldown) versus Coral Trap / Quicksand Slam (Imprisonment 2s, 10s cooldown).
+- Coraliz evolution at Lv53 versus Lv57.
+- Rainstorm versus Rainfall form naming.
+- Reefish profile Resonance gates 25/35/45/50/55/60 versus the generic guide example 35/35/40/50/60/65.
+- AniimoVerse profile numbering No.084 versus Whisperwake roster No.001.
+
+AniimoGuide and AniimoWiki.dev independently report the 453 base-stat total. AniimoVerse's Level-60 projection is stored separately and not treated as a base-stat table. No direct client capture was available. The individual dossier includes all 21 Star-Up rows, stage costs and per-source conflicts.
+
+Sources: [AniimoGuide — Reefish](https://aniimoguide.com/aniidex/reefish) (build 1.1.3846247; checked 2026-10-29); [AniimoWiki.dev — Reefish](https://aniimowiki.dev/aniimo/reefish/); [AniimoVerse — Reefish](https://www.aniimoverse.com/aniilog/reefish); [AniimoRun historical snapshot](https://aniimo.run/aniimo/reefish) (2026-09-21); [AniimoVerse Resonance guide](https://www.aniimoverse.com/guides/resonance) (updated 2026-09-19).
+
+### Coverage recalculation — 2026-12-02
+
+Detailed Aniimo record coverage is now **5/265 = 1.89%** (2 PARTIALLY VERIFIED; 3 CONFLICTING EVIDENCE; 0 VERIFIED). This remains a detailed-record existence metric only, not overall project completion. Aniilog index transcription remains **124/124 = 100%**, while row-level identity reconciliation remains IN PROGRESS. The 18 guide-only records remain separately tracked and excluded from the 265 denominator.
+
+### Validation invariant
+
+The repository validator now cross-checks the actual structured record count, denominator, rounded percentage and per-status counts against data/research-completion.json. Regression tests fail if the coverage tracker drifts from the record dataset.

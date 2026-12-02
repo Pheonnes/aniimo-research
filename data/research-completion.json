@@ -5,9 +5,9 @@
   "metric_policy": {
     "headline_metric": "detailed_aniimo_record_coverage",
     "formula": "number of Aniimo with a structured detailed record / expanded catalogue target",
-    "numerator": 4,
+    "numerator": 5,
     "denominator": 265,
-    "percent": 1.51,
+    "percent": 1.89,
     "rounding": "two decimal places",
     "interpretation": "Conservative detailed-record existence proxy only; it is not a percentage for overall project completion. Verification quality is tracked separately.",
     "exclusions": [
@@ -19,12 +19,12 @@
   },
   "measured_coverage": {
     "expanded_catalogue_target": 265,
-    "detailed_aniimo_records_created": 4,
-    "detailed_record_coverage_percent": 1.51,
+    "detailed_aniimo_records_created": 5,
+    "detailed_record_coverage_percent": 1.89,
     "detailed_records_by_status": {
       "PARTIALLY VERIFIED": 2,
       "VERIFIED": 0,
-      "CONFLICTING EVIDENCE": 2
+      "CONFLICTING EVIDENCE": 3
     },
     "aniilog_index_source_rows_transcribed": 124,
     "aniilog_index_source_rows_reported": 124,
@@ -47,22 +47,22 @@
     {
       "workstream": "Detailed Aniimo records",
       "status": "IN PROGRESS",
-      "evidence": "4 structured detailed records: Coraliz and Emberpup are PARTIALLY VERIFIED; Bubbeep and Gachapus are CONFLICTING EVIDENCE. Gachapus No.012 now includes six base stats, six skill entries with explicit section conflicts, two forms, Home abilities, trait/mobility alternatives, evolution/habitat, seven Resonance stages/21 levels, six research goals/15 milestones/180 points in one source and three Field Notes. Detailed-record coverage is 4/265 = 1.51%; record existence is separate from verification quality."
+      "evidence": "5 structured detailed records: Coraliz and Emberpup are PARTIALLY VERIFIED; Bubbeep, Gachapus and Reefish are CONFLICTING EVIDENCE. Reefish No.001 adds six base stats (453 total), a separate Level-60 projection, three skills, trait/mobility, two forms, habitats, disputed evolution gate, seven Resonance stages/21 levels, 16 research milestones/160 points and one Field Note. Detailed-record coverage is 5/265 = 1.89%; record existence remains separate from verification quality."
     },
     {
       "workstream": "Stats, elements, skills, traits and mobility",
       "status": "IN PROGRESS",
-      "evidence": "Gachapus's six base stats total 506 across the publisher-hosted official wiki and current community databases; an older 519 snapshot is retained. Conflicts include Bubble Gachapon +60% vs +80%, Rigged Draw +125% vs +200%, Super Jackpot +25% vs +30% and cost/section labels, Spit vs Gust mobility, Gamma vs Nova stage, and conflicting weight ranges. No direct client capture."
+      "evidence": "Reefish adds an independently repeated 453 base-stat block (HP83, ATK82, DEF/P.DEF75, M.DEF79, REGEN84, BREAK50) but retains a 486 historical model under a different P.ATK/M.ATK taxonomy. Its Level-60 projection is stored separately. Trait name/effect and both combat-skill names/effects/cooldowns conflict across current community databases; no direct client capture."
     },
     {
       "workstream": "Evolution and habitats",
       "status": "IN PROGRESS",
-      "evidence": "Coraliz, Emberpup and Bubbeep details remain as recorded. Gachapus is Popapus's evolution at Aniimo level 57 using Wave Stone ×1 (Flux Crystal substitute), with Basic and Prismana forms in Crescent Bay; Prismana Flow is listed for the Prismana form. Exact spawn coordinates are not yet transcribed."
+      "evidence": "Reefish is listed in Crescent Bay and Rosy Mirelands; its Rainstorm/Rainfall alternate is Earth-only and rain-gated in one source. Coraliz evolution is reported at Lv53 by AniimoVerse and Lv57 by AniimoWiki.dev. Exact spawn coordinates and current client gate remain unverified."
     },
     {
       "workstream": "Resonance Training",
       "status": "IN PROGRESS",
-      "evidence": "Per-Aniimo stage data captured for Coraliz, Emberpup, Bubbeep and Gachapus. Gachapus has seven stages/21 training levels with gates 35/35/40/50/60/65; its AniimoVerse page labels the stage material Freeze Stone while the per-stage cost rows list Wave Stone. Keep the material conflict visible and do not apply a universal gate table."
+      "evidence": "Per-Aniimo stage tables now exist for Coraliz, Emberpup, Bubbeep, Gachapus and Reefish. Reefish's profile lists gates 25/35/45/50/55/60 and Loam Stone ×1–6 with Phenomena Crystal at stages 6–7; AniimoVerse's generic example lists 35/35/40/50/60/65. Keep profile-specific tables and generic guide claims separate pending client capture."
     },
     {
       "workstream": "Patch history",
@@ -87,12 +87,12 @@
     {
       "workstream": "Validation and regression",
       "status": "IN PROGRESS",
-      "evidence": "Detailed-record validation now constrains provenance source_type values to the source schema vocabulary; official_wiki is added as a distinct source class, and legacy detail-record source labels are normalized. Regression tests cover Gachapus's six base stats, skill-section taxonomy, known conflicts, seven Resonance stages/21 levels, and the recalculated 4/265 coverage. Fresh Actions run will be inspected after commit."
+      "evidence": "Added a cross-dataset invariant that checks detailed-record count, expanded denominator, rounded coverage percentage and per-status counts against data/aniimo-detail-records.json. Added Reefish regression coverage for six-stat total, skill section classification, form/evolution conflicts, 7 Resonance stages/21 levels and research progression. Existing Safari and skill-census checks remain."
     },
     {
       "workstream": "Aniimo species, forms and Aniilog",
       "status": "IN PROGRESS",
-      "evidence": "Identity-first foundation remains 124/124 Aniilog source rows transcribed (86 main roster, 29 Whisperwake, 9 special/additional); identity reconciliation is incomplete. Four detailed records now exist: Coraliz, Emberpup, Bubbeep and Gachapus (Whisperwake No.012; Basic and Prismana forms). Coverage is 4/265 = 1.51%; the 18 guide-only records remain separately tracked."
+      "evidence": "Identity-first foundation remains 124/124 Aniilog source rows transcribed (86 main roster, 29 Whisperwake, 9 special/additional); identity reconciliation is incomplete. Five detailed records now exist: Coraliz, Emberpup, Bubbeep, Gachapus and Reefish (Whisperwake No.001; Basic and Rainstorm/Rainfall forms). Coverage is 5/265 = 1.89%; 18 guide-only records remain separately tracked."
     },
     {
       "workstream": "Event-limited Homeland recipe availability",
@@ -127,7 +127,7 @@
     {
       "workstream": "Aniilog research goals and Field Notes",
       "status": "PARTIALLY VERIFIED",
-      "evidence": "Bubbeep's 16 milestones/160 points and two Field Notes remain PARTIALLY VERIFIED. Gachapus sources conflict: AniimoVerse reports 15 milestones/180 points across six topics and three Field Notes; AniimoGuide/AniimoWiki.dev report 14 milestones/160 points across five goals. Preserve both snapshots pending in-client capture."
+      "evidence": "Bubbeep's 16/160 and Gachapus's conflicting 15/180 versus 14/160 snapshots remain recorded. Reefish adds 16 milestones/160 points across four goals, four research levels each granting one accessory slot, and the Epidermis Field Note (photograph a buried Reefish). No in-client capture."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."

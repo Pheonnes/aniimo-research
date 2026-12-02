@@ -1688,6 +1688,398 @@
         }
       ],
       "notes": "This is the fourth structured detailed Aniimo record and counts as record existence only; top-level status is CONFLICTING EVIDENCE because several mechanics and classifications disagree across sources. Current six base stats total 506 and are consistent across the publisher-hosted official wiki, AniimoGuide and AniimoWiki.dev; an older 2026-09-21 Aniimo.cc snapshot reports 519 and is retained as historical evidence. Other unresolved conflicts: stage Gamma (AniimoWiki.dev) versus Nova (AniimoGuide/AniimoVerse); Bubble Gachapon bonus +60% versus +80%; Rigged Draw +125% versus +200%; Super Jackpot Basic Attack bonus +25% versus +30% and cost/classification differences; Spit/Swim versus Gust mobility; weight 23.4–34.93 kg versus 42.85–288.68 kg; and AniimoVerse's 15/180 six-topic research progression versus AniimoGuide/AniimoWiki.dev's 14/160 five-goal summary. AniimoVerse labels the Resonance stage material Freeze Stone while its individual stage cost rows list Wave Stone. AniimoVerse's page header says 5 skills and its Basic Form list omits Shadow Bubble; AniimoWiki.dev marks Shadow Bubble as a Prismana Form unlock, but the publisher-hosted wiki also displays it on the Basic Form page. Keep form scope and section labels explicit; do not force a single count. No in-client screenshot or direct client replication was available."
+    },
+    {
+      "record_id": "aniilog-reefish-basic-2026-12-02",
+      "name": "Reefish",
+      "scope": "base",
+      "status": "CONFLICTING EVIDENCE",
+      "source_identity": {
+        "source_number": "Whisperwake No.001",
+        "source_scope": "aniimoverse_aniilog_whisperwake_roster"
+      },
+      "elements": [
+        "Earth",
+        "Water"
+      ],
+      "stage": "Lumin",
+      "role": "REGEN",
+      "stats": {
+        "base_stats": {
+          "hp": 83,
+          "atk": 82,
+          "p_def": 75,
+          "regen": 84,
+          "m_def": 79,
+          "break": 50
+        },
+        "observed_snapshots": [
+          {
+            "level": 60,
+            "capability_awakening_count": 0,
+            "innate_potential": null,
+            "values": {
+              "hp": 4815,
+              "atk": 154,
+              "p_def": 131,
+              "regen": 143,
+              "m_def": 138,
+              "break": 255
+            },
+            "status": "PARTIALLY VERIFIED"
+          }
+        ]
+      },
+      "base_magic_attack": 66,
+      "homeland_abilities": [
+        {
+          "ability": "Earth",
+          "level": 1
+        },
+        {
+          "ability": "Water",
+          "level": 1
+        }
+      ],
+      "traits": [
+        {
+          "name": "Coral Cluster Reef / Overcharged Coral",
+          "effect": "Source conflict. AniimoWiki.dev and AniimoGuide name Coral Cluster Reef and report 4 EP restored per Earth-type teammate on entry, cooldown 15s. AniimoVerse names Overcharged Coral and reports 4–6 EP per Earth-type teammate, scaling by +0.40 per 100 REGEN, cooldown 15s.",
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Swim Lv.1",
+          "effect": "Swimming 1 mobility ability.",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "field_data": {
+        "height_m": null,
+        "weight_kg": "23.4–34.93",
+        "gender": "Male / Female",
+        "sleep_period": null,
+        "behavioral_natures": []
+      },
+      "skills": [
+        {
+          "name": "Coral Thicket",
+          "section": "combat",
+          "skill_type": "Earth Physical · Abnormal Status",
+          "description": "Creates a patch of Coral Thicket in front for 5s. It deals damage to targets every second and applies 1 stack of Earth Debuff. AniimoVerse instead lists Coral Trap with the same general damage-over-time and Earth Debuff function.",
+          "might": 67,
+          "ep_cost": 20,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 1,
+          "scaling": [],
+          "status": "CONFLICTING EVIDENCE"
+        },
+        {
+          "name": "Quicksand Trap",
+          "section": "combat",
+          "skill_type": "Earth Physical · Control",
+          "description": "Creates quicksand ahead, dealing damage and applying Stun for 3s. AniimoVerse instead lists Quicksand Slam, applying Imprisonment for 2s with a 10s cooldown.",
+          "might": 28,
+          "ep_cost": 20,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 18,
+          "scaling": [],
+          "status": "CONFLICTING EVIDENCE"
+        },
+        {
+          "name": "ATK",
+          "section": "innate",
+          "skill_type": "Earth Physical · Melee",
+          "description": "Wields the power of earth to attack targets at close range.",
+          "might": 6,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 0.3,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Reefish (Basic Form)",
+          "form_type": "Basic",
+          "elements": [
+            "Earth",
+            "Water"
+          ],
+          "stage": "Lumin",
+          "homeland_abilities": [
+            {
+              "ability": "Earth",
+              "level": 1
+            },
+            {
+              "ability": "Water",
+              "level": 1
+            }
+          ],
+          "acquisition": {
+            "method": [
+              "Wild catch"
+            ],
+            "earliest_known_gate": null,
+            "rv_requirement": null,
+            "story_or_title_requirement": null,
+            "region_or_weather_requirement": "Crescent Bay and Rosy Mirelands",
+            "event_or_reward_requirement": null,
+            "status": "PARTIALLY VERIFIED"
+          }
+        },
+        {
+          "name": "Reefish (Rainstorm Form; also labelled Rainfall Form)",
+          "form_type": "Rainstorm",
+          "elements": [
+            "Earth"
+          ],
+          "stage": "Lumin",
+          "homeland_abilities": [
+            {
+              "ability": "Earth",
+              "level": 1
+            }
+          ],
+          "acquisition": {
+            "method": [
+              "Wild catch"
+            ],
+            "earliest_known_gate": null,
+            "rv_requirement": null,
+            "story_or_title_requirement": null,
+            "region_or_weather_requirement": "Crescent Bay; Rainy weather; exact sub-area/coordinate not captured",
+            "event_or_reward_requirement": null,
+            "status": "CONFLICTING EVIDENCE",
+            "status_label": "Rainstorm/Rainfall naming differs between current community databases"
+          }
+        }
+      ],
+      "evolution": [
+        {
+          "from": "Reefish Basic Form",
+          "to": "Coraliz Basic Form",
+          "requirements": [
+            "Aniimo level 53 (AniimoVerse profile)",
+            "Aniimo level 57 (AniimoWiki.dev profile)"
+          ],
+          "materials": [
+            "Loam Stone ×1"
+          ],
+          "status": "CONFLICTING EVIDENCE"
+        },
+        {
+          "from": "Reefish Rainstorm/Rainfall Form",
+          "to": "Coraliz Rainfall Form",
+          "requirements": [
+            "Aniimo level 53 (AniimoVerse profile)",
+            "Aniimo level 57 (AniimoWiki.dev profile)",
+            "Rainy weather"
+          ],
+          "materials": [
+            "Loam Stone ×1"
+          ],
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "habitats": [
+        "Crescent Bay",
+        "Rosy Mirelands"
+      ],
+      "resonance_training": {
+        "stage_count": 7,
+        "level_count": 21,
+        "training_material": "Whisperwake Isles Dewdrop Crystal",
+        "stage_material": "Loam Stone",
+        "stage_substitute": "Flux Crystal",
+        "stages": [
+          {
+            "stage": 1,
+            "unlock": "Open from the start",
+            "stage_bonus": null,
+            "stage_costs": [],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20"
+            ]
+          },
+          {
+            "stage": 2,
+            "unlock": "Aniimo level 25",
+            "stage_bonus": "ATK/BREAK/HP +2%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×20",
+              "Loam Stone ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25"
+            ]
+          },
+          {
+            "stage": 3,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +2%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×25",
+              "Loam Stone ×2"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30"
+            ]
+          },
+          {
+            "stage": 4,
+            "unlock": "Aniimo level 45",
+            "stage_bonus": "ATK/BREAK/HP +1",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×30",
+              "Loam Stone ×3"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×40"
+            ]
+          },
+          {
+            "stage": 5,
+            "unlock": "Aniimo level 50",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +1",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×40",
+              "Loam Stone ×4"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×50"
+            ]
+          },
+          {
+            "stage": 6,
+            "unlock": "Aniimo level 55",
+            "stage_bonus": "Six Potentials +1",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×50",
+              "Loam Stone ×5",
+              "Phenomena Crystal ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Whisperwake Isles Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×50",
+              "Level 6: HP +320; REGEN +8; Whisperwake Isles Dewdrop Crystal ×60"
+            ]
+          },
+          {
+            "stage": 7,
+            "unlock": "Aniimo level 60",
+            "stage_bonus": "Six Potentials +2",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×60",
+              "Loam Stone ×6",
+              "Phenomena Crystal ×2"
+            ],
+            "level_rewards": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "aniimoguide-reefish-aniidex",
+          "url": "https://aniimoguide.com/aniidex/reefish",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": "1.1.3846247",
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Whisperwake No.001 identity, Earth/Water, Lumin, REGEN, 453 base-stat total and six values",
+            "Basic and Rainstorm forms; Crescent Bay and Rosy Mirelands habitats",
+            "Coral Cluster Reef trait, two combat skills and innate ATK",
+            "Homeland Earth Lv1 and Water Lv1",
+            "16 research milestones/160 points and four research goals"
+          ],
+          "limitations": "Community database; page says values were checked against game data build 1.1.3846247 on 2026-10-29. No live-client capture was available in this run; exact evolution gate not exposed in the accessed page."
+        },
+        {
+          "source_id": "aniimowiki-dev-reefish",
+          "url": "https://aniimowiki.dev/aniimo/reefish/",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "453 base stats and six-value breakdown",
+            "Rainfall Form name, Earth-only alternate typing, rainy condition and habitat notes",
+            "Level 57 Coraliz evolution gate",
+            "Coral Cluster Reef, Coral Thicket, Quicksand Trap and innate attack values",
+            "Homeland Earth/Water Lv1, research goals and the Epidermis Field Note"
+          ],
+          "limitations": "Unofficial community database with no displayed publication date or direct client evidence; some names and effects conflict with AniimoVerse."
+        },
+        {
+          "source_id": "aniimoverse-reefish-aniilog",
+          "url": "https://www.aniimoverse.com/aniilog/reefish",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Level-60 stat projection and Base Magic Attack 66",
+            "Overcharged Coral trait wording and REGEN scaling",
+            "Coral Trap and Quicksand Slam names/effects/costs/cooldowns",
+            "Rainstorm Form and Level 53 evolution gate",
+            "Seven Resonance stages and 21 levels with Reefish-specific gates/materials"
+          ],
+          "limitations": "Unofficial community database. Displayed stat values are a Level-60 projection, not base stats. Profile numbering No.084 differs from the Whisperwake No.001 roster numbering used by AniimoGuide; several skill, trait and evolution fields conflict with other sources."
+        },
+        {
+          "source_id": "aniimorun-reefish-legacy-snapshot",
+          "url": "https://aniimo.run/aniimo/reefish",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": "2026-09-21",
+          "status": "CONFLICTING EVIDENCE",
+          "supports": [
+            "Historical six-stat snapshot totalling 486 with P.ATK/M.ATK fields",
+            "Historical trait/skill and Resonance snapshot"
+          ],
+          "limitations": "Search-result extraction only; page could not be opened during this run. Its 486 stat model uses a different field taxonomy from the 453 HP/ATK/BREAK/DEF/M.DEF/REGEN block and is preserved as a historical competing snapshot, not merged."
+        },
+        {
+          "source_id": "aniimoverse-resonance-system-guide",
+          "url": "https://www.aniimoverse.com/guides/resonance",
+          "source_type": "community_guide",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": "2026-09-19",
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "General seven-stage/21-Star-Up Resonance framework",
+            "Shared guide-level gates and stage bonuses for its example profile",
+            "Distinction between Resonance and Capability Awakening"
+          ],
+          "limitations": "General system guide uses a different example Aniimo and gives gates 35/35/40/50/60/65; do not override Reefish's individual profile table, which lists 25/35/45/50/55/60."
+        }
+      ],
+      "notes": "The 453 base-stat block is independently repeated by AniimoGuide and AniimoWiki.dev (HP 83, ATK 82, P.DEF/DEF 75, M.DEF 79, REGEN 84, BREAK 50). AniimoRun preserves a 486 historical model with P.ATK/M.ATK fields; do not silently normalize or combine the two taxonomies. AniimoVerse's Level-60 projection (HP 4,815; ATK 154; P.DEF 131; REGEN 143; M.DEF 138; BREAK 255; total 5,636) is stored separately from base stats, with Base Magic Attack 66 kept as its own field. Trait naming/effect differs (Coral Cluster Reef fixed 4 EP versus Overcharged Coral 4–6 EP and REGEN scaling). Skill names/effects differ (Coral Thicket/Quicksand Trap with Stun 3s and 18s cooldown versus Coral Trap/Quicksand Slam with Imprisonment 2s and 10s cooldown). Evolution gate differs (Lv.53 versus Lv.57). The alternate form is called Rainstorm by AniimoGuide/AniimoVerse and Rainfall by AniimoWiki.dev; its element is Earth rather than the Basic Form's Earth/Water. AniimoVerse's profile Resonance gates (25/35/45/50/55/60) differ from its generic Resonance guide (35/35/40/50/60/65); retain both and require direct in-client verification before declaring one universal. AniimoVerse lists the legacy main-roster No.084, while the Whisperwake regional roster lists No.001. No exact spawn coordinates or direct client captures were available."
     }
   ]
 }

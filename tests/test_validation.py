@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_safari_patch_table, validate_skill_count_reconciliation, validate_status_values
+from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_research_completion, validate_safari_patch_table, validate_skill_count_reconciliation, validate_status_values
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -139,11 +139,42 @@ class RepositoryDataTests(unittest.TestCase):
             "Aniimo level 50", "Aniimo level 55", "Aniimo level 60"
         ])
         coverage = json.loads((ROOT / "data/research-completion.json").read_text(encoding="utf-8"))
-        self.assertEqual(coverage["metric_policy"]["numerator"], 4)
+        self.assertEqual(coverage["metric_policy"]["numerator"], 5)
         self.assertEqual(coverage["metric_policy"]["denominator"], 265)
-        self.assertEqual(coverage["metric_policy"]["percent"], 1.51)
-        self.assertEqual(coverage["measured_coverage"]["detailed_records_by_status"]["CONFLICTING EVIDENCE"], 2)
+        self.assertEqual(coverage["metric_policy"]["percent"], 1.89)
+        self.assertEqual(coverage["measured_coverage"]["detailed_records_by_status"]["CONFLICTING EVIDENCE"], 3)
         self.assertEqual(coverage["measured_coverage"]["aniilog_index_source_rows_transcribed"], 124)
+
+    def test_reefish_record_preserves_full_profile_and_source_conflicts(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        reefish = next(row for row in data["records"] if row["name"] == "Reefish")
+        self.assertEqual(reefish["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(sum(reefish["stats"]["base_stats"].values()), 453)
+        self.assertEqual(reefish["base_magic_attack"], 66)
+        self.assertEqual(len(reefish["skills"]), 3)
+        self.assertEqual([skill["section"] for skill in reefish["skills"]], ["combat", "combat", "innate"])
+        self.assertEqual(reefish["resonance_training"]["stage_count"], 7)
+        self.assertEqual(reefish["resonance_training"]["level_count"], 21)
+        self.assertEqual([stage["unlock"] for stage in reefish["resonance_training"]["stages"]][1:], [
+            "Aniimo level 25", "Aniimo level 35", "Aniimo level 45",
+            "Aniimo level 50", "Aniimo level 55", "Aniimo level 60"
+        ])
+        self.assertEqual(reefish["research_progression"]["total_milestones"], 16)
+        self.assertEqual(reefish["research_progression"]["total_points"], 160)
+        self.assertEqual(len(reefish["field_notes"]), 1)
+        self.assertGreaterEqual(len(reefish["sources"]), 5)
+        self.assertEqual(validate_aniimo_detail_records(data), [])
+
+    def test_research_completion_validator_rejects_stale_coverage(self):
+        completion = json.loads((ROOT / "data/research-completion.json").read_text(encoding="utf-8"))
+        records = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        self.assertEqual(validate_research_completion(completion, records), [])
+        broken = json.loads(json.dumps(completion))
+        broken["metric_policy"]["numerator"] = 4
+        broken["metric_policy"]["percent"] = 1.51
+        errors = validate_research_completion(broken, records)
+        self.assertTrue(any("numerator" in error for error in errors))
+        self.assertTrue(any("percent" in error for error in errors))
 
     def test_operational_homeland_labels_do_not_use_research_status_key(self):
         data = json.loads((ROOT / "data/homeland-production-economy.json").read_text(encoding="utf-8"))

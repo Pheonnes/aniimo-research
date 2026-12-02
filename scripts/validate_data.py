@@ -132,6 +132,47 @@ def validate_aniimo_detail_records(payload: object, label: str = "Aniimo detail 
     return errors
 
 
+def validate_research_completion(completion: object, detail_records: object, label: str = "Research completion") -> list[str]:
+    """Keep detailed-record coverage synchronized with the actual record dataset."""
+    errors: list[str] = []
+    if not isinstance(completion, dict):
+        return [f"{label}: expected an object"]
+    if not isinstance(detail_records, dict) or not isinstance(detail_records.get("records"), list):
+        return [f"{label}: detailed Aniimo records dataset is missing or malformed"]
+    records = detail_records["records"]
+    policy = completion.get("metric_policy")
+    measured = completion.get("measured_coverage")
+    if not isinstance(policy, dict) or not isinstance(measured, dict):
+        return [f"{label}: metric_policy and measured_coverage must be objects"]
+    count = len(records)
+    denominator = policy.get("denominator")
+    if not isinstance(denominator, int) or denominator <= 0:
+        return [f"{label}: denominator must be a positive integer"]
+    expected_percent = round(count / denominator * 100, 2)
+    if policy.get("numerator") != count:
+        errors.append(f"{label}: numerator {policy.get('numerator')!r} does not match {count} detailed records")
+    if measured.get("detailed_aniimo_records_created") != count:
+        errors.append(f"{label}: detailed_aniimo_records_created does not match {count} detailed records")
+    if measured.get("expanded_catalogue_target") != denominator:
+        errors.append(f"{label}: expanded catalogue target does not match metric denominator")
+    if policy.get("percent") != expected_percent:
+        errors.append(f"{label}: percent {policy.get('percent')!r} does not match calculated {expected_percent}")
+    if measured.get("detailed_record_coverage_percent") != expected_percent:
+        errors.append(f"{label}: measured detailed-record percent does not match calculated {expected_percent}")
+    actual_status_counts: dict[str, int] = {}
+    for record in records:
+        if isinstance(record, dict):
+            status = record.get("status")
+            actual_status_counts[status] = actual_status_counts.get(status, 0) + 1
+    tracked = measured.get("detailed_records_by_status")
+    if not isinstance(tracked, dict):
+        errors.append(f"{label}: detailed_records_by_status must be an object")
+    else:
+        tracked_nonzero = {key: value for key, value in tracked.items() if value}
+        if tracked_nonzero != actual_status_counts:
+            errors.append(f"{label}: detailed record status counts do not match the structured records")
+    return errors
+
 
 def validate_safari_patch_table(payload: object, label: str = "Safari patch table") -> list[str]:
     """Validate the provisional Lv. 41–54 community table and keep mail payout unknown."""
@@ -245,12 +286,14 @@ def validate_skill_count_reconciliation(payload: object, label: str = "skill cou
 
 def validate_json_files(root: Path = ROOT) -> list[str]:
     errors: list[str] = []
+    loaded_payloads: dict[str, object] = {}
     for path in sorted(root.rglob("*.json")):
         if ".git" in path.parts:
             continue
         try:
             with path.open(encoding="utf-8") as stream:
                 payload = json.load(stream)
+            loaded_payloads[path.name] = payload
             errors.extend(validate_status_values(payload, str(path)))
             if path.name == "aniimo-detail-records.json":
                 errors.extend(validate_aniimo_detail_records(payload, str(path)))
@@ -260,6 +303,8 @@ def validate_json_files(root: Path = ROOT) -> list[str]:
                 errors.extend(validate_skill_count_reconciliation(payload, str(path)))
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{path}: {exc}")
+    if "research-completion.json" in loaded_payloads or "aniimo-detail-records.json" in loaded_payloads:
+        errors.extend(validate_research_completion(loaded_payloads.get("research-completion.json"), loaded_payloads.get("aniimo-detail-records.json")))
     return errors
 
 

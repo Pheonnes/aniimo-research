@@ -82,3 +82,29 @@
 2. Match AniimoTools' 384 and AniimoWiki.dev's 385 records to isolate the additional Support ID.
 3. Continue base-form detailed records using identity-first source mapping; next candidates should be selected where complete skill, habitat, evolution and Resonance data are available.
 4. Continue post-November-26 Whisperwake Pathfinder trainer mapping and the three individual Crescent Bay Legendary challenge audit without reusing pre-patch values as current.
+## Research batch — Reefish full profile and coverage invariant (2026-12-02)
+
+### Structured record 5/265
+- Added Reefish (Whisperwake No.001) with six base stats (453 total), a separate Level-60 projection, Base Magic Attack 66, Earth/Water typing, REGEN role, Basic and Rainstorm/Rainfall forms, trait, mobility, two combat skills plus innate ATK, Homeland abilities, habitats, evolution and Aniilog research.
+- Captured all seven Resonance stages and 21 Star-Ups. Reefish's individual profile gates are 25/35/45/50/55/60; its generic system guide example is 35/35/40/50/60/65. Kept the difference explicit.
+- Preserved source conflicts: 453 vs historical 486 stat model; Coral Cluster Reef vs Overcharged Coral; Coral Thicket/Quicksand Trap vs Coral Trap/Quicksand Slam; Lv53 vs Lv57 evolution; Rainstorm vs Rainfall naming; No.084 vs Whisperwake No.001 numbering.
+- Added 16 research milestones/160 points, four goals, four accessory-slot research levels and the Epidermis Field Note.
+- No direct client evidence was available. Record status: CONFLICTING EVIDENCE.
+
+### Coverage and validation
+- Detailed records: **5/265 = 1.89%** (2 PARTIALLY VERIFIED; 3 CONFLICTING EVIDENCE; 0 VERIFIED).
+- Aniilog index: **124/124 transcribed**; identity reconciliation remains IN PROGRESS; 18 guide-only records remain separate.
+- Added validate_research_completion to ensure actual detail-record count, denominator, percentage and status counts agree with the authoritative tracker.
+- Added regression tests for Reefish's 453 total, skill section taxonomy, Resonance stage count/gates, research progression, and stale coverage values.
+
+### Files
+- data/aniimo-detail-records.json
+- data/research-completion.json
+- docs/aniimo/reefish.md
+- docs/research-register-2026-12-02.md
+- docs/progress/2026-12-02-checkpoint.md
+- scripts/validate_data.py
+- tests/test_validation.py
+
+### Next focus
+Continue identity-first detailed records from the remaining Whisperwake roster, using the same six-stat/skill/form/Resonance extraction standard. Keep Pathfinder post-patch trainer details and the three Crescent Bay Legendary challenge cards blocked until the individual in-game screens or equivalent current evidence are available.
