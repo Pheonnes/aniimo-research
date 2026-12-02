@@ -153,3 +153,44 @@ Source status: third-party community-maintained databases/guides. Their displaye
 Do not convert the 25 examples into a 25-row completed-import count; they are a sample subset. Formal ingestion requires stable source-row identifiers and reconciliation evidence.
 
 Last updated: 2026-12-02.
+
+
+## 8. First-stage direct processing economics — 2026-12-02
+
+Current published Home Coin values support five batch-level raw-to-processed comparisons. These are direct value uplifts, not net profit or Home Coins/hour.
+
+| Chain | Raw inputs | Raw sale-value benchmark | Output | Output sale value | Direct uplift |
+| --- | --- | ---: | --- | ---: | ---: |
+| Wheat → Wheatmeal | 50 Wheat × 1 | 50 | 1 Wheatmeal | 70 | +20 |
+| Rice → Milled Rice | 18 Rice × 10 | 180 | 1 Milled Rice | 240 | +60 |
+| Soybean → Tofu | 16 Soybean × 11 | 176 | 1 Tofu | 230 | +54 |
+| Premium Wheat → Refined Flour | 15 Premium Wheat × 52 | 780 | 1 Refined Flour | 1,260 | +480 |
+| Potato → Potato Chips | 8 Potato × 8 | 64 | 1 Potato Chips | 110 | +46 |
+
+**Formula:** direct processing uplift = processed output sale value − sum(raw input quantities × raw-item sale value). This is the value added by the processing stage before worker opportunity cost, elapsed time, power, facility investment, hauling, storage, and downstream opportunity cost.
+
+| Chain | Uplift as % of raw input value |
+| --- | ---: |
+| Wheatmeal | 40.0% |
+| Milled Rice | 33.3% |
+| Tofu | 30.7% |
+| Refined Flour | 61.5% |
+| Potato Chips | 71.9% |
+
+Do not treat these percentages as profitability rankings. Different chains have different growth timers, crop output per seed, seed prices, worker requirements, work units, Electric timers, downstream demand and byproduct behavior. In particular, raw-item sale value is an opportunity-cost benchmark; seed cost is needed when modelling the full farm cycle, but should not be double-counted when comparing processing against selling the same raw crop.
+
+Source price evidence checked 2 December 2026:
+- Wheat: 1 Home Coin each; Wheatmeal: 70 each — Aniimo Pocket: https://www.aniimopocket.com/items/wheat/ and https://www.aniimopocket.com/items/wheatmeal/
+- Rice: 10 Home Coins each; Milled Rice: 240 each — Daily Aniimo: https://dailyaniimo.com/homeland/items/rice and https://dailyaniimo.com/homeland/items/milled-rice
+- Soybean: 11 Home Coins each; Tofu: 230 each — Aniimo Pocket: https://www.aniimopocket.com/items/soybean/ and https://www.aniimopocket.com/items/tofu/
+- Premium Wheat: 52 Home Coins each; Refined Flour: 1,260 each — Daily Aniimo: https://dailyaniimo.com/homeland/items/premium-wheat
+- Potato: 8 Home Coins each; Potato Chips: 110 each — Aniimo Pocket: https://www.aniimopocket.com/items/potato/ and GameVault: https://aniimo.gamevault.in/en/items/potato-chips/
+
+These are community-maintained sale-value snapshots, not official live-market feeds. Recheck against the in-game Co-op Store before using them for a final optimization decision.
+
+## 9. Progress accounting — economics sample added
+- Direct processing-uplift examples: 5 chains.
+- Formula/sample rows in the preceding cluster: 26 (sample only).
+- Formal row-level ingestion: still 0/468 AniimoTools and 0/385 Aniimo Camp validated rows.
+- Full net Home Coins/hour: not yet calculated; staffing, seed costs, total elapsed cycle, power, hauling and downstream allocation remain incomplete.
+- Last updated: 2026-12-02.
