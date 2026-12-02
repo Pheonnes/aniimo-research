@@ -139,3 +139,10 @@ Priority order: (P0) row-level source import and source crosswalk; (P0) represen
 - Official 26 November update: https://aniimo.com/newslist/detail/100312
 
 Evidence status: source-reported third-party data and calculated schema rules. No live-client verification is claimed.
+
+
+## Source-baseline amendment — 2026-12-02
+
+The 468-row AniimoTools baseline in the original first-pass section is no longer a sole baseline. Aniimo Camp currently lists 385 rows across the same 23 production stations. AniimoTools separately reports 14 family-only, 31 environment, 42 timed and 34 meal-accelerated worked rows; Aniimo Camp reports 11 species-only, 25 environment, 38 timed and 25 meal-accelerated worked rows. AniimoVerse headline/detail remain 783/640. The 83-row AniimoTools/Aniimo Camp gap and the overlapping category differences remain unexplained pending row-level comparison. Retain the original 468 snapshot as source A, add 385 as source B, and do not treat either as the deduplicated unique formula total. The source reconciliation record is authoritative for current comparisons: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md
+
+Last updated: 2026-12-02.
