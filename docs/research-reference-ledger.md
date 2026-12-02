@@ -233,3 +233,9 @@ Sources: [Aniimoplay Oct 31 guide](https://aniimoplay.com/news/aniimo-magical-wo
 The event cutoff has two published time models and must remain CONFLICTING until the client timer is checked. The official 2026-10-27 notice, Aniimoplay and AniimoGuide list 2026-12-10 03:59 on each server's own clock (Europe UTC+0, Americas UTC-4, APAC UTC+8). MOANIIMO instead lists 2026-12-10 09:00 KST and says the UTC+8 game screen shows 07:59:59. AniimoVerse lists 2026-12-09 23:59 UTC as one worldwide instant. AniimoTools gives only the date 2026-12-09. The APAC/UTC models differ by four hours. Use the in-client countdown for the player's server as operational authority.
 
 Sources: [official season notice](https://www.aniimo.com/newslist/detail/100244); [Aniimoplay schedule](https://aniimoplay.com/news/aniimo-magical-wonder-night-guide); [AniimoGuide event page](https://aniimoguide.com/events/magical-night); [MOANIIMO schedule](https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04); [AniimoVerse schedule](https://www.aniimoverse.com/guides/wonder-night-home-season).
+
+### Captain Spud event timing evidence boundary — 2026-12-02
+
+The Spud Buddies event archive lists four planned UTC end slots: 2026-12-09 19:59 twice, 2026-12-10 03:59 and 2026-12-10 07:59. It explicitly says these are planned dates, not a live schedule, and that the slots are probably server regions but the mapping is unconfirmed. AniimoPocket's Sweet Potato Seed page says the seed disappears on December 9 but does not specify server/time. The dataset therefore stores the four slots without assigning them to APAC/Europe/Americas. Use the in-client countdown for the player's server.
+
+Sources: [Spud Buddies event archive](https://aniimo.gamevault.in/en/season/archive/starflash-event-spud-buddies-assemble/); [Sweet Potato Seed](https://www.aniimopocket.com/items/sweet-potato-seed/); [Recipe Note: Sweet Potato](https://www.aniimopocket.com/items/recipe-note-sweet-potato/).
