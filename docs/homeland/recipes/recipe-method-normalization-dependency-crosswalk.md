@@ -512,11 +512,16 @@ Last updated: 2026-12-02.
 
 The three missing identities each have Normal and Electric execution rows in AniimoTools/AniimoPlay, accounting for **6 method rows**. AniimoCamp's captured section stops after Premium Mixed Perfume at Level 6 and reports top Electric power 90; AniimoTools/AniimoPlay include the seventh RV22 level and top power 105. This is consistent with incomplete RV22-tier capture in AniimoCamp, not proof that the underlying dataset intentionally excludes these recipes.
 
-Combined method-row gap localization:
+Current net method-row count reconciliation:
 - Blazing Stove: 10 rows.
 - Bouncy Brew Keg: 6 rows.
-- Phonolfactory Table: 6 rows.
-- **Total localized: 22 of 83; 61 remain unresolved** across other stations.
+- Pickling Jar: 2 rows.
+- Jukebox Dryer: 4 rows.
+- Joy Wheel Loom: 2 rows.
+- Tidewhisper Sandcastle: 2 rows.
+- **Total localized: 26 of 83; 57 remain unresolved** across other stations.
+
+Phonolfactory Table's three Level 7 rows (six Normal/Electric methods) are a capture/display ambiguity and are deliberately **not** counted in the net total until a complete source export confirms whether the underlying AniimoCamp dataset contains them.
 
 Sources:
 - AniimoTools Phonolfactory Table, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/
@@ -550,7 +555,7 @@ Dependency edges:
 - Dried Bean Curd → input Tofu from Carousel Mill.
 - Walnut and Chestnut inputs are Woodland tree outputs; Orange Flower is a Woodland output; Agave is a Farmland output. Keep crop/tree environmental requirements on the source production nodes, not on the dryer processing step.
 
-Updated net method-row reconciliation: 22 of 83 localized; 61 unexplained. Localized: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4. Simmering Pot and Claw Game Cooker identity swaps remain separately tracked (4 symmetric rows each). Phonolfactory source-capture and field conflicts remain uncounted until net omissions are established.
+Updated net method-row reconciliation at the time of the Jukebox Dryer pass: 22 of 83 localized; 61 unexplained. Subsequent Joy Wheel Loom and Tidewhisper Sandcastle passes add four more net rows, bringing the current total to 26 of 83 localized and 57 unexplained. Localized: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4. Simmering Pot and Claw Game Cooker identity swaps remain separately tracked (4 symmetric rows each). Phonolfactory source-capture and field conflicts remain uncounted until net omissions are established.
 
 Sources:
 - AniimoTools: https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/
@@ -604,7 +609,7 @@ Power: AniimoTools/AniimoPlay list Level 5 draw 75; Aniimo Camp lists 60. Retain
 
 Dependency chain: Farmland Agave ×6 → Jukebox Dryer Agave Fiber ×1; Nimbus Bed Wool ×4 → Joy Wheel Loom Woolen Yarn ×1; Joy Wheel Loom Level 5 combines Agave Fiber + Woolen Yarn into Sisal Plush Mat; Crafting Table Level 9 / RV22 combines Sisal Plush Mat + Dried Orange Flower into Orange Flower Scented Mat. Stocking Sisal Plush Mat before RV22 can reduce the late-game wait; throughput depends on crop, dryer, Nimbus Bed and Loom capacity.
 
-Updated net method-row reconciliation: 24 of 83 localized; 59 unexplained. Localized stations: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4, Joy Wheel Loom 2. Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked at 4 rows each. Phonolfactory source-capture/field conflicts remain uncounted.
+Updated net method-row reconciliation at the time of the Joy Wheel Loom pass: 24 of 83 localized; 59 unexplained. The subsequent Tidewhisper Sandcastle pass adds two more net rows, bringing the current total to 26 of 83 localized and 57 unexplained. Localized stations: Blazing Stove 10, Bouncy Brew Keg 6, Pickling Jar 2, Jukebox Dryer 4, Joy Wheel Loom 2. Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked at 4 rows each. Phonolfactory source-capture/field conflicts remain uncounted.
 
 Sources:
 - AniimoTools: https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/
