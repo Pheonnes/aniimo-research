@@ -196,3 +196,26 @@ A separate availability overlay is now recorded in `data/homeland-event-recipe-a
 Sources: [AniimoTools current recipes](https://aniimotools.dev/systems/recipes/); [official season transition notice](https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030); [Magical Wonder Night guide](https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04); [November 5 Season Recipe patch](https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes); [Harvest Moon archive](https://aniiland.wintira.win/field-library/harvest-moon); [Spud Buddies event archive](https://aniimo.gamevault.in/en/season/archive/starflash-event-spud-buddies-assemble/).
 
 Confidence: HIGH for Harvest Moon closure/disabled production and current Magical Wonder Night recipe identities/inputs; PROVISIONAL for post-event note persistence, the two Magical Wonder Night non-shop unlocks and exact regional cutoff reconciliation.
+
+## Event recipe unlocks and source-coverage reconciliation — 2026-12-02
+
+The event availability overlay is now expanded in `data/homeland-event-recipe-availability.json` and `docs/homeland-event-recipe-availability.md`.
+
+### Magical Wonder Night note acquisition resolved
+
+- The Pumpkin God's Journey, Step 3 grants four formula notes: Formula Notes · Magic Pumpkin; Formula Notes - Remembrance Lampfruit (also called Memoryglow Fruit; unlocks Memory Lanternfruit); Formula Notes - Salt-Roasted Pumpkin (unlocks Sea Salt Roasted Pumpkin); Formula Notes - Candied Lanternfruit. The same step grants 100 Weird Jelly Beans.
+- The other seven processing formula notes are one-time Whimsy Shop purchases: six ×80 and Glowfruit Lantern Set ×120, total 600 Weird Jelly Beans.
+- Therefore the two formulas previously not listed among the seven shop notes are not unavailable; they are quest-unlocked. The two seasonal crop formulas are also quest-note gated.
+- Current AniimoTools rows show the nine processing Season Formula recipes at T1 and the two Farmland crop formulas at T5. The November 5 patch says Season Recipes can run at Level 1; do not generalize that statement to overwrite the two crop rows' T5 tier.
+- The crop formulas require Light and Farmland T5. AniimoTools and AniimoVerse both list 40-minute growth; MOANIIMO reports 30 minutes. Retain the conflict pending client timer verification. Plant Growth Tonic accelerates growth.
+
+### Source coverage boundary
+
+- AniimoTools' current 468-row recipe index visibly contains 19 unique event-limited identities: 2 Harvest Moon crops, 6 Harvest Moon dishes, 2 Magical Wonder Night crops and 9 Magical Wonder Night processing formulas. Counting standard and Electric methods separately yields 34 method rows.
+- Captain Spud is a 20th event-limited output in AniimoCamp, Metabot and item/recipe records, but is absent from the current AniimoTools Farmland table. Across reviewed sources the event set therefore has 20 unique outputs and 35 methods when standard/Electric rows are counted separately.
+- AniimoVerse reports five seasonal Farmland growables; they reconcile to Moondew Radish, Waxing Moon Pepper, Magic Pumpkin, Memory Lanternfruit and Captain Spud.
+- Official season-transition notice says Lunar Crops and the Harvest Moon Set will return in future season events, but provides no return date and does not guarantee every processed recipe/note returns.
+
+Sources: [Pumpkin God's Journey quest](https://aniimo.gamevault.in/en/quests/the-pumpkin-gods-journey/); [Salt-Roasted Pumpkin note](https://aniimo.gamevault.in/en/items/formula-notes-salt-roasted-pumpkin/); [Candied Lanternfruit note](https://aniimo.gamevault.in/en/items/formula-notes-candied-lanternfruit/); [Remembrance Lampfruit note](https://www.aniimopocket.com/items/formula-notes-remembrance-lampfruit/); [Magical Wonder Night crop guide](https://www.aniimoverse.com/guides/wonder-night-home-season); [official season transition](https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030).
+
+Confidence: HIGH for quest Step 3 note rewards, seven shop notes and the current AniimoTools event rows; CONFLICTING for crop growth time and Magical Wonder Night cutoff; PROVISIONAL for full completeness across every historical event archive.
