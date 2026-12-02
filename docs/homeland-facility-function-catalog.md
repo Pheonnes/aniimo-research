@@ -22,7 +22,7 @@ A category label such as “auxiliary” does not describe the operational role.
 | --- | --- | --- | --- |
 | Farmland | Seed-based crops, including seasonal crops | Grass, Water, Dark, Earth | Crop-specific stages; some formulas use Grass for the final stage instead of Dark; temperature/light gates apply |
 | Woodland | Trees and plants; fruit, nuts, bark, rubber, timber and Wood Blocks | Grass, Water, Dark, Earth | Temperature/light gates; Wood Blocks feed Woodworking Bench |
-| Mine | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem, Mineral Sand | Earth | Mineral Sand feeds Chimney Kiln; Rock/Clay/Shell feed Aniipod Maker |
+| Mine | Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem, Silver Ore | Earth | Rock/Clay/Shell feed Aniipod Maker; Chimney Kiln needs Mineral Sand, whose acquisition is not represented in Metabot's seven Mine recipe rows |
 | Well | Water grades used by drink and food recipes | Water | Feeds brewing and cooking chains |
 | Nimbus Bed | Wool from Nimbi; Petals from Iris at higher level | Leisure | Exact Aniimo family controls output |
 | Tidewhisper Sandcastle | Sea Salt from Susuta; Pearl from Shelly at higher level | Leisure | Pearl has a Warm condition in the detailed facility source; environment interaction needs row-level validation |
@@ -121,11 +121,20 @@ These are source-level conflicts, not permission to choose whichever value is co
 - Starfall Hammock has two outputs: Star from Celestis and Gold-Speck Cap from Coinwisp. Their reported climate conditions differ (Cool versus Warm).
 - Tidewhisper Sandcastle has Sea Salt from Susuta, Pearl from Shelly, and Sweet Cone from Sugarfish; Pearl is reported Warm and Sweet Cone Cold. Quick recipes are separate unlock rows.
 - Nimbus Bed, Dewy House and Floral Windmill also have quick output formulas tied to specific Aniimo species and Resource Detector upgrades.
-- Mine's later output is Silver Ore, not only the earlier Copper Ore/Quartz Ore/Gem set. Well has five output types, including Snowmelt Cold Spring.
+- Mine's seven Metabot recipe outputs are Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln consumes Mineral Sand, but Mineral Sand is not among those seven Mine recipe outputs; its acquisition/byproduct relationship remains unresolved. Well has five output types, including Snowmelt Cold Spring.
 
 ## Climate and power mechanics: source-specific evidence
 
-- AniimoPocket reports 9×9 climate areas for Heat Furnace/Cooling Unit/Sunlamp, an 11×11 Generator area and 7×7 Power Pole area. Any part of a field or machine footprint inside the area counts.
+- AniimoPocket reports 9×9 climate areas for Heat Furnace/Cooling Unit/Sunlamp, an 11×11 Generator area and 7×7 Power Pole area. Any part of a field or machine footprint inside the area counts. A hot/cold overlap applies the cold setting over the hot setting; one linked generator group is a separate grid, and connected facilities share power.
 - AniimoFrance reports overlap outcomes: Scorching + Cool produces Warm; Warm + Freezing produces Cool; Scorching + Freezing produces no climate.
 - AniimoPocket reports one climate step off target at 80% speed, two steps at 50%, further away at 20%; some light-gated recipes can stop without light. AniimoVerse says out-of-band temperature formulas stall. AniimoCamp distinguishes enforced from non-enforced requirements.
 - MOANIIMO's November 12 power guide reports generator outputs of 600/800/1000/1200/1500 W by level, processing draw of facility level ×15 W, and Mine/Well/Aniipod Maker/Dance Pad Polisher draw of level ×30 W. AniimoPocket provides the grid geometry and says disconnected linked generator groups are separate grids. These are community measurements/rules and remain provisional pending client verification.
+
+
+## E-mode specifics added from the November 12 guide
+
+At RV 12, the Power Module unlocks E-mode. The 16 eligible facilities are Mine, Well, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Joy Wheel Loom, Phonolfactory Table, Bouncy Brew Keg, Simmering Pot, Blazing Stove, Woodworking Bench, Chimney Kiln, Pickling Jar, Aniipod Maker and Dance Pad Polisher. Farmland, Woodland, leisure stations, Hatchinator, Heat Furnace, Cooling Unit and Sunlamp are excluded.
+
+A Generator requires one Lightning worker. Full output at generator levels 1–5 requires Lightning levels 1, 2, 3, 3 and 3. Power Poles extend the grid; the individual Pole requirement remains source-dependent, with no separate worker identified in the individual guide. E-mode machines still require Hauling to move completed output.
+
+Source: [MOANIIMO E-mode guide](https://aniimo.kr/en/systems/camper-home-electric-mode-guide) (updated 2026-11-12); [AniimoPocket Home builder](https://www.aniimopocket.com/homeland/builder/).
