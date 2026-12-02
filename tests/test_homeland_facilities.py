@@ -301,3 +301,25 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
             unlocks,
             {"Magic Pumpkin", "Memory Lanternfruit", "Sea Salt Roasted Pumpkin", "Candied Lanternfruit"},
         )
+
+
+    def test_magical_processing_recipe_levels_keep_pre_patch_and_current_values_separate(self):
+        magical = self.events["magical-wonder-night-2026"]
+        rows = {row["output"]: row for row in magical["recipes"]}
+        expected_pre_patch = {
+            "Sea Salt Roasted Pumpkin": 4,
+            "Candied Lanternfruit": 2,
+            "Magic Pumpkin Lantern": 4,
+            "Memory Lantern": 4,
+            "Magic Pumpkin Cake": 2,
+            "Gleam Fruit Nectar": 2,
+            "Honey-Glazed Pumpkin Cup": 2,
+            "Golden Lantern Pumpkin Soup": 3,
+            "Glowfruit Lantern Set": 5,
+        }
+        for output, old_level in expected_pre_patch.items():
+            with self.subTest(output=output):
+                self.assertEqual(rows[output]["pre_november_05_facility_level"], old_level)
+                self.assertEqual(rows[output]["current_facility_tier"], "T1 (AniimoTools current recipe index)")
+        crops = [row for row in magical["recipes"] if row.get("recipe_kind") == "seasonal_crop_formula"]
+        self.assertEqual({row["facility_tier"] for row in crops}, {"T5"})
