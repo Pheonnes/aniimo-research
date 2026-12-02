@@ -63,11 +63,11 @@ The 14 formulas are consistent between AniimoPlay and AniimoTools. All produce o
 
 **Downstream edges:** Milled Rice + Well Water → Toasted Rice Green Tea; Wheat + Well Water → Wheat Tea; Memory Lanternfruit + Plain Fresh Water → Gleam Fruit Nectar; Apple + Plain Fresh Water → Apple Juice; Potato + Rock Candy + Plain Fresh Water → Potato Kvass; Strawberry + Plain Fresh Water → Strawberry Juice; Sugarcane → Sugarcane Juice; Grapes + Deep Rock Spring Water → Grape Juice; Dried Ginseng + Deep Rock Spring Water → Ginseng Water; Grapes + Lemon + Deep Rock Spring Water → Grape Lemon Drink; Walnut + Deep Rock Spring Water → Walnut Milk; Cranberry + Natural Mineral Spring → Cranberry Juice; Coconut → Coconut Cooler; Coconut + Cocoa Powder → Coconut Cocoa; Cocoa Powder + Natural Mineral Spring → Hot Cocoa; Orange Flower + Natural Mineral Spring → Orange Flower Dew; Agave Syrup + Natural Mineral Spring → Agave Drink; Sorghum Fermented Mash → Red Sorghum Rice Drink; Sweet Cone + Cocoa Spread → Cocoa Sweet Cone; Sweet Cone + Agave Syrup → Sugar Core Sweet Cone.
 
-## 3. Claw Game Cooker — 16 confirmed rows; 17th-source discrepancy unresolved
+## 3. Claw Game Cooker — 16 active rows + one archived seasonal row
 
 **Facility profile:** Unlock RV4; seven levels at RV4, RV5, RV7, RV9, RV12, RV16 and RV19. One placement from RV4; two from RV11. Output cap 20. Electric mode unlocks RV12. Power draw 15/30/45/60/75/90/105. Work ability Fire, recommended levels 1–3; Practical personality +20% reported efficiency. Habitability 10; footprint 3.5×3.5.
 
-AniimoTools' 28 Nov 2026 source-native record enumerates 16 formula rows. AniimoPlay's 31 Oct 2026 index reports 17 Claw Game Cooker recipes, while its page snippet does not expose a complete row list. The 17th row has not been independently identified. Therefore the detailed inventory below is 16 confirmed rows plus one unresolved source-only count, not 17 fully documented formulas.
+AniimoTools' 28 Nov 2026 source-native record enumerates 16 active formula rows. AniimoPlay's 31 Oct 2026 facility index reports 17 recipes. Cross-checking Aniiland's current recipe table identifies 16 current/usable rows plus one archived Harvest Moon formula: Roasted Waxing Moon Pepper (Waxing Moon Pepper ×8 + Sea Salt ×23, output ×1, 162 workload, sale snapshot 1,520). This archived formula is historical reference only and must not be counted as a currently usable production option. The 17-row source count is therefore reconciled as 16 current rows + 1 archived seasonal row.
 
 | Lv | RV unlock | Formula | Inputs | Output | Work | E-mode @100% | Sale value |
 | ---: | ---: | --- | --- | ---: | ---: | --- | ---: |
@@ -88,7 +88,7 @@ AniimoTools' 28 Nov 2026 source-native record enumerates 16 formula rows. Aniimo
 | 7 | 19 | Berry Chocolate Coconut Pudding | Cocoa Spread ×1 + Strawberry ×16 + Coconut Milk ×1 | 1 | 567 | 6m18s | 17,890 |
 | 7 | 19 | Premium Berry Chocolate Coconut Pudding | Cocoa Spread ×1 + Strawberry ×16 + Coconut Milk ×1 | 1 | 567 | 6m18s | 20,270 |
 
-**Unlock gates:** Premium Bread requires Kitchen Module Lv2. Premium Berry Chocolate Coconut Pudding requires Kitchen Module Lv7. Sea Salt Roasted Pumpkin requires Formula Notes: Salt-Roasted Pumpkin and is seasonal. Rose Shortbread is unlocked by Recipe Note: Rose Griddle Cakes. Unlock items are not batch ingredients.
+**Unlock gates:** Premium Bread requires Kitchen Module Lv2. Premium Berry Chocolate Coconut Pudding requires Kitchen Module Lv7. Sea Salt Roasted Pumpkin requires Formula Notes: Salt-Roasted Pumpkin and is seasonal. Rose Shortbread is unlocked by Recipe Note: Rose Griddle Cakes. Unlock items are not batch ingredients. Archived Harvest Moon formula: Roasted Waxing Moon Pepper requires Recipe Note: Roasted Waxing Moon Pepper and uses Waxing Moon Pepper ×8 + Sea Salt ×23; it is not part of the current production set. Sea Salt Roasted Pumpkin's facility-tier assignment differs between AniimoTools (Lv1 row) and Aniiland (Lv4); keep its unlock tier provisional until live-client confirmation.
 
 **Timing interpretation:** Nominal Electric timers are listed at 100% grid supply; 120% grid supply reduces the timer by dividing by 1.2. Practical +20% applies to staffed Fire work, not the Electric timer. Fire ability-level rates vary by recipe-recommended level.
 
@@ -111,7 +111,7 @@ The stock cap of 20 is source-listed for all three. Its exact unit semantics and
 
 - Jukebox Dryer: AniimoPlay and AniimoTools agree on 14 formula rows; all 14 inputs, outputs, workloads and sale values are itemized by AniimoTools. High secondary-source agreement.
 - Bouncy Brew Keg: AniimoPlay and AniimoTools agree on 20 rows, six levels, RV22 final unlock, two placements at RV13, 20 output cap and Electric mode at RV12. Aniiland provides a separate 20-row input cross-check; AniimoTools provides detailed workload, unlock and sale-value data. High agreement.
-- Claw Game Cooker: AniimoTools enumerates 16 rows and AniimoPlay index reports 17. One row remains unidentified; retain the discrepancy explicitly. The 16 visible rows and their inputs/workloads/sale values are itemized. Medium-high confidence for those 16 rows; incomplete catalogue confidence for the total.
+- Claw Game Cooker: AniimoTools enumerates 16 active rows; AniimoPlay index reports 17; Aniiland identifies the additional row as archived Harvest Moon Roasted Waxing Moon Pepper. Count reconciled as 16 active + 1 archived. Sea Salt Roasted Pumpkin unlock tier remains conflicting (AniimoTools Lv1 vs Aniiland Lv4). High confidence for 16 active formula identities; medium confidence for seasonal-tier assignment pending live-client confirmation.
 - Formula counts are not deduplicated across alternate unlocks or seasonal notes; premium variants are separate formula rows when the source lists them separately.
 - Electric times represent 100% nominal supply; at 120% supply use timer ÷ 1.2. E-mode does not use an assigned Aniimo.
 - Workload is not elapsed time. Staffed time depends on ability level, recipe recommendation, personality, food state and player assistance.
