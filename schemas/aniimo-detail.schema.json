@@ -1,0 +1,547 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/schemas/aniimo-detail.schema.json",
+  "title": "Detailed Aniimo research record",
+  "type": "object",
+  "required": [
+    "record_id",
+    "name",
+    "scope",
+    "status",
+    "elements",
+    "stats",
+    "skills",
+    "sources"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "enum": [
+        "base",
+        "regional_variant",
+        "prismana_variant",
+        "combat_form",
+        "other_variant",
+        "guide_only"
+      ]
+    },
+    "status": {
+      "enum": [
+        "NOT STARTED",
+        "IN PROGRESS",
+        "PARTIALLY VERIFIED",
+        "VERIFIED",
+        "CONFLICTING EVIDENCE",
+        "BLOCKED"
+      ]
+    },
+    "source_identity": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "source_number": {
+          "type": [
+            "integer",
+            "string",
+            "null"
+          ]
+        },
+        "source_scope": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "role": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "base_stats",
+        "observed_snapshots"
+      ],
+      "properties": {
+        "base_stats": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "hp": {
+              "type": "number"
+            },
+            "atk": {
+              "type": "number"
+            },
+            "p_def": {
+              "type": "number"
+            },
+            "regen": {
+              "type": "number"
+            },
+            "m_def": {
+              "type": "number"
+            },
+            "break": {
+              "type": "number"
+            }
+          },
+          "additionalProperties": false
+        },
+        "observed_snapshots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "level",
+              "values",
+              "status"
+            ],
+            "properties": {
+              "level": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "capability_awakening_count": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "innate_potential": {
+                "type": [
+                  "object",
+                  "null"
+                ]
+              },
+              "values": {
+                "type": "object",
+                "properties": {
+                  "hp": {
+                    "type": "number"
+                  },
+                  "atk": {
+                    "type": "number"
+                  },
+                  "p_def": {
+                    "type": "number"
+                  },
+                  "regen": {
+                    "type": "number"
+                  },
+                  "m_def": {
+                    "type": "number"
+                  },
+                  "break": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "status": {
+                "enum": [
+                  "NOT STARTED",
+                  "IN PROGRESS",
+                  "PARTIALLY VERIFIED",
+                  "VERIFIED",
+                  "CONFLICTING EVIDENCE",
+                  "BLOCKED"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "base_magic_attack": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "homeland_abilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ability",
+          "level"
+        ],
+        "properties": {
+          "ability": {
+            "type": "string"
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "traits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "effect",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "NOT STARTED",
+              "IN PROGRESS",
+              "PARTIALLY VERIFIED",
+              "VERIFIED",
+              "CONFLICTING EVIDENCE",
+              "BLOCKED"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "mobility": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "effect",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "NOT STARTED",
+              "IN PROGRESS",
+              "PARTIALLY VERIFIED",
+              "VERIFIED",
+              "CONFLICTING EVIDENCE",
+              "BLOCKED"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "field_data": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "height_m": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "weight_kg": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gender": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sleep_period": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "behavioral_natures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "section",
+          "description",
+          "status"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "section": {
+            "enum": [
+              "combat",
+              "ultimate",
+              "innate"
+            ]
+          },
+          "skill_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "might": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "ep_cost": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "ultimate_cost": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "break_percent": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "cooldown_seconds": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "scaling": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "enum": [
+              "NOT STARTED",
+              "IN PROGRESS",
+              "PARTIALLY VERIFIED",
+              "VERIFIED",
+              "CONFLICTING EVIDENCE",
+              "BLOCKED"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "forms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "form_type"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "form_type": {
+            "type": "string"
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "stage": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evolution": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "to",
+          "requirements",
+          "status"
+        ],
+        "properties": {
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "requirements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "enum": [
+              "NOT STARTED",
+              "IN PROGRESS",
+              "PARTIALLY VERIFIED",
+              "VERIFIED",
+              "CONFLICTING EVIDENCE",
+              "BLOCKED"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "habitats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "resonance_training": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "stage_count": {
+          "type": "integer"
+        },
+        "level_count": {
+          "type": "integer"
+        },
+        "training_material": {
+          "type": "string"
+        },
+        "stage_material": {
+          "type": "string"
+        },
+        "stage_substitute": {
+          "type": "string"
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "stage",
+              "unlock",
+              "stage_bonus",
+              "stage_costs",
+              "level_rewards"
+            ],
+            "properties": {
+              "stage": {
+                "type": "integer"
+              },
+              "unlock": {
+                "type": "string"
+              },
+              "stage_bonus": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "stage_costs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "level_rewards": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "source-record.schema.json"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
