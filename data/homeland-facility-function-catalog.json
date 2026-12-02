@@ -245,6 +245,22 @@
         },
         "metabot_formula_rows_show_water": false,
         "conflict": "AniimoVerse staffing guide lists Water as a Farmland facility ability, but Metabot's formula-level summary and AniimoGuide/Aniimoplay Farmland rows show Grass/Dark/Earth only, with some no-job rows. Use the selected in-game formula Ability Distribution as authority; do not assign Water to Farmland based only on the facility-wide list."
+      },
+      "facility_level_details": {
+        "levels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "max_level_unlock_rv": 21,
+        "current_guide_growable_count": 21,
+        "seasonal_growables": 5,
+        "source": "https://www.aniimoverse.com/guides/homeland"
       }
     },
     {
@@ -341,7 +357,7 @@
         "Copper Ore",
         "Quartz Ore",
         "Gem",
-        "Mineral Sand"
+        "Silver Ore"
       ],
       "required_abilities": [
         "Earth"
@@ -357,9 +373,9 @@
       "environmental_or_system_dependencies": [],
       "typical_inputs_or_conditions": [],
       "downstream_uses": [
-        "Aniipod Maker",
-        "Chimney Kiln",
-        "Crafting Table"
+        "Aniipod Maker: Rock/Clay/Shell inputs",
+        "RV upgrade material chains",
+        "Chimney Kiln uses Mineral Sand, but Metabot's seven Mine recipe rows do not list Mineral Sand; acquisition/byproduct relationship remains unresolved"
       ],
       "source_status": "PROVISIONAL",
       "sources": [
@@ -380,7 +396,8 @@
         }
       ],
       "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
-      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/mine"
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/mine",
+      "unresolved_input_question": "Chimney Kiln consumes Mineral Sand, but Metabot's seven Mine recipes list Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Determine whether Mineral Sand is a Mine byproduct, a separate gathering drop, or another facility output."
     },
     {
       "facility_id": "well",
@@ -438,6 +455,39 @@
         ],
         "metabot_recipe_rows_job_value": "— on all 10 recipe rows",
         "conflict": "AniimoVerse staffing guide says Well uses Water, but Metabot's ten recipe rows display no job. Do not interpret the dash as proof that no worker is needed; verify the current in-game Ability Distribution."
+      },
+      "facility_level_details": {
+        "levels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "outputs": [
+          "Well Water",
+          "Plain Fresh Water",
+          "Deep Rock Spring Water",
+          "Natural Mineral Spring",
+          "Snowmelt Cold Spring"
+        ],
+        "output_caps_by_level": {
+          "1": 300,
+          "2": 300,
+          "3": 340,
+          "4": 340,
+          "5": 340,
+          "6": 340
+        },
+        "resource_detector_unlocks": [
+          1,
+          4,
+          6,
+          7,
+          10
+        ],
+        "source": "https://metabot.gg/en/aniimo/homeland/facilities/well"
       }
     },
     {
@@ -500,7 +550,36 @@
           "output": "Petals",
           "aniimo": "Iris"
         }
-      ]
+      ],
+      "facility_level_details": {
+        "levels": [
+          1,
+          2,
+          3
+        ],
+        "unlocks": [
+          {
+            "level": 1,
+            "output": "Wool",
+            "aniimo": "Nimbi",
+            "ability": "Leisure"
+          },
+          {
+            "level": 2,
+            "output": "Quick Wool",
+            "aniimo": "Nimbi",
+            "module": "Resource Detector Lv.5",
+            "ability": "Leisure"
+          },
+          {
+            "level": 3,
+            "output": "Petals",
+            "aniimo": "Iris",
+            "ability": "Leisure"
+          }
+        ],
+        "source": "https://metabot.gg/en/aniimo/homeland/facilities/nimbus-bed"
+      }
     },
     {
       "facility_id": "tidewhisper-sandcastle",
@@ -570,7 +649,52 @@
           "output": "Sweet Cone",
           "aniimo": "Sugarfish"
         }
-      ]
+      ],
+      "facility_level_details": {
+        "levels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "output_cap_at_level_1": 200,
+        "unlocks": [
+          {
+            "level": 1,
+            "output": "Sea Salt",
+            "aniimo": "Susuta",
+            "ability": "Leisure"
+          },
+          {
+            "level": 2,
+            "output": "Quick Sea Salt",
+            "aniimo": "Susuta",
+            "module": "Resource Detector Lv.2",
+            "ability": "Leisure"
+          },
+          {
+            "level": 3,
+            "output": "Pearl",
+            "aniimo": "Shelly",
+            "ability": "Leisure Lv.3"
+          },
+          {
+            "level": 4,
+            "output": "Quick Pearl",
+            "aniimo": "Shelly",
+            "module": "Resource Detector Lv.9",
+            "ability": "Leisure Lv.3"
+          },
+          {
+            "level": 5,
+            "output": "Sweet Cone",
+            "aniimo": "Sugarfish",
+            "ability": "Leisure Lv.3"
+          }
+        ],
+        "source": "https://metabot.gg/en/aniimo/homeland/facilities/tidewhisper-sandcastle"
+      }
     },
     {
       "facility_id": "dewy-house",
@@ -624,7 +748,29 @@
           "output": "Aromathyst",
           "aniimo": "Dewy"
         }
-      ]
+      ],
+      "facility_level_details": {
+        "levels": [
+          1,
+          2
+        ],
+        "unlocks": [
+          {
+            "level": 1,
+            "output": "Aromathyst",
+            "aniimo": "Dewy",
+            "ability": "Leisure"
+          },
+          {
+            "level": 2,
+            "output": "Quick Aromathyst",
+            "aniimo": "Dewy",
+            "module": "Resource Detector Lv.3",
+            "ability": "Leisure"
+          }
+        ],
+        "source": "https://metabot.gg/en/aniimo/homeland/facilities/dewy-house"
+      }
     },
     {
       "facility_id": "starfall-hammock",
@@ -686,7 +832,29 @@
           "output": "Gold-Speck Cap",
           "aniimo": "Coinwisp"
         }
-      ]
+      ],
+      "facility_level_details": {
+        "levels": [
+          1,
+          2
+        ],
+        "output_cap_per_level": 40,
+        "unlocks": [
+          {
+            "level": 1,
+            "output": "Star",
+            "aniimo": "Celestis",
+            "ability": "Leisure Lv.3"
+          },
+          {
+            "level": 2,
+            "output": "Gold-Speck Cap",
+            "aniimo": "Coinwisp",
+            "ability": "Leisure Lv.3"
+          }
+        ],
+        "source": "https://metabot.gg/en/aniimo/homeland/facilities/starfall-hammock"
+      }
     },
     {
       "facility_id": "floral-windmill",
@@ -742,7 +910,29 @@
           "output": "Scales",
           "aniimo": "Flutternym"
         }
-      ]
+      ],
+      "facility_level_details": {
+        "levels": [
+          1
+        ],
+        "output_cap": 240,
+        "unlocks": [
+          {
+            "level": 1,
+            "output": "Scales",
+            "aniimo": "Flutternym",
+            "ability": "Leisure Lv.3"
+          },
+          {
+            "level": 1,
+            "output": "Quick Scales",
+            "aniimo": "Flutternym",
+            "module": "Resource Detector Lv.8",
+            "ability": "Leisure Lv.3"
+          }
+        ],
+        "source": "https://metabot.gg/en/aniimo/homeland/facilities/floral-windmill"
+      }
     },
     {
       "facility_id": "crafting-table",
@@ -2051,7 +2241,7 @@
       "Facility lies inside the displayed power range",
       "Available grid supply is sufficient"
     ],
-    "source_url": "https://dailyaniimo.com/homeland/facilities/crackle-generator",
+    "source_url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
     "status": "PARTIALLY VERIFIED",
     "generator_output_watts_by_level": [
       600,
@@ -2084,21 +2274,88 @@
     ],
     "sources": [
       {
-        "url": "https://www.aniimopocket.com/homeland/builder/",
-        "updated": "2026-11",
-        "scope": "9×9 climate area, 11×11 generator, 7×7 pole, grid linking and reported climate efficiency"
-      },
-      {
-        "url": "https://moaniimo.com/guides/homeland-power",
+        "url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
         "updated": "2026-11-12",
-        "scope": "Generator output, facility draw, supply rate and powered work-time calculations"
+        "scope": "E-mode eligible facilities, generator watts, per-facility power draw, fixed timer formula, supply-rate cap, generator count/level and speed comparison"
       },
       {
-        "url": "https://www.aniimoverse.com/guides/homeland",
-        "updated": "2026-11-14",
-        "scope": "Shared electrical network and auxiliary facility roles"
+        "url": "https://www.aniimopocket.com/homeland/builder/",
+        "updated": "undated; crawled 2026-12-01",
+        "scope": "9×9 climate area, 11×11 generator, 7×7 pole, grid linking and reported climate efficiency"
       }
-    ]
+    ],
+    "generator_level_details": [
+      {
+        "level": 1,
+        "output_w": 600,
+        "lightning_level_for_full_output": 1,
+        "power_module_unlock_rv": 12,
+        "generator_placement_cost": 21000
+      },
+      {
+        "level": 2,
+        "output_w": 800,
+        "lightning_level_for_full_output": 2,
+        "power_module_unlock_rv": 14,
+        "generator_upgrade_cost": 45000
+      },
+      {
+        "level": 3,
+        "output_w": 1000,
+        "lightning_level_for_full_output": 3,
+        "power_module_unlock_rv": 16,
+        "generator_upgrade_cost": 120000
+      },
+      {
+        "level": 4,
+        "output_w": 1200,
+        "lightning_level_for_full_output": 3,
+        "power_module_unlock_rv": 18,
+        "generator_upgrade_cost": 340000
+      },
+      {
+        "level": 5,
+        "output_w": 1500,
+        "lightning_level_for_full_output": 3,
+        "power_module_unlock_rv": 20,
+        "generator_upgrade_cost": 720000
+      }
+    ],
+    "generator_placement_limits": [
+      {
+        "rv_levels": "12–14",
+        "max_generators": 1
+      },
+      {
+        "rv_levels": "15–17",
+        "max_generators": 2
+      },
+      {
+        "rv_levels": "18–20",
+        "max_generators": 3
+      }
+    ],
+    "power_pole_details": {
+      "cost_home_coins": 3600,
+      "placement_limit_by_rv": "6 to 30 depending on RV level",
+      "worker": "No separate pole worker requirement identified in individual guide"
+    },
+    "e_mode_time_model": {
+      "fixed_time": true,
+      "independent_of_worker_level_element_personality": true,
+      "formula": "E-mode recipe time is derived from the normal recipe work amount and the recipe's required work level; actual elapsed time is divided by the connected grid supply rate.",
+      "supply_rate": "grid output / connected E-mode draw, capped at 120%",
+      "power_draw_only_when": "recipe set, facility switched on and facility in E-mode",
+      "hauling_still_required": true,
+      "weather_and_day_night_affect_speed": false,
+      "source": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide"
+    },
+    "performance_comparison": {
+      "processing_facilities_at_120_percent_vs_exact_required_level": "1.2–1.8×",
+      "processing_facilities_worker_one_level_above_required": "3×",
+      "mine_well_aniipod_dancepad_at_120_percent_vs_exact_required_level": "1.2×",
+      "note": "E-mode can free a worker slot and beat an exactly-level worker, but a higher-level worker can be faster. This is a source-reported comparison, not a universal optimization recommendation."
+    }
   },
   "personality_bonus": {
     "effect_reported": "+20% work efficiency for a matching personality letter, applied once to a worker standing in a facility carrying that letter; does not replace job ability and is not an item-yield bonus.",
@@ -2402,9 +2659,10 @@
     {
       "source_id": "aniimoguide-farmland-build-1.1.3846247",
       "url": "https://aniimoguide.com/homeland/facilities/farmland",
-      "updated": "2026-11-23",
+      "updated": "2026-10-31",
       "type": "individual facility page",
-      "supports": "25 Farmland rows; no Captain Spud row in its displayed recipe list"
+      "supports": "25 Farmland rows; no Captain Spud row in its displayed recipe list",
+      "data_checked": "2026-11-23"
     },
     {
       "source_id": "metabot-facility-methodology-build-1.0.3857679",
@@ -2416,27 +2674,27 @@
     {
       "source_id": "aniimocamp-system-recipes",
       "url": "https://aniimocamp.com/library/system-recipes/",
-      "updated": "2026-12-01",
+      "updated": "undated; crawled 2026-12-01",
       "type": "community recipe calculation database",
       "supports": "385 method-specific rows, work-time model, environment/species-gated recipe sets"
     },
     {
       "source_id": "aniimopocket-homeland-builder",
       "url": "https://www.aniimopocket.com/homeland/builder/",
-      "updated": "2026-11",
+      "updated": "undated; crawled 2026-12-01",
       "type": "community layout/mechanics tool",
       "supports": "climate/power ranges, climate overlap and reported speed penalties"
     },
     {
       "source_id": "aniimofrance-climate-abilities",
       "url": "https://aniimofrance.com/en/homeland/climat-et-aptitudes/",
-      "updated": "2026-11",
+      "updated": "undated; crawled 2026-12-01",
       "type": "community mechanics guide",
       "supports": "climate overlap outcomes and facility ability categories"
     },
     {
       "source_id": "moaniimo-homeland-power",
-      "url": "https://moaniimo.com/guides/homeland-power",
+      "url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
       "updated": "2026-11-12",
       "type": "community mechanics guide with in-game measurements",
       "supports": "generator watts, machine draw and powered speed model"
