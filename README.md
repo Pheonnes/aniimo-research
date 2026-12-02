@@ -54,3 +54,9 @@ Use one subject per file. Use index pages for navigation only; avoid copying lar
 - Current Notion hub: https://app.notion.com/p/429201aef335816bb346c1404400f387
 
 Substantive research changes must be mirrored across GitHub, Notion and Dropbox in the same work pass. If any store write fails, mark the record UNSYNCED and do not report it as synchronized.
+
+
+## Farmland source correction — 2026-12-02
+
+Current AniimoTools recipe page lists Farmland as 25 rows, not the older 23-row count: it includes Moondew Radish and Waxing Moon Pepper, excludes Captain Spud, and includes Magic Pumpkin and Memory Lanternfruit seasonal Formula rows. AniimoPlay also lists 25 without Captain Spud; Metabot lists 26 with Captain Spud. The 262/263 difference remains localized to Captain Spud. Aniimo Camp's current list includes Captain Spud and the two Harvest Moon crops; its exact row set remains to be fully transcribed.
+
