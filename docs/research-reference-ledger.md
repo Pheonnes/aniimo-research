@@ -56,7 +56,7 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 - A September 18, 2026 player discussion (+251 votes) independently reports the +20% matching-personality effect and recommends ability levels 3–4 where available. This is corroborative player evidence, not primary proof.
 
 ## Sources already checked — avoid repeating general searches
-1. AniimoGuide facilities — https://aniimoguide.com/homeland/facilities (updated 2026-10-31; data-file-derived; build 1.1.3846247).
+1. AniimoGuide facilities — https://aniimoguide.com/homeland/facilities (updated 2026-10-31; data-file-derived; build 1.1.3846247); Farmland detail https://aniimoguide.com/homeland/facilities/farmland (itemized count 26 despite overview label 25).
 2. Metabot facilities — https://metabot.gg/en/aniimo/homeland/facilities (updated 2026-11-05; retail data; build 1.0.3857679).
 3. Wikily crafting — https://wikily.gg/aniimo/homeland-crafting (201 unique cards; each recipe appears once; methods compared).
 4. AniimoVerse Homeland database — https://www.aniimoverse.com/homeland (783 headline vs 640 body; 1,414 furniture/facility entries; 22 RV levels; 13 abilities).
@@ -67,10 +67,9 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 
 ## Targeted next work — do not restart broad discovery
 1. Enumerate Metabot's 263 facility rows and Wikily's 201 unique cards; diff normalized output, facility, inputs, unlock level and methods.
-2. Compare the 23 AniimoGuide per-facility counts against Metabot's per-facility rows to identify the one-row 262/263 gap.
-3. Inspect AniimoVerse's formula rows or data endpoint to establish whether 783 is a stale counter, a broader method count, or another scope.
-4. Map the 48 Metabot rows not represented by its eight displayed job totals using all recipe rows and all 13 abilities.
-5. Extract the 261 exact-form worker profiles and store ability memberships as many-to-many rows.
+2. Inspect AniimoVerse's formula rows or data endpoint to establish whether 783 is a stale counter, a broader method count, or another scope.
+3. Map the 48 Metabot rows not represented by its eight displayed job totals using all recipe rows and all 13 abilities.
+4. Extract the 261 exact-form worker profiles and store ability memberships as many-to-many rows.
 
 ## Stop rule
 A recorded source/count is not searched again unless its version changes or a named row-level gap can now be tested. Add a dated delta and update the confidence label; preserve earlier conclusions as history.
