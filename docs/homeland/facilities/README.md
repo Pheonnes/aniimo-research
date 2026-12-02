@@ -28,9 +28,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Heat Furnace](heat-furnace.md) — complete single-level Fire climate, Warm/Scorching, 9×9 coverage and dependent-output audit
 - [Cooling Unit](cooling-unit.md) — complete single-level Ice climate, Cool/Freeze, 9×9 coverage and dependent-output audit
 - [Sunlamp](sunlamp.md) — complete single-level Light climate, 9×9 coverage, Light roster and light-gated output audit
+- [Tidewhisper Sandcastle](tidewhisper-sandcastle.md) — complete five-level Leisure, family-locked output, Resource Detector and climate-dependency audit
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-three families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace, Cooling Unit and Sunlamp. The other 6 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-four families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace, Cooling Unit, Sunlamp and Tidewhisper Sandcastle. The other 5 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
