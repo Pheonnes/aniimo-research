@@ -370,7 +370,9 @@
           "Rose and Strawberry Cold -1 (80% without); Cranberry Cold -2 (50% without); Sugarcane/Agave Warmth +2 (50% without); Lavender/Grapes/Sorghum and some seasonal crops require Sunlamp with no work without light."
         ]
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 8,
+      "aniimotools_unlock_range": "RV1–RV21"
     },
     {
       "facility_id": "woodland",
@@ -536,7 +538,9 @@
         "source": "https://aniimotools.dev/systems/homeland/stations/woodland/",
         "data_checked": "2026-11-27"
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 6,
+      "aniimotools_unlock_range": "RV2–RV18"
     },
     {
       "facility_id": "mine",
@@ -715,7 +719,9 @@
         "personality": "Playful +20% work efficiency",
         "source": "https://aniimotools.dev/systems/homeland/stations/mine/"
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 7,
+      "aniimotools_unlock_range": "RV3–RV21"
     },
     {
       "facility_id": "well",
@@ -845,7 +851,9 @@
           120
         ]
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 6,
+      "aniimotools_unlock_range": "RV4–RV21"
     },
     {
       "facility_id": "nimbus-bed",
@@ -947,7 +955,9 @@
         }
       ],
       "aniimotools_personality": "Judicious",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 3,
+      "aniimotools_unlock_range": "RV10–RV16"
     },
     {
       "facility_id": "tidewhisper-sandcastle",
@@ -1073,7 +1083,9 @@
         }
       ],
       "aniimotools_personality": "Judicious",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 5,
+      "aniimotools_unlock_range": "RV5–RV22"
     },
     {
       "facility_id": "dewy-house",
@@ -1160,7 +1172,9 @@
         }
       ],
       "aniimotools_personality": "Instinctive",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 2,
+      "aniimotools_unlock_range": "RV6–RV11"
     },
     {
       "facility_id": "starfall-hammock",
@@ -1255,7 +1269,9 @@
         }
       ],
       "aniimotools_personality": "Faithful",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 2,
+      "aniimotools_unlock_range": "RV12–RV21"
     },
     {
       "facility_id": "floral-windmill",
@@ -1344,7 +1360,9 @@
         }
       ],
       "aniimotools_personality": "Nimble",
-      "aniimotools_page_published": "2026-11-27"
+      "aniimotools_page_published": "2026-11-27",
+      "aniimotools_level_count": 1,
+      "aniimotools_unlock_range": "RV18"
     },
     {
       "facility_id": "crafting-table",
@@ -1419,7 +1437,9 @@
         }
       ],
       "aniimotools_personality": "Judicious",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 9,
+      "aniimotools_unlock_range": "RV3–RV22"
     },
     {
       "facility_id": "blazing-stove",
@@ -1492,7 +1512,9 @@
         }
       ],
       "aniimotools_personality": "Nimble",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 6,
+      "aniimotools_unlock_range": "RV8–RV22"
     },
     {
       "facility_id": "claw-game-cooker",
@@ -1564,7 +1586,9 @@
         }
       ],
       "aniimotools_personality": "Practical",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 7,
+      "aniimotools_unlock_range": "RV4–RV19"
     },
     {
       "facility_id": "simmering-pot",
@@ -1635,7 +1659,9 @@
         }
       ],
       "aniimotools_personality": "Tenacious",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 7,
+      "aniimotools_unlock_range": "RV5–RV21"
     },
     {
       "facility_id": "chimney-kiln",
@@ -1696,7 +1722,9 @@
         }
       ],
       "aniimotools_personality": "Practical",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 4,
+      "aniimotools_unlock_range": "RV6–RV18"
     },
     {
       "facility_id": "bouncy-brew-keg",
@@ -1835,7 +1863,9 @@
         ],
         "caveat": "These displayed values differ sharply from the generic work-rate progression and need in-game spot validation before calculation."
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 6,
+      "aniimotools_unlock_range": "RV6–RV22"
     },
     {
       "facility_id": "pickling-jar",
@@ -1902,7 +1932,9 @@
         }
       ],
       "aniimotools_personality": "Playful",
-      "aniimotools_page_published": "2026-11-27"
+      "aniimotools_page_published": "2026-11-27",
+      "aniimotools_level_count": 6,
+      "aniimotools_unlock_range": "RV8–RV21"
     },
     {
       "facility_id": "jukebox-dryer",
@@ -1971,7 +2003,9 @@
         }
       ],
       "aniimotools_personality": "Nimble",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 8,
+      "aniimotools_unlock_range": "RV4–RV21"
     },
     {
       "facility_id": "carousel-mill",
@@ -2042,7 +2076,9 @@
         }
       ],
       "aniimotools_personality": "Tenacious",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 7,
+      "aniimotools_unlock_range": "RV2–RV21"
     },
     {
       "facility_id": "joy-wheel-loom",
@@ -2105,7 +2141,9 @@
         }
       ],
       "aniimotools_personality": "Faithful",
-      "aniimotools_page_published": "2026-11-27"
+      "aniimotools_page_published": "2026-11-27",
+      "aniimotools_level_count": 5,
+      "aniimotools_unlock_range": "RV7–RV21"
     },
     {
       "facility_id": "phonolfactory-table",
@@ -2238,7 +2276,9 @@
         ],
         "caveat": "These displayed values differ sharply from the generic work-rate progression and need in-game spot validation before calculation."
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 7,
+      "aniimotools_unlock_range": "RV6–RV22"
     },
     {
       "facility_id": "woodworking-bench",
@@ -2299,7 +2339,9 @@
         }
       ],
       "aniimotools_personality": "Energetic",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 4,
+      "aniimotools_unlock_range": "RV6–RV18"
     },
     {
       "facility_id": "aniipod-maker",
@@ -2359,7 +2401,9 @@
         }
       ],
       "aniimotools_personality": null,
-      "aniimotools_page_published": "2026-11-20"
+      "aniimotools_page_published": "2026-11-20",
+      "aniimotools_level_count": 3,
+      "aniimotools_unlock_range": "RV3–RV9"
     },
     {
       "facility_id": "dance-pad-polisher",
@@ -2419,7 +2463,9 @@
         }
       ],
       "aniimotools_personality": null,
-      "aniimotools_page_published": "2026-11-25"
+      "aniimotools_page_published": "2026-11-25",
+      "aniimotools_level_count": 3,
+      "aniimotools_unlock_range": "RV2–RV7"
     },
     {
       "facility_id": "storage-unit",
@@ -2534,7 +2580,9 @@
         "personality_bonus": null,
         "source": "https://aniimotools.dev/systems/homeland/stations/heat-furnace/"
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 1,
+      "aniimotools_unlock_range": "RV7"
     },
     {
       "facility_id": "cooling-unit",
@@ -2603,7 +2651,9 @@
         "personality_bonus": null,
         "source": "https://aniimotools.dev/systems/homeland/stations/cooling-unit/"
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 1,
+      "aniimotools_unlock_range": "RV7"
     },
     {
       "facility_id": "sunlamp",
@@ -2672,7 +2722,9 @@
         "personality_bonus": null,
         "source": "https://aniimotools.dev/systems/homeland/stations/sunlamp/"
       },
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 1,
+      "aniimotools_unlock_range": "RV9"
     },
     {
       "facility_id": "crackle-power-network",
@@ -2770,7 +2822,9 @@
         "power_pole": "Distribution only; not listed as a staffed Aniimo station and no separate worker requirement identified."
       },
       "aniimotools_scope_note": "AniimoTools counts Crackle Generator as a staffed station; Power Pole is not a separately staffed station.",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_page_published": "2026-11-28",
+      "aniimotools_level_count": 5,
+      "aniimotools_unlock_range": "Power Module Lv.1–5"
     },
     {
       "facility_id": "hatchinator",
