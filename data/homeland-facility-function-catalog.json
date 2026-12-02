@@ -1957,7 +1957,8 @@
       "Memory Lanternfruit"
     ],
     "interpretation": "The current guide's summary counts (9 heat, 7 cooling, 5 light) do not match the number of distinct outputs listed in its tables (10, 8 and 8). These are not to be forced into equality: the source may count formula rows differently from output families, but the exact mapping has not yet been extracted. Daily Aniimo's older Oct 9 snapshot lists fewer environment-dependent outputs (Heat 9, Cooling 7, Sunlamp 5), so version drift is another possibility.",
-    "open_status": "CONFLICTING EVIDENCE"
+    "open_status": "CONFLICTING EVIDENCE",
+    "status": "CONFLICTING EVIDENCE"
   },
   "worker_rules": {
     "exact_form_specific": true,
