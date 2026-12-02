@@ -323,3 +323,12 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
                 self.assertEqual(rows[output]["current_facility_tier"], "T1 (AniimoTools current recipe index)")
         crops = [row for row in magical["recipes"] if row.get("recipe_kind") == "seasonal_crop_formula"]
         self.assertEqual({row["facility_tier"] for row in crops}, {"T5"})
+
+
+    def test_magical_wonder_night_cutoff_time_conflict_is_preserved(self):
+        magical = self.events["magical-wonder-night-2026"]
+        self.assertEqual(magical["end_time_status"], "CONFLICTING_SOURCE_MODELS")
+        self.assertEqual(magical["official_end_server_local"], "2026-12-10T03:59:00")
+        reports = magical["alternate_end_reports"]
+        self.assertTrue(any("09:00 KST" in item["reported"] for item in reports))
+        self.assertTrue(any("23:59 UTC" in item["reported"] for item in reports))
