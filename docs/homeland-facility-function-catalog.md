@@ -61,7 +61,7 @@ A category label such as “auxiliary” does not describe the operational role.
 | Storage Unit | Moves fully stacked facility output into Home storage | Hauling | Logistics endpoint; not a recipe producer |
 | Heat Furnace | Local Scorching/Warm temperature support | Fire | Range-limited; target set on Details panel |
 | Cooling Unit | Local Cool/Freeze temperature support | Ice | Range-limited; heat/cooling overlap can change the resulting band |
-| Sunlamp | Artificial-light support | Light | One per Homeland; all dependent producers must be in range |
+| Sunlamp | Artificial-light support | Light | AniimoVerse says one per Homeland; AniimoTools reports 1 at RV9, 2 at RV13, 3 at RV19 — current limit conflicts |
 | Crackle Generator + Crackle Power Pole | Generator creates electricity; poles distribute it | Lightning on Generator only; no separate Pole worker identified | RV 12 + Power Module; grid/range and power availability; enables Electric Mode on 16 listed machines |
 
 ### Aniimo Facilities — 1
@@ -77,7 +77,7 @@ A category label such as “auxiliary” does not describe the operational role.
 3. **Personality:** the current staffing guide reports +20% work efficiency for a matching personality letter on 19 facility types. This is work efficiency, not a guaranteed item-yield increase. Fill required job coverage before optimizing personality.
 4. **Food:** the staffing guide says an unfed worker contributes only 20% of normal workload. Worker food is a production condition.
 5. **Electric Mode:** from RV 12 with the Power Module, 16 listed facilities can run on electricity/timers without an Aniimo assigned to the machine. The Generator still needs a Lightning worker; Power Poles extend distribution.
-6. **Environmental placement:** Heat Furnace, Cooling Unit and Sunlamp only affect facilities inside displayed range. The Sunlamp is limited to one. Use range overlays and verify both edges of each plot group.
+6. **Environmental placement:** Heat Furnace, Cooling Unit and Sunlamp only affect facilities inside displayed range. AniimoVerse says one Sunlamp per Homeland, while AniimoTools' newer in-game-checked page reports 1 at RV9, 2 at RV13 and 3 at RV19. Treat the limit as conflicting until checked in the current client. Use range overlays and verify both edges of each plot group.
 7. **Storage:** Hauling transfers fully stacked output into Home storage. A capped output facility may be a logistics bottleneck rather than a production-speed bottleneck.
 8. **Incubation is separate:** Hatchinator uses a real-time egg timer, not the worker workload system.
 
@@ -256,3 +256,8 @@ The following is the source's 27-station staffing scope, not the 29-family funct
 | Sunlamp | — | 1 | RV9 | Light Lv.1 required | — |
 
 The 27-station count excludes Storage Unit, Crackle Power Pole and Hatchinator. Storage Unit/Hauling remains a separate scope question. AniimoTools is an unofficial fan resource that labels these pages “In the game” and records the check date; it is strong recent secondary evidence, not an official source.
+
+
+### Sunlamp placement limit conflict
+
+AniimoVerse's 2026-11-14 guide says one Sunlamp per Homeland. AniimoTools' page checked in-game 2026-11-27 reports placement limits of 1 at RV9, 2 at RV13 and 3 at RV19. The newer source is more recent, but the current client must settle the conflict; do not hard-code a one-lamp cap.
