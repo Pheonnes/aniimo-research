@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2) and Tidewhisper Sandcastle (2) localize 26 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row difference; 57 remain unresolved. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
+**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8) and Starfall Hammock (1 visible recipe row) localize 35 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row differences; 48 remain unresolved. Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
 
 ## 1. Scope and source-count reconciliation
 
@@ -698,5 +698,89 @@ Sources:
 - AniimoPlay Carousel Mill, build 1.1.3846247: https://aniimoplay.com/homeland/facilities/carousel-mill
 - AniimoPlay recipe index: https://aniimoplay.com/homeland/recipes
 - AniimoCamp Home Recipes: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
+
+
+## Leisure facility cross-check — Nimbus Bed, Starfall Hammock and Dewy House — 2026-12-02
+
+### Nimbus Bed — 3 identities, no additional net row gap
+
+Current in-game-checked roster:
+- RV10 / Level 1: Wool ×4; 2,250 work; Leisure Lv2; 560 total batch sale.
+- RV13 / Level 2: Quick Wool ×6; 2,700 work; Leisure Lv3; 840 total batch sale; Resource Detector Lv5 gate.
+- RV16 / Level 3: Petals ×6; 2,700 work; Leisure Lv3; 1,380 total batch sale.
+- Storage: 80 at Level 1; 120 at Levels 2–3.
+- Placement: one at RV10; two from RV16.
+- Matching personality: Judicious +20%.
+
+Family eligibility discrepancy:
+- AniimoTools in-game-checked 27 Nov roster: Wool = Turbo, Dreaple, Nimbi families; Petals = Irisal, Irisalis, Iris families.
+- Aniimo Camp and AniimoPlay's static recipe records identify the base species Nimbi for Wool and Iris for Petals, without the expanded form-family list.
+- Aniiland independently confirms the three recipe identities, RV gates, outputs and sale values but uses a generic skill token rather than naming all variants.
+Adopt the newer in-game-checked family roster provisionally; retain base-species-only listings as a documented source-detail conflict. This does not create a recipe-row count difference.
+
+Dependency graph:
+- Wool ×4 → Joy Wheel Loom Woolen Yarn ×1.
+- Woolen Yarn → Joy Wheel Loom Wool Fabric and Crafting Table Wind Chime, Dream Catcher and Advanced Wind Chime.
+- Woolen Yarn → Joy Wheel Loom Sisal Plush Mat together with Jukebox Dryer Agave Fiber.
+- Petals ×6 → Jukebox Dryer Dried Flowers ×1 batch (the dryer outputs Dried Flowers ×6 from Petals ×6).
+- Petals ×6 also directly feeds Soap/Premium Soap and other Crafting Table recipes; Dye also consumes Petals ×6 plus Scales ×8.
+A single Nimbus worker slot must therefore be scheduled between Wool-family and Petals-family production. At RV16, a second Nimbus Bed adds parallel staffing capacity.
+
+### Starfall Hammock — two identities, one visible Camp-section row difference
+
+- RV12 / Level 1: Star ×2; 2,700 work; Leisure Lv3; 780 Home Coins per batch. Family: Celestis or Stellarys. Cool −1 is preferred; without Cooling Unit, speed is 80%.
+- RV21 / Level 2: Gold-Speck Cap ×8; 2,700 work; Leisure Lv3; 2,312 Home Coins per batch. Family: Pouchwisp or Coinwisp. Warm +1 is preferred; without Heat Furnace, speed is 80%.
+- Matching personality: Faithful +20%.
+- Storage: 40 at both levels.
+- Placement: one from RV12; two from RV18. The second placement is available three RV levels before the Level 2 recipe unlocks at RV21.
+- Level 2 upgrade: 546,000 Home Coins; direct-buy listing 599,000. Preserve the 1,000 coin arithmetic discrepancy between direct-buy and sequential upgrade total for live verification.
+
+Source comparison:
+- AniimoTools and AniimoPlay list both recipes.
+- Aniiland 3.1.7 lists both recipes and RV12/RV21 unlocks.
+- Aniimo Camp's accessible station section lists Star ×2 but does not expose Gold-Speck Cap ×8.
+Record one visible station-section row difference (not an Electric pair). Count it in the localized source-row total as an observed omission from the accessible Camp recipe listing, without claiming the underlying database is necessarily missing it.
+
+Gold-Speck Cap dependency:
+- Starfall Hammock Gold-Speck Cap ×8 → Carousel Mill Gold Dust ×1.
+- Gold Dust then feeds Gold Dust Sachet (with Dried Flowers) and Glitter Powder (with Bright Silver Powder and Scales).
+A single Starfall batch supplies exactly one Gold Dust batch. This makes Starfall a direct upstream bottleneck for Carousel Mill's RV21 Gold Dust line.
+
+### Dewy House — 2 identities, no additional net row gap
+
+- RV6 / Level 1: Aromathyst ×4; 2,250 work; Leisure Lv2; 224 total batch sale.
+- RV11 / Level 2: Quick Aromathyst ×12; 2,700 work; Leisure Lv3; 672 total batch sale; Resource Detector Lv3 gate.
+- Family: Dewy or Fragrancier.
+- Matching personality: Instinctive +20%.
+- Storage: 80 at Level 1; 240 at Level 2.
+- Placement: one at RV6; two from RV17.
+- AniimoTools, Aniimo Camp and Aniiland agree on both recipe identities; no new net row difference is credited.
+
+Aromathyst feeds multiple Phonolfactory recipes (incense, Herbal Ginseng Aroma, Orange Flower Incense) and later personal-care products such as Coconut Milk Lotion and Orange Flower Skin Balm. Dewy House output should be treated as a shared production input, not an isolated sale material.
+
+### Updated confirmed reconciliation
+
+- Blazing Stove: 10
+- Bouncy Brew Keg: 6
+- Pickling Jar: 2
+- Jukebox Dryer: 4
+- Joy Wheel Loom: 2
+- Tidewhisper Sandcastle: 2
+- Carousel Mill: 8
+- Starfall Hammock: 1
+- **Confirmed visible source-row differences: 35 of 83; 48 remain unexplained.**
+
+Phonolfactory's three RV22 / Level 7 identities (six Normal/Electric method rows) remain candidate capture gaps and are excluded from the confirmed total. Simmering Pot and Claw Game Cooker retain four symmetric identity-conflict rows each, separately tracked and not added to the net count.
+
+Sources:
+- AniimoTools Nimbus Bed: https://aniimotools.dev/systems/homeland/stations/nimbus-bed/
+- AniimoTools Starfall Hammock: https://aniimotools.dev/systems/homeland/stations/starfall-hammock/
+- AniimoTools Dewy House: https://aniimotools.dev/systems/homeland/stations/dewy-house/
+- AniimoPlay recipes: https://aniimoplay.com/homeland/recipes
+- Aniimo Camp Home Recipes: https://aniimocamp.com/library/system-recipes/
+- Aniiland materials facilities: https://aniiland.wintira.win/field-library/recipes-aniimo-materials
+- Gold Dust downstream uses: https://www.aniimo.gg/item/gold-dust/
 
 Last updated: 2026-12-02.
