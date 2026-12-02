@@ -47,12 +47,12 @@
     {
       "workstream": "Detailed Aniimo records",
       "status": "IN PROGRESS",
-      "evidence": "3 structured detailed records: Coraliz and Emberpup are PARTIALLY VERIFIED; Bubbeep Basic Form is recorded as CONFLICTING EVIDENCE. The numerator counts record existence only; it does not upgrade verification quality. Detailed-record coverage is 3/265 = 1.13%."
+      "evidence": "3 structured detailed records: Coraliz and Emberpup are PARTIALLY VERIFIED; Bubbeep Basic Form is recorded as CONFLICTING EVIDENCE. Bubbeep now includes six base stats, three skills, trait/mobility, evolution, habitat, seven Resonance stages/21 levels, 16 Aniilog research milestones/160 points and two Field Notes. The numerator counts record existence only; detailed-record coverage is 3/265 = 1.13%."
     },
     {
       "workstream": "Stats, elements, skills, traits and mobility",
       "status": "IN PROGRESS",
-      "evidence": "Bubbeep record adds six base stats (current 450 total supported by AniimoGuide build 1.1.3846247 and AniimoWiki.dev; historical 467 snapshot retained as conflict), three skills with Might/EP/cooldown, Bubble Energy trait, Swim Lv.1 and conflicting Bubble Drift/Cloud Float mobility labels. No client capture; source conflicts remain explicit."
+      "evidence": "Bubbeep record adds six base stats (current 450 total supported by AniimoGuide build 1.1.3846247 and AniimoWiki.dev; historical 467 snapshot retained as conflict), three skills with Might/EP/cooldown/effects, Bubble Energy trait, Swim Lv.1 and conflicting Bubble Drift/Cloud Float mobility labels. Ripples is labelled Grass Physical vs Grass Support; ATK cooldown is 0.3s versus historical 0.1s. No client capture; source conflicts remain explicit."
     },
     {
       "workstream": "Evolution and habitats",
@@ -87,12 +87,12 @@
     {
       "workstream": "Validation and regression",
       "status": "IN PROGRESS",
-      "evidence": "Added a schema-backed skill-count unit crosswalk and regression rules for 355 unique named rows (282 Combat + 53 Ultimate + 20 Innate), probable 605 assignment count, and the unresolved 384/385 Support-ID difference. Latest CI exposed non-research operational labels stored under generic status keys in the Homeland production dataset; those fields are being renamed semantically before rerunning."
+      "evidence": "Schemas and JSON/status validator extended for skill-count units and Bubbeep research progression/Field Notes. Regression tests cover 355 section arithmetic, 605 assignment-average hypothesis, 384/385 Support-ID discrepancy, Bubbeep stage gates and 3/265 coverage. Homeland operational labels use availability_status/gate_status/listing_status instead of research status. Fresh GitHub Actions run remains pending; latest available failure is on older commit ccf92d0c and exposed the original generic-status-field defect."
     },
     {
       "workstream": "Aniimo species, forms and Aniilog",
       "status": "IN PROGRESS",
-      "evidence": "124/124 source-index rows remain transcribed, but identity reconciliation is incomplete. Bubbeep is local Whisperwake No.009 in the index and global No.088 on AniimoVerse; preserve both scoped identities. Detailed-record coverage is now 3/265 = 1.13%; other indexed pages are not completed records."
+      "evidence": "Identity-first species foundation remains 124 Aniilog source rows transcribed (86 Idyll, 29 Whisperwake, 9 special/additional); identity reconciliation is incomplete. Bubbeep is local Whisperwake No.009 and AniimoVerse global No.088. Detailed records are Coraliz, Emberpup and Bubbeep (3/265 = 1.13%); other indexed pages remain workspaces, not completed records. Bubbeep's 16 research milestones and two Field Notes are captured from AniimoWiki.dev."
     },
     {
       "workstream": "Event-limited Homeland recipe availability",
@@ -123,6 +123,11 @@
       "workstream": "Skill catalogue counts and taxonomy",
       "status": "CONFLICTING EVIDENCE",
       "evidence": "The 355 dedicated AniimoVerse rows are distinct named skill records (282 Combat + 53 Ultimate + 20 Innate). The 605 Aniilog header is likely per-Aniimo assignments: 605/124 = 4.879, closely matching the historical assignment table 459/94 = 4.883; direct row-user summation remains pending. AniimoTools reports 384 ability records (189 Physical, 146 Magical, 49 Support) while AniimoWiki.dev reports 385 skill IDs (189, 146, 50); the single Support difference is unresolved. Aniimo.cc reports 481 profile entries across 98 records, another assignment-style scope."
+    },
+    {
+      "workstream": "Aniilog research goals and Field Notes",
+      "status": "PARTIALLY VERIFIED",
+      "evidence": "Bubbeep profile reports 16 milestones/160 points, four research levels each granting +1 accessory slot, four goal chains with four thresholds each (40 points per goal), and two Field Note clues/tasks: Bubble Maker and Photosynthesis. Single community source; no client capture and no cross-species coverage yet."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
