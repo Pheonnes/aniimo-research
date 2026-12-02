@@ -81,12 +81,12 @@
     {
       "workstream": "Homeland economy and recipes",
       "status": "CONFLICTING EVIDENCE",
-      "evidence": "AniimoGuide lists 29 functional families, including six non-recipe auxiliary/Aniimo families; its 23 recipe-bearing rows sum to 262. Metabot reports 23 recipe facilities, 263 facility recipes and 39 hand-crafting recipes. AniimoVerse reports 783 headline vs 640 detailed formulas. The 29/23 scope difference is provisionally explained; 262/263, job-group 215/263 and 783/640 discrepancies remain unresolved. Worker staffing is form-specific across 261 profiles and 13 abilities."
+      "evidence": "Facility scope now has a facility-by-facility baseline: 23 recipe-bearing families, 29 AniimoVerse functional families, and 30 named components in the union because Storage Unit is included only in the AniimoVerse grouping while Generator and Power Pole are split in AniimoGuide/Daily Aniimo. Roles, staffing, environmental dependencies, power eligibility and incubation are catalogued per facility. Recipe rows remain separate units: Metabot 263, AniimoGuide 263 itemized (262 overview defect), Wikily 201 unique cards, AniimoVerse 783 headline vs 640 body. Environmental summary counts (9 heat/7 cooling/5 light) differ from current table output counts (10/8/8) and require row-level reconciliation."
     },
     {
       "workstream": "Validation and regression",
       "status": "IN PROGRESS",
-      "evidence": "Schemas, JSON/status validator, detailed-record validation and regression tests exist; coverage metric is newly established."
+      "evidence": "Schemas, JSON/status validator, detailed-record validation and regression tests exist; coverage metric is newly established. New Homeland facility catalogue regression tests added for family/component counts, recipe totals, power eligibility, worker-role distinctions and environmental count conflicts."
     }
   ],
   "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
