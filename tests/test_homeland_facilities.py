@@ -171,6 +171,13 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(self.data["worker_rules"]["work_rate_by_required_ability_level"]["level_3"], [30,60,90,120])
         self.assertEqual(self.data["worker_rules"]["empty_food_bowl_multiplier"], 0.2)
 
+    def test_phonolfactory_and_bouncy_work_rate_variance_is_preserved(self):
+        phono = next(f for f in self.data["facilities"] if f["facility_id"] == "phonolfactory-table")
+        bouncy = next(f for f in self.data["facilities"] if f["facility_id"] == "bouncy-brew-keg")
+        self.assertEqual(phono["aniimotools_work_rate_table"]["required_level_2"], [45,60,180,240])
+        self.assertEqual(bouncy["aniimotools_work_rate_table"]["required_level_3"], [30,45,60,180])
+        self.assertEqual(self.data["worker_rules"]["work_rate_source_conflicts"][0]["status"], "CONFLICTING EVIDENCE")
+
 
 if __name__ == "__main__":
     unittest.main()
