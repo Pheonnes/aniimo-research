@@ -24,6 +24,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
+- [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md) — canonical item/formula/method model, 468-row source scope, 31 environment-affected rows, method deduplication rules and validation queue.
 - [Facilities and focused audits](docs/homeland/facilities/README.md)
 - [Aniimo encyclopedia foundation](docs/aniimo/README.md)
 - [Aniimo roster census and dataset reconciliation](docs/aniimo/roster-census.md)
