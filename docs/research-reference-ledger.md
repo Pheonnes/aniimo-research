@@ -219,3 +219,11 @@ The event availability overlay is now expanded in `data/homeland-event-recipe-av
 Sources: [Pumpkin God's Journey quest](https://aniimo.gamevault.in/en/quests/the-pumpkin-gods-journey/); [Salt-Roasted Pumpkin note](https://aniimo.gamevault.in/en/items/formula-notes-salt-roasted-pumpkin/); [Candied Lanternfruit note](https://aniimo.gamevault.in/en/items/formula-notes-candied-lanternfruit/); [Remembrance Lampfruit note](https://www.aniimopocket.com/items/formula-notes-remembrance-lampfruit/); [Magical Wonder Night crop guide](https://www.aniimoverse.com/guides/wonder-night-home-season); [official season transition](https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030).
 
 Confidence: HIGH for quest Step 3 note rewards, seven shop notes and the current AniimoTools event rows; CONFLICTING for crop growth time and Magical Wonder Night cutoff; PROVISIONAL for full completeness across every historical event archive.
+
+### Magical Wonder Night facility-tier history — 2026-12-02
+
+Aniimoplay's guide published 2026-10-31 (based on 2026-10-30 footage/data) lists the nine processing Season Order recipes at facility levels 2–5: Sea Salt Roasted Pumpkin T4; Candied Lanternfruit T2; Magic Pumpkin Lantern T4; Memory Lantern T4; Magic Pumpkin Cake T2; Gleam Fruit Nectar T2; Honey-Glazed Pumpkin Cup T2; Golden Lantern Pumpkin Soup T3; Glowfruit Lantern Set T5. The November 5 patch says Level 1 facilities can use Season Recipes. The current AniimoTools index lists all nine processing formulas at T1. Keep the October values as pre-patch history and T1 as current catalogue data; do not use the old levels as current requirements without a new client observation.
+
+The two Magical Wonder Night Farmland crop formulas are an exception: both remain T5, require Light, and have 40-minute growth in AniimoTools and AniimoVerse. MOANIIMO reports 30 minutes; retain that timing conflict. Plant Growth Tonic accelerates the crop cycle.
+
+Sources: [Aniimoplay Oct 31 guide](https://aniimoplay.com/news/aniimo-magical-wonder-night-guide); [Nov 5 patch](https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes); [current AniimoTools recipe index](https://aniimotools.dev/systems/recipes/); [AniimoVerse crop guide](https://www.aniimoverse.com/guides/wonder-night-home-season).
