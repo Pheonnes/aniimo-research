@@ -83,16 +83,18 @@ A category label such as “auxiliary” does not describe the operational role.
 
 ## Environmental count conflict retained
 
-The November 14 AniimoVerse guide reports 26 gated formulas: 18 temperature-gated and 8 light-gated. Its summary text gives Heat Furnace 9, Cooling Unit 7 and Sunlamp 5 formulas, while the associated tables list 10, 8 and 8 distinct output names respectively. Daily Aniimo's October 9 data snapshot lists the older 9/7/5 output sets. These counts are not interchangeable: exact formula rows, output names and version changes must be mapped before any optimization uses them.
+The November 14 AniimoVerse guide reports 26 gated formulas: 18 temperature-gated and 8 light-gated. Its summary text gives Heat Furnace 9, Cooling Unit 7 and Sunlamp 5 formulas, while its tables list 10, 8 and 8 distinct output names. AniimoCamp reports 25 environment-tagged recipe rows and distinguishes enforced requirements from other conditions. AniimoPocket reports graded speed penalties when climate is off-target; AniimoFrance documents specific overlap outcomes. These source models are not yet reconciled. Some outputs are produced by leisure facilities (for example Star and Gold-Speck Cap at Starfall Hammock; Pearl and Sweet Cone at Tidewhisper Sandcastle), not only by crop plots.
 
 ## Recipe count units remain separate
 
-- Metabot: 263 facility recipe rows.
-- AniimoGuide: 262 displayed overview sum, but 263 itemized rows after correcting Farmland's 25-versus-26 summary defect.
-- Wikily: 201 unique recipe cards.
+- AniimoGuide: 262 facility rows; its Farmland page lists 25 recipes.
+- Aniimoplay: 262 facility rows; its Farmland page also lists 25 recipes.
+- Metabot: 263 normalized facility recipe rows; its Farmland page lists 26, including Captain Spud. Metabot says a powered copy is merged into the same row with both times.
+- AniimoCamp: 385 method-specific rows; its page shows normal and Electric versions separately for eligible recipes. The exact 122-row difference from Metabot still needs row-by-row reconciliation.
+- Wikily: 201 unique recipe cards, with methods compared within each card.
 - AniimoVerse: 783 headline formulas versus 640 in descriptive text.
 
-Do not sum or subtract these values until recipe identities, facility rows, method variants and source snapshots have been reconciled.
+The 262/263 difference is therefore a source-inclusion difference, not a proven summary arithmetic defect. Captain Spud is the strongest candidate for the one-row Farmland delta: it appears in Metabot and the newer AniimoVerse seasonal list, but not in the 25-row AniimoGuide/Aniimoplay lists. Confirm the remaining 22 facilities before treating the one-row explanation as final. Never sum or subtract these different units.
 
 ## Source register
 
@@ -102,3 +104,28 @@ Do not sum or subtract these values until recipe identities, facility rows, meth
 - [AniimoGuide facility catalogue](https://aniimoguide.com/homeland/facilities) — updated 2026-10-31; build 1.1.3846247.
 - [Metabot facility catalogue](https://metabot.gg/en/aniimo/homeland/facilities) — updated 2026-11-05; build 1.0.3857679.
 - Individual Daily Aniimo facility pages are linked in the JSON record for each facility; all facility-specific pages state game data as of 2026-10-09.
+
+
+## Recipe-level staffing conflicts that block optimization
+
+The facility-wide staffing guide and formula-level datasets do not fully agree:
+
+- AniimoVerse lists Grass, Water, Dark and Earth for Farmland and Woodland. The Metabot Farmland summary lists Dark 13, Grass 11 and Earth 1; its individual Farmland rows and AniimoGuide/Aniimoplay recipe rows show no Water job. Aniimoplay's Woodland rows likewise show Grass/Dark/Earth, not Water.
+- AniimoVerse lists Water for Well and Bouncy Brew Keg. Metabot's individual recipe rows display a dash in the job column for Well and Bouncy Brew Keg.
+- Metabot's headline job grouping displays only eight job categories and totals 215 memberships; Water, Ice, Light, Perfumery and Hauling are absent from that grouping. It is not a complete count of all 13 Homeland abilities.
+
+These are source-level conflicts, not permission to choose whichever value is convenient. Keep facility-wide ability lists and recipe-level job assignments in separate fields. The selected in-game formula's Ability Distribution is the final authority.
+
+## Further facility-specific details added
+
+- Starfall Hammock has two outputs: Star from Celestis and Gold-Speck Cap from Coinwisp. Their reported climate conditions differ (Cool versus Warm).
+- Tidewhisper Sandcastle has Sea Salt from Susuta, Pearl from Shelly, and Sweet Cone from Sugarfish; Pearl is reported Warm and Sweet Cone Cold. Quick recipes are separate unlock rows.
+- Nimbus Bed, Dewy House and Floral Windmill also have quick output formulas tied to specific Aniimo species and Resource Detector upgrades.
+- Mine's later output is Silver Ore, not only the earlier Copper Ore/Quartz Ore/Gem set. Well has five output types, including Snowmelt Cold Spring.
+
+## Climate and power mechanics: source-specific evidence
+
+- AniimoPocket reports 9×9 climate areas for Heat Furnace/Cooling Unit/Sunlamp, an 11×11 Generator area and 7×7 Power Pole area. Any part of a field or machine footprint inside the area counts.
+- AniimoFrance reports overlap outcomes: Scorching + Cool produces Warm; Warm + Freezing produces Cool; Scorching + Freezing produces no climate.
+- AniimoPocket reports one climate step off target at 80% speed, two steps at 50%, further away at 20%; some light-gated recipes can stop without light. AniimoVerse says out-of-band temperature formulas stall. AniimoCamp distinguishes enforced from non-enforced requirements.
+- MOANIIMO's November 12 power guide reports generator outputs of 600/800/1000/1200/1500 W by level, processing draw of facility level ×15 W, and Mine/Well/Aniipod Maker/Dance Pad Polisher draw of level ×30 W. AniimoPocket provides the grid geometry and says disconnected linked generator groups are separate grids. These are community measurements/rules and remain provisional pending client verification.
