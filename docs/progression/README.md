@@ -1,9 +1,10 @@
 # Progression Research
 
-Stage-based player guidance, first-clear optimization and endgame EXP research.
+Stage-based player guidance, first-clear optimization, currency priorities and endgame EXP research.
 
 - [Player progression — stage-based route and min-max](stage-based-progression.md)
 - [Pathfinder Challenges — encounter and reward optimization](pathfinder-challenges.md)
+- [Currencies and resource economy](currency-economy.md)
 
 ## Research principles
 
