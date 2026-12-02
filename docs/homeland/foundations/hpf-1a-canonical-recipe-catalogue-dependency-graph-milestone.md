@@ -254,3 +254,12 @@ The current confirmed net method-row gap localization is **34 of 83**, leaving *
 HPF-1A remains ACTIVE with 0/7 fully closed gates.
 
 Last updated: 2026-12-02.
+
+
+## Crafting Table source-reconciliation checkpoint — 2026-12-02
+
+AniimoTools lists 32 current Crafting Table recipes and AniimoPlay lists 33 identities including archived Harvest Platter. The captured AniimoCamp section exposes 24 identities (23 current + 1 archived), ending at Level8 and omitting nine current formulas: Magic Pumpkin Lantern, Memory Lantern, Glowfruit Lantern Set, Star Diamond, Pearl Face Cream, Quicksilver Springstone, Glitter Powder, Orange Flower Scented Mat and Premium Quicksilver Springstone. Their Normal/Electric variants localize another 18 method rows. AniimoCamp's top power is120 vs135 in the nine-level current sources.
+
+Confirmed net method-row gap localization is now **52 of 83**, leaving **31 unresolved**. HPF-1A remains ACTIVE with 0/7 fully closed gates. Phonolfactory's three Level7 identities remain an uncounted capture ambiguity.
+
+Last updated: 2026-12-02.
