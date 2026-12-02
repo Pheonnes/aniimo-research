@@ -407,3 +407,16 @@ GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homelan
 Notion audit: https://app.notion.com/p/42a201aef3358164b0a0e6d9d106d949
 
 Stockpile-to-Hauling-to-Home/RV-Warehouse lifecycle is documented. Live-client hauling capacity, trip timing, stock-cap semantics, Fire staffing stopwatch and Electric grid-rate measurements remain open. Last updated: 2026-12-02.
+
+
+## 18. Phonolfactory Table formula & lifecycle audit — 2026-12-02
+
+Source reconciliation closes the current inventory at **16 active formulas**; AniimoTools, AniimoPlay and Aniiland agree on the count and formula set. Facility profile: RV6 unlock; seven levels; final upgrade threshold conflict RV21 (AniimoPlay/Aniiland) vs RV22 (AniimoTools); two placements from RV13; listed stock cap 20; Electric mode from RV12; power 15–105; Perfumery work with Instinctive +20%.
+
+The focused audit records all 16 formulas with ingredients, workload, Electric timer, sale snapshot, facility/RV tier, module/Recipe Note gate and dependency links. Three Crafting Module gates are recorded (Advanced Lemon Incense Lv3, Premium Soap Lv5, Premium Mixed Perfume Lv7). Lotion requires Recipe Note: Lotion; acquisition channel remains unresolved between Home Shop bot and the earlier Dream Spark exchange catalogue. Natural Mineral Spring / Natural Mineral Spring Water source wording is normalized to the existing Well resource.
+
+Dropbox Paper audit: https://www.dropbox.com/scl/fi/7xouv17n8f1xmb04mv2a4/Aniimo-Homeland-Phonolfactory-Table-Formula-Lifecycle-Audit-2026-12-02.paper?rlkey=536em7tpbf1zh92wzo6gmtp6h&dl=0
+GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md
+Notion audit: https://app.notion.com/p/42a201aef3358158a81bfc253cf297a5
+
+Stockpile-to-Hauling-to-Home/RV-Warehouse lifecycle is documented. Live-client final RV unlock, Recipe Note acquisition, staffing time, Electric grid-rate, hauling capacity, trip timing and stock-cap semantics remain open. Last updated: 2026-12-02.
