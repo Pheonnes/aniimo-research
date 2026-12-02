@@ -5420,7 +5420,7 @@
       "item": "Woolen Yarn",
       "facility": "Joy Wheel Loom",
       "facility_tier": 2,
-      "minimum_rv": 4,
+      "minimum_rv": 10,
       "inputs": [
         {
           "item": "Wool",
@@ -5462,7 +5462,7 @@
       "item": "Wool Fabric",
       "facility": "Joy Wheel Loom",
       "facility_tier": 3,
-      "minimum_rv": 4,
+      "minimum_rv": 15,
       "inputs": [
         {
           "item": "Woolen Yarn",
@@ -5504,7 +5504,7 @@
       "item": "Palm Rope",
       "facility": "Joy Wheel Loom",
       "facility_tier": 3,
-      "minimum_rv": 4,
+      "minimum_rv": 15,
       "inputs": [
         {
           "item": "Palm Bark",
@@ -5546,7 +5546,7 @@
       "item": "Pearl Powder",
       "facility": "Carousel Mill",
       "facility_tier": 6,
-      "minimum_rv": 21,
+      "minimum_rv": 18,
       "inputs": [
         {
           "item": "Pearl",
@@ -6116,7 +6116,7 @@
       "item": "Star Diamond",
       "facility": "Crafting Table",
       "facility_tier": 8,
-      "minimum_rv": 21,
+      "minimum_rv": 20,
       "inputs": [
         {
           "item": "Gem",
@@ -6326,7 +6326,7 @@
       "item": "Pearl Necklace",
       "facility": "Crafting Table",
       "facility_tier": 6,
-      "minimum_rv": 14,
+      "minimum_rv": 15,
       "inputs": [
         {
           "item": "Pearl",
@@ -6374,7 +6374,7 @@
       "item": "Doll",
       "facility": "Crafting Table",
       "facility_tier": 8,
-      "minimum_rv": 21,
+      "minimum_rv": 20,
       "inputs": [
         {
           "item": "Dyed Cotton Fabric",
@@ -6422,7 +6422,7 @@
       "item": "Cocoa Sweet Cone",
       "facility": "Bouncy Brew Keg",
       "facility_tier": 6,
-      "minimum_rv": 16,
+      "minimum_rv": 22,
       "inputs": [
         {
           "item": "Sweet Cone",
@@ -6470,7 +6470,7 @@
       "item": "Sugar Core Sweet Cone",
       "facility": "Bouncy Brew Keg",
       "facility_tier": 6,
-      "minimum_rv": 16,
+      "minimum_rv": 22,
       "inputs": [
         {
           "item": "Sweet Cone",
@@ -6518,7 +6518,7 @@
       "item": "Grape Lemon Drink",
       "facility": "Bouncy Brew Keg",
       "facility_tier": 3,
-      "minimum_rv": 11,
+      "minimum_rv": 13,
       "inputs": [
         {
           "item": "Grapes",
@@ -6620,7 +6620,7 @@
       "item": "Maple Candy Star",
       "facility": "Claw Game Cooker",
       "facility_tier": 6,
-      "minimum_rv": 19,
+      "minimum_rv": 16,
       "inputs": [
         {
           "item": "Maple Sugar Chunk",
@@ -6668,7 +6668,7 @@
       "item": "Wheatmeal",
       "facility": "Carousel Mill",
       "facility_tier": 1,
-      "minimum_rv": 3,
+      "minimum_rv": 2,
       "inputs": [
         {
           "item": "Wheat",
@@ -6836,7 +6836,7 @@
       "item": "Coconut Oil",
       "facility": "Carousel Mill",
       "facility_tier": 5,
-      "minimum_rv": 15,
+      "minimum_rv": 16,
       "inputs": [
         {
           "item": "Coconut",
