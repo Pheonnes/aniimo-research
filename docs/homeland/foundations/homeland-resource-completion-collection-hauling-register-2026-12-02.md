@@ -683,3 +683,16 @@ Notion: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
 Dropbox: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
 
 HPF-1A remains ACTIVE, 0/7 fully closed gates. Last updated: 2026-12-02.
+
+
+## 30. Carousel Mill source-row reconciliation — 2026-12-02
+
+AniimoTools/AniimoPlay list 14 Carousel Mill recipes through RV21/Lv7; AniimoCamp exposes 10 identities through Lv6 and omits Pearl Powder, Bright Silver Powder, Gold Dust and Sorghum Flour. Their Normal/Electric variants account for 8 method rows. Combined net localization is now 34 of 83, leaving49 unresolved. AniimoCamp's top power is90 vs105 in the seven-level current sources. Phonolfactory's three Level7 identities remain uncounted pending complete source export.
+
+- GitHub crosswalk: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md
+- Notion recipe hub: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
+- Dropbox crosswalk: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
+
+HPF-1A remains ACTIVE, 0/7 fully closed gates.
+
+Last updated: 2026-12-02.
