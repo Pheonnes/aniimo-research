@@ -1017,3 +1017,17 @@ Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 loc
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
 Last updated: 2026-12-02.
+
+
+## Crafting Table — source-field conflict correction — 2026-12-02
+
+The station-level 18-row capture gap is already present in this crosswalk. This addendum corrects field interpretation without changing that count.
+
+- **Seasonal unlock tiers:** AniimoPlay places Magic Pumpkin Lantern and Memory Lantern at Lv4 and Glowfruit Lantern Set at Lv5. AniimoTools' in-game-checked page groups all three under its Level 1 section. Preserve the source-specific tier labels; the exact current live unlock and Formula Note requirements still need a client check. Do not silently overwrite one source with the other.
+- **Premium Rose Freshener ability:** AniimoPlay and Aniiland list Perfumery Lv2; AniimoTools' in-game-checked Crafting Table page labels Artisanship Lv2. Use Artisanship Lv2 provisionally because the latter is explicitly in-game checked, but leave the conflict open until the live recipe panel is inspected.
+- **Flowers in a Bottle acquisition:** Recipe Note requirement is supported; the acquisition channel is not settled. AniimoTools says Home Shop bot, while an older snapshot recorded Dream Spark Exchange for 1 Spark. Treat the older exchange listing as unverified.
+- **Level 9 purchase arithmetic:** direct-buy field 4,473,320 vs sequential upgrade sum 5,924,320; 1,451,000 difference. Keep separate until live Furniture Store verification.
+
+The global checkpoint remains 65/83 localized, 18 unresolved. Crafting Table's 18 rows are already included; no total change. No live client test is claimed.
+
+Last updated: 2026-12-02.
