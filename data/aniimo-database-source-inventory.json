@@ -1,0 +1,111 @@
+{
+  "dataset_id": "aniimo-database-source-inventory",
+  "as_of": "2026-12-01",
+  "status": "CONFLICTING EVIDENCE",
+  "purpose": "Record source-level catalogue and mechanics coverage claims without merging incompatible counting scopes. Counts are source assertions, not client-verified totals.",
+  "catalogue_counts": [
+    {
+      "source_id": "aniimoplay-aniidex-2026-11-02",
+      "url": "https://aniimoplay.com/aniidex",
+      "accessed_on": "2026-12-01",
+      "published_on": "2026-11-02",
+      "game_version": null,
+      "base_aniimo": 124,
+      "variants": 141,
+      "expanded_total": 265,
+      "status": "PARTIALLY VERIFIED",
+      "scope_note": "Source describes 124 numbered base Aniimo plus 141 regional, Prismana and combat forms. Row-level identities are not yet reconciled."
+    },
+    {
+      "source_id": "aniimoverse-aniilog-2026-08-26",
+      "url": "https://www.aniimoverse.com/aniilog",
+      "accessed_on": "2026-12-01",
+      "published_on": "2026-08-26",
+      "game_version": null,
+      "base_aniimo": 124,
+      "forms": 277,
+      "elements": 9,
+      "skill_count_displayed": 605,
+      "status": "PARTIALLY VERIFIED",
+      "scope_note": "Page describes 124 species and 277 forms. Its 605 skills figure is not reconciled with the separate skills index's 355 skill records; it may represent a different counting unit, but that is unproven."
+    },
+    {
+      "source_id": "aniimoverse-game-database-2026-08-26",
+      "url": "https://www.aniimoverse.com/database",
+      "accessed_on": "2026-12-01",
+      "published_on": "2026-08-26",
+      "game_version": null,
+      "aniimo": 124,
+      "skills": 355,
+      "items": 5554,
+      "traits": 72,
+      "mobility_abilities": 32,
+      "status": "PARTIALLY VERIFIED",
+      "scope_note": "Top-level game database summary; category totals are source claims."
+    }
+  ],
+  "skill_counts": [
+    {
+      "source_id": "aniimoverse-skills-index",
+      "url": "https://www.aniimoverse.com/skills",
+      "accessed_on": "2026-12-01",
+      "total_skill_records": 355,
+      "combat": 282,
+      "ultimate": 53,
+      "innate": 20,
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "282 combat + 20 innate = 302; the 53 Ultimate tab appears to be a combat subset, not an additional disjoint category. Confirm category semantics before summing."
+    },
+    {
+      "source_id": "aniimoverse-aniilog-summary",
+      "url": "https://www.aniimoverse.com/aniilog",
+      "accessed_on": "2026-12-01",
+      "total_skill_count_displayed": 605,
+      "status": "CONFLICTING EVIDENCE",
+      "interpretation": "605 is displayed on the Aniilog page while the dedicated skills index says 355 skill records. Preserve both figures and investigate whether 605 counts Aniimo-to-skill assignments, enhancements, or another scope; do not assume."
+    }
+  ],
+  "other_mechanics_coverage": [
+    {
+      "category": "traits",
+      "reported_count": 72,
+      "source_url": "https://www.aniimoverse.com/database",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "category": "mobility_abilities",
+      "reported_count": 32,
+      "source_url": "https://www.aniimoverse.com/database",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "category": "elements",
+      "reported_count": 9,
+      "source_url": "https://www.aniimoverse.com/aniilog",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "category": "unreleased_client_portraits",
+      "species": 16,
+      "alternate_forms": 17,
+      "source_url": "https://www.aniimoverse.com/aniilog",
+      "status": "PARTIALLY VERIFIED",
+      "note": "Source says portraits exist in client files without corresponding journal entries and without stats, skills or spawn data. Do not add these to the released roster without evidence."
+    }
+  ],
+  "known_reconciliation_rules": [
+    "Keep 124 base species, form totals, variant totals and source-specific expanded catalogues in separate fields.",
+    "Do not add the 18 guide-only records to the 265 count or assume they are already included until row-level matching is completed.",
+    "Do not treat 277 forms and 265 expanded entries as directly contradictory until source definitions and row identities are compared.",
+    "Do not sum the 53 Ultimate tab with 282 Combat until it is established whether Ultimate is a subset.",
+    "Do not treat the 605 Aniilog skill figure as 605 distinct skill records without a definition."
+  ],
+  "next_actions": [
+    "Extract all 124 base Aniimo identities and six-stat blocks from Aniilog detail pages.",
+    "Extract each form separately, preserving source-specific form identifiers and parent species.",
+    "Compare the 141 Aniimoplay variants against AniimoVerse's 277 forms by normalized identity and form type.",
+    "Map 18 guide-only records to identities without forcing a total.",
+    "Extract the 355 dedicated skill records with power, EP cost, effect, type and learner list; determine what the 605 Aniilog figure counts.",
+    "Extract habitats, evolution conditions, traits and Resonance Training independently with per-record provenance."
+  ]
+}
