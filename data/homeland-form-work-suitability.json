@@ -1,0 +1,469 @@
+{
+  "dataset_id": "homeland-exact-form-work-suitability-and-progression",
+  "as_of": "2026-12-02",
+  "status": "IN PROGRESS",
+  "model": {
+    "rule": "Exact form is the staffing unit. Do not inherit abilities from another form of the same species.",
+    "ability_axes": {
+      "elemental": [
+        "Fire",
+        "Grass",
+        "Water",
+        "Earth",
+        "Lightning",
+        "Ice",
+        "Wind",
+        "Dark",
+        "Light"
+      ],
+      "general": [
+        "Hauling",
+        "Artisanship",
+        "Leisure",
+        "Perfumery"
+      ]
+    },
+    "performance": [
+      "Ability type determines eligibility; recipe Ability Distribution determines required ability and level.",
+      "Ability level determines work rate; recipe/facility operation rates are not interchangeable.",
+      "Matching personality grants +20% Work Efficiency only at matching facilities; it does not replace ability requirements or increase yield.",
+      "Combat stats and Aniimo level do not substitute for Homeland ability level.",
+      "Hungry workers may work at 1/5 speed (MOANIIMO report; provisional)."
+    ],
+    "personality_bonus": {
+      "E": [
+        "Bouncy Brew Keg",
+        "Woodworking Bench"
+      ],
+      "I": [
+        "Phonolfactory Table",
+        "Dewy House"
+      ],
+      "S": [
+        "Claw Game Cooker",
+        "Chimney Kiln"
+      ],
+      "N": [
+        "Jukebox Dryer",
+        "Blazing Stove",
+        "Floral Windmill"
+      ],
+      "T": [
+        "Carousel Mill",
+        "Simmering Pot"
+      ],
+      "F": [
+        "Joy Wheel Loom",
+        "Well",
+        "Starfall Hammock"
+      ],
+      "J": [
+        "Crafting Table",
+        "Tidewhisper Sandcastle",
+        "Nimbus Bed"
+      ],
+      "P": [
+        "Mine",
+        "Pickling Jar"
+      ]
+    },
+    "no_personality_bonus": [
+      "Farmland",
+      "Woodland",
+      "Aniipod Maker",
+      "Dance Pad Polisher",
+      "Hatchinator",
+      "Heat Furnace",
+      "Cooling Unit",
+      "Sunlamp",
+      "Crackle Generator",
+      "Power Pole"
+    ],
+    "progression": [
+      {
+        "gate": "RV1",
+        "rule": "Aniimo cannot yet be assigned to work in the Home; RV1 is manual starter loop/preparation only.",
+        "earliest_work_rv": 2,
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "gate": "RV2",
+        "rule": "Aniimo can help out in the Home; Storage Units and Kitchen Module also unlock.",
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "gate": "RV10",
+        "rule": "Prismana Fenmane Egg is a specific RV reward; this is not a universal Prismana unlock threshold.",
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "gate": "Prismana access",
+        "rule": "Most Prismana forms use regional Prismana Flow; others use eggs, quests, Pact or event rewards. No universal RV threshold established.",
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "gate": "Irisalis",
+        "rule": "Legendary Journey requires Student I, 99 Irisalis Petals, crafting Legendary Aniipod: Irisalis and completing the Rift encounter. Homeland unlocks at Student II, so Irisalis is not automatically owned at RV1 but its title gate is below Homeland unlock; acquisition still requires the full chain and active/eligible event access.",
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "gate": "Lunara/Helion",
+        "rule": "Opening-story choice of one special starter before Homeland. They are special starters, not Legendary-stage Aniimo.",
+        "confidence": "HIGH CONFIDENCE"
+      }
+    ],
+    "level_pattern": {
+      "Lumin": 1,
+      "Gamma": 2,
+      "Nova": 3,
+      "Prismana": 4,
+      "warning": "PROVISIONAL pattern only. Store observed per-form levels; never derive levels solely from stage."
+    }
+  },
+  "form_profiles": [
+    {
+      "form_id": "emberpup-basic-form",
+      "species": "Emberpup",
+      "form": "Basic Form",
+      "form_type": "Basic",
+      "elements": [
+        "Fire"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Fire",
+          "level": 1
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ],
+      "acquisition_note": "Early-game wild/basic form",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "emberpup-highland-form",
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "form_type": "Regional",
+      "elements": [
+        "Fire",
+        "Earth"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Fire",
+          "level": 1
+        },
+        {
+          "ability": "Earth",
+          "level": 1
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ],
+      "acquisition_note": "Regional form adds Earth while retaining Fire and Hauling",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "coraliz-basic-form",
+      "species": "Coraliz",
+      "form": "Basic Form",
+      "form_type": "Basic",
+      "elements": [
+        "Earth",
+        "Water"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Water",
+          "level": 2
+        },
+        {
+          "ability": "Earth",
+          "level": 3
+        },
+        {
+          "ability": "Hauling",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Crescent Bay / Whisperwake access",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "coraliz-rainfall-form",
+      "species": "Coraliz",
+      "form": "Rainfall Form",
+      "form_type": "Weather",
+      "elements": [
+        "Earth"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Earth",
+          "level": 1
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ],
+      "acquisition_note": "Rainfall form; loses Water and drops Earth/Hauling levels",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "stellarys-basic-form",
+      "species": "Stellarys",
+      "form": "Basic Form",
+      "form_type": "Basic",
+      "elements": [
+        "Dark"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Dark",
+          "level": 3
+        },
+        {
+          "ability": "Leisure",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Forest of Falling Stars",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "stellarys-rainfall-form",
+      "species": "Stellarys",
+      "form": "Rainfall Form",
+      "form_type": "Weather",
+      "elements": [
+        "Dark",
+        "Water"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Water",
+          "level": 2
+        },
+        {
+          "ability": "Dark",
+          "level": 3
+        },
+        {
+          "ability": "Leisure",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Rainfall adds Water",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "stellarys-prismana-form",
+      "species": "Stellarys",
+      "form": "Prismana Form",
+      "form_type": "Prismana",
+      "elements": [
+        "Dark",
+        "Ice"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Ice",
+          "level": 3
+        },
+        {
+          "ability": "Dark",
+          "level": 4
+        },
+        {
+          "ability": "Leisure",
+          "level": 4
+        }
+      ],
+      "acquisition_note": "Regional Prismana Flow / Pact / event egg",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "luminelle-basic-form",
+      "species": "Luminelle",
+      "form": "Basic Form",
+      "form_type": "Basic",
+      "elements": [
+        "Lightning"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Lightning",
+          "level": 3
+        },
+        {
+          "ability": "Artisanship",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Evolve Veilfloat; Tideblossom Coast",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "luminelle-rainfall-form",
+      "species": "Luminelle",
+      "form": "Rainfall Form",
+      "form_type": "Weather",
+      "elements": [
+        "Lightning",
+        "Water"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Lightning",
+          "level": 3
+        },
+        {
+          "ability": "Water",
+          "level": 2
+        },
+        {
+          "ability": "Artisanship",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Rainfall adds Water",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "luminelle-prismana-form",
+      "species": "Luminelle",
+      "form": "Prismana Form",
+      "form_type": "Prismana",
+      "elements": [
+        "Lightning",
+        "Light"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Lightning",
+          "level": 4
+        },
+        {
+          "ability": "Artisanship",
+          "level": 4
+        },
+        {
+          "ability": "Light",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Regional Prismana Flow / Pact / egg",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "lunara-special-starter",
+      "species": "Lunara",
+      "form": "Special Starter",
+      "form_type": "Special",
+      "elements": [
+        "Light"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Light",
+          "level": 3
+        },
+        {
+          "ability": "Hauling",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Choose at opening story; special, not Legendary stage",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "helion-special-starter",
+      "species": "Helion",
+      "form": "Special Starter",
+      "form_type": "Special",
+      "elements": [
+        "Light"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Light",
+          "level": 3
+        },
+        {
+          "ability": "Hauling",
+          "level": 3
+        }
+      ],
+      "acquisition_note": "Choose at opening story; special, not Legendary stage",
+      "status": "HIGH CONFIDENCE"
+    },
+    {
+      "form_id": "irisalis-legendary-form",
+      "species": "Irisalis",
+      "form": "Legendary Form",
+      "form_type": "Legendary",
+      "elements": [
+        "Grass"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Grass",
+          "level": 4
+        },
+        {
+          "ability": "Leisure",
+          "level": 4
+        }
+      ],
+      "acquisition_note": "Legendary Journey: Student I + 99 Petals + Legendary Aniipod + Rift encounter",
+      "status": "HIGH CONFIDENCE"
+    }
+  ],
+  "source_scope": [
+    {
+      "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+      "scope": "261 exact-form worker profiles, 13 abilities, RV stage guidance; updated 2026-11-14."
+    },
+    {
+      "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+      "scope": "Current worker ability rosters and levels; updated 2026-11-28."
+    },
+    {
+      "url": "https://aniimo.kr/en/systems/camper-home-aniimo-assignment",
+      "scope": "Ability eligibility, work-level performance, personality and form changes; updated 2026-11-16."
+    },
+    {
+      "url": "https://aniimogame.wiki/homeland",
+      "scope": "RV1/RV2 assignment gate and RV progression."
+    },
+    {
+      "url": "https://www.aniimopocket.com/prismana/",
+      "scope": "Prismana acquisition routes; regional Flow, eggs, rewards."
+    },
+    {
+      "url": "https://www.aniimo.com/newslist/detail/100145",
+      "scope": "Official Irisalis Legendary Journey Student I gate and event period."
+    },
+    {
+      "url": "https://www.aniimo.com/newslist/detail/100064",
+      "scope": "Official developer explanation of Irisalis token, Legendary Aniipod and encounter."
+    },
+    {
+      "url": "https://aniimotools.dev/guides/starters/",
+      "scope": "Lunara/Helion special starter identity and current Home abilities."
+    }
+  ],
+  "open_questions": [
+    "Normalize the full AniimoVerse 261 form profiles against AniimoTools, AniimoGuide, Aniimo.gg and official Aniilog forms; keep source count scopes distinct.",
+    "Audit earliest acquisition gate per form by player title, region unlock, weather, quest, egg, event and RV reward.",
+    "Verify all 13 work abilities and levels per exact form in the live client.",
+    "Audit evolution-stage changes as well as regional, weather, Prismana, Umbral and special forms.",
+    "Verify Irisalis pod crafting and acquisition after Windchaser's Departure closes; saved petals do not prove post-event acquisition remains possible."
+  ]
+}
