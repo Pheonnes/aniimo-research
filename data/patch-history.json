@@ -18,37 +18,266 @@
         "game_version": "1.1.2",
         "published_on": "2026-11-23",
         "status": "VERIFIED",
-        "supports": ["quest gates", "area levels", "named Alpha and Omega levels", "Safari requirement reduction scope", "Whisperwake Pathfinder difficulty reduction", "Homeland rain watering", "RV model unlock"],
+        "supports": [
+          "quest gates",
+          "area levels",
+          "named Alpha and Omega levels",
+          "Safari requirement reduction scope",
+          "Whisperwake Pathfinder difficulty reduction",
+          "Homeland rain watering",
+          "RV model unlock"
+        ],
         "limitations": "Official notice does not specify revised Safari counts, Safari compensation quantity, individual Pathfinder trainer names or replacement levels."
       },
       "changes": {
         "quest_gates": [
-          {"quest": "A Tale of Tide and Song", "level": 50, "title": "Wayfarer III"},
-          {"quest": "Rainbow of the Ground", "level": 45, "title": "Wayfarer II"}
+          {
+            "quest": "A Tale of Tide and Song",
+            "level": 50,
+            "title": "Wayfarer III"
+          },
+          {
+            "quest": "Rainbow of the Ground",
+            "level": 45,
+            "title": "Wayfarer II"
+          }
         ],
         "area_levels": [
-          {"area": "Tideblossom Coast", "region": "Breezy Plains", "min": 52, "max": 57},
-          {"area": "Crescent Bay", "region": "Whisperwake Isles", "min": 50, "max": 55},
-          {"area": "Rosy Mirelands", "region": "Whisperwake Isles", "min": 56, "max": 58},
-          {"area": "Wildwater Gorge", "region": "Whisperwake Isles", "min": 57, "max": 59},
-          {"area": "Cloudreach Falls", "region": "Whisperwake Isles", "min": 58, "max": 60}
+          {
+            "area": "Tideblossom Coast",
+            "region": "Breezy Plains",
+            "min": 52,
+            "max": 57
+          },
+          {
+            "area": "Crescent Bay",
+            "region": "Whisperwake Isles",
+            "min": 50,
+            "max": 55
+          },
+          {
+            "area": "Rosy Mirelands",
+            "region": "Whisperwake Isles",
+            "min": 56,
+            "max": 58
+          },
+          {
+            "area": "Wildwater Gorge",
+            "region": "Whisperwake Isles",
+            "min": 57,
+            "max": 59
+          },
+          {
+            "area": "Cloudreach Falls",
+            "region": "Whisperwake Isles",
+            "min": 58,
+            "max": 60
+          }
         ],
         "alpha_omega_levels": [
-          {"name": "Infergon", "form": "Omega", "level": 48},
-          {"name": "Glameep", "form": "Alpha", "level": 55},
-          {"name": "Luminelle", "form": "Alpha", "level": 57},
-          {"name": "Sugartini", "form": "Alpha", "level": 58},
-          {"name": "Jabster", "form": "Alpha", "level": 59},
-          {"name": "Jeburst", "form": "Omega", "level": 60}
+          {
+            "name": "Infergon",
+            "form": "Omega",
+            "level": 48
+          },
+          {
+            "name": "Glameep",
+            "form": "Alpha",
+            "level": 55
+          },
+          {
+            "name": "Luminelle",
+            "form": "Alpha",
+            "level": 57
+          },
+          {
+            "name": "Sugartini",
+            "form": "Alpha",
+            "level": 58
+          },
+          {
+            "name": "Jabster",
+            "form": "Alpha",
+            "level": 59
+          },
+          {
+            "name": "Jeburst",
+            "form": "Omega",
+            "level": 60
+          }
         ],
         "safari": {
-          "affected_levels": [41, 54],
-          "change": "Reduced number of Safaris required to level",
+          "affected_levels": [
+            41,
+            54
+          ],
+          "change": "Reduced Safaris required to level; community-reported before/after requirements recorded below.",
           "compensation_channel": "In-game mail",
           "new_requirements": null,
           "exact_compensation_quantity": null,
-          "status": "BLOCKED",
-          "reason": "Official notice provides no numeric table or compensation quantity."
+          "status": "PARTIALLY VERIFIED",
+          "reason": "Community-guide table transcribed from the supplied AniimoVerse/Wikily attribution; official notice independently confirms only the affected level range and mail-compensation scope. Per-level table is not official-client verified.",
+          "status_label": "PROVISIONAL (Community-Verified)",
+          "source_tier": "community_guide",
+          "requirements_by_level": [
+            {
+              "level": 41,
+              "pre_patch_safaris": 5100,
+              "post_patch_safaris": 4800,
+              "difference_safaris": -300,
+              "post_patch_cumulative_safaris": 54175
+            },
+            {
+              "level": 42,
+              "pre_patch_safaris": 5500,
+              "post_patch_safaris": 4900,
+              "difference_safaris": -600,
+              "post_patch_cumulative_safaris": 59075
+            },
+            {
+              "level": 43,
+              "pre_patch_safaris": 5900,
+              "post_patch_safaris": 5000,
+              "difference_safaris": -900,
+              "post_patch_cumulative_safaris": 64075
+            },
+            {
+              "level": 44,
+              "pre_patch_safaris": 6350,
+              "post_patch_safaris": 5100,
+              "difference_safaris": -1250,
+              "post_patch_cumulative_safaris": 69175
+            },
+            {
+              "level": 45,
+              "pre_patch_safaris": 6800,
+              "post_patch_safaris": 5200,
+              "difference_safaris": -1600,
+              "post_patch_cumulative_safaris": 74375
+            },
+            {
+              "level": 46,
+              "pre_patch_safaris": 7250,
+              "post_patch_safaris": 5300,
+              "difference_safaris": -1950,
+              "post_patch_cumulative_safaris": 79675
+            },
+            {
+              "level": 47,
+              "pre_patch_safaris": 7850,
+              "post_patch_safaris": 5400,
+              "difference_safaris": -2450,
+              "post_patch_cumulative_safaris": 85075
+            },
+            {
+              "level": 48,
+              "pre_patch_safaris": 8450,
+              "post_patch_safaris": 5500,
+              "difference_safaris": -2950,
+              "post_patch_cumulative_safaris": 90575
+            },
+            {
+              "level": 49,
+              "pre_patch_safaris": 9050,
+              "post_patch_safaris": 5600,
+              "difference_safaris": -3450,
+              "post_patch_cumulative_safaris": 96175
+            },
+            {
+              "level": 50,
+              "pre_patch_safaris": 9650,
+              "post_patch_safaris": 5700,
+              "difference_safaris": -3950,
+              "post_patch_cumulative_safaris": 101875
+            },
+            {
+              "level": 51,
+              "pre_patch_safaris": 10250,
+              "post_patch_safaris": 7200,
+              "difference_safaris": -3050,
+              "post_patch_cumulative_safaris": 109075
+            },
+            {
+              "level": 52,
+              "pre_patch_safaris": 10850,
+              "post_patch_safaris": 8700,
+              "difference_safaris": -2150,
+              "post_patch_cumulative_safaris": 117775
+            },
+            {
+              "level": 53,
+              "pre_patch_safaris": 11550,
+              "post_patch_safaris": 10200,
+              "difference_safaris": -1350,
+              "post_patch_cumulative_safaris": 127975
+            },
+            {
+              "level": 54,
+              "pre_patch_safaris": 12350,
+              "post_patch_safaris": 11700,
+              "difference_safaris": -650,
+              "post_patch_cumulative_safaris": 139675
+            }
+          ],
+          "totals": {
+            "pre_patch_safaris": 116900,
+            "post_patch_safaris": 90300,
+            "reduction_safaris": 26600,
+            "post_patch_cumulative_at_level_40": 49375
+          },
+          "compensation": {
+            "channel": "In-game mail",
+            "maintenance_reward": {
+              "item": "Glimmer",
+              "quantity": 500,
+              "eligibility": "Accounts registered before the Season 2 update",
+              "classification": "maintenance compensation; not Safari progression compensation"
+            },
+            "progression_compensation": {
+              "basis": "Scaled by individual player progress across levels 41–54",
+              "exact_per_level_mail_payout_formula": null,
+              "status": "BLOCKED",
+              "tracking_label": "PENDING IN-GAME SCREENSHOT"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aniimoverse-leveling-guide-2026-11-14",
+              "url": "https://www.aniimoverse.com/guides/leveling",
+              "source_type": "community_guide",
+              "accessed_on": "2026-12-01",
+              "status": "PARTIALLY VERIFIED",
+              "supports": [
+                "pre-patch Safari requirements for levels 41–54",
+                "pre-patch cumulative Safari totals"
+              ],
+              "limitations": "Guide table is dated November 14, 2026 and predates the November 26 patch; it does not support post-patch values."
+            },
+            {
+              "source_id": "wikily-safaris-item-guide",
+              "url": "https://wikily.gg/aniimo/items/safaris/",
+              "source_type": "community_guide",
+              "accessed_on": "2026-12-01",
+              "status": "PARTIALLY VERIFIED",
+              "supports": [
+                "Safaris resource identity and progression context"
+              ],
+              "limitations": "Retrieved item page does not expose the post-patch per-level table; post-patch figures are recorded from the user-supplied transcription attributed to Wikily and remain provisional pending independent row-level source confirmation."
+            },
+            {
+              "source_id": "official-aniimo-notice-100312",
+              "url": "https://www.aniimo.com/newslist/detail/100312",
+              "source_type": "official_notice",
+              "accessed_on": "2026-12-01",
+              "status": "VERIFIED",
+              "supports": [
+                "Safari requirements reduced for levels 41–54",
+                "affected players receive compensation by in-game mail",
+                "maintenance reward Glimmer x500 for eligible accounts"
+              ],
+              "limitations": "Does not publish per-level Safari requirements or the progression-compensation formula."
+            }
+          ]
         },
         "pathfinder": {
           "region": "Whisperwake Isles",
