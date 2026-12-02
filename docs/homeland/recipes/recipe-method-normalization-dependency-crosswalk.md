@@ -378,3 +378,55 @@ Sources:
 - AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
+
+
+## Simmering Pot — seasonal identity reconciliation — 2026-12-02
+
+Four-source comparison:
+
+| Source | Identities | Seasonal treatment |
+|---|---:|---|
+| AniimoTools, in-game checked 27 Nov 2026 | 17 | Golden Lantern Pumpkin Soup included; Umbral Sweet Spicy Sauce absent |
+| AniimoPlay, build 1.1.3846247, 31 Oct 2026 | 18 | Both seasonal identities included |
+| Aniimo Camp Home Recipes, captured 2 Dec 2026 | 17 visible | Umbral included; Golden Lantern absent |
+| Aniiland 3.1.7, updated 31 Oct 2026 | 18 | Both included; Magical Night vs archived Harvest Moon |
+
+The 16 ordinary formulas agree. The canonical union is 18 identities.
+
+- Golden Lantern Pumpkin Soup: Magic Pumpkin ×8 + Memory Lanternfruit ×8 + Plain Fresh Water ×8; 203 work; Fire Lv2; sale 1,830. Tier conflict: AniimoTools lists it under the Level 1 facility section, while AniimoPlay/Aniiland place it at facility Level 3 / Magical Night.
+- Umbral Sweet Spicy Sauce: Moondew Radish ×8 + Waxing Moon Pepper ×8 + Sea Salt ×23; 243 work; Fire Lv3; sale 2,390; Recipe Note: Umbral Sweet and Spicy Sauce; limited-window Harvest Moon formula.
+
+Both formulas have Normal and Electric methods where listed. AniimoTools and Camp each show 17 identities / 34 method rows but substitute one seasonal identity for the other. Symmetric identity conflict: 4 method rows; net row-count difference: zero. Do not subtract these from the global 83-row count gap.
+
+## Claw Game Cooker — seasonal identity reconciliation — 2026-12-02
+
+Four-source comparison:
+
+| Source | Identities | Seasonal treatment |
+|---|---:|---|
+| AniimoTools, in-game checked 27 Nov 2026 | 16 | Sea Salt Roasted Pumpkin included; Roasted Waxing Moon Pepper absent |
+| AniimoPlay, build 1.1.3846247, 31 Oct 2026 | 17 | Both seasonal identities included |
+| Aniimo Camp Home Recipes, captured 2 Dec 2026 | 16 visible | Roasted Waxing Moon Pepper included; Sea Salt Roasted Pumpkin absent |
+| Aniiland 3.1.7, updated 31 Oct 2026 | 17 | Both included; Magical Night vs archived Harvest Moon |
+
+The 15 ordinary formulas agree. The canonical union is 17 identities.
+
+- Roasted Waxing Moon Pepper: Waxing Moon Pepper ×8 + Sea Salt ×23; 162 work; Fire Lv3; sale 1,520; archived/ended Harvest Moon formula.
+- Sea Salt Roasted Pumpkin: Magic Pumpkin ×8 + Sea Salt ×23; 135 work; Fire Lv2; sale 1,180; Magical Night formula.
+
+Both formulas have Normal and Electric methods where listed. AniimoTools and Camp each show 16 identities / 32 method rows but substitute one seasonal identity for the other. Symmetric identity conflict: 4 method rows; net row-count difference: zero. Do not subtract these from the global 83-row count gap.
+
+## Reconciliation totals and interpretation — 2026-12-02
+
+- Blazing Stove and Bouncy Brew Keg previously localized 16 net method-row count differences out of the 83-row global count difference; 67 net rows remain unexplained.
+- Simmering Pot and Claw Game Cooker add 8 symmetric identity-conflict method rows (4 each) but zero net count difference.
+- Preserve both measures: (a) net method-row count reconciliation, and (b) symmetric formula-identity conflicts. A same-sized station capture can still omit one formula and include another.
+- HPF-1A Gate B remains open pending full station-by-station row and identity reconciliation.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/simmering-pot/ and https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/simmering-pot and https://aniimoplay.com/homeland/facilities/claw-game-cooker
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+- Aniiland: https://aniiland.pages.dev/field-library/recipes-cooking
+
+Last updated: 2026-12-02.
