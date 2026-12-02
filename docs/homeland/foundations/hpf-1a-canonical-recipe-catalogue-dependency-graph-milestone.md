@@ -243,3 +243,14 @@ Separate from net count differences, symmetric identity conflicts remain: Simmer
 HPF-1A remains ACTIVE with 0/7 fully closed exit gates. Gate B remains open; this is measurable partial reconciliation, not completion.
 
 Last updated: 2026-12-02.
+
+
+## Carousel Mill source-reconciliation checkpoint — 2026-12-02
+
+AniimoTools and AniimoPlay list 14 Carousel Mill recipes through RV21/Level 7. The captured AniimoCamp section exposes 10 identities through Level 6 and omits four current formulas: Pearl Powder, Bright Silver Powder, Gold Dust and Sorghum Flour. Each has Normal and Electric methods, localizing another 8 method rows. AniimoCamp's top power is 90, while the seven-level current sources reach 105.
+
+The current confirmed net method-row gap localization is **34 of 83**, leaving **49 unresolved**. Station contributions: Blazing Stove10, Bouncy Brew Keg6, Pickling Jar2, Jukebox Dryer4, Joy Wheel Loom2, Tidewhisper Sandcastle2, Carousel Mill8. Phonolfactory's three Level7 rows remain an uncounted capture ambiguity. Symmetric identity conflicts remain separately tracked.
+
+HPF-1A remains ACTIVE with 0/7 fully closed gates.
+
+Last updated: 2026-12-02.
