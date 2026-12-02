@@ -10,9 +10,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 
 ## Materials processing
 - [Carousel Mill](carousel-mill.md) — [upgrades/power](carousel-mill/upgrades.md) · [recipes](carousel-mill/recipes.md) · [timing/E-mode](carousel-mill/timing-emode.md)
+- [Crafting Table](crafting-table.md) — [upgrades/power](crafting-table/upgrades.md) · [recipes](crafting-table/recipes.md) · [timing/E-mode](crafting-table/timing-emode.md)
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Five families now have focused audits: Farmland, Mine, Well, Woodland and Carousel Mill. The other 24 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Six families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill and Crafting Table. The other 23 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
