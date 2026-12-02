@@ -27,7 +27,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Facilities and focused audits](docs/homeland/facilities/README.md)
 - [Aniimo encyclopedia foundation](docs/aniimo/README.md)
 - [Aniimo roster census and dataset reconciliation](docs/aniimo/roster-census.md)
-- [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md)
+- [Recipe Notes and Dream Spark unlocks](docs/homeland/recipes/recipe-notes-dream-sparks.md) — seven Dream Spark exchange entries, quest/story gates and seven current seasonal Formula Notes with dependency chains.
 - [26 November 2026 patch impact](docs/version-history/2026-11-26-patch-impact.md)
 
 ## Evidence and change-control policy
