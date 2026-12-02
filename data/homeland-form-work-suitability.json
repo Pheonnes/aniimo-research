@@ -122,7 +122,7 @@
   },
   "form_profiles": [
     {
-      "form_id": "emberpup-basic-form",
+      "form_id": "emberpup-basic",
       "species": "Emberpup",
       "form": "Basic Form",
       "form_type": "Basic",
@@ -144,7 +144,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "emberpup-highland-form",
+      "form_id": "emberpup-highland",
       "species": "Emberpup",
       "form": "Highland Form",
       "form_type": "Regional",
@@ -171,7 +171,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "coraliz-basic-form",
+      "form_id": "coraliz-basic",
       "species": "Coraliz",
       "form": "Basic Form",
       "form_type": "Basic",
@@ -198,7 +198,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "coraliz-rainfall-form",
+      "form_id": "coraliz-rainfall",
       "species": "Coraliz",
       "form": "Rainfall Form",
       "form_type": "Weather",
@@ -220,7 +220,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "stellarys-basic-form",
+      "form_id": "stellarys-basic",
       "species": "Stellarys",
       "form": "Basic Form",
       "form_type": "Basic",
@@ -242,7 +242,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "stellarys-rainfall-form",
+      "form_id": "stellarys-rainfall",
       "species": "Stellarys",
       "form": "Rainfall Form",
       "form_type": "Weather",
@@ -269,7 +269,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "stellarys-prismana-form",
+      "form_id": "stellarys-prismana",
       "species": "Stellarys",
       "form": "Prismana Form",
       "form_type": "Prismana",
@@ -296,7 +296,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "luminelle-basic-form",
+      "form_id": "luminelle-basic",
       "species": "Luminelle",
       "form": "Basic Form",
       "form_type": "Basic",
@@ -318,7 +318,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "luminelle-rainfall-form",
+      "form_id": "luminelle-rainfall",
       "species": "Luminelle",
       "form": "Rainfall Form",
       "form_type": "Weather",
@@ -345,7 +345,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "luminelle-prismana-form",
+      "form_id": "luminelle-prismana",
       "species": "Luminelle",
       "form": "Prismana Form",
       "form_type": "Prismana",
@@ -416,7 +416,7 @@
       "confidence": "HIGH CONFIDENCE"
     },
     {
-      "form_id": "irisalis-legendary-form",
+      "form_id": "irisalis-legendary",
       "species": "Irisalis",
       "form": "Legendary Form",
       "form_type": "Legendary",
