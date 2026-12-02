@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/schemas/skill-count-reconciliation.schema.json",
+  "title": "Aniimo skill count reconciliation",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "as_of",
+    "overall_status",
+    "canonical_total",
+    "source_claims",
+    "crosswalks",
+    "extraction_rules"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "aniimo-skill-count-reconciliation"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "overall_status": {
+      "enum": [
+        "NOT STARTED",
+        "IN PROGRESS",
+        "PARTIALLY VERIFIED",
+        "VERIFIED",
+        "CONFLICTING EVIDENCE",
+        "BLOCKED"
+      ]
+    },
+    "canonical_total": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "source_claims": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "url",
+          "source_type",
+          "accessed_on",
+          "displayed_total",
+          "unit",
+          "status"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_type": {
+            "type": "string"
+          },
+          "accessed_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "published_on": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "updated_on": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "scope_aniimo_count": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "displayed_total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unit": {
+            "type": "string"
+          },
+          "breakdown": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "breakdown_total": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "NOT STARTED",
+              "IN PROGRESS",
+              "PARTIALLY VERIFIED",
+              "VERIFIED",
+              "CONFLICTING EVIDENCE",
+              "BLOCKED"
+            ]
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "crosswalks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "conclusion"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "NOT STARTED",
+              "IN PROGRESS",
+              "PARTIALLY VERIFIED",
+              "VERIFIED",
+              "CONFLICTING EVIDENCE",
+              "BLOCKED"
+            ]
+          },
+          "conclusion": {
+            "type": "string"
+          },
+          "calculation": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "supporting_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "remaining_test": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "extraction_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
