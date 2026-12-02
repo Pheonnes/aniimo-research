@@ -1,0 +1,66 @@
+# Research Continuation — 2026-12-01
+
+## Branch and safety
+- Repository: https://github.com/Pheonnes/aniimo-research
+- Working branch: `infra/foundation-2026-12-01`
+- All changes in this continuation were non-destructive commits to the named feature branch.
+- No changes to `main`; no merges, pull requests, deletions, permission changes, or app installations.
+
+## New structured research outputs
+- `data/pathfinder-whisperwake-roster.json`: expanded pre-November-26 roster of all 14 named Whisperwake Pathfinders, with coordinates, Round 1 and Round 2 teams, levels, recommended elements, Round 2 effects, unlock conditions, and first-clear reward groups.
+- `data/aniimo-database-source-inventory.json`: source-specific catalogue and mechanics count ledger preserving differing counting scopes and explicitly recording conflicts.
+- `tests/test_validation.py`: regression tests for preserving the 265 vs 277 catalogue count distinction, 355 vs 605 skill-count discrepancy, and 14 named trainer vs 13 map-marker distinction.
+
+## New findings
+
+### Whisperwake Pathfinder roster
+- MOANIIMO's November 2 guide enumerates 14 named trainers across Crescent Bay, Wildwater Gorge, Rosy Mirelands, and Cloudreach Falls.
+- It provides world coordinates, both-round levels, Round 1/2 teams, Round 2 battle effects, recommended elements, and reward groupings.
+- Kiko has separate Round 1 and Round 2 coordinates. Kiko requires a Coinwisp rescue before the challenges appear.
+- Tito's challenge appears on a leaf in Rosy Mirelands after handing over one Incredible Egg in Mirrorsea Village.
+- Nicoletta is listed as appearing during storms; Phoebe during daytime; Antara requires a quest.
+- The map layer count remains 13 Pathfinder Challenge markers, with 2 separate Elite Challenge markers. The 14 trainer names and 13 map markers are not proven to be one-to-one. Conditional appearances and Kiko's separate round coordinates complicate comparison.
+- All trainer data is explicitly a pre-patch community snapshot. It is not current post-November-26 evidence.
+
+### Catalogue and skills count reconciliation
+- Aniimoplay's November 2 AniimoDex reports 124 base Aniimo + 141 variants = 265 expanded entries.
+- AniimoVerse's Aniilog reports 124 Aniimo, 277 forms, 9 elements, and a displayed count of 605 skills.
+- AniimoVerse's dedicated skills index reports 355 skill records: 282 Combat, 53 Ultimate, and 20 Innate. Ultimate may be a subset of Combat; do not sum categories until semantics are established.
+- AniimoVerse's game database summary also reports 355 skills, 72 traits, and 32 mobility abilities.
+- The 605 Aniilog skill figure and 355 dedicated skill records have different/unclear counting units. Both are retained as conflicting source assertions.
+- AniimoVerse describes 16 species and 17 alternate-form portraits in client files without journal entries; source says these have no associated stats, skills, or spawn data. They are not included in the released roster without further evidence.
+- The 18 guide-only records remain a separate reconciliation category and are not added to the 265 total.
+
+## Official patch evidence re-check
+Official November 26 update notice:
+https://www.aniimo.com/newslist/detail/100312
+- Published November 23, 2026.
+- Confirms Safari requirements were reduced for levels 41–54 and affected players receive in-game mail compensation.
+- Does not disclose per-level new requirements, before/after counts, or exact compensation quantity.
+- The 500 Glimmer stated in the notice is maintenance compensation, not Safari compensation.
+- Confirms some Whisperwake Pathfinder Challenges were reduced in level and difficulty, but does not name trainers or replacement round levels.
+
+## Validation
+- Previous latest known successful Actions run: https://github.com/Pheonnes/aniimo-research/actions/runs/46785152676
+- The run's `validate` job completed successfully: JSON/status validation, regression tests, and Python compilation all passed.
+- New commits in this continuation:
+  - `2ceace266971b48949818a5aba2c8fdae1c18b36` — 14-trainer Pathfinder roster.
+  - `dcdf78fbbd37a14046733403786bcdfc4631a965` — catalogue and mechanics source inventory.
+  - `cc60d3d31b084416c52ff3593487636d8129fd90` — regression tests for count conflicts and Pathfinder scope.
+- The workflow is configured to run on feature-branch pushes. Confirm the new head's run result before treating these latest additions as CI-verified.
+
+## Open blockers and conflicts
+- Safari exact requirements and exact compensation mail quantity: BLOCKED pending client progression/mail evidence.
+- Post-November-26 Pathfinder trainer identities, revised levels, teams and effects: BLOCKED pending client challenge screens or reliable updated source.
+- Crescent Bay's three individual Legendary challenge names/objectives: BLOCKED pending in-game Dreamfoam Ode badge details.
+- 14 named Whisperwake trainers vs 13 Pathfinder markers: CONFLICTING EVIDENCE pending coordinate-level marker reconciliation.
+- 265 expanded entries vs 277 forms, and 605 Aniilog skills vs 355 skill records: CONFLICTING EVIDENCE pending row-level and counting-unit reconciliation.
+- Homeland source count discrepancy remains: AniimoVerse search metadata says 783 formulas while its detailed page says 640; Aniimo France reports 240 recipes across 22 facilities. These counts remain separate until record-level matching.
+
+## Next priorities
+1. Fetch and compare the new feature-branch Actions run; correct any routine validation defects.
+2. Extract the 124 base Aniimo detail records (six stats, elements, role, skills, traits, habitats, evolution) with source provenance.
+3. Extract dedicated skill records including Power, EP cost, effect, and learner list; resolve the 355 vs 605 counting units.
+4. Compare the 141 Aniimoplay variant rows with the 277 AniimoVerse forms and map the 18 guide-only records without forcing totals.
+5. Continue Homeland formula, facility, worker, and RV component row-level reconciliation.
+6. Keep Safari compensation, post-patch trainer changes, and Dreamfoam Ode challenge objectives blocked until direct evidence appears.
