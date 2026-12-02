@@ -153,8 +153,28 @@ AniimoTools' official patch timeline records a **29 October 2026 fix to the mate
 
 The earlier 80.62-day Woodland figure is retained only as a maximum-cap steady-state comparison. It assumes 21 Level 6 Woodland plots, a configuration that becomes available only after RV22. It cannot be used as the resource-production time needed to reach RV22.
 
-The controlling progression analysis is now the [RV2–22 Phased Resource Supply & Upgrade-Gate Model](rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md). It uses the placement caps and facility tiers available before each target RV upgrade, and it credits plot-clearance refunds only after the plot is unlocked. Its four-source working scenario gives a 114.60-day sequential JIT material-gate floor with full Woodland climate support and recommended-level Playful Mine staffing / 120% E-mode. This remains a theoretical floor, not a player ETA. The RV2 Wood Block ×3 bootstrap source and live-client logistics remain unresolved.
+The controlling progression analysis is now the [RV2–22 Phased Resource Supply & Upgrade-Gate Model](rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md). It uses the placement caps and facility tiers available before each target RV upgrade, and it credits plot-clearance refunds only after the plot is unlocked. Its four-source working scenario gives a 114.60-day sequential JIT material-gate floor with full Woodland climate support and recommended-level Playful Mine staffing / 120% E-mode. This remains a theoretical floor, not a player ETA. The RV2 Wood Block ×3 bootstrap is resolved by the Prologue: The Wondrous RV quest reward ×5 (×3 spent on RV2, ×2 remain). The separate Clear the Plot Home Quest can award ×1,000 Wood Blocks and ×500 Mineral Sand, but is excluded from the baseline until its availability timing and player completion are verified. Live-client logistics remain unresolved.
 
 The phased model supersedes the earlier max-cap figure for progression planning. The 80.62-day result is not deleted; it remains a clearly bounded post-RV22 steady-state comparison.
+
+Last updated: 2026-12-02.
+
+
+## Bootstrap and optional quest-reward correction — 2026-12-02
+
+The RV2 bootstrap is now resolved. **Prologue: The Wondrous RV** awards Wood Block ×5 at the “Collect your RV” step, before the RV2 upgrade. RV2 consumes ×3 and leaves ×2. After RV2, Plot 2 returns ×40; RV3 consumes ×25 and Plot 3 then returns ×80. This leaves ×97 before RV4, so the RV4 Wood Block ×100 gate has a residual deficit of **×3**, not ×5. The phased table and Wood chain duration were corrected; the combined four-source JIT floor remains 114.60 days to two decimals.
+
+A separate Home Quest, **Clear the Plot** (festival-ground debris step in “Moonlight, Harvest, and Gathering”), awards Wood Block ×1,000 and Mineral Sand ×500. This is not the numbered Plot 2–16 clearance refund. It is a conditional one-time quest reward, and its availability timing is not established, so it remains excluded from the baseline. If claimed before the relevant gates, it reduces cumulative raw material requirements by 1,000 Wood Blocks and 500 Mineral Sand. World pickups, variable Home Order rewards and finite 1:1 Resource Exchange options are also documented as optional sources, not baseline production.
+
+Corrected baseline raw-material totals for the four-source RV21/RV22 scenario:
+- Net Wood Blocks: 7,411,933 (recursive woodworking chain + direct RV2–6 costs − plot refunds − Prologue ×5).
+- Net Mineral Sand: 5,536,650 (recursive ore chain + direct RV4–6 costs − plot refunds).
+- If the optional Clear the Plot reward is claimed and usable before the gates, conditional totals fall to 7,410,933 Wood Blocks and 5,536,150 Mineral Sand.
+
+Source links:
+- Prologue quest reward: https://aniimo.gamevault.in/en/quests/prologue-the-wondrous-rv/
+- Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
+- Wood Block source register: https://aniimo.gg/item/wood-block/
+- Mineral Sand source register: https://www.aniimo.gg/item/mineral-sand/
 
 Last updated: 2026-12-02.
