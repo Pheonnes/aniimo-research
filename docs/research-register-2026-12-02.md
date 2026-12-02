@@ -133,3 +133,32 @@ The headline metric will only increase when additional structured detailed recor
 
 Dataset: `data/research-completion.json`.
 Crescent Bay challenge audit: `data/crescent-bay-legendary-audit.json`.
+
+## Homeland facility and worker evidence audit — 2026-12-02
+
+The prior Homeland totals are now split by source scope instead of being treated as one undifferentiated facility/recipe count.
+
+- AniimoGuide's facilities page (updated 2026-10-31; build 1.1.3846247, checked 2026-11-23) lists 29 functional facility families. Its list includes 23 recipe-bearing facilities and six auxiliary/Aniimo facility families without recipe counts. The 23 displayed per-facility recipe counts sum to 262.
+- Metabot's retail-data page (updated 2026-11-05; build 1.0.3857679) reports 23 recipe-making facilities, 263 facility recipes and 39 hand-crafting recipes. Thus the 29-vs-23 facility scope difference is provisionally explained by the six additional functional facility families; the 262-vs-263 recipe difference remains unresolved.
+- Metabot's displayed job-group totals (Fire 62, Dark 48, Artisanship 37, Wind 21, Grass 19, Leisure 14, Earth 8, Lightning 6) sum to 215, not 263. The source does not explain whether the displayed categories are incomplete, overlapping or exclude some recipes.
+- AniimoVerse's Homeland page reports 783 formulas in its headline and 640 in its detailed description, with no definition reconciling the two. Preserve both.
+- AniimoVerse's staffing guide reports 261 exact-form worker profiles across 13 abilities: nine elemental jobs plus Hauling, Artisanship, Leisure and Perfumery. It describes two ability axes per worker, recipe-specific Ability Distribution, 20% personality efficiency bonuses at 19 facility types, and Home-assigned Aniimo leaving the field roster.
+- Important facility job examples: Chimney Kiln is Fire (smelting), Pickling Jar is Dark (marinating), Crafting Table is Artisanship, Phonolfactory Table is Perfumery, and Storage output movement uses Hauling.
+
+New structured dataset: `data/homeland-facility-worker-audit.json`.
+Source inventory now embeds the full reconciliation in `data/aniimo-database-source-inventory.json`.
+Homeland workstream remains `CONFLICTING EVIDENCE`; the 29/23 scope explanation is provisional, not a final reconciliation.
+
+Sources:
+16. AniimoGuide facilities: https://aniimoguide.com/homeland/facilities
+   - Community database extracted from game data files; updated 2026-10-31; build 1.1.3846247, checked 2026-11-23.
+17. Metabot facilities and recipes: https://metabot.gg/en/aniimo/homeland/facilities
+   - Community retail-data database; updated 2026-11-05; build 1.0.3857679.
+18. AniimoVerse Homeland database: https://www.aniimoverse.com/homeland
+   - Community database; accessed 2026-12-02; 783 headline vs 640 detailed formula counts.
+19. AniimoVerse staffing guide: https://www.aniimoverse.com/guides/homeland-staffing
+   - Community guide; updated 2026-11-14; accessed 2026-12-02; 261 worker form profiles and 13 work abilities.
+
+## Coverage recalculation — 2026-12-02
+
+The detailed Aniimo record numerator remains 2 and the expanded catalogue target remains 265: **2/265 = 0.75%**. No new detailed Aniimo species records were created in this batch, so the headline detailed-record coverage does not increase. The 124/124 Aniilog source-index rows remain transcribed, but identity reconciliation is still incomplete. Homeland research coverage improves in evidence and taxonomy, not in the 265-form numerator.
