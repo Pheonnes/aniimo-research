@@ -72,6 +72,13 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertEqual(stock["Farmland"], [5, 10, 15, 20, 25, 30, 35, 40])
         self.assertEqual(stock["Mine"], [120, 200, 200, 200, 200, 200, 200])
 
+    def test_player_assistance_is_separate_and_additive(self):
+        assistance = self.data["production_timing_model"]["player_assistance"]
+        self.assertEqual(assistance["rate_work_units_per_minute"], 120)
+        rock = self.data["raw_production"]["mine"][0]
+        self.assertEqual(rock["worker_plus_player_minutes_at_recommended_level"], 5)
+        self.assertEqual(rock["player_alone_minutes"], 7.5)
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
