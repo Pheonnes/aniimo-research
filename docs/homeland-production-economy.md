@@ -2,7 +2,7 @@
 
 As of 2026-12-02. Status: IN PROGRESS.
 
-The initial structured economy dataset contains 25 Farmland methods (23 current station rows plus two ended seasonal rows), 17 Woodland methods, 7 Mine methods, 10 Well methods, 14 family-only resource methods and a set of downstream processing-chain examples. This is a foundation dataset, not the complete recipe catalogue.
+The initial structured economy dataset contains 25 Farmland methods (23 current station rows plus two ended seasonal rows), 17 Woodland methods, 7 Mine methods, 10 Well methods, 14 family-only resource methods, 8 timber/ore processing-chain stages and 58 processed sale/value examples. This is a foundation dataset, not the complete recipe catalogue.
 
 ## New full method-catalogue reference
 
