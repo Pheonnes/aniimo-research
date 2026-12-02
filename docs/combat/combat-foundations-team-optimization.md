@@ -99,3 +99,42 @@ The creator's level-60 Perfect Fulmintis example uses ATK 20, REGEN 20, BREAK 17
 - AniimoGuide, Endgame Teams and Investment, updated 2026-10-29: https://aniimoguide.com/news/aniimo-best-endgame-teams-where-to-invest
 - Aniimo Wiki, 24 Team Comps, crawled 2026-12-02: https://aniimowiki.dev/best-teams/
 - AniimoVerse, Stats, Roles & BREAK, 2026-08-31: https://www.aniimoverse.com/blog/aniimo-stats-roles-break-explained
+
+
+## Additional combat mechanics — Twining, spatial counters and catch windows
+
+The October 15 Daily Aniimo combat guide documents a second matchup layer beyond elemental type:
+
+| Attack / movement type | Advantage over | Disadvantage against |
+|---|---|---|
+| Ranged | Fly | Tunnel |
+| Fly | Pound | Ranged |
+| Pound | Tunnel | Fly |
+| Tunnel | Ranged | Pound |
+
+The guide reports Tunnel is immune to Ranged attacks; Pound skills knock Tunnel targets airborne; Take Off dodges ground attacks but makes the Aniimo take more damage while airborne. This is a community-guide transcription, not yet checked against every current skill tooltip. Record spatial attack class separately from element and combat role.
+
+### Twining versus Command Mode
+
+- Twining gives direct control of the active Aniimo, including its combat skills and mobility.
+- Command Mode lets the Aniimo fight autonomously while the Pathfinder uses Pathfinder skills.
+- The guide gives Mega Mallet as a heavy BREAK Pathfinder skill and Bubble Gun as a catch-support skill that keeps a target above 1 HP.
+- Quick Twine talent reportedly makes Twining instant.
+
+This means combat optimization must account for both the Aniimo rotation and the Pathfinder skill loadout. A team comparison that ignores Pathfinder skills is incomplete.
+
+### Break and capture interaction
+
+The guide reports a Break State increases catch chance by ×1.5, or ×3 while a Break catch bonus is active. This is separate from Break's combat damage window. Record catch modifiers separately from damage multipliers and verify the exact active-bonus conditions before building a capture-rate calculator.
+
+### Skills, traits and elemental vulnerability
+
+The guide distinguishes Combat skills from Innate skills; Innate includes basic ATK and some signature moves. Each skill exposes element, type, EP cost and power. Each Aniimo has one passive trait. Personality also supplies small stat/crit bonuses (Nimble is given as +5% Crit Rate).
+
+Matching-element hits reportedly stack Elemental Vulnerability up to 20 times. Helion and Lunara have an unusual trait: +30% Final Damage when attacking without elemental advantage. This means the starter pair can remain useful in neutral matchups rather than being discarded immediately.
+
+### Open mechanics questions retained
+
+The same guide explicitly says dual-element defense interaction is not confirmed: how both elements combine on a defending Aniimo remains unclear. Do not assume both attack and defense matchups stack multiplicatively or additively until a source or test resolves it. It also flags Momentum outside Budclaw and Shrubclaw traits as unconfirmed.
+
+Source: [Daily Aniimo Combat Basics](https://dailyaniimo.com/guides/combat), updated 2026-10-15. Evidence: community guide transcription. The guide itself identifies the dual-element interaction as unresolved.
