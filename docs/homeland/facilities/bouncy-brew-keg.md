@@ -30,7 +30,7 @@ The Keg has one worker slot and 20 output storage. Once the output buffer is ful
 | 5 | 19 | 720,000 | 1,069,200 | 75 | 20 | 17 total |
 | 6 | 22 | 2,850,000 | 3,198,200 | 90 | 20 | 20 total |
 
-The level-1 count differs slightly between facility indexes because some indexes count recipe variants, seasonal entries or E-mode variants separately. The detailed recipe ledger below is the working 20-entry catalogue. AniimoPlay reports one buildable Keg at RV1 and a second placement from RV13; verify placement limits against the live RV panel before layout decisions.
+The level-1 count differs slightly between facility indexes because some indexes count recipe variants, seasonal entries or E-mode variants separately. The detailed recipe ledger below is the working 20-entry catalogue. AniimoPlay's extracted placement widget shows an ambiguous first value (`RV1: 1`) and a second placement from RV13. Because the Keg itself unlocks at RV6, do not interpret the first extracted value as an RV1 unlock; verify the actual placement cap in the live RV panel.
 
 ## 3. Complete recipe ledger
 
