@@ -200,7 +200,20 @@
           "seed_cost": 4,
           "seed_currency": "Weird Jelly Beans",
           "yield": 8,
-          "growth": "30 minutes"
+          "growth_time_reports": [
+            {
+              "source": "AniimoTools current recipe index",
+              "time": "40 minutes real time"
+            },
+            {
+              "source": "MOANIIMO Magical Wonder Night guide",
+              "time": "30 minutes"
+            }
+          ],
+          "growth_time_status": "CONFLICTING",
+          "facility_tier": "T5",
+          "recipe_note": "Formula Notes · Magic Pumpkin",
+          "availability": "Until season closure"
         },
         {
           "name": "Memory Lanternfruit",
@@ -208,7 +221,23 @@
           "seed_cost": 4,
           "seed_currency": "Weird Jelly Beans",
           "yield": 8,
-          "growth": "30 minutes"
+          "growth_time_reports": [
+            {
+              "source": "AniimoTools current recipe index",
+              "time": "40 minutes real time"
+            },
+            {
+              "source": "MOANIIMO Magical Wonder Night guide",
+              "time": "30 minutes"
+            }
+          ],
+          "growth_time_status": "CONFLICTING",
+          "facility_tier": "T5",
+          "recipe_note_aliases": [
+            "Formula Notes - Remembrance Lampfruit",
+            "Formula Notes - Memory Lanternfruit"
+          ],
+          "availability": "Until season closure"
         }
       ],
       "formula_note_shop": {
@@ -254,6 +283,59 @@
         "unresolved": "Exact unlock source for these two notes not established."
       },
       "recipes": [
+        {
+          "recipe_id": "magical-night-magic-pumpkin-crop",
+          "output": "Magic Pumpkin",
+          "facility": "Farmland",
+          "recipe_kind": "seasonal_crop_formula",
+          "inputs": [
+            "Magic Pumpkin Seed ×1"
+          ],
+          "yield": 8,
+          "facility_tier": "T5",
+          "recipe_note": "Formula Notes · Magic Pumpkin",
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "growth_time_status": "CONFLICTING",
+          "growth_time_reports": [
+            {
+              "source": "AniimoTools current recipe index",
+              "time": "40 minutes real time"
+            },
+            {
+              "source": "MOANIIMO Magical Wonder Night guide",
+              "time": "30 minutes"
+            }
+          ],
+          "confidence": "CONFLICTING"
+        },
+        {
+          "recipe_id": "magical-night-memory-lanternfruit-crop",
+          "output": "Memory Lanternfruit",
+          "facility": "Farmland",
+          "recipe_kind": "seasonal_crop_formula",
+          "inputs": [
+            "Memory Lanternfruit Seed ×1"
+          ],
+          "yield": 8,
+          "facility_tier": "T5",
+          "recipe_note_aliases": [
+            "Formula Notes - Remembrance Lampfruit",
+            "Formula Notes - Memory Lanternfruit"
+          ],
+          "status": "ACTIVE_LIMITED_WINDOW",
+          "growth_time_status": "CONFLICTING",
+          "growth_time_reports": [
+            {
+              "source": "AniimoTools current recipe index",
+              "time": "40 minutes real time"
+            },
+            {
+              "source": "MOANIIMO Magical Wonder Night guide",
+              "time": "30 minutes"
+            }
+          ],
+          "confidence": "CONFLICTING"
+        },
         {
           "recipe_id": "magical-night-0",
           "output": "Honey-Glazed Pumpkin Cup",
@@ -408,7 +490,7 @@
           "confidence": "HIGH CONFIDENCE"
         }
       ],
-      "facility_level_rule": "After the 2026-11-05 patch, Level 1 facilities can run Season Recipes. This is facility upgrade level, not RV1 or worker ability level. Season still requires RV10 and tutorial. E-mode remains separately gated by RV12, Power Module, Generator and grid.",
+      "facility_level_rule": "The nine processing Season Formula rows are listed at T1 by AniimoTools; the two seasonal Farmland crop formulas are listed at T5. The November 5 patch note specifically says Level 1 facilities can produce Season Recipes; do not automatically apply that wording to the separately labelled Season Formula crop rows. Event entry still requires RV10/tutorial access. Electric mode remains separately gated by RV12, Power Module, Generator and grid.",
       "sources": [
         "https://steamcommunity.com/app/4126040/announcements/detail/1849827110423030",
         "https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04",
@@ -457,7 +539,8 @@
     "Event note ownership does not guarantee recipe availability after the event; Harvest Moon is the clearest observed case.",
     "The Nov 5 Level 1 facility patch changes facility tier only; it does not unlock notes or extend event windows.",
     "Do not inflate unique recipe counts by counting Electric variants as independent recipes.",
-    "468 current AniimoTools method rows and older 385/263/254/201 counts have different scopes."
+    "468 current AniimoTools method rows and older 385/263/254/201 counts have different scopes.",
+    "AniimoVerse reports five seasonal Farmland growables. The current row set reconciles to two retired Harvest Moon crops, two current Magical Wonder Night crops and one collaboration crop (Captain Spud)."
   ],
   "open_questions": [
     "Verify exact Magical Wonder Night cutoff in-client by server; sources disagree on displayed end time.",
