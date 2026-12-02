@@ -142,7 +142,15 @@ class RepositoryDataTests(unittest.TestCase):
     def test_operational_homeland_labels_do_not_use_research_status_key(self):
         data = json.loads((ROOT / "data/homeland-production-economy.json").read_text(encoding="utf-8"))
         self.assertEqual(validate_status_values(data), [])
-        self.assertTrue(any("availability_status" in row for group in data["raw_production"].values() if isinstance(group, list) for entry in group if isinstance(entry, dict) for row in entry.get("outputs", [])))
+        def contains_key(value, key):
+            if isinstance(value, dict):
+                return key in value or any(contains_key(child, key) for child in value.values())
+            if isinstance(value, list):
+                return any(contains_key(child, key) for child in value)
+            return False
+        self.assertTrue(contains_key(data, "availability_status"))
+        self.assertTrue(contains_key(data, "gate_status"))
+        self.assertTrue(contains_key(data, "listing_status"))
 
     def test_whisperwake_roster_keeps_14_named_trainers_separate_from_13_markers(self):
         data = json.loads((ROOT / "data/pathfinder-whisperwake-roster.json").read_text(encoding="utf-8"))
