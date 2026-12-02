@@ -22,3 +22,14 @@ Source gross/hour is not net profit; subtract input opportunity cost and include
 Dependency highlights: Wheatmeal from Farmland Wheat; Rice Drink from Milled Rice + Well Plain Fresh Water (Milled Rice itself needs Rice); Coconut Milk from Woodland Coconut + Well Natural Mineral Spring; Pearl Powder from Shelly-specific Leisure production; Gold Dust from Coinwisp-specific Leisure production; Bright Silver Powder from Mine Silver Ore; Sorghum Flour from Farmland Sorghum.
 
 Source: https://aniimoguide.com/homeland/recipes — updated 23 Nov 2026, build 1.1.3846247. Community-maintained.
+
+
+## 2026-12-02 cross-source reconciliation
+
+The 14 formula inventory, recipe tiers, ingredients, workloads and sale snapshots were cross-checked against AniimoTools (checked 27 Nov 2026), AniimoPlay (build 1.1.3846247 checked 31 Oct 2026) and Aniiland Planner 3.1.7 (updated 31 Oct 2026). The three sources agree on the current 14-formula inventory.
+
+Alias normalization: AniimoTools and AniimoPlay use “Natural Mineral Spring” for the Coconut Milk input; Aniiland uses “Natural Mineral Spring Water.” Map both source labels to the canonical Well resource Natural Mineral Spring Water, retaining the source-native wording in evidence.
+
+The existing “Source gross/hour” values remain attributed to Aniimoguide's 23 Nov 2026 snapshot. The three-source cross-check supports formula inputs, workload, output and sale price, but does not independently validate that gross/hour model. Keep it as source-reported, not a verified or net-profit figure.
+
+Last updated: 2026-12-02.
