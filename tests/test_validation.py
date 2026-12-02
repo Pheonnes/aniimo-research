@@ -128,6 +128,12 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertEqual(len(bubbeep["skills"]), 3)
         self.assertEqual(bubbeep["resonance_training"]["stage_count"], 7)
         self.assertEqual(bubbeep["resonance_training"]["level_count"], 21)
+        self.assertEqual(bubbeep["skills"][0]["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(bubbeep["skills"][2]["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(bubbeep["research_progression"]["total_milestones"], 16)
+        self.assertEqual(bubbeep["research_progression"]["total_points"], 160)
+        self.assertEqual(sum(goal["total_points"] for goal in bubbeep["research_progression"]["goals"]), 160)
+        self.assertEqual(len(bubbeep["field_notes"]), 2)
         self.assertEqual([stage["unlock"] for stage in bubbeep["resonance_training"]["stages"]][1:], [
             "Aniimo level 25", "Aniimo level 35", "Aniimo level 45",
             "Aniimo level 50", "Aniimo level 55", "Aniimo level 60"
