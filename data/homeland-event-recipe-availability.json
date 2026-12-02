@@ -422,7 +422,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 2,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-1",
@@ -440,7 +444,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 2,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-2",
@@ -458,7 +466,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 2,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-3",
@@ -480,7 +492,10 @@
           "note": "Formula Notes - Salt-Roasted Pumpkin",
           "note_acquisition": "The Pumpkin God's Journey, Step 3",
           "historical_pre_patch_facility_level": "4 (GameVault page updated 2026-10-30)",
-          "current_facility_tier": "T1 (AniimoTools current recipe index)"
+          "current_facility_tier": "T1 (AniimoTools current recipe index)",
+          "pre_november_05_facility_level": 4,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data"
         },
         {
           "recipe_id": "magical-night-4",
@@ -498,7 +513,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 5,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-5",
@@ -515,7 +534,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 4,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-6",
@@ -533,7 +556,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 4,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         },
         {
           "recipe_id": "magical-night-7",
@@ -555,7 +582,10 @@
           "note": "Formula Notes - Candied Lanternfruit",
           "note_acquisition": "The Pumpkin God's Journey, Step 3",
           "historical_pre_patch_facility_level": "2 (GameVault page updated 2026-10-30)",
-          "current_facility_tier": "T1 (AniimoTools current recipe index)"
+          "current_facility_tier": "T1 (AniimoTools current recipe index)",
+          "pre_november_05_facility_level": 2,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data"
         },
         {
           "recipe_id": "magical-night-8",
@@ -574,7 +604,11 @@
           "facility_level": "1 (Season Recipe patch)",
           "status": "PARTIALLY VERIFIED",
           "confidence": "HIGH CONFIDENCE",
-          "availability_state": "ACTIVE_LIMITED_WINDOW"
+          "availability_state": "ACTIVE_LIMITED_WINDOW",
+          "pre_november_05_facility_level": 3,
+          "pre_patch_source_date": "2026-10-31",
+          "pre_patch_source": "Aniimoplay Magical Wonder Night guide, based on 2026-10-30 player footage and game data",
+          "current_facility_tier": "T1 (AniimoTools current recipe index)"
         }
       ],
       "facility_level_rule": "The nine processing Season Formula rows are listed at T1 by AniimoTools; the two seasonal Farmland crop formulas are listed at T5. The November 5 patch note specifically says Level 1 facilities can produce Season Recipes; do not automatically apply that wording to the separately labelled Season Formula crop rows. Event entry still requires RV10/tutorial access. Electric mode remains separately gated by RV12, Power Module, Generator and grid.",
@@ -607,9 +641,24 @@
         {
           "url": "https://www.aniimoverse.com/guides/wonder-night-home-season",
           "role": "Confirms Farmland T5, 40-minute crop growth, Light requirement and Plant Growth Tonic acceleration."
+        },
+        {
+          "url": "https://aniimoplay.com/news/aniimo-magical-wonder-night-guide",
+          "role": "2026-10-31 pre-November-5 snapshot of the nine Season Order dishes and their old facility levels; based on 2026-10-30 footage."
+        },
+        {
+          "url": "https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes",
+          "role": "2026-11-05 patch explanation: Level 1 facilities can use Season Recipes."
         }
       ],
-      "event_state": "ACTIVE_AS_OF_2026-12-01"
+      "event_state": "ACTIVE_AS_OF_2026-12-01",
+      "facility_level_history": {
+        "pre_patch_snapshot": "Aniimoplay guide published 2026-10-31 lists facility levels 2–5 for the nine Season Order dishes.",
+        "patch": "2026-11-05 v1.1.3880756.0 says Level 1 facilities can now use Season Recipes.",
+        "current_snapshot": "AniimoTools current recipe index lists all nine processing Season Formula rows at T1.",
+        "interpretation": "The October 31 facility levels are historical/pre-patch values. Current T1 rows are the current catalogue values. Do not carry pre-patch levels into current production calculations without a client-specific contrary observation.",
+        "crop_exception": "Magic Pumpkin and Memory Lanternfruit remain Farmland T5 in AniimoTools and AniimoVerse, with Light required; do not apply the processing-recipe T1 value to crops."
+      }
     },
     {
       "event_id": "starflash-spud-buddies-assemble-2026",
@@ -656,7 +705,8 @@
     "468 current AniimoTools method rows and older 385/263/254/201 counts have different scopes.",
     "AniimoVerse reports five seasonal Farmland growables. The current row set reconciles to two retired Harvest Moon crops, two current Magical Wonder Night crops and one collaboration crop (Captain Spud).",
     "AniimoTools' current 468-row page shows 19 unique event-limited recipe identities (34 method rows including Electric copies); Captain Spud is a 20th unique event output found in other catalogues but absent from the current AniimoTools Farmland table.",
-    "Magical Wonder Night's four non-shop formula notes (Magic Pumpkin, Remembrance Lampfruit/Memoryglow Fruit, Salt-Roasted Pumpkin, Candied Lanternfruit) are quest rewards from The Pumpkin God's Journey, Step 3. This resolves the previously open unlock path for Sea Salt Roasted Pumpkin and Candied Lanternfruit."
+    "Magical Wonder Night's four non-shop formula notes (Magic Pumpkin, Remembrance Lampfruit/Memoryglow Fruit, Salt-Roasted Pumpkin, Candied Lanternfruit) are quest rewards from The Pumpkin God's Journey, Step 3. This resolves the previously open unlock path for Sea Salt Roasted Pumpkin and Candied Lanternfruit.",
+    "Aniimoplay's 2026-10-31 guide records pre-patch facility levels 2–5 for the nine Magical Wonder Night Season Order dishes. The November 5 patch says Level 1 facilities can use Season Recipes, and current AniimoTools lists all nine processing formulas at T1. Preserve the old levels as history; use T1 as current source data. The two crop formulas remain T5."
   ],
   "open_questions": [
     "Verify exact Magical Wonder Night cutoff in-client by server; sources disagree on displayed end time.",
