@@ -17,7 +17,8 @@
     "processed_sale_examples",
     "facility_stock_capacity_by_level",
     "dream_spark_recipe_note_unlocks",
-    "recipe_unlock_categories"
+    "recipe_unlock_categories",
+    "power_system"
   ],
   "properties": {
     "dataset_id": {
@@ -102,6 +103,9 @@
     "recipe_unlock_categories": {
       "type": "array",
       "minItems": 5
+    },
+    "power_system": {
+      "type": "object"
     }
   },
   "additionalProperties": true
