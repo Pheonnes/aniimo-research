@@ -350,7 +350,14 @@
       "stage": "Lumin",
       "role": "DPS",
       "stats": {
-        "base_stats": null,
+        "base_stats": {
+          "hp": 67,
+          "atk": 90,
+          "p_def": 60,
+          "regen": 68,
+          "m_def": 57,
+          "break": 40
+        },
         "observed_snapshots": [
           {
             "level": 60,
@@ -483,6 +490,14 @@
             "Fire"
           ],
           "stage": "Lumin"
+        },
+        {
+          "name": "Emberpup (Mountain Woods Form)",
+          "form_type": "Mountain Woods",
+          "elements": [
+            "Fire"
+          ],
+          "stage": "Lumin"
         }
       ],
       "evolution": [
@@ -498,7 +513,11 @@
         }
       ],
       "habitats": [
-        "Breezy Plains (237 exact spawn locations reported by AniimoVerse)"
+        "Nimbus Fields",
+        "Mistwoods",
+        "The Argent Strait",
+        "Echoback Landing",
+        "Beast Fang Ridge"
       ],
       "resonance_training": {
         "stage_count": 7,
@@ -624,9 +643,27 @@
             "Resonance Training stages and costs"
           ],
           "limitations": "Unofficial community database; stat values are Level 60 projection, not base stats. No client verification."
+        },
+        {
+          "source_id": "aniimoplay-emberpup-aniidex",
+          "url": "https://aniimoplay.com/aniidex/emberpup",
+          "source_type": "community_database_transcribing_official_aniilog_and_game_files",
+          "accessed_on": "2026-12-02",
+          "published_on": "2026-11-02",
+          "game_version": "1.1.3846247",
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Official Aniilog base stat block: HP 67, ATK 90, P.DEF 60, REGEN 68, M.DEF 57, BREAK 40; total 382",
+            "Basic, Highland and Mountain Woods forms; Highland is Fire/Earth, Mountain Woods is Fire",
+            "Five spawn regions and 300 recorded spawn points in the data-file-derived map layer",
+            "Trait Scorching Flames; mobility Hustle; Fire Lv.1 and Hauling Lv.1",
+            "Three combat skills and one innate attack with Might, Break, cooldown and EP costs",
+            "Six Aniimo Research goal categories with thresholds and 200 total points"
+          ],
+          "limitations": "Unofficial third-party presentation of official Aniilog/game-file data. AniimoVerse labels the third Emberpup form Timberline rather than Mountain Woods and reports a different spawn count (237). Exact source/client reconciliation remains open."
         }
       ],
-      "notes": "First numbered main-roster detail extraction. Base stats remain null because the accessible page displays a Level 60 projection rather than an unambiguous base-stat block. Form variants are separate from the species identity."
+      "notes": "First numbered main-roster detail extraction. Base stats remain null because the accessible page displays a Level 60 projection rather than an unambiguous base-stat block. Form variants are separate from the species identity. Aniimoplay's newer detailed page supplies an explicit official Aniilog base-stat block (382 total), so base_stats is no longer null. It lists Mountain Woods Form where AniimoVerse lists Timberline Form; preserve both source names until morphology nomenclature is reconciled. AniimoVerse's habitat card reports 237 exact spawns while Aniimoplay's game-file-derived map layer reports 300 spawn points across five regions; these are not assumed equivalent."
     }
   ]
 }
