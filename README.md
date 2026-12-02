@@ -4,10 +4,11 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-02
 
-- Foundation completion: **80%** (qualitative project-management estimate; unchanged pending formal scope recalibration).
-- Homeland facility audits: **28 of 29** focused facility records complete; 1 remains. This is a separate count from overall foundation completion.
-- Latest focused audits: [Bouncy Brew Keg](docs/homeland/facilities/bouncy-brew-keg.md), [Phonolfactory Table](docs/homeland/facilities/phonolfactory-table.md), [Joy Wheel Loom](docs/homeland/facilities/joy-wheel-loom.md), [Blazing Stove](docs/homeland/facilities/blazing-stove.md), [Pickling Jar](docs/homeland/facilities/pickling-jar.md), [Aniipod Maker](docs/homeland/facilities/aniipod-maker.md), [Dance Pad Polisher](docs/homeland/facilities/dance-pad-polisher.md), [Crackle Generator](docs/homeland/facilities/crackle-generator.md), [Crackle Power Pole](docs/homeland/facilities/crackle-power-pole.md), [Heat Furnace](docs/homeland/facilities/heat-furnace.md), [Cooling Unit](docs/homeland/facilities/cooling-unit.md), [Sunlamp](docs/homeland/facilities/sunlamp.md), [Tidewhisper Sandcastle](docs/homeland/facilities/tidewhisper-sandcastle.md), [Nimbus Bed](docs/homeland/facilities/nimbus-bed.md), [Dewy House](docs/homeland/facilities/dewy-house.md), [Starfall Hammock](docs/homeland/facilities/starfall-hammock.md), [Floral Windmill](docs/homeland/facilities/floral-windmill.md), [Hatchinator](docs/homeland/facilities/hatchinator.md), [Woodworking Bench](docs/homeland/facilities/woodworking-bench.md) and [Chimney Kiln](docs/homeland/facilities/chimney-kiln.md).
-- Current record dates are refreshed on substantive edits; original creation/source dates remain in version history.
+- Foundation completion: **85%** (qualitative project-management estimate; current milestone reached after completion of the 29/29 focused Homeland facility audits and cross-store synchronization).
+- Homeland facility audits: **29 of 29** focused facility records complete; no facility families remain unaudited in the current working index. This is a separate count from overall foundation completion.
+- Complete facility navigation: [Homeland Facilities Index](docs/homeland/facilities/README.md) — all 29 facility families now have focused records, including the six consolidated production-facility records and all processing, item-production and auxiliary facilities.
+- Last updated: **2026-12-02**. Substantive revisions refresh the current document date while original source/creation dates remain in version history.
+- Remaining foundation work: live-client validation of open source conflicts, exact timing/output measurements, full recipe-chain economics, hauling/storage throughput, patch impact review, and cross-domain integration with Aniimo roster, combat, progression and endgame optimization.
 
 ## Research navigation
 
