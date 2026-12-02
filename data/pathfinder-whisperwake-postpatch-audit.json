@@ -1,0 +1,87 @@
+{
+  "dataset_id": "whisperwake-pathfinder-post-2026-11-26-audit",
+  "snapshot_date": "2026-12-02",
+  "status": "BLOCKED",
+  "scope": "Identify which Whisperwake Pathfinder Challenge encounters were reduced by the 2026-11-26 update and capture their post-update round levels, teams, effects and rewards.",
+  "official_patch_statement": {
+    "source_url": "https://www.aniimo.com/newslist/detail/100312",
+    "published_on": "2026-11-23",
+    "deployed_on": "2026-11-26",
+    "statement": "Some Pathfinder Challenges in the Whisperwake Isles had their levels and difficulty lowered.",
+    "affected_trainers": null,
+    "round_level_changes": null,
+    "team_changes": null,
+    "effect_changes": null,
+    "limitations": "The official notice does not name affected trainers or provide before/after challenge values."
+  },
+  "pre_patch_community_baseline": {
+    "status": "PARTIALLY VERIFIED",
+    "snapshot_window": "2026-11-02 through 2026-11-14",
+    "named_trainers": 14,
+    "regular_whisperwake_trainers": 12,
+    "fixed_level_special_trainers": ["Antara", "Jieke"],
+    "regular_trainer_round_level_ranges_at_trailblazer_i": {
+      "round_1": [61, 72],
+      "round_2": [67, 75]
+    },
+    "trailblazer_ii_ranges": {
+      "round_1": [63, 72],
+      "round_2": [67, 75]
+    },
+    "scaling_rule": "Regular Pathfinder levels follow character title, not character level. A title promotion raises the minimum level by 5; opponents already above the minimum retain their starting level. Antara and Jieke are described as fixed-level encounters.",
+    "sources": [
+      {
+        "source_id": "aniimoguide-pathfinder-2026-11-02",
+        "url": "https://aniimoguide.com/pathfinder-challenge",
+        "published_on": "2026-11-02",
+        "source_type": "community_guide",
+        "supports": ["14 Whisperwake trainer names", "round teams and levels", "recommended elements", "round effects", "first-clear rewards"],
+        "limitations": "Pre-November-26 snapshot; cannot establish post-patch values."
+      },
+      {
+        "source_id": "moaniimo-pathfinder-levels-2026-11-05",
+        "url": "https://aniimo.kr/en/systems/adventurer-challenge-level-2026-11-05",
+        "published_on": "2026-11-05",
+        "source_type": "community_guide",
+        "supports": ["12 regular trainers plus Antara and Jieke", "title-scaling ranges", "Antara and Jieke fixed-level classification"],
+        "limitations": "Published before the November 26 patch; ranges are not post-patch verification."
+      },
+      {
+        "source_id": "dailyaniimo-pathfinder-challenges-2026-11-14",
+        "url": "https://dailyaniimo.com/guides/pathfinder-challenges",
+        "published_on": "2026-11-14",
+        "source_type": "community_guide",
+        "supports": ["title-based level scaling", "Trailblazer I and II Whisperwake level ranges", "reward categories"],
+        "limitations": "Published before the November 26 patch; not evidence of the revised trainer values."
+      }
+    ]
+  },
+  "marker_reconciliation": {
+    "named_trainers": 14,
+    "map_pathfinder_markers": 13,
+    "elite_markers_reported_separately": 2,
+    "status": "CONFLICTING EVIDENCE",
+    "conditional_or_multi_location_cases": [
+      "Kiko has separate Round 1 and Round 2 coordinates and an unlock condition.",
+      "Tito's challenge appears after an Incredible Egg hand-in.",
+      "Nicoletta is reported to appear during storms.",
+      "Phoebe is reported to appear during daytime."
+    ],
+    "interpretation": "The named-trainer count, map-layer marker count, and elite marker count are different source taxonomies. Do not force one-to-one identity matching without coordinate-level evidence."
+  },
+  "post_patch_observations": {
+    "confirmed_affected_trainers": [],
+    "confirmed_revised_round_levels": [],
+    "confirmed_team_changes": [],
+    "confirmed_effect_changes": [],
+    "current_public_guide_limitation": "The detailed trainer guide is dated 2026-11-02; the title-scaling guides are dated 2026-11-05 and 2026-11-14. All predate the patch. No trainer-by-trainer post-patch community evidence was located in this audit.",
+    "status": "BLOCKED",
+    "next_evidence_needed": [
+      "Post-patch in-game challenge screens showing trainer name and Round 1 level.",
+      "Post-patch rematch screens showing Round 2 level, team and arena effect.",
+      "Post-patch first-clear reward screens where rewards may have changed.",
+      "If using player reports, capture author, date, server, character title and screenshot/video provenance."
+    ]
+  },
+  "research_decision": "Preserve the full pre-patch roster and title-scaling rules as historical community evidence. Do not relabel them as current. The official statement proves that some challenges changed, but available pre-patch guides do not identify which ones or their revised values."
+}
