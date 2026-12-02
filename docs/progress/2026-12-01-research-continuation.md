@@ -118,3 +118,12 @@ https://www.aniimo.com/newslist/detail/100312
 - Additional commits:
   - `a92ba2d45cc39ea0ca7961990db232373602b84d` — detailed-record structural validation.
   - `4b87cc5b2aabb78bbc2bf6dbb1fbc7fa96455b7e` — validation regression tests.
+
+## Final repository readback for this continuation
+- Read back the Aniilog index (124 rows), detailed Aniimo records (2 records), detailed schema, provenance schema, validator, tests and this progress log from the feature branch.
+- Both detailed records parse as JSON; all nested status values use the permitted vocabulary.
+- Coraliz and Emberpup each retain 7 Resonance Training stages and 21 level rewards. The records keep Level 60 observed projections separate from unknown base stats.
+- The regression suite now contains 15 test methods. The workflow is configured to run validation, regression tests and Python compilation on every push to `infra/**`.
+- Latest feature-branch commit at this readback: `aaf543816712111cc6b4dc811b82e25d2240561e`.
+- Branch comparison against `main`: 42 commits ahead, 0 behind; no merge or changes to `main`.
+- CI status for this latest head remains IN PROGRESS / not independently confirmed: the connected GitHub action exposes job details for a known run ID but does not expose a push-run listing or workflow-dispatch action. The latest previously inspectable run `46785152676` passed, but it predates these latest data/validator changes. Do not label the latest head CI-verified until its run is retrieved.
