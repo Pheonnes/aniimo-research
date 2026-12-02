@@ -179,7 +179,7 @@ This is a machine-time lower bound. It assumes all Mineral Sand and intermediate
 
 1. **Start Mineral Sand accumulation early.** The later RV gates consume large quantities of processed ore, and the RV7–22 Kiln chain requires 5,548,480 Mineral Sand from scratch, plus 1,070 direct Mineral Sand for RV3–6 (5,549,550 total RV3–22).
 2. **Prioritize Mine capacity and worker quality.** At RV22, ten Level 7 Mines with Earth Lv4 Playful workers provide the fastest modeled Mineral Sand supply among the compared scenarios.
-3. **Do not over-automate Mines without checking power.** Ten Level 7 Mines in E-mode would draw 2,100 power; staffed Earth Lv4 Practical work is faster in the model and uses no grid power.
+3. **Do not over-automate Mines without checking power.** Ten Level 7 Mines in E-mode would draw 2,100 power; staffed Earth Lv4 Playful work is faster in the model and uses no grid power.
 4. **Build the Kiln placement count as RV rises.** The cap increases to two at RV10, three at RV14 and four at RV18. Four fully upgraded Kilns can process the chain in parallel.
 5. **Use Fire Lv4 Practical workers when staffing.** The four listed Fire Lv4 Prismana forms are the fastest current worker tier; the Practical personality adds another 20%.
 6. **Use E-mode when freeing Fire workers is worth the power.** At 120% supply the batch timer is 22.5 seconds; four Level 4 Kilns need 240 power.
@@ -307,3 +307,6 @@ The Mine E-mode row at 120% is **58.4 days** for the convergent Mineral Sand dem
 7. Recalculate full RV progression using phased placement caps and current inventory rather than endgame steady-state assumptions.
 
 Last updated: 2026-12-02.
+
+
+Dedicated RV ore-chain reconciliation: [Chimney Kiln & RV Ore-Chain Source Reconciliation — 2026-12-02](../foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md).
