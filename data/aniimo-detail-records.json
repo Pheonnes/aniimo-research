@@ -37,20 +37,6 @@
         ]
       },
       "base_magic_attack": 105,
-      "homeland_abilities": [
-        {
-          "ability": "Water",
-          "level": 2
-        },
-        {
-          "ability": "Earth",
-          "level": 3
-        },
-        {
-          "ability": "Hauling",
-          "level": 3
-        }
-      ],
       "traits": [
         {
           "name": "Coral Cluster Reef",
@@ -153,7 +139,21 @@
             "Earth",
             "Water"
           ],
-          "stage": "Nova"
+          "stage": "Nova",
+          "homeland_abilities": [
+            {
+              "ability": "Water",
+              "level": 2
+            },
+            {
+              "ability": "Earth",
+              "level": 3
+            },
+            {
+              "ability": "Hauling",
+              "level": 3
+            }
+          ]
         },
         {
           "name": "Coraliz (Rainfall Form)",
@@ -161,7 +161,17 @@
           "elements": [
             "Earth"
           ],
-          "stage": "Nova"
+          "stage": "Nova",
+          "homeland_abilities": [
+            {
+              "ability": "Earth",
+              "level": 1
+            },
+            {
+              "ability": "Hauling",
+              "level": 1
+            }
+          ]
         }
       ],
       "evolution": [
@@ -376,16 +386,6 @@
         ]
       },
       "base_magic_attack": 90,
-      "homeland_abilities": [
-        {
-          "ability": "Fire",
-          "level": 1
-        },
-        {
-          "ability": "Hauling",
-          "level": 1
-        }
-      ],
       "traits": [
         {
           "name": "Scorching Flames",
@@ -472,7 +472,17 @@
           "elements": [
             "Fire"
           ],
-          "stage": "Lumin"
+          "stage": "Lumin",
+          "homeland_abilities": [
+            {
+              "ability": "Fire",
+              "level": 1
+            },
+            {
+              "ability": "Hauling",
+              "level": 1
+            }
+          ]
         },
         {
           "name": "Emberpup (Highland Form)",
@@ -481,7 +491,21 @@
             "Fire",
             "Earth"
           ],
-          "stage": "Lumin"
+          "stage": "Lumin",
+          "homeland_abilities": [
+            {
+              "ability": "Fire",
+              "level": 1
+            },
+            {
+              "ability": "Earth",
+              "level": 1
+            },
+            {
+              "ability": "Hauling",
+              "level": 1
+            }
+          ]
         },
         {
           "name": "Emberpup (Timberline Form)",
@@ -489,7 +513,8 @@
           "elements": [
             "Fire"
           ],
-          "stage": "Lumin"
+          "stage": "Lumin",
+          "homeland_abilities": null
         },
         {
           "name": "Emberpup (Mountain Woods Form)",
@@ -497,7 +522,17 @@
           "elements": [
             "Fire"
           ],
-          "stage": "Lumin"
+          "stage": "Lumin",
+          "homeland_abilities": [
+            {
+              "ability": "Fire",
+              "level": 1
+            },
+            {
+              "ability": "Hauling",
+              "level": 1
+            }
+          ]
         }
       ],
       "evolution": [
