@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.validate_data import normalize_section, validate_json_files, validate_status_values
+from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_status_values
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -129,6 +129,16 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertEqual(len(record["forms"]), 3)
         self.assertEqual(len(record["skills"]), 4)
         self.assertEqual(record["resonance_training"]["level_count"], 21)
+
+    def test_detailed_aniimo_records_pass_structural_validation(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        self.assertEqual(validate_aniimo_detail_records(data), [])
+
+    def test_unclassified_detailed_skill_section_fails_validation(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        data["records"][0]["skills"][0]["section"] = "utility"
+        errors = validate_aniimo_detail_records(data)
+        self.assertTrue(any("unclassified section" in error for error in errors))
 
 
 if __name__ == "__main__":
