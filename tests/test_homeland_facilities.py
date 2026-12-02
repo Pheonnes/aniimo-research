@@ -131,9 +131,19 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         phono = next(f for f in self.data["facilities"] if f["facility_id"] == "phonolfactory-table")
         self.assertFalse(woodland["formula_ability_evidence"]["metabot_recipe_rows_show_water"])
         self.assertFalse(woodland["formula_ability_evidence"]["metabot_recipe_rows_show_earth"])
-        self.assertEqual(well["formula_ability_evidence"]["metabot_recipe_rows_with_no_job"], 10)
-        self.assertEqual(bouncy["formula_ability_evidence"]["metabot_recipe_rows_with_no_job"], 20)
-        self.assertEqual(phono["formula_ability_evidence"]["metabot_recipe_rows_with_no_job"], 16)
+        self.assertEqual(well["formula_ability_evidence"]["metabot_recipe_rows_with_dash_job_field"], 10)
+        self.assertEqual(bouncy["formula_ability_evidence"]["metabot_recipe_rows_with_dash_job_field"], 20)
+        self.assertEqual(phono["formula_ability_evidence"]["metabot_recipe_rows_with_dash_job_field"], 16)
+
+    def test_job_membership_reconciliation_is_not_a_recipe_deficit(self):
+        jobs = self.data["recipe_row_job_reconciliation"]
+        self.assertEqual(jobs["facility_recipe_rows"], 263)
+        self.assertEqual(jobs["displayed_job_memberships"], 215)
+        self.assertEqual(jobs["rows_with_dash_job_field"], 52)
+        self.assertEqual(jobs["rows_with_one_or_more_job_fields"], 211)
+        self.assertEqual(jobs["extra_memberships_from_multi_job_rows"], 4)
+        self.assertEqual(jobs["rows_with_one_or_more_job_fields"] + jobs["rows_with_dash_job_field"], 263)
+        self.assertEqual(jobs["rows_with_one_or_more_job_fields"] + jobs["extra_memberships_from_multi_job_rows"], 215)
 
 
 if __name__ == "__main__":
