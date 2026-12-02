@@ -2614,7 +2614,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 5,
         "worker_plus_player_minutes_at_level_4": 3.3333333333333335,
-        "player_alone_minutes": 7.5
+        "player_alone_minutes": 7.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 504,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 756,
+        "nominal_home_coins_per_worker_hour_player_alone": 336
       },
       {
         "recipe_id": "mine-02",
@@ -2665,7 +2668,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 11.538461538461538,
         "worker_plus_player_minutes_at_level_4": 8.823529411764707,
-        "player_alone_minutes": 18.75
+        "player_alone_minutes": 18.75,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 1144,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 1496,
+        "nominal_home_coins_per_worker_hour_player_alone": 704
       },
       {
         "recipe_id": "mine-03",
@@ -2716,7 +2722,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 11.538461538461538,
         "worker_plus_player_minutes_at_level_4": 8.823529411764707,
-        "player_alone_minutes": 18.75
+        "player_alone_minutes": 18.75,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 2371.2000000000003,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 3100.8,
+        "nominal_home_coins_per_worker_hour_player_alone": 1459.2
       },
       {
         "recipe_id": "mine-04",
@@ -2767,7 +2776,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 3733.3333333333335,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 4266.666666666667,
+        "nominal_home_coins_per_worker_hour_player_alone": 2133.3333333333335
       },
       {
         "recipe_id": "mine-05",
@@ -2818,7 +2830,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 5600,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 6400,
+        "nominal_home_coins_per_worker_hour_player_alone": 3200
       },
       {
         "recipe_id": "mine-06",
@@ -2869,7 +2884,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 7933.333333333334,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 9066.666666666666,
+        "nominal_home_coins_per_worker_hour_player_alone": 4533.333333333333
       },
       {
         "recipe_id": "mine-07",
@@ -2920,7 +2938,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 10780,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 12320,
+        "nominal_home_coins_per_worker_hour_player_alone": 6160
       }
     ],
     "well": [
@@ -2966,7 +2987,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 10,
         "worker_plus_player_minutes_at_level_4": 6.666666666666667,
-        "player_alone_minutes": 15
+        "player_alone_minutes": 15,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 720,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 1080,
+        "nominal_home_coins_per_worker_hour_player_alone": 480
       },
       {
         "recipe_id": "well-02",
@@ -3017,7 +3041,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 10,
         "worker_plus_player_minutes_at_level_4": 6.666666666666667,
-        "player_alone_minutes": 15
+        "player_alone_minutes": 15,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 1080,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 1620,
+        "nominal_home_coins_per_worker_hour_player_alone": 720
       },
       {
         "recipe_id": "well-03",
@@ -3061,7 +3088,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 11.538461538461538,
         "worker_plus_player_minutes_at_level_4": 8.823529411764707,
-        "player_alone_minutes": 18.75
+        "player_alone_minutes": 18.75,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 1913.6000000000001,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 2502.3999999999996,
+        "nominal_home_coins_per_worker_hour_player_alone": 1177.6
       },
       {
         "recipe_id": "well-04",
@@ -3112,7 +3142,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 3649.3333333333335,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 4170.666666666666,
+        "nominal_home_coins_per_worker_hour_player_alone": 2085.333333333333
       },
       {
         "recipe_id": "well-05",
@@ -3156,7 +3189,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 4200,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 4800,
+        "nominal_home_coins_per_worker_hour_player_alone": 2400
       },
       {
         "recipe_id": "well-06",
@@ -3207,7 +3243,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 6300,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 7200,
+        "nominal_home_coins_per_worker_hour_player_alone": 3600
       },
       {
         "recipe_id": "well-07",
@@ -3251,7 +3290,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 7000,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 8000.000000000001,
+        "nominal_home_coins_per_worker_hour_player_alone": 4000.0000000000005
       },
       {
         "recipe_id": "well-08",
@@ -3302,7 +3344,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 10500,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 12000,
+        "nominal_home_coins_per_worker_hour_player_alone": 6000
       },
       {
         "recipe_id": "well-09",
@@ -3346,7 +3391,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 10780,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 12320,
+        "nominal_home_coins_per_worker_hour_player_alone": 6160
       },
       {
         "recipe_id": "well-10",
@@ -3397,7 +3445,10 @@
         "player_assistance_rate_work_units_per_minute": 120,
         "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
         "worker_plus_player_minutes_at_level_4": 11.25,
-        "player_alone_minutes": 22.5
+        "player_alone_minutes": 22.5,
+        "nominal_home_coins_per_worker_hour_with_player_at_recommended_level": 16170,
+        "nominal_home_coins_per_worker_hour_with_player_at_level_4": 18480,
+        "nominal_home_coins_per_worker_hour_player_alone": 9240
       }
     ]
   },
