@@ -52,3 +52,33 @@
 - Latest validation-tested code head: `4614685f0f5db1c269b4acfb0ba72a603b206054`; subsequent documentation-only checkpoint commit: `2896caca5dbdbb6a539a244f30af1f145474b012`.
 - GitHub Actions: PASS — https://github.com/Pheonnes/aniimo-research/actions/runs/46785088363.
 - No merge to `main`.
+
+## Research batch — Bubbeep profile, skill-count units and validator correction (2026-12-02)
+
+### New structured Aniimo record
+- Added Bubbeep Basic Form as record 3/265.
+- Captured Grass/Water, Lumin, Heal, six base stats, a separate Level-60 projection, three skill records with Might/EP/cooldown/effects, Bubble Energy, Swim Lv.1, conflicting Bubble Drift/Cloud Float labels, Homeland Grass/Water Lv.1, Glameep evolution and Crescent Bay habitat.
+- Captured all seven Resonance stages and 21 training levels. Bubbeep's profile gates are 25/35/45/50/55/60; Coraliz and Emberpup remain 35/35/40/50/60/65. Resonance requirements are per-Aniimo, not universal.
+- Kept conflicts: 450 versus historical 467 base stats; 4s versus 3s Bubble Energy tick; current versus legacy skill names; Bubble Drift versus Cloud Float; 105 versus 97 habitat spawn counts. No direct client verification claimed.
+
+### Skill-count reconciliation
+- Corrected the prior 355 interpretation: AniimoVerse's 355 unique named rows divide into 282 Combat + 53 Ultimate + 20 Innate. Ultimate is a separate section, not a subset of Combat in that catalogue.
+- 605 is provisionally interpreted as per-Aniimo skill assignments. The 605/124 average (4.879) almost exactly matches the historical 459/94 assignment average (4.883); direct row-user summation is still required.
+- AniimoTools 384 ability records and AniimoWiki.dev 385 skill IDs agree on Physical 189 and Magical 146 but differ by one Support record (49 versus 50). Exact extra ID unresolved.
+- Aniimo.cc reports 481 profile entries across 98 Aniimo; preserved as another scope.
+
+### Validation correction
+- A failed Actions run found operational labels under generic `status` keys in Homeland production data. Renamed those fields to `availability_status`, `gate_status` and `listing_status` so the formal research status validator does not confuse availability or event-state labels with evidence verification.
+- Added skill census validator and regression tests for section arithmetic, assignment averages, 384/385 discrepancy, Bubbeep's stage gates and the 3/265 coverage metric.
+- GitHub Actions rerun is pending after the final documentation commits.
+
+### Coverage checkpoint
+- Detailed records: **3/265 = 1.13%** (2 PARTIALLY VERIFIED; 1 CONFLICTING EVIDENCE).
+- Aniilog index: **124/124 transcribed**; identity reconciliation remains IN PROGRESS.
+- Overall project completion is not represented by the 1.13% detailed-record metric.
+
+### Next research priorities
+1. Sum all 355 AniimoVerse skill-row user counts to test the 605 assignment hypothesis.
+2. Match AniimoTools' 384 and AniimoWiki.dev's 385 records to isolate the additional Support ID.
+3. Continue base-form detailed records using identity-first source mapping; next candidates should be selected where complete skill, habitat, evolution and Resonance data are available.
+4. Continue post-November-26 Whisperwake Pathfinder trainer mapping and the three individual Crescent Bay Legendary challenge audit without reusing pre-patch values as current.
