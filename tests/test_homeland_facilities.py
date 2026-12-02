@@ -228,7 +228,7 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
             {row["availability_state"] for row in harvest["recipes"]},
             {"ARCHIVED_DISABLED"},
         )
-        self.assertEqual(harvest["recipe_note_economy"]["paid_note_total_moonray_wheat"], 360)
+        self.assertEqual(harvest["recipe_note_economy"]["paid_total_moonray_wheat"], 360)
 
     def test_magical_wonder_night_has_seven_shop_notes_and_two_unresolved_unlocks(self):
         magical = self.events["magical-wonder-night-2026"]
@@ -246,7 +246,7 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
 
     def test_magical_crop_tier_and_growth_time_conflict_are_preserved(self):
         magical = self.events["magical-wonder-night-2026"]
-        crops = [row for row in magical["recipes"] if row["recipe_kind"] == "seasonal_crop_formula"]
+        crops = [row for row in magical["recipes"] if row.get("recipe_kind") == "seasonal_crop_formula"]
         self.assertEqual({row["facility_tier"] for row in crops}, {"T5"})
         for row in crops:
             self.assertEqual(row["growth_time_status"], "CONFLICTING")
