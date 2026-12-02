@@ -39,15 +39,15 @@
   "coverage": {
     "roster_rows": 124,
     "rows_with_species_identity": 0,
-    "rows_with_verified_elements": 0,
-    "rows_with_base_stats": 0,
-    "rows_with_form_mapping": 0,
+    "rows_with_verified_elements": 1,
+    "rows_with_base_stats": 1,
+    "rows_with_form_mapping": 1,
     "rows_with_full_detail_records": 2,
     "detailed_records": [
       "Coraliz",
       "Emberpup"
     ],
-    "note": "The existing two detail records are Coraliz and Emberpup. This master index intentionally starts with 124 roster entries and blank detail fields; it does not inflate detailed coverage."
+    "note": "Emberpup now has an explicit six-stat Aniilog block; Coraliz remains the other detailed record but its base-stat block is not yet available in the currently checked source. All other master rows remain indexed-only."
   },
   "records": [
     {
@@ -62,14 +62,87 @@
       "identity_match_status": "PENDING_CROSS_SOURCE_RECONCILIATION",
       "evolution_stage": "Lumin",
       "combat_role": "DPS",
-      "elements": [],
-      "base_stats": null,
-      "forms": [],
-      "evolution_family": null,
-      "habitats": [],
+      "elements": [
+        "Fire"
+      ],
+      "base_stats": {
+        "hp": 67,
+        "atk": 90,
+        "p_def": 60,
+        "m_def": 57,
+        "regen": 68,
+        "break": 40
+      },
+      "forms": [
+        {
+          "form_name": "Basic Form",
+          "form_type": "Basic",
+          "elements": [
+            "Fire"
+          ],
+          "status": "PARTIALLY VERIFIED",
+          "source_urls": [
+            "https://www.aniimoverse.com/aniilog/emberpup",
+            "https://aniimoplay.com/aniidex/emberpup"
+          ]
+        },
+        {
+          "form_name": "Highland Form",
+          "form_type": "Regional",
+          "elements": [
+            "Fire",
+            "Earth"
+          ],
+          "status": "PARTIALLY VERIFIED",
+          "source_urls": [
+            "https://www.aniimoverse.com/aniilog/emberpup",
+            "https://aniimoplay.com/aniidex/emberpup"
+          ]
+        },
+        {
+          "form_name": "Timberline Form",
+          "form_type": "Regional",
+          "elements": [
+            "Fire"
+          ],
+          "status": "CONFLICTING",
+          "source_urls": [
+            "https://www.aniimoverse.com/aniilog/emberpup"
+          ]
+        },
+        {
+          "form_name": "Mountain Woods Form",
+          "form_type": "Regional",
+          "elements": [
+            "Fire"
+          ],
+          "status": "CONFLICTING",
+          "source_urls": [
+            "https://aniimoplay.com/aniidex/emberpup"
+          ]
+        }
+      ],
+      "evolution_family": "Emberpup → Flameruff → Scorchhowl / Inferlupa",
+      "habitats": [
+        "Nimbus Fields",
+        "Mistwoods",
+        "The Argent Strait",
+        "Echoback Landing",
+        "Beast Fang Ridge"
+      ],
       "skills": [],
-      "trait": null,
-      "mobility": [],
+      "trait": {
+        "name": "Scorching Flames",
+        "effect": "Increases damage dealt to elementally countered targets by 25%",
+        "status": "PARTIALLY VERIFIED"
+      },
+      "mobility": [
+        {
+          "name": "Hustle",
+          "effect": "Enters Hustle state to move at high speed while consuming stamina",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
       "aniilog_description": null,
       "resonance_training": null,
       "research_goals": null,
@@ -86,36 +159,36 @@
           "note": "Roster index label only; verify against individual species page."
         },
         "elements": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "PARTIALLY VERIFIED",
+          "source_url": "https://aniimoplay.com/aniidex/emberpup"
         },
         "base_stats": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "PARTIALLY VERIFIED",
+          "source_url": "https://aniimoplay.com/aniidex/emberpup"
         },
         "forms": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "CONFLICTING",
+          "source_url": "https://www.aniimoverse.com/aniilog/emberpup; https://aniimoplay.com/aniidex/emberpup"
         },
         "evolution": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "PARTIALLY VERIFIED",
+          "source_url": "https://aniimoplay.com/aniidex/emberpup"
         },
         "habitats": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "CONFLICTING",
+          "source_url": "https://www.aniimoverse.com/aniilog/emberpup; https://aniimoplay.com/aniidex/emberpup"
         },
         "skills": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "PARTIALLY VERIFIED",
+          "source_url": "https://aniimoplay.com/aniidex/emberpup"
         },
         "trait": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "PARTIALLY VERIFIED",
+          "source_url": "https://aniimoplay.com/aniidex/emberpup"
         },
         "mobility": {
-          "status": "NOT STARTED",
-          "source_url": null
+          "status": "PARTIALLY VERIFIED",
+          "source_url": "https://aniimoplay.com/aniidex/emberpup"
         },
         "resonance_training": {
           "status": "NOT STARTED",
