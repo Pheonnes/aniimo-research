@@ -6,9 +6,12 @@
 - [Well](facilities/well.md)
 - [Woodland](facilities/woodland.md)
 
+## Recipes and production
+- [Recipe Notes — Dream Spark Unlocks](recipes/recipe-notes-dream-sparks.md)
+
 ## Data boundaries
 - Facility pages: unlocks, upgrades, storage, slots, recipe availability, environment, power and facility-specific outputs/byproducts.
-- Recipe pages: one normalized record per output/recipe variant, including inputs, workload, yield and source.
+- Recipe pages: one normalized record per output/recipe variant, including inputs, workload, yield and source. Recipe Note/Dream Spark unlock cost is a separate one-time unlock field, not a per-batch ingredient.
 - Worker pages: exact Aniimo form, work abilities, levels, personality and assignment constraints.
 - Economy pages: raw-versus-processed values, opportunity cost, whole-chain throughput and bottlenecks.
 - Change log: version changes and affected records.
