@@ -19,7 +19,7 @@ Two seasonal Farmland crops and six event dishes were identified. The event guid
 | Umbral Pickle | Pickling Jar | Moondew Radish ×8 + Waxing Moon Pepper ×8 + Cider Vinegar ×1 | 80 Moonray Wheat |
 | Umbral Sweet Spicy Sauce | Simmering Pot | Moondew Radish ×8 + Waxing Moon Pepper ×8 + Sea Salt ×23 | 80 Moonray Wheat |
 
-Current recipe data labels these as ended/limited-window. An archived planner says Harvest Moon cannot currently be selected and its recipes cannot be made after closure. Keep these eight entries in the historical archive, but exclude them from current production calculations.
+Current recipe data labels these as ended/limited-window. An archived planner says Harvest Moon cannot currently be selected and its recipes cannot be made after closure. Keep these eight entries in the historical archive, but exclude them from current production calculations. The official season-transition notice says Lunar Crops and the Harvest Moon Set will return in future season events; it gives no return date and does not explicitly promise that every recipe note or processed dish will return.
 
 ### Magical Wonder Night — active as of December 1, 2026
 The season has two special Farmland crops, Magic Pumpkin and Memory Lanternfruit. Each seed costs 4 Weird Jelly Beans and yields 8 crops after 30 minutes. Season access requires RV10 and the Home tutorial.
@@ -49,6 +49,10 @@ Captain Spud is a separate Farmland output, not a permanent crop and not a norma
 - The recipe requires a collaboration note obtained via RedNote/Xiaohongshu participation, post approval and a redemption code.
 - Sources use both Recipe Note: Sweet Potato and Recipe Note: Little Sweet Potato; retain both aliases until client text is checked.
 - Event is region-specific: APAC sources show an earlier December 9 end; Europe and Americas show December 10.
+
+## Current catalogue coverage boundary
+
+The current AniimoTools 468-row recipe index contains 19 unique event-limited recipe identities: 2 ended Harvest Moon crops, 6 Harvest Moon dishes, 2 Magical Wonder Night crops and 9 Magical Wonder Night processing formulas. Counting standard and Electric as separate methods yields 34 rows for those identities. Captain Spud is a 20th unique event output found in AniimoCamp, Metabot and item records, but it is absent from the current AniimoTools Farmland table. AniimoVerse reports five seasonal Farmland growables; those five reconcile to the two Harvest Moon crops, two Magical Wonder Night crops and Captain Spud. Treat these as source-specific counts, not one canonical catalogue total.
 
 ## Availability model
 Store event status, recipe production status, recipe-note availability/ownership, seed/input availability, region and server-local end timestamp separately. Keep facility level and worker ability level separate. Standard and Electric methods are variants of one recipe identity.
