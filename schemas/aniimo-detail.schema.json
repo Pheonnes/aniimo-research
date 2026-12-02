@@ -499,12 +499,17 @@
               },
               "status": {
                 "enum": [
+                  "NOT STARTED",
+                  "IN PROGRESS",
+                  "PARTIALLY VERIFIED",
                   "VERIFIED",
-                  "HIGH CONFIDENCE",
-                  "PROVISIONAL",
-                  "CONFLICTING",
-                  "UNKNOWN"
+                  "CONFLICTING EVIDENCE",
+                  "BLOCKED"
                 ]
+              },
+              "status_label": {
+                "type": "string",
+                "description": "Optional descriptive label; does not replace the formal evidence status."
               }
             },
             "additionalProperties": false
