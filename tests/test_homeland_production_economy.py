@@ -130,6 +130,13 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertEqual(power["draw_rules"]["heavy_facilities"]["watts_per_facility_level"], 30)
         self.assertEqual(power["grid"]["maximum_draw_for_120_percent"]["generator_600w"], 500)
 
+    def test_climate_support_units_are_non_production_and_range_limited(self):
+        units = self.data["environment_support"]["units"]
+        self.assertEqual(set(units), {"Heat Furnace", "Cooling Unit", "Sunlamp"})
+        self.assertTrue(all(not x["produces_items"] if "produces_items" in x else not x["production_outputs"] for x in units.values()))
+        self.assertTrue(all(x["coverage"] == "9×9" and x["e_mode"] is False for x in units.values()))
+        self.assertEqual(units["Sunlamp"]["placement_limits"][-1], {"rv": 19, "max_units": 3})
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
