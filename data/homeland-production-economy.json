@@ -7,8 +7,8 @@
     "source_checked_facilities": {
       "farmland": {
         "reported_recipe_rows": 25,
-        "transcribed_rows": 23,
-        "completeness": "23 permanent/current station rows transcribed from the station page; the broader 468-row method catalogue adds two ended seasonal Recipe Note-gated crop rows (Moondew Radish and Waxing Moon Pepper), pending separate row normalization."
+        "transcribed_rows": 25,
+        "completeness": "25 method rows represented: 23 rows from the station-level page plus two ended seasonal Recipe Note-gated crops from the 468-row method catalogue. Their sale values and Dream Spark acquisition costs remain unknown."
       },
       "woodland": {
         "reported_recipe_rows": 17,
@@ -1119,6 +1119,102 @@
         "confidence": "HIGH CONFIDENCE",
         "source_urls": [
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-season-01",
+        "item": "Moondew Radish",
+        "facility": "Farmland",
+        "facility_level_required": 1,
+        "minimum_rv": null,
+        "inputs": [
+          {
+            "item": "Moondew Radish Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Moondew Radish",
+            "quantity": 8,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "fixed_growth_timer",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "recipe_note",
+            "note": "Recipe Note: Moondew Radish",
+            "dream_spark_cost": null
+          },
+          {
+            "type": "seasonal_window",
+            "status": "ended",
+            "ended_on": "2026-10-28"
+          }
+        ],
+        "method": "seasonal",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/recipes/"
+        ]
+      },
+      {
+        "recipe_id": "farmland-season-02",
+        "item": "Waxing Moon Pepper",
+        "facility": "Farmland",
+        "facility_level_required": 1,
+        "minimum_rv": null,
+        "inputs": [
+          {
+            "item": "Waxing Moon Pepper Seed",
+            "quantity": 1
+          }
+        ],
+        "outputs": [
+          {
+            "item": "Waxing Moon Pepper",
+            "quantity": 8,
+            "sell_value_batch_home_coins": null,
+            "unit_sell_value_derived": null,
+            "role": "primary"
+          }
+        ],
+        "reported_cycle_seconds": 2400,
+        "timing_type": "fixed_growth_timer",
+        "required_ability_types": [
+          "Grass",
+          "Water",
+          "Earth",
+          "Dark"
+        ],
+        "unlock_gates": [
+          {
+            "type": "recipe_note",
+            "note": "Recipe Note: Waxing Moon Pepper",
+            "dream_spark_cost": null
+          },
+          {
+            "type": "seasonal_window",
+            "status": "ended",
+            "ended_on": "2026-10-28"
+          }
+        ],
+        "method": "seasonal",
+        "mutation_eligible": true,
+        "confidence": "HIGH CONFIDENCE",
+        "source_urls": [
+          "https://aniimotools.dev/systems/recipes/"
         ]
       }
     ],
@@ -2714,7 +2810,7 @@
       "url": "https://aniimotools.dev/systems/recipes/",
       "checked": "2026-12-02",
       "published_or_updated": "2026-11-20",
-      "scope": "468 method rows across 23 stations; workload/time distinction; processing vs field/mine/well work-rate matrices; personality and hunger modifiers; 42 timed crop recipes and 34 worked recipes; family-only recipes; environmental constraints; Electric mode; note gates",
+      "scope": "468 method rows across 23 stations, including two ended seasonal Farmland crop rows; workload/time distinction; processing vs field/mine/well work-rate matrices; personality and hunger modifiers; timed crop recipes, worked recipes, family-only recipes, environmental constraints, Electric mode, Recipe Note and Formula Note gates",
       "confidence": "HIGH CONFIDENCE"
     },
     {
@@ -2726,12 +2822,12 @@
     }
   ],
   "open_questions": [
+    "Confirm whether the two ended seasonal crop notes (Moondew Radish and Waxing Moon Pepper) were ever available through Dream Spark Exchange or only event acquisition; current Dream Spark item list does not establish their cost.",
     "Normalize the newer AniimoTools 468-row method catalogue against the older 263 Metabot rows, separating unique outputs, standard methods, Electric-mode variants, quick methods, seasonal formulas and family-only recipes.",
     "Capture batch sale prices for processed outputs and raw inputs from an independent item-price source; the AniimoTools 468-row recipe catalogue does not itself supply all sale values.",
     "Map each Dream Spark Recipe Note to its exact processor recipe, acquisition route, one-time exchange limit and post-season producibility; the current Dream Spark Exchange lists six Recipe Notes at 1 Dream Spark each.",
     "Keep Recipe Notes and Formula Notes as distinct unlock item types. Formula Notes may be event-quest rewards or Dream Spark Exchange items; determine the source per note.",
     "Reconcile the source-specific Farmland counts and all row IDs against the 263-row normalized facility recipe baseline.",
-    "Capture exact seed purchase costs and verify whether the sale-value table is current across all seed/season variants.",
     "Map all exact worker stages and ability-specific work rates for Farmland and Woodland, including watering, planting, harvesting and any environmental delay.",
     "Confirm whether Woodland Wood Block byproduct quantities are always generated at the listed rates and capture the byproduct's own sale price.",
     "Capture Mineral Sand unit sale value separately from the Mine primary-product batch sale value.",
