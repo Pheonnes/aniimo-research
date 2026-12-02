@@ -409,5 +409,125 @@
     "Inspect AniimoVerse's 783 and 640 formula datasets to identify their different scopes.",
     "Extract all 261 exact-form worker profiles and 13 abilities.",
     "Capture RV unlocks, recipe levels, ingredients, outputs, workloads, power and hauling rules."
-  ]
+  ],
+  "derived_reconciliation": {
+    "evidence_policy": "Recent community sources updated within six months are usable evidence when scope/date/build are captured; conflicts narrow the question and do not halt unrelated calculations.",
+    "facility_scope": {
+      "broad_functional_facility_families": 29,
+      "recipe_bearing_facilities": 23,
+      "confidence": "HIGH",
+      "interpretation": "29 is the functional family scope; 23 is the recipe-bearing subset. Auxiliary facilities serve nearby production and do not each own a recipe list."
+    },
+    "recipe_count_units": [
+      {
+        "source": "AniimoGuide",
+        "count": 262,
+        "unit": "sum of 23 displayed per-facility recipe counts",
+        "status": "PROVISIONAL"
+      },
+      {
+        "source": "Metabot",
+        "count": 263,
+        "unit": "facility recipe rows",
+        "status": "PROVISIONAL"
+      },
+      {
+        "source": "Metabot",
+        "count": 39,
+        "unit": "hand-crafting recipes",
+        "status": "PROVISIONAL",
+        "separate_scope": true
+      },
+      {
+        "source": "Wikily",
+        "count": 201,
+        "unit": "unique recipe cards; each recipe appears once; methods compared within card",
+        "status": "PROVISIONAL"
+      },
+      {
+        "source": "AniimoVerse headline",
+        "count": 783,
+        "unit": "headline production formula counter",
+        "status": "CONFLICTING"
+      },
+      {
+        "source": "AniimoVerse body",
+        "count": 640,
+        "unit": "descriptive production formula count",
+        "status": "CONFLICTING"
+      }
+    ],
+    "calculations": {
+      "aniimoguide_vs_metabot_difference": 1,
+      "difference_percent_of_metabot": 0.38,
+      "aniimoverse_headline_body_difference": 143,
+      "body_as_percent_of_headline": 81.74,
+      "headline_percent_above_body": 22.34,
+      "metabot_job_group_sum": 215,
+      "metabot_job_group_gap_to_263": 48,
+      "metabot_job_group_gap_percent": 18.25,
+      "metabot_job_groups": {
+        "Fire": 62,
+        "Dark": 48,
+        "Artisanship": 37,
+        "Wind": 21,
+        "Grass": 19,
+        "Leisure": 14,
+        "Earth": 8,
+        "Lightning": 6
+      }
+    },
+    "worker_memberships": {
+      "unique_exact_form_profiles": 261,
+      "elemental_memberships": {
+        "Fire": 34,
+        "Grass": 56,
+        "Water": 60,
+        "Earth": 35,
+        "Lightning": 26,
+        "Ice": 32,
+        "Wind": 52,
+        "Dark": 50,
+        "Light": 13
+      },
+      "elemental_membership_total": 358,
+      "general_memberships": {
+        "Hauling": 108,
+        "Artisanship": 56,
+        "Leisure": 61,
+        "Perfumery": 2
+      },
+      "general_membership_total": 227,
+      "rule": "Ability membership totals are many-to-many counts and must not be reported as unique Aniimo totals."
+    },
+    "new_sources": [
+      {
+        "url": "https://wikily.gg/aniimo/homeland-crafting",
+        "supports": "201 unique recipe cards; one card per recipe; methods include Aniimo work, Electric and Quick"
+      },
+      {
+        "url": "https://www.aniimoverse.com/guides/homeland",
+        "supports": "29 functional facilities; 34 growables; workload mechanics; facility families and auxiliary scope",
+        "updated": "2026-11-14"
+      },
+      {
+        "url": "https://www.aniimoverse.com/homeland-optimizer",
+        "supports": "whole-chain optimization; explicit exclusions and estimate caveats"
+      },
+      {
+        "url": "https://www.reddit.com/r/Aniimo/comments/1wji3bi/optimal_farming_setup_homeland/",
+        "supports": "player-reported +20% personality bonus and worker level selection",
+        "published": "2026-09-18",
+        "evidence_type": "community_player_report"
+      }
+    ],
+    "next_targeted_tasks": [
+      "Enumerate and diff Metabot 263 facility rows against Wikily 201 unique cards.",
+      "Identify the single-row difference between AniimoGuide 262 and Metabot 263 by facility and output.",
+      "Inspect AniimoVerse formula rows to explain headline 783 versus body 640.",
+      "Map the 48 Metabot rows outside the displayed eight job-group totals.",
+      "Extract 261 exact-form workers and normalize ability memberships as many-to-many."
+    ],
+    "reference_ledger": "docs/research-reference-ledger.md"
+  }
 }
