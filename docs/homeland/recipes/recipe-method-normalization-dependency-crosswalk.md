@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize 59 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row differences; 24 remain unresolved. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18) and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked and are not added to the net total.
+**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize **65 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **18 remain unresolved**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18) and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot's four seasonal identity-conflict rows and the other symmetric identity conflicts remain separately tracked, not added to the net total.
 
 ## 1. Scope and source-count reconciliation
 
@@ -515,14 +515,17 @@ The three identities each have Normal and Electric execution rows in AniimoTools
 
 Current net method-row count reconciliation:
 - Blazing Stove: 10 rows.
-- Bouncy Brew Keg: 8 rows (corrected from 6; four identities absent from the captured Camp section).
+- Bouncy Brew Keg: 8 rows.
+- Simmering Pot: 6 net rows (three RV21 formulas missing from Camp capture; seasonal identity swap tracked separately).
 - Pickling Jar: 2 rows.
 - Jukebox Dryer: 4 rows.
 - Joy Wheel Loom: 2 rows.
 - Tidewhisper Sandcastle: 2 rows.
 - Carousel Mill: 8 rows.
+- Starfall Hammock: 1 visible station-section row.
 - Crafting Table: 18 rows.
-- **Total localized: 52 of 83; 31 remain unresolved** across other stations.
+- Well: 4 rows.
+- **Current total localized: 65 of 83; 18 remain unresolved.**
 
 Phonolfactory Table's three Level 7 rows (six Normal/Electric methods) are a capture/display ambiguity and are deliberately **not** counted in the net total until a complete source export confirms whether the underlying AniimoCamp dataset contains them.
 
@@ -896,5 +899,67 @@ AniimoTools distinguishes grid supply rate in its derived timer table: 135 work 
 The corrected station contribution is Bouncy Brew Keg 8. Before Well, named station contributions total 55 (Blazing Stove 10 + Bouncy Brew Keg 8 + Pickling Jar 2 + Jukebox Dryer 4 + Joy Wheel Loom 2 + Tidewhisper Sandcastle 2 + Carousel Mill 8 + Starfall Hammock 1 + Crafting Table 18). Adding Well's four missing method rows gives **59 of 83 localized; 24 remain unexplained**. Source counts remain 468 AniimoTools rows versus 385 AniimoCamp rows; this is row-difference localization, not a deduplicated formula total. Phonolfactory's six Level 7 candidate rows remain excluded; symmetric identity conflicts remain separately tracked.
 
 Sources: AniimoTools Bouncy Brew Keg (https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/); AniimoPlay Bouncy Brew Keg (https://aniimoplay.com/homeland/facilities/bouncy-brew-keg); AniimoCamp Home Recipes (https://aniimocamp.com/library/system-recipes/); Aniiland cooking and processing recipes, Planner 3.1.7 (https://aniiland.wintira.win/field-library/recipes-cooking).
+
+Last updated: 2026-12-02.
+
+
+## Simmering Pot — corrected source-native row reconciliation and lifecycle — 2026-12-02
+
+### Source comparison
+
+| Source | Identities / rows | Interpretation |
+|---|---:|---|
+| AniimoTools, in-game checked 27 Nov / page dated 28 Nov | 17 identities / 34 Normal+Electric rows | Includes Golden Lantern Pumpkin Soup and three Level 7/RV21 formulas; excludes Umbral Sweet Spicy Sauce |
+| AniimoPlay, build 1.1.3846247 | 18 identities | Includes both seasonal formulas and all three Level 7 formulas |
+| Aniiland Planner 3.1.7 | 18 identities | Includes both seasonal formulas; Umbral is marked archived Harvest Moon |
+| Aniimo Camp accessible station section, captured 2 Dec | 14 identities / 28 method rows | Includes Umbral, omits Golden Lantern and all three Level 7/RV21 recipes; captured section ends after Cranberry Jam and top power 90 |
+
+### Four missing identities and one seasonal substitution
+
+The accessible Camp section omits four identities present in AniimoTools: **Golden Lantern Pumpkin Soup**, **Orange Flower Syrup**, **Potato Starch** and **Sorghum Porridge**. Each identity has Normal and Electric execution methods. Camp additionally lists **Umbral Sweet Spicy Sauce**, which AniimoTools does not.
+
+- **Net gap:** the three Level 7/RV21 recipes (Orange Flower Syrup, Potato Starch, Sorghum Porridge) are missing from Camp, accounting for **6 net method rows**.
+- **Symmetric seasonal conflict:** Golden Lantern Pumpkin Soup is Tools-only and Umbral Sweet Spicy Sauce is Camp-only; two methods each produce **4 symmetric identity-conflict rows**, tracked separately from the net gap.
+- The previous zero-net Simmering Pot claim was incorrect because it counted only the seasonal substitution and missed the three Level 7 formulas. Correct net contribution: **6 rows**.
+
+### Seasonal unlock conflict
+
+Golden Lantern Pumpkin Soup uses Magic Pumpkin ×8 + Memory Lanternfruit ×8 + Plain Fresh Water ×8; 203 work; Fire Lv2; sale 1,830. AniimoTools labels it Level1; AniimoPlay and Aniiland label it Level3 / Magical Night. It requires Formula Notes – Lantern Pumpkin Soup and is limited to its seasonal window. Umbral Sweet Spicy Sauce uses Moondew Radish ×8 + Waxing Moon Pepper ×8 + Sea Salt ×23; 243 work; Fire Lv3; sale 2,390; Recipe Note: Umbral Sweet and Spicy Sauce. AniimoPlay and Camp include it as seasonal; Aniiland marks it archived Harvest Moon. Do not assume it is evergreen.
+
+### Level 7 formulas absent from Camp
+
+- Orange Flower Syrup — Orange Flower ×8 + Agave Syrup ×1; 243 work; Fire Lv3; sale 7,400; RV21/Lv7.
+- Potato Starch — Premium Potato ×6 + Snowmelt Cold Spring ×6; 162 work; Fire Lv3; sale 6,280; RV21/Lv7.
+- Sorghum Porridge — Sorghum ×10 + Snowmelt Cold Spring ×6; 162 work; Fire Lv3; sale 6,440; RV21/Lv7.
+
+### Facility and worker baseline
+
+Seven levels unlock at RV5/7/9/12/15/18/21. Upgrade costs: 1,200 initial, then 12,300, 16,000, 72,000, 230,000, 910,000 and 2,180,000. Cumulative buy prices: 1,200; 13,500; 29,500; 101,500; 331,500; 1,241,500; 2,510,500. Output capacity is 20 at every level. Power draw is 15/30/45/60/75/90/105. One placement from RV5; two from RV12. The facility has one Fire worker slot, 1.5×1.5 footprint and 10 Habitability.
+
+AniimoTools lists 25 Fire-capable forms (4 Lv4, 10 Lv3, 7 Lv2, 4 Lv1). Recipe requirements are Fire Lv1–3. Tenacious gives +20% work efficiency; an empty bowl applies ×0.2. E-mode unlocks at RV12 and does not require a staffed Fire Aniimo, but still requires power, inputs, output capacity and Hauling. Camp's top power90 is a stale/incomplete capture; current seven-level sources show105.
+
+### Electric timer basis
+
+AniimoTools' derived times distinguish grid supply rate: 68/81 work = 54s at 100%, 45s at 120%; 108/135/162 = 1m48s at 100%, 1m30s at 120%; 203/243 = 2m42s at 100%, 2m15s at 120%; 324 = 3m36s at 100%, 3m at 120%. AniimoPlay's listed E-mode times align with the 100% baseline; Camp rounds to whole minutes. These are not contradictory timer values. Live stopwatch verification remains open.
+
+### Downstream demand map
+
+- Rose Concentrate → Rose Shortbread (Claw Game Cooker; recipe note required).
+- Rock Candy → Potato Kvass (Bouncy Brew Keg); Apple Candy/Grape Candy (Claw Game Cooker); Tanghulu, Sugar-Roasted Chestnuts and Moondew Radish Slices (Blazing Stove); Sweet Rice Drink, Premium Sweet Rice Wine and Candied Lanternfruit (Pickling Jar).
+- Maple Sugar Chunk → Maple Candy Star (Claw Game Cooker); Jello/Premium Jello (Blazing Stove).
+- Malt Sugar → Cocoa Spread/Cranberry Jam (Simmering Pot); Strawberry Candy (Blazing Stove).
+- Cocoa Spread → Cranberry Chocolate (Blazing Stove); Berry Chocolate Coconut Pudding and Premium version (Claw Game Cooker); Cocoa Sweet Cone (Bouncy Brew Keg).
+- Agave Syrup → Agave Drink (Bouncy Brew Keg); Candied Orange Flower (Pickling Jar); Orange Flower Syrup (Simmering Pot); Sugar Core Sweet Cone (Bouncy Brew Keg).
+- Potato Starch → Shredded Coconut Cake and Cranberry Soft Cake (Blazing Stove).
+- Dried Ginseng → Ginseng Porridge (Simmering Pot) and Ginseng Water (Bouncy Brew Keg).
+- The checked item-use lists show no further recipe consumers for Sorghum Porridge, Orange Flower Syrup, Cranberry Jam, Grape Jam, Strawberry Jam, Maple Candy Apple Jam, Plain Rice Porridge, Chestnut Purée or the two seasonal sauces; treat them as finished outputs until evidence changes.
+
+Upstream sources include Farmland, Woodland, Carousel Mill, Jukebox Dryer, Tidewhisper Sandcastle and Well. The full recipe input ledger remains in the focused Simmering Pot Notion record.
+
+### Current global row reconciliation
+
+Previous checkpoint: 59 of 83 localized. Simmering Pot adds six net missing rows, bringing the current named station comparisons to **65 of 83 localized; 18 remain unexplained**. The four seasonal symmetric identity-conflict rows remain separate. This is localization of the AniimoTools 468-row vs Aniimo Camp 385-row difference, not a deduplicated unique-formula count. Phonolfactory's six Level7 candidate rows remain excluded.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/simmering-pot/ ; https://aniimoplay.com/homeland/facilities/simmering-pot ; https://aniimocamp.com/library/system-recipes/ ; https://aniiland.pages.dev/field-library/recipes-cooking ; https://www.aniimopocket.com/items/rock-candy/ ; https://www.aniimopocket.com/items/agave-syrup/ ; https://www.aniimopocket.com/items/malt-sugar/ ; https://www.aniimopocket.com/items/cocoa-spread/ ; https://www.aniimopocket.com/items/potato-starch/ ; https://www.aniimopocket.com/items/sorghum-porridge/.
 
 Last updated: 2026-12-02.
