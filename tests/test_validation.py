@@ -15,6 +15,8 @@ class SkillSectionRegressionTests(unittest.TestCase):
             "Offensive Skills": "combat",
             "Innate": "innate",
             "Innate Skills": "innate",
+            "Ultimate": "ultimate",
+            "Ultimate Skills": "ultimate",
             "Traits": "trait",
             "Mobility": "mobility",
             "Legacy Combat": "legacy_combat",
@@ -104,6 +106,20 @@ class RepositoryDataTests(unittest.TestCase):
             + data["counts"]["special_or_additional_roster"],
             124,
         )
+
+    def test_detailed_record_skill_sections_are_all_classified(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(data["records"]), 1)
+        record = data["records"][0]
+        self.assertEqual(record["name"], "Coraliz")
+        self.assertEqual(len(record["skills"]), 5)
+        self.assertEqual({skill["section"] for skill in record["skills"]}, {"combat", "innate", "ultimate"})
+        for skill in record["skills"]:
+            self.assertEqual(normalize_section(skill["section"]), skill["section"])
+        self.assertIsNone(record["stats"]["base_stats"])
+        self.assertEqual(record["stats"]["observed_snapshots"][0]["level"], 60)
+        self.assertEqual(record["resonance_training"]["stage_count"], 7)
+        self.assertEqual(record["resonance_training"]["level_count"], 21)
 
 
 if __name__ == "__main__":
