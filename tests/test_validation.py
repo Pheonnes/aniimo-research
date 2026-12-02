@@ -139,10 +139,10 @@ class RepositoryDataTests(unittest.TestCase):
             "Aniimo level 50", "Aniimo level 55", "Aniimo level 60"
         ])
         coverage = json.loads((ROOT / "data/research-completion.json").read_text(encoding="utf-8"))
-        self.assertEqual(coverage["metric_policy"]["numerator"], 3)
+        self.assertEqual(coverage["metric_policy"]["numerator"], 4)
         self.assertEqual(coverage["metric_policy"]["denominator"], 265)
-        self.assertEqual(coverage["metric_policy"]["percent"], 1.13)
-        self.assertEqual(coverage["measured_coverage"]["detailed_records_by_status"]["CONFLICTING EVIDENCE"], 1)
+        self.assertEqual(coverage["metric_policy"]["percent"], 1.51)
+        self.assertEqual(coverage["measured_coverage"]["detailed_records_by_status"]["CONFLICTING EVIDENCE"], 2)
         self.assertEqual(coverage["measured_coverage"]["aniilog_index_source_rows_transcribed"], 124)
 
     def test_operational_homeland_labels_do_not_use_research_status_key(self):
@@ -189,7 +189,7 @@ class RepositoryDataTests(unittest.TestCase):
 
     def test_detailed_record_skill_sections_are_all_classified(self):
         data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(data["records"]), 3)
+        self.assertEqual(len(data["records"]), 4)
         record = data["records"][0]
         self.assertEqual(record["name"], "Coraliz")
         self.assertEqual(len(record["skills"]), 5)
@@ -210,6 +210,35 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertEqual(len(record["forms"]), 4)
         self.assertEqual(len(record["skills"]), 4)
         self.assertEqual(record["resonance_training"]["level_count"], 21)
+
+
+    def test_gachapus_record_preserves_source_conflicts_and_full_progression(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        record = next(row for row in data["records"] if row["name"] == "Gachapus")
+        self.assertEqual(record["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(sum(record["stats"]["base_stats"].values()), 506)
+        self.assertEqual(len(record["skills"]), 6)
+        self.assertEqual([skill["section"] for skill in record["skills"]].count("combat"), 4)
+        self.assertEqual([skill["section"] for skill in record["skills"]].count("innate"), 1)
+        self.assertEqual([skill["section"] for skill in record["skills"]].count("ultimate"), 1)
+        self.assertEqual(record["skills"][-1]["name"], "Super Jackpot")
+        self.assertEqual(record["skills"][-1]["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(record["resonance_training"]["stage_count"], 7)
+        self.assertEqual(record["resonance_training"]["level_count"], 21)
+        self.assertEqual(record["research_progression"]["total_milestones"], 15)
+        self.assertEqual(record["research_progression"]["total_points"], 180)
+        self.assertEqual(sum(goal["total_points"] for goal in record["research_progression"]["goals"]), 180)
+        self.assertEqual(len(record["field_notes"]), 3)
+        self.assertTrue(any(source["source_type"] == "official_wiki" for source in record["sources"]))
+        self.assertTrue(any("80%" in record["traits"][0]["effect"] for _ in [0]))
+
+    def test_detail_source_type_vocabulary_is_enforced(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        schema = json.loads((ROOT / "schemas/source-record.schema.json").read_text(encoding="utf-8"))
+        self.assertIn("official_wiki", schema["properties"]["source_type"]["enum"])
+        data["records"][-1]["sources"][0]["source_type"] = "unknown_source_kind"
+        errors = validate_aniimo_detail_records(data)
+        self.assertTrue(any("unclassified source_type" in error for error in errors))
 
     def test_detailed_aniimo_records_pass_structural_validation(self):
         data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))

@@ -3,17 +3,71 @@
   "$id": "https://github.com/Pheonnes/aniimo-research/schemas/source-record.schema.json",
   "title": "Research source provenance",
   "type": "object",
-  "required": ["source_id", "url", "source_type", "accessed_on", "status"],
+  "required": [
+    "source_id",
+    "url",
+    "source_type",
+    "accessed_on",
+    "status"
+  ],
   "properties": {
-    "source_id": {"type": "string", "minLength": 1},
-    "url": {"type": "string", "format": "uri"},
-    "source_type": {"enum": ["official_notice", "official_client", "official_mail", "community_database", "community_guide", "community_map", "player_report", "project_archive"]},
-    "accessed_on": {"type": "string", "format": "date"},
-    "game_version": {"type": ["string", "null"]},
-    "published_on": {"type": ["string", "null"], "format": "date"},
-    "status": {"enum": ["NOT STARTED", "IN PROGRESS", "PARTIALLY VERIFIED", "VERIFIED", "CONFLICTING EVIDENCE", "BLOCKED"]},
-    "supports": {"type": "array", "items": {"type": "string"}},
-    "limitations": {"type": "string"}
+    "source_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_type": {
+      "enum": [
+        "official_notice",
+        "official_client",
+        "official_mail",
+        "community_database",
+        "community_guide",
+        "community_map",
+        "player_report",
+        "project_archive",
+        "official_wiki"
+      ]
+    },
+    "accessed_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "game_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "published_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "NOT STARTED",
+        "IN PROGRESS",
+        "PARTIALLY VERIFIED",
+        "VERIFIED",
+        "CONFLICTING EVIDENCE",
+        "BLOCKED"
+      ]
+    },
+    "supports": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "string"
+    }
   },
   "additionalProperties": false
 }

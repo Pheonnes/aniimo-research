@@ -12,6 +12,11 @@ ALLOWED_STATUSES = {
     "NOT STARTED", "IN PROGRESS", "PARTIALLY VERIFIED",
     "VERIFIED", "CONFLICTING EVIDENCE", "BLOCKED",
 }
+ALLOWED_SOURCE_TYPES = {
+    "official_notice", "official_client", "official_mail", "official_wiki",
+    "community_database", "community_guide", "community_map", "player_report",
+    "project_archive",
+}
 SECTION_ALIASES = {
     "combat": "combat",
     "combat skills": "combat",
@@ -113,6 +118,8 @@ def validate_aniimo_detail_records(payload: object, label: str = "Aniimo detail 
                         errors.append(f"{source_prefix} missing {key}")
                 if source.get("status") not in ALLOWED_STATUSES:
                     errors.append(f"{source_prefix} has invalid status {source.get('status')!r}")
+                if source.get("source_type") not in ALLOWED_SOURCE_TYPES:
+                    errors.append(f"{source_prefix} has unclassified source_type {source.get('source_type')!r}")
 
         training = record.get("resonance_training")
         if isinstance(training, dict):

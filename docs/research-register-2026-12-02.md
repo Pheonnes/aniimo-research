@@ -232,3 +232,43 @@ AniimoWiki.dev's Bubbeep profile adds Aniilog progression detail that was not pr
 This is single-source community transcription and remains PARTIALLY VERIFIED. The record schema now supports `research_progression` and `field_notes`. Skill classification/cooldown conflicts were also made explicit: Ripples is Grass Physical vs Grass Support across sources; ATK cooldown is 0.3s in newer sources vs 0.1s in the 2026-09-21 AniimoVerse-derived snapshot. ATK and Ripples remain CONFLICTING EVIDENCE.
 
 Source: [AniimoWiki.dev — Bubbeep](https://aniimowiki.dev/aniimo/bubbeep/) (accessed 2026-12-02).
+
+
+## Gachapus detailed record and cross-source mechanics audit — 2026-12-02
+
+Added the fourth structured detailed Aniimo record: **Gachapus Basic Form**, Whisperwake No.012. The Aniilog index already contained this identity, so the 124-row transcription remains unchanged. The new record captures six base stats, a separate Level-60 projection, Water/DPS role, Basic and Prismana forms, exact-form Homeland abilities, evolution, habitat and weather condition, trait, mobility, six skill entries, Resonance Training and Aniilog research progression/Field Notes.
+
+The current six base stats total **506** (HP 96, ATK 124, P.DEF 68, REGEN 95, M.DEF 72, BREAK 51), corroborated by the publisher-hosted official Aniimo Wiki, AniimoGuide and AniimoWiki.dev. A historical Aniimo.cc snapshot reviewed 2026-09-21 reports 519; it is preserved as a pre-Whisperwake-era conflict, not silently replaced.
+
+### Mechanics and taxonomy conflicts retained
+
+- **Bubble Gachapon:** official Aniimo Wiki and AniimoWiki.dev say Jackpot increases Basic Attack damage by 60%; AniimoGuide and AniimoVerse say 80%.
+- **Rigged Draw:** official Wiki/AniimoWiki.dev say +125% additional damage; AniimoGuide/AniimoVerse say +200%.
+- **Super Jackpot:** official Wiki/AniimoWiki.dev say +25% Basic Attack damage; AniimoGuide/AniimoVerse say +30%. Cost differs (official Wiki Cost 0 versus 100 Ultimate/SP in the community databases), and section classification differs (official Wiki/AniimoGuide place it in an Innate-area listing; AniimoWiki.dev/AniimoVerse call it Ultimate).
+- **Mobility:** official Wiki, AniimoWiki.dev and AniimoVerse list Swim Lv.3 and Spit; AniimoGuide lists Gust instead.
+- **Stage and field data:** AniimoWiki.dev labels Gachapus Gamma, while AniimoGuide/AniimoVerse label it Nova. Weight differs substantially: 23.4–34.93 kg (AniimoGuide) versus 42.85–288.68 kg (AniimoVerse).
+- **Resonance Training:** AniimoVerse gives seven stages/21 levels and gates 35/35/40/50/60/65. Its page header labels the stage material Freeze Stone, while the individual stage cost rows list Wave Stone; preserve this unresolved source-internal mismatch.
+- **Research progression:** AniimoVerse reports 15 milestones/180 points across six topics; AniimoGuide/AniimoWiki.dev report 14 milestones/160 points across five goals. AniimoVerse's Basic Form skill list shows five named skills and omits Shadow Bubble; AniimoWiki.dev marks Shadow Bubble as a Prismana Form unlock, while the publisher-hosted Wiki also displays it on the Basic Form page. Form scope is not forced.
+
+The record is formally **CONFLICTING EVIDENCE**. It counts as an existing structured record for coverage, not as a verified species profile. No in-client screenshot or direct client replication was available.
+
+### Current coverage recalculation
+
+- Detailed Aniimo records: **4/265 = 1.51%** (2 PARTIALLY VERIFIED; 2 CONFLICTING EVIDENCE; 0 VERIFIED).
+- Aniilog source-index transcription: **124/124 = 100%**; identity reconciliation remains IN PROGRESS.
+- The 18 guide-only records remain separate and are not added to the 265 denominator.
+- This is detailed-record coverage only, not overall project completion.
+
+### Files and validation
+
+- Added `data/aniimo-detail-records.json` Gachapus record and `docs/aniimo/gachapus.md` dossier.
+- Updated `data/research-completion.json` to 4/265 and recalculated verification counts/workstream evidence.
+- Added `official_wiki` to `schemas/source-record.schema.json`; normalized legacy source-type labels in detailed records and made the validator reject unclassified detail-source types.
+- Added regression coverage for Gachapus stats, six skill entries, section taxonomy, source conflicts, Resonance Training and the 4/265 metric.
+
+Sources:
+1. [Official Aniimo Wiki — Gachapus Basic Form](https://wiki.aniimo.com/item/012/basic-form/300301) (accessed 2026-12-02).
+2. [AniimoWiki.dev — Gachapus](https://aniimowiki.dev/aniimo/gachapus/) (accessed 2026-12-02).
+3. [AniimoGuide — Gachapus](https://aniimoguide.com/aniidex/gachapus) (build 1.1.3846247; updated 2026-10-29; accessed 2026-12-02).
+4. [AniimoVerse — Gachapus](https://www.aniimoverse.com/aniilog/gachapus) (accessed 2026-12-02).
+5. [Aniimo.cc — historical Gachapus snapshot](https://aniimo.cc/aniimo/gachapus) (2026-09-21 snapshot; accessed 2026-12-02).

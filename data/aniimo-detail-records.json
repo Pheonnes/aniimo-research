@@ -695,7 +695,7 @@
         {
           "source_id": "aniimoplay-emberpup-aniidex",
           "url": "https://aniimoplay.com/aniidex/emberpup",
-          "source_type": "community_database_transcribing_official_aniilog_and_game_files",
+          "source_type": "community_database",
           "accessed_on": "2026-12-02",
           "published_on": "2026-11-02",
           "game_version": "1.1.3846247",
@@ -983,7 +983,7 @@
         {
           "source_id": "aniimoguide-bubbeep-aniidex-2026-10-29",
           "url": "https://aniimoguide.com/aniidex/bubbeep",
-          "source_type": "community_database_game_data_transcription",
+          "source_type": "community_database",
           "accessed_on": "2026-12-02",
           "published_on": null,
           "game_version": "1.1.3846247",
@@ -1020,7 +1020,7 @@
         {
           "source_id": "aniimoverse-bubbeep-aniilog",
           "url": "https://www.aniimoverse.com/aniilog/bubbeep",
-          "source_type": "community_database_aniilog",
+          "source_type": "community_database",
           "accessed_on": "2026-12-02",
           "published_on": null,
           "game_version": null,
@@ -1039,7 +1039,7 @@
         {
           "source_id": "aniimo-cc-bubbeep-snapshot-2026-09-21",
           "url": "https://aniimo.cc/aniimo/bubbeep",
-          "source_type": "community_database_historical_snapshot",
+          "source_type": "community_database",
           "accessed_on": "2026-12-02",
           "published_on": "2026-09-21",
           "game_version": null,
@@ -1140,6 +1140,554 @@
           "status": "PARTIALLY VERIFIED"
         }
       ]
+    },
+    {
+      "record_id": "aniilog-gachapus-basic-2026-12-02",
+      "name": "Gachapus",
+      "scope": "base",
+      "status": "CONFLICTING EVIDENCE",
+      "source_identity": {
+        "source_number": "Whisperwake No.012",
+        "source_scope": "aniimoverse_aniilog_whisperwake_roster"
+      },
+      "elements": [
+        "Water"
+      ],
+      "stage": "Nova",
+      "role": "DPS",
+      "stats": {
+        "base_stats": {
+          "hp": 96,
+          "atk": 124,
+          "p_def": 68,
+          "regen": 95,
+          "m_def": 72,
+          "break": 51
+        },
+        "observed_snapshots": [
+          {
+            "level": 60,
+            "capability_awakening_count": 0,
+            "innate_potential": null,
+            "values": {
+              "hp": 5422,
+              "atk": 289,
+              "p_def": 119,
+              "regen": 148,
+              "m_def": 126,
+              "break": 143
+            },
+            "status": "PARTIALLY VERIFIED"
+          }
+        ]
+      },
+      "base_magic_attack": 124,
+      "homeland_abilities": [
+        {
+          "ability": "Water",
+          "level": 3
+        },
+        {
+          "ability": "Artisanship",
+          "level": 3
+        }
+      ],
+      "traits": [
+        {
+          "name": "Bubble Gachapon",
+          "effect": "Each basic attack triggers Gacha and adds a randomly fired orange, purple, blue or gold bubble to the slots. Gold is reported at 1%; each other colour at 33%. Five matching bubbles or a gold bubble clears the slots and starts Jackpot for 10s. During Jackpot, basic attacks stop triggering Gacha. The official Aniimo Wiki and AniimoWiki.dev report +60% Basic Attack damage; AniimoGuide and AniimoVerse report +80%.",
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Swim Lv.3",
+          "effect": "Pathfinding / swimming capability level 3, listed by the official Aniimo Wiki and AniimoVerse.",
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Spit",
+          "effect": "Shoots a random-coloured bubble in the direction faced, leaving a paint splat where it lands. Listed by the official Aniimo Wiki, AniimoWiki.dev and AniimoVerse.",
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Gust (source alternative)",
+          "effect": "AniimoGuide instead lists a 5-second rectangular wind field created by flapping wings. This does not match the Spit mobility listed by the other current profile sources.",
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "field_data": {
+        "height_m": "1.38–3.24 (AniimoVerse)",
+        "weight_kg": "23.4–34.93 (AniimoGuide) / 42.85–288.68 (AniimoVerse; unresolved source conflict)",
+        "gender": "Male / Female",
+        "sleep_period": "Night (AniimoVerse)",
+        "behavioral_natures": [
+          "Cheerful",
+          "Sensitive"
+        ]
+      },
+      "skills": [
+        {
+          "name": "Bubble Barrage",
+          "section": "combat",
+          "skill_type": "Water Physical · Barrage / Core skill",
+          "description": "Continuously runs Gacha and spits bubbles at the target for 5s. The user can move while casting, but Movement Speed is reduced. Damage dealt counts as Basic Attack Damage.",
+          "might": 140,
+          "ep_cost": 40,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 1,
+          "scaling": [
+            "AniimoGuide lists raw BREAK 70; AniimoVerse lists 100% BREAK. These units are not treated as interchangeable."
+          ],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Shadow Bubble",
+          "section": "combat",
+          "skill_type": "Dark Magical · Prismana Form unlock (AniimoWiki.dev)",
+          "description": "Spits Dark Element bubbles at the target, dealing damage and inflicting Silence for 8s.",
+          "might": 15,
+          "ep_cost": 10,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 30,
+          "scaling": [
+            "AniimoGuide lists raw BREAK 5; AniimoVerse lists 100% BREAK."
+          ],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Rigged Draw",
+          "section": "combat",
+          "skill_type": "Water Support Buff",
+          "description": "Consumes the bubbles of the least common colour. The next basic attack is guaranteed to fire a bubble of the most common colour, with 1.5× the damage area. The additional-damage value conflicts: official Aniimo Wiki/AniimoWiki.dev report +125%; AniimoGuide/AniimoVerse report +200%.",
+          "might": 0,
+          "ep_cost": 5,
+          "ultimate_cost": null,
+          "break_percent": 0,
+          "cooldown_seconds": 1,
+          "scaling": [
+            "Official Aniimo Wiki and AniimoWiki.dev: +125% additional damage. AniimoGuide and AniimoVerse: +200% additional damage."
+          ],
+          "status": "CONFLICTING EVIDENCE"
+        },
+        {
+          "name": "Enhanced Bubble",
+          "section": "combat",
+          "skill_type": "Water Physical",
+          "description": "Spits an Enhanced Bubble and performs a Gacha run. Orange bubbles deal area damage; blue bubbles restore 5 Energy on hit; purple bubbles deal 20% additional damage; gold and rainbow bubbles combine all three effects. During Jackpot, every shot is a rainbow bubble.",
+          "might": 43,
+          "ep_cost": 20,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 1,
+          "scaling": [
+            "AniimoGuide lists raw BREAK 21.5; AniimoVerse lists 100% BREAK."
+          ],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "ATK",
+          "section": "innate",
+          "skill_type": "Water Physical Ranged",
+          "description": "Wields the power of water to attack targets from a distance.",
+          "might": 6,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 0.3,
+          "scaling": [
+            "AniimoGuide lists raw BREAK 0.4; AniimoVerse lists 100% BREAK."
+          ],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Super Jackpot",
+          "section": "ultimate",
+          "skill_type": "Water Magical",
+          "description": "Spits a huge rainbow bubble at the target, dealing large-area damage. The accompanying Basic Attack damage bonus is +25% in the official Aniimo Wiki/AniimoWiki.dev and +30% in AniimoGuide/AniimoVerse. Classification and cost also conflict: AniimoWiki.dev/AniimoVerse classify it as Ultimate; the official Aniimo Wiki and AniimoGuide place it in the Innate section. Official Wiki shows Cost 0; AniimoGuide/AniimoVerse show Ultimate/SP cost 100.",
+          "might": 165,
+          "ep_cost": null,
+          "ultimate_cost": 100,
+          "break_percent": 100,
+          "cooldown_seconds": 8,
+          "scaling": [
+            "Basic Attack damage bonus: official Aniimo Wiki/AniimoWiki.dev +25%; AniimoGuide/AniimoVerse +30%.",
+            "Cost and section: official Wiki lists Cost 0 in its Innate-area list; AniimoGuide lists SP cost 100 under Innate; AniimoVerse lists Ultimate cost 100; AniimoWiki.dev labels Ultimate."
+          ],
+          "status": "CONFLICTING EVIDENCE"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Gachapus (Basic Form)",
+          "form_type": "Basic",
+          "elements": [
+            "Water"
+          ],
+          "stage": "Nova",
+          "homeland_abilities": [
+            {
+              "ability": "Water",
+              "level": 3
+            },
+            {
+              "ability": "Artisanship",
+              "level": 3
+            }
+          ],
+          "acquisition": {
+            "method": [
+              "Wild catch in Crescent Bay (AniimoGuide reports a 16% base catch rate and a ×1.5 multiplier after BREAK).",
+              "Evolve Popapus at Aniimo level 57 using Wave Stone ×1; Flux Crystal is listed as a substitute."
+            ],
+            "earliest_known_gate": "Aniimo level 57 for evolution; no universal wild-catch gate recorded",
+            "rv_requirement": null,
+            "story_or_title_requirement": null,
+            "region_or_weather_requirement": "Crescent Bay",
+            "event_or_reward_requirement": null,
+            "status": "PARTIALLY VERIFIED"
+          }
+        },
+        {
+          "name": "Gachapus (Prismana Form)",
+          "form_type": "Prismana",
+          "elements": [
+            "Water",
+            "Dark"
+          ],
+          "stage": "Nova",
+          "homeland_abilities": [
+            {
+              "ability": "Water",
+              "level": 4
+            },
+            {
+              "ability": "Artisanship",
+              "level": 4
+            },
+            {
+              "ability": "Dark",
+              "level": 3
+            }
+          ],
+          "acquisition": {
+            "method": [
+              "Encounter in Crescent Bay during Prismana Flow at the Mountain Top of the Hidden Tidal Land.",
+              "Form change requires Prismana Orb: Whisperwake Isles ×1; a generic Prismana Orb is listed as a substitute."
+            ],
+            "earliest_known_gate": "Prismana Flow",
+            "rv_requirement": null,
+            "story_or_title_requirement": null,
+            "region_or_weather_requirement": "Crescent Bay; Prismana Flow; Mountain Top of the Hidden Tidal Land",
+            "event_or_reward_requirement": null,
+            "status": "PARTIALLY VERIFIED"
+          }
+        }
+      ],
+      "evolution": [
+        {
+          "from": "Popapus",
+          "to": "Gachapus (Basic Form)",
+          "requirements": [
+            "Aniimo level 57"
+          ],
+          "materials": [
+            "Wave Stone ×1",
+            "Alternative: Flux Crystal ×1 can replace Wave Stone ×1"
+          ],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "habitats": [
+        "Basic Form: Crescent Bay (AniimoGuide reports two mapped spawn points; exact coordinates not transcribed here).",
+        "Prismana Form: Crescent Bay during Prismana Flow, at the Mountain Top of the Hidden Tidal Land."
+      ],
+      "resonance_training": {
+        "stage_count": 7,
+        "level_count": 21,
+        "training_material": "Whisperwake Isles Dewdrop Crystal",
+        "stage_material": "Freeze Stone (AniimoVerse page header label; per-stage cost rows list Wave Stone)",
+        "stage_substitute": "Flux Crystal (listed as stage-material substitute; relation to the Wave Stone costs needs in-client confirmation)",
+        "stages": [
+          {
+            "stage": 1,
+            "unlock": "Open from the start",
+            "stage_bonus": null,
+            "stage_costs": [],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Whisperwake Isles Dewdrop Crystal ×20"
+            ]
+          },
+          {
+            "stage": 2,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "ATK/BREAK/HP +2%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×20",
+              "Wave Stone ×2"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25"
+            ]
+          },
+          {
+            "stage": 3,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +2%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×25",
+              "Wave Stone ×4"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30"
+            ]
+          },
+          {
+            "stage": 4,
+            "unlock": "Aniimo level 40",
+            "stage_bonus": "Counter Boost +20%",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×30",
+              "Wave Stone ×6"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40"
+            ]
+          },
+          {
+            "stage": 5,
+            "unlock": "Aniimo level 50",
+            "stage_bonus": "Capability Awakening Count +5",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×40",
+              "Wave Stone ×8"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Dewdrop Crystal ×50"
+            ]
+          },
+          {
+            "stage": 6,
+            "unlock": "Aniimo level 60",
+            "stage_bonus": "Capability Awakening Count +8",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×50",
+              "Wave Stone ×10",
+              "Phenomena Crystal ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Dewdrop Crystal ×50",
+              "Level 6: HP +320; REGEN +8; Dewdrop Crystal ×60"
+            ]
+          },
+          {
+            "stage": 7,
+            "unlock": "Aniimo level 65",
+            "stage_bonus": "Capability Awakening Count +12",
+            "stage_costs": [
+              "Whisperwake Isles Dewdrop Crystal ×60",
+              "Wave Stone ×10",
+              "Phenomena Crystal ×2"
+            ],
+            "level_rewards": []
+          }
+        ]
+      },
+      "research_progression": {
+        "total_milestones": 15,
+        "total_points": 180,
+        "research_levels": [
+          {
+            "level": 1,
+            "reward": "Beginner: 2 accessory slots total; 110 total research points"
+          },
+          {
+            "level": 2,
+            "reward": "Adept: 3 accessory slots total; 190 total research points"
+          },
+          {
+            "level": 3,
+            "reward": "Veteran: 4 accessory slots total; 310 total research points"
+          },
+          {
+            "level": 4,
+            "reward": "Expert: 5 accessory slots total; 480 total research points"
+          }
+        ],
+        "goals": [
+          {
+            "name": "Skill uses",
+            "unit": "skill uses",
+            "thresholds": [
+              10,
+              20,
+              40,
+              80
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          },
+          {
+            "name": "Ultimates used",
+            "unit": "ultimate uses",
+            "thresholds": [
+              2,
+              5,
+              10,
+              20
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          },
+          {
+            "name": "Own an Elite Aniimo",
+            "unit": "Elite Aniimo owned",
+            "thresholds": [
+              1
+            ],
+            "points_per_milestone": 20,
+            "total_points": 20,
+            "description": "Requires one Elite Aniimo; AniimoVerse lists Safaris ×200."
+          },
+          {
+            "name": "Core Skill Attempts",
+            "unit": "core skill attempts",
+            "thresholds": [
+              5,
+              10,
+              20,
+              40
+            ],
+            "points_per_milestone": 10,
+            "total_points": 40
+          },
+          {
+            "name": "Obtain a Sparkling Aniimo",
+            "unit": "Sparkling Aniimo obtained",
+            "thresholds": [
+              1
+            ],
+            "points_per_milestone": 20,
+            "total_points": 20,
+            "description": "AniimoVerse lists Starcryst Essence ×1."
+          },
+          {
+            "name": "Collect a Prismana Form Aniimo",
+            "unit": "Prismana Form Aniimo collected",
+            "thresholds": [
+              1
+            ],
+            "points_per_milestone": 20,
+            "total_points": 20,
+            "description": "AniimoVerse lists Echoes of the Sea ×2."
+          }
+        ],
+        "status": "CONFLICTING EVIDENCE"
+      },
+      "field_notes": [
+        {
+          "clue_title": "Old-School Repair",
+          "unlock_task": "Take a photo of Gachapus steadying the gachapon on its head.",
+          "reward_title": "Too Much Stuff",
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "clue_title": "A Rare Chance",
+          "unlock_task": "Take a photo of a Gachapus continuously blowing golden bubbles.",
+          "reward_title": "Golden Legend",
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "clue_title": "Encounter Under Prismana Light",
+          "unlock_task": "Encounter a Prismana Form Gachapus.",
+          "reward_title": "Prismana Form",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "official-wiki-gachapus-basic-2026-12-02",
+          "url": "https://wiki.aniimo.com/item/012/basic-form/300301",
+          "source_type": "official_wiki",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Whisperwake No.012 identity; Water/DPS; six base stats totaling 506; Basic and Prismana form links; Crescent Bay habitat; Swim Lv.3 and Spit; Bubble Gachapon with +60% Basic Attack damage; four named combat skills plus ATK and Super Jackpot entries; skill Might and listed costs; final Resonance LV6/LV7 gates."
+          ],
+          "limitations": "Publisher-hosted official wiki page, but no publication date or game build is shown. Its page groups Super Jackpot in the Innate-area skill listing and shows Cost 0; it does not expose the full seven-stage Resonance table or client-capture evidence."
+        },
+        {
+          "source_id": "aniimowiki-dev-gachapus-2026-12-02",
+          "url": "https://aniimowiki.dev/aniimo/gachapus/",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "506 base-stat block; Gamma stage label; Basic and Prismana forms; Crescent Bay; Bubble Gachapon +60%; Spit mobility; six skill entries including Shadow Bubble as Prismana unlock and Super Jackpot as Ultimate; +125% Rigged Draw and +25% Super Jackpot buff; Home abilities; 14 milestones/160 points and three Field Notes."
+          ],
+          "limitations": "Unofficial community database. The page does not provide a client screenshot or game version; several fields conflict with AniimoGuide and AniimoVerse."
+        },
+        {
+          "source_id": "aniimoguide-gachapus-2026-10-29",
+          "url": "https://aniimoguide.com/aniidex/gachapus",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": "1.1.3846247",
+          "published_on": "2026-10-29",
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Whisperwake No.012; Nova stage; 506 stats; 16% base catch rate; Popapus evolution at level 57 with Wave Stone; Crescent Bay; Bubble Gachapon +80%; Gust mobility; Water Lv.3 and Artisanship Lv.3; skill Might, raw BREAK, EP costs and cooldowns; 14 milestones/160 points."
+          ],
+          "limitations": "Unofficial game-data transcription. The page says values were checked against build 1.1.3846247 on 2026-10-29, but it is not a direct current-client capture and conflicts with the publisher-hosted wiki and other databases."
+        },
+        {
+          "source_id": "aniimoverse-gachapus-aniilog-2026-12-02",
+          "url": "https://www.aniimoverse.com/aniilog/gachapus",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Whisperwake No.012; Nova stage; 506 base stats; Level-60 zero-potential projection; base magic attack 124; field data; Bubble Gachapon +80%; Swim Lv.3 and Spit; Home abilities for Basic and Prismana forms; 5-skill Basic Form listing; skill values and 15 milestones/180 points; three Field Notes; seven Resonance stages/21 levels and displayed costs."
+          ],
+          "limitations": "Unofficial one-person fan resource. It conflicts with other sources on trait bonus, weight, mobility alternatives, skill count/section scope, Super Jackpot values, research progression and the Resonance stage-material label. Level-60 values are projections, not base stats or client observations."
+        },
+        {
+          "source_id": "aniimo-cc-gachapus-historical-2026-09-21",
+          "url": "https://aniimo.cc/aniimo/gachapus",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-02",
+          "game_version": null,
+          "published_on": "2026-09-21",
+          "status": "CONFLICTING EVIDENCE",
+          "supports": [
+            "Historical beta-era Gachapus snapshot with a 519 total base-stat block and older No.091 identity."
+          ],
+          "limitations": "Historical pre-Whisperwake-opening snapshot; current roster identity is Whisperwake No.012. Preserve only as historical evidence, not as the current profile."
+        }
+      ],
+      "notes": "This is the fourth structured detailed Aniimo record and counts as record existence only; top-level status is CONFLICTING EVIDENCE because several mechanics and classifications disagree across sources. Current six base stats total 506 and are consistent across the publisher-hosted official wiki, AniimoGuide and AniimoWiki.dev; an older 2026-09-21 Aniimo.cc snapshot reports 519 and is retained as historical evidence. Other unresolved conflicts: stage Gamma (AniimoWiki.dev) versus Nova (AniimoGuide/AniimoVerse); Bubble Gachapon bonus +60% versus +80%; Rigged Draw +125% versus +200%; Super Jackpot Basic Attack bonus +25% versus +30% and cost/classification differences; Spit/Swim versus Gust mobility; weight 23.4–34.93 kg versus 42.85–288.68 kg; and AniimoVerse's 15/180 six-topic research progression versus AniimoGuide/AniimoWiki.dev's 14/160 five-goal summary. AniimoVerse labels the Resonance stage material Freeze Stone while its individual stage cost rows list Wave Stone. AniimoVerse's page header says 5 skills and its Basic Form list omits Shadow Bubble; AniimoWiki.dev marks Shadow Bubble as a Prismana Form unlock, but the publisher-hosted wiki also displays it on the Basic Form page. Keep form scope and section labels explicit; do not force a single count. No in-client screenshot or direct client replication was available."
     }
   ]
 }
