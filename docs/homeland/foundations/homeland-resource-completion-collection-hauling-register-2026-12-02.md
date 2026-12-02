@@ -582,7 +582,7 @@ Key results:
 - Optimized Earth Lv4 Playful Mine staffing: 113.73 days (the Wood chain becomes the limiting path).
 - No level-5/6 Woodland climate support fallback: 197.58 days.
 - Aniiland / AniimoWiki higher RV21/RV22 plate scenarios: 401.48 / 403.20 days under baseline Mine assumptions.
-- RV2 Wood Block ×3 bootstrap source remains unresolved; player inventory/quest acquisition must be checked.
+- RV2 bootstrap resolved: Prologue: The Wondrous RV awards ×5 Wood Blocks before RV2; ×3 are spent and ×2 remain. The optional Clear the Plot Home Quest reward (×1,000 Wood Blocks / ×500 Mineral Sand) is documented but excluded until its availability timing and player completion are verified.
 - These are theoretical resource-gate floors, not player ETAs; inventory, stockpiling, hauling, storage, workers, power, quests, habitability, facility costs and construction overlap remain excluded.
 
 Full model:
@@ -591,5 +591,25 @@ Full model:
 - Dropbox: https://www.dropbox.com/scl/fi/dx49za49rxy7rm11r7r1w/Aniimo-RV2-22-Phased-Resource-Supply-Upgrade-Gate-Model-2026-12-02.paper?rlkey=laff9rpf691cil21qvlxeqak5&dl=0
 
 HPF-1B remains 2/5 gates complete (A/B complete, C/D in progress, E open). HPF-1A remains 0/7 fully closed. Overall foundation estimate remains 85% qualitative and unchanged.
+
+Last updated: 2026-12-02.
+
+
+## Bootstrap and optional quest-reward correction — 2026-12-02
+
+The RV2 bootstrap is now resolved. **Prologue: The Wondrous RV** awards Wood Block ×5 at the “Collect your RV” step, before the RV2 upgrade. RV2 consumes ×3 and leaves ×2. After RV2, Plot 2 returns ×40; RV3 consumes ×25 and Plot 3 then returns ×80. This leaves ×97 before RV4, so the RV4 Wood Block ×100 gate has a residual deficit of **×3**, not ×5. The phased table and Wood chain duration were corrected; the combined four-source JIT floor remains 114.60 days to two decimals.
+
+A separate Home Quest, **Clear the Plot** (festival-ground debris step in “Moonlight, Harvest, and Gathering”), awards Wood Block ×1,000 and Mineral Sand ×500. This is not the numbered Plot 2–16 clearance refund. It is a conditional one-time quest reward, and its availability timing is not established, so it remains excluded from the baseline. If claimed before the relevant gates, it reduces cumulative raw material requirements by 1,000 Wood Blocks and 500 Mineral Sand. World pickups, variable Home Order rewards and finite 1:1 Resource Exchange options are also documented as optional sources, not baseline production.
+
+Corrected baseline raw-material totals for the four-source RV21/RV22 scenario:
+- Net Wood Blocks: 7,411,933 (recursive woodworking chain + direct RV2–6 costs − plot refunds − Prologue ×5).
+- Net Mineral Sand: 5,536,650 (recursive ore chain + direct RV4–6 costs − plot refunds).
+- If the optional Clear the Plot reward is claimed and usable before the gates, conditional totals fall to 7,410,933 Wood Blocks and 5,536,150 Mineral Sand.
+
+Source links:
+- Prologue quest reward: https://aniimo.gamevault.in/en/quests/prologue-the-wondrous-rv/
+- Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
+- Wood Block source register: https://aniimo.gg/item/wood-block/
+- Mineral Sand source register: https://www.aniimo.gg/item/mineral-sand/
 
 Last updated: 2026-12-02.
