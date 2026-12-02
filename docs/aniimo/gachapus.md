@@ -100,3 +100,8 @@ AniimoGuide and AniimoWiki.dev instead report 14 milestones/160 points across fi
 5. [Aniimo.cc — historical Gachapus snapshot](https://aniimo.cc/aniimo/gachapus) — 2026-09-21 historical beta-era snapshot; reports 519 total and old No.091 identity. Not current roster truth.
 
 No in-client screenshot or direct client replication was available. The record remains **CONFLICTING EVIDENCE** despite the consistent current 506 stat block.
+
+
+## Source-scope notes
+
+The displayed weight range and behavioural-nature labels are transcribed from AniimoVerse's Prismana profile context; they are not independently established as Basic-Form-only values. Keep the field-data source scope explicit when using them in a future comparison. Provenance types are normalized to the shared source-record vocabulary: publisher-hosted Aniimo Wiki pages use `official_wiki`, fan databases use `community_database`, and AniimoGuide is recorded as `community_guide`.
