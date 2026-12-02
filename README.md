@@ -42,6 +42,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
 - [Homeland source-scope and build 4047363 attribution audit](docs/homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md)
+- [RV21/RV22 Microcrystalline Ore Plate cost conflict](docs/homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md)
 - [Facilities and focused audits](docs/homeland/facilities/README.md)
 - [Aniimo encyclopedia foundation](docs/aniimo/README.md)
 - [Aniimo roster census and dataset reconciliation](docs/aniimo/roster-census.md)
