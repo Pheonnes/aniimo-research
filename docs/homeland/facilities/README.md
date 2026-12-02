@@ -9,6 +9,7 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Homeland resource completion, collection & RV storage master register](../foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md) — all 23 producers, crop/Mine output baselines, stock caps, production stages, hauling and validation gates.
 - [Woodworking Bench & RV material-chain errata](../foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md) — corrected Woodland supply calculation and cross-source RV ore-material discrepancy.
 - [Chimney Kiln & RV ore-chain reconciliation](../foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md) — RV21/RV22 source scenarios, corrected Mine personality and parallel Kiln/Mine throughput.
+- [RV6–22 dual-chain production model](../foundations/rv6-22-dual-chain-production-model-2026-12-02.md) — integrated Woodworking Bench and Chimney Kiln material demand, raw-resource supply and endgame capacity scenarios.
 
 ## Materials production
 - [Farmland](farmland.md) — [upgrades](farmland/upgrades.md) · [crop recipes](farmland/recipes.md) · [watering/timing](farmland/watering-timing.md)
