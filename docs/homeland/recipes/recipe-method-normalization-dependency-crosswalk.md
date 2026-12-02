@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 5 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 4 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
