@@ -242,3 +242,96 @@ Source confidence:
 - Seasonal/Recipe Note formulas and Captain Spud: maintain separate unlock/evidence records; do not assume permanent availability.
 
 Last updated: 2026-12-02.
+
+
+## 12. Well and Leisure resource producers — row-level lifecycle reconciliation
+
+Research pass: 2026-12-02. This section expands HPF-1C Gate B for the Well and five Leisure producers. These are no-input resource-gathering jobs; output enters the producer stockpile after the required work completes. Hauling is a separate later stage.
+
+### 12.1 Well — 10 formula rows, five water resources
+
+Well unlocks at RV4, has six levels, one Water worker slot and a Faithful +20% reported work-efficiency match. Facility levels unlock at RV4, RV8, RV11, RV13, RV17 and RV21. Output capacity is 300 at levels 1–2 and 340 at levels 3–6. Electric mode unlocks at RV12; power draw is 30/60/90/120/150/180 across levels 1–6. Placement progression: one at RV4, two at RV8, three at RV14 and four at RV19.
+
+| Formula | Facility Lv | Output | Workload | E-mode | Additional gate |
+| --- | ---: | ---: | ---: | --- | --- |
+| Well Water | 1 | 10 | 1,800 | 30 min | none |
+| Quick Well Water | 1 | 15 | 1,800 | 30 min | Resource Detector Lv1 |
+| Plain Fresh Water | 2 | 8 | 2,250 | 30 min | none |
+| Quick Plain Fresh Water | 3 | 17 | 2,700 | 30 min | Resource Detector Lv4 |
+| Deep Rock Spring Water | 4 | 6 | 2,700 | 30 min | none |
+| Quick Deep Rock Spring Water | 4 | 9 | 2,700 | 30 min | Resource Detector Lv6 |
+| Natural Mineral Spring | 5 | 6 | 2,700 | 30 min | none |
+| Quick Natural Mineral Spring | 5 | 9 | 2,700 | 30 min | Resource Detector Lv7 |
+| Snowmelt Cold Spring | 6 | 6 | 2,700 | 30 min | none |
+| Quick Snowmelt Cold Spring | 6 | 9 | 2,700 | 30 min | Resource Detector Lv10 |
+
+Quick entries are alternate higher-yield formula rows for the same five water resources, not extra resource types. Yield multipliers: Well Water 1.5×, Plain Fresh Water 2.125×, and the three spring grades 1.5×. E-mode is listed at 30 minutes at 100% supply; a source model reports 25 minutes at 120% grid efficiency. Staffed Water workload time is separate and depends on worker level, food and personality.
+
+Water dependency edges: Well Water → River-Washed Stones (5) and Pottery (8); Plain Fresh Water → Premium Potato Soup (8) and Strawberry Juice (8); Deep Rock Spring Water → Porcelain (6) and Ginseng Water (6); Natural Mineral Spring → Coconut Milk (6) and Agave Drink (6); Snowmelt Cold Spring → Potato Starch (6) and Quicksilver Springstone (6).
+
+### 12.2 Nimbus Bed — Wool and Petals
+
+Nimbus Bed unlocks at RV10; max level 3; two placements from RV16. Output cap is 80 at Lv1 and 120 at Lv2–3. Three no-input, family-restricted formulas:
+- Wool ×4, workload 2,250, Nimbi-family only.
+- Quick Wool ×6, workload 2,700, Resource Detector Lv5, Nimbi-family only.
+- Petals ×6, workload 2,700, Iris-family only.
+Quick Wool is 1.5× standard yield. Do not treat family-locked output as assignable to any generic Leisure worker. No Electric mode is listed.
+
+### 12.3 Dewy House — Aromathyst
+
+Dewy House unlocks at RV6; Lv2 unlocks at RV11. Output cap rises from 80 to 240; placement cap reaches two at RV17. Both formulas are no-input and family-locked to Dewy/Fragrancier:
+- Aromathyst ×4, workload 2,250.
+- Quick Aromathyst ×12, workload 2,700, Resource Detector Lv3.
+Quick yield is 3× standard. Aromathyst is listed at 56 Home Coins each in the Co-op Store snapshot. No Electric mode is listed.
+
+### 12.4 Starfall Hammock — Star and Gold-Speck Cap
+
+Starfall Hammock unlocks at RV12; Lv2 unlocks at RV21. Placement cap is one at RV12 and two at RV18. Output cap is 40. Both no-input formulas require Leisure Lv3 and 2,700 workload:
+- Star ×2; Cool −1 environment; Aniiland lists 390 Home Coins each.
+- Gold-Speck Cap ×8; Warm +1 environment; Aniiland lists 289 Home Coins each.
+Star is associated with Celestis/Coinwisp family; exact eligibility should be checked against the live formula panel. Gold-Speck Cap is the higher-level formula. No Electric mode is listed.
+
+### 12.5 Tidewhisper Sandcastle — Sea Salt, Pearl and Sweet Cone
+
+Tidewhisper Sandcastle unlocks at RV5; levels unlock at RV5, RV8, RV13, RV20 and RV22. Placement cap reaches two at RV14. Output cap is 200 at Lv1 and 460 at Lv2–5. Five no-input formula rows:
+- Sea Salt ×10, workload 1,800; eligible Panpanta/Piopiota/Popota/Susuta family.
+- Quick Sea Salt ×23, workload 2,250; Resource Detector Lv2; same family.
+- Pearl ×2, workload 2,700; Warmth +1 environment; eligible Sherro/Sheldon/Shelly family.
+- Quick Pearl ×4, workload 2,700; Resource Detector Lv9; same family.
+- Sweet Cone ×2, workload 2,700; Cold −2 environment; eligible Sugartini/Sugarslime/Sugarfish family.
+Quick Sea Salt yield is 2.3× standard; Quick Pearl is 2× standard. Source-reported sale values: Sea Salt 16 each, Pearl 450 each, Sweet Cone 1,266 each. No Electric mode is listed.
+
+### 12.6 Floral Windmill — Scales
+
+Floral Windmill unlocks at RV18, has one level and one placement. Both no-input formulas require Light and an enforced Sunlamp gate; without Sunlamp the job does not run. Workload is 2,700; Leisure Lv3 recommended:
+- Scales ×8, standard.
+- High-Speed/Quick Scales ×12, Resource Detector Lv8.
+Quick yield is 1.5× standard. AniimoTools lists 210 Home Coins per Scale, giving gross batch values of 1,680 and 2,520. Scales feed Gemstone Dust and Premium Gemstone Dust (8 Scales per batch). No Electric mode is listed.
+
+### 12.7 Lifecycle and hauling handoff
+
+For the Well and five Leisure producers: select unlocked formula → satisfy family/ability and environment gates → complete workload → output enters facility stockpile → Hauling Aniimo transfers it through Storage Unit infrastructure → output appears in Home/RV Warehouse. No seed, crop-growth or mining-byproduct stage applies. Live-client pickup timing, carrying capacity, trips, transfer order and Warehouse arrival quantities remain unverified. Do not convert workload to elapsed time without actual worker level, personality, food/energy and assistance state.
+
+### 12.8 Source reconciliation and confidence
+
+- Well: 10 entries/five outputs, cross-checked AniimoPlay, Metabot and AniimoTools; high secondary-source agreement.
+- Well levels/RV/storage/power: AniimoPlay and AniimoTools agree on six levels, 300→340 capacity and 30→180 power; high.
+- Leisure yields and family restrictions: AniimoTools, AniimoCamp and Aniiland; high for yields, medium for family taxonomy/alias spelling.
+- Environment gates: Star Cool −1, Gold-Speck Cap Warm +1, Pearl Warmth +1, Sweet Cone Cold −2 and Floral Windmill Light/Sunlamp enforced. Live-client verification remains required.
+- Workload is not real elapsed time. No live stopwatch data was collected in this pass.
+- Stock-cap semantics and hauling remain unverified; listed caps are catalogue values, not proven per-item transfer limits.
+
+Sources:
+- AniimoPlay Well: https://aniimoplay.com/homeland/facilities/well
+- AniimoTools Well: https://aniimotools.dev/systems/homeland/stations/well/
+- Metabot Well: https://metabot.gg/en/aniimo/homeland/facilities/well
+- AniimoTools Nimbus Bed: https://aniimotools.dev/systems/homeland/stations/nimbus-bed/
+- AniimoTools Dewy House: https://aniimotools.dev/systems/homeland/stations/dewy-house/
+- AniimoTools Tidewhisper Sandcastle: https://aniimotools.dev/systems/homeland/stations/tidewhisper-sandcastle/
+- AniimoTools Starfall Hammock: https://aniimotools.dev/systems/homeland/stations/starfall-hammock/
+- AniimoTools Floral Windmill: https://aniimotools.dev/systems/homeland/stations/floral-windmill/
+- AniimoCamp family/environment and production catalogue: https://aniimocamp.com/library/system-recipes/
+- Aniiland materials catalogue: https://aniiland.wintira.win/field-library/recipes-aniimo-materials
+- AniimoTools full recipe catalogue: https://aniimotools.dev/systems/recipes/
+
+Last updated: 2026-12-02.
