@@ -14,9 +14,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Jukebox Dryer](jukebox-dryer.md) — complete facility, recipe, staffing and E-mode audit
 - [Claw Game Cooker](claw-game-cooker.md) — complete facility, recipe, staffing and E-mode audit
 - [Simmering Pot](simmering-pot.md) — complete facility, recipe, staffing and E-mode audit
+- [Bouncy Brew Keg](bouncy-brew-keg.md) — complete facility, 20-recipe, Water staffing, E-mode and production-chain audit
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Nine families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker and Simmering Pot. The other 20 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Ten families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot and Bouncy Brew Keg. The other 19 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
