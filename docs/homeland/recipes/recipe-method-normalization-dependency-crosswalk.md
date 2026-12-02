@@ -303,7 +303,7 @@ This is the first fully enumerated station-level localization of the 468-vs-385 
 4. Orange Flower Rice Drink — Lv6, RV22, premium Formula Notes.
 5. Shredded Coconut Cake — Lv6, RV22.
 
-Each missing identity has both Normal and Electric execution rows in the source-native method tables. Therefore the five omitted identities account for **10 of the 83 method-row gap** between AniimoTools (468) and AniimoCamp (385). At the time of the Blazing Stove pass, 73 method rows remained. The subsequent Bouncy Brew Keg pass localizes another 6, bringing progress to 16 of 83; the Phonolfactory Table pass adds another 6, bringing combined progress to **22 of 83** and leaving **61** unresolved.
+Each missing identity has both Normal and Electric execution rows in the source-native method tables. Therefore the five omitted identities account for **10 of the 83 method-row gap** between AniimoTools (468) and AniimoCamp (385). At the time of the Blazing Stove pass, 73 method rows remained. The subsequent Bouncy Brew Keg pass localizes another 6, bringing confirmed progress to 16 of 83. The Phonolfactory Table's three Level 7 identities are visible in AniimoTools/AniimoPlay but absent from the captured Aniimo Camp station text; because this remains a possible incomplete page-section capture rather than a confirmed underlying row omission, those six candidate method rows are excluded from confirmed net progress.
 
 ### Independent corroboration of incomplete AniimoCamp tier data
 
@@ -646,5 +646,23 @@ Sources:
 - Aniiland: https://aniiland.wintira.win/field-library/recipes-aniimo-materials
 - Aniimo Camp: https://aniimocamp.com/library/system-recipes/
 - Aniiland RV22 roadmap: https://aniiland.wintira.win/field-library/rv-level-roadmap
+
+Last updated: 2026-12-02.
+
+
+## Reconciliation accounting correction — Phonolfactory Table capture gap — 2026-12-02
+
+An earlier crosswalk paragraph incorrectly included the Phonolfactory Table's three Level 7 / RV22 formulas (six Normal/Electric rows) in the confirmed localized total. This was a bookkeeping overstatement: the formulas are confirmed in AniimoTools/AniimoPlay, but their absence from the accessible Aniimo Camp station text is not yet proven to be an underlying dataset omission rather than page-section capture truncation. Reclassify those six as candidate capture-gap rows, excluded from confirmed net progress until a complete source-native export is available.
+
+The confirmed net localization is therefore:
+- Blazing Stove: 10
+- Bouncy Brew Keg: 6
+- Pickling Jar: 2
+- Jukebox Dryer: 4
+- Joy Wheel Loom: 2
+- Tidewhisper Sandcastle: 2
+- **Confirmed total: 26 of 83; 57 remain unexplained.**
+
+Simmering Pot and Claw Game Cooker each have four symmetric identity-conflict rows; these are not net count progress. Phonolfactory's six candidate rows remain outside the confirmed total.
 
 Last updated: 2026-12-02.
