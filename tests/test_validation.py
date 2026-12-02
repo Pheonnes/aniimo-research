@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.validate_data import normalize_section, validate_json_files
+from scripts.validate_data import normalize_section, validate_json_files, validate_status_values
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -52,6 +52,10 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertIsNone(patch["safari"]["exact_compensation_quantity"])
         self.assertIsNone(patch["pathfinder"]["affected_trainers"])
         self.assertIsNone(patch["pathfinder"]["replacement_round_levels"])
+
+    def test_nested_invalid_status_is_detected(self):
+        self.assertTrue(validate_status_values({"source": {"status": "MAYBE"}}))
+        self.assertEqual(validate_status_values({"source": {"status": "VERIFIED"}}), [])
 
 
 if __name__ == "__main__":
