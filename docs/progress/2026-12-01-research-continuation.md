@@ -100,3 +100,13 @@ https://www.aniimo.com/newslist/detail/100312
   - `6916a0e62aeae1a1b7a271a0c1968b80e03b4a7b` — first detailed Coraliz record.
   - `deb306671e9ac1b88ac7eef4482e5c0a48cbbf49` — explicit Ultimate section classification.
   - `07edd467940f4d7e332653288f3d98fd34add142` — regression tests for Ultimate and detailed extraction.
+
+## Second detailed Aniimo record
+- Added Emberpup to `data/aniimo-detail-records.json`.
+- Captured Fire element, Lumin/DPS role, level-60 observed six-stat projection, Fire Lv.1 and Hauling Lv.1 Homeland abilities, Scorching Flames trait, Hustle mobility, three forms, Breezy Plains spawn count, four skills with Might/EP/Break/cooldown, first evolution requirement, and seven Resonance Training stages / 21 levels.
+- As with Coraliz, base stats remain null; the source page exposes a Level 60 projection, not a clearly identified base-stat block.
+- The detailed-record regression test now covers both records and confirms observed projections are not mislabeled as base stats.
+- Source: https://www.aniimoverse.com/aniilog/emberpup (accessed 2026-12-01).
+- Additional commits:
+  - `62c968595755a6c545ad833993b4aca79fa703e2` — Emberpup detailed record.
+  - `8d6dbf0ef7b43390c6c33deef662ebe407c457a6` — Emberpup extraction regression test.
