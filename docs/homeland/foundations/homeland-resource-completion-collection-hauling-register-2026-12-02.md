@@ -357,7 +357,7 @@ Dropbox Paper processor supplement: https://www.dropbox.com/scl/fi/l6jess8xcqhgu
 
 ## 14. Jukebox Dryer, Bouncy Brew Keg & Claw Game Cooker audit — 2026-12-02
 
-Third processor research pass: source-reconciled formula and lifecycle audit saved as a dedicated report. Jukebox Dryer: 14 formula rows, eight levels, RV4–21, two placements from RV11, Dark/Nimble. Bouncy Brew Keg: 20 formula rows, six levels, RV6–22, two placements from RV13, Water/Energetic. Claw Game Cooker: 16 fully itemized formula rows; AniimoPlay index says 17 while AniimoTools enumerates 16, leaving one row unresolved.
+Third processor research pass: source-reconciled formula and lifecycle audit saved as a dedicated report. Jukebox Dryer: 14 formula rows, eight levels, RV4–21, two placements from RV11, Dark/Nimble. Bouncy Brew Keg: 20 formula rows, six levels, RV6–22, two placements from RV13, Water/Energetic. Claw Game Cooker: 16 active formulas plus one archived Harvest Moon formula (Roasted Waxing Moon Pepper), reconciling the 17-row source count. Sea Salt Roasted Pumpkin tier conflict remains: AniimoTools Lv1 vs Aniiland Lv4.
 
 The report captures each formula's inputs, output, workload, nominal Electric timer, sale snapshot, RV unlock, power draw, personality match, module/seasonal/Recipe Note gates and downstream dependency edges. All three list output cap 20 and Electric mode from RV12. E-mode time scales by grid supply; the facility personality bonus applies to staffed work only.
 
@@ -366,5 +366,15 @@ GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homelan
 Notion master register: https://app.notion.com/p/42a201aef3358147a46ace13c86f356e
 
 Live-client hauling capacity, trip timing, stock-cap semantics and Claw Game Cooker's unidentified 17th row remain open. No live stopwatch tests were performed.
+
+Last updated: 2026-12-02.
+
+## 15. Claw Game Cooker count reconciliation — 2026-12-02
+
+The previous checkpoint's unresolved 17th-row status is superseded. Cross-checking Aniiland's current recipe table resolves the count as 16 active formulas plus one archived Harvest Moon formula, Roasted Waxing Moon Pepper (Waxing Moon Pepper ×8 + Sea Salt ×23 → ×1, 162 workload, sale snapshot 1,520). The archived row is reference-only and not a current production option. AniimoTools enumerates the 16 active rows; AniimoPlay and Aniiland expose a 17-row total including the archived formula.
+
+A separate conflict remains: Sea Salt Roasted Pumpkin is assigned to Claw Game Cooker Lv1 in AniimoTools, but Aniiland lists Lv4. Keep the tier provisional until verified in the live client.
+
+The dedicated report has been corrected in GitHub and Dropbox. Notion checkpoint updated. Dropbox Paper report revision 4.
 
 Last updated: 2026-12-02.
