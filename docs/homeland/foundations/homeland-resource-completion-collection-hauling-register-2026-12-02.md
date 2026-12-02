@@ -541,3 +541,29 @@ Main facility records:
 - Dropbox consolidated audit: https://www.dropbox.com/scl/fi/bj7zzp7qvytn6q3c14eew/Carousel-Mill-Consolidated-Facility-Audit-2026-12-02.paper?rlkey=e9n0b9bkqmkescfwg78u4ru1q&dl=0
 
 Last updated: 2026-12-02.
+
+
+## 24. RV6–22 dual-chain production model — 2026-12-02
+
+A new integrated model connects Woodland → Wood Block → Woodworking Bench → Densified Timber Component and Mine → Mineral Sand → Chimney Kiln → Microcrystalline Ore Plate.
+
+Woodworking chain from scratch:
+- RV7–22 wood material demand: Rough Lumber 4,910; Standard Planks 4,050; Laminated Beams 2,300; Densified Timber Components 2,910.
+- Recursive conversion requires 1,061,890 Woodworking Bench batches and 7,435,760 Wood Blocks.
+- At RV22 maximum Woodland capacity (21 Level 6 plots ×122 Wood Blocks per 40-minute cycle), the idealized raw supply floor is 80.62 continuous days. This is not a sequential progression ETA because Level 6 unlocks RV18 and 21 plots RV22.
+- Four Level 4 Woodworking Benches at 120% E-mode have a theoretical 69.13-day machine-time floor, assuming 240 power and continuous inputs.
+
+Ore chain has three source scenarios:
+- Four-source convergent: 2,270 RV19–22 Microcrystalline Ore Plates; 792,440 Kiln batches; 5,549,550 total Mineral Sand including direct RV3–6 demand.
+- Aniiland: 14,710 plates; 4,437,360 Kiln batches; 31,026,670 Mineral Sand.
+- AniimoWiki: 14,790 plates; 4,460,800 Kiln batches; 31,190,510 Mineral Sand.
+AniimoTools/AniimoPlay/Metabot/Aniimo.th.gl converge on RV21=460 and RV22=1,320; Aniiland and AniimoWiki list materially higher values. Live RV panel confirmation remains open.
+
+The corrected endgame capacity comparison identifies Woodland raw supply as the slower wood-chain stage; within the ore chain, four Kilns are slower than ten Earth Lv4 Playful Mines, while Mine E-mode shifts the bottleneck to Mineral Sand supply. All capacities are idealized endgame steady-state ceilings, not progression ETAs.
+
+Model links:
+- GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md
+- Notion: https://app.notion.com/p/42a201aef335811c8f43f38d6f7e90f5
+- Dropbox: https://www.dropbox.com/scl/fi/su0zng8mxtnb57ypa5x7r/RV6-22-Dual-Chain-Production-Model-Woodworking-Ore-Processing-2026-12-02.paper?rlkey=j82kt365dy2w7h7tu7rsltgx4&dl=0
+
+Last updated: 2026-12-02.
