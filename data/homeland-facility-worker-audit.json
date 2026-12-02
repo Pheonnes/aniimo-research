@@ -75,7 +75,11 @@
         "Cooling Unit",
         "Sunlamp",
         "Hatchinator"
-      ]
+      ],
+      "itemized_facility_recipe_counts": {
+        "Farmland": 26
+      },
+      "sum_itemized_recipe_rows": 263
     },
     "metabot": {
       "url": "https://metabot.gg/en/aniimo/homeland/facilities",
@@ -383,7 +387,8 @@
     "AniimoGuide's 23 displayed facility counts sum to 262, one below Metabot's 263 facility recipes. Different data builds and update dates may contribute; exact missing recipe is unidentified.",
     "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
     "Metabot's published job-group counts sum to 215, not 263; page does not establish whether these are partial, overlapping or incomplete categories.",
-    "Staffing must be modeled by exact form and selected recipe, not only species or facility."
+    "Staffing must be modeled by exact form and selected recipe, not only species or facility.",
+    "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect."
   ],
   "sources": [
     {
@@ -421,8 +426,8 @@
     "recipe_count_units": [
       {
         "source": "AniimoGuide",
-        "count": 262,
-        "unit": "sum of 23 displayed per-facility recipe counts",
+        "count": 263,
+        "unit": "sum of itemized facility recipe rows; summary page total is understated by one at Farmland",
         "status": "PROVISIONAL"
       },
       {
@@ -458,8 +463,8 @@
       }
     ],
     "calculations": {
-      "aniimoguide_vs_metabot_difference": 1,
-      "difference_percent_of_metabot": 0.38,
+      "aniimoguide_vs_metabot_difference": 0,
+      "difference_percent_of_metabot": 0,
       "aniimoverse_headline_body_difference": 143,
       "body_as_percent_of_headline": 81.74,
       "headline_percent_above_body": 22.34,
@@ -523,11 +528,21 @@
     ],
     "next_targeted_tasks": [
       "Enumerate and diff Metabot 263 facility rows against Wikily 201 unique cards.",
-      "Identify the single-row difference between AniimoGuide 262 and Metabot 263 by facility and output.",
       "Inspect AniimoVerse formula rows to explain headline 783 versus body 640.",
       "Map the 48 Metabot rows outside the displayed eight job-group totals.",
       "Extract 261 exact-form workers and normalize ability memberships as many-to-many."
     ],
-    "reference_ledger": "docs/research-reference-ledger.md"
+    "reference_ledger": "docs/research-reference-ledger.md",
+    "resolved_count_discrepancy": {
+      "question": "Why did AniimoGuide sum to 262 while Metabot reported 263?",
+      "answer": "AniimoGuide's overview labels Farmland as 25 recipes, but the Farmland detail page enumerates 26 itemized recipes and its per-level counts sum to 26. Correcting the overview count yields 263, matching Metabot.",
+      "evidence": [
+        "https://aniimoguide.com/homeland/facilities",
+        "https://aniimoguide.com/homeland/facilities/farmland",
+        "https://metabot.gg/en/aniimo/homeland/facilities/farmland"
+      ],
+      "confidence": "HIGH",
+      "remaining_caveat": "The discrepancy is resolved at the displayed count/row level; a direct game-client capture is still not available."
+    }
   }
 }
