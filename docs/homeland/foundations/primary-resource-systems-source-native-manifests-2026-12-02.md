@@ -424,3 +424,22 @@ These are community-maintained secondary sources, not official developer documen
 - HPF-1B remains 2/5 fully closed gates. HPF-1A remains 0/7.
 
 Last updated: 2026-12-02.
+
+
+## Farmland growth-time conflict amendment — 2026-12-02
+
+The source-native table above preserves AniimoTools' 40-minute values. Do not treat those values as settled for all late-tier formulas. A separate source comparison found:
+- Premium Potato ×6: AniimoTools 40 min; AniimoPlay 30 min; AniimoGuide 30 min; Aniiland 30 min.
+- Quick Agave ×10: AniimoTools 40 min; AniimoPlay 30 min; AniimoGuide 30 min; Aniiland 30 min.
+- Sorghum ×10: AniimoTools 40 min; AniimoPlay 30 min; AniimoGuide 30 min; Aniiland 30 min.
+- Magic Pumpkin ×8: AniimoTools 40 min; Aniiland 30 min.
+- Memory Lanternfruit ×8: AniimoTools 40 min; Aniiland 30 min.
+
+AniimoPlay and AniimoGuide report the same build/date and should be treated as a related source cluster, not two independent confirmations. Aniiland is a distinct source with a stated in-game testing/screenshot methodology. AniimoTools is dated 28 Nov and marked in-game checked 27 Nov. The current Aniimo Camp Farmland list omits these five recipe identities and cannot adjudicate their times.
+
+At 30 min, each plot produces 2 batches/hour; at 40 min, 1.5 batches/hour. The 30-minute scenario yields 33.333% more batches/hour. Keep both scenarios for these five formulas until stopwatch/client validation. Do not extrapolate 30 minutes to other Quick formulas or all Lv8 crops.
+
+Detailed conflict report and validation protocol:
+https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md
+
+Last updated: 2026-12-02.
