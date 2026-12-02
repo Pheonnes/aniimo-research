@@ -50,7 +50,7 @@
     }
   },
   "production_timing_model": {
-    "work_formula": "worker_completion_minutes = workload_units / (base_work_rate_for_required_level_and_worker_level * applicable_modifiers). Keep the crop/tree real-time timer and E-mode fixed timer as separate timing types.",
+    "work_formula": "worker_completion_minutes = workload_units / (base_aniimo_work_rate * applicable_aniimo_modifiers + (120 if player_assistance_is_available else 0)). Player alone = workload_units / 120. Electric mode and timed crops use their own timers.",
     "worker_rate_note": "Effective rate depends on the exact ability type, required ability level, worker ability level, food state, personality bonus where applicable, and any player assistance. Do not substitute combat level.",
     "power_mode_note": "E-mode uses a fixed recipe timer divided by the delivered power supply rate; it is not calculated from Aniimo work units.",
     "crop_tree_note": "Crop/tree cycle duration, planting/watering/harvest work stages, environmental speed penalties, and hauling are distinct. A nominal 40-minute growth cycle is not automatically the full start-to-warehouse cycle.",
@@ -131,9 +131,23 @@
         "modifier": "Plant Growth Tonic",
         "effect": "shortens timed crop/tree recipes",
         "scope": "42 timed recipes per source page; exact effect amount to be captured per crop"
+      },
+      {
+        "modifier": "player_assistance",
+        "effect": "+120 work units per minute",
+        "scope": "most work-based steps; must be confirmed per station/step; does not change Aniimo Work Efficiency"
       }
     ],
-    "crop_growth_rate_scope": "The current AniimoTools crop table reports the batch sale value and Home Coin/hour per plot; its hour rate counts only the real crop/tree growth countdown and excludes worker stages, climate slowdowns, harvesting and hauling. Wood Block is shown as a separate byproduct quantity, not included in the crop's primary batch sale value."
+    "crop_growth_rate_scope": "The current AniimoTools crop table reports the batch sale value and Home Coin/hour per plot; its hour rate counts only the real crop/tree growth countdown and excludes worker stages, climate slowdowns, harvesting and hauling. Wood Block is shown as a separate byproduct quantity, not included in the crop's primary batch sale value.",
+    "player_assistance": {
+      "rate_work_units_per_minute": 120,
+      "applies_to": "most work-based steps; set per recipe only when the station/step source confirms it",
+      "independent_of_aniimo_level_food_and_personality": true,
+      "player_alone_rate_work_units_per_minute": 120,
+      "calculation_order": "effective Aniimo rate = base rate × applicable personality/food modifiers; then add +120 work/min for player assistance. Do not apply Aniimo food/personality modifiers to the player's +120.",
+      "excluded_from": "Electric-mode fixed timers and real-time crop/tree growth countdowns",
+      "work_efficiency_note": "Player assistance affects the completion timer but does not count toward the station's displayed Aniimo Work Efficiency."
+    }
   },
   "economy_model": {
     "currency": "Home Coin",
@@ -2595,7 +2609,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 168,
         "nominal_home_coins_per_worker_hour_at_level_4": 420,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 5,
+        "worker_plus_player_minutes_at_level_4": 3.3333333333333335,
+        "player_alone_minutes": 7.5
       },
       {
         "recipe_id": "mine-02",
@@ -2641,7 +2660,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 440,
         "nominal_home_coins_per_worker_hour_at_level_4": 792,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 11.538461538461538,
+        "worker_plus_player_minutes_at_level_4": 8.823529411764707,
+        "player_alone_minutes": 18.75
       },
       {
         "recipe_id": "mine-03",
@@ -2687,7 +2711,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 912,
         "nominal_home_coins_per_worker_hour_at_level_4": 1641.6,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 11.538461538461538,
+        "worker_plus_player_minutes_at_level_4": 8.823529411764707,
+        "player_alone_minutes": 18.75
       },
       {
         "recipe_id": "mine-04",
@@ -2733,7 +2762,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 1600,
         "nominal_home_coins_per_worker_hour_at_level_4": 2133.3333333333335,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "mine-05",
@@ -2779,7 +2813,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 2400,
         "nominal_home_coins_per_worker_hour_at_level_4": 3200,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "mine-06",
@@ -2825,7 +2864,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 3400,
         "nominal_home_coins_per_worker_hour_at_level_4": 4533.333333333333,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "mine-07",
@@ -2871,7 +2915,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 4620,
         "nominal_home_coins_per_worker_hour_at_level_4": 6160,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes byproduct sale value, food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       }
     ],
     "well": [
@@ -2912,7 +2961,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 240,
         "nominal_home_coins_per_worker_hour_at_level_4": 600,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 10,
+        "worker_plus_player_minutes_at_level_4": 6.666666666666667,
+        "player_alone_minutes": 15
       },
       {
         "recipe_id": "well-02",
@@ -2958,7 +3012,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 360,
         "nominal_home_coins_per_worker_hour_at_level_4": 900,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 10,
+        "worker_plus_player_minutes_at_level_4": 6.666666666666667,
+        "player_alone_minutes": 15
       },
       {
         "recipe_id": "well-03",
@@ -2997,7 +3056,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 736,
         "nominal_home_coins_per_worker_hour_at_level_4": 1324.8,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 11.538461538461538,
+        "worker_plus_player_minutes_at_level_4": 8.823529411764707,
+        "player_alone_minutes": 18.75
       },
       {
         "recipe_id": "well-04",
@@ -3043,7 +3107,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 1564,
         "nominal_home_coins_per_worker_hour_at_level_4": 2085.333333333333,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "well-05",
@@ -3082,7 +3151,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 1800,
         "nominal_home_coins_per_worker_hour_at_level_4": 2400,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "well-06",
@@ -3128,7 +3202,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 2700,
         "nominal_home_coins_per_worker_hour_at_level_4": 3600,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "well-07",
@@ -3167,7 +3246,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 3000,
         "nominal_home_coins_per_worker_hour_at_level_4": 4000.0000000000005,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "well-08",
@@ -3213,7 +3297,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 4500,
         "nominal_home_coins_per_worker_hour_at_level_4": 6000,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "well-09",
@@ -3252,7 +3341,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 4620,
         "nominal_home_coins_per_worker_hour_at_level_4": 6160,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       },
       {
         "recipe_id": "well-10",
@@ -3298,7 +3392,12 @@
         ],
         "nominal_home_coins_per_worker_hour_at_required_level": 6930,
         "nominal_home_coins_per_worker_hour_at_level_4": 9240,
-        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling"
+        "nominal_rate_scope": "primary output only, single-worker work rate, excludes food/personality modifiers and hauling",
+        "player_assistance_applicable": true,
+        "player_assistance_rate_work_units_per_minute": 120,
+        "worker_plus_player_minutes_at_recommended_level": 12.857142857142858,
+        "worker_plus_player_minutes_at_level_4": 11.25,
+        "player_alone_minutes": 22.5
       }
     ]
   },
@@ -3335,7 +3434,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 11.333333333333332,
+      "worker_plus_player_seconds_at_level_4": 5.666666666666666,
+      "player_alone_seconds": 17
     },
     {
       "recipe_id": "woodworking-bench-standard-planks",
@@ -3369,7 +3473,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 11.333333333333332,
+      "worker_plus_player_seconds_at_level_4": 5.666666666666666,
+      "player_alone_seconds": 17
     },
     {
       "recipe_id": "woodworking-bench-laminated-beams",
@@ -3403,7 +3512,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 13.666666666666666,
+      "worker_plus_player_seconds_at_level_4": 8.2,
+      "player_alone_seconds": 20.5
     },
     {
       "recipe_id": "woodworking-bench-densified-timber",
@@ -3437,7 +3551,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 13.666666666666666,
+      "worker_plus_player_seconds_at_level_4": 8.2,
+      "player_alone_seconds": 20.5
     },
     {
       "recipe_id": "chimney-kiln-coarse-sifted-ore",
@@ -3471,7 +3590,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 11.333333333333332,
+      "worker_plus_player_seconds_at_level_4": 5.666666666666666,
+      "player_alone_seconds": 17
     },
     {
       "recipe_id": "chimney-kiln-sintered-ore-brick",
@@ -3505,7 +3629,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 11.333333333333332,
+      "worker_plus_player_seconds_at_level_4": 5.666666666666666,
+      "player_alone_seconds": 17
     },
     {
       "recipe_id": "chimney-kiln-refined-ore",
@@ -3539,7 +3668,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 13.666666666666666,
+      "worker_plus_player_seconds_at_level_4": 8.2,
+      "player_alone_seconds": 20.5
     },
     {
       "recipe_id": "chimney-kiln-microcrystalline-ore-plate",
@@ -3573,7 +3707,12 @@
       "confidence": "HIGH CONFIDENCE",
       "source_urls": [
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "player_assistance_applicable": true,
+      "player_assistance_rate_work_units_per_minute": 120,
+      "worker_plus_player_seconds_at_required_level": 13.666666666666666,
+      "worker_plus_player_seconds_at_level_4": 8.2,
+      "player_alone_seconds": 20.5
     }
   ],
   "sources": [
@@ -3680,6 +3819,20 @@
       "url": "https://www.aniimoverse.com/guides/wonder-night-home-season",
       "checked": "2026-12-02",
       "scope": "Magic Pumpkin and Memory Lanternfruit seeds cost 4 Weird Jelly Beans each; 8 crop yield, 40-minute cycle, Farmland Lv5, seasonal formula notes and event recipe routes",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Mine and Well station pages — player assistance",
+      "url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+      "checked": "2026-12-02",
+      "scope": "Player contributes +120 work units/min on supported work steps; player alone 120/min; player assistance changes timer but not Aniimo Work Efficiency",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Woodworking Bench and Chimney Kiln station pages — player assistance",
+      "url": "https://aniimotools.dev/systems/homeland/stations/woodworking-bench/",
+      "checked": "2026-12-02",
+      "scope": "Player assistance +120 work units/min on supported processing steps; source reports combined worker+player and player-only completion times",
       "confidence": "HIGH CONFIDENCE"
     }
   ],
