@@ -2659,13 +2659,13 @@
       "facility_id": "sunlamp",
       "name": "Sunlamp",
       "category": "Auxiliary Facilities",
-      "role": "Artificial-light support unit for light-gated crops/plants and Floral Windmill Scales; only one Sunlamp is allowed per Homeland.",
+      "role": "Artificial-light support unit for light-gated crops/plants and Floral Windmill Scales; placement limit conflicts by source.",
       "output_examples": [],
       "required_abilities": [
         "Light"
       ],
       "work_stages": [
-        "Glowing/light support; one per Homeland; every dependent producer must be within displayed range."
+        "Glowing/light support; requires a Light worker while active; AniimoTools reports up to three at RV19."
       ],
       "rv_unlock_level": 9,
       "max_facility_level": null,
@@ -2683,7 +2683,7 @@
         "Woodland",
         "Floral Windmill"
       ],
-      "source_status": "PROVISIONAL",
+      "source_status": "CONFLICTING EVIDENCE",
       "sources": [
         {
           "url": "https://www.aniimoverse.com/guides/homeland",
@@ -2724,7 +2724,12 @@
       },
       "aniimotools_page_published": "2026-11-28",
       "aniimotools_level_count": 1,
-      "aniimotools_unlock_range": "RV9"
+      "aniimotools_unlock_range": "RV9",
+      "placement_limit_by_source": {
+        "aniimoverse_2026_11_14": "One per Homeland",
+        "aniimotools_checked_2026_11_27": "1 at RV9, 2 at RV13, 3 at RV19",
+        "interpretation": "The newer in-game-checked AniimoTools page conflicts with the earlier AniimoVerse limit. Do not hard-code a one-lamp cap until checked in the current client."
+      }
     },
     {
       "facility_id": "crackle-power-network",
@@ -3372,7 +3377,13 @@
         "aniimo": "Sugarfish",
         "facility": "Tidewhisper Sandcastle"
       }
-    ]
+    ],
+    "sunlamp_placement_limit_conflict": {
+      "aniimoverse_2026_11_14": 1,
+      "aniimotools_checked_2026_11_27": 3,
+      "status": "CONFLICTING EVIDENCE",
+      "note": "AniimoVerse says one per Homeland; AniimoTools reports placement up to three at RV19. Current in-client limit is required."
+    }
   },
   "worker_rules": {
     "exact_form_specific": true,
