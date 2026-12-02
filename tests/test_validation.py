@@ -175,7 +175,7 @@ class RepositoryDataTests(unittest.TestCase):
 
     def test_detailed_record_skill_sections_are_all_classified(self):
         data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(data["records"]), 2)
+        self.assertEqual(len(data["records"]), 3)
         record = data["records"][0]
         self.assertEqual(record["name"], "Coraliz")
         self.assertEqual(len(record["skills"]), 5)
