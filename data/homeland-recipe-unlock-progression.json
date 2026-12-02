@@ -1,0 +1,1031 @@
+{
+  "dataset_id": "homeland-recipe-unlock-progression",
+  "as_of": "2026-12-02",
+  "status": "IN PROGRESS",
+  "methodology": {
+    "core_rule": "A recipe's Lv N is the required facility level. Join that level to the facility-specific level-to-RV table. Then apply any separate RV-module, seasonal or event gate. Facility construction RV, facility upgrade RV, recipe facility level and module RV are different fields.",
+    "recipe_unlock_types": [
+      "facility_level",
+      "rv_module_tier",
+      "facility_level_plus_module",
+      "seasonal_or_event_availability",
+      "unknown_or_unverified"
+    ],
+    "purchase_semantics": "Facility page 'Bought at level' is the cumulative Home Coin cost to buy a facility at that level; it is not a recipe purchase price. Current sources document recipes unlocked by facility level or RV modules; no universal recipe shop-purchase mechanism has been established.",
+    "version_boundary": "AniimoGuide facility tables: build 1.1.3846247, checked 2026-11-23. Metabot recipe table: retail build 1.0.3857679, updated 2026-11-05. RV module table is community-maintained. Provisional pending current-client verification."
+  },
+  "facility_level_to_rv": [
+    {
+      "facility_id": "farmland",
+      "facility_name": "Farmland",
+      "level_to_minimum_rv": {
+        "1": 1,
+        "2": 2,
+        "3": 5,
+        "4": 7,
+        "5": 9,
+        "6": 12,
+        "7": 16,
+        "8": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "woodland",
+      "facility_name": "Woodland",
+      "level_to_minimum_rv": {
+        "1": 2,
+        "2": 4,
+        "3": 7,
+        "4": 11,
+        "5": 14,
+        "6": 18
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/woodland",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "mine",
+      "facility_name": "Mine",
+      "level_to_minimum_rv": {
+        "1": 3,
+        "2": 6,
+        "3": 9,
+        "4": 12,
+        "5": 15,
+        "6": 18,
+        "7": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/mine",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "facility_name": "Nimbus Bed",
+      "level_to_minimum_rv": {
+        "1": 10,
+        "2": 13,
+        "3": 16
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/nimbus-bed",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "dewy-house",
+      "facility_name": "Dewy House",
+      "level_to_minimum_rv": {
+        "1": 6,
+        "2": 11
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/dewy-house",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "facility_name": "Starfall Hammock",
+      "level_to_minimum_rv": {
+        "1": 12,
+        "2": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/starfall-hammock",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "facility_name": "Tidewhisper Sandcastle",
+      "level_to_minimum_rv": {
+        "1": 5,
+        "2": 8,
+        "3": 13,
+        "4": 20,
+        "5": 22
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/tidewhisper-sandcastle",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "floral-windmill",
+      "facility_name": "Floral Windmill",
+      "level_to_minimum_rv": {
+        "1": 18
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/floral-windmill",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "well",
+      "facility_name": "Well",
+      "level_to_minimum_rv": {
+        "1": 4,
+        "2": 8,
+        "3": 11,
+        "4": 13,
+        "5": 17,
+        "6": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/well",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "carousel-mill",
+      "facility_name": "Carousel Mill",
+      "level_to_minimum_rv": {
+        "1": 2,
+        "2": 5,
+        "3": 9,
+        "4": 13,
+        "5": 16,
+        "6": 18,
+        "7": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "crafting-table",
+      "facility_name": "Crafting Table",
+      "level_to_minimum_rv": {
+        "1": 3,
+        "2": 5,
+        "3": 7,
+        "4": 9,
+        "5": 12,
+        "6": 15,
+        "7": 18,
+        "8": 20,
+        "9": 22
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "facility_name": "Jukebox Dryer",
+      "level_to_minimum_rv": {
+        "1": 4,
+        "2": 5,
+        "3": 7,
+        "4": 10,
+        "5": 12,
+        "6": 14,
+        "7": 18,
+        "8": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "facility_name": "Claw Game Cooker",
+      "level_to_minimum_rv": {
+        "1": 4,
+        "2": 5,
+        "3": 7,
+        "4": 9,
+        "5": 12,
+        "6": 16,
+        "7": 19
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "facility_name": "Joy Wheel Loom",
+      "level_to_minimum_rv": {
+        "1": 7,
+        "2": 10,
+        "3": 15,
+        "4": 19,
+        "5": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/joy-wheel-loom",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "facility_name": "Phonolfactory Table",
+      "level_to_minimum_rv": {
+        "1": 6,
+        "2": 7,
+        "3": 10,
+        "4": 14,
+        "5": 17,
+        "6": 19,
+        "7": 22
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/phonolfactory-table",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "facility_name": "Bouncy Brew Keg",
+      "level_to_minimum_rv": {
+        "1": 6,
+        "2": 9,
+        "3": 13,
+        "4": 17,
+        "5": 19,
+        "6": 22
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/bouncy-brew-keg",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "simmering-pot",
+      "facility_name": "Simmering Pot",
+      "level_to_minimum_rv": {
+        "1": 5,
+        "2": 7,
+        "3": 9,
+        "4": 12,
+        "5": 15,
+        "6": 18,
+        "7": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/simmering-pot",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "blazing-stove",
+      "facility_name": "Blazing Stove",
+      "level_to_minimum_rv": {
+        "1": 8,
+        "2": 10,
+        "3": 13,
+        "4": 16,
+        "5": 18,
+        "6": 22
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/blazing-stove",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "facility_name": "Woodworking Bench",
+      "level_to_minimum_rv": {
+        "1": 6,
+        "2": 10,
+        "3": 14,
+        "4": 18
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/woodworking-bench",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "facility_name": "Chimney Kiln",
+      "level_to_minimum_rv": {
+        "1": 6,
+        "2": 10,
+        "3": 14,
+        "4": 18
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/chimney-kiln",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "pickling-jar",
+      "facility_name": "Pickling Jar",
+      "level_to_minimum_rv": {
+        "1": 8,
+        "2": 10,
+        "3": 13,
+        "4": 16,
+        "5": 19,
+        "6": 21
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/pickling-jar",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "aniipod-maker",
+      "facility_name": "Aniipod Maker",
+      "level_to_minimum_rv": {
+        "1": 3,
+        "2": 6,
+        "3": 9
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/aniipod-maker",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "facility_id": "dance-pad-polisher",
+      "facility_name": "Dance Pad Polisher",
+      "level_to_minimum_rv": {
+        "1": 2,
+        "2": 5,
+        "3": 7
+      },
+      "source_url": "https://aniimoguide.com/homeland/facilities/dance-pad-polisher",
+      "confidence": "HIGH CONFIDENCE"
+    }
+  ],
+  "module_gates": [
+    {
+      "module": "Ecological Module",
+      "tier": 1,
+      "rv": 3,
+      "recipe": "Quick Wheat",
+      "facility": "Farmland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 2,
+      "rv": 7,
+      "recipe": "Quick Bamboo",
+      "facility": "Woodland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 3,
+      "rv": 8,
+      "recipe": "Quick Potato",
+      "facility": "Farmland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 4,
+      "rv": 11,
+      "recipe": "Quick Lemon",
+      "facility": "Woodland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 5,
+      "rv": 12,
+      "recipe": "Quick Rice",
+      "facility": "Farmland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 6,
+      "rv": 14,
+      "recipe": "Quick Maple Syrup",
+      "facility": "Woodland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 7,
+      "rv": 17,
+      "recipe": "Quick Strawberry",
+      "facility": "Farmland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 8,
+      "rv": 18,
+      "recipe": "Quick Coconut",
+      "facility": "Woodland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Ecological Module",
+      "tier": 9,
+      "rv": 21,
+      "recipe": "Quick Agave",
+      "facility": "Farmland",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 1,
+      "rv": 5,
+      "recipe": "Quick Well Water",
+      "facility": "Well",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 2,
+      "rv": 8,
+      "recipe": "Quick Sea Salt",
+      "facility": "Tidewhisper Sandcastle",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 3,
+      "rv": 11,
+      "recipe": "Quick Aromathyst",
+      "facility": "Dewy House",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 4,
+      "rv": 12,
+      "recipe": "Quick Fresh Water",
+      "facility": "Well",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 5,
+      "rv": 13,
+      "recipe": "Quick Wool",
+      "facility": "Nimbus Bed",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 6,
+      "rv": 15,
+      "recipe": "Quick Deep Rock Spring Water",
+      "facility": "Well",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 7,
+      "rv": 17,
+      "recipe": "Quick Natural Mineral Spring",
+      "facility": "Well",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 8,
+      "rv": 19,
+      "recipe": "Quick Scales",
+      "facility": "Floral Windmill",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 9,
+      "rv": 20,
+      "recipe": "Quick Pearl",
+      "facility": "Tidewhisper Sandcastle",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Resource Detector",
+      "tier": 10,
+      "rv": 22,
+      "recipe": "Quick Snowmelt Cold Spring",
+      "facility": "Well",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Kitchen Module",
+      "tier": 2,
+      "rv": 4,
+      "recipe": "Premium Bread",
+      "facility": "Claw Game Cooker",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Kitchen Module",
+      "tier": 3,
+      "rv": 8,
+      "recipe": "Premium Potato Soup",
+      "facility": "Blazing Stove",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Kitchen Module",
+      "tier": 4,
+      "rv": 10,
+      "recipe": "Premium Sweet Rice Wine",
+      "facility": "Pickling Jar",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Kitchen Module",
+      "tier": 5,
+      "rv": 13,
+      "recipe": "Premium Salted Lemon",
+      "facility": "Pickling Jar",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Kitchen Module",
+      "tier": 6,
+      "rv": 16,
+      "recipe": "Premium Jello",
+      "facility": "Blazing Stove",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Kitchen Module",
+      "tier": 7,
+      "rv": 19,
+      "recipe": "Premium Berry Chocolate Coconut Pudding",
+      "facility": "Claw Game Cooker",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 1,
+      "rv": 5,
+      "recipe": "Premium River-Washed Stones",
+      "facility": "Crafting Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 2,
+      "rv": 7,
+      "recipe": "Premium Rose Freshener",
+      "facility": "Crafting Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 3,
+      "rv": 10,
+      "recipe": "Advanced Lemon Incense",
+      "facility": "Phonolfactory Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 4,
+      "rv": 12,
+      "recipe": "Premium Wind Chime",
+      "facility": "Crafting Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 5,
+      "rv": 17,
+      "recipe": "Premium Soap",
+      "facility": "Phonolfactory Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 6,
+      "rv": 18,
+      "recipe": "Premium Gemstone Dust",
+      "facility": "Crafting Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 7,
+      "rv": 19,
+      "recipe": "Premium Mixed Perfume",
+      "facility": "Phonolfactory Table",
+      "unlock_type": "rv_module_tier"
+    },
+    {
+      "module": "Crafting Module",
+      "tier": 8,
+      "rv": 22,
+      "recipe": "Premium Quicksilver Springstone",
+      "facility": "Crafting Table",
+      "unlock_type": "rv_module_tier"
+    }
+  ],
+  "global_modes": [
+    {
+      "mode": "Aniimo work",
+      "requirement": "Facility is upgraded to the recipe's required level and a worker with the required Homes Ability is assigned. Exact recipe row can require a higher ability level than the station's general ability label."
+    },
+    {
+      "mode": "Electric / E-mode",
+      "minimum_rv": 12,
+      "additional_requirement": "Power Module tier 1, Crackle Generator and functioning grid; recipe must have an E-mode method and its facility-level requirement must also be met.",
+      "not_all_recipes_have_mode": true
+    }
+  ],
+  "recipe_unlock_examples": [
+    {
+      "output": "Wheat",
+      "facility": "Farmland",
+      "required_facility_level": 1,
+      "minimum_rv": 1,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Wheat",
+      "facility": "Farmland",
+      "required_facility_level": 2,
+      "minimum_rv": 3,
+      "additional_gate": "Ecological Module tier 1",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Potato",
+      "facility": "Farmland",
+      "required_facility_level": 2,
+      "minimum_rv": 2,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Potato",
+      "facility": "Farmland",
+      "required_facility_level": 4,
+      "minimum_rv": 8,
+      "additional_gate": "Ecological Module tier 3",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Rice",
+      "facility": "Farmland",
+      "required_facility_level": 3,
+      "minimum_rv": 5,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Rice",
+      "facility": "Farmland",
+      "required_facility_level": 6,
+      "minimum_rv": 12,
+      "additional_gate": "Ecological Module tier 5",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Willow Wood",
+      "facility": "Woodland",
+      "required_facility_level": 1,
+      "minimum_rv": 2,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Bamboo",
+      "facility": "Woodland",
+      "required_facility_level": 2,
+      "minimum_rv": 4,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Bamboo",
+      "facility": "Woodland",
+      "required_facility_level": 3,
+      "minimum_rv": 7,
+      "additional_gate": "Ecological Module tier 2",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Lemon",
+      "facility": "Woodland",
+      "required_facility_level": 4,
+      "minimum_rv": 11,
+      "additional_gate": "Ecological Module tier 4",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Maple Syrup",
+      "facility": "Woodland",
+      "required_facility_level": 5,
+      "minimum_rv": 14,
+      "additional_gate": "Ecological Module tier 6",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Coconut",
+      "facility": "Woodland",
+      "required_facility_level": 6,
+      "minimum_rv": 18,
+      "additional_gate": "Ecological Module tier 8",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Agave",
+      "facility": "Farmland",
+      "required_facility_level": 8,
+      "minimum_rv": 21,
+      "additional_gate": "Ecological Module tier 9",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Aniipod",
+      "facility": "Aniipod Maker",
+      "required_facility_level": 1,
+      "minimum_rv": 3,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Aniipod Pro",
+      "facility": "Aniipod Maker",
+      "required_facility_level": 2,
+      "minimum_rv": 6,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Aniipod Mega",
+      "facility": "Aniipod Maker",
+      "required_facility_level": 3,
+      "minimum_rv": 9,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Growth Bud",
+      "facility": "Dance Pad Polisher",
+      "required_facility_level": 1,
+      "minimum_rv": 2,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Growth Flower",
+      "facility": "Dance Pad Polisher",
+      "required_facility_level": 2,
+      "minimum_rv": 5,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Growth Fruit",
+      "facility": "Dance Pad Polisher",
+      "required_facility_level": 3,
+      "minimum_rv": 7,
+      "additional_gate": null,
+      "unlock_type": "facility_level",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Well Water",
+      "facility": "Well",
+      "required_facility_level": 1,
+      "minimum_rv": 5,
+      "additional_gate": "Resource Detector tier 1",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Sea Salt",
+      "facility": "Tidewhisper Sandcastle",
+      "required_facility_level": 2,
+      "minimum_rv": 8,
+      "additional_gate": "Resource Detector tier 2",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Aromathyst",
+      "facility": "Dewy House",
+      "required_facility_level": 2,
+      "minimum_rv": 11,
+      "additional_gate": "Resource Detector tier 3",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Fresh Water",
+      "facility": "Well",
+      "required_facility_level": 3,
+      "minimum_rv": 12,
+      "additional_gate": "Resource Detector tier 4",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Wool",
+      "facility": "Nimbus Bed",
+      "required_facility_level": 2,
+      "minimum_rv": 13,
+      "additional_gate": "Resource Detector tier 5",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Deep Rock Spring Water",
+      "facility": "Well",
+      "required_facility_level": 4,
+      "minimum_rv": 15,
+      "additional_gate": "Resource Detector tier 6",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Natural Mineral Spring",
+      "facility": "Well",
+      "required_facility_level": 5,
+      "minimum_rv": 17,
+      "additional_gate": "Resource Detector tier 7",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Scales",
+      "facility": "Floral Windmill",
+      "required_facility_level": 1,
+      "minimum_rv": 19,
+      "additional_gate": "Resource Detector tier 8",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Pearl",
+      "facility": "Tidewhisper Sandcastle",
+      "required_facility_level": 4,
+      "minimum_rv": 20,
+      "additional_gate": "Resource Detector tier 9",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Quick Snowmelt Cold Spring",
+      "facility": "Well",
+      "required_facility_level": 6,
+      "minimum_rv": 22,
+      "additional_gate": "Resource Detector tier 10",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Bread",
+      "facility": "Claw Game Cooker",
+      "required_facility_level": 1,
+      "minimum_rv": 4,
+      "additional_gate": "Kitchen Module tier 2",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Potato Soup",
+      "facility": "Blazing Stove",
+      "required_facility_level": 1,
+      "minimum_rv": 8,
+      "additional_gate": "Kitchen Module tier 3",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Sweet Rice Wine",
+      "facility": "Pickling Jar",
+      "required_facility_level": 2,
+      "minimum_rv": 10,
+      "additional_gate": "Kitchen Module tier 4",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Salted Lemon",
+      "facility": "Pickling Jar",
+      "required_facility_level": 3,
+      "minimum_rv": 13,
+      "additional_gate": "Kitchen Module tier 5",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Jello",
+      "facility": "Blazing Stove",
+      "required_facility_level": 4,
+      "minimum_rv": 16,
+      "additional_gate": "Kitchen Module tier 6",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Berry Chocolate Coconut Pudding",
+      "facility": "Claw Game Cooker",
+      "required_facility_level": 7,
+      "minimum_rv": 19,
+      "additional_gate": "Kitchen Module tier 7",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium River-Washed Stones",
+      "facility": "Crafting Table",
+      "required_facility_level": 2,
+      "minimum_rv": 5,
+      "additional_gate": "Crafting Module tier 1",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Rose Freshener",
+      "facility": "Crafting Table",
+      "required_facility_level": 3,
+      "minimum_rv": 7,
+      "additional_gate": "Crafting Module tier 2",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Advanced Lemon Incense",
+      "facility": "Phonolfactory Table",
+      "required_facility_level": 3,
+      "minimum_rv": 10,
+      "additional_gate": "Crafting Module tier 3",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Wind Chime",
+      "facility": "Crafting Table",
+      "required_facility_level": 5,
+      "minimum_rv": 12,
+      "additional_gate": "Crafting Module tier 4",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Soap",
+      "facility": "Phonolfactory Table",
+      "required_facility_level": 5,
+      "minimum_rv": 17,
+      "additional_gate": "Crafting Module tier 5",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Gemstone Dust",
+      "facility": "Crafting Table",
+      "required_facility_level": 7,
+      "minimum_rv": 18,
+      "additional_gate": "Crafting Module tier 6",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Mixed Perfume",
+      "facility": "Phonolfactory Table",
+      "required_facility_level": 7,
+      "minimum_rv": 22,
+      "additional_gate": "Crafting Module tier 7",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "output": "Premium Quicksilver Springstone",
+      "facility": "Crafting Table",
+      "required_facility_level": 9,
+      "minimum_rv": 22,
+      "additional_gate": "Crafting Module tier 8",
+      "unlock_type": "facility_level_plus_module",
+      "confidence": "HIGH CONFIDENCE"
+    }
+  ],
+  "raw_source_scope": {
+    "metabot_facility_rows": 263,
+    "wikily_unique_recipe_cards": 201,
+    "aniimotools_facility_overview_rows": 254,
+    "interpretation": "Not comparable totals without normalization. Metabot counts facility-level recipe rows; Wikily counts unique recipe cards and compares methods; AniimoTools overview has its own row/variant conventions. Keep each source count separately."
+  },
+  "source_register": [
+    {
+      "name": "AniimoGuide facility level and recipe listings",
+      "url": "https://aniimoguide.com/homeland/facilities",
+      "checked": "2026-12-02",
+      "scope": "Facility-level-to-RV mapping and recipe level labels"
+    },
+    {
+      "name": "Beskor RV modules",
+      "url": "https://aniimo.gg/homeland/rv/",
+      "checked": "2026-12-02",
+      "scope": "Ecological, Resource Detector, Kitchen, Crafting and Power module RV unlocks"
+    },
+    {
+      "name": "Metabot facility recipe table",
+      "url": "https://metabot.gg/en/aniimo/homeland/facilities",
+      "checked": "2026-12-02",
+      "scope": "263 facility rows with output, facility level, inputs, job and workload/powered time"
+    },
+    {
+      "name": "Wikily crafting",
+      "url": "https://wikily.gg/aniimo/homeland-crafting",
+      "checked": "2026-12-02",
+      "scope": "201 unique cards; compares Aniimo work, Electric and Quick methods"
+    }
+  ],
+  "open_questions": [
+    "Normalize all 263 Metabot facility rows into individual recipe records and join their facility level to this RV crosswalk.",
+    "Compare 263 facility rows against 201 unique Wikily cards and 254 AniimoTools overview rows without collapsing variants or methods.",
+    "Verify if any non-module recipes require a shop purchase, quest, event, seasonal state or other condition.",
+    "Premium Mixed Perfume needs both Crafting Module tier 7 (RV19) and Phonolfactory Table level 7 (RV22); effective minimum RV is therefore 22.",
+    "Check all current-client unlock screens against the 2026-11 source builds."
+  ]
+}
