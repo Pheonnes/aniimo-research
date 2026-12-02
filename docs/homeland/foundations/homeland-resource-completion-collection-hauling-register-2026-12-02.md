@@ -638,3 +638,16 @@ Blazing Stove now provides a station-level localization of 10 of the 83 method-r
 HPF-1A remains ACTIVE with 0/7 fully closed gates. This checkpoint advances row-level reconciliation but does not close the full inventory or dependency graph.
 
 Last updated: 2026-12-02.
+
+
+## 27. Bouncy Brew Keg source-row reconciliation — 2026-12-02
+
+AniimoTools and AniimoPlay list 20 Bouncy Brew Keg identities through RV22/Level 6. AniimoCamp exposes 17 identities through Level 5, omitting Cocoa Sweet Cone, Red Sorghum Rice Drink and Sugar Core Sweet Cone; their Normal/Electric variants account for 6 method rows. Combined with Blazing Stove's 10, the 468-vs-385 source-row difference is now localized by 16 rows; 67 remain unresolved. AniimoCamp also lists power only to75 for both stations, versus90 in current six-level data.
+
+- GitHub crosswalk: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md
+- Notion recipe hub: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
+- Dropbox crosswalk: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
+
+HPF-1A remains ACTIVE with 0/7 fully closed gates.
+
+Last updated: 2026-12-02.
