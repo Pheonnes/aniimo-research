@@ -10,6 +10,7 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Woodworking Bench & RV material-chain errata](../foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md) — corrected Woodland supply calculation and cross-source RV ore-material discrepancy.
 - [Chimney Kiln & RV ore-chain reconciliation](../foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md) — RV21/RV22 source scenarios, corrected Mine personality and parallel Kiln/Mine throughput.
 - [RV6–22 dual-chain production model](../foundations/rv6-22-dual-chain-production-model-2026-12-02.md) — integrated Woodworking Bench and Chimney Kiln material demand, raw-resource supply and endgame capacity scenarios.
+- [RV2–22 phased resource supply and upgrade-gate model](../foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md) — stage-by-stage Woodland/Mine capacity, plot-clearance refunds, raw material equivalents and JIT RV gate scenarios.
 
 ## Materials production
 - [Farmland](farmland.md) — [upgrades](farmland/upgrades.md) · [crop recipes](farmland/recipes.md) · [watering/timing](farmland/watering-timing.md)
