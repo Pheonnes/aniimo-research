@@ -97,3 +97,22 @@ For each affected formula:
 - Overall foundation estimate remains 85% qualitative and unchanged.
 
 Last updated: 2026-12-02.
+
+
+## Related timer precision issue — 10m40s versus 11m
+
+The source comparison also surfaced a smaller precision difference for two early-game crops:
+- Potato ×2: AniimoTools displays 11 min; AniimoPlay and Aniiland display 10 min 40 s.
+- Willow Wood ×5: AniimoTools and Aniimo Camp display 11 min; AniimoPlay, Aniiland and Wikily display 10 min 40 s.
+
+This is consistent with a rounded-minute display in some sources, but that interpretation is not proven. Preserve the source-native text and add a normalized exact-time field only when supported by the more precise records. At 10m40s there are 5.625 growth cycles per plot-hour; at 11m there are about 5.455. Treating 11m as exact understates theoretical throughput by 3.125% relative to 10m40s. This is a precision/normalization issue, distinct from the material 30-versus-40-minute conflict.
+
+Sources:
+- AniimoTools Farmland: https://aniimotools.dev/systems/homeland/stations/farmland/ (Potato shown as 11 min)
+- AniimoTools Woodland: https://aniimotools.dev/systems/homeland/stations/woodland/ (Willow Wood shown as 11 min)
+- AniimoPlay Farmland/Woodland: https://aniimoplay.com/homeland/facilities/farmland ; https://aniimoplay.com/homeland/facilities/woodland (Potato and Willow Wood shown as 10m40s)
+- Aniiland: https://aniiland.pages.dev/field-library/recipes-materials (Willow Wood 10m40s; Potato 10m40s)
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/ (Willow Wood and Potato shown as 11 min)
+- Wikily Woodland: https://wikily.gg/aniimo/homeland-furniture/woodland/ (Willow Wood 10m40s)
+
+Do not conflate this small rounding/precision issue with the unresolved 30/40-minute formula conflict. Both remain separately represented until client-side timing is captured.
