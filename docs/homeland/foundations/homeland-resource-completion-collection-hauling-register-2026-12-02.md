@@ -480,3 +480,27 @@ Notion upgrades: https://app.notion.com/p/42a201aef33581238ad2f54f9c4a1e74
 Notion timing: https://app.notion.com/p/42a201aef33581b3ac39c523e96be255
 
 Last updated: 2026-12-02.
+
+
+## 22. Woodworking Bench calculation correction & RV ore-chain reconciliation — 2026-12-02
+
+The Woodworking Bench audit's Woodland supply arithmetic has been corrected. The full RV7–22 wood-product chain requires 7,435,760 Wood Blocks from scratch. At the RV22 maximum layout of 21 Level 6 Woodlands, 122 Wood Blocks per 40-minute cycle yields 64.05/minute; the correct theoretical supply time is **116,093 minutes / 1,934.9 hours / 80.62 continuous days**. The previous 1,934,885-minute figure was a factor-of-16.67 minutes/hours conversion error. This maximum-cap model is not available throughout RV6–22 progression: Woodland Lv6 unlocks at RV18 and the 21-plot cap at RV22.
+
+The 1,061,890 total woodworking batches and E-mode machine-time floors remain unchanged: one Bench 331.84 days at 100% or 276.53 days at 120%; four Level 4 Benches 82.96 days at 100% or 69.13 days at 120%, assuming continuous inputs and 240 power. These are theoretical machine-time floors, not actual progression ETAs.
+
+A separate ore-chain source conflict affects the paired Chimney Kiln material demand:
+- AniimoTools, AniimoPlay, Metabot and Aniimo.th.gl converge on RV21 = 460 and RV22 = 1,320 Microcrystalline Ore Plates.
+- Aniiland Planner 3.1.7 lists RV21 = 3,720 and RV22 = 10,500.
+- AniimoWiki lists RV21 = 3,720 and RV22 = 10,580.
+The four-source convergent working scenario totals 2,270 Microcrystalline Ore Plates for RV19–22; Aniiland totals 14,710; AniimoWiki totals 14,790. Preserve source-native values and require live RV upgrade-panel confirmation. This does not alter the Woodworking Bench's 2,910 Densified Timber Component demand.
+
+Dedicated errata supplement:
+- GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md
+- Notion: pending read-back link
+- Dropbox: https://www.dropbox.com/scl/fi/f440xawtkhbv37wohxrf4/Aniimo-Homeland-Woodworking-Bench-Complete-Formula-Upgrade-RV-Material-Lifecycle-Audit-2026-12-02.paper?rlkey=nw51rzj0p9f9cwjokxpotnskd&dl=0
+
+Main Woodworking Bench audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/facilities/woodworking-bench.md
+Dropbox main audit: https://www.dropbox.com/scl/fi/bcwx132pbcf1q8kqdgooj/Woodworking-Bench-Complete-Facility-Audit-2026-12-02.paper?rlkey=vtop8d0qppq8dra10eak5mxz5&dl=0
+Notion facility record: https://app.notion.com/p/42a201aef33581689eaacb51f4b005ce
+
+Last updated: 2026-12-02.
