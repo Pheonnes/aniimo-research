@@ -203,3 +203,14 @@ Detailed record: https://github.com/Pheonnes/aniimo-research/blob/main/docs/home
 Gate E remains OPEN. The timer conflict is now precisely bounded to five named formula identities; it is not a reason to mark all Farmland timings unresolved. Overall foundation remains 85% qualitative and unchanged.
 
 Last updated: 2026-12-02.
+
+
+## Woodworking / Chimney Kiln execution semantics and cross-source scope — 2026-12-02
+
+The 34/41 workload values, staffed worker elapsed time and Electric-mode batch time are separate fields. AniimoTools' checked station pages specify 27 s at 100% grid supply and 22.5 s at 120% for Electric batches; worker times are derived from ability-level work rates (34-work/Lv2 and 41-work/Lv3 formulas). AniimoPlay's recipe index also displays 27 s alongside 34/41 workload, and its facility index explicitly says it includes E-mode batch times and power draw. The best-supported interpretation is that AniimoPlay's 27 s is the 100%-power E-mode timer, not staffed elapsed time.
+
+The two four-stage RV chains are structurally symmetric: one Densified Timber Component or Microcrystalline Ore Plate expands to 293 processing batches and 2,048 Wood Blocks or Mineral Sand, respectively. This is a dependency/batch count, not a player ETA. Output storage is 20 per facility and must remain a logistics constraint in the model.
+
+Detailed report: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md
+
+Last updated: 2026-12-02.
