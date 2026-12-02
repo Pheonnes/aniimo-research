@@ -1,0 +1,146 @@
+{
+  "dataset_id": "whisperwake-pathfinder-baseline",
+  "status": "PARTIALLY VERIFIED",
+  "snapshot_date": "2026-11-02",
+  "post_patch_current_state": "BLOCKED",
+  "summary": {
+    "guide_reported_whisperwake_trainers": 14,
+    "map_reported_pathfinder_challenge_markers": 13,
+    "difference": 1,
+    "crescent_bay_named_trainers": 8,
+    "note": "The guide's 14 trainer records and map's 13 Pathfinder Challenge marker layer are different source counts. Do not assume a one-to-one mapping or that a specific trainer is missing until marker coordinates and identities are reconciled."
+  },
+  "sources": [
+    {
+      "source_id": "aniimoguide-pathfinder-2026-11-02",
+      "url": "https://aniimoguide.com/pathfinder-challenge",
+      "source_type": "community_guide",
+      "accessed_on": "2026-12-02",
+      "game_version": "1.1.3846247 (map build cited by related guide map; not confirmed for every trainer record)",
+      "published_on": "2026-11-02",
+      "status": "PARTIALLY VERIFIED",
+      "supports": ["77 total trainers", "14 Whisperwake trainers", "trainer round teams, levels, arena effects and first-clear rewards"],
+      "limitations": "Pre-November-26 snapshot; not evidence of current post-patch Whisperwake challenge levels."
+    },
+    {
+      "source_id": "gamevault-crescent-bay-region",
+      "url": "https://aniimo.gamevault.in/en/world/crescent-bay/",
+      "source_type": "community_database",
+      "accessed_on": "2026-12-02",
+      "game_version": null,
+      "published_on": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": ["8 Crescent Bay NPC duels and their names", "Crescent Bay Dreamfoam Ode badge requirements"],
+      "limitations": "Community extraction; must be checked against the client."
+    },
+    {
+      "source_id": "senseos-whisperwake-map",
+      "url": "https://senseos.gg/wiki/aniimo/interactive-map/",
+      "source_type": "community_database",
+      "accessed_on": "2026-12-02",
+      "game_version": null,
+      "published_on": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": ["13 Whisperwake Pathfinder Challenge map markers", "2 separate Elite Challenge markers"],
+      "limitations": "Map marker taxonomy is not equivalent to a count of trainer records."
+    }
+  ],
+  "crescent_bay_trainers": [
+    {
+      "name": "Kiko",
+      "title": "Rookie Island Patroller",
+      "rounds": [
+        {"recommended_level": 61, "team": [{"aniimo": "Reefish", "level": 61}, {"aniimo": "Coinwisp", "level": 61}, {"aniimo": "Popapus", "level": 61}, {"aniimo": "Bubbeep", "level": 61}]},
+        {"recommended_level": 67, "team": [{"aniimo": "Coraliz", "level": 66}, {"aniimo": "Pouchwisp", "level": 65}, {"aniimo": "Gachapus", "level": 67}, {"aniimo": "Glameep", "level": 65}]}
+      ],
+      "arena_effect": "Lightning-Fast Combo: Aniimo ATK Speed increases by 100%.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Fina",
+      "title": "Treasure Seeker",
+      "rounds": [
+        {"recommended_level": 63, "team": [{"aniimo": "Bubbeep", "level": 62}, {"aniimo": "Coraliz", "level": 61}, {"aniimo": "Dewple", "level": 61}, {"aniimo": "Scrubbit", "level": 63}]},
+        {"recommended_level": 68, "team": [{"aniimo": "Glameep", "level": 67}, {"aniimo": "Coraliz", "level": 66}, {"aniimo": "Dewple", "level": 66}, {"aniimo": "Scrubbit", "level": 68}]}
+      ],
+      "arena_effect": "Power of the Tides: each Water Debuff stack increases Aniimo damage taken by 5%.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Orso",
+      "title": "Walking Map",
+      "rounds": [
+        {"recommended_level": 64, "team": [{"aniimo": "Bubbeep", "level": 64}, {"aniimo": "Pouchwisp", "level": 64}, {"aniimo": "Luminelle", "level": 64}]},
+        {"recommended_level": 69, "team": [{"aniimo": "Glameep", "level": 68}, {"aniimo": "Pouchwisp", "level": 67}, {"aniimo": "Luminelle", "level": 67}, {"aniimo": "Gachapus", "level": 69}]}
+      ],
+      "arena_effect": "Healing Momentum: healing effectiveness +50%; each 1000 HP restored grants the team +3% damage.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Challenge Robot 1",
+      "title": "Challenge Robot 1",
+      "rounds": [
+        {"recommended_level": 64, "team": [{"aniimo": "Hypnyto", "level": 64}]},
+        {"recommended_level": 69, "team": [{"aniimo": "Hypnyto", "level": 69}, {"aniimo": "Ekrim", "level": 69}, {"aniimo": "Eklue", "level": 69}, {"aniimo": "Mesmerowl", "level": 69}]}
+      ],
+      "arena_effect": "Controlled Vulnerability: while controlled, Aniimo damage taken increases by 50%.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Antara",
+      "title": "Brood Queen",
+      "rounds": [
+        {"recommended_level": 64, "team": [{"aniimo": "Royalby Antara", "level": 63}, {"aniimo": "Buffby", "level": 64}, {"aniimo": "Glameep", "level": 62}]},
+        {"recommended_level": 75, "team": [{"aniimo": "Royalby Antara", "level": 75}, {"aniimo": "Buffby", "level": 75}, {"aniimo": "Buffby", "level": 75}, {"aniimo": "Glameep", "level": 75}]}
+      ],
+      "arena_effect": "Biding Your Time: starting damage dealt is reduced by 90%; each allied Ultimate increases team damage by 50%.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Kaliga",
+      "title": "Mischief Sprite",
+      "rounds": [
+        {"recommended_level": 65, "team": [{"aniimo": "Gachapus", "level": 65}, {"aniimo": "Ekrim", "level": 65}, {"aniimo": "Pouchwisp", "level": 64}]},
+        {"recommended_level": 71, "team": [{"aniimo": "Gachapus", "level": 71}, {"aniimo": "Ekrim", "level": 71}, {"aniimo": "Pouchwisp", "level": 70}, {"aniimo": "Mesmerowl", "level": 69}]}
+      ],
+      "arena_effect": "High-Power Overload: skill damage +50%; Energy recovery rate -50%.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Nicoletta",
+      "title": "Stormwatcher",
+      "rounds": [
+        {"recommended_level": 68, "team": [{"aniimo": "Sherro", "level": 68}, {"aniimo": "Jeburst", "level": 68}, {"aniimo": "Glameep", "level": 67}]},
+        {"recommended_level": 73, "team": [{"aniimo": "Sherro", "level": 73}, {"aniimo": "Jeburst", "level": 73}, {"aniimo": "Glameep", "level": 72}, {"aniimo": "Dewple", "level": 71}]}
+      ],
+      "arena_effect": "Thunder Zone: lightning strikes randomly across the arena.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Challenge Robot 2",
+      "title": "Challenge Robot 2",
+      "rounds": [
+        {"recommended_level": 69, "team": [{"aniimo": "Glameep", "level": 69}, {"aniimo": "Pouchwisp", "level": 69}, {"aniimo": "Jeburst", "level": 69}, {"aniimo": "Royalby", "level": 69}]},
+        {"recommended_level": 74, "team": [{"aniimo": "Glameep", "level": 74}, {"aniimo": "Pouchwisp", "level": 74}, {"aniimo": "Jeburst", "level": 74}, {"aniimo": "Royalby", "level": 74}]}
+      ],
+      "arena_effect": "Biding Your Time: starting damage dealt is reduced by 90%; each allied Ultimate increases team damage by 50%.",
+      "status": "PARTIALLY VERIFIED"
+    }
+  ],
+  "legendary_challenges": {
+    "badge": "Dreamfoam Ode",
+    "legendary_title": "Poet",
+    "known_unlock_condition": "Complete three Legendary challenges in Crescent Bay after unlocking the Gold Crescent Glow badge.",
+    "individual_challenge_names": null,
+    "individual_mechanics": null,
+    "status": "BLOCKED",
+    "reason": "Public badge sources confirm the three-challenge requirement but do not expose the three individual challenge names or their client objectives. The in-game badge detail page is required."
+  },
+  "post_november_26_reconciliation": {
+    "official_patch_statement": "Some Pathfinder Challenges in Whisperwake Isles had their levels and difficulty lowered.",
+    "affected_trainers": null,
+    "new_round_levels": null,
+    "status": "BLOCKED",
+    "reason": "No official trainer-by-trainer change list found. This pre-patch snapshot must not be represented as current."
+  }
+}
