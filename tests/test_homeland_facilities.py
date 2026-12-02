@@ -78,6 +78,37 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertIn("Storage Unit", scope["aniimoguide"]["omitted_from_29_name_list"])
         self.assertIn("Crackle Power Pole", scope["aniimoguide"]["non_recipe_entries"])
 
+    def test_recipe_count_units_are_kept_source_specific(self):
+        counts = self.data["recipe_count_context"]
+        self.assertEqual(counts["aniimoguide_facility_recipe_rows"], 262)
+        self.assertEqual(counts["aniimoplay_facility_recipe_rows"], 262)
+        self.assertEqual(counts["metabot_facility_recipe_rows"], 263)
+        self.assertEqual(counts["aniimocamp_recipe_method_rows"], 385)
+        self.assertIn("Captain Spud", counts["reconciliation"])
+        self.assertIn("standard and Electric", counts["normalized_units"])
+
+    def test_farmland_water_ability_conflict_is_preserved(self):
+        farmland = next(f for f in self.data["facilities"] if f["facility_id"] == "farmland")
+        evidence = farmland["formula_ability_evidence"]
+        self.assertIn("Water", evidence["facility_guide_ability_list"])
+        self.assertFalse(evidence["metabot_formula_rows_show_water"])
+        self.assertIn("Ability Distribution", evidence["conflict"])
+
+    def test_species_gated_outputs_include_newer_facility_outputs(self):
+        starfall = next(f for f in self.data["facilities"] if f["facility_id"] == "starfall-hammock")
+        tide = next(f for f in self.data["facilities"] if f["facility_id"] == "tidewhisper-sandcastle")
+        self.assertIn("Gold-Speck Cap", starfall["output_examples"])
+        self.assertIn("Sweet Cone", tide["output_examples"])
+        self.assertEqual(len(self.data["environment_rule_inventory"]["species_gated_outputs"]), 9)
+
+    def test_climate_and_power_rules_keep_source_boundaries(self):
+        climate = self.data["environment_rule_inventory"]["range_and_overlap"]
+        power = self.data["power_system"]
+        self.assertIn("9×9", climate["range"])
+        self.assertEqual(power["range_rules"]["generator"], "11×11 area")
+        self.assertEqual(power["range_rules"]["power_pole"], "7×7 area")
+        self.assertEqual(power["generator_output_watts_by_level"], [600, 800, 1000, 1200, 1500])
+
 
 if __name__ == "__main__":
     unittest.main()
