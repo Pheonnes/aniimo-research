@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** Blazing Stove and Bouncy Brew Keg together localize 16 of the 83 AniimoTools-vs-AniimoCamp method-row difference; 67 rows remain unresolved across other stations. See Section 12 for row identities and source-specific method counts.
+**Current source-row gap checkpoint (2026-12-02):** Blazing Stove, Bouncy Brew Keg and Phonolfactory Table together localize 22 of the 83 AniimoTools-vs-AniimoCamp method-row difference; 61 rows remain unresolved across other stations. See Section 12 for row identities and source-specific method counts.
 
 ## 1. Scope and source-count reconciliation
 
@@ -303,7 +303,7 @@ This is the first fully enumerated station-level localization of the 468-vs-385 
 4. Orange Flower Rice Drink — Lv6, RV22, premium Formula Notes.
 5. Shredded Coconut Cake — Lv6, RV22.
 
-Each missing identity has both Normal and Electric execution rows in the source-native method tables. Therefore the five omitted identities account for **10 of the 83 method-row gap** between AniimoTools (468) and AniimoCamp (385). At the time of the Blazing Stove pass, 73 method rows remained. The subsequent Bouncy Brew Keg pass localizes another 6, bringing combined progress to **16 of 83** and leaving **67** unresolved.
+Each missing identity has both Normal and Electric execution rows in the source-native method tables. Therefore the five omitted identities account for **10 of the 83 method-row gap** between AniimoTools (468) and AniimoCamp (385). At the time of the Blazing Stove pass, 73 method rows remained. The subsequent Bouncy Brew Keg pass localizes another 6, bringing progress to 16 of 83; the Phonolfactory Table pass adds another 6, bringing combined progress to **22 of 83** and leaving **61** unresolved.
 
 ### Independent corroboration of incomplete AniimoCamp tier data
 
@@ -492,5 +492,35 @@ Sources:
 - AniimoPlay: https://aniimoplay.com/homeland/facilities/pickling-jar
 - Aniimo Camp: https://aniimocamp.com/library/system-recipes/
 - Aniiland: https://aniiland.pages.dev/field-library/recipes-cooking
+
+Last updated: 2026-12-02.
+
+
+## Phonolfactory Table — station-level source-native row reconciliation — 2026-12-02
+
+| Source | Recipe identities / method rows | Interpretation |
+|---|---:|---|
+| AniimoTools facility detail | 16 current recipes | Seven levels through RV22/Lv7; power 15→105 |
+| AniimoPlay facility detail | 16 current recipes | Independent build 1.1.3846247 snapshot corroborates the 16 named recipes and RV22 tier |
+| AniimoCamp Home Recipes | 13 visible identities / 26 method rows | Captured section ends at Level 6; Normal and Electric variants are separate rows; top power 90 |
+
+### Three RV22 / Level 7 identities absent from the captured AniimoCamp section
+
+1. **Coconut Milk Lotion** — Coconut Milk ×1 + Aromathyst ×8.
+2. **Gold Dust Sachet** — Dried Flowers ×1 + Gold Dust ×1.
+3. **Orange Flower Skin Balm** — Dried Orange Flower ×1 + Aromathyst ×8 + Snowmelt Cold Spring ×6.
+
+The three missing identities each have Normal and Electric execution rows in AniimoTools/AniimoPlay, accounting for **6 method rows**. AniimoCamp's captured section stops after Premium Mixed Perfume at Level 6 and reports top Electric power 90; AniimoTools/AniimoPlay include the seventh RV22 level and top power 105. This is consistent with incomplete RV22-tier capture in AniimoCamp, not proof that the underlying dataset intentionally excludes these recipes.
+
+Combined method-row gap localization:
+- Blazing Stove: 10 rows.
+- Bouncy Brew Keg: 6 rows.
+- Phonolfactory Table: 6 rows.
+- **Total localized: 22 of 83; 61 remain unresolved** across other stations.
+
+Sources:
+- AniimoTools Phonolfactory Table, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/
+- AniimoPlay Phonolfactory Table, build 1.1.3846247: https://aniimoplay.com/homeland/facilities/phonolfactory-table
+- AniimoCamp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
