@@ -1,0 +1,35 @@
+name: Aniimo Codex Infrastructure Review
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Run Codex review
+        id: codex
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          sandbox: read-only
+          prompt: |
+            Inspect the existing Aniimo research repository.
+
+            Do not modify any files.
+
+            Report:
+            1. Existing repository structure.
+            2. Existing documentation.
+            3. Existing data files.
+            4. Missing infrastructure.
+            5. Recommended next steps.
