@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland production yield rules",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "as_of",
+    "status",
+    "core_rules",
+    "worked_examples",
+    "separate_fields_to_model",
+    "sources"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-production-yield-rules"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "VERIFIED",
+        "PARTIALLY VERIFIED",
+        "PROVISIONAL",
+        "CONFLICTING",
+        "BLOCKED",
+        "IN PROGRESS"
+      ]
+    },
+    "core_rules": {
+      "type": "array",
+      "minItems": 4
+    },
+    "worked_examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "item",
+          "method",
+          "seed_cost",
+          "base_output",
+          "base_timer_seconds"
+        ]
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 4
+    }
+  },
+  "additionalProperties": true
+}
