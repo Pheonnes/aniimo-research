@@ -197,3 +197,12 @@ HPF-1B — Primary Resource Systems Catalogue & Yield Baselines — has been cre
 HPF-1B status: ACTIVE, 2/5 gates complete (bounded to AniimoTools and Aniimo Camp for the four systems). HPF-1A remains ACTIVE with 0/7 fully closed exit gates. Overall foundation estimate remains 85% qualitative and unchanged.
 
 Last updated: 2026-12-02.
+
+
+## Source-row reconciliation checkpoint — Blazing Stove — 2026-12-02
+
+A full station-level comparison now localizes 10 of the 83 method-row difference between AniimoTools (468) and AniimoCamp (385). AniimoTools has 46 Blazing Stove method rows (23 identities × Normal/Electric), AniimoPlay and Aniiland list 23 identities (21 current + 2 archived), while AniimoCamp exposes 18 identities (16 current + 2 archived), omitting five current formulas and their five Electric variants: Honey-Glazed Pumpkin Cup, Magic Pumpkin Cake, Cranberry Soft Cake, Orange Flower Rice Drink and Shredded Coconut Cake. AniimoCamp also stops at 75 listed power versus 90 in AniimoTools/AniimoPlay and omits the RV22/Lv6 tier. The remaining 73 method rows are unresolved across the other stations.
+
+This is measurable partial progress for source-row reconciliation, not a closed exit gate. HPF-1A remains ACTIVE; no A–G gate is promoted to COMPLETE. Full detail is in the Recipe Method Normalization & Dependency Crosswalk and Blazing Stove Formula Lifecycle Audit.
+
+Last updated: 2026-12-02.
