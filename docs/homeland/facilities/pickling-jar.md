@@ -52,13 +52,13 @@ E-mode power draw per Jar is 15 / 30 / 45 / 60 / 75 / 90 at Levels 1–6. Two Le
 
 ## 3. Complete current recipe catalogue
 
-The in-game-checked AniimoTools page lists **12 current recipes**. Aniiland's 3.1.7 recipe table lists 13 rows because it retains the ended Harvest Moon Umbral Pickle as a historical recipe. The current 12 and archived recipe are separated below.
+The in-game-checked AniimoTools page lists **12 current recipes** and places Candied Lanternfruit in its Level 1 section. AniimoPlay and Aniiland also show 12 active formulas but place Candied Lanternfruit at Level 2 (RV10); AniimoPlay's 13-row total and Aniiland's 13 listed rows include the ended Harvest Moon Umbral Pickle separately. Use Level 2 provisionally on two-source agreement, while retaining the AniimoTools Level 1 disagreement. The current 12 and archived recipe are separated below.
 
 | Recipe | Unlock / Jar level | Inputs per batch | Workload | Required Dark | Sale value |
 | --- | --- | --- | ---: | ---: | ---: |
 | Salted Cherry Blossom | RV8 / Lv1 | Cherry Blossom ×7 + Sea Salt ×13 | 135 | Lv2 | 780 |
 | Soy Sauce | RV8 / Lv1 | Soybean ×16 + Sea Salt ×13 | 135 | Lv2 | 650 |
-| Candied Lanternfruit | Seasonal Formula Note / Lv1 | Memory Lanternfruit ×8 + Rock Candy ×1 | 203 | Lv2 | 2,260 |
+| Candied Lanternfruit | Seasonal Formula Note / Lv2 (RV10, provisional) | Memory Lanternfruit ×8 + Rock Candy ×1 | 203 | Lv2 | 2,260 |
 | Sweet Rice Drink | RV10 / Lv2 | Milled Rice ×1 + Plain Fresh Water ×8 + Rock Candy ×1 | 270 | Lv2 | 2,580 |
 | Cider Vinegar | RV10 / Lv2 | Apple ×8 | 68 | Lv2 | 510 |
 | Premium Sweet Rice Wine | RV10 / Lv2; Kitchen Module Lv4 | Milled Rice ×1 + Plain Fresh Water ×8 + Rock Candy ×1 | 270 | Lv2 | 2,980 |
@@ -187,7 +187,7 @@ Do not assume a single universal linear timer from workload: use the recipe-spec
 ## 7. Recipe unlock gates and seasonal separation
 
 Three recipes are not open from the start:
-1. Candied Lanternfruit — Formula Notes - Candied Lanternfruit. The current source lists acquisition through Home Season Quests; this is a seasonal formula available only while its window runs.
+1. Candied Lanternfruit — Formula Notes - Candied Lanternfruit. The current source lists acquisition through Home Season Quests; this is a seasonal formula available only while its window runs. Its facility tier is provisionally Level 2 / RV10 (AniimoPlay and Aniiland); AniimoTools places it in the Level 1 section.
 2. Premium Sweet Rice Wine — Kitchen Module Level 4.
 3. Premium Salted Lemon — Kitchen Module Level 5.
 
