@@ -1,0 +1,2078 @@
+{
+  "dataset_id": "homeland-facility-function-catalog",
+  "as_of": "2026-12-02",
+  "status": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS",
+  "methodology": {
+    "principle": "Research each named facility/component by its actual function, outputs, work ability, work stages, unlocks, dependencies, range, upgrade and automation behaviour before deriving production or staffing optimizations.",
+    "source_precedence": "Use the newest detailed system guide for current mechanics, individual facility guides for item-level behaviour, and structured database rows for recipe counts. Preserve older source snapshots and source-specific memberships instead of silently merging them.",
+    "evidence_boundary": "Community sources are not direct game-client verification. Facility roles are provisionally supported by cross-source agreement; current exact recipe rows, range radii, power draw and some environmental conditions remain to be validated."
+  },
+  "scope_reconciliation": {
+    "recipe_bearing_families": 23,
+    "functional_families_reported": 29,
+    "functional_family_breakdown": {
+      "materials_production": 9,
+      "materials_processing": 12,
+      "item_production": 2,
+      "auxiliary_facilities": 5,
+      "aniimo_facilities": 1
+    },
+    "named_components_in_union": 30,
+    "explanation": "The 29 count is a functional-family count, not a stable list of 29 distinct named physical objects. AniimoVerse includes Storage Unit and groups Crackle Generator + Crackle Power Pole as one auxiliary family. AniimoGuide and Daily Aniimo list Generator and Power Pole separately but omit Storage Unit from their 29-name catalogue. The union therefore contains 30 named components while AniimoVerse's functional-family grouping remains 29.",
+    "source_membership": {
+      "aniimoverse": {
+        "url": "https://www.aniimoverse.com/guides/homeland",
+        "reported_family_count": 29,
+        "auxiliary_families": [
+          "Storage Unit",
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp",
+          "Crackle Generator + Crackle Power Pole"
+        ],
+        "aniimo_family": [
+          "Hatchinator"
+        ],
+        "grouping_rule": "Generator and Power Pole are one functional power-distribution family."
+      },
+      "aniimoguide": {
+        "url": "https://aniimoguide.com/homeland/facilities",
+        "reported_named_facility_count": 29,
+        "non_recipe_entries": [
+          "Crackle Generator",
+          "Crackle Power Pole",
+          "Heat Furnace",
+          "Cooling Unit",
+          "Sunlamp",
+          "Hatchinator"
+        ],
+        "omitted_from_29_name_list": [
+          "Storage Unit"
+        ],
+        "grouping_rule": "Generator and Power Pole appear as separate named entries; Storage Unit is not in the displayed 29-name list."
+      },
+      "dailyaniimo": {
+        "url": "https://dailyaniimo.com/homeland/facilities",
+        "reported_named_facility_count": 29,
+        "non_recipe_entries": [
+          "Hatchinator",
+          "Cooling Unit",
+          "Heat Furnace",
+          "Sunlamp",
+          "Crackle Generator",
+          "Crackle Power Pole"
+        ],
+        "omitted_from_29_name_list": [
+          "Storage Unit"
+        ],
+        "grouping_rule": "Generator and Power Pole appear as separate named entries; Storage Unit is discussed in the wider Homeland system rather than this 29-name list."
+      }
+    },
+    "component_union_count_calculation": "23 recipe-bearing facilities + Storage Unit + Heat Furnace + Cooling Unit + Sunlamp + Crackle Generator + Crackle Power Pole + Hatchinator = 30 named components."
+  },
+  "facility_groups": [
+    {
+      "group": "Materials Production",
+      "count": 9,
+      "facility_ids": [
+        "farmland",
+        "woodland",
+        "mine",
+        "well",
+        "nimbus-bed",
+        "tidewhisper-sandcastle",
+        "dewy-house",
+        "starfall-hammock",
+        "floral-windmill"
+      ]
+    },
+    {
+      "group": "Materials Processing",
+      "count": 12,
+      "facility_ids": [
+        "crafting-table",
+        "blazing-stove",
+        "claw-game-cooker",
+        "simmering-pot",
+        "chimney-kiln",
+        "bouncy-brew-keg",
+        "pickling-jar",
+        "jukebox-dryer",
+        "carousel-mill",
+        "joy-wheel-loom",
+        "phonolfactory-table",
+        "woodworking-bench"
+      ]
+    },
+    {
+      "group": "Item Production",
+      "count": 2,
+      "facility_ids": [
+        "aniipod-maker",
+        "dance-pad-polisher"
+      ]
+    },
+    {
+      "group": "Auxiliary Facilities",
+      "count": 5,
+      "facility_ids": [
+        "storage-unit",
+        "heat-furnace",
+        "cooling-unit",
+        "sunlamp",
+        "crackle-power-network"
+      ]
+    },
+    {
+      "group": "Aniimo Facilities",
+      "count": 1,
+      "facility_ids": [
+        "hatchinator"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "facility_id": "farmland",
+      "name": "Farmland",
+      "category": "Materials Production",
+      "role": "Growable crops from seed inputs; crop choice, season, temperature and light determine the viable planting plan.",
+      "output_examples": [
+        "Wheat",
+        "Potato",
+        "Rice",
+        "Soybean",
+        "Cotton",
+        "Rose",
+        "Lavender",
+        "Strawberry",
+        "Sugarcane",
+        "Ginseng",
+        "Grapes",
+        "Cranberry",
+        "Agave",
+        "seasonal crops"
+      ],
+      "required_abilities": [
+        "Grass",
+        "Water",
+        "Dark",
+        "Earth"
+      ],
+      "work_stages": [
+        "Earth clears/reclaims; Grass sows; Water waters; Dark reaps. Some crop formulas assign the final stage to Grass instead of Dark; always use the selected formula's Ability Distribution."
+      ],
+      "rv_unlock_level": 1,
+      "max_facility_level": 8,
+      "facility_recipe_rows": 26,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Seeds",
+        "temperature/light conditions where required"
+      ],
+      "downstream_uses": [
+        "Carousel Mill",
+        "food processors",
+        "Joy Wheel Loom",
+        "Crafting Table"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/farmland",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "woodland",
+      "name": "Woodland",
+      "category": "Materials Production",
+      "role": "Grows trees and plants for timber, fruit, nuts, bark, oils and other processing inputs; also returns Wood Blocks.",
+      "output_examples": [
+        "Willow Wood",
+        "Bamboo",
+        "Chestnut",
+        "Lemon",
+        "Coconut",
+        "Maple Syrup",
+        "Palm Bark",
+        "Natural Rubber",
+        "Walnut",
+        "Cherry Blossom",
+        "Apple",
+        "Cocoa",
+        "Orange Flower",
+        "Wood Blocks"
+      ],
+      "required_abilities": [
+        "Grass",
+        "Water",
+        "Dark",
+        "Earth"
+      ],
+      "work_stages": [
+        "Collecting; Watering; Logging; Reclaiming. Exact task distribution should be read from each selected formula."
+      ],
+      "rv_unlock_level": 2,
+      "max_facility_level": 6,
+      "facility_recipe_rows": 17,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Tree/plant inputs and required temperature/light"
+      ],
+      "downstream_uses": [
+        "Woodworking Bench",
+        "Carousel Mill",
+        "Bouncy Brew Keg",
+        "Crafting Table",
+        "Phonolfactory Table"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/woodland",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "mine",
+      "name": "Mine",
+      "category": "Materials Production",
+      "role": "Extracts geological resources used by crafting, Aniipod production and RV material chains.",
+      "output_examples": [
+        "Rock",
+        "Clay",
+        "Shell",
+        "Copper Ore",
+        "Quartz Ore",
+        "Gem",
+        "Mineral Sand"
+      ],
+      "required_abilities": [
+        "Earth"
+      ],
+      "work_stages": [
+        "Mining"
+      ],
+      "rv_unlock_level": 3,
+      "max_facility_level": 7,
+      "facility_recipe_rows": 7,
+      "personality_bonus_letter": "P",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [],
+      "downstream_uses": [
+        "Aniipod Maker",
+        "Chimney Kiln",
+        "Crafting Table"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/mine",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "well",
+      "name": "Well",
+      "category": "Materials Production",
+      "role": "Draws water grades used as ingredients in drinks, soups, breads and other production chains.",
+      "output_examples": [
+        "Well Water",
+        "Plain Fresh Water",
+        "Deep Rock Spring Water",
+        "Natural Mineral Spring"
+      ],
+      "required_abilities": [
+        "Water"
+      ],
+      "work_stages": [
+        "Fetching Water"
+      ],
+      "rv_unlock_level": 4,
+      "max_facility_level": 6,
+      "facility_recipe_rows": 10,
+      "personality_bonus_letter": "F",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [],
+      "downstream_uses": [
+        "Bouncy Brew Keg",
+        "Simmering Pot",
+        "food and drink recipes"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/well",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "name": "Nimbus Bed",
+      "category": "Materials Production",
+      "role": "Leisure-material station: Nimbi produce Wool; Iris and their evolutions produce Petals at higher facility level.",
+      "output_examples": [
+        "Wool",
+        "Petals"
+      ],
+      "required_abilities": [
+        "Leisure"
+      ],
+      "work_stages": [
+        "Playing; species-specific output."
+      ],
+      "rv_unlock_level": 10,
+      "max_facility_level": 3,
+      "facility_recipe_rows": 3,
+      "personality_bonus_letter": "J",
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Nimbi for Wool; Iris for Petals at level 3"
+      ],
+      "downstream_uses": [
+        "Joy Wheel Loom",
+        "Crafting Table",
+        "Phonolfactory Table",
+        "Jukebox Dryer"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/nimbus-bed",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "name": "Tidewhisper Sandcastle",
+      "category": "Materials Production",
+      "role": "Leisure-material station: Susuta produce Sea Salt; Shelly produce Pearl after the relevant facility upgrade.",
+      "output_examples": [
+        "Sea Salt",
+        "Pearl"
+      ],
+      "required_abilities": [
+        "Leisure"
+      ],
+      "work_stages": [
+        "Playing; output is Aniimo-family-specific. Pearl has a Warm temperature condition in the older detailed facility guide; the current optimizer's environment handling is not fully validated."
+      ],
+      "rv_unlock_level": 5,
+      "max_facility_level": 5,
+      "facility_recipe_rows": 5,
+      "personality_bonus_letter": "J",
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Pearl: Warm temperature reported; verify exact current formula and range interaction"
+      ],
+      "typical_inputs_or_conditions": [
+        "Susuta for Sea Salt; Shelly for Pearl"
+      ],
+      "downstream_uses": [
+        "Pickling Jar",
+        "Claw Game Cooker",
+        "Crafting Table"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/tidewhisper-sandcastle",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "dewy-house",
+      "name": "Dewy House",
+      "category": "Materials Production",
+      "role": "Species-specific leisure station that produces Aromathyst from Dewy or its evolution Fragrancier.",
+      "output_examples": [
+        "Aromathyst"
+      ],
+      "required_abilities": [
+        "Leisure"
+      ],
+      "work_stages": [
+        "Playing; only Dewy/Fragrancier are reported as eligible."
+      ],
+      "rv_unlock_level": 6,
+      "max_facility_level": 2,
+      "facility_recipe_rows": 2,
+      "personality_bonus_letter": "I",
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Dewy or Fragrancier"
+      ],
+      "downstream_uses": [
+        "Phonolfactory Table"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/dewy-house",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "name": "Starfall Hammock",
+      "category": "Materials Production",
+      "role": "Species-specific leisure station where Celestis/Stellarys produce Star; Star has a Cool temperature condition in the detailed facility guide.",
+      "output_examples": [
+        "Star"
+      ],
+      "required_abilities": [
+        "Leisure"
+      ],
+      "work_stages": [
+        "Playing; only Celestis/Stellarys are reported as eligible."
+      ],
+      "rv_unlock_level": 12,
+      "max_facility_level": 2,
+      "facility_recipe_rows": 2,
+      "personality_bonus_letter": "F",
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Star: Cool temperature reported; optimizer environment handling is not fully validated"
+      ],
+      "typical_inputs_or_conditions": [
+        "Celestis or Stellarys"
+      ],
+      "downstream_uses": [
+        "Crafting Table",
+        "Simmering Pot"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/starfall-hammock",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "floral-windmill",
+      "name": "Floral Windmill",
+      "category": "Materials Production",
+      "role": "Late-RV leisure station where Flutternym, Gracewing and Somniwing produce Scales; Scales are a Crafting Table input.",
+      "output_examples": [
+        "Scales"
+      ],
+      "required_abilities": [
+        "Leisure"
+      ],
+      "work_stages": [
+        "Playing; eligible species are reported as Flutternym, Gracewing and Somniwing. Scales require Sunlamp coverage in the current detailed guide."
+      ],
+      "rv_unlock_level": 18,
+      "max_facility_level": 1,
+      "facility_recipe_rows": 2,
+      "personality_bonus_letter": "N",
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Scales: Sunlamp artificial-light coverage"
+      ],
+      "typical_inputs_or_conditions": [
+        "Flutternym, Gracewing or Somniwing"
+      ],
+      "downstream_uses": [
+        "Crafting Table"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/floral-windmill",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "crafting-table",
+      "name": "Crafting Table",
+      "category": "Materials Processing",
+      "role": "General Artisanship workshop that converts gathered and processed materials into furniture, appearance items and crafted Home goods.",
+      "output_examples": [
+        "Wood Sculpture",
+        "Harvest Platter",
+        "Bamboo Ware",
+        "Rose Freshener",
+        "Pottery",
+        "Bouquet",
+        "Shell Ornament",
+        "Wind Chime",
+        "Star Wish Lantern",
+        "Dream Catcher",
+        "Rubber Duck",
+        "Pearl Necklace",
+        "Woven Toy",
+        "Porcelain",
+        "Dye",
+        "Gemstone Dust",
+        "Flowers in a Bottle",
+        "Doll"
+      ],
+      "required_abilities": [
+        "Artisanship"
+      ],
+      "work_stages": [
+        "Crafting. Premium Rose Freshener remains Artisanship here; it is not a Perfumery recipe."
+      ],
+      "rv_unlock_level": 3,
+      "max_facility_level": 9,
+      "facility_recipe_rows": 33,
+      "personality_bonus_letter": "J",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Multiple gathered/processed material inputs"
+      ],
+      "downstream_uses": [
+        "Home decoration and appearance items; downstream use varies by recipe"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/crafting-table",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "blazing-stove",
+      "name": "Blazing Stove",
+      "category": "Materials Processing",
+      "role": "Fire-powered cooking station for rice balls, soups, hot-pot dishes, cakes, candy and Jello; a food-production option with its own recipe set.",
+      "output_examples": [
+        "Cherry Blossom Rice Ball",
+        "Creamy Potato Soup",
+        "Soy Sauce Fried Rice",
+        "Umbral Hot Pot",
+        "Soy Sauce Tofu",
+        "Sugar-Roasted Chestnuts",
+        "Tanghulu",
+        "Walnut Cake",
+        "Ginseng Chestnut Cake",
+        "Steamed Vermicelli Roll",
+        "Jello",
+        "Rich Grape Compote",
+        "Strawberry Candy",
+        "Strawberry Cream Puff",
+        "Cranberry Chocolate"
+      ],
+      "required_abilities": [
+        "Fire"
+      ],
+      "work_stages": [
+        "Cooking"
+      ],
+      "rv_unlock_level": 8,
+      "max_facility_level": 6,
+      "facility_recipe_rows": 23,
+      "personality_bonus_letter": "N",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Farm/woodland crops and processed ingredients; exact recipe inputs vary"
+      ],
+      "downstream_uses": [
+        "Worker food supply",
+        "Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/blazing-stove",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "name": "Claw Game Cooker",
+      "category": "Materials Processing",
+      "role": "Fire-powered kitchen for bread, roasted produce, cookies, tarts and premium food; includes the high-value Premium Berry Chocolate Coconut Pudding chain.",
+      "output_examples": [
+        "Bread",
+        "Roasted Waxing Moon Pepper",
+        "Roasted Soybeans",
+        "Maple Candy Roasted Potatoes",
+        "Apple Tart",
+        "Rose Shortbread",
+        "Lavender Cookies",
+        "Apple Candy",
+        "Grape Candy",
+        "Caramel Nut Chips",
+        "Maple Candy Star",
+        "Coconut Cookie",
+        "Flower Bread",
+        "Berry Chocolate Coconut Pudding"
+      ],
+      "required_abilities": [
+        "Fire"
+      ],
+      "work_stages": [
+        "Cooking"
+      ],
+      "rv_unlock_level": 4,
+      "max_facility_level": 7,
+      "facility_recipe_rows": 17,
+      "personality_bonus_letter": "S",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Farm/woodland crops, water and processed ingredients depending on recipe"
+      ],
+      "downstream_uses": [
+        "Worker food supply",
+        "Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/claw-game-cooker",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "simmering-pot",
+      "name": "Simmering Pot",
+      "category": "Materials Processing",
+      "role": "Fire-powered slow-cooking station for porridge, sauces, jams, candy, sugars and spreads; several outputs are intermediate ingredients for other recipes.",
+      "output_examples": [
+        "Plain Rice Porridge",
+        "Umbral Sweet Spicy Sauce",
+        "Rose Concentrate",
+        "Rock Candy",
+        "Strawberry Jam",
+        "Maple Candy Apple Jam",
+        "Chestnut Purée",
+        "Grape Jam",
+        "Ginseng Porridge",
+        "Maple Sugar Chunk",
+        "Malt Sugar",
+        "Cocoa Spread",
+        "Cranberry Jam",
+        "Agave Syrup"
+      ],
+      "required_abilities": [
+        "Fire"
+      ],
+      "work_stages": [
+        "Cooking"
+      ],
+      "rv_unlock_level": 5,
+      "max_facility_level": 7,
+      "facility_recipe_rows": 18,
+      "personality_bonus_letter": "T",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Crops, water and other processed ingredients"
+      ],
+      "downstream_uses": [
+        "Claw Game Cooker and other food recipes; Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/simmering-pot",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "name": "Chimney Kiln",
+      "category": "Materials Processing",
+      "role": "Fire-powered smelting chain that turns Mine Mineral Sand into progressively refined ore construction materials required for RV upgrades above level 7.",
+      "output_examples": [
+        "Coarse-Sifted Ore",
+        "Sintered Ore Brick",
+        "Refined Ore",
+        "Microcrystalline Ore Plate"
+      ],
+      "required_abilities": [
+        "Fire"
+      ],
+      "work_stages": [
+        "Smelting; do not assign Earth merely because the input is ore."
+      ],
+      "rv_unlock_level": 6,
+      "max_facility_level": 4,
+      "facility_recipe_rows": 4,
+      "personality_bonus_letter": "S",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Mineral Sand from Mine"
+      ],
+      "downstream_uses": [
+        "RV upgrades"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/chimney-kiln",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "name": "Bouncy Brew Keg",
+      "category": "Materials Processing",
+      "role": "Water-powered brewing station for teas, juices, milk, cocoa drinks and other beverages.",
+      "output_examples": [
+        "Toasted Rice Green Tea",
+        "Wheat Tea",
+        "Strawberry Juice",
+        "Sugarcane Juice",
+        "Apple Juice",
+        "Potato Kvass",
+        "Grape Juice",
+        "Ginseng Water",
+        "Grape Lemon Drink",
+        "Walnut Milk",
+        "Cranberry Juice",
+        "Coconut Cooler",
+        "Coconut Cocoa",
+        "Hot Cocoa",
+        "Orange Flower Dew",
+        "Agave Drink"
+      ],
+      "required_abilities": [
+        "Water"
+      ],
+      "work_stages": [
+        "Brewing"
+      ],
+      "rv_unlock_level": 6,
+      "max_facility_level": 6,
+      "facility_recipe_rows": 20,
+      "personality_bonus_letter": "E",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Crops, water and processed ingredients"
+      ],
+      "downstream_uses": [
+        "Worker food supply and Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/bouncy-brew-keg",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "pickling-jar",
+      "name": "Pickling Jar",
+      "category": "Materials Processing",
+      "role": "Dark-powered marinating/pickling station for sauces, vinegars, salted goods, sweet rice wine and candied fruit.",
+      "output_examples": [
+        "Salted Cherry Blossom",
+        "Soy Sauce",
+        "Umbral Pickle",
+        "Sweet Rice Drink",
+        "Cider Vinegar",
+        "Sweet Rice Wine",
+        "Rice Vinegar",
+        "Salted Lemon",
+        "Candied Strawberries",
+        "Candied Orange Flower"
+      ],
+      "required_abilities": [
+        "Dark"
+      ],
+      "work_stages": [
+        "Marinating"
+      ],
+      "rv_unlock_level": 8,
+      "max_facility_level": 6,
+      "facility_recipe_rows": 13,
+      "personality_bonus_letter": "P",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Sea Salt, sugar, produce and other recipe inputs"
+      ],
+      "downstream_uses": [
+        "Food recipes and Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/pickling-jar",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "name": "Jukebox Dryer",
+      "category": "Materials Processing",
+      "role": "Dark-powered drying station that converts produce and materials into dried goods; dried products can sell for more than their fresh inputs.",
+      "output_examples": [
+        "Potato Chips",
+        "Dried Lemon Slices",
+        "Dried Cherry Blossom",
+        "Dried Bean Curd",
+        "Dried Apple Slices",
+        "Dried Strawberries",
+        "Nuts",
+        "Dried Ginseng",
+        "Dried Grapes",
+        "Shredded Coconut",
+        "Dried Cranberries",
+        "Dried Flowers"
+      ],
+      "required_abilities": [
+        "Dark"
+      ],
+      "work_stages": [
+        "Drying"
+      ],
+      "rv_unlock_level": 4,
+      "max_facility_level": 8,
+      "facility_recipe_rows": 14,
+      "personality_bonus_letter": "N",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Crops and gathered/processed materials"
+      ],
+      "downstream_uses": [
+        "Crafting and Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/jukebox-dryer",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "carousel-mill",
+      "name": "Carousel Mill",
+      "category": "Materials Processing",
+      "role": "Wind-powered mill that grinds crops and other inputs into flour, milled goods, powders, tofu, oils and intermediate ingredients.",
+      "output_examples": [
+        "Wheatmeal",
+        "Tofu",
+        "Milled Rice",
+        "Lavender Powder",
+        "Rice Drink",
+        "Ginseng Powder",
+        "Refined Flour",
+        "Coconut Oil",
+        "Cocoa Powder",
+        "Coconut Milk"
+      ],
+      "required_abilities": [
+        "Wind"
+      ],
+      "work_stages": [
+        "Producing/milling"
+      ],
+      "rv_unlock_level": 2,
+      "max_facility_level": 7,
+      "facility_recipe_rows": 14,
+      "personality_bonus_letter": "T",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Farm/woodland crops and water depending on recipe"
+      ],
+      "downstream_uses": [
+        "Bread, cooking, drinks and crafting chains"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/carousel-mill",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "name": "Joy Wheel Loom",
+      "category": "Materials Processing",
+      "role": "Wind-powered textile and cordage station: turns Cotton into thread/fabric, Wool into yarn/fabric and Palm Bark into rope.",
+      "output_examples": [
+        "Cotton Thread",
+        "Woolen Yarn",
+        "Cotton Fabric",
+        "Wool Fabric",
+        "Palm Rope",
+        "Dyed Cotton Fabric"
+      ],
+      "required_abilities": [
+        "Wind"
+      ],
+      "work_stages": [
+        "Producing/weaving"
+      ],
+      "rv_unlock_level": 7,
+      "max_facility_level": 5,
+      "facility_recipe_rows": 7,
+      "personality_bonus_letter": "F",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Cotton, Wool, Palm Bark and dyes"
+      ],
+      "downstream_uses": [
+        "Crafting Table; Doll and other crafted goods"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/joy-wheel-loom",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "name": "Phonolfactory Table",
+      "category": "Materials Processing",
+      "role": "Specialist Perfumery station for incense, soap, perfume and lotion; only the two known Perfumery forms can staff it.",
+      "output_examples": [
+        "Bamboo Joss Stick",
+        "Rose Incense",
+        "Cherry Incense",
+        "Lavender Incense",
+        "Lemon Incense",
+        "Herbal Ginseng Aroma",
+        "Soap",
+        "Mixed Perfume",
+        "Orange Flower Incense",
+        "Lotion"
+      ],
+      "required_abilities": [
+        "Perfumery"
+      ],
+      "work_stages": [
+        "Perfume production; current staffing guide lists only Fragrancier and Dewy as Perfumery-capable forms."
+      ],
+      "rv_unlock_level": 6,
+      "max_facility_level": 7,
+      "facility_recipe_rows": 16,
+      "personality_bonus_letter": "I",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Aromathyst and botanical/material inputs"
+      ],
+      "downstream_uses": [
+        "Appearance/utility goods and Home Coin sales"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/phonolfactory-table",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "name": "Woodworking Bench",
+      "category": "Materials Processing",
+      "role": "Artisanship timber-processing chain that converts Wood Blocks into the four construction-material tiers used for RV upgrades.",
+      "output_examples": [
+        "Rough Lumber",
+        "Standard Planks",
+        "Laminated Beams",
+        "Densified Timber Component"
+      ],
+      "required_abilities": [
+        "Artisanship"
+      ],
+      "work_stages": [
+        "Crafting timber into planks and beams"
+      ],
+      "rv_unlock_level": 6,
+      "max_facility_level": 4,
+      "facility_recipe_rows": 4,
+      "personality_bonus_letter": "E",
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Wood Blocks from Woodland"
+      ],
+      "downstream_uses": [
+        "RV upgrades"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/woodworking-bench",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "aniipod-maker",
+      "name": "Aniipod Maker",
+      "category": "Item Production",
+      "role": "Lightning-powered catch-item production: Rock becomes Aniipods, Clay becomes Aniipod Pros and Shell becomes Aniipod Megas.",
+      "output_examples": [
+        "Aniipod",
+        "Aniipod Pro",
+        "Aniipod Mega"
+      ],
+      "required_abilities": [
+        "Lightning"
+      ],
+      "work_stages": [
+        "Producing Aniipods"
+      ],
+      "rv_unlock_level": 3,
+      "max_facility_level": 3,
+      "facility_recipe_rows": 3,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Rock, Clay and Shell from Mine"
+      ],
+      "downstream_uses": [
+        "Aniimo capture"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/aniipod-maker",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "dance-pad-polisher",
+      "name": "Dance Pad Polisher",
+      "category": "Item Production",
+      "role": "Lightning-powered growth-consumable production; converts spare crops into Growth Buds, Growth Flowers and Growth Fruit that grant Aniimo EXP.",
+      "output_examples": [
+        "Growth Bud",
+        "Growth Flower",
+        "Growth Fruit"
+      ],
+      "required_abilities": [
+        "Lightning"
+      ],
+      "work_stages": [
+        "Producing Growth items; outputs grant 1,000 / 5,000 / 25,000 EXP respectively per the detailed guide."
+      ],
+      "rv_unlock_level": 2,
+      "max_facility_level": 3,
+      "facility_recipe_rows": 3,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": true,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Spare crops"
+      ],
+      "downstream_uses": [
+        "Aniimo leveling"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/dance-pad-polisher",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "storage-unit",
+      "name": "Storage Unit",
+      "category": "Auxiliary Facilities",
+      "role": "Logistics endpoint: Hauling Aniimo transfer fully stacked output from facilities into Home storage; it is not a recipe-making machine.",
+      "output_examples": [],
+      "required_abilities": [
+        "Hauling"
+      ],
+      "work_stages": [
+        "Moving full stacks into Home storage; do not count as a recipe row."
+      ],
+      "rv_unlock_level": 2,
+      "max_facility_level": null,
+      "facility_recipe_rows": null,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [],
+      "typical_inputs_or_conditions": [
+        "Completed facility stacks"
+      ],
+      "downstream_uses": [
+        "Home storage"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "heat-furnace",
+      "name": "Heat Furnace",
+      "category": "Auxiliary Facilities",
+      "role": "Environmental support unit that sets a local temperature band (Scorching or Warm) for dependent production plots and leisure outputs.",
+      "output_examples": [],
+      "required_abilities": [
+        "Fire"
+      ],
+      "work_stages": [
+        "Heating a set temperature; Fire worker required; only facilities within displayed range receive the condition."
+      ],
+      "rv_unlock_level": 7,
+      "max_facility_level": null,
+      "facility_recipe_rows": null,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Scorching and Warm settings; current guide table lists heat-dependent outputs; exact formula count requires row-level reconciliation"
+      ],
+      "typical_inputs_or_conditions": [
+        "Fire worker; placement/range; target set in Details"
+      ],
+      "downstream_uses": [
+        "Farmland",
+        "Woodland",
+        "Tidewhisper Sandcastle"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/heat-furnace",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "cooling-unit",
+      "name": "Cooling Unit",
+      "category": "Auxiliary Facilities",
+      "role": "Environmental support unit that sets a local Cool or Freeze temperature band for dependent plots and Starfall Hammock output.",
+      "output_examples": [],
+      "required_abilities": [
+        "Ice"
+      ],
+      "work_stages": [
+        "Cooling a set temperature; Ice worker required; Cool and Freeze are distinct settings; overlap with heat can create intermediate bands."
+      ],
+      "rv_unlock_level": 7,
+      "max_facility_level": null,
+      "facility_recipe_rows": null,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Cool and Freeze settings; current guide table lists cold-dependent outputs; exact formula count requires row-level reconciliation"
+      ],
+      "typical_inputs_or_conditions": [
+        "Ice worker; placement/range; target set in Details"
+      ],
+      "downstream_uses": [
+        "Farmland",
+        "Woodland",
+        "Starfall Hammock"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/cooling-unit",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "sunlamp",
+      "name": "Sunlamp",
+      "category": "Auxiliary Facilities",
+      "role": "Artificial-light support unit for light-gated crops/plants and Floral Windmill Scales; only one Sunlamp is allowed per Homeland.",
+      "output_examples": [],
+      "required_abilities": [
+        "Light"
+      ],
+      "work_stages": [
+        "Glowing/light support; one per Homeland; every dependent producer must be within displayed range."
+      ],
+      "rv_unlock_level": 9,
+      "max_facility_level": null,
+      "facility_recipe_rows": null,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Artificial light; current detailed guide lists Lavender, Walnut, Grapes, Orange Flower and Scales; later seasonal outputs also appear in the newer database guide"
+      ],
+      "typical_inputs_or_conditions": [
+        "Light worker; placement/range"
+      ],
+      "downstream_uses": [
+        "Farmland",
+        "Woodland",
+        "Floral Windmill"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/sunlamp",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "crackle-power-network",
+      "name": "Crackle Generator + Crackle Power Pole",
+      "category": "Auxiliary Facilities",
+      "role": "Shared electrical subsystem: the Generator creates power; Power Poles extend/distribute it so eligible facilities can run in Electric Mode on timers without their own Aniimo worker.",
+      "output_examples": [],
+      "required_abilities": [
+        "Lightning (Generator only)"
+      ],
+      "work_stages": [
+        "Generator needs Lightning staffing and the Power Module; Power Poles are distribution components and do not have a separate worker requirement. RV 12 unlock; generator upgrades are tied to Power Module levels."
+      ],
+      "rv_unlock_level": 12,
+      "max_facility_level": 5,
+      "facility_recipe_rows": null,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Electric Mode is limited to the listed 16 eligible facility types; grid/range and total available power constrain use."
+      ],
+      "typical_inputs_or_conditions": [
+        "Power Module; Lightning worker at Generator; Power Poles for reach"
+      ],
+      "downstream_uses": [
+        "Carousel Mill",
+        "Dance Pad Polisher",
+        "Aniipod Maker",
+        "Crafting Table",
+        "Mine",
+        "Claw Game Cooker",
+        "Jukebox Dryer",
+        "Well",
+        "Simmering Pot",
+        "Bouncy Brew Keg",
+        "Chimney Kiln",
+        "Phonolfactory Table",
+        "Woodworking Bench",
+        "Joy Wheel Loom",
+        "Blazing Stove",
+        "Pickling Jar"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/crackle-generator",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    },
+    {
+      "facility_id": "hatchinator",
+      "name": "Hatchinator",
+      "category": "Aniimo Facilities",
+      "role": "Egg-incubation station: runs a real-time egg timer and allows multiple eggs to hatch in parallel; the RV Incubation Reaction Module speeds Homeland Hatchinators.",
+      "output_examples": [],
+      "required_abilities": [],
+      "work_stages": [
+        "No work ability requirement identified; food does not speed incubation. Eggceleration weekends are reported to double Hatchinator speed."
+      ],
+      "rv_unlock_level": 2,
+      "max_facility_level": null,
+      "facility_recipe_rows": null,
+      "personality_bonus_letter": null,
+      "electric_mode_eligible": false,
+      "environmental_or_system_dependencies": [
+        "Incubation Reaction Module from RV 9 improves Homeland Hatchinator efficiency"
+      ],
+      "typical_inputs_or_conditions": [
+        "Egg and real-time timer"
+      ],
+      "downstream_uses": [
+        "Egg hatching / Aniimo acquisition"
+      ],
+      "source_status": "PROVISIONAL",
+      "sources": [
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland",
+          "updated": "2026-11-14",
+          "scope": "Current system overview and functional descriptions"
+        },
+        {
+          "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "updated": "2026-11-14",
+          "scope": "Ability roles, stages, personalities and worker requirements"
+        },
+        {
+          "url": "https://dailyaniimo.com/homeland/facilities/hatchinator",
+          "updated": "2026-10-14",
+          "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ]
+    }
+  ],
+  "named_components": [
+    {
+      "component_id": "farmland",
+      "name": "Farmland",
+      "functional_family_id": "farmland",
+      "component_role": "Growable crops from seed inputs; crop choice, season, temperature and light determine the viable planting plan."
+    },
+    {
+      "component_id": "woodland",
+      "name": "Woodland",
+      "functional_family_id": "woodland",
+      "component_role": "Grows trees and plants for timber, fruit, nuts, bark, oils and other processing inputs; also returns Wood Blocks."
+    },
+    {
+      "component_id": "mine",
+      "name": "Mine",
+      "functional_family_id": "mine",
+      "component_role": "Extracts geological resources used by crafting, Aniipod production and RV material chains."
+    },
+    {
+      "component_id": "well",
+      "name": "Well",
+      "functional_family_id": "well",
+      "component_role": "Draws water grades used as ingredients in drinks, soups, breads and other production chains."
+    },
+    {
+      "component_id": "nimbus-bed",
+      "name": "Nimbus Bed",
+      "functional_family_id": "nimbus-bed",
+      "component_role": "Leisure-material station: Nimbi produce Wool; Iris and their evolutions produce Petals at higher facility level."
+    },
+    {
+      "component_id": "tidewhisper-sandcastle",
+      "name": "Tidewhisper Sandcastle",
+      "functional_family_id": "tidewhisper-sandcastle",
+      "component_role": "Leisure-material station: Susuta produce Sea Salt; Shelly produce Pearl after the relevant facility upgrade."
+    },
+    {
+      "component_id": "dewy-house",
+      "name": "Dewy House",
+      "functional_family_id": "dewy-house",
+      "component_role": "Species-specific leisure station that produces Aromathyst from Dewy or its evolution Fragrancier."
+    },
+    {
+      "component_id": "starfall-hammock",
+      "name": "Starfall Hammock",
+      "functional_family_id": "starfall-hammock",
+      "component_role": "Species-specific leisure station where Celestis/Stellarys produce Star; Star has a Cool temperature condition in the detailed facility guide."
+    },
+    {
+      "component_id": "floral-windmill",
+      "name": "Floral Windmill",
+      "functional_family_id": "floral-windmill",
+      "component_role": "Late-RV leisure station where Flutternym, Gracewing and Somniwing produce Scales; Scales are a Crafting Table input."
+    },
+    {
+      "component_id": "crafting-table",
+      "name": "Crafting Table",
+      "functional_family_id": "crafting-table",
+      "component_role": "General Artisanship workshop that converts gathered and processed materials into furniture, appearance items and crafted Home goods."
+    },
+    {
+      "component_id": "blazing-stove",
+      "name": "Blazing Stove",
+      "functional_family_id": "blazing-stove",
+      "component_role": "Fire-powered cooking station for rice balls, soups, hot-pot dishes, cakes, candy and Jello; a food-production option with its own recipe set."
+    },
+    {
+      "component_id": "claw-game-cooker",
+      "name": "Claw Game Cooker",
+      "functional_family_id": "claw-game-cooker",
+      "component_role": "Fire-powered kitchen for bread, roasted produce, cookies, tarts and premium food; includes the high-value Premium Berry Chocolate Coconut Pudding chain."
+    },
+    {
+      "component_id": "simmering-pot",
+      "name": "Simmering Pot",
+      "functional_family_id": "simmering-pot",
+      "component_role": "Fire-powered slow-cooking station for porridge, sauces, jams, candy, sugars and spreads; several outputs are intermediate ingredients for other recipes."
+    },
+    {
+      "component_id": "chimney-kiln",
+      "name": "Chimney Kiln",
+      "functional_family_id": "chimney-kiln",
+      "component_role": "Fire-powered smelting chain that turns Mine Mineral Sand into progressively refined ore construction materials required for RV upgrades above level 7."
+    },
+    {
+      "component_id": "bouncy-brew-keg",
+      "name": "Bouncy Brew Keg",
+      "functional_family_id": "bouncy-brew-keg",
+      "component_role": "Water-powered brewing station for teas, juices, milk, cocoa drinks and other beverages."
+    },
+    {
+      "component_id": "pickling-jar",
+      "name": "Pickling Jar",
+      "functional_family_id": "pickling-jar",
+      "component_role": "Dark-powered marinating/pickling station for sauces, vinegars, salted goods, sweet rice wine and candied fruit."
+    },
+    {
+      "component_id": "jukebox-dryer",
+      "name": "Jukebox Dryer",
+      "functional_family_id": "jukebox-dryer",
+      "component_role": "Dark-powered drying station that converts produce and materials into dried goods; dried products can sell for more than their fresh inputs."
+    },
+    {
+      "component_id": "carousel-mill",
+      "name": "Carousel Mill",
+      "functional_family_id": "carousel-mill",
+      "component_role": "Wind-powered mill that grinds crops and other inputs into flour, milled goods, powders, tofu, oils and intermediate ingredients."
+    },
+    {
+      "component_id": "joy-wheel-loom",
+      "name": "Joy Wheel Loom",
+      "functional_family_id": "joy-wheel-loom",
+      "component_role": "Wind-powered textile and cordage station: turns Cotton into thread/fabric, Wool into yarn/fabric and Palm Bark into rope."
+    },
+    {
+      "component_id": "phonolfactory-table",
+      "name": "Phonolfactory Table",
+      "functional_family_id": "phonolfactory-table",
+      "component_role": "Specialist Perfumery station for incense, soap, perfume and lotion; only the two known Perfumery forms can staff it."
+    },
+    {
+      "component_id": "woodworking-bench",
+      "name": "Woodworking Bench",
+      "functional_family_id": "woodworking-bench",
+      "component_role": "Artisanship timber-processing chain that converts Wood Blocks into the four construction-material tiers used for RV upgrades."
+    },
+    {
+      "component_id": "aniipod-maker",
+      "name": "Aniipod Maker",
+      "functional_family_id": "aniipod-maker",
+      "component_role": "Lightning-powered catch-item production: Rock becomes Aniipods, Clay becomes Aniipod Pros and Shell becomes Aniipod Megas."
+    },
+    {
+      "component_id": "dance-pad-polisher",
+      "name": "Dance Pad Polisher",
+      "functional_family_id": "dance-pad-polisher",
+      "component_role": "Lightning-powered growth-consumable production; converts spare crops into Growth Buds, Growth Flowers and Growth Fruit that grant Aniimo EXP."
+    },
+    {
+      "component_id": "storage-unit",
+      "name": "Storage Unit",
+      "functional_family_id": "storage-unit",
+      "component_role": "Logistics endpoint: Hauling Aniimo transfer fully stacked output from facilities into Home storage; it is not a recipe-making machine."
+    },
+    {
+      "component_id": "heat-furnace",
+      "name": "Heat Furnace",
+      "functional_family_id": "heat-furnace",
+      "component_role": "Environmental support unit that sets a local temperature band (Scorching or Warm) for dependent production plots and leisure outputs."
+    },
+    {
+      "component_id": "cooling-unit",
+      "name": "Cooling Unit",
+      "functional_family_id": "cooling-unit",
+      "component_role": "Environmental support unit that sets a local Cool or Freeze temperature band for dependent plots and Starfall Hammock output."
+    },
+    {
+      "component_id": "sunlamp",
+      "name": "Sunlamp",
+      "functional_family_id": "sunlamp",
+      "component_role": "Artificial-light support unit for light-gated crops/plants and Floral Windmill Scales; only one Sunlamp is allowed per Homeland."
+    },
+    {
+      "component_id": "hatchinator",
+      "name": "Hatchinator",
+      "functional_family_id": "hatchinator",
+      "component_role": "Egg-incubation station: runs a real-time egg timer and allows multiple eggs to hatch in parallel; the RV Incubation Reaction Module speeds Homeland Hatchinators."
+    },
+    {
+      "component_id": "crackle-generator",
+      "name": "Crackle Generator",
+      "functional_family_id": "crackle-power-network",
+      "component_role": "Generates the Homeland electrical supply; requires a Lightning worker and Power Module."
+    },
+    {
+      "component_id": "crackle-power-pole",
+      "name": "Crackle Power Pole",
+      "functional_family_id": "crackle-power-network",
+      "component_role": "Extends/distributes generator power to eligible facilities; no separate worker requirement identified."
+    }
+  ],
+  "power_system": {
+    "unlock_rv_level": 12,
+    "prerequisite": "RV Power Module",
+    "generator_worker": "Lightning",
+    "pole_worker": null,
+    "eligible_facility_ids": [
+      "carousel-mill",
+      "dance-pad-polisher",
+      "aniipod-maker",
+      "crafting-table",
+      "mine",
+      "claw-game-cooker",
+      "jukebox-dryer",
+      "well",
+      "simmering-pot",
+      "bouncy-brew-keg",
+      "chimney-kiln",
+      "phonolfactory-table",
+      "woodworking-bench",
+      "joy-wheel-loom",
+      "blazing-stove",
+      "pickling-jar"
+    ],
+    "eligible_facility_count": 16,
+    "mode_effect": "Eligible machines can run on electricity and timers without an Aniimo assigned to that machine; the Generator itself still needs a Lightning worker.",
+    "dependencies": [
+      "Generator operating",
+      "Power Module level supports generator rank",
+      "Power Poles extend the grid to distant machines",
+      "Facility lies inside the displayed power range",
+      "Available grid supply is sufficient"
+    ],
+    "source_url": "https://dailyaniimo.com/homeland/facilities/crackle-generator",
+    "status": "PROVISIONAL"
+  },
+  "personality_bonus": {
+    "effect_reported": "+20% work efficiency for a matching personality letter, applied once to a worker standing in a facility carrying that letter; does not replace job ability and is not an item-yield bonus.",
+    "facilities_with_bonus": 19,
+    "mapping": {
+      "E": [
+        "Bouncy Brew Keg",
+        "Woodworking Bench"
+      ],
+      "I": [
+        "Phonolfactory Table",
+        "Dewy House"
+      ],
+      "S": [
+        "Claw Game Cooker",
+        "Chimney Kiln"
+      ],
+      "N": [
+        "Jukebox Dryer",
+        "Blazing Stove",
+        "Floral Windmill"
+      ],
+      "T": [
+        "Carousel Mill",
+        "Simmering Pot"
+      ],
+      "F": [
+        "Joy Wheel Loom",
+        "Well",
+        "Starfall Hammock"
+      ],
+      "J": [
+        "Crafting Table",
+        "Tidewhisper Sandcastle",
+        "Nimbus Bed"
+      ],
+      "P": [
+        "Mine",
+        "Pickling Jar"
+      ]
+    },
+    "no_letter_reported": [
+      "Farmland",
+      "Woodland",
+      "Aniipod Maker",
+      "Dance Pad Polisher",
+      "Hatchinator",
+      "Storage Unit",
+      "Heat Furnace",
+      "Cooling Unit",
+      "Sunlamp",
+      "Crackle Generator + Crackle Power Pole"
+    ],
+    "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+    "status": "PROVISIONAL"
+  },
+  "environment_rule_inventory": {
+    "source_url": "https://www.aniimoverse.com/guides/homeland",
+    "updated": "2026-11-14",
+    "reported_total": "26 formulas: 18 temperature-gated and 8 light-gated",
+    "heat_summary_count": 9,
+    "heat_table_outputs": [
+      "Sugarcane",
+      "Cocoa",
+      "Agave",
+      "Natural Rubber",
+      "Palm Bark",
+      "Coconut",
+      "Cherry Blossom",
+      "Chestnut",
+      "Pearl",
+      "Gold-Speck Cap"
+    ],
+    "cooling_summary_count": 7,
+    "cooling_table_outputs": [
+      "Strawberry",
+      "Rose",
+      "Ginseng",
+      "Apple",
+      "Star",
+      "Cranberry",
+      "Maple Syrup",
+      "Sweet Cone"
+    ],
+    "sunlamp_summary_count": 5,
+    "sunlamp_table_outputs": [
+      "Lavender",
+      "Grapes",
+      "Orange Flower",
+      "Walnut",
+      "Scales",
+      "Sorghum",
+      "Magic Pumpkin",
+      "Memory Lanternfruit"
+    ],
+    "interpretation": "The current guide's summary counts (9 heat, 7 cooling, 5 light) do not match the number of distinct outputs listed in its tables (10, 8 and 8). These are not to be forced into equality: the source may count formula rows differently from output families, but the exact mapping has not yet been extracted. Daily Aniimo's older Oct 9 snapshot lists fewer environment-dependent outputs (Heat 9, Cooling 7, Sunlamp 5), so version drift is another possibility.",
+    "open_status": "CONFLICTING EVIDENCE"
+  },
+  "worker_rules": {
+    "exact_form_specific": true,
+    "formula_ability_distribution_is_authoritative": true,
+    "multi_ability_forms_can_cover_multiple_requirements": true,
+    "ability_levels": {
+      "minimum": 1,
+      "maximum": 4
+    },
+    "assigned_workers_leave_field_roster": true,
+    "food_effect": "The current staffing guide says an unfed worker's workload contribution falls to 20% of normal; food is therefore a throughput condition, not merely a convenience.",
+    "source_url": "https://www.aniimoverse.com/guides/homeland-staffing"
+  },
+  "recipe_count_context": {
+    "metabot_facility_recipe_rows": 263,
+    "aniimoguide_displayed_overview_sum": 262,
+    "aniimoguide_itemized_facility_rows": 263,
+    "wikily_unique_recipe_cards": 201,
+    "aniimoverse_headline_formulas": 783,
+    "aniimoverse_body_formulas": 640,
+    "rule": "These totals use different or unresolved units. Do not add/subtract them or assume they are interchangeable until recipe-level IDs and method variants are normalized."
+  },
+  "unresolved_tasks": [
+    "Extract all individual recipe rows for each of the 23 recipe-bearing facilities, including ingredients, batch outputs, work stages, workload, timer, capacity, unlock level and E-mode variant.",
+    "Reconcile the 201 Wikily unique cards with the 263 facility recipe rows and the 783/640 AniimoVerse counters by normalized recipe identity and production method.",
+    "Map every exact recipe's Ability Distribution; do not use one generic job list as a substitute for formula-specific requirements.",
+    "Resolve environmental summary counts versus itemized outputs and inspect current season/build changes.",
+    "Capture exact range radii, temperature overlap behaviour, Sunlamp one-per-Home limit, power-grid capacity/draw, facility storage caps and hauling cadence.",
+    "Verify whether every facility listed as electric-mode eligible has the same power requirements at each level and how batch timers change.",
+    "Validate every facility profile against current in-game build panels or current client captures when available."
+  ],
+  "sources": [
+    {
+      "source_id": "aniimoverse-homeland-guide-2026-11-14",
+      "url": "https://www.aniimoverse.com/guides/homeland",
+      "updated": "2026-11-14",
+      "type": "current specialist system guide",
+      "supports": "29 functional families, facility roles and outputs, environment conditions, power, storage and incubation"
+    },
+    {
+      "source_id": "aniimoverse-staffing-guide-2026-11-14",
+      "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+      "updated": "2026-11-14",
+      "type": "current specialist staffing guide",
+      "supports": "facility abilities/stages, form-specific workers, personalities, storage hauling and power network"
+    },
+    {
+      "source_id": "dailyaniimo-facilities-overview-2026-10",
+      "url": "https://dailyaniimo.com/homeland/facilities",
+      "updated": "2026-10-09 data snapshot",
+      "type": "specialist facility index",
+      "supports": "23 production facilities and six named support/incubation components; RV unlock order and electric mode"
+    },
+    {
+      "source_id": "aniimoguide-facilities-2026-10-31",
+      "url": "https://aniimoguide.com/homeland/facilities",
+      "updated": "2026-10-31",
+      "type": "structured game-data-derived facility catalogue",
+      "supports": "29-name catalogue, facility levels and recipe counts; source build 1.1.3846247"
+    },
+    {
+      "source_id": "metabot-facilities-2026-11-05",
+      "url": "https://metabot.gg/en/aniimo/homeland/facilities",
+      "updated": "2026-11-05",
+      "type": "structured retail-data facility catalogue",
+      "supports": "23 recipe-making facilities and 263 facility recipe rows; build 1.0.3857679"
+    },
+    {
+      "source_id": "dailyaniimo-hatchinator",
+      "url": "https://dailyaniimo.com/homeland/facilities/hatchinator",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "incubation timer, RV2 unlock, Incubation Reaction Module and Eggceleration"
+    },
+    {
+      "source_id": "dailyaniimo-crackle-generator",
+      "url": "https://dailyaniimo.com/homeland/facilities/crackle-generator",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "generator staffing, power module, electric-mode eligibility and upgrade levels"
+    },
+    {
+      "source_id": "dailyaniimo-crackle-power-pole",
+      "url": "https://dailyaniimo.com/homeland/facilities/crackle-power-pole",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "power distribution and no separate work assignment"
+    },
+    {
+      "source_id": "dailyaniimo-heat-furnace",
+      "url": "https://dailyaniimo.com/homeland/facilities/heat-furnace",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "Scorching/Warm setpoints, Fire worker and affected output list"
+    },
+    {
+      "source_id": "dailyaniimo-cooling-unit",
+      "url": "https://dailyaniimo.com/homeland/facilities/cooling-unit",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "Cool/Freeze setpoints, Ice worker, affected output list and overlap behaviour"
+    },
+    {
+      "source_id": "dailyaniimo-sunlamp",
+      "url": "https://dailyaniimo.com/homeland/facilities/sunlamp",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "one-per-Home limit, Light worker and five listed light-dependent outputs"
+    },
+    {
+      "source_id": "dailyaniimo-farmland",
+      "url": "https://dailyaniimo.com/homeland/facilities/farmland",
+      "updated": "2026-10-14",
+      "type": "individual facility guide",
+      "supports": "crop recipe rows, four worker stages, crop-specific stage variation and temperature/light needs"
+    }
+  ]
+}
