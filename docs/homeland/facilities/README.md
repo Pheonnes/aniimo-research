@@ -30,9 +30,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Sunlamp](sunlamp.md) — complete single-level Light climate, 9×9 coverage, Light roster and light-gated output audit
 - [Tidewhisper Sandcastle](tidewhisper-sandcastle.md) — complete five-level Leisure, family-locked output, Resource Detector and climate-dependency audit
 - [Nimbus Bed](nimbus-bed.md) — complete three-level Leisure, Wool/Petals family restrictions, Quick Wool and Judicious audit
+- [Dewy House](dewy-house.md) — complete two-level Aromathyst, Fragrancier/Dewy family restriction, Instinctive and Quick formula audit
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-five families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace, Cooling Unit, Sunlamp, Tidewhisper Sandcastle and Nimbus Bed. The other 4 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-six families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace, Cooling Unit, Sunlamp, Tidewhisper Sandcastle, Nimbus Bed and Dewy House. The other 3 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
