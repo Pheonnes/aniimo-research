@@ -70,3 +70,27 @@ Catalogue counts from external databases are source claims, not proof of complet
 3. Extract Pathfinder pre-patch baseline, then isolate post-patch unknowns.
 4. Collect client screenshots/mail evidence for Safari requirements and compensation.
 5. Reconcile Homeland formula-count and RV-cost conflicts.
+
+
+## Pathfinder post-November-26 audit — 2026-12-02
+
+The full evidence audit is recorded in `docs/pathfinder-post-2026-11-26-audit.md` and `data/pathfinder-whisperwake-postpatch-audit.json`.
+
+New source checks:
+- AniimoGuide's detailed 14-trainer catalogue is explicitly dated 2026-11-02 and therefore remains a pre-patch snapshot.
+- MOANIIMO's title-scaling article is dated 2026-11-05. It distinguishes 12 regular Whisperwake trainers from fixed-level Antara and Jieke.
+- Daily Aniimo's article is dated 2026-11-14 and independently explains title-based scaling: regular opponents rise with title promotions, not character level. Its published ranges are historical pre-patch evidence only.
+- At Trailblazer I, the pre-patch regular-trainer ranges were Round 1 Lv. 61–72 and Round 2 Lv. 67–75; at Trailblazer II, Round 1 Lv. 63–72 and Round 2 Lv. 67–75. These values must not be copied forward as post-patch values.
+- The 14 named trainers include conditional/multi-location cases: Kiko has two round coordinates, Tito requires an Incredible Egg hand-in, Nicoletta is reported during storms, and Phoebe during daytime. This may explain part of the 14-name / 13-map-marker discrepancy, but does not resolve it.
+- No trainer-specific post-patch values were located. The official notice confirms that some Whisperwake challenges were reduced, but does not name them. Keep the affected-trainer list and revised values null; status remains BLOCKED.
+
+Additional sources:
+9. MOANIIMO Pathfinder level scaling: https://aniimo.kr/en/systems/adventurer-challenge-level-2026-11-05
+   - Type: community_guide; published 2026-11-05; accessed 2026-12-02.
+   - Supports the 12 regular + Antara/Jieke fixed-level distinction and historical title-scaling ranges.
+10. Daily Aniimo Pathfinder Challenges: https://dailyaniimo.com/guides/pathfinder-challenges
+   - Type: community_guide; published 2026-11-14; accessed 2026-12-02.
+   - Independently documents title-based scaling, Whisperwake ranges and reward categories; predates the Nov 26 patch.
+11. AniimoGuide Pathfinder Challenge catalogue: https://aniimoguide.com/pathfinder-challenge
+   - Type: community_guide; updated 2026-11-02; accessed 2026-12-02.
+   - Detailed pre-patch trainer names, teams, levels, effects, elements and rewards.
