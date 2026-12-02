@@ -1,0 +1,92 @@
+{
+  "dataset_id": "crescent-bay-legendary-audit",
+  "as_of": "2026-12-02",
+  "status": "PARTIALLY VERIFIED",
+  "area": "Crescent Bay",
+  "region": "Whisperwake Isles",
+  "badge": {
+    "name": "Dreamfoam Ode",
+    "tier": 4,
+    "rewards": {
+      "title": "Poet",
+      "player_skill": "Heart Bond"
+    },
+    "requirements": [
+      "Unlock the Legendary Crescent Glow badge",
+      "Own 1 Sparkling Prismana Gachapus",
+      "Reach Prismatic tier for Bubbeep research in Crescent Bay",
+      "Reach Prismatic tier for Popapus research in Crescent Bay"
+    ]
+  },
+  "legendary_challenge_audit": {
+    "community_guide_claim": "Aniimo badge guide describes the Legendary regional badge as requiring completion of the area's three Legendary challenges.",
+    "individual_challenge_count_reported": 3,
+    "individual_challenges_identified": 0,
+    "names": [],
+    "objectives": [],
+    "enemy_teams": [],
+    "mechanics": [],
+    "rewards": [],
+    "status": "BLOCKED",
+    "reason": "Sources checked expose the Dreamfoam Ode badge requirements and the prerequisite to unlock the Legendary Crescent Glow badge, but do not enumerate the three individual challenge names or their objectives. Do not infer those challenge details from the badge requirements."
+  },
+  "crescent_bay_collection_context": {
+    "region_level_range": "54-59",
+    "listed_collection_forms": 18,
+    "other_forms_in_region_reference": 31,
+    "estimated_form_thresholds": {
+      "40_percent": 8,
+      "70_percent": 13,
+      "100_percent": 18
+    },
+    "alpha_requirement_for_silver_badge": "Defeat Alpha Glameep",
+    "gold_badge_requirement": "Obtain 5 Lumin Amber in Crescent Bay",
+    "note": "GameVault labels the 8/13/18 form counts as estimates based on the region's listed forms; do not present them as a direct client-verified progress formula."
+  },
+  "sources": [
+    {
+      "url": "https://aniimo.gamevault.in/en/achievements/badges/dreamfoam-ode/",
+      "source_type": "community_database",
+      "supports": [
+        "Dreamfoam Ode tier 4",
+        "four listed badge requirements",
+        "Poet title",
+        "Heart Bond skill"
+      ],
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "url": "https://aniimoplay.com/news/aniimo-badge-system-guide",
+      "source_type": "community_guide_with_attributed_gameplay_video",
+      "published_on": "2026-10-23",
+      "updated_on": "2026-10-29",
+      "supports": [
+        "Legendary regional badge described as requiring three area Legendary challenges",
+        "badge menu context and regional badge structure"
+      ],
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "url": "https://aniimotools.dev/achievements/",
+      "source_type": "community_tracker",
+      "supports": [
+        "Dreamfoam Ode requirements and Bubbeep/Popapus Prismatic targets"
+      ],
+      "accessed_on": "2026-12-02"
+    },
+    {
+      "url": "https://aniimo.gamevault.in/en/world/crescent-bay/",
+      "source_type": "community_database",
+      "supports": [
+        "Crescent Bay listed forms, levels, badge requirements and collection context"
+      ],
+      "accessed_on": "2026-12-02"
+    }
+  ],
+  "next_actions": [
+    "Capture the in-game Legendary Crescent Glow challenge list and all three challenge cards.",
+    "Record each challenge name, objective text, enemy team, levels, modifiers, reward and unlock condition separately.",
+    "Compare challenge objectives against current client version and later community guide updates.",
+    "Do not mark the individual challenges verified until their cards or equivalent reliable evidence are available."
+  ]
+}
