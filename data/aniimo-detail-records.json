@@ -334,6 +334,299 @@
         }
       ],
       "notes": "First detailed extraction pilot. Base stats are deliberately null because the accessible page shows a Level 60 projection (with zero Capability Awakening count) rather than an unambiguous base-stat block. Preserve the displayed values under observed_snapshots. No client evidence was available."
+    },
+    {
+      "record_id": "aniilog-emberpup-basic-2026-12-01",
+      "name": "Emberpup",
+      "scope": "base",
+      "status": "PARTIALLY VERIFIED",
+      "source_identity": {
+        "source_number": "No.001",
+        "source_scope": "aniimoverse_aniilog_numbered_main_roster"
+      },
+      "elements": [
+        "Fire"
+      ],
+      "stage": "Lumin",
+      "role": "DPS",
+      "stats": {
+        "base_stats": null,
+        "observed_snapshots": [
+          {
+            "level": 60,
+            "capability_awakening_count": 0,
+            "innate_potential": null,
+            "values": {
+              "hp": 4067,
+              "atk": 210,
+              "p_def": 105,
+              "regen": 105,
+              "m_def": 99,
+              "break": 112
+            },
+            "status": "PARTIALLY VERIFIED"
+          }
+        ]
+      },
+      "base_magic_attack": 90,
+      "homeland_abilities": [
+        {
+          "ability": "Fire",
+          "level": 1
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ],
+      "traits": [
+        {
+          "name": "Scorching Flames",
+          "effect": "Increases damage dealt to elementally countered targets by 25%.",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "mobility": [
+        {
+          "name": "Hustle",
+          "effect": "Enters Hustle state, increasing movement speed by consuming stamina.",
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "field_data": {
+        "height_m": "0.7–1.65",
+        "weight_kg": "11.02–74.87",
+        "gender": "Male / Female",
+        "sleep_period": "Night",
+        "behavioral_natures": [
+          "Cheerful",
+          "Gentle",
+          "Aloof"
+        ]
+      },
+      "skills": [
+        {
+          "name": "Fire Kick",
+          "section": "combat",
+          "skill_type": "Physical Dodge Pound",
+          "description": "Jumps to dodge an attack, then dives down and deals area damage. A successful dodge deals 120% damage and increases damage by 20% for 20s.",
+          "might": 72,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 15,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Pebble Kick",
+          "section": "combat",
+          "skill_type": "Physical Dodge Pound",
+          "description": "Jumps to dodge an attack, then dives down and deals area damage. A successful dodge deals 120% damage and inflicts Lockdown on hit targets for 8s.",
+          "might": 40,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 15,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "Fire Bolt",
+          "section": "combat",
+          "skill_type": "Magic Aim",
+          "description": "Launches a fireball at the target and applies 2 stacks of Fire Debuff for 5s. Hold the skill button to aim.",
+          "might": 30,
+          "ep_cost": 10,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 1,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        },
+        {
+          "name": "ATK",
+          "section": "innate",
+          "skill_type": "Physical Melee",
+          "description": "Wields the power of fire to attack targets at close range.",
+          "might": 6,
+          "ep_cost": 0,
+          "ultimate_cost": null,
+          "break_percent": 100,
+          "cooldown_seconds": 0.3,
+          "scaling": [],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "forms": [
+        {
+          "name": "Emberpup (Basic Form)",
+          "form_type": "Basic",
+          "elements": [
+            "Fire"
+          ],
+          "stage": "Lumin"
+        },
+        {
+          "name": "Emberpup (Highland Form)",
+          "form_type": "Highland",
+          "elements": [
+            "Fire",
+            "Earth"
+          ],
+          "stage": "Lumin"
+        },
+        {
+          "name": "Emberpup (Timberline Form)",
+          "form_type": "Timberline",
+          "elements": [
+            "Fire"
+          ],
+          "stage": "Lumin"
+        }
+      ],
+      "evolution": [
+        {
+          "from": "Emberpup",
+          "to": "Flameruff",
+          "requirements": [
+            "Clear Sanctum: First Spark",
+            "Aniimo level 12"
+          ],
+          "materials": [],
+          "status": "PARTIALLY VERIFIED"
+        }
+      ],
+      "habitats": [
+        "Breezy Plains (237 exact spawn locations reported by AniimoVerse)"
+      ],
+      "resonance_training": {
+        "stage_count": 7,
+        "level_count": 21,
+        "training_material": "Breezy Plains Dewdrop Crystal",
+        "stage_material": "Blaze Stone",
+        "stage_substitute": "Flux Crystal",
+        "stages": [
+          {
+            "stage": 1,
+            "unlock": "Open from the start",
+            "stage_bonus": null,
+            "stage_costs": [],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Breezy Plains Dewdrop Crystal ×20"
+            ]
+          },
+          {
+            "stage": 2,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "ATK/BREAK/HP +2%",
+            "stage_costs": [
+              "Breezy Plains Dewdrop Crystal ×20",
+              "Blaze Stone ×2"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25"
+            ]
+          },
+          {
+            "stage": 3,
+            "unlock": "Aniimo level 35",
+            "stage_bonus": "REGEN/P.DEF/M.DEF +2%",
+            "stage_costs": [
+              "Breezy Plains Dewdrop Crystal ×25",
+              "Blaze Stone ×4"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30"
+            ]
+          },
+          {
+            "stage": 4,
+            "unlock": "Aniimo level 40",
+            "stage_bonus": "Counter Boost +20%",
+            "stage_costs": [
+              "Breezy Plains Dewdrop Crystal ×30",
+              "Blaze Stone ×6"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40"
+            ]
+          },
+          {
+            "stage": 5,
+            "unlock": "Aniimo level 50",
+            "stage_bonus": "Capability Awakening Count +5",
+            "stage_costs": [
+              "Breezy Plains Dewdrop Crystal ×40",
+              "Blaze Stone ×8"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Dewdrop Crystal ×50"
+            ]
+          },
+          {
+            "stage": 6,
+            "unlock": "Aniimo level 60",
+            "stage_bonus": "Capability Awakening Count +8",
+            "stage_costs": [
+              "Breezy Plains Dewdrop Crystal ×50",
+              "Blaze Stone ×10",
+              "Phenomena Crystal ×1"
+            ],
+            "level_rewards": [
+              "Level 1: ATK +10; BREAK +5; Dewdrop Crystal ×20",
+              "Level 2: P.DEF +5; M.DEF +5; Dewdrop Crystal ×25",
+              "Level 3: HP +320; REGEN +8; Dewdrop Crystal ×30",
+              "Level 4: P.DEF +5; M.DEF +5; Dewdrop Crystal ×40",
+              "Level 5: ATK +10; BREAK +5; Dewdrop Crystal ×50",
+              "Level 6: HP +320; REGEN +8; Dewdrop Crystal ×60"
+            ]
+          },
+          {
+            "stage": 7,
+            "unlock": "Aniimo level 65",
+            "stage_bonus": "Capability Awakening Count +12",
+            "stage_costs": [
+              "Breezy Plains Dewdrop Crystal ×60",
+              "Blaze Stone ×10",
+              "Phenomena Crystal ×2"
+            ],
+            "level_rewards": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "source_id": "aniimoverse-emberpup-aniilog",
+          "url": "https://www.aniimoverse.com/aniilog/emberpup",
+          "source_type": "community_database",
+          "accessed_on": "2026-12-01",
+          "game_version": null,
+          "published_on": null,
+          "status": "PARTIALLY VERIFIED",
+          "supports": [
+            "Emberpup element, stage, role, level-60 stat projection",
+            "Homeland abilities, trait and mobility",
+            "three form variants",
+            "combat and innate skills with Might, EP cost, Break and cooldown",
+            "Breezy Plains spawn count",
+            "Flameruff evolution requirement",
+            "Resonance Training stages and costs"
+          ],
+          "limitations": "Unofficial community database; stat values are Level 60 projection, not base stats. No client verification."
+        }
+      ],
+      "notes": "First numbered main-roster detail extraction. Base stats remain null because the accessible page displays a Level 60 projection rather than an unambiguous base-stat block. Form variants are separate from the species identity."
     }
   ]
 }
