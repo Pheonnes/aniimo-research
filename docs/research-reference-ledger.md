@@ -111,3 +111,18 @@ E-mode fixed timers can outperform a worker of exactly the required level, but a
 AniimoPocket's [Home builder](https://www.aniimopocket.com/homeland/builder/) reports 9×9 climate coverage, 11×11 Generator range, 7×7 Power Pole range, overlap-based grid links, and graded off-target climate speed (80% one step off, 50% two steps, 20% further away). It says some light-gated recipes can stop without light. AniimoVerse's guide says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements from other conditions. Retain source-specific rule types until formula rows are mapped.
 
 Metabot's Mine page lists seven outputs: Rock, Clay, Shell, Copper Ore, Quartz Ore, Gem and Silver Ore. Chimney Kiln uses Mineral Sand, but Mineral Sand is absent from those seven recipe outputs. Its source/byproduct path remains unresolved and must not be invented.
+
+
+## AniimoTools in-game station source added — 2026-12-02
+
+[AniimoTools Home stations](https://aniimotools.dev/systems/homeland/stations/) was published 2026-11-28 and says its data was checked in-game 2026-11-27. It reports 27 staffed stations: 23 recipe-bearing stations plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp. It excludes Storage Unit, Power Pole and Hatchinator from that staffed-station count, so its 27 is a staffing scope, not the 29 functional-family count or 30-name union.
+
+The 23 station overview counts sum to 254 recipe rows. This is 9 below Metabot's 263: Farmland -3, Crafting Table -1, Claw Game Cooker -1, Simmering Pot -1, Blazing Stove -2 and Pickling Jar -1. AniimoTools individual level tables use plus notation (for example Farmland 23+3 at max level), whose meaning is not defined on the page. Preserve the 254 overview sum and the raw level notation separately.
+
+This source confirms facility work types that Metabot's recipe job column omitted: Farmland and Woodland Grass/Water/Earth/Dark; Well and Bouncy Brew Keg Water; Phonolfactory Table Perfumery. Therefore Metabot's 215 memberships/52 dash fields reconcile its extraction only, not the game's complete staffing requirements. The 215 total must not be used to decide that Water or Perfumery workers are unnecessary.
+
+Farmland page: 8 levels, RV1/2/5/7/9/12/16/21 unlocks, output storage 5/10/15/20/25/30/35/40, level-1 recipe work rate 60/90/120/150 per minute for Aniimo levels 1–4, food-empty multiplier 0.2. Recipe requirements vary: Wheat uses Grass/Water/Dark; Potato uses Earth/Grass/Water/Dark; Soybean uses Earth/Grass/Water. Environment examples include Rose/Strawberry Cold −1 at 80% without cooling, Cranberry Cold −2 at 50%, Sugarcane/Agave Warmth +2 at 50%, and mandatory light for Lavender/Grapes/Sorghum and certain seasonal formulas.
+
+Woodland page: 6 levels, RV2/4/7/11/14/18 unlocks, output storage 8/12/16/20/24/28, 17 listed recipe rows, and Wood Block byproducts. Its recipes use combinations of Grass/Water/Earth/Dark. Walnut requires Sunlamp; other tree outputs have specific Heat/Cooling modifiers.
+
+Individual page sources: https://aniimotools.dev/systems/homeland/stations/farmland/ and https://aniimotools.dev/systems/homeland/stations/woodland/.
