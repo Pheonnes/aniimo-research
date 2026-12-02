@@ -7,7 +7,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Foundation completion: **85%** (qualitative project-management estimate; not a measured fraction of all possible game data).
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
-- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). AniimoTools currently lists 468 rows; Aniimo Camp lists 385; AniimoVerse headline/detail differ (783/640). These are distinct source scopes awaiting row-level reconciliation.
+- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The counts are not directly comparable; the unique formula denominator remains unknown.
 - Last updated: **2026-12-02**.
 - Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
