@@ -521,7 +521,8 @@
     "AniimoTools' current in-game station census (published Nov 28, checked Nov 27) lists 27 staffed stations: 23 recipe-bearing plus Crackle Generator, Heat Furnace, Cooling Unit and Sunlamp. It excludes Storage Unit, Power Pole and Hatchinator from the staffed-station count, so this is a different scope from 29 functional families/30 named components.",
     "AniimoTools reports 254 recipe rows across its 23 station overview counts, versus Metabot 263 and AniimoGuide/Aniimoplay 262. Differences from Metabot are Farmland -3, Crafting Table -1, Claw Game Cooker -1, Simmering Pot -1, Blazing Stove -2 and Pickling Jar -1. AniimoTools level tables show plus notation not defined by the source; preserve counts separately.",
     "AniimoTools current in-game pages confirm Heat Furnace (Fire Lv.1), Cooling Unit (Ice Lv.1–2) and Sunlamp (Light Lv.1) are each single-level 9×9 climate stations and provide climate only while staffed. Crackle Generator is a staffed Lightning station; Power Pole is distribution, not a separate staffed station.",
-    "AniimoTools' 27 staffed-station scope excludes Storage Unit, Power Pole and Hatchinator. AniimoVerse associates Storage Unit with Hauling; whether Hauling is a station assignment or global transport role remains unresolved."
+    "AniimoTools' 27 staffed-station scope excludes Storage Unit, Power Pole and Hatchinator. AniimoVerse associates Storage Unit with Hauling; whether Hauling is a station assignment or global transport role remains unresolved.",
+    "Sunlamp placement limit conflicts: AniimoVerse's 2026-11-14 guide says one per Homeland, while AniimoTools' in-game-checked 2026-11-27 page reports 1 at RV9, 2 at RV13 and 3 at RV19. Keep the current limit unresolved until a client check."
   ],
   "sources": [
     {
@@ -813,6 +814,13 @@
       "status": "PARTIALLY VERIFIED",
       "summary": "AniimoVerse staffing guide lists Perfumery, while all 16 Metabot recipe rows show a dash in the job column; preserve as a source conflict.",
       "aniimotools_cross_check": "AniimoTools current in-game station pages checked 2026-11-27 confirm the facility work types; Metabot job dashes are incomplete source fields. Formula-level row mapping remains in progress."
+    },
+    {
+      "facilities": [
+        "Sunlamp"
+      ],
+      "status": "CONFLICTING EVIDENCE",
+      "summary": "AniimoVerse says one per Homeland; AniimoTools reports up to three at RV19."
     }
   ],
   "job_count_reconciliation": {
