@@ -144,3 +144,13 @@ https://www.aniimo.com/newslist/detail/100312
   - `81a27eea60e37e38758cdd7fd713b690b22354a7` — Safari regression tests.
   - `dd28a0279ce5e66402ee5e9b8e71462451a74abd` — research register and source-tier update.
 - Validation status: regression checks are added but have not yet been independently executed against the latest pushed branch head; confirm the new GitHub Actions run before marking this update CI-verified.
+
+
+## Whisperwake Pathfinder cross-check — 2026-12-02
+
+- Independently checked AniimoGuide's Pathfinder Challenge database (updated Nov 2): it reports 14 Whisperwake Isles category entries and publishes Round 1/Round 2 trainer data.
+- Preserved the 14 named-trainer vs 13 Pathfinder marker mismatch from SenseOS and AniimoWiki. The guide's category count corroborates the 14-name roster, but does not prove unique one-to-one map marker mapping.
+- Reconfirmed official Nov 26 notice only says some Whisperwake Pathfinder Challenges had levels/difficulty lowered; no affected names or revised levels are published.
+- Kept all AniimoGuide values as pre-patch historical baseline; current affected-trainer mapping remains BLOCKED.
+- Added a source record and explicit post-patch evidence boundary to `data/pathfinder-whisperwake-roster.json`; expanded the completion tracker evidence; added a regression test preventing pre-patch data from being promoted to current post-patch values.
+- Detailed-record coverage unchanged: 2/265 = 0.75%. Aniilog source index remains 124/124 transcribed; identity reconciliation remains IN PROGRESS.
