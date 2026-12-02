@@ -4,6 +4,10 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Research navigation
 
+- [Progression research index](docs/progression/README.md)
+- [Stage-based progression and min-max route](docs/progression/stage-based-progression.md)
+- [Pathfinder Challenges and reward optimization](docs/progression/pathfinder-challenges.md)
+- [Currencies and resource economy](docs/progression/currency-economy.md)
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
