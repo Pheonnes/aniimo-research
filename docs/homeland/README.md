@@ -10,12 +10,16 @@
 
 ## Facilities
 - [Facility index](facilities/README.md)
+- [Farmland](facilities/farmland.md)
 - [Mine](facilities/mine.md)
 - [Well](facilities/well.md)
 - [Woodland](facilities/woodland.md)
 
 ## Recipes and production
 - [Recipe Notes — Dream Spark Unlocks](recipes/recipe-notes-dream-sparks.md)
+
+## Version changes
+- [Patch impact — 26 November 2026](../version-history/2026-11-26-patch-impact.md)
 
 ## Data boundaries
 - Facility pages: unlocks, upgrades, storage, slots, recipe availability, environment, power and facility-specific outputs/byproducts.
