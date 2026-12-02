@@ -27,7 +27,7 @@ This report replaces that shortcut with a just-in-time (JIT), level-by-level mat
 | Aniiland higher RV21/RV22 plate counts; baseline Mine staffing/E-mode; full Woodland climate | **401.48 days** |
 | AniimoWiki higher RV21/RV22 plate counts; baseline Mine staffing/E-mode; full Woodland climate | **403.20 days** |
 
-These are **not player ETAs**. They are modeled resource-gate floors under explicit continuous-operation assumptions. They exclude starting inventory, stockpiling effects, facility purchases/upgrades, Home Coin farming, quests, title/habitability gates, hauling, storage congestion, downtime, worker scarcity, power-grid competition, and construction-time overlap. RV2's initial Wood Block ×3 bootstrap source is not yet verified.
+These are **not player ETAs**. They are modeled resource-gate floors under explicit continuous-operation assumptions. They exclude starting inventory, stockpiling effects, facility purchases/upgrades, Home Coin farming, quests, title/habitability gates, hauling, storage congestion, downtime, worker scarcity, power-grid competition, and construction-time overlap. RV2 bootstrap is resolved: Prologue: The Wondrous RV awards Wood Block ×5 before RV2; the RV2 cost consumes 3 and leaves 2. The separate Clear the Plot Home Quest can award another 1,000 Wood Blocks and 500 Mineral Sand, but its availability timing is not assumed in the baseline.
 
 ## 2. RV upgrade demand and conversion rules
 
@@ -72,6 +72,10 @@ These are **not player ETAs**. They are modeled resource-gate floors under expli
 | 22 | Densified Timber Component ×1,190 | Microcrystalline Ore Plate ×1,320* | 2,437,120 | 2,703,360* |
 
 *The 460/1,320 pair is the four-source post-patch working scenario. Aniiland and AniimoWiki list higher quantities; see Section 7.
+
+
+
+**Raw material total, four-source plate scenario:** the recursive woodworking products require 7,435,760 Wood Blocks; add direct RV2–6 Wood Block costs ×1,978, subtract the 15 plot refunds ×25,800 and the Prologue reward ×5 = **7,411,933 net Wood Blocks** from production/other sources. The ore chain requires 5,548,480 Mineral Sand; add direct RV4–6 Mineral Sand costs ×1,070 and subtract plot refunds ×12,900 = **5,536,650 net Mineral Sand**. The optional Clear the Plot quest reward is excluded; if claimed before use, subtract a further 1,000 Wood Blocks and 500 Mineral Sand.
 
 ## 3. Plot-clearance refunds — timing matters
 
@@ -124,7 +128,7 @@ Rates are based on the Woodland level and plot cap available at the **previous**
 
 | Target RV | Current Woodland level | Plots | Wood Blocks/min | Raw-equivalent demand | Prior plot credit | Net Wood Blocks | Supply hours |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 4 | 1 | 4 | 0.375 | 5 | 0 | 5 | 0.22 |
+| 4 | 1 | 4 | 0.375 | 3 | 0 | 3 | 0.13 |
 | 5 | 2 | 5 | 1.000 | 550 | 120 | 430 | 7.17 |
 | 6 | 2 | 6 | 1.200 | 1,300 | 240 | 1,060 | 14.72 |
 | 7 | 2 | 7 | 1.400 | 2,320 | 360 | 1,960 | 23.33 |
@@ -146,7 +150,7 @@ Rates are based on the Woodland level and plot cap available at the **previous**
 
 **Wood chain JIT resource-gate floor:** 113.70 days with climate support. With no climate support at Woodland Lv5/6 and the fallback formula choices above, the phased Wood Block supply schedule rises to approximately 197.39 days.
 
-Important bootstrap gap: RV2 itself asks for Wood Block ×3, but Woodland only unlocks at RV2 and Plot 2's refund is available after reaching RV2. The source set does not establish where the initial three Wood Blocks come from. Record this as a starting-inventory/quest-source validation item, not as solved by the Plot 2 refund.
+Bootstrap resolution: the Prologue: The Wondrous RV quest awards Wood Block ×5 at its “Collect your RV” step, before RV2 is upgraded. RV2 consumes 3, leaving 2 in inventory. After RV2, Plot 2 returns 40; RV3 consumes 25, then Plot 3 returns 80. This leaves 97 available before RV4, so the RV4 Wood Block ×100 requirement has a residual deficit of 3 (the phased table reflects this). This source is documented by GameVault's quest step and Beskor's Wood Block item record.
 
 ## 5. Mine phased capacity
 
@@ -282,9 +286,21 @@ Important progression prerequisites from the RV reference:
 
 The plot count prerequisites, facility placements and material requirements are separate gates. The model assumes the player can satisfy the required plot counts and other prerequisites as they become available.
 
-## 10. Assumptions and exclusions
+## 10. Optional quest, exploration and exchange sources
 
-1. The player starts with zero relevant inventory, except that the RV2 Wood Block ×3 bootstrap remains unresolved.
+The baseline deliberately excludes these optional/non-recurring sources because their availability, player completion state or pickup quantities are not established for this progression schedule:
+
+- **Prologue: The Wondrous RV:** step reward Wood Block ×5 at “Collect your RV”; this is included in the bootstrap correction above.
+- **Clear the Plot (Home Quest, festival grounds):** the debris-clearing step awards Wood Block ×1,000 and Mineral Sand ×500. This is distinct from the numbered RV land-plot clearance refunds in Section 3. The quest belongs to the “Moonlight, Harvest, and Gathering” Home Quest chapter; it follows the “Harvest Under the Moon” quest chain. Treat it as a one-time optional offset only after confirming the player has unlocked and claimed it. If claimed before the relevant RV material gates, it reduces cumulative raw requirements by 1,000 Wood Blocks and 500 Mineral Sand; do not subtract it twice.
+- **World pickups:** Beskor lists 316 Wood Block pickup spots and 159 Mineral Sand dig spots across Idyll and Whisperwake Isles. The per-spot amounts and remaining pickup state are not standardized here, so no total is credited.
+- **Home orders:** the item records list Wood Block and Mineral Sand as rewards in 84 and 92 three-star Home orders respectively. These are variable order rewards, not guaranteed progression supply.
+- **Resource Exchange:** Wood Block and Mineral Sand can be exchanged in both directions at listed 1:1 quantities (1,000 / 5,000 / 10,000 options, each with a listed limit of 10). This is a finite balancing lever, not an infinite production source; it is excluded from the baseline.
+
+If the Clear the Plot quest reward is confirmed available and claimed, the baseline raw totals below would be reduced by those 1,000 / 500 units. Because the quest's availability timing is not established, the JIT day estimates do not assume it can be used before the corresponding gates.
+
+## 11. Assumptions and exclusions
+
+1. The player starts with zero relevant inventory except the documented Prologue: The Wondrous RV reward of 5 Wood Blocks. Three are consumed by RV2 and two carry forward. The optional Clear the Plot quest reward is not included in the baseline.
 2. All 15 listed plots are purchased and cleared as soon as unlocked.
 3. All Woodland plots and Mine placements are active continuously at their maximum available cap for that RV level.
 4. Woodland formula cycles complete at the stated time, with full climate support in the primary scenario.
@@ -295,9 +311,10 @@ The plot count prerequisites, facility placements and material requirements are 
 9. The model does not include Home Coin acquisition time, quest/story completion, title promotion, Habitability construction, plot purchase cost, module costs, facility purchase/upgrade cost or other unrelated prerequisites.
 10. JIT phase durations assume no useful inventory carried between gates. Real stockpiling and construction-time overlap can shorten the sum; real logistics and operational constraints can lengthen it.
 
-## 11. Validation checklist and next work
+## 12. Validation checklist and next work
 
-- [ ] Verify the RV2 Wood Block ×3 bootstrap source.
+- [ ] Verify the Prologue ×5 Wood Block reward in the live client and confirm the two-block remainder after RV2.
+- [ ] Check whether the optional Clear the Plot Home Quest has been completed and when its Wood Block ×1,000 / Mineral Sand ×500 reward becomes available.
 - [ ] Verify each RV material amount and prerequisite on the live RV panel, especially RV21 and RV22.
 - [ ] Confirm all plot-clearance refunds and the timing of when each becomes usable.
 - [ ] Live-test Woodland Wood Block yield by formula tier and verify 40-minute cycle with each ability/environment configuration.
@@ -308,9 +325,15 @@ The plot count prerequisites, facility placements and material requirements are 
 - [ ] Model power grid concurrency with 10 Mines, four Woodworking Benches, four Kilns and all other electric facilities.
 - [ ] Replace JIT no-stockpile assumption with a dynamic inventory/stockpile simulation once the user's actual starting inventory and plot/facility state are known.
 
-## 12. Sources
+## 13. Sources
 
 - AniimoTools RV levels, updated 28 Nov 2026: https://aniimotools.dev/systems/homeland/rv-levels/
+- Beskor Wood Block item and quest-reward sources: https://aniimo.gg/item/wood-block/
+- Beskor Clear the Plot reward step: https://aniimo.gg/quest/clear-the-plot-6519044/
+- GameVault Prologue: The Wondrous RV step rewards: https://aniimo.gamevault.in/en/quests/prologue-the-wondrous-rv/
+- GameVault Clear the Plot festival-ground reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
+- Aniimo Pocket Wood Block sources: https://www.aniimopocket.com/items/wood-block/
+- Aniimo Pocket Clear the Plot quest: https://www.aniimopocket.com/quests/clear-the-plot-2/
 - AniimoTools Woodland, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/woodland/
 - AniimoTools Mine, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/mine/
 - AniimoTools Woodworking Bench, checked 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/woodworking-bench/
