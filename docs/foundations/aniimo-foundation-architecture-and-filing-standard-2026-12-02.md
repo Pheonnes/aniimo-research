@@ -156,3 +156,20 @@ Do not publish a new overall percentage until these denominators are defined and
 6. Recalculate status only after scope and acceptance criteria are stable.
 
 **This document defines the filing architecture. It does not claim that all listed pages, catalogues or records have already been populated or verified.**
+
+
+## Canonical foundation landing pages
+
+- [01. Game & World](01-game-world.md) — mapped; catalogues and records remain to be populated.
+- [02. Aniimo Encyclopedia](02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; full identity/ability catalogue open.
+- [03. Combat](03-combat.md) — elemental matrix and team optimization assigned; formula and skill coverage open.
+- [04. Player Progression](04-player-progression.md) — progression route, Pathfinder and currency records assigned; threshold and quest graph work open.
+- [05. Capture & Collection](05-capture-collection.md) — foundation mapped; canonical catalogues not yet populated.
+- [06. Homeland](06-homeland.md) — existing HPF, facility, recipe, resource, RV and logistics records assigned; source ingestion and client validation remain open.
+- [07. Items & Economy](07-items-economy.md) — currency and held-item records assigned; unified item/vendor catalogue open.
+- [08. Multiplayer & Social](08-multiplayer-social.md) — foundation mapped; canonical catalogues not yet populated.
+- [09. Activities & Endgame](09-activities-endgame.md) — Pathfinder and season-transition records assigned; complete activity census open.
+- [10. Narrative & Quests](10-narrative-quests.md) — foundation mapped; quest and lore catalogues remain open.
+- [11. Live Operations & Version History](11-live-operations-version-history.md) — official patch, season and build records assigned; build 4047363 filed here.
+
+These landing pages are navigation and classification layers. They do not claim that their catalogues are complete. Existing source records remain in their current detailed paths and are linked from the relevant foundation page; future restructuring must preserve source history and cross-links.
