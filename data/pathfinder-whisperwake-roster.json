@@ -35,6 +35,21 @@
         "2 separate Elite Challenge markers"
       ],
       "limitations": "Map layer marker count is not equivalent to named trainer count; exact marker-to-trainer matching remains unresolved."
+    },
+    {
+      "source_id": "aniimoguide-whisperwake-pathfinder-crosscheck-2026-11-02",
+      "url": "https://aniimoguide.com/pathfinder-challenge",
+      "source_type": "community_guide",
+      "published_on": "2026-11-02",
+      "accessed_on": "2026-12-02",
+      "game_version": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": [
+        "77 total Pathfinder trainers and 14 Whisperwake Isles category entries",
+        "Named trainer cards, Round 1 and Round 2 recommended levels and teams",
+        "Arena effects, recommended elements and first-clear rewards"
+      ],
+      "limitations": "Pre-November-26 snapshot. It corroborates the historical 14-trainer roster and baseline mechanics only; it cannot establish post-patch trainer-specific changes."
     }
   ],
   "marker_reconciliation": {
@@ -48,7 +63,19 @@
       "Tito's Pathfinder challenge appears at a separate leaf location after an Incredible Egg hand-in.",
       "Tito and Kiko are described as missing from their marked spots until unlock conditions are completed."
     ],
-    "conclusion": "Do not infer a missing trainer or a one-to-one marker mapping from the counts alone. Reconcile exact marker coordinates and conditional visibility."
+    "conclusion": "Do not infer a missing trainer or a one-to-one marker mapping from the counts alone. Reconcile exact marker coordinates and conditional visibility.",
+    "independent_trainer_count_crosscheck": {
+      "aniimoguide_whisperwake_category_count": 14,
+      "aniimoguide_published_on": "2026-11-02",
+      "named_roster_count": 14,
+      "map_marker_counts": {
+        "senseos_pathfinder_challenge": 13,
+        "aniimowiki_pathfinder_challenge": 13
+      },
+      "elite_markers": 2,
+      "interpretation": "The guide independently confirms a 14-entry Whisperwake category and the structured roster contains 14 named trainers. Two interactive maps expose 13 Pathfinder Challenge markers plus two Elite markers. This is a marker-layer versus named-encounter count mismatch, not evidence that the 14th trainer should be deleted. Conditional visibility, duplicate locations and marker taxonomy remain possible but unproven explanations.",
+      "status": "CONFLICTING EVIDENCE"
+    }
   },
   "trainers": [
     {
@@ -594,12 +621,16 @@
     "status": "PARTIALLY VERIFIED"
   },
   "post_november_26_update": {
-    "official_notice": "Some Pathfinder Challenges in Whisperwake Isles had their levels and difficulty lowered.",
+    "official_notice_url": "https://www.aniimo.com/newslist/detail/100312",
+    "official_notice_published_on": "2026-11-23",
+    "update_effective_date": "2026-11-26",
+    "official_claim": "Some Pathfinder Challenges in the Whisperwake Isles had their levels and difficulty lowered.",
     "affected_trainers": null,
     "revised_round_levels": null,
     "revised_teams": null,
     "revised_effects": null,
     "status": "BLOCKED",
-    "reason": "The official November 26 notice does not identify individual trainers or replacement levels. No reliable post-patch trainer-by-trainer source or client screenshots have been found."
+    "reason": "Official notice provides no affected trainer names or replacement levels. AniimoGuide's 2026-11-02 data is a pre-patch baseline, not post-patch evidence. No reliable post-patch trainer-by-trainer source or client screenshots found.",
+    "evidence_rule": "Retain the 14-trainer pre-patch values as historical baseline; do not relabel them current or infer which subset was changed."
   }
 }
