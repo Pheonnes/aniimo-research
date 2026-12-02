@@ -963,3 +963,57 @@ Previous checkpoint: 59 of 83 localized. Simmering Pot adds six net missing rows
 Sources: https://aniimotools.dev/systems/homeland/stations/simmering-pot/ ; https://aniimoplay.com/homeland/facilities/simmering-pot ; https://aniimocamp.com/library/system-recipes/ ; https://aniiland.pages.dev/field-library/recipes-cooking ; https://www.aniimopocket.com/items/rock-candy/ ; https://www.aniimopocket.com/items/agave-syrup/ ; https://www.aniimopocket.com/items/malt-sugar/ ; https://www.aniimopocket.com/items/cocoa-spread/ ; https://www.aniimopocket.com/items/potato-starch/ ; https://www.aniimopocket.com/items/sorghum-porridge/.
 
 Last updated: 2026-12-02.
+
+
+
+## Carousel Mill — source-level lifecycle completion and expanded dependency graph — 2026-12-02
+
+Carousel Mill is source-level lifecycle complete. AniimoTools and AniimoPlay list 14 current identities / 28 Normal+Electric methods. The accessible Aniimo Camp station section exposes ten identities through Level6 and omits four Level7 identities: Pearl Powder, Bright Silver Powder, Gold Dust and Sorghum Flour. These four × two methods localize eight net method rows, already included in the global 65/83 checkpoint. No symmetric identity substitution was found among the ten shared formulas.
+
+Facility: RV2; seven levels unlock RV2/5/9/13/16/18/21. Upgrade costs after initial purchase: 1,800/16,000/81,000/320,000/910,000/2,180,000. Published direct-purchase field for Level7 is 3,506,970; sequential arithmetic including initial 170 sums to 3,508,970, a 2,000 discrepancy to verify in the live Furniture Store. Power draw 15/30/45/60/75/90/105; storage 20 at every level; one placement from RV2, two from RV9; E-mode RV12; footprint 5.5×5.5; Habitability +10.
+
+Recipe union:
+- Wheatmeal: Wheat×50; 54 work; Wind1; sale70.
+- Milled Rice: Rice×18; 54 work; Wind1; sale240.
+- Tofu: Soybean×16; 54 work; Wind1; sale230.
+- Lavender Powder: Lavender×7; 68 work; Wind2; sale650.
+- Ginseng Powder: Ginseng×3; 81 work; Wind3; sale1,160.
+- Rice Drink: Milled Rice×2 + Plain Fresh Water×16; 162 work; Wind3; sale1,860.
+- Coconut Oil: Coconut×5; 81 work; Wind3; sale1,580.
+- Refined Flour: Premium Wheat×15; 81 work; Wind3; sale1,260.
+- Cocoa Powder: Cocoa×6; 81 work; Wind3; sale2,470.
+- Coconut Milk: Coconut×5 + Natural Mineral Spring×6; 162 work; Wind3; sale3,820.
+- Pearl Powder: Pearl×2; 81 work; Wind3; sale1,810.
+- Bright Silver Powder: Silver Ore×2; 81 work; Wind3; sale3,140.
+- Gold Dust: Gold-Speck Cap×8; 81 work; Wind3; sale3,140.
+- Sorghum Flour: Sorghum×10; 81 work; Wind3; sale3,310.
+
+Worker rules: Wind ability; Tenacious +20%; empty bowl ×0.2. AniimoTools lists 47 Wind-capable forms: 4 Wind Lv4, 25 Lv3, 3 Lv2, 15 Lv1. Rates per minute by requested level: asks Lv1 → 60/180/240/300 for worker Lv1–4; asks Lv2 →45/60/180/240; asks Lv3 →30/45/60/180. E-mode nominal timers: 54s for 54/68/81-work recipes and 1m48s for 162-work recipes at 100% supply; derived 120% values 45s and 1m30s. Player assistance adds 120 work/min on supported normal steps. Live stopwatch validation remains open.
+
+Upstream input origins: Farmland supplies Wheat, Rice, Soybean, Lavender, Ginseng, Premium Wheat and Sorghum; Well supplies Plain Fresh Water and Natural Mineral Spring; Woodland supplies Coconut and Cocoa (Warmth +2 / Heat Furnace dependency); Tidewhisper Sandcastle supplies Pearl (Shelly family); Mine supplies Silver Ore; Starfall Hammock supplies Gold-Speck Cap (Celestis family). Lavender has an enforced Light/Sunlamp dependency at its Farmland source. Do not apply crop/tree climate requirements to the Mill.
+
+Direct downstream consumers:
+- Wheatmeal → Apple Tart, Bread, Premium Bread, Lavender Cookies, Rose Shortbread.
+- Milled Rice → Rice Drink, Soy Sauce Fried Rice, Toasted Rice Green Tea, Ginseng Porridge, Plain Rice Porridge, Premium Sweet Rice Wine, Sweet Rice Drink, Magic Pumpkin Cake, Cherry Blossom Rice Ball.
+- Tofu → Dried Bean Curd, Soy Sauce Tofu.
+- Lavender Powder → Lavender Cookies, Lavender Sachet.
+- Ginseng Powder → Ginseng Chestnut Cake, Herbal Ginseng Aroma.
+- Rice Drink → Steamed Vermicelli Roll, Walnut Cake, Rice Vinegar.
+- Coconut Oil → Soap, Premium Soap, Lotion, Strawberry Cream Puff.
+- Refined Flour → Coconut Cookie, Flower Bread, Strawberry Cream Puff.
+- Cocoa Powder → Cocoa Spread, Coconut Cocoa, Hot Cocoa.
+- Coconut Milk → Berry Chocolate Coconut Pudding, Premium Berry Chocolate Coconut Pudding, Coconut Milk Lotion.
+- Pearl Powder → Pearl Face Cream.
+- Bright Silver Powder → Glitter Powder.
+- Gold Dust → Glitter Powder, Gold Dust Sachet.
+- Sorghum Flour → no further recipe consumer found in the checked index.
+
+Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds five. Bright Silver Powder and Gold Dust converge into Glitter Powder. Gross sale value is not net profit; account for raw-input opportunity cost, upstream station capacity, power, storage and hauling.
+
+Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
+
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 5 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
+
+Last updated: 2026-12-02.
