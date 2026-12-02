@@ -9,6 +9,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Pathfinder Challenges and reward optimization](docs/progression/pathfinder-challenges.md)
 - [Currencies and resource economy](docs/progression/currency-economy.md)
 - [Combat foundations and team optimization](docs/combat/combat-foundations-team-optimization.md)
+- [Elemental matchup matrix — all 81 interactions](docs/combat/elemental-matchup-matrix.md)
 - [Held Items, Contracts and investment](docs/aniimo/held-items-contracts-investment.md)
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
