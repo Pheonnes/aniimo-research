@@ -132,7 +132,8 @@
         "effect": "shortens timed crop/tree recipes",
         "scope": "42 timed recipes per source page; exact effect amount to be captured per crop"
       }
-    ]
+    ],
+    "crop_growth_rate_scope": "The current AniimoTools crop table reports the batch sale value and Home Coin/hour per plot; its hour rate counts only the real crop/tree growth countdown and excludes worker stages, climate slowdowns, harvesting and hauling. Wood Block is shown as a separate byproduct quantity, not included in the crop's primary batch sale value."
   },
   "economy_model": {
     "currency": "Home Coin",
@@ -171,9 +172,9 @@
             "sell_value_batch_home_coins": 5,
             "unit_sell_value_derived": 1,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 240,
@@ -212,9 +213,9 @@
             "sell_value_batch_home_coins": 16,
             "unit_sell_value_derived": 8,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 640,
@@ -254,9 +255,9 @@
             "sell_value_batch_home_coins": 42,
             "unit_sell_value_derived": 1,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 1200,
@@ -302,9 +303,9 @@
             "sell_value_batch_home_coins": 180,
             "unit_sell_value_derived": 10,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -344,9 +345,9 @@
             "sell_value_batch_home_coins": 176,
             "unit_sell_value_derived": 11,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -385,9 +386,9 @@
             "sell_value_batch_home_coins": 312,
             "unit_sell_value_derived": 39,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -433,9 +434,9 @@
             "sell_value_batch_home_coins": 308,
             "unit_sell_value_derived": 44,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -474,9 +475,9 @@
             "sell_value_batch_home_coins": 368,
             "unit_sell_value_derived": 8,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -523,9 +524,9 @@
             "sell_value_batch_home_coins": 488,
             "unit_sell_value_derived": 61,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -571,9 +572,9 @@
             "sell_value_batch_home_coins": 483,
             "unit_sell_value_derived": 69,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -620,9 +621,9 @@
             "sell_value_batch_home_coins": 486,
             "unit_sell_value_derived": 81,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -669,9 +670,9 @@
             "sell_value_batch_home_coins": 488,
             "unit_sell_value_derived": 61,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -683,7 +684,7 @@
         ],
         "unlock_gates": [
           {
-            "type": "recipe_note",
+            "type": "formula_note",
             "note": "Formula Notes - Magic Pumpkin",
             "dream_spark_cost": null,
             "source": "Home Season Quests"
@@ -721,9 +722,9 @@
             "sell_value_batch_home_coins": 488,
             "unit_sell_value_derived": 61,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -735,7 +736,7 @@
         ],
         "unlock_gates": [
           {
-            "type": "recipe_note",
+            "type": "formula_note",
             "note": "Formula Notes - Remembrance Lampfruit",
             "dream_spark_cost": null,
             "source": "Home Season Quests"
@@ -773,9 +774,9 @@
             "sell_value_batch_home_coins": 840,
             "unit_sell_value_derived": 280,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -822,9 +823,9 @@
             "sell_value_batch_home_coins": 837,
             "unit_sell_value_derived": 93,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -870,9 +871,9 @@
             "sell_value_batch_home_coins": 780,
             "unit_sell_value_derived": 52,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -912,9 +913,9 @@
             "sell_value_batch_home_coins": 790,
             "unit_sell_value_derived": 10,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -961,9 +962,9 @@
             "sell_value_batch_home_coins": 1470,
             "unit_sell_value_derived": 210,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1009,9 +1010,9 @@
             "sell_value_batch_home_coins": 1440,
             "unit_sell_value_derived": 240,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1057,9 +1058,9 @@
             "sell_value_batch_home_coins": 1586,
             "unit_sell_value_derived": 61,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1111,9 +1112,9 @@
             "sell_value_batch_home_coins": 2480,
             "unit_sell_value_derived": 248,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1160,9 +1161,9 @@
             "sell_value_batch_home_coins": 2316,
             "unit_sell_value_derived": 386,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1202,9 +1203,9 @@
             "sell_value_batch_home_coins": 2400,
             "unit_sell_value_derived": 240,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           }
         ],
         "reported_cycle_seconds": 2400,
@@ -1364,9 +1365,9 @@
             "sell_value_batch_home_coins": 15,
             "unit_sell_value_derived": 3,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1415,9 +1416,9 @@
             "sell_value_batch_home_coins": 130,
             "unit_sell_value_derived": 13,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1466,9 +1467,9 @@
             "sell_value_batch_home_coins": 128,
             "unit_sell_value_derived": 16,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1516,9 +1517,9 @@
             "sell_value_batch_home_coins": 308,
             "unit_sell_value_derived": 44,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1574,9 +1575,9 @@
             "sell_value_batch_home_coins": 312,
             "unit_sell_value_derived": 39,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1632,9 +1633,9 @@
             "sell_value_batch_home_coins": 315,
             "unit_sell_value_derived": 35,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1690,9 +1691,9 @@
             "sell_value_batch_home_coins": 299,
             "unit_sell_value_derived": 13,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1748,9 +1749,9 @@
             "sell_value_batch_home_coins": 720,
             "unit_sell_value_derived": 120,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1805,9 +1806,9 @@
             "sell_value_batch_home_coins": 700,
             "unit_sell_value_derived": 100,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1862,9 +1863,9 @@
             "sell_value_batch_home_coins": 720,
             "unit_sell_value_derived": 120,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1919,9 +1920,9 @@
             "sell_value_batch_home_coins": 672,
             "unit_sell_value_derived": 16,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -1976,9 +1977,9 @@
             "sell_value_batch_home_coins": 1110,
             "unit_sell_value_derived": 370,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -2034,9 +2035,9 @@
             "sell_value_batch_home_coins": 1100,
             "unit_sell_value_derived": 220,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -2091,9 +2092,9 @@
             "sell_value_batch_home_coins": 1050,
             "unit_sell_value_derived": 35,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -2155,9 +2156,9 @@
             "sell_value_batch_home_coins": 1860,
             "unit_sell_value_derived": 310,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -2212,9 +2213,9 @@
             "sell_value_batch_home_coins": 1840,
             "unit_sell_value_derived": 230,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -2269,9 +2270,9 @@
             "sell_value_batch_home_coins": 1760,
             "unit_sell_value_derived": 220,
             "role": "primary",
-            "sell_price_source_url": "https://dailyaniimo.com/homeland/home-coins",
+            "sell_price_source_url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
             "sell_price_checked": "2026-12-02",
-            "sell_price_confidence": "PROVISIONAL"
+            "sell_price_confidence": "HIGH CONFIDENCE"
           },
           {
             "item": "Wood Block",
@@ -3423,6 +3424,14 @@
       "checked": "2026-12-02",
       "scope": "Individual raw item descriptions and Co-op Store sale values for mine, well and selected woodland/crop materials",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Crops and Facilities — current crop values and byproducts",
+      "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-28",
+      "scope": "Current crop/tree output quantities, primary-output batch sale value, growing duration, crop-only Home Coin per hour and Wood Block byproduct quantities",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "open_questions": [
@@ -3575,7 +3584,11 @@
       "source_urls": [
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 81,
+      "worker_completion_seconds_at_level_4": 27,
+      "source_reported_time_at_required_level_seconds": 60,
+      "source_reported_time_at_level_4_seconds": 27
     },
     {
       "recipe_id": "roasted-soybeans",
@@ -3613,7 +3626,11 @@
       "source_urls": [
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 108,
+      "worker_completion_seconds_at_level_4": 21.599999999999998,
+      "source_reported_time_at_required_level_seconds": 120,
+      "source_reported_time_at_level_4_seconds": 22
     },
     {
       "recipe_id": "potato-kvass",
@@ -3661,7 +3678,11 @@
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/",
         "https://www.aniimopocket.com/items/recipe-note-potato-kvass/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 270,
+      "worker_completion_seconds_at_level_4": 67.5,
+      "source_reported_time_at_required_level_seconds": 300,
+      "source_reported_time_at_level_4_seconds": 60
     },
     {
       "recipe_id": "strawberry-candy",
@@ -3707,7 +3728,11 @@
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/",
         "https://www.aniimopocket.com/items/recipe-note-strawberry-candy/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 324,
+      "worker_completion_seconds_at_level_4": 108,
+      "source_reported_time_at_required_level_seconds": 300,
+      "source_reported_time_at_level_4_seconds": 120
     },
     {
       "recipe_id": "flowers-in-a-bottle",
@@ -3751,7 +3776,11 @@
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/",
         "https://www.aniimopocket.com/items/recipe-note-flowers-in-a-bottle/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 243,
+      "worker_completion_seconds_at_level_4": 81,
+      "source_reported_time_at_required_level_seconds": 240,
+      "source_reported_time_at_level_4_seconds": 60
     },
     {
       "recipe_id": "lotion",
@@ -3794,7 +3823,11 @@
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/",
         "https://www.aniimopocket.com/items/recipe-note-lotion/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 162,
+      "worker_completion_seconds_at_level_4": 54,
+      "source_reported_time_at_required_level_seconds": 180,
+      "source_reported_time_at_level_4_seconds": 54
     },
     {
       "recipe_id": "cranberry-jam",
@@ -3831,7 +3864,11 @@
       "source_urls": [
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 324,
+      "worker_completion_seconds_at_level_4": 108,
+      "source_reported_time_at_required_level_seconds": 300,
+      "source_reported_time_at_level_4_seconds": 120
     },
     {
       "recipe_id": "cocoa-spread",
@@ -3898,7 +3935,11 @@
       "source_urls": [
         "https://dailyaniimo.com/homeland/home-coins",
         "https://aniimotools.dev/systems/recipes/"
-      ]
+      ],
+      "worker_completion_seconds_at_required_level": 405,
+      "worker_completion_seconds_at_level_4": 135,
+      "source_reported_time_at_required_level_seconds": 420,
+      "source_reported_time_at_level_4_seconds": 120
     }
   ]
 }
