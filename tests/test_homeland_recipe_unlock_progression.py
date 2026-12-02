@@ -60,7 +60,7 @@ class TestHomelandRecipeUnlockProgression(unittest.TestCase):
     def test_mutation_and_power_modules_are_not_recipe_yield_modules(self):
         effects = {x["module"]: x for x in self.data["module_non_recipe_effects"]}
         self.assertIn("mutation", effects["Plant Research Module"]["classification"])
-        self.assertIn("not a base recipe-yield multiplier", effects["Plant Research Module"]["classification"])
+        self.assertIn("not a base recipe-output", effects["Plant Research Module"]["classification"])
         self.assertIn("E-mode", effects["Power Module"]["effect"])
         self.assertNotIn("Plant Research Module", {x["module"] for x in self.data["module_gates"]})
         self.assertNotIn("Power Module", {x["module"] for x in self.data["module_gates"]})
