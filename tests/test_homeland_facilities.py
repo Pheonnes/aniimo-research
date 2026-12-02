@@ -178,6 +178,17 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(bouncy["aniimotools_work_rate_table"]["required_level_3"], [30,45,60,180])
         self.assertEqual(self.data["worker_rules"]["work_rate_source_conflicts"][0]["status"], "CONFLICTING EVIDENCE")
 
+    def test_staffed_auxiliary_facilities_have_distinct_work_and_range(self):
+        heat = next(f for f in self.data["facilities"] if f["facility_id"] == "heat-furnace")
+        cooling = next(f for f in self.data["facilities"] if f["facility_id"] == "cooling-unit")
+        sunlamp = next(f for f in self.data["facilities"] if f["facility_id"] == "sunlamp")
+        generator = next(f for f in self.data["facilities"] if f["facility_id"] == "crackle-power-network")
+        self.assertEqual(heat["aniimotools_level_details"]["coverage"], "9×9")
+        self.assertEqual(cooling["aniimotools_level_details"]["work_type"], "Ice Lv.1–2 required")
+        self.assertEqual(sunlamp["aniimotools_level_details"]["available_work_forms"], 11)
+        self.assertEqual(generator["aniimotools_level_details"]["output_watts"], [600,800,1000,1200,1500])
+        self.assertTrue(heat["aniimotools_level_details"]["active_only_while_worker_assigned"])
+
 
 if __name__ == "__main__":
     unittest.main()
