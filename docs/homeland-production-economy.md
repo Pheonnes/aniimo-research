@@ -181,6 +181,38 @@ These resource facilities have no recipe ingredient input. Their main constraint
 
 Player assistance is not confirmed for these family-only steps and is excluded from their baseline completion-time calculations. Matching facility personality still gives +20% Aniimo work rate where supported: Instinctive at Dewy House, Nimble at Floral Windmill, Judicious at Nimbus Bed and Tidewhisper Sandcastle, Faithful at Starfall Hammock.
 
+## E-mode power and generator economics
+
+E-mode unlocks at RV12 with Power Module Lv1. It runs a supported facility without an assigned Aniimo, but it still needs a Lightning Aniimo on each Crackle Generator and Hauling Aniimo to move completed output. The 16 supported facilities are Mine, Well, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Joy Wheel Loom, Phonolfactory Table, Bouncy Brew Keg, Simmering Pot, Blazing Stove, Woodworking Bench, Chimney Kiln, Pickling Jar, Aniipod Maker and Dance Pad Polisher. Farmland, Woodland and leisure/resource facilities have no E-mode.
+
+Power draw:
+- Processing facilities: facility level × 15 W.
+- Mine, Well, Aniipod Maker and Dance Pad Polisher: facility level × 30 W.
+- A facility draws power only when a recipe is selected, it is switched on and it is in E-mode.
+- Connected facilities share the grid's total output; the supply rate is `min(1.2, generator output / active facility draw)`. If draw exceeds output, the grid slows below 100%.
+
+Crackle Generator progression:
+
+| Generator level | Power Module / RV gate | Output | Buy at level | Upgrade cost |
+| ---: | --- | ---: | ---: | ---: |
+| 1 | Module 1 / RV12 | 600 W | 21,000 | — |
+| 2 | Module 2 / RV14 | 800 W | 66,000 | 45,000 |
+| 3 | Module 3 / RV16 | 1,000 W | 186,000 | 120,000 |
+| 4 | Module 4 / RV18 | 1,200 W | 526,000 | 340,000 |
+| 5 | Module 5 / RV20 | 1,500 W | 1,246,000 | 720,000 |
+
+One Lightning Aniimo is required per generator. MOANIIMO reports that after the 12 November 2026 update a Lightning Lv3 Aniimo can produce the full Lv5 generator output; preserve this as dated evidence. Generator placement limits: 1 at RV12, 2 at RV15, 3 at RV18. Generator coverage is 11×11; Power Pole coverage is 7×7 and each pole costs 3,600 Home Coins. The exact RV-by-RV pole cap remains open.
+
+At 120% supply, total active facility draw must be no more than output ÷ 1.2: 500 W from a 600 W generator, about 833 W from 1,000 W, and 1,250 W from 1,500 W. For example, six Level5 processing facilities draw 450 W and can run at 120% from a 600 W generator; eight draw 600 W and run at 100%.
+
+E-mode timer model:
+- Required-level multiplier: Lv1 = 1.0, Lv2 = 1.25, Lv3 = 1.5.
+- E-mode base seconds = workload units ÷ required-level multiplier.
+- Actual E-mode seconds = base seconds ÷ grid supply rate.
+- Examples: 34 work / Lv2 = about 27 sec at 100%, 22.5 sec at 120%; 162 work / Lv3 = 108 sec / 90 sec; 900 Mine work / Lv1 = 900 sec / 750 sec; 1,800 Well work / Lv1 = 1,800 sec / 1,500 sec.
+
+E-mode ignores player assistance, Energizing Work Meal, weather and day/night. It frees the assigned Aniimo for another job, but its timer is not automatically faster than a higher-level worker: a worker one level above the requirement can be substantially faster. It is most useful where no suitable worker is available or where freeing a worker is more valuable than the extra grid capacity.
+
 ## Processing-chain examples
 
 **Wood Block → Densified Timber Component**
