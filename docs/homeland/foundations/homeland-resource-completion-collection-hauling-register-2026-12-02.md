@@ -451,3 +451,32 @@ Notion recipes: https://app.notion.com/p/42a201aef335818a9c7cd7d83b0442d3
 Notion timing: https://app.notion.com/p/42a201aef33581419825eb97568c5c6b
 
 Last updated: 2026-12-02.
+
+
+## 21. Crafting Table source reconciliation — 2026-12-02
+
+Current working inventory: **32 active formulas** (29 regular + three Magical Wonder Night formulas) plus **one archived Harvest Moon formula**, Harvest Platter.
+
+Source-native count reconciliation:
+- AniimoTools: 32 active formulas, including Magic Pumpkin Lantern, Memory Lantern and Glowfruit Lantern Set; excludes Harvest Platter from current count.
+- AniimoPlay: 33 rows = 32 active + archived Harvest Platter.
+- Aniiland: 32 rows = 31 active + archived Harvest Platter; its current table omits Glowfruit Lantern Set.
+
+Seasonal formula facility-tier discrepancies:
+- Magic Pumpkin Lantern and Memory Lantern: AniimoPlay/Aniiland Lv4 vs AniimoTools Level 1 section.
+- Glowfruit Lantern Set: AniimoPlay Lv5; AniimoTools Level 1 section; Aniiland omits it.
+Use AniimoPlay's Lv4/Lv5 tiers provisionally and retain the disagreements pending live-client verification.
+
+Premium Rose Freshener work ability: AniimoPlay/Aniiland Perfumery Lv2 vs AniimoTools Artisanship Lv2. Use Perfumery Lv2 provisionally on two-source agreement, verify live formula.
+
+Flowers in a Bottle Recipe Note acquisition remains unresolved: AniimoTools says Home Shop bot; earlier Recipe Note catalogue includes an unverified Dream Spark Exchange entry.
+
+Level 9 direct-purchase price is 4,473,320 Home Coins in AniimoTools/AniimoPlay; listed sequential upgrade costs sum to 5,924,320, a 1,451,000-coin discrepancy. Preserve both figures pending live Furniture Store verification.
+
+Dropbox Paper consolidated audit: https://www.dropbox.com/scl/fi/wb1cebir4e0xp5xmadnmm/Crafting-Table-Consolidated-Facility-Audit-2026-12-02.paper?rlkey=qm4rdima1ro4xkru4g8zxmikd&dl=0
+GitHub facility index: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/facilities/crafting-table.md
+Notion recipes: https://app.notion.com/p/42a201aef335812fb669c86815bb985d
+Notion upgrades: https://app.notion.com/p/42a201aef33581238ad2f54f9c4a1e74
+Notion timing: https://app.notion.com/p/42a201aef33581b3ac39c523e96be255
+
+Last updated: 2026-12-02.
