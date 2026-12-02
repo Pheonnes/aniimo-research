@@ -266,3 +266,12 @@ The complete placement series is supported by Aniiland Planner 3.1.7 (reviewed 2
 Do not equate max placements with actual owned/placed plots or simultaneous production. Facility level, recipe, workers, food/energy, inputs, climate, sunlight, power and hauling can bind first.
 
 Sources: [Aniiland facility unlocks](https://aniiland.pages.dev/field-library/facility-unlocks); [AniimoGuide RV levels](https://aniimoguide.com/homeland/rv-levels); [Aniimoplay RV levels](https://aniimoplay.com/homeland/rv-levels); [AniimoTools RV levels](https://aniimotools.dev/systems/homeland/rv-levels/).
+
+
+### RV plot-capacity and worker-capacity distinction — 2026-12-02
+
+The RV1–RV22 capacity series has been cross-checked against the early-game production model. Plot count is not worker count and does not guarantee active production. AniimoVerse's Nov 14 free-player guide says RV2 raises Home Aniimo capacity to 8, and a Farmland plot draws on four of the five early job roles: Grass (sowing), Water (watering), Dark (harvesting), Earth (reclaiming) and Hauling (warehouse transfer). One Aniimo can carry multiple abilities, so do not multiply the number of plots by four and infer four separate workers per plot. Ability coverage, concurrent task availability, food/energy and storage/hauling all affect throughput. The same guide warns that a facility with no worker assigned produces nothing while still consuming placement capacity.
+
+A source-internal Woodland discrepancy was also found. AniimoGuide's Woodland detail page says “How many you can place RV 1: 3”, but the same page says Woodland unlocks at RV2, its RV1–22 capacity table marks Woodland unavailable at RV1 and gives 3 at RV2, and Aniiland's full table agrees. Use RV2=3; retain the RV1:3 wording as a likely page indexing/label error. Do not propagate the isolated line as an RV1 unlock.
+
+Sources: [AniimoVerse Homeland priorities](https://www.aniimoverse.com/guides/homeland-priorities); [AniimoGuide Woodland detail](https://aniimoguide.com/homeland/facilities/woodland); [AniimoGuide RV levels](https://aniimoguide.com/homeland/rv-levels); [Aniiland facility counts](https://aniiland.pages.dev/field-library/facility-unlocks).
