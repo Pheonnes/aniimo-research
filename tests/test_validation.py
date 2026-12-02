@@ -43,7 +43,7 @@ class RepositoryDataTests(unittest.TestCase):
             counts["base_forms_reported"] + counts["variant_forms_reported"],
             counts["expanded_catalogue_reported"],
         )
-        self.assertNotIn("guide_only_records_reported", counts.values())
+        self.assertNotEqual(\n            counts["base_forms_reported"] + counts["variant_forms_reported"] + counts["guide_only_records_reported"],\n            counts["expanded_catalogue_reported"],\n        )
 
     def test_patch_unknowns_remain_explicitly_null(self):
         data = json.loads((ROOT / "data/patch-history.json").read_text(encoding="utf-8"))
