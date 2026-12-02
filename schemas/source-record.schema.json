@@ -7,7 +7,7 @@
   "properties": {
     "source_id": {"type": "string", "minLength": 1},
     "url": {"type": "string", "format": "uri"},
-    "source_type": {"enum": ["official_notice", "official_client", "official_mail", "community_database", "community_guide", "player_report", "project_archive"]},
+    "source_type": {"enum": ["official_notice", "official_client", "official_mail", "community_database", "community_guide", "community_map", "player_report", "project_archive"]},
     "accessed_on": {"type": "string", "format": "date"},
     "game_version": {"type": ["string", "null"]},
     "published_on": {"type": ["string", "null"], "format": "date"},
