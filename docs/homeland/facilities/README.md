@@ -5,6 +5,9 @@
 
 Facility index only. Each facility gets an overview plus focused records for independently changing data domains.
 
+## Resource lifecycle and delivery
+- [Homeland resource completion, collection & RV storage master register](../foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md) — all 23 producers, crop/Mine output baselines, stock caps, production stages, hauling and validation gates.
+
 ## Materials production
 - [Farmland](farmland.md) — [upgrades](farmland/upgrades.md) · [crop recipes](farmland/recipes.md) · [watering/timing](farmland/watering-timing.md)
 - [Mine](mine.md) — [upgrades](mine/upgrades.md) · [outputs/byproducts](mine/outputs.md) · [timing/staffing](mine/timing-staffing.md)
