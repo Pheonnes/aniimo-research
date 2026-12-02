@@ -226,3 +226,20 @@ AniimoTools and AniimoPlay list 16 current Phonolfactory Table recipe identities
 Combined station-level method-row gap localization is now 22 of 83 (Blazing Stove 10 + Bouncy Brew Keg 6 + Phonolfactory Table 6); 61 remain unresolved. HPF-1A remains ACTIVE and no A–G exit gate is promoted to COMPLETE.
 
 Last updated: 2026-12-02.
+
+
+## Current HPF-1A source-row reconciliation checkpoint — 2026-12-02
+
+Net method-row difference localized: **26 of 83**; **57 remain unresolved**. Station contributions:
+- Blazing Stove: 10
+- Bouncy Brew Keg: 6
+- Pickling Jar: 2
+- Jukebox Dryer: 4
+- Joy Wheel Loom: 2
+- Tidewhisper Sandcastle: 2
+
+Separate from net count differences, symmetric identity conflicts remain: Simmering Pot 4 method rows, Claw Game Cooker 4, Pickling Jar 6. Phonolfactory Table's three Level 7 formulas are not counted as net omissions because AniimoCamp's station grouping implies 16 records but its captured text exposes only 13; a complete source export is needed. Crafting Table's partial station text is also not counted without a full row manifest.
+
+HPF-1A remains ACTIVE with 0/7 fully closed exit gates. Gate B remains open; this is measurable partial reconciliation, not completion.
+
+Last updated: 2026-12-02.
