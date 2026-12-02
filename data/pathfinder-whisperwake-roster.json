@@ -1,0 +1,605 @@
+{
+  "dataset_id": "whisperwake-pathfinder-roster-pre-2026-11-26",
+  "status": "PARTIALLY VERIFIED",
+  "snapshot_date": "2026-11-02",
+  "current_after_2026_11_26": "BLOCKED",
+  "scope_note": "This is a pre-November-26 community-guide snapshot. Do not use its levels as current post-patch values. Coordinates are world coordinates from the source. Kiko has two battle locations; Tito requires a prior item hand-in. The 14 named trainers are not proven to map one-to-one to the 13 Pathfinder Challenge marker category.",
+  "sources": [
+    {
+      "source_id": "moaniimo-whisperwake-pathfinders-2026-11-02",
+      "url": "https://aniimo.kr/en/systems/wave-isles-adventurers-2026-11-02",
+      "source_type": "community_guide",
+      "accessed_on": "2026-12-01",
+      "published_on": "2026-11-02",
+      "game_version": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": [
+        "14 Whisperwake Pathfinder names and coordinates",
+        "Round 1 and Round 2 levels",
+        "Round 1 and Round 2 deployed Aniimo",
+        "Round 2 battle effects and recommended elements",
+        "first-clear reward groups",
+        "unlock conditions for Tito and Kiko"
+      ],
+      "limitations": "Community guide, not client-verified; pre-November-26 snapshot. No trainer-by-trainer post-patch changes supplied."
+    },
+    {
+      "source_id": "senseos-whisperwake-map",
+      "url": "https://senseos.gg/wiki/aniimo/interactive-map/",
+      "source_type": "community_map",
+      "accessed_on": "2026-12-01",
+      "game_version": null,
+      "status": "PARTIALLY VERIFIED",
+      "supports": [
+        "13 Pathfinder Challenge markers",
+        "2 separate Elite Challenge markers"
+      ],
+      "limitations": "Map layer marker count is not equivalent to named trainer count; exact marker-to-trainer matching remains unresolved."
+    }
+  ],
+  "marker_reconciliation": {
+    "named_trainers": 14,
+    "pathfinder_challenge_markers": 13,
+    "elite_challenge_markers": 2,
+    "difference": 1,
+    "status": "CONFLICTING EVIDENCE",
+    "known_complications": [
+      "Kiko Round 1 and Round 2 occur at different coordinates.",
+      "Tito's Pathfinder challenge appears at a separate leaf location after an Incredible Egg hand-in.",
+      "Tito and Kiko are described as missing from their marked spots until unlock conditions are completed."
+    ],
+    "conclusion": "Do not infer a missing trainer or a one-to-one marker mapping from the counts alone. Reconcile exact marker coordinates and conditional visibility."
+  },
+  "trainers": [
+    {
+      "name": "Kiko",
+      "designation": "Rookie Island Patroller",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          1923.9,
+          -1304.2
+        ],
+        [
+          2321.9,
+          -1113.8
+        ]
+      ],
+      "round_levels": [
+        61,
+        67
+      ],
+      "round1_team": [
+        "Reefish",
+        "Coinwisp",
+        "Popapus",
+        "Bubbeep"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "round2_team": [
+        "Coraliz",
+        "Pouchwisp",
+        "Gachapus",
+        "Glameep"
+      ],
+      "round2_effect": "Lightning-Fast Combo: Aniimo ATK Speed +100%",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "unlock_condition": "Talk to Kiko at 1919.8, -1304.6; attack/push the shell-shaped object to rescue Coinwisp; challenge Round 1 at 1923.9, -1304.2; Round 2 appears at 2321.9, -1113.8.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Orso",
+      "designation": "Walking Map",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          2369.1,
+          -1301.5
+        ]
+      ],
+      "round_levels": [
+        64,
+        69
+      ],
+      "round1_team": [
+        "Bubbeep",
+        "Pouchwisp",
+        "Luminelle"
+      ],
+      "round1_recommended_elements": [
+        "Ice",
+        "Wind"
+      ],
+      "round2_team": [
+        "Glameep",
+        "Pouchwisp",
+        "Luminelle",
+        "Gachapus"
+      ],
+      "round2_effect": "Healing Momentum: healing effectiveness +50%; party damage +3% for every 1000 HP restored",
+      "round2_recommended_elements": [
+        "Ice",
+        "Lightning",
+        "Wind"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Kaliga",
+      "designation": "Mischief Sprite",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          2162.9,
+          -978.7
+        ]
+      ],
+      "round_levels": [
+        65,
+        71
+      ],
+      "round1_team": [
+        "Gachapus",
+        "Ekrim",
+        "Pouchwisp"
+      ],
+      "round1_recommended_elements": [
+        "Wind",
+        "Light"
+      ],
+      "round2_team": [
+        "Gachapus",
+        "Ekrim",
+        "Pouchwisp",
+        "Mesmerowl"
+      ],
+      "round2_effect": "High-Power Overload: Skill Damage +50%; Energy recovery rate -50%",
+      "round2_recommended_elements": [
+        "Light",
+        "Lightning",
+        "Wind"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Fina",
+      "designation": "Treasure Seeker",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          1852.4,
+          -823.9
+        ]
+      ],
+      "round_levels": [
+        63,
+        68
+      ],
+      "round1_team": [
+        "Bubbeep",
+        "Coraliz",
+        "Dewple",
+        "Scrubbit"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "round2_team": [
+        "Glameep",
+        "Coraliz",
+        "Dewple",
+        "Scrubbit"
+      ],
+      "round2_effect": "Power of the Tides: damage taken +5% for each Water Debuff stack",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Nicoletta",
+      "designation": "Stormwatcher",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          2301.9,
+          -1434.2
+        ]
+      ],
+      "round_levels": [
+        68,
+        73
+      ],
+      "round1_team": [
+        "Sherro",
+        "Jeburst",
+        "Glameep"
+      ],
+      "round1_recommended_elements": [
+        "Ice",
+        "Grass",
+        "Lightning"
+      ],
+      "round2_team": [
+        "Sherro",
+        "Jeburst",
+        "Glameep",
+        "Dewple"
+      ],
+      "round2_effect": "Thunder Zone: lightning strikes randomly across the arena",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "unlock_condition": "Appears during storms, according to the guide/map note.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Challenge Robot 1",
+      "designation": "Challenge Robot 1",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          1782.1,
+          -874.9
+        ]
+      ],
+      "round_levels": [
+        64,
+        69
+      ],
+      "round1_team": [
+        "Hypnyto"
+      ],
+      "round1_recommended_elements": [],
+      "round2_team": [
+        "Hypnyto",
+        "Ekrim",
+        "Eklue",
+        "Mesmerowl"
+      ],
+      "round2_effect": "Controlled Vulnerability: damage taken +50% while controlled",
+      "round2_recommended_elements": [
+        "Light",
+        "Lightning"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Challenge Robot 2",
+      "designation": "Challenge Robot 2",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          1784,
+          -857.8
+        ]
+      ],
+      "round_levels": [
+        69,
+        74
+      ],
+      "round1_team": [
+        "Glameep",
+        "Pouchwisp",
+        "Jeburst",
+        "Royalby"
+      ],
+      "round1_recommended_elements": [
+        "Wind",
+        "Light"
+      ],
+      "round2_team": [
+        "Glameep",
+        "Pouchwisp",
+        "Jeburst",
+        "Royalby"
+      ],
+      "round2_effect": "Biding Your Time: starting damage dealt is reduced by 90%; each allied Ultimate increases team damage by 50%",
+      "round2_recommended_elements": [
+        "Wind",
+        "Light",
+        "Grass"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Antara",
+      "designation": "Brood Queen",
+      "region": "Crescent Bay",
+      "coordinates": [
+        [
+          1948.7,
+          -1024.5
+        ]
+      ],
+      "round_levels": [
+        64,
+        75
+      ],
+      "round1_team": [
+        "Royalby Antara",
+        "Buffby",
+        "Glameep"
+      ],
+      "round1_recommended_elements": [
+        "Lightning",
+        "Light"
+      ],
+      "round2_team": [
+        "Royalby Antara",
+        "Buffby",
+        "Buffby",
+        "Glameep"
+      ],
+      "round2_effect": "Biding Your Time: starting damage dealt is reduced by 90%; each allied Ultimate increases team damage by 50%",
+      "round2_recommended_elements": [
+        "Lightning",
+        "Light"
+      ],
+      "unlock_condition": "Challenge opens after completing a quest; guide does not identify it in this table.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Ruggero",
+      "designation": "Wavebreaker Champ",
+      "region": "Wildwater Gorge",
+      "coordinates": [
+        [
+          944.4,
+          -1693.6
+        ]
+      ],
+      "round_levels": [
+        70,
+        75
+      ],
+      "round1_team": [
+        "Jabster",
+        "Squashel",
+        "Dewple",
+        "Sugarslime"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "round2_team": [
+        "Jabster",
+        "Squashel",
+        "Dewple",
+        "Sugarslime"
+      ],
+      "round2_effect": "Deepening Hardship: control-effect duration +100%; damage taken +50% while controlled",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Sandro",
+      "designation": "Wavehopper Kid",
+      "region": "Wildwater Gorge",
+      "coordinates": [
+        [
+          939.1,
+          -1911.4
+        ]
+      ],
+      "round_levels": [
+        68,
+        73
+      ],
+      "round1_team": [
+        "Saws",
+        "Jeglid",
+        "Scrubbit"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "round2_team": [
+        "Whirlbite",
+        "Jeburst",
+        "Dewple",
+        "Mesmerowl"
+      ],
+      "round2_effect": "Wave Treader: movement speed +40% while the target has more than 10 Water Debuff stacks",
+      "round2_recommended_elements": [
+        "Lightning",
+        "Grass",
+        "Ice"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Tito",
+      "designation": "Captain Bug",
+      "region": "Rosy Mirelands",
+      "coordinates": [
+        [
+          1134,
+          -1513.2
+        ]
+      ],
+      "round_levels": [
+        66,
+        71
+      ],
+      "round1_team": [
+        "Buffby",
+        "Royalby",
+        "Ignitis"
+      ],
+      "round1_recommended_elements": [
+        "Light",
+        "Lightning"
+      ],
+      "round2_team": [
+        "Buffby",
+        "Royalby",
+        "Ignitis",
+        "Sugartini"
+      ],
+      "round2_effect": "High-Power Overload: Skill Damage +50%; Energy recovery rate -50%",
+      "round2_recommended_elements": [
+        "Light",
+        "Lightning"
+      ],
+      "unlock_condition": "Talk to Tito in Mirrorsea Village at 1958.5, -1073.0 and hand over one Incredible Egg; challenge appears on the large leaf at 1134.0, -1513.2.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Phoebe",
+      "designation": "Sweet Ice Cream",
+      "region": "Rosy Mirelands",
+      "coordinates": [
+        [
+          1076.4,
+          -1617.8
+        ]
+      ],
+      "round_levels": [
+        67,
+        72
+      ],
+      "round1_team": [
+        "Sugarslime",
+        "Crocobask",
+        "Jabster"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Ice"
+      ],
+      "round2_team": [
+        "Sugarslime",
+        "Crocobask",
+        "Jabster",
+        "Buffby"
+      ],
+      "round2_effect": "Biding Your Time: starting damage dealt is reduced by 90%; each allied Ultimate increases team damage by 50%",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "unlock_condition": "Appears during the day, according to the guide/map note.",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Renato",
+      "designation": "Waterfallwatcher",
+      "region": "Cloudreach Falls",
+      "coordinates": [
+        [
+          1017.2,
+          -2390.6
+        ]
+      ],
+      "round_levels": [
+        72,
+        75
+      ],
+      "round1_team": [
+        "Jeburst",
+        "Dewple",
+        "Whirlbite"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "round2_team": [
+        "Jeburst",
+        "Dewple",
+        "Whirlbite",
+        "Sugarslime"
+      ],
+      "round2_effect": "Drizzle: deployed Aniimo gains one Water Debuff stack every 2s; Water damage and BREAK efficiency +20%",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "name": "Jieke",
+      "designation": "Gacha Courier",
+      "region": "Cloudreach Falls",
+      "coordinates": [
+        [
+          1170.2,
+          -2470.8
+        ]
+      ],
+      "round_levels": [
+        67,
+        75
+      ],
+      "round1_team": [
+        "Gachapus",
+        "Jabster",
+        "Whirlbite"
+      ],
+      "round1_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "round2_team": [
+        "Gachapus",
+        "Jabster",
+        "Whirlbite",
+        "Jeburst"
+      ],
+      "round2_effect": "Lucky Bonus: when Jieke's Gachapus leaves Jackpot status, it gains a random Buff",
+      "round2_recommended_elements": [
+        "Grass",
+        "Lightning",
+        "Ice"
+      ],
+      "status": "PARTIALLY VERIFIED"
+    }
+  ],
+  "first_clear_rewards": {
+    "regular_12": {
+      "round1": "Safaris 500; Whisperwake Isles Dewdrop Crystal 40; Star Dust 3; Common Held Item Core 2; Credits 50,000",
+      "round2": "Sparkling Crystal 20; Star Shard 4; Growth Fruit 5; Credits 50,000"
+    },
+    "antara_and_jieke": {
+      "round1": "Safaris 800; Flux Crystal 3; Starcryst Essence 1; Common Held Item Core 4; Credits 50,000",
+      "round2": "Echoes of the Sea 2; Sparkling Crystal 50; Starcryst Essence 2; Advanced Held Item Core 2; Credits 50,000"
+    },
+    "status": "PARTIALLY VERIFIED"
+  },
+  "post_november_26_update": {
+    "official_notice": "Some Pathfinder Challenges in Whisperwake Isles had their levels and difficulty lowered.",
+    "affected_trainers": null,
+    "revised_round_levels": null,
+    "revised_teams": null,
+    "revised_effects": null,
+    "status": "BLOCKED",
+    "reason": "The official November 26 notice does not identify individual trainers or replacement levels. No reliable post-patch trainer-by-trainer source or client screenshots have been found."
+  }
+}
