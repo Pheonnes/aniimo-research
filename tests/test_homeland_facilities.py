@@ -145,6 +145,25 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(jobs["rows_with_one_or_more_job_fields"] + jobs["rows_with_dash_job_field"], 263)
         self.assertEqual(jobs["rows_with_one_or_more_job_fields"] + jobs["extra_memberships_from_multi_job_rows"], 215)
 
+    def test_aniimotools_station_census_and_recipe_counts_are_separate(self):
+        scope = self.data["aniimotools_station_scope"]
+        counts = self.data["recipe_count_context"]
+        self.assertEqual(scope["staffed_stations"], 27)
+        self.assertEqual(counts["aniimotools_facility_recipe_rows"], 254)
+        self.assertEqual(sum(counts["aniimotools_by_facility"].values()), 254)
+        self.assertIn("Storage Unit", self.data["scope_reconciliation"]["source_membership"]["aniimotools"]["omitted_from_27_station_list"])
+
+    def test_aniimotools_confirms_work_types_omitted_by_metabot(self):
+        farmland = next(f for f in self.data["facilities"] if f["facility_id"] == "farmland")
+        woodland = next(f for f in self.data["facilities"] if f["facility_id"] == "woodland")
+        well = next(f for f in self.data["facilities"] if f["facility_id"] == "well")
+        phono = next(f for f in self.data["facilities"] if f["facility_id"] == "phonolfactory-table")
+        self.assertEqual({x["work_type"] for x in farmland["aniimotools_work_type_levels"]}, {"Grass","Water","Earth","Dark"})
+        self.assertEqual({x["work_type"] for x in woodland["aniimotools_work_type_levels"]}, {"Grass","Water","Earth","Dark"})
+        self.assertEqual(well["aniimotools_work_type_levels"][0]["work_type"], "Water")
+        self.assertEqual(phono["aniimotools_work_type_levels"][0]["work_type"], "Perfumery")
+        self.assertEqual(woodland["byproducts"][0]["item"], "Wood Block")
+
 
 if __name__ == "__main__":
     unittest.main()
