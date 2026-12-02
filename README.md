@@ -31,6 +31,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [HPF-1A canonical recipe catalogue & dependency graph milestone](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
 - [HPF-1B primary resource systems catalogue & yield baselines](docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md)
 - [Primary resource systems source-native manifests](docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
+- [Primary resource co-output classification correction — Woodland and Mine](docs/homeland/foundations/primary-resource-co-output-classification-correction-2026-12-02.md). Wood Block and Mineral Sand are co-outputs of the same resource batches, not separate timed jobs; calculations unchanged, graph semantics corrected.
 - [HPF-1 source reconciliation and first dependency cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
