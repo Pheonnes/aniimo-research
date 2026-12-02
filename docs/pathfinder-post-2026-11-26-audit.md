@@ -60,3 +60,20 @@ Structured audit: `data/pathfinder-whisperwake-postpatch-audit.json`.
 2. AniimoGuide Pathfinder Challenge catalogue (2026-11-02): https://aniimoguide.com/pathfinder-challenge
 3. MOANIIMO Pathfinder Challenge level scaling (2026-11-05): https://aniimo.kr/en/systems/adventurer-challenge-level-2026-11-05
 4. Daily Aniimo Pathfinder Challenges (2026-11-14): https://dailyaniimo.com/guides/pathfinder-challenges
+
+
+## Current map-marker cross-check — 2026-11-30 client extraction
+
+A newer source is available than the pre-patch trainer catalogues: [AniimoGuide's Whisperwake Isles guide](https://aniimo.guide/en/guides/whisperwake-isles-what-to-do), updated 2026-11-30, says its 1.1 map markers were extracted from client files on November 30 and counted within each zone boundary. It reports **13 Pathfinder Challenge markers** distributed as:
+
+| Zone | Pathfinder Challenge markers |
+| --- | ---: |
+| Crescent Bay | 8 |
+| Rosy Mirelands | 2 |
+| Wildwater Gorge | 2 |
+| Cloudreach Falls | 1 |
+| **Total** | **13** |
+
+This independently corroborates the map-marker total previously found on Senseos and AniimoWiki. It does not list trainer identities or revised challenge levels, teams, effects or rewards. The 14 named encounters remain a pre-November-26 community roster. The count mismatch is therefore still **CONFLICTING EVIDENCE**, but the 13-marker side now has a current 1.1 client-file cross-check. Kiko's two locations and conditional visibility of Tito/Nicoletta/Phoebe remain hypotheses, not a proven mapping.
+
+The official November 26 notice still does not name the trainers whose challenge levels/difficulty changed. The post-patch trainer-specific dataset remains **BLOCKED**; do not copy pre-patch values forward.

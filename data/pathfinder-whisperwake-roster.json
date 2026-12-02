@@ -50,6 +50,21 @@
         "Arena effects, recommended elements and first-clear rewards"
       ],
       "limitations": "Pre-November-26 snapshot. It corroborates the historical 14-trainer roster and baseline mechanics only; it cannot establish post-patch trainer-specific changes."
+    },
+    {
+      "source_id": "aniimo-guide-whisperwake-map-2026-11-30",
+      "url": "https://aniimo.guide/en/guides/whisperwake-isles-what-to-do",
+      "source_type": "community_guide",
+      "published_on": "2026-11-30",
+      "accessed_on": "2026-12-02",
+      "game_version": "1.1",
+      "status": "PARTIALLY VERIFIED",
+      "supports": [
+        "13 Pathfinder Challenge map markers in the current Whisperwake Isles client-file map",
+        "Per-zone distribution: Crescent Bay 8; Rosy Mirelands 2; Wildwater Gorge 2; Cloudreach Falls 1",
+        "Marker counts were extracted from 1.1 client map files on 2026-11-30 and counted within each zone boundary"
+      ],
+      "limitations": "This is a map-marker count, not a named-trainer list. It does not identify which of the 14 pre-patch named encounters map to each marker, and it supplies no trainer-by-trainer post-November-26 round levels, teams, effects or rewards."
     }
   ],
   "marker_reconciliation": {
@@ -63,18 +78,33 @@
       "Tito's Pathfinder challenge appears at a separate leaf location after an Incredible Egg hand-in.",
       "Tito and Kiko are described as missing from their marked spots until unlock conditions are completed."
     ],
-    "conclusion": "Do not infer a missing trainer or a one-to-one marker mapping from the counts alone. Reconcile exact marker coordinates and conditional visibility.",
+    "conclusion": "The 13-marker count is now independently corroborated by Senseos, AniimoWiki and a 2026-11-30 client-file map guide (8/2/2/1 by zone). The 14 named encounters remain a separate pre-patch trainer roster. Kiko's two coordinates, Tito's item-gated appearance, and weather/time conditions for Nicoletta/Phoebe remain possible contributors, but no exact marker-to-trainer mapping is proven. Do not delete a trainer or force a one-to-one mapping.",
     "independent_trainer_count_crosscheck": {
       "aniimoguide_whisperwake_category_count": 14,
       "aniimoguide_published_on": "2026-11-02",
       "named_roster_count": 14,
       "map_marker_counts": {
         "senseos_pathfinder_challenge": 13,
-        "aniimowiki_pathfinder_challenge": 13
+        "aniimowiki_pathfinder_challenge": 13,
+        "aniimo_guide_2026_11_30_pathfinder_challenge": 13
       },
       "elite_markers": 2,
-      "interpretation": "The guide independently confirms a 14-entry Whisperwake category and the structured roster contains 14 named trainers. Two interactive maps expose 13 Pathfinder Challenge markers plus two Elite markers. This is a marker-layer versus named-encounter count mismatch, not evidence that the 14th trainer should be deleted. Conditional visibility, duplicate locations and marker taxonomy remain possible but unproven explanations.",
+      "interpretation": "The guide independently confirms a 14-entry Whisperwake category and the structured roster contains 14 named trainers. Two interactive maps expose 13 Pathfinder Challenge markers plus two Elite markers. This is a marker-layer versus named-encounter count mismatch, not evidence that the 14th trainer should be deleted. Conditional visibility, duplicate locations and marker taxonomy remain possible but unproven explanations. A 2026-11-30 client-file map guide independently reports the same 13 marker total, distributed 8/2/2/1 across Crescent Bay, Rosy Mirelands, Wildwater Gorge and Cloudreach Falls; this strengthens the marker count but still does not identify the 14th named encounter or establish a one-to-one mapping.",
       "status": "CONFLICTING EVIDENCE"
+    },
+    "independent_map_count_crosscheck": {
+      "source_id": "aniimo-guide-whisperwake-map-2026-11-30",
+      "snapshot_date": "2026-11-30",
+      "game_version": "1.1",
+      "map_pathfinder_challenge_markers": 13,
+      "distribution": {
+        "Crescent Bay": 8,
+        "Rosy Mirelands": 2,
+        "Wildwater Gorge": 2,
+        "Cloudreach Falls": 1
+      },
+      "status": "PARTIALLY VERIFIED",
+      "interpretation": "The 30-Nov client-file extraction independently confirms the 13 map-marker total and per-zone distribution. It does not reconcile those markers with the 14 pre-patch named trainer encounters."
     }
   },
   "trainers": [

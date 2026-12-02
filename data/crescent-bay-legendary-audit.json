@@ -19,7 +19,7 @@
     ]
   },
   "legendary_challenge_audit": {
-    "community_guide_claim": "Aniimo badge guide describes the Legendary regional badge as requiring completion of the area's three Legendary challenges.",
+    "community_guide_claim": "The Dreamfoam Ode Legendary badge is shown as requiring the Gold Crescent Glow badge plus completion of Crescent Bay's three Legendary challenges. The guide states that the individual challenge names are shown on the in-game badge detail page. These three challenges are a sub-detail of unlocking the Legendary Crescent Glow badge, not a replacement for Dreamfoam Ode's four separate top-level requirements.",
     "individual_challenge_count_reported": 3,
     "individual_challenges_identified": 0,
     "names": [],
@@ -28,7 +28,12 @@
     "mechanics": [],
     "rewards": [],
     "status": "BLOCKED",
-    "reason": "Sources checked expose the Dreamfoam Ode badge requirements and the prerequisite to unlock the Legendary Crescent Glow badge, but do not enumerate the three individual challenge names or their objectives. Do not infer those challenge details from the badge requirements."
+    "reason": "A badge guide compiled from the 2026-10-30 client-data build identifies three Crescent Bay Legendary challenges and says their individual names are shown on the in-game badge detail page. The four Dreamfoam Ode requirements remain separate top-level conditions; the three challenges sit within the requirement to unlock the Legendary Crescent Glow badge. Public text/data inspected here still does not enumerate the individual names, objectives, enemy teams, mechanics or rewards. Keep those details BLOCKED rather than infer them from the four badge requirements.",
+    "count_evidence_status": "PARTIALLY VERIFIED",
+    "count_evidence_sources": [
+      "sargeeva-aniimo-badges-dreamfoam-2026-10-30"
+    ],
+    "next_evidence_needed": "Capture the in-game Dreamfoam Ode / Legendary Crescent Glow detail card and each of its three Legendary challenge cards, including name, objective text, enemy team, level, modifier, reward and unlock condition."
   },
   "crescent_bay_collection_context": {
     "region_level_range": "54-59",
@@ -81,6 +86,19 @@
         "Crescent Bay listed forms, levels, badge requirements and collection context"
       ],
       "accessed_on": "2026-12-02"
+    },
+    {
+      "source_id": "sargeeva-aniimo-badges-dreamfoam-2026-10-30",
+      "url": "https://github.com/sargeeva/aniimo-guides/blob/main/badges/index.html",
+      "source_type": "community_guide",
+      "snapshot_date": "2026-10-30",
+      "accessed_on": "2026-12-02",
+      "supports": [
+        "Dreamfoam Ode is the Legendary tier for Crescent Bay badge group (badge ID 102014)",
+        "Its how-to field says to unlock the Gold badge and complete Crescent Bay's three Legendary challenges",
+        "The public guide explicitly says the badge detail page lists the individual challenge names in game"
+      ],
+      "limitations": "The public HTML/embedded badge data provides the count and directs users to the in-game detail page, but does not expose the three individual challenge names, objectives, teams, mechanics or rewards. The guide notes its data is from the 2026-10-30 game build."
     }
   ],
   "next_actions": [

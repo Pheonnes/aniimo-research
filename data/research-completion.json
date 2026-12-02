@@ -72,12 +72,12 @@
     {
       "workstream": "Whisperwake Pathfinder",
       "status": "PARTIALLY VERIFIED",
-      "evidence": "14 named Whisperwake trainer entries and pre-patch Round 1/Round 2 teams, levels, arena effects, elements and rewards are documented. AniimoGuide's Nov 2 guide independently confirms 14 Whisperwake entries. SenseOS and AniimoWiki each show 13 Pathfinder Challenge markers plus 2 Elite markers. Official Nov 26 notice confirms some Whisperwake Pathfinder Challenges were lowered but names/revised values are not published; post-patch trainer-level mapping remains BLOCKED."
+      "evidence": "14 named trainer entries and pre-patch Round 1/Round 2 teams, levels, effects and reward groups remain documented as historical community evidence. New 2026-11-30 client-file map guide independently confirms 13 Pathfinder Challenge markers distributed Crescent Bay 8, Rosy Mirelands 2, Wildwater Gorge 2, Cloudreach Falls 1. This strengthens the 13-marker count but does not map the 14 named encounters to markers. Official patch says some levels/difficulty changed; trainer-specific post-patch values remain BLOCKED."
     },
     {
       "workstream": "Crescent Bay Legendary challenges",
       "status": "PARTIALLY VERIFIED",
-      "evidence": "Dreamfoam Ode prerequisites documented; individual challenge identities/objectives not exposed in sources checked."
+      "evidence": "Dreamfoam Ode's four top-level requirements remain separate. A 2026-10-30 badge guide's Dreamfoam Ode entry says to unlock Gold Crescent Glow and complete Crescent Bay's three Legendary challenges; it notes the individual challenge names are on the in-game detail card. The count of three is PARTIALLY VERIFIED; names, objectives, teams, mechanics and rewards remain BLOCKED pending the card."
     },
     {
       "workstream": "Homeland economy and recipes",

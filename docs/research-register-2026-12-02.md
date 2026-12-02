@@ -272,3 +272,23 @@ Sources:
 3. [AniimoGuide — Gachapus](https://aniimoguide.com/aniidex/gachapus) (build 1.1.3846247; updated 2026-10-29; accessed 2026-12-02).
 4. [AniimoVerse — Gachapus](https://www.aniimoverse.com/aniilog/gachapus) (accessed 2026-12-02).
 5. [Aniimo.cc — historical Gachapus snapshot](https://aniimo.cc/aniimo/gachapus) (2026-09-21 snapshot; accessed 2026-12-02).
+
+
+## Whisperwake marker and Crescent Bay Legendary challenge cross-check — 2026-12-02
+
+### Pathfinder marker count
+
+A newer [AniimoGuide Whisperwake Isles map guide](https://aniimo.guide/en/guides/whisperwake-isles-what-to-do), updated 2026-11-30, says its 1.1 map markers were extracted from client files on November 30 and counted inside each zone boundary. It reports **13 Pathfinder Challenge markers**: Crescent Bay 8, Rosy Mirelands 2, Wildwater Gorge 2, Cloudreach Falls 1. This independently corroborates the 13-marker total previously present in Senseos/AniimoWiki map layers.
+
+The 14 named trainer entries remain a separate pre-November-26 community roster. The newer map source does not map markers to names or publish revised trainer values. Kiko's two locations and conditional visibility of Tito, Nicoletta and Phoebe remain possible explanations, not established mappings. Marker reconciliation remains **CONFLICTING EVIDENCE**; post-patch trainer-specific levels/teams/effects/rewards remain **BLOCKED**.
+
+### Crescent Bay's three Legendary challenges
+
+The [Sargeeva Aniimo badge guide](https://github.com/sargeeva/aniimo-guides/blob/main/badges/index.html), whose embedded badge data identifies the Dreamfoam Ode entry as badge ID 102014 and notes a 2026-10-30 game-data snapshot, says: unlock the Gold Crescent Glow badge, then complete Crescent Bay's **three Legendary challenges**; the individual names are listed on the in-game badge detail page.
+
+This confirms the count of three at PARTIALLY VERIFIED quality, but not the individual names or objectives. The four top-level Dreamfoam Ode requirements remain separate: the three challenges are nested within the first requirement (unlock the Legendary Crescent Glow badge); they are not the other three badge requirements. Individual challenge names, objectives, enemy teams, levels, modifiers and rewards remain **BLOCKED** pending the in-game detail cards.
+
+Sources:
+- [AniimoGuide — Whisperwake Isles, updated 2026-11-30](https://aniimo.guide/en/guides/whisperwake-isles-what-to-do) (1.1 client-file map extraction dated 2026-11-30).
+- [Sargeeva — Aniimo badge guide source data](https://github.com/sargeeva/aniimo-guides/blob/main/badges/index.html) (badge data from 2026-10-30 build).
+- [Official Nov 26 update notice](https://www.aniimo.com/newslist/detail/100312) (published 2026-11-23; deployed 2026-11-26).

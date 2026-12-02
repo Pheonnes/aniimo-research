@@ -19,14 +19,29 @@
     "snapshot_window": "2026-11-02 through 2026-11-14",
     "named_trainers": 14,
     "regular_whisperwake_trainers": 12,
-    "fixed_level_special_trainers": ["Antara", "Jieke"],
+    "fixed_level_special_trainers": [
+      "Antara",
+      "Jieke"
+    ],
     "regular_trainer_round_level_ranges_at_trailblazer_i": {
-      "round_1": [61, 72],
-      "round_2": [67, 75]
+      "round_1": [
+        61,
+        72
+      ],
+      "round_2": [
+        67,
+        75
+      ]
     },
     "trailblazer_ii_ranges": {
-      "round_1": [63, 72],
-      "round_2": [67, 75]
+      "round_1": [
+        63,
+        72
+      ],
+      "round_2": [
+        67,
+        75
+      ]
     },
     "scaling_rule": "Regular Pathfinder levels follow character title, not character level. A title promotion raises the minimum level by 5; opponents already above the minimum retain their starting level. Antara and Jieke are described as fixed-level encounters.",
     "sources": [
@@ -35,7 +50,13 @@
         "url": "https://aniimoguide.com/pathfinder-challenge",
         "published_on": "2026-11-02",
         "source_type": "community_guide",
-        "supports": ["14 Whisperwake trainer names", "round teams and levels", "recommended elements", "round effects", "first-clear rewards"],
+        "supports": [
+          "14 Whisperwake trainer names",
+          "round teams and levels",
+          "recommended elements",
+          "round effects",
+          "first-clear rewards"
+        ],
         "limitations": "Pre-November-26 snapshot; cannot establish post-patch values."
       },
       {
@@ -43,7 +64,11 @@
         "url": "https://aniimo.kr/en/systems/adventurer-challenge-level-2026-11-05",
         "published_on": "2026-11-05",
         "source_type": "community_guide",
-        "supports": ["12 regular trainers plus Antara and Jieke", "title-scaling ranges", "Antara and Jieke fixed-level classification"],
+        "supports": [
+          "12 regular trainers plus Antara and Jieke",
+          "title-scaling ranges",
+          "Antara and Jieke fixed-level classification"
+        ],
         "limitations": "Published before the November 26 patch; ranges are not post-patch verification."
       },
       {
@@ -51,7 +76,11 @@
         "url": "https://dailyaniimo.com/guides/pathfinder-challenges",
         "published_on": "2026-11-14",
         "source_type": "community_guide",
-        "supports": ["title-based level scaling", "Trailblazer I and II Whisperwake level ranges", "reward categories"],
+        "supports": [
+          "title-based level scaling",
+          "Trailblazer I and II Whisperwake level ranges",
+          "reward categories"
+        ],
         "limitations": "Published before the November 26 patch; not evidence of the revised trainer values."
       }
     ]
@@ -67,20 +96,36 @@
       "Nicoletta is reported to appear during storms.",
       "Phoebe is reported to appear during daytime."
     ],
-    "interpretation": "The named-trainer count, map-layer marker count, and elite marker count are different source taxonomies. Do not force one-to-one identity matching without coordinate-level evidence."
+    "interpretation": "The named-trainer count, map-layer marker count, and elite marker count are different source taxonomies. Do not force one-to-one identity matching without coordinate-level evidence.",
+    "independent_map_count_crosscheck": {
+      "source_id": "aniimo-guide-whisperwake-map-2026-11-30",
+      "source_url": "https://aniimo.guide/en/guides/whisperwake-isles-what-to-do",
+      "snapshot_date": "2026-11-30",
+      "game_version": "1.1",
+      "map_pathfinder_markers": 13,
+      "distribution": {
+        "Crescent Bay": 8,
+        "Rosy Mirelands": 2,
+        "Wildwater Gorge": 2,
+        "Cloudreach Falls": 1
+      },
+      "status": "PARTIALLY VERIFIED",
+      "limitation": "This is a map-marker count, not a named-trainer list. It does not identify which of the 14 pre-patch named encounters map to each marker, and it supplies no trainer-by-trainer post-November-26 round levels, teams, effects or rewards."
+    }
   },
   "post_patch_observations": {
     "confirmed_affected_trainers": [],
     "confirmed_revised_round_levels": [],
     "confirmed_team_changes": [],
     "confirmed_effect_changes": [],
-    "current_public_guide_limitation": "The detailed trainer guide is dated 2026-11-02; the title-scaling guides are dated 2026-11-05 and 2026-11-14. All predate the patch. No trainer-by-trainer post-patch community evidence was located in this audit.",
+    "current_public_guide_limitation": "The detailed trainer guide is dated 2026-11-02; title-scaling guides are dated 2026-11-05 and 2026-11-14. A 2026-11-30 client-file map guide confirms 13 Pathfinder Challenge markers (8/2/2/1 by zone) but does not identify trainer names or revised levels/teams/effects/rewards. No trainer-by-trainer post-patch evidence was located in this audit.",
     "status": "BLOCKED",
     "next_evidence_needed": [
       "Post-patch in-game challenge screens showing trainer name and Round 1 level.",
       "Post-patch rematch screens showing Round 2 level, team and arena effect.",
       "Post-patch first-clear reward screens where rewards may have changed.",
-      "If using player reports, capture author, date, server, character title and screenshot/video provenance."
+      "If using player reports, capture author, date, server, character title and screenshot/video provenance.",
+      "A current client map export or in-game marker capture that links the 13 marker IDs/coordinates to named trainer encounters."
     ]
   },
   "research_decision": "Preserve the full pre-patch roster and title-scaling rules as historical community evidence. Do not relabel them as current. The official statement proves that some challenges changed, but available pre-patch guides do not identify which ones or their revised values."

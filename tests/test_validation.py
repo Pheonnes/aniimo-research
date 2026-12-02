@@ -174,6 +174,34 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertIsNone(legendary["individual_challenge_names"])
         self.assertEqual(legendary["status"], "BLOCKED")
 
+
+    def test_whisperwake_marker_distribution_has_current_client_file_crosscheck(self):
+        data = json.loads((ROOT / "data/pathfinder-whisperwake-roster.json").read_text(encoding="utf-8"))
+        marker = data["marker_reconciliation"]
+        crosscheck = marker["independent_map_count_crosscheck"]
+        self.assertEqual(crosscheck["map_pathfinder_challenge_markers"], 13)
+        self.assertEqual(sum(crosscheck["distribution"].values()), 13)
+        self.assertEqual(crosscheck["distribution"], {
+            "Crescent Bay": 8,
+            "Rosy Mirelands": 2,
+            "Wildwater Gorge": 2,
+            "Cloudreach Falls": 1,
+        })
+        self.assertEqual(crosscheck["status"], "PARTIALLY VERIFIED")
+        self.assertEqual(marker["named_trainers"], 14)
+        self.assertEqual(marker["status"], "CONFLICTING EVIDENCE")
+
+    def test_crescent_bay_three_legendary_challenges_are_separate_from_four_badge_requirements(self):
+        data = json.loads((ROOT / "data/crescent-bay-legendary-audit.json").read_text(encoding="utf-8"))
+        audit = data["legendary_challenge_audit"]
+        self.assertEqual(len(data["badge"]["requirements"]), 4)
+        self.assertEqual(audit["individual_challenge_count_reported"], 3)
+        self.assertEqual(audit["individual_challenges_identified"], 0)
+        self.assertEqual(audit["count_evidence_status"], "PARTIALLY VERIFIED")
+        self.assertEqual(audit["status"], "BLOCKED")
+        self.assertEqual(audit["names"], [])
+        self.assertTrue(any(source["source_id"] == "sargeeva-aniimo-badges-dreamfoam-2026-10-30" for source in data["sources"]))
+
     def test_aniilog_index_has_124_rows_with_separate_source_scopes(self):
         data = json.loads((ROOT / "data/aniilog-species-index.json").read_text(encoding="utf-8"))
         self.assertEqual(len(data["rows"]), 124)
