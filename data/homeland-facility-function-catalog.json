@@ -773,37 +773,44 @@
         "metabot_recipe_rows_with_dash_job_field": 10
       },
       "facility_level_details": {
-        "levels": [
-          1,
-          2,
-          3,
+        "level_unlock_rv": [
           4,
-          5,
-          6
+          8,
+          11,
+          13,
+          17,
+          21
         ],
-        "outputs": [
-          "Well Water",
-          "Plain Fresh Water",
-          "Deep Rock Spring Water",
-          "Natural Mineral Spring",
-          "Snowmelt Cold Spring"
+        "recipe_count_notation_by_level": [
+          "2",
+          "3+1",
+          "4+1",
+          "6+2",
+          "8+2",
+          "10+2"
         ],
-        "output_caps_by_level": {
-          "1": 300,
-          "2": 300,
-          "3": 340,
-          "4": 340,
-          "5": 340,
-          "6": 340
-        },
-        "resource_detector_unlocks": [
-          1,
-          4,
-          6,
-          7,
-          10
+        "headline_recipe_rows": 10,
+        "output_storage_by_level": [
+          300,
+          300,
+          340,
+          340,
+          340,
+          340
         ],
-        "source": "https://metabot.gg/en/aniimo/homeland/facilities/well"
+        "power_draw_watts_by_level": [
+          30,
+          60,
+          90,
+          120,
+          150,
+          180
+        ],
+        "place_limit": "1 at RV4, 2 at RV8, 3 at RV14, 4 at RV19",
+        "recommended_work_type": "Water Lv.1–3",
+        "personality_bonus": "Faithful +20%",
+        "aniimo_forms_with_work_type": 50,
+        "source": "https://aniimotools.dev/systems/homeland/stations/well/"
       },
       "aniimotools_recipe_rows": 10,
       "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
@@ -814,7 +821,27 @@
           "level": "1–3"
         }
       ],
-      "aniimotools_personality": "Faithful"
+      "aniimotools_personality": "Faithful",
+      "aniimotools_work_rate_table": {
+        "required_level_1": [
+          60,
+          90,
+          120,
+          150
+        ],
+        "required_level_2": [
+          45,
+          75,
+          105,
+          135
+        ],
+        "required_level_3": [
+          30,
+          60,
+          90,
+          120
+        ]
+      }
     },
     {
       "facility_id": "nimbus-bed",
@@ -1738,7 +1765,62 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Energetic"
+      "aniimotools_personality": "Energetic",
+      "facility_level_details": {
+        "level_unlock_rv": [
+          6,
+          9,
+          13,
+          17,
+          19,
+          22
+        ],
+        "recipe_count_notation_by_level": [
+          "3",
+          "7+4",
+          "11+4",
+          "13+2",
+          "17+4",
+          "20+3"
+        ],
+        "headline_recipe_rows": 20,
+        "output_storage_by_level": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "power_draw_watts_by_level": [
+          15,
+          30,
+          45,
+          60,
+          75,
+          90
+        ],
+        "place_limit": "1 at RV6, 2 at RV13",
+        "recommended_work_type": "Water Lv.2–3",
+        "personality_bonus": "Energetic +20%",
+        "aniimo_forms_with_work_type": 50,
+        "source": "https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/"
+      },
+      "aniimotools_work_rate_table": {
+        "required_level_2": [
+          45,
+          60,
+          180,
+          240
+        ],
+        "required_level_3": [
+          30,
+          45,
+          60,
+          180
+        ],
+        "caveat": "These displayed values differ sharply from the generic work-rate progression and need in-game spot validation before calculation."
+      }
     },
     {
       "facility_id": "pickling-jar",
@@ -2077,7 +2159,66 @@
           "level": "2–3"
         }
       ],
-      "aniimotools_personality": "Instinctive"
+      "aniimotools_personality": "Instinctive",
+      "facility_level_details": {
+        "level_unlock_rv": [
+          6,
+          7,
+          10,
+          14,
+          17,
+          19,
+          22
+        ],
+        "recipe_count_notation_by_level": [
+          "1",
+          "3+2",
+          "6+3",
+          "7+1",
+          "9+2",
+          "13+4",
+          "16+3"
+        ],
+        "headline_recipe_rows": 16,
+        "output_storage_by_level": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "power_draw_watts_by_level": [
+          15,
+          30,
+          45,
+          60,
+          75,
+          90,
+          105
+        ],
+        "place_limit": "1 at RV6, 2 at RV13",
+        "recommended_work_type": "Perfumery Lv.2–3",
+        "personality_bonus": "Instinctive +20%",
+        "aniimo_forms_with_work_type": 2,
+        "source": "https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/"
+      },
+      "aniimotools_work_rate_table": {
+        "required_level_2": [
+          45,
+          60,
+          180,
+          240
+        ],
+        "required_level_3": [
+          30,
+          45,
+          60,
+          180
+        ],
+        "caveat": "These displayed values differ sharply from the generic work-rate progression and need in-game spot validation before calculation."
+      }
     },
     {
       "facility_id": "woodworking-bench",
