@@ -1,0 +1,413 @@
+{
+  "dataset_id": "homeland-facility-worker-evidence-audit",
+  "as_of": "2026-12-02",
+  "status": "CONFLICTING EVIDENCE",
+  "facility_scope_reconciliation": {
+    "aniimoguide": {
+      "url": "https://aniimoguide.com/homeland/facilities",
+      "source_type": "community_database_extracted_from_game_data_files",
+      "updated": "2026-10-31",
+      "build": "1.1.3846247",
+      "checked": "2026-11-23",
+      "functional_facility_families": 29,
+      "recipe_bearing_rows": 23,
+      "recipe_counts": {
+        "Farmland": 25,
+        "Woodland": 17,
+        "Mine": 7,
+        "Nimbus Bed": 3,
+        "Dewy House": 2,
+        "Starfall Hammock": 2,
+        "Tidewhisper Sandcastle": 5,
+        "Floral Windmill": 2,
+        "Well": 10,
+        "Carousel Mill": 14,
+        "Crafting Table": 33,
+        "Jukebox Dryer": 14,
+        "Claw Game Cooker": 17,
+        "Joy Wheel Loom": 7,
+        "Phonolfactory Table": 16,
+        "Bouncy Brew Keg": 20,
+        "Simmering Pot": 18,
+        "Blazing Stove": 23,
+        "Woodworking Bench": 4,
+        "Chimney Kiln": 4,
+        "Pickling Jar": 13,
+        "Aniipod Maker": 3,
+        "Dance Pad Polisher": 3
+      },
+      "sum_displayed_recipe_counts": 262,
+      "facility_names": [
+        "Farmland",
+        "Woodland",
+        "Mine",
+        "Nimbus Bed",
+        "Dewy House",
+        "Starfall Hammock",
+        "Tidewhisper Sandcastle",
+        "Floral Windmill",
+        "Well",
+        "Carousel Mill",
+        "Crafting Table",
+        "Jukebox Dryer",
+        "Claw Game Cooker",
+        "Joy Wheel Loom",
+        "Phonolfactory Table",
+        "Bouncy Brew Keg",
+        "Simmering Pot",
+        "Blazing Stove",
+        "Woodworking Bench",
+        "Chimney Kiln",
+        "Pickling Jar",
+        "Aniipod Maker",
+        "Dance Pad Polisher",
+        "Crackle Power Pole",
+        "Crackle Generator",
+        "Heat Furnace",
+        "Cooling Unit",
+        "Sunlamp",
+        "Hatchinator"
+      ],
+      "six_without_recipe_counts": [
+        "Crackle Power Pole",
+        "Crackle Generator",
+        "Heat Furnace",
+        "Cooling Unit",
+        "Sunlamp",
+        "Hatchinator"
+      ]
+    },
+    "metabot": {
+      "url": "https://metabot.gg/en/aniimo/homeland/facilities",
+      "source_type": "community_database_retail_data",
+      "updated": "2026-11-05",
+      "build": "1.0.3857679",
+      "recipe_making_facilities": 23,
+      "facility_recipes": 263,
+      "hand_crafting_recipes": 39,
+      "job_counts": {
+        "Fire": 62,
+        "Dark": 48,
+        "Artisanship": 37,
+        "Wind": 21,
+        "Grass": 19,
+        "Leisure": 14,
+        "Earth": 8,
+        "Lightning": 6
+      },
+      "job_count_sum": 215
+    },
+    "aniimoverse": {
+      "url": "https://www.aniimoverse.com/homeland",
+      "source_type": "community_database",
+      "accessed": "2026-12-02",
+      "headline_formulas": 783,
+      "detailed_description_formulas": 640,
+      "furniture_facility_entries": 1414,
+      "collection_handbook_items": 414,
+      "rv_levels": 22,
+      "work_abilities": 13
+    }
+  },
+  "worker_model": {
+    "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+    "updated": "2026-11-14",
+    "source_type": "community_guide",
+    "form_profiles": 261,
+    "abilities": 13,
+    "elemental_jobs": [
+      "Fire",
+      "Water",
+      "Grass",
+      "Earth",
+      "Lightning",
+      "Ice",
+      "Wind",
+      "Dark",
+      "Light"
+    ],
+    "general_jobs": {
+      "Hauling": {
+        "profiles": 108,
+        "max_level": 4
+      },
+      "Artisanship": {
+        "profiles": 56,
+        "max_level": 4
+      },
+      "Leisure": {
+        "profiles": 61,
+        "max_level": 4
+      },
+      "Perfumery": {
+        "profiles": 2,
+        "max_level": 3
+      }
+    },
+    "personality_efficiency_bonus_percent": 20,
+    "facility_types_with_personality_bonus": 19,
+    "principles": [
+      "Worker identity is exact-form-specific; regional forms may change abilities.",
+      "Each worker has an elemental and a general ability axis.",
+      "The selected recipe's Ability Distribution determines required jobs.",
+      "Farming chains can require multiple elemental jobs; processing uses recipe-specific specialties; Hauling transfers completed stacks to storage.",
+      "Home-assigned workers leave the field roster."
+    ]
+  },
+  "facility_job_mapping": [
+    {
+      "facilities": [
+        "Farmland"
+      ],
+      "jobs": [
+        "Grass",
+        "Water",
+        "Dark",
+        "Earth"
+      ],
+      "stages": [
+        "Sowing",
+        "Watering",
+        "Reaping",
+        "Reclaiming"
+      ]
+    },
+    {
+      "facilities": [
+        "Woodland"
+      ],
+      "jobs": [
+        "Grass",
+        "Water",
+        "Dark",
+        "Earth"
+      ],
+      "stages": [
+        "Collecting",
+        "Watering",
+        "Logging",
+        "Reclaiming"
+      ]
+    },
+    {
+      "facilities": [
+        "Mine"
+      ],
+      "jobs": [
+        "Earth"
+      ],
+      "stages": [
+        "Mining"
+      ]
+    },
+    {
+      "facilities": [
+        "Well"
+      ],
+      "jobs": [
+        "Water"
+      ],
+      "stages": [
+        "Fetching Water"
+      ]
+    },
+    {
+      "facilities": [
+        "Nimbus Bed",
+        "Tidewhisper Sandcastle",
+        "Dewy House",
+        "Starfall Hammock",
+        "Floral Windmill"
+      ],
+      "jobs": [
+        "Leisure"
+      ],
+      "stages": [
+        "Playing"
+      ]
+    },
+    {
+      "facilities": [
+        "Blazing Stove",
+        "Claw Game Cooker",
+        "Simmering Pot"
+      ],
+      "jobs": [
+        "Fire"
+      ],
+      "stages": [
+        "Cooking"
+      ]
+    },
+    {
+      "facilities": [
+        "Chimney Kiln"
+      ],
+      "jobs": [
+        "Fire"
+      ],
+      "stages": [
+        "Smelting"
+      ]
+    },
+    {
+      "facilities": [
+        "Bouncy Brew Keg"
+      ],
+      "jobs": [
+        "Water"
+      ],
+      "stages": [
+        "Brewing"
+      ]
+    },
+    {
+      "facilities": [
+        "Carousel Mill",
+        "Joy Wheel Loom"
+      ],
+      "jobs": [
+        "Wind"
+      ],
+      "stages": [
+        "Producing"
+      ]
+    },
+    {
+      "facilities": [
+        "Jukebox Dryer",
+        "Pickling Jar"
+      ],
+      "jobs": [
+        "Dark"
+      ],
+      "stages": [
+        "Drying",
+        "Marinating"
+      ]
+    },
+    {
+      "facilities": [
+        "Crafting Table",
+        "Woodworking Bench"
+      ],
+      "jobs": [
+        "Artisanship"
+      ],
+      "stages": [
+        "Crafting"
+      ]
+    },
+    {
+      "facilities": [
+        "Phonolfactory Table"
+      ],
+      "jobs": [
+        "Perfumery"
+      ],
+      "stages": [
+        "Perfume production"
+      ]
+    },
+    {
+      "facilities": [
+        "Aniipod Maker",
+        "Dance Pad Polisher"
+      ],
+      "jobs": [
+        "Lightning"
+      ],
+      "stages": [
+        "Producing"
+      ]
+    },
+    {
+      "facilities": [
+        "Heat Furnace"
+      ],
+      "jobs": [
+        "Fire"
+      ],
+      "stages": [
+        "Heating"
+      ]
+    },
+    {
+      "facilities": [
+        "Cooling Unit"
+      ],
+      "jobs": [
+        "Ice"
+      ],
+      "stages": [
+        "Cooling"
+      ]
+    },
+    {
+      "facilities": [
+        "Sunlamp"
+      ],
+      "jobs": [
+        "Light"
+      ],
+      "stages": [
+        "Glowing"
+      ]
+    },
+    {
+      "facilities": [
+        "Crackle Generator",
+        "Crackle Power Pole"
+      ],
+      "jobs": [
+        "Lightning"
+      ],
+      "stages": [
+        "Power generation and distribution"
+      ]
+    },
+    {
+      "facilities": [
+        "Storage Unit"
+      ],
+      "jobs": [
+        "Hauling"
+      ],
+      "stages": [
+        "Moving completed stacks to Home storage"
+      ]
+    }
+  ],
+  "findings": [
+    "29 vs 23 facility scope is provisionally explained: AniimoGuide's broader 29 includes six auxiliary/Aniimo facilities without recipe counts; the 23 recipe-bearing families align with Metabot's 23 recipe facilities.",
+    "AniimoGuide's 23 displayed facility counts sum to 262, one below Metabot's 263 facility recipes. Different data builds and update dates may contribute; exact missing recipe is unidentified.",
+    "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
+    "Metabot's published job-group counts sum to 215, not 263; page does not establish whether these are partial, overlapping or incomplete categories.",
+    "Staffing must be modeled by exact form and selected recipe, not only species or facility."
+  ],
+  "sources": [
+    {
+      "url": "https://aniimoguide.com/homeland/facilities",
+      "supports": "29 facilities; 23 recipe-bearing counts; build 1.1.3846247, checked Nov 23 2026"
+    },
+    {
+      "url": "https://metabot.gg/en/aniimo/homeland/facilities",
+      "supports": "23 recipe facilities; 263 facility recipes; 39 hand-crafting recipes; build 1.0.3857679, updated Nov 5 2026"
+    },
+    {
+      "url": "https://www.aniimoverse.com/homeland",
+      "supports": "783 headline vs 640 detailed formulas; 1,414 furniture/facility entries; 414 collection items; 22 RV levels; 13 abilities"
+    },
+    {
+      "url": "https://www.aniimoverse.com/guides/homeland-staffing",
+      "supports": "261 exact-form profiles; 13 abilities; facility job map; 20% personality efficiency modifier"
+    }
+  ],
+  "next_actions": [
+    "Diff the 263 Metabot recipe rows against the 262 AniimoGuide per-facility sum by output, inputs, unlock level and job.",
+    "Identify why Metabot job groups sum to 215 rather than 263.",
+    "Inspect AniimoVerse's 783 and 640 formula datasets to identify their different scopes.",
+    "Extract all 261 exact-form worker profiles and 13 abilities.",
+    "Capture RV unlocks, recipe levels, ingredients, outputs, workloads, power and hauling rules."
+  ]
+}
