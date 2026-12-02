@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland production economy dataset",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "as_of",
+    "status",
+    "scope",
+    "production_timing_model",
+    "economy_model",
+    "raw_production",
+    "processing_examples",
+    "sources",
+    "open_questions"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-production-economy"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "enum": [
+        "VERIFIED",
+        "PARTIALLY VERIFIED",
+        "PROVISIONAL",
+        "CONFLICTING",
+        "BLOCKED",
+        "IN PROGRESS"
+      ]
+    },
+    "scope": {
+      "type": "object"
+    },
+    "production_timing_model": {
+      "type": "object"
+    },
+    "economy_model": {
+      "type": "object"
+    },
+    "raw_production": {
+      "type": "object",
+      "required": [
+        "farmland",
+        "woodland",
+        "mine",
+        "well"
+      ],
+      "properties": {
+        "farmland": {
+          "type": "array",
+          "minItems": 23
+        },
+        "woodland": {
+          "type": "array",
+          "minItems": 17
+        },
+        "mine": {
+          "type": "array",
+          "minItems": 7
+        },
+        "well": {
+          "type": "array",
+          "minItems": 10
+        }
+      }
+    },
+    "processing_examples": {
+      "type": "array"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 4
+    },
+    "open_questions": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}
