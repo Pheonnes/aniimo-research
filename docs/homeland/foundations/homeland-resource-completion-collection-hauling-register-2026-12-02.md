@@ -392,3 +392,18 @@ GitHub report: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homela
 Notion master register: https://app.notion.com/p/42a201aef3358147a46ace13c86f356e
 
 No live-client stopwatch or hauling-capacity test was performed. Last updated: 2026-12-02.
+
+
+## 17. Blazing Stove formula & lifecycle audit — 2026-12-02
+
+Source reconciliation closes the current formula inventory at **21 active formulas** (19 regular plus two Magical Wonder Night formulas) and **two archived Harvest Moon formulas** (Moondew Radish Slices and Umbral Hot Pot). AniimoTools reports 21 active; AniimoPlay and Aniiland display 23 rows because the two archived rows are included. Electric execution variants are not additional products.
+
+Facility profile: RV8 unlock; six levels at RV8, RV10, RV13, RV16, RV18 and RV22; two placements from RV15; listed stock cap 20; Electric mode from RV12; power 15–90; Fire staffing with Nimble +20%; Habitability 10; footprint 2.5 × 1.75.
+
+The dedicated audit catalogs all 21 active formulas with exact inputs, output, workload, nominal Electric timer, 120%-grid calculated timer, sale snapshot, unlock tier and recipe/module/season gates. Two Harvest Moon rows are archived separately. Magical Night formula tier discrepancy is retained: AniimoTools places Honey-Glazed Pumpkin Cup and Magic Pumpkin Cake in the Level 1 section, while AniimoPlay and Aniiland both place them at Level 2; Level 2 is the provisional working value.
+
+Dropbox Paper audit: https://www.dropbox.com/scl/fi/hb2yef7kzs7q0jqh0n417/Aniimo-Homeland-Blazing-Stove-Formula-Lifecycle-Audit-2026-12-02.paper?rlkey=yzp0f9po8kk5p1ljlb7xd5z5s&dl=0
+GitHub audit: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md
+Notion audit: https://app.notion.com/p/42a201aef3358164b0a0e6d9d106d949
+
+Stockpile-to-Hauling-to-Home/RV-Warehouse lifecycle is documented. Live-client hauling capacity, trip timing, stock-cap semantics, Fire staffing stopwatch and Electric grid-rate measurements remain open. Last updated: 2026-12-02.
