@@ -23,9 +23,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Pickling Jar](pickling-jar.md) — complete six-level, 12-current-recipe Dark processing audit with seasonal/archive reconciliation
 - [Aniipod Maker](aniipod-maker.md) — complete three-level Lightning capture-device production and Mine-input audit
 - [Dance Pad Polisher](dance-pad-polisher.md) — complete three-level Lightning EXP-item production, crop-supply and min-max audit
+- [Crackle Generator](crackle-generator.md) — complete five-level auxiliary power, Power Module, output, 120% grid and E-mode capacity audit
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Eighteen families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker and Dance Pad Polisher. The other 11 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Nineteen families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher and Crackle Generator. The other 10 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
