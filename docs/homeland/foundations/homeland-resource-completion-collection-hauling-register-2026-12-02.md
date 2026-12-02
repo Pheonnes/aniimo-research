@@ -696,3 +696,16 @@ AniimoTools/AniimoPlay list 14 Carousel Mill recipes through RV21/Lv7; AniimoCam
 HPF-1A remains ACTIVE, 0/7 fully closed gates.
 
 Last updated: 2026-12-02.
+
+
+## 31. Crafting Table source-row reconciliation — 2026-12-02
+
+AniimoTools lists 32 current Crafting Table recipes and AniimoPlay lists 33 identities including archived Harvest Platter. The captured AniimoCamp section exposes 24 identities (23 current +1 archived), omitting nine current formulas: Magic Pumpkin Lantern, Memory Lantern, Glowfruit Lantern Set, Star Diamond, Pearl Face Cream, Quicksilver Springstone, Glitter Powder, Orange Flower Scented Mat and Premium Quicksilver Springstone. Their Normal/Electric variants account for18 method rows. Confirmed net localization is now52 of83, leaving31 unresolved. AniimoCamp top power120 vs135 in current nine-level data.
+
+- GitHub crosswalk: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md
+- Notion recipe hub: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
+- Dropbox crosswalk: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
+
+HPF-1A remains ACTIVE, 0/7 fully closed gates.
+
+Last updated: 2026-12-02.
