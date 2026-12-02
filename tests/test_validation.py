@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_status_values
+from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_safari_patch_table, validate_status_values
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -52,13 +52,35 @@ class RepositoryDataTests(unittest.TestCase):
             counts["expanded_catalogue_reported"],
         )
 
-    def test_patch_unknowns_remain_explicitly_null(self):
+    def test_safari_community_table_and_totals_reconcile(self):
         data = json.loads((ROOT / "data/patch-history.json").read_text(encoding="utf-8"))
+        safari = data["patches"][0]["changes"]["safari"]
+        self.assertEqual(safari["status"], "PARTIALLY VERIFIED")
+        self.assertEqual(safari["status_label"], "PROVISIONAL (Community-Verified)")
+        self.assertEqual(len(safari["requirements_by_level"]), 14)
+        self.assertEqual(safari["totals"]["pre_patch_safaris"], 116900)
+        self.assertEqual(safari["totals"]["post_patch_safaris"], 90300)
+        self.assertEqual(safari["totals"]["reduction_safaris"], 26600)
+        self.assertEqual(validate_safari_patch_table(data), [])
+        self.assertIsNone(safari["compensation"]["progression_compensation"]["exact_per_level_mail_payout_formula"])
+        self.assertEqual(safari["compensation"]["progression_compensation"]["tracking_label"], "PENDING IN-GAME SCREENSHOT")
+        self.assertEqual(safari["compensation"]["maintenance_reward"]["quantity"], 500)
         patch = data["patches"][0]["changes"]
-        self.assertIsNone(patch["safari"]["new_requirements"])
-        self.assertIsNone(patch["safari"]["exact_compensation_quantity"])
         self.assertIsNone(patch["pathfinder"]["affected_trainers"])
         self.assertIsNone(patch["pathfinder"]["replacement_round_levels"])
+
+    def test_safari_validator_detects_wrong_post_patch_total(self):
+        data = json.loads((ROOT / "data/patch-history.json").read_text(encoding="utf-8"))
+        data["patches"][0]["changes"]["safari"]["requirements_by_level"][0]["post_patch_safaris"] += 1
+        errors = validate_safari_patch_table(data)
+        self.assertTrue(any("difference does not reconcile" in error for error in errors))
+        self.assertTrue(any("post-patch total does not reconcile" in error for error in errors))
+
+    def test_safari_validator_rejects_fabricated_mail_formula(self):
+        data = json.loads((ROOT / "data/patch-history.json").read_text(encoding="utf-8"))
+        data["patches"][0]["changes"]["safari"]["compensation"]["progression_compensation"]["exact_per_level_mail_payout_formula"] = 123
+        errors = validate_safari_patch_table(data)
+        self.assertTrue(any("must remain unknown" in error for error in errors))
 
     def test_nested_invalid_status_is_detected(self):
         self.assertTrue(validate_status_values({"source": {"status": "MAYBE"}}))
