@@ -28,13 +28,13 @@ As of 2026-12-02. This is the durable stopping point for completed evidence pass
 ### Recipe count units
 | Source | Reported count | Count unit / scope | Status |
 | --- | ---: | --- | --- |
-| AniimoGuide | 262 | Sum of 23 displayed facility recipe counts | PROVISIONAL |
+| AniimoGuide | 263 | Itemized count across 23 recipe-bearing facilities; overview total is 262 because Farmland summary understates 26 as 25 | HIGH |
 | Metabot | 263 | Facility recipe rows; plus 39 hand-crafting recipes | PROVISIONAL |
 | Wikily | 201 | Unique recipe cards; explicitly says each recipe appears once and methods are compared within the card | PROVISIONAL |
 | AniimoVerse headline | 783 | Headline production-formula counter | CONFLICTING |
 | AniimoVerse body | 640 | Descriptive production-formula count | CONFLICTING |
 
-- 262 vs 263: difference 1 row (0.38% of 263). Keep both until row-level diff identifies the missing or extra entry.
+- 262 vs 263 is resolved: the AniimoGuide overview labels Farmland as 25, but its detail page lists 26. Its level additions total 26 (4+2+2+3+5+4+3+3), bringing the itemized overall count to 263 and matching Metabot. Confidence: HIGH.
 - Wikily's 201 is not directly comparable to 262/263: it explicitly normalizes each recipe to one card while exposing Aniimo-work, Electric and Quick methods. A 201 unique-card catalogue can coexist with a larger count of method/facility rows, but the exact mapping is not yet proven.
 - AniimoVerse's 783 vs 640: difference 143; 640/783 = 81.74%; 783 is 22.34% higher than 640. The page does not define the two counters, so neither should be silently selected as canonical.
 - Metabot's 39 hand-crafting recipes are a separate category from its 263 facility recipe rows. Do not add unless the requested metric explicitly includes hand-crafting.
