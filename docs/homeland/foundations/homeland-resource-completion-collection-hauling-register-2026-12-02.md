@@ -651,3 +651,16 @@ AniimoTools and AniimoPlay list 20 Bouncy Brew Keg identities through RV22/Level
 HPF-1A remains ACTIVE with 0/7 fully closed gates.
 
 Last updated: 2026-12-02.
+
+
+## 28. Phonolfactory Table source-row reconciliation — 2026-12-02
+
+AniimoTools/AniimoPlay list 16 Phonolfactory Table recipes through RV22/Level 7; AniimoCamp exposes 13 identities through Level 6 and omits Coconut Milk Lotion, Gold Dust Sachet and Orange Flower Skin Balm. Their Normal/Electric variants account for 6 method rows. Combined with Blazing Stove (10) and Bouncy Brew Keg (6), the 468-vs-385 source-row gap is now localized by 22 rows; 61 remain unresolved. AniimoCamp's top power is 90 vs 105 in the seven-level current sources.
+
+- GitHub crosswalk: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md
+- Notion recipe hub: https://app.notion.com/p/429201aef33581559131c97dca56ed7b
+- Dropbox crosswalk: https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0
+
+HPF-1A remains ACTIVE with 0/7 fully closed gates.
+
+Last updated: 2026-12-02.
