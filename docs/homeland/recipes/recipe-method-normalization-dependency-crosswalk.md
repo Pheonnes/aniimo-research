@@ -1012,7 +1012,7 @@ Milled Rice is a shared intermediate with nine direct consumers; Wheatmeal feeds
 
 Lifecycle: production enters the 20-unit local buffer, then player or Hauling Aniimo transfers output through a Storage Unit to Home warehouse inventory. Full-buffer pause/queue behavior, storage range, carry capacity and hauling round-trip remain live checks. Electric mode removes the Wind worker but not ingredients, power, buffer limits or hauling.
 
-Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 4 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
+Status: SOURCE-LEVEL LIFECYCLE COMPLETE. Global row checkpoint remains 65/83 localized; 18 unresolved. Carousel Mill's eight rows are already included. Gate B remaining: 3 material processors + 2 item-production stations. Gate B remains IN PROGRESS; HPF-1C 1/5 fully closed gates; foundation remains 85%.
 
 Sources: https://aniimotools.dev/systems/homeland/stations/carousel-mill/ ; https://aniimoplay.com/homeland/facilities/carousel-mill ; https://aniimocamp.com/library/system-recipes/ ; https://aniimoplay.com/homeland/recipes ; https://www.aniimopocket.com/items/recipes/ ; https://aniimo.gg/homeland/recipes/.
 
@@ -1029,5 +1029,22 @@ The station-level 18-row capture gap is already present in this crosswalk. This 
 - **Level 9 purchase arithmetic:** direct-buy field 4,473,320 vs sequential upgrade sum 5,924,320; 1,451,000 difference. Keep separate until live Furniture Store verification.
 
 The global checkpoint remains 65/83 localized, 18 unresolved. Crafting Table's 18 rows are already included; no total change. No live client test is claimed.
+
+Last updated: 2026-12-02.
+
+
+## Joy Wheel Loom — source-level closure and current foundation status — 2026-12-02
+
+The Joy Wheel Loom is source-level lifecycle complete. AniimoTools (in-game checked 27 Nov), AniimoPlay and Aniiland agree on seven current formulas across five levels (RV7/10/15/19/21). Aniimo Camp's accessible station section exposes six earlier-tier formulas and omits Sisal Plush Mat; its Normal and Electric methods account for **2 net method rows**. Camp's visible power ceiling is 60, while the current five-level sources list 75 at Level5.
+
+Sisal Plush Mat consumes Agave Fiber ×1 + Woolen Yarn ×1, workload 162, Wind Lv3, sale 4,680; it unlocks at RV21 / Loom Lv5. It is an upstream input for Crafting Table Level9 / RV22 Orange Flower Scented Mat, with Dried Orange Flower as the other input. The complete Cotton, Wool, Palm Bark, Dye and Agave Fiber chains and downstream consumers are documented in the focused Joy Wheel Loom record.
+
+The earlier 24/83 checkpoint in the historical Joy Wheel section is superseded. Current global reconciliation remains **65/83 localized; 18 unresolved**. Joy Wheel Loom's two rows are already included. No change to the global total.
+
+**Joy Wheel Loom: SOURCE-LEVEL LIFECYCLE COMPLETE.** Remaining live checks: Level5 direct-buy field 1,200,400 vs 1,559,500 summed upgrade costs; RV14 second placement; E-mode 100%/120% timer; live sale values; full-buffer and hauling measurements.
+
+Gate B remaining: **3 material processors + 2 item-production stations**. Gate B remains IN PROGRESS; HPF-1C remains 1/5 fully closed gates; foundation remains 85%.
+
+Sources: https://aniimotools.dev/systems/homeland/stations/joy-wheel-loom/ ; https://aniimoplay.com/homeland/recipes ; https://aniiland.wintira.win/field-library/recipes-crafting ; https://aniimocamp.com/library/system-recipes/.
 
 Last updated: 2026-12-02.
