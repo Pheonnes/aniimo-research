@@ -2464,11 +2464,8 @@
         }
       ],
       "facility_recipe_rows_source": null,
-      "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/storage-unit/",
-      "aniimotools_checked": "2026-11-27",
       "aniimotools_personality": null,
-      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open.",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; AniimoVerse lists Hauling for Storage Unit. Hauling may be a separate transport role rather than a station assignment; keep source scope conflict open."
     },
     {
       "facility_id": "heat-furnace",
@@ -2737,7 +2734,7 @@
         }
       ],
       "facility_recipe_rows_source": null,
-      "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/crackle-power-network/",
+      "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/crackle-generator/",
       "aniimotools_checked": "2026-11-27",
       "aniimotools_work_type_levels": [
         {
@@ -2818,11 +2815,8 @@
         }
       ],
       "facility_recipe_rows_source": null,
-      "aniimotools_source_url": "https://aniimotools.dev/systems/homeland/stations/hatchinator/",
-      "aniimotools_checked": "2026-11-27",
       "aniimotools_personality": null,
-      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type.",
-      "aniimotools_page_published": "2026-11-28"
+      "aniimotools_scope_note": "Not included in AniimoTools' 27 staffed-station list; current facility guides describe incubation speed as module-driven rather than a staffed work type."
     }
   ],
   "named_components": [
