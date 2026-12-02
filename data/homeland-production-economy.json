@@ -3981,6 +3981,22 @@
       "checked": "2026-12-02",
       "scope": "Selected processing examples from Joy Wheel Loom, Carousel Mill, Jukebox Dryer, Crafting Table, Bouncy Brew Keg and Claw Game Cooker; inputs, work, worker timing, Electric timers and sale values",
       "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "MOANIIMO RV Home E-mode Guide",
+      "url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-12",
+      "scope": "E-mode eligibility, generator output, facility power draw, grid supply, fixed recipe timers, player/worker comparison",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoTools Crackle Generator",
+      "url": "https://aniimotools.dev/systems/homeland/stations/crackle-generator/",
+      "checked": "2026-12-02",
+      "published_or_updated": "2026-11-28",
+      "scope": "Generator output and upgrade levels, Power Module gates, costs and placement limits",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "open_questions": [
@@ -7821,5 +7837,253 @@
       ],
       "confidence": "HIGH CONFIDENCE for family/output/work/sale; exact-form scope provisional"
     }
-  ]
+  ],
+  "power_system": {
+    "status": "PARTIALLY VERIFIED",
+    "unlock": {
+      "rv": 12,
+      "module": "Power Module",
+      "module_levels": [
+        {
+          "level": 1,
+          "rv": 12
+        },
+        {
+          "level": 2,
+          "rv": 14
+        },
+        {
+          "level": 3,
+          "rv": 16
+        },
+        {
+          "level": 4,
+          "rv": 18
+        },
+        {
+          "level": 5,
+          "rv": 20
+        }
+      ],
+      "module_home_coin_cost": 8700
+    },
+    "e_mode_eligible_facilities": [
+      "Mine",
+      "Well",
+      "Carousel Mill",
+      "Crafting Table",
+      "Jukebox Dryer",
+      "Claw Game Cooker",
+      "Joy Wheel Loom",
+      "Phonolfactory Table",
+      "Bouncy Brew Keg",
+      "Simmering Pot",
+      "Blazing Stove",
+      "Woodworking Bench",
+      "Chimney Kiln",
+      "Pickling Jar",
+      "Aniipod Maker",
+      "Dance Pad Polisher"
+    ],
+    "e_mode_ineligible_facilities": [
+      "Farmland",
+      "Woodland",
+      "Nimbus Bed",
+      "Dewy House",
+      "Starfall Hammock",
+      "Tidewhisper Sandcastle",
+      "Floral Windmill",
+      "Hatchinator",
+      "Heat Furnace",
+      "Cooling Unit",
+      "Sunlamp"
+    ],
+    "draw_rules": {
+      "processing_facilities": {
+        "facilities": [
+          "Carousel Mill",
+          "Crafting Table",
+          "Jukebox Dryer",
+          "Claw Game Cooker",
+          "Joy Wheel Loom",
+          "Phonolfactory Table",
+          "Bouncy Brew Keg",
+          "Simmering Pot",
+          "Blazing Stove",
+          "Woodworking Bench",
+          "Chimney Kiln",
+          "Pickling Jar"
+        ],
+        "watts_per_facility_level": 15,
+        "formula": "facility level × 15 W"
+      },
+      "heavy_facilities": {
+        "facilities": [
+          "Mine",
+          "Well",
+          "Aniipod Maker",
+          "Dance Pad Polisher"
+        ],
+        "watts_per_facility_level": 30,
+        "formula": "facility level × 30 W"
+      },
+      "activation_condition": "Only a facility with a recipe selected, switched on and set to E-mode draws power; normal-mode, switched-off or no-recipe facilities draw 0 W."
+    },
+    "generator": {
+      "levels": [
+        {
+          "level": 1,
+          "power_output_w": 600,
+          "power_module_level": 1,
+          "rv_required": 12,
+          "buy_price_home_coins": 21000,
+          "upgrade_cost_home_coins": null
+        },
+        {
+          "level": 2,
+          "power_output_w": 800,
+          "power_module_level": 2,
+          "rv_required": 14,
+          "buy_price_home_coins": 66000,
+          "upgrade_cost_home_coins": 45000
+        },
+        {
+          "level": 3,
+          "power_output_w": 1000,
+          "power_module_level": 3,
+          "rv_required": 16,
+          "buy_price_home_coins": 186000,
+          "upgrade_cost_home_coins": 120000
+        },
+        {
+          "level": 4,
+          "power_output_w": 1200,
+          "power_module_level": 4,
+          "rv_required": 18,
+          "buy_price_home_coins": 526000,
+          "upgrade_cost_home_coins": 340000
+        },
+        {
+          "level": 5,
+          "power_output_w": 1500,
+          "power_module_level": 5,
+          "rv_required": 20,
+          "buy_price_home_coins": 1246000,
+          "upgrade_cost_home_coins": 720000
+        }
+      ],
+      "lightning_workers_required_per_generator": 1,
+      "lightning_level_reported_for_full_level5_output": 3,
+      "lightning_level_note": "MOANIIMO reports the Nov 12, 2026 update changed the level-5 generator's full-output Lightning requirement from Lv4 to Lv3; preserve this as dated source evidence.",
+      "placement_limits": [
+        {
+          "rv": 12,
+          "max_generators": 1
+        },
+        {
+          "rv": 15,
+          "max_generators": 2
+        },
+        {
+          "rv": 18,
+          "max_generators": 3
+        }
+      ],
+      "coverage": "11×11"
+    },
+    "power_pole": {
+      "cost_home_coins": 3600,
+      "coverage": "7×7",
+      "placement_limit_by_rv": "varies from 6 to 30; exact RV-by-RV table not yet transcribed"
+    },
+    "grid": {
+      "supply_rate_formula": "min(1.2, total connected generator output W / total active E-mode facility draw W)",
+      "recipe_timer_formula": "E-mode base timer seconds / grid supply rate",
+      "shared_output": "All connected E-mode facilities share the grid's total power output; insufficient supply lowers the rate below 100%.",
+      "max_supply_rate": 1.2,
+      "maximum_draw_for_120_percent": {
+        "generator_600w": 500,
+        "generator_1000w": 833.3333333333,
+        "generator_1500w": 1250
+      },
+      "hauling_still_required": true,
+      "worker_assignment": "An E-mode facility runs without an Aniimo; a Lightning Aniimo is assigned to each Crackle Generator and Hauling Aniimo still move completed output."
+    },
+    "base_timer_model": {
+      "required_ability_level_multiplier": {
+        "1": 1,
+        "2": 1.25,
+        "3": 1.5
+      },
+      "formula": "E-mode base seconds = workload units / required-level multiplier; elapsed seconds = base seconds / grid supply rate.",
+      "examples": [
+        {
+          "workload_units": 34,
+          "required_level": 2,
+          "base_seconds": 27,
+          "at_120_percent_seconds": 22.5
+        },
+        {
+          "workload_units": 54,
+          "required_level": 1,
+          "base_seconds": 54,
+          "at_120_percent_seconds": 45
+        },
+        {
+          "workload_units": 162,
+          "required_level": 3,
+          "base_seconds": 108,
+          "at_120_percent_seconds": 90
+        },
+        {
+          "workload_units": 243,
+          "required_level": 3,
+          "base_seconds": 162,
+          "at_120_percent_seconds": 135
+        },
+        {
+          "workload_units": 900,
+          "required_level": 1,
+          "base_seconds": 900,
+          "at_120_percent_seconds": 750
+        },
+        {
+          "workload_units": 1800,
+          "required_level": 1,
+          "base_seconds": 1800,
+          "at_120_percent_seconds": 1500
+        }
+      ],
+      "exclusions": [
+        "Player assistance",
+        "Energizing Work Meal",
+        "weather/day-night effects"
+      ]
+    },
+    "comparisons": {
+      "processing_facility_e_mode_at_120_percent_vs_required_level_worker": "1.2–1.8× depending on required level and recipe; faster than a worker exactly at requirement but slower than an Aniimo one level above requirement (3×).",
+      "mine_well_e_mode_at_120_percent_vs_required_level_worker": "1.2×; high-level Aniimo can be faster.",
+      "strategic_tradeoff": "E-mode frees the assigned Aniimo for another facility or hauling but consumes grid capacity and still requires generator staffing and hauling."
+    },
+    "sources": [
+      {
+        "url": "https://aniimo.kr/en/systems/camper-home-electric-mode-guide",
+        "checked": "2026-12-02",
+        "scope": "Generator output, draw rules, grid rate, E-mode timer formula, placement and staffing",
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "url": "https://aniimotools.dev/systems/homeland/stations/crackle-generator/",
+        "checked": "2026-12-02",
+        "scope": "Generator levels, Power Module gates, generator costs and placement",
+        "confidence": "HIGH CONFIDENCE"
+      },
+      {
+        "url": "https://aniimo.guide/en/guides/homeland-production-power",
+        "checked": "2026-12-02",
+        "scope": "Power Module unlock levels and grid mechanics",
+        "confidence": "HIGH CONFIDENCE"
+      }
+    ]
+  }
 }
