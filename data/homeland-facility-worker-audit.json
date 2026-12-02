@@ -850,5 +850,14 @@
       "Farmland Quick Wheat (Grass + Dark)"
     ],
     "caveat": "This arithmetic reconciles only the values populated in Metabot's table. AniimoTools confirms Water/Perfumery and Grass/Water/Earth/Dark on Farmland/Woodland, which Metabot omits. The 52 dash rows are incomplete source fields, not evidence that no worker is required; use current in-game Ability Distribution for actual staffing."
+  },
+  "exact_form_work_suitability_dataset": {
+    "path": "data/homeland-form-work-suitability.json",
+    "schema": "schemas/homeland-form-work-suitability.schema.json",
+    "documentation": "docs/homeland-exact-form-work-suitability.md",
+    "status": "IN PROGRESS",
+    "current_example_profiles": 13,
+    "full_roster_target_from_AniimoVerse": 261,
+    "note": "Exact-form dataset is the authoritative staffing source; do not inherit species-level abilities."
   }
 }
