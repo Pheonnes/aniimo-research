@@ -3271,7 +3271,33 @@
     "player_assist": {
       "amount": "120 work units per minute added to the assigned Aniimo's work on most steps",
       "caveat": "The source says most steps; do not apply to every facility or E-mode timer without verification."
-    }
+    },
+    "work_rate_source_conflicts": [
+      {
+        "facilities": [
+          "Phonolfactory Table",
+          "Bouncy Brew Keg"
+        ],
+        "source": "AniimoTools pages checked 2026-11-27",
+        "reported": {
+          "required_level_2": [
+            45,
+            60,
+            180,
+            240
+          ],
+          "required_level_3": [
+            30,
+            45,
+            60,
+            180
+          ]
+        },
+        "comparison": "The same source's Well/Mine/general work-rate table gives required Lv.2 as 45/75/105/135 and Lv.3 as 30/60/90/120.",
+        "status": "CONFLICTING EVIDENCE",
+        "rule": "Preserve the facility-specific values but do not apply the generic work-rate formula to these two facilities until verified in-client."
+      }
+    ]
   },
   "recipe_count_context": {
     "metabot_facility_recipe_rows": 263,
