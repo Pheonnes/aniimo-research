@@ -198,3 +198,76 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data = json.loads(
+            (ROOT / "data/homeland-event-recipe-availability.json").read_text(encoding="utf-8")
+        )
+        cls.events = {event["event_id"]: event for event in cls.data["events"]}
+
+    def test_event_recipe_rows_are_kept_separate_from_permanent_recipes(self):
+        harvest = self.events["harvest-moon-festival-2026"]
+        magical = self.events["magical-wonder-night-2026"]
+        spud = self.events["starflash-spud-buddies-assemble-2026"]
+        self.assertEqual(len(harvest["recipes"]), 8)
+        self.assertEqual(len(magical["recipes"]), 11)
+        self.assertEqual(spud["recipe"]["output"], "Captain Spud")
+        self.assertEqual(
+            len(harvest["recipes"]) + len(magical["recipes"]) + 1,
+            20,
+        )
+
+    def test_harvest_moon_is_archived_and_not_producible(self):
+        harvest = self.events["harvest-moon-festival-2026"]
+        self.assertEqual(harvest["event_state"], "ENDED")
+        self.assertEqual(harvest["production_status"], "NOT_PRODUCIBLE_AFTER_EVENT")
+        self.assertEqual(
+            {row["availability_state"] for row in harvest["recipes"]},
+            {"ARCHIVED_DISABLED"},
+        )
+        self.assertEqual(harvest["recipe_note_economy"]["paid_note_total_moonray_wheat"], 360)
+
+    def test_magical_wonder_night_has_seven_shop_notes_and_two_unresolved_unlocks(self):
+        magical = self.events["magical-wonder-night-2026"]
+        notes = magical["formula_note_shop"]
+        self.assertEqual(notes["notes"], 7)
+        self.assertEqual(notes["total_cost"], 600)
+        self.assertEqual(
+            set(notes["not_listed_in_shop"]),
+            {"Sea Salt Roasted Pumpkin", "Candied Lanternfruit"},
+        )
+        self.assertEqual(
+            sum(1 for row in magical["recipes"] if row.get("availability_state") == "ACTIVE_LIMITED_WINDOW"),
+            11,
+        )
+
+    def test_magical_crop_tier_and_growth_time_conflict_are_preserved(self):
+        magical = self.events["magical-wonder-night-2026"]
+        crops = [row for row in magical["recipes"] if row["recipe_kind"] == "seasonal_crop_formula"]
+        self.assertEqual({row["facility_tier"] for row in crops}, {"T5"})
+        for row in crops:
+            self.assertEqual(row["growth_time_status"], "CONFLICTING")
+            self.assertEqual(
+                {item["time"] for item in row["growth_time_reports"]},
+                {"40 minutes real time", "30 minutes"},
+            )
+
+    def test_all_five_seasonal_farmland_outputs_are_accounted_for(self):
+        harvest = self.events["harvest-moon-festival-2026"]
+        magical = self.events["magical-wonder-night-2026"]
+        seasonal_crops = [
+            row["output"] for row in harvest["recipes"] + magical["recipes"]
+            if row.get("recipe_kind") in {"seasonal_crop", "seasonal_crop_formula"}
+        ]
+        seasonal_crops.append(self.events["starflash-spud-buddies-assemble-2026"]["recipe"]["output"])
+        self.assertEqual(
+            set(seasonal_crops),
+            {"Moondew Radish", "Waxing Moon Pepper", "Magic Pumpkin", "Memory Lanternfruit", "Captain Spud"},
+        )
+
+    def test_event_statuses_use_the_repository_validation_vocabulary(self):
+        from scripts.validate_data import validate_status_values
+        self.assertEqual(validate_status_values(self.data), [])
