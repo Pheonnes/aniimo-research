@@ -195,3 +195,159 @@ Do not merge these clocks:
 - Aniimo.gg/Beskor: https://aniimo.gg/homeland/recipes/
 
 Last updated: 2026-12-02.
+
+## Cross-source expansion — 2026-12-02
+
+### Source scope and capture results
+
+A second pass expanded the first-pass AniimoTools/Aniimo Camp comparison using AniimoPlay, Metabot, Aniimo.gg/Beskor and Aniiland. Counts below are source-native station entries, not deduplicated canonical formulas.
+
+| System | AniimoTools | Aniimo Camp | AniimoPlay | Metabot | Aniimo.gg/Beskor | Aniiland 3.1.7 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Farmland | 25 | 21 | 25 | 26 | 16 visible in Farmland section | 25 |
+| Woodland | 17 | 17 | 17 | 17 | 17 visible | 18 |
+| Mine | 7 base outputs / 14 execution rows | 7 base outputs / 14 execution rows | 7 (index count; detail page inaccessible) | 7 | 7 | 8 |
+| Well | 10 base formulas / 20 execution rows | 8 base formulas / 16 execution rows | 10 | 10 | 10 | 10 |
+
+Important interpretation:
+- AniimoTools and Aniimo Camp count separate Electric executions in their source views; canonical formula counts should link those methods to the base formula rather than treat them as unrelated outputs.
+- AniimoPlay and Aniiland agree on 25 Farmland entries. Metabot has 26, with Captain Spud present in its Farmland list while AniimoPlay's current 25-row page does not list Captain Spud.
+- AniimoPlay and Metabot both show 17 Woodland entries. Aniiland reports 18 because it includes Wood Block as an additional no-input row with no growth time or sale price. Keep Wood Block as an auxiliary/byproduct record until its production mechanism is resolved; do not count it as a planted tree formula.
+- AniimoPlay and Metabot both report seven Mine outputs. Aniiland reports eight because it adds Mineral Sand at Mine Lv1, but its row has no time/work, no worker ability and no sale price. It is also used as an input to Coarse-Sifted Ore (8× Mineral Sand). Keep Mineral Sand as a separate unquantified mine-source record, not a fully timed mine job.
+- Well has ten source-native formula rows in AniimoPlay, Metabot, Aniimo.gg and Aniiland. Aniimo Camp's current list omits the two Snowmelt Cold Spring variants (normal and Quick); AniimoTools has ten base formulas and separately lists Electric executions.
+- Aniimo.gg/Beskor shows 16 entries in its visible Farmland (Level 5) section, 17 Woodland entries across its Level 4/5/6 groups, seven Mine outputs across Level 6 and Level 7, and ten Well entries across Level 1/4/6 groups. Its headline says 615 shown, but that count spans many repeated source/output records and 352 hand-crafting/no-facility entries. The visible Farmland subsection is partial evidence, not proof Beskor has only 16 Farmland formulas.
+- AniimoPlay's Mine detail page could not be fetched directly in this pass; its facility index gives the seven-recipe count. Mine row-level values below are cross-checked against Metabot and Aniiland, not claimed as direct AniimoPlay transcription.
+- AniimoPlay reports game data build 1.1.3846247 checked 31 Oct 2026. Metabot reports build 1.0.3857679, updated 5 Nov 2026. Aniiland labels its current data Planner 3.1.7, reference table updated 31 Oct 2026. The source builds/dates differ; retrieval recency does not itself establish a newer game-data version.
+
+### Corrected Quick output quantities and timed-row values
+
+The first-pass manifest left several Quick quantities unstated because AniimoTools did not expose them in that row view. AniimoPlay and Aniiland provide the following yields. These values supersede “quantity not stated” for the named variants, while preserving the original source-specific omission in the AniimoTools raw capture.
+
+| System | Quick formula | Yield | Listed growth/work |
+| --- | --- | ---: | --- |
+| Farmland | Quick Wheat | 42 | 20 min |
+| Farmland | Quick Potato | 46 | 40 min |
+| Farmland | Quick Rice | 79 | 40 min |
+| Farmland | Quick Strawberry | 26 | 40 min |
+| Farmland | Quick Agave | 10 | 30 min |
+| Woodland | Quick Bamboo | 23 | 40 min |
+| Woodland | Quick Lemon | 42 | 40 min |
+| Woodland | Quick Maple Syrup | 30 | 40 min |
+| Woodland | Quick Coconut | 8 | 40 min |
+| Well | Quick Well Water | 15 | 1,800 work |
+| Well | Quick Fresh Water | 17 | 2,700 work |
+| Well | Quick Deep Rock Spring Water | 9 | 2,700 work |
+| Well | Quick Natural Mineral Spring Water | 9 | 2,700 work |
+| Well | Quick Snowmelt Cold Spring | 9 | 2,700 work |
+
+### Timer conflict — 30 vs 40 minutes
+
+The first-pass AniimoTools transcription records 40 minutes for Magic Pumpkin, Memory Lanternfruit, Premium Potato, Quick Agave and Sorghum. AniimoPlay's build 1.1.3846247 page and Aniiland 3.1.7 both list 30 minutes for these current late-tier rows. AniimoVerse/AniimoTools have previously reported 40 minutes for Magical Night crops, while AniimoPlay and Aniiland report 30 minutes. This remains a source conflict requiring in-client timing. For provisional throughput calculations below, use 30 minutes as a clearly labelled two-source working assumption, not a final verified value.
+
+Willow Wood's precise listed time is 10 min 40 sec (AniimoPlay and Aniiland), rather than the rounded 11 minutes used in the first-pass source table. Keep 10:40 in the normalized record.
+
+### Facility progression, placement and storage crosswalk
+
+| Facility | Level unlock RV sequence | RV22 placement cap | Storage by level |
+| --- | --- | ---: | --- |
+| Farmland | Lv1 RV1; Lv2 RV2; Lv3 RV5; Lv4 RV7; Lv5 RV9; Lv6 RV12; Lv7 RV16; Lv8 RV21 | 42 | 5, 10, 15, 20, 25, 30, 35, 40 |
+| Woodland | Lv1 RV2; Lv2 RV4; Lv3 RV7; Lv4 RV11; Lv5 RV14; Lv6 RV18 | 21 | 8, 12, 16, 20, 24, 28 |
+| Mine | Lv1 RV3; Lv2 RV6; Lv3 RV9; Lv4 RV12; Lv5 RV15; Lv6 RV18; Lv7 RV21 | 10 | Not captured in this pass |
+| Well | Lv1 RV4; Lv2 RV8; Lv3 RV11; Lv4 RV13; Lv5 RV17; Lv6 RV21 | 4 | 300 at Lv1–2; 340 at Lv3–6 |
+
+Well placements: RV1 one; RV8 two; RV14 three; RV19 four. Well power draw by level: 30, 60, 90, 120, 150, 180. Well E-mode is available from RV12. AniimoPlay describes E-mode as no-worker operation and says it can run up to 20% faster at full efficiency; the exact condition behind “full efficiency” requires separate power-grid verification.
+
+Farmland and Woodland storage and placement caps are from AniimoPlay's facility pages, build 1.1.3846247 checked 31 Oct 2026. Mine placement cap and resource unlock sequence are from Aniiland 3.1.7. Well RV progression, storage, placements and power are cross-checked against AniimoPlay and Aniiland.
+
+### Source-backed raw-sale and seed-cost baseline
+
+Derived rate = (harvest quantity × unit sale price − one listed seed cost) ÷ listed growth time × 60. These are raw-material sale comparisons after seed purchase only. They exclude watering, growth modifiers, labour/assignment, facility cost, opportunity cost of using crops in processing, hauling, storage, power and order demand. They are not net profit or final optimization rankings.
+
+| Farmland output | Yield × unit price | Seed cost | Net per harvest | Listed timer | Seed-adjusted Home Coins / plot-hour |
+| --- | ---: | ---: | ---: | --- | ---: |
+| Sorghum | 10 × 248 | 165 | 2,315 | 30 min | 4,630 |
+| Premium Potato | 6 × 386 | 1 | 2,315 | 30 min | 4,630 |
+| Quick Agave | 10 × 240 | 97 | 2,303 | 30 min | 4,606 |
+| Quick Strawberry | 26 × 61 | 32 | 1,554 | 40 min | 2,331 |
+| Cranberry | 7 × 210 | 97 | 1,373 | 40 min | 2,059.5 |
+| Agave | 6 × 240 | 97 | 1,343 | 40 min | 2,014.5 |
+
+| Woodland output | Yield × unit price | Seed cost | Net per harvest | Listed timer | Seed-adjusted Home Coins / plot-hour |
+| --- | ---: | ---: | ---: | --- | ---: |
+| Cocoa | 6 × 310 | 122 | 1,738 | 40 min | 2,607 |
+| Orange Flower | 8 × 230 | 122 | 1,718 | 40 min | 2,577 |
+| Quick Coconut | 8 × 220 | 75 | 1,685 | 40 min | 2,527.5 |
+| Natural Rubber | 3 × 370 | 75 | 1,035 | 40 min | 1,552.5 |
+| Quick Maple Syrup | 30 × 35 | 21 | 1,029 | 40 min | 1,543.5 |
+| Coconut | 5 × 220 | 75 | 1,025 | 40 min | 1,537.5 |
+
+The top three Farmland rates are sensitive to the unresolved 30/40-minute conflict. If the correct timer were 40 minutes instead, Sorghum and Premium Potato would each be 3,472.5 and Quick Agave would be 3,454.5 per plot-hour. Do not use the 30-minute rate for final min-maxing until client timing is verified.
+
+### First canonical dependency edges
+
+These are direct source-backed edges, not a complete graph. Quantities are per listed processing batch.
+
+| Primary output | Downstream consumer | Input quantity | Dependency significance |
+| --- | --- | ---: | --- |
+| Wheat | Wheatmeal | 50 | Base grain-processing chain |
+| Premium Wheat | Refined Flour | 15 | Advanced flour chain |
+| Rice | Milled Rice | 18 | Core cooking, drink and dessert chain |
+| Soybean | Tofu | 16 | Tofu, dried bean curd and soy sauce chain |
+| Potato | Potato Chips | 8 | Dryer chain |
+| Potato | Growth Bud | 23 | Growth item chain |
+| Premium Potato | Potato Starch | 6 plus Snowmelt Cold Spring ×6 | Late-tier cooking chain |
+| Strawberry | Strawberry Jam / Juice | 8 each | Preserve and drink branches |
+| Sugarcane | Rock Candy | 6 | Sweetener branch |
+| Sorghum | Sorghum Flour | 10 | Flour branch |
+| Sorghum | Sorghum Fermented Mash / Sorghum Porridge | 10 plus Snowmelt Cold Spring ×6 | Late-tier recipe branch |
+| Rose | Rose Concentrate / Growth Fruit | 12 / 8 | Fragrance and growth branches |
+| Ginseng | Ginseng Powder | 3 | Food, aroma and drink branch |
+| Willow Wood | Wood Sculpture | 19 | Direct craft branch |
+| Wood Block | Rough Lumber | 8 | Timber-processing branch; Wood Block source still needs clarification |
+| Bamboo | Bamboo Ware | 10 | Craft branch |
+| Lemon | Dried Lemon Slices | 8 | Dryer and downstream drink chain |
+| Maple Syrup | Maple Sugar Chunk | 18 | Sweetener branch |
+| Palm Bark | Palm Rope | 6 | Loom and craft chain |
+| Coconut | Coconut Oil / Coconut Milk | 5 each | Dryer, cosmetics and drink chains |
+| Natural Rubber | Rubber Duck | 3 | Direct craft chain |
+| Cocoa | Cocoa Powder | 6 | Dessert and beverage chains |
+| Orange Flower | Dried Orange Flower | 8 | Perfume, mat and event recipe chain |
+| Rock | Aniipod / River-Washed Stones | 12 / 18 (plus Well Water ×5 for stones) | Item production and crafting |
+| Clay | Aniipod Pro / Pottery | 10 / 15 (plus Well Water ×8 for Pottery) | Item production and crafting |
+| Shell | Aniipod Mega | 6 | Item production |
+| Copper Ore | Wind Chime / Star Wish Lantern | 5 each (plus Woolen Yarn ×1 and Star ×2 for Wind Chime) | Crafting and decor |
+| Quartz Ore | Porcelain | 4 (plus Deep Rock Spring Water ×6) | Crafting input |
+| Gem | Gemstone Dust / Premium Gemstone Dust | 2 each (plus Scales ×8) | Advanced crafting |
+| Silver Ore | Bright Silver Powder / Quicksilver Springstone | 2 / 2 (latter also Snowmelt Cold Spring ×6) | Advanced crafting |
+| Mineral Sand | Coarse-Sifted Ore | 8 | Mineral Sand source remains unquantified |
+| Well Water | Pottery / River-Washed Stones | 8 / 5 | Water bottleneck for craft chains |
+| Plain Fresh Water | Premium Potato Soup / Strawberry Juice | 8 / 8 | Food and beverage chain |
+| Deep Rock Spring Water | Porcelain / Ginseng Water | 6 / 6 | Processing and beverage chain |
+| Natural Mineral Spring | Coconut Milk / Agave Drink | 6 / 6 | Beverage and ingredient chain |
+| Snowmelt Cold Spring | Potato Starch / Quicksilver Springstone | 6 / 6 | Late-tier hard gate |
+
+Dependency table is a first edge set; some processors have multiple alternative inputs or source naming aliases. The complete graph still needs canonical item IDs and all 23 station inventories.
+
+### HPF-1B gate status after this pass
+
+- Gate A — two-source native row manifests: COMPLETE.
+- Gate B — bounded AniimoTools/Aniimo Camp reconciliation: COMPLETE.
+- Gate C — cross-source expansion: IN PROGRESS. AniimoPlay, Metabot, Aniimo.gg/Beskor and Aniiland source groups have been transcribed to the accessible extent; the AniimoPlay Mine detail page is inaccessible and the Beskor Farmland section is visibly partial. These boundaries prevent full closure.
+- Gate D — canonical items and dependency graph: IN PROGRESS. Direct dependency edges and Quick yields are added, but Wood Block, Mineral Sand, aliases and all downstream formulas still need canonical resolution.
+- Gate E — complete baseline, verification and synchronized release: OPEN. Client timing, environmental effects, Mine storage, power-grid efficiency, byproducts and end-to-end cycle times remain.
+
+Milestone score remains 2/5 complete. No gate is promoted merely because partial evidence has been captured.
+
+### Source references for this expansion
+
+- AniimoPlay facility index: https://aniimoplay.com/homeland/facilities
+- AniimoPlay Farmland: https://aniimoplay.com/homeland/facilities/farmland
+- AniimoPlay Woodland: https://aniimoplay.com/homeland/facilities/woodland
+- AniimoPlay Well: https://aniimoplay.com/homeland/facilities/well
+- AniimoPlay Mine detail page (inaccessible in this retrieval): https://aniimoplay.com/homeland/facilities/mine
+- Metabot facilities index and row table: https://metabot.gg/en/aniimo/homeland/facilities
+- Metabot Well: https://metabot.gg/en/aniimo/homeland/facilities/well
+- Aniimo.gg/Beskor: https://aniimo.gg/homeland/recipes/
+- Aniiland raw-material catalogue: https://aniiland.pages.dev/field-library/recipes-materials
+
+Last updated: 2026-12-02.
