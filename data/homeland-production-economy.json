@@ -121,7 +121,7 @@
             "role": "primary"
           }
         ],
-        "reported_cycle_seconds": 660,
+        "reported_cycle_seconds": 640,
         "timing_type": "source_reported_crop_cycle",
         "required_ability_types": [
           "Earth",
@@ -548,7 +548,7 @@
           }
         ],
         "method": "seasonal",
-        "mutation_eligible": false,
+        "mutation_eligible": true,
         "confidence": "HIGH CONFIDENCE",
         "source_urls": [
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
@@ -595,7 +595,7 @@
           }
         ],
         "method": "seasonal",
-        "mutation_eligible": false,
+        "mutation_eligible": true,
         "confidence": "HIGH CONFIDENCE",
         "source_urls": [
           "https://aniimotools.dev/systems/homeland/stations/farmland/"
@@ -1064,7 +1064,7 @@
             "role": "byproduct"
           }
         ],
-        "reported_cycle_seconds": 660,
+        "reported_cycle_seconds": 640,
         "timing_type": "source_reported_tree_cycle",
         "required_ability_types": [
           "Grass",
@@ -1251,7 +1251,8 @@
         "required_ability_types": [
           "Grass",
           "Water",
-          "Earth"
+          "Earth",
+          "Dark"
         ],
         "unlock_gates": [
           {
@@ -2225,7 +2226,8 @@
           {
             "type": "rv_module_tier",
             "module": "Resource Detector",
-            "level": 1
+            "level": 1,
+            "rv": 5
           }
         ],
         "confidence": "HIGH CONFIDENCE",
@@ -2297,7 +2299,8 @@
           {
             "type": "rv_module_tier",
             "module": "Resource Detector",
-            "level": 4
+            "level": 4,
+            "rv": 12
           }
         ],
         "confidence": "HIGH CONFIDENCE",
@@ -2369,7 +2372,8 @@
           {
             "type": "rv_module_tier",
             "module": "Resource Detector",
-            "level": 6
+            "level": 6,
+            "rv": 15
           }
         ],
         "confidence": "HIGH CONFIDENCE",
@@ -2441,7 +2445,8 @@
           {
             "type": "rv_module_tier",
             "module": "Resource Detector",
-            "level": 7
+            "level": 7,
+            "rv": 17
           }
         ],
         "confidence": "HIGH CONFIDENCE",
@@ -2513,7 +2518,8 @@
           {
             "type": "rv_module_tier",
             "module": "Resource Detector",
-            "level": 10
+            "level": 10,
+            "rv": 22
           }
         ],
         "confidence": "HIGH CONFIDENCE",
