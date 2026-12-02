@@ -138,3 +138,12 @@ AniimoTools reports worker work rates (work units/minute) by required ability le
 ### Facility-specific worker-rate anomaly
 
 AniimoTools' Phonolfactory Table and Bouncy Brew Keg pages display required-Lv.2 work rates of 45/60/180/240 and required-Lv.3 rates of 30/45/60/180 (Aniimo worker levels 1–4). The same source's Well/Mine/general progression is 45/75/105/135 and 30/60/90/120. Preserve the facility-specific values as a source conflict; do not apply the generic rate formula to those facilities until tested in-client.
+
+
+### Staffed support facilities and storage scope
+
+AniimoTools' current pages show four staffed support stations beyond the 23 recipe-bearing stations: Crackle Generator (5 levels, 600–1500 W, Lightning Lv.1–3), Heat Furnace (Fire Lv.1, RV7, 9×9), Cooling Unit (Ice Lv.1–2, RV7, 9×9), and Sunlamp (Light Lv.1, RV9, 9×9). Heat/Cooling/Sunlamp provide their climate only while staffed. Power Pole is distribution and is not a separate staffed station. Placement limits: Generator 1/2/3 at RV12/15/18; Heat 1/2/3 at RV7/12/17; Cooling 1/2/3 at RV7/13/17; Sunlamp 1/2/3 at RV9/13/19.
+
+AniimoTools' 27 staffed-station count is 23 recipe-bearing stations plus these four. It excludes Storage Unit, Power Pole and Hatchinator. AniimoVerse associates Storage Unit with Hauling; whether Hauling is a station assignment or global transport role remains unresolved. Hatchinator is module-driven.
+
+AniimoTools' reported work-type pool sizes include Water 50, Wind 47, Artisanship 47, Dark 46, Fire 25, Lightning 24, Perfumery 2, Ice 30 and Light 11. No pool count is inferred for Grass, Earth or Leisure.
