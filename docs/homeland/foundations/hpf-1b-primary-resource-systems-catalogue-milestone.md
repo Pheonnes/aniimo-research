@@ -1,0 +1,117 @@
+Last updated: 2026-12-02
+Status: ACTIVE — measurable submilestone beneath HPF-1A
+Parent: HPF-1 — Complete Homeland Production Intelligence Foundation
+Upstream milestone: HPF-1A — Canonical Recipe Catalogue & Dependency Graph
+Ultimate objective: Full Aniimo research, documentation, validation and optimization completion
+
+# HPF-1B — Primary Resource Systems Catalogue & Yield Baselines
+
+## Goal
+
+Create a complete, source-traceable catalogue for the four primary Homeland resource systems—Farmland, Woodland, Mine and Well—then connect their outputs to the full production network. Establish reliable yield, timer, staffing, execution-method, unlock and environment baselines so later staffing and profitability work is based on complete inputs rather than isolated examples.
+
+This is a bounded milestone, not the final project goal. Full Aniimo completion remains the total objective.
+
+## Why this milestone exists
+
+These four systems feed a large share of Homeland production chains. They have different clocks and modifiers:
+- Farmland and Woodland use real-time growth timers and seeds.
+- Mine and Well use worked jobs or Electric fixed timers.
+- Mine/Well Electric modes consume power and have different timers from staffed work.
+- Environment and family restrictions affect some Woodland/Farmland outputs.
+- Quick variants may not state explicit yield quantities in public sources.
+- Raw material opportunity cost must be separated from processed-item sale value.
+
+A first source-native capture on 2026-12-02 found:
+| System | AniimoTools rows | Aniimo Camp rows | Difference |
+| --- | ---: | ---: | ---: |
+| Farmland | 25 | 21 | +4 |
+| Woodland | 17 | 17 | 0 |
+| Mine | 14 | 14 | 0 |
+| Well | 20 | 16 | +4 |
+| Total | 76 | 68 | +8 |
+
+The four-system reconciliation identifies the current Farmland row-set mismatch and the two Well formula families absent from Aniimo Camp's current list. It does not resolve the overall 468 vs 385 (83-row) source gap.
+
+## Work packages and acceptance gates
+
+### A — Two-source native row manifests — COMPLETE
+- Capture every visible AniimoTools and Aniimo Camp row for Farmland, Woodland, Mine and Well.
+- Preserve output, yield, input/seed, tier, work units, timer, Electric method and source notes.
+- Use synthetic local row keys only where the source exposes no durable row identifier.
+- Mark source capture date and access limits.
+
+Evidence: 76 AniimoTools rows and 68 Aniimo Camp rows captured across the four systems in the companion manifest.
+
+### B — Four-system row reconciliation — COMPLETE (bounded to AniimoTools vs Aniimo Camp)
+- Farmland: 20 common row labels; Tools-only Magic Pumpkin, Memory Lanternfruit, Premium Potato, Quick Agave and Sorghum; Camp-only Captain Spud.
+- Woodland: 17 rows align.
+- Mine: seven outputs with staffed and Electric execution align (14 rows each).
+- Well: AniimoTools includes Snowmelt Cold Spring and Quick Formula — Snowmelt Cold Spring; Aniimo Camp omits both formulas and their Electric alternatives (four execution rows).
+- Explain the net +8 Tools rows in these four systems.
+
+This closes only the two named sources and four named systems. It does not imply the other databases agree or the global 468/385 discrepancy is solved.
+
+### C — Cross-source expansion and source-scope reconciliation — OPEN
+- Transcribe AniimoPlay and Metabot rows for all four systems.
+- Acquire Aniimo.gg/Beskor's 615 records or record a precise access limitation.
+- Reconcile aliases, seasonal/collaboration rows, facility-level counts and all unmatched rows.
+- Retain AniimoFR, AniimoVerse, calculator and Wikily scopes as separate source definitions.
+
+Exit gate: every accessible source row for these four systems has a match or named disposition.
+
+### D — Canonical items, yields and dependency edges — OPEN
+- Assign canonical item IDs to every seed, crop, tree product, ore, water output and Quick/Premium/seasonal variant.
+- Normalize yield quantities without inventing unstated Quick yields.
+- Link each output to all known downstream formulas.
+- Identify shared bottlenecks, multi-source ingredients and missing upstream inputs.
+
+Exit gate: every known input/output maps to a canonical item or explicit unresolved item; every known downstream consumer is linked or flagged.
+
+### E — Production baseline, verification and synchronized release — OPEN
+- Record RV unlock, facility level, placement caps, environmental/module/Recipe Note gates, byproducts and collection constraints.
+- Separate growth time, work units, staffed elapsed time, Electric timer, queue, replenishment, collection and hauling.
+- Compute baseline output per plot/placement-hour only after yield and cycle assumptions are explicit.
+- Verify high-impact conflicts against live client or independent evidence; label community-only values.
+- Update current document dates and synchronize GitHub, Notion and Dropbox; read back each write.
+
+Exit gate: all four resource-system records and their source reconciliation are current, traceable, verified to stated evidence level, and synchronized.
+
+## Completion scorecard
+
+| Gate | Status |
+| --- | --- |
+| A — Tools/Camp source manifests | COMPLETE |
+| B — Tools/Camp four-system reconciliation | COMPLETE, bounded |
+| C — AniimoPlay/Metabot/Beskor expansion | OPEN |
+| D — Canonical items and dependency graph | OPEN |
+| E — Yield/timing/unlock baseline, verification and sync | OPEN |
+
+Current gate score: 2/5 complete. This is a milestone-specific score and does not change HPF-1A's 0/7 full exit-gate score.
+
+## Efficiency rules
+
+- Work station by station, but preserve source-native manifests before normalization.
+- Compare formula identity separately from execution method. Count Electric rows separately in source-native manifests, but link them to the base formula in the canonical model.
+- Use exact source quantities and timers; write “not stated” when a source omits a yield.
+- Prioritize shared high-volume inputs and multi-stage chains.
+- Do not use sale price alone as profit; include raw input opportunity cost, seed cost, time, worker, power, logistics and storage in later economics.
+- Update Last updated on every substantive revision. Preserve original source dates and older snapshots as history.
+- Mirror every substantive change to GitHub, Notion and Dropbox in the same pass. If a write fails, mark it UNSYNCED.
+
+## Relationship to the wider project
+
+- HPF-1 remains the parent Homeland production intelligence goal.
+- HPF-1A remains active for complete recipe ingestion, all-source reconciliation, canonical catalogue and dependency graph.
+- HPF-1B is a focused submilestone to make the four primary resource systems measurable and reliable.
+- Completion of HPF-1B does not equal completion of HPF-1A or the entire Aniimo project.
+- Overall foundation estimate remains 85% qualitative and unchanged until broader acceptance criteria are met.
+
+## First next actions
+
+1. Expand these four manifests against AniimoPlay and Metabot.
+2. Capture the exact Aniimo.gg/Beskor rows or document the access boundary.
+3. Normalize canonical item IDs and link Farmland/Woodland/Mine/Well outputs into downstream recipe chains.
+4. Add sale values and cycle economics only after complete output and timer coverage.
+
+Last updated: 2026-12-02.
