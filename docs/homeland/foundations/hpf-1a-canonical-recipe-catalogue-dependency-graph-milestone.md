@@ -263,3 +263,15 @@ AniimoTools lists 32 current Crafting Table recipes and AniimoPlay lists 33 iden
 Confirmed net method-row gap localization is now **52 of 83**, leaving **31 unresolved**. HPF-1A remains ACTIVE with 0/7 fully closed gates. Phonolfactory's three Level7 identities remain an uncounted capture ambiguity.
 
 Last updated: 2026-12-02.
+
+
+## AniimoPlay recipe-index and AniimoHomeland calculator scope update — 2026-12-02
+
+AniimoPlay's current recipe index states 264 rows, while its facility index exposes 23 recipe-producing families whose displayed counts sum to 262. The recipe-index methodology sentence says 256/264 rows match build 1.1.3846247 data files and “the other 6” note the game's value; 256 + 6 = 262, leaving two rows unaccounted for by that summary wording. The two-row facility-index/page-total difference and the two-row methodology arithmetic gap are separate unresolved source metadata questions; do not assume they are the same records.
+
+AniimoHomeland's calculator now explicitly reports 208 source outputs, of which 202 are calculable and six upstream unverified rows are searchable but blocked from numeric calculation. Its calculator subtracts stock, rounds to whole batches and expands through one recipe per item; it does not calculate full-chain speed or profit and is not a live feed. These counts are output records / calculable recipes / unverified rows, not equivalent to AniimoPlay's 264 recipe rows or AniimoTools' 468 expanded formula rows.
+
+Detailed audit:
+https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md
+
+Last updated: 2026-12-02.
