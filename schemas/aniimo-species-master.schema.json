@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/schemas/aniimo-species-master.schema.json",
+  "title": "Aniimo species and form master record",
+  "type": "object",
+  "required": [
+    "record_id",
+    "name",
+    "source_identity",
+    "identity_match_status",
+    "elements",
+    "base_stats",
+    "forms",
+    "evidence"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source_identity": {
+      "type": "object",
+      "required": [
+        "source",
+        "source_number",
+        "source_scope"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "source_number": {
+          "type": [
+            "integer",
+            "string"
+          ]
+        },
+        "source_scope": {
+          "type": "string"
+        }
+      }
+    },
+    "roster_classification": {
+      "type": "string"
+    },
+    "identity_match_status": {
+      "enum": [
+        "PENDING_CROSS_SOURCE_RECONCILIATION",
+        "MATCHED",
+        "CONFLICTING",
+        "UNRESOLVED"
+      ]
+    },
+    "evolution_stage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "combat_role": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "base_stats": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "hp": {
+          "type": "number"
+        },
+        "atk": {
+          "type": "number"
+        },
+        "p_def": {
+          "type": "number"
+        },
+        "m_def": {
+          "type": "number"
+        },
+        "regen": {
+          "type": "number"
+        },
+        "break": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "forms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "form_name",
+          "form_type",
+          "status"
+        ],
+        "properties": {
+          "form_name": {
+            "type": "string"
+          },
+          "form_type": {
+            "type": "string"
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "habitats": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string"
+          },
+          "source_urls": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "evolution_family": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "habitats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "trait": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "mobility": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "aniilog_description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resonance_training": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "research_goals": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "field_data": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "evidence": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}
