@@ -107,6 +107,47 @@ The two ended Farmland crops Moondew Radish and Waxing Moon Pepper, and their do
 
 The current facility reference gives stock caps, not extra yield. Farmland holds 5/10/15/20/25/30/35/40 units from levels 1–8; Woodland 8/12/16/20/24/28 from levels 1–6; Mine 120 at level 1 and 200 at levels 2–7; Well 300 at levels 1–2 and 340 at levels 3–6. Most processing stations hold 20 units at every level, while leisure/resource facilities have their own caps. When a station reaches its stock cap, it stops until Hauling clears stock. This can make real throughput lower than the ideal recipe rate.
 
+## Worked raw and processing examples
+
+### Raw outputs: crop/tree vs Mine/Well work
+
+| Output | Batch output | Primary batch sale | Work / cycle | Completion without player | With player help | Notes |
+| --- | ---: | ---: | ---: | --- | --- | --- |
+| Wheat | 5 | 5 | 4 min growth | 4 min growth | Not applicable | Seed costs 0; 75 gross and net Home Coins per plot-hour before worker-stage delays |
+| Potato | 2 | 16 | 10m40 growth | 10m40 growth | Not applicable | Seed costs 1; net is 15 per cycle, about 84.4 per plot-hour |
+| Cocoa | 6 + 122 Wood Blocks | 1,860 | 40 min growth | 40 min growth | Not applicable | Cocoa seed costs 122; primary crop net 1,738 per cycle, 2,607 per plot-hour; Wood Blocks unpriced |
+| Mine Rock | 6 Rock + 3 Mineral Sand | 42 | 900 work | 15 min at Earth Lv1; 6 min at Lv4 | 5 min at Lv1; 3m20 at Lv4 | E-mode 15 min at 100%, 12m30 at 120%; Mineral Sand is a separate byproduct |
+| Well Water | 10 | 120 | 1,800 work | 30 min at Water Lv1; 12 min at Lv4 | 10 min at Lv1; 6m40 at Lv4 | E-mode 30 min at 100%, 25 min at 120% |
+| Quick Well Water | 15 | 180 | 1,800 work | 30 min at Water Lv1; 12 min at Lv4 | 10 min at Lv1; 6m40 at Lv4 | Same workload as standard Well Water, 50% more output; Resource Detector Lv1 gate |
+
+The Mine/Well Coin/hour figures are single-worker primary-output rates. Example: Rock is 168 Coins/hour with a level-1 worker, 420 with level 4, 504 with level 1 plus player help and 756 with level 4 plus player help. Well Water is 240/600/720/1,080 respectively. These exclude byproduct value, food/personality modifiers, storage and hauling.
+
+### Processing value added
+
+| Processed output | Raw inputs' Co-op value | Processed sale value | Value added |
+| --- | ---: | ---: | ---: |
+| Rose Concentrate | 564 | 770 | +206 |
+| Rock Candy | 854 | 1,180 | +326 |
+| Strawberry Jam | 488 | 650 | +162 |
+| Maple Candy Apple Jam | 627 | 950 | +323 |
+| Creamy Potato Soup | 488 | 750 | +262 |
+| Premium Potato Soup | 488 | 880 | +392 |
+| Agave Syrup | 1,854 | 3,080 | +1,226 |
+| Potato Starch | 4,626 | 6,280 | +1,654 |
+| Porcelain | 2,100 | 2,960 | +860 |
+| Rubber Duck | 1,110 | 1,540 | +430 |
+| Maple Sugar Chunk | 630 | 1,060 | +430 |
+| Roasted Soybeans | 336 | 450 | +114 |
+| Strawberry Candy | 3,928 | 6,840 | +2,912 |
+| Flowers in a Bottle | 4,950 | 7,700 | +2,750 |
+| Cranberry Jam | 4,910 | 7,350 | +2,440 |
+| Cocoa Spread | 5,910 | 8,350 | +2,440 |
+| Cranberry Chocolate | 10,430 | 13,480 | +3,050 |
+
+These are recipe-batch comparisons using the raw items' Co-op sale values as opportunity costs. They are not profit/hour rankings: they exclude the upstream time needed to produce intermediate ingredients, station queues, storage, hauling, power, facility capital and any unpriced ingredient. Some inputs are themselves processed goods, so the complete chain still has to be costed.
+
+Example completion: Maple Sugar Chunk uses 18 Maple Syrup, sells for 1,060, and has 630 Home Coins of raw-input opportunity cost, so it adds 430 before labor and other costs. Its 81-work processing step takes 81 seconds at Fire Lv3, 27 seconds at Lv4, 27 seconds at Lv3 with player assistance, or 16.2 seconds at Lv4 with player assistance. The Electric timer is separate.
+
 ## Processing-chain examples
 
 **Wood Block → Densified Timber Component**
