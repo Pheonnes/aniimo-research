@@ -93,6 +93,10 @@ For crop/tree rows, report both gross crop Coin/hour and net crop Coin/hour afte
 
 The station tables show primary-product sale values separately from the accompanying byproducts. Store Mineral Sand and Wood Block quantities as byproducts, but do not assume their value is included in the primary output's sale total. Their own sell values and their downstream use must be researched independently.
 
+## Seasonal processed recipes
+
+The active Home Season has additional processed outputs: Sea Salt Roasted Pumpkin (1,180), Magic Pumpkin Lantern (650), Memory Lantern (1,220), Golden Lantern Pumpkin Soup (1,830), Magic Pumpkin Cake (1,120), Glowfruit Lantern Set (2,710) and Honey-Glazed Pumpkin Cup (4,430). The related Formula Notes are seasonal Home Season Whimsy Shop unlocks, not the Dream Spark Recipe Notes listed separately below. The event window ends 9 December 2026. Because Magic Pumpkin and Memory Lanternfruit raw sale values conflict across sources, their input opportunity costs are not assigned a single value. The two further stages with fully priced processed inputs are Glowfruit Lantern Set (+840 over Memory Lantern + Magic Pumpkin Lantern) and Honey-Glazed Pumpkin Cup (+990 over Sea Salt Roasted Pumpkin + Candied Lanternfruit).
+
 ## Recipe Notes, Formula Notes and Dream Sparks
 
 These are distinct unlock categories:
@@ -143,8 +147,10 @@ The Mine/Well Coin/hour figures are single-worker primary-output rates. Example:
 | Cranberry Jam | 4,910 | 7,350 | +2,440 |
 | Cocoa Spread | 5,910 | 8,350 | +2,440 |
 | Cranberry Chocolate | 10,430 | 13,480 | +3,050 |
+| Glowfruit Lantern Set | 1,870 | 2,710 | +840 |
+| Honey-Glazed Pumpkin Cup | 3,440 | 4,430 | +990 |
 
-These are recipe-batch comparisons using the raw items' Co-op sale values as opportunity costs. They are not profit/hour rankings: they exclude the upstream time needed to produce intermediate ingredients, station queues, storage, hauling, power, facility capital and any unpriced ingredient. Some inputs are themselves processed goods, so the complete chain still has to be costed.
+These are recipe-batch comparisons using the raw items' Co-op sale values as opportunity costs. They are not profit/hour rankings: they exclude the upstream time needed to produce intermediate ingredients, station queues, storage, hauling, power, facility capital and any unpriced ingredient. Some inputs are themselves processed goods, so the complete chain still has to be costed. Glowfruit Lantern Set's +840 and Honey-Glazed Pumpkin Cup's +990 are valid intermediate-product comparisons. Seasonal Magic Pumpkin/Memory Lanternfruit input prices remain conflicting, so Sea Salt Roasted Pumpkin, Magic Pumpkin Lantern and Golden Lantern Pumpkin Soup have conditional value-added estimates only, not canonical net values.
 
 Example completion: Maple Sugar Chunk uses 18 Maple Syrup, sells for 1,060, and has 630 Home Coins of raw-input opportunity cost, so it adds 430 before labor and other costs. Its 81-work processing step takes 81 seconds at Fire Lv3, 27 seconds at Lv4, 27 seconds at Lv3 with player assistance, or 16.2 seconds at Lv4 with player assistance. The Electric timer is separate.
 
