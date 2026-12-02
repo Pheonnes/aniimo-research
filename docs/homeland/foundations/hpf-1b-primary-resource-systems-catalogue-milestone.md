@@ -158,3 +158,23 @@ Full model:
 - Dropbox: https://www.dropbox.com/scl/fi/su0zng8mxtnb57ypa5x7r/RV6-22-Dual-Chain-Production-Model-Woodworking-Ore-Processing-2026-12-02.paper?rlkey=j82kt365dy2w7h7tu7rsltgx4&dl=0
 
 Last updated: 2026-12-02.
+
+
+## Bootstrap and optional quest-reward correction — 2026-12-02
+
+The RV2 bootstrap is now resolved. **Prologue: The Wondrous RV** awards Wood Block ×5 at the “Collect your RV” step, before the RV2 upgrade. RV2 consumes ×3 and leaves ×2. After RV2, Plot 2 returns ×40; RV3 consumes ×25 and Plot 3 then returns ×80. This leaves ×97 before RV4, so the RV4 Wood Block ×100 gate has a residual deficit of **×3**, not ×5. The phased table and Wood chain duration were corrected; the combined four-source JIT floor remains 114.60 days to two decimals.
+
+A separate Home Quest, **Clear the Plot** (festival-ground debris step in “Moonlight, Harvest, and Gathering”), awards Wood Block ×1,000 and Mineral Sand ×500. This is not the numbered Plot 2–16 clearance refund. It is a conditional one-time quest reward, and its availability timing is not established, so it remains excluded from the baseline. If claimed before the relevant gates, it reduces cumulative raw material requirements by 1,000 Wood Blocks and 500 Mineral Sand. World pickups, variable Home Order rewards and finite 1:1 Resource Exchange options are also documented as optional sources, not baseline production.
+
+Corrected baseline raw-material totals for the four-source RV21/RV22 scenario:
+- Net Wood Blocks: 7,411,933 (recursive woodworking chain + direct RV2–6 costs − plot refunds − Prologue ×5).
+- Net Mineral Sand: 5,536,650 (recursive ore chain + direct RV4–6 costs − plot refunds).
+- If the optional Clear the Plot reward is claimed and usable before the gates, conditional totals fall to 7,410,933 Wood Blocks and 5,536,150 Mineral Sand.
+
+Source links:
+- Prologue quest reward: https://aniimo.gamevault.in/en/quests/prologue-the-wondrous-rv/
+- Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
+- Wood Block source register: https://aniimo.gg/item/wood-block/
+- Mineral Sand source register: https://www.aniimo.gg/item/mineral-sand/
+
+Last updated: 2026-12-02.
