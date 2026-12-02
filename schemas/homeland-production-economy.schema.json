@@ -12,7 +12,12 @@
     "raw_production",
     "processing_examples",
     "sources",
-    "open_questions"
+    "open_questions",
+    "family_resource_production",
+    "processed_sale_examples",
+    "facility_stock_capacity_by_level",
+    "dream_spark_recipe_note_unlocks",
+    "recipe_unlock_categories"
   ],
   "properties": {
     "dataset_id": {
@@ -77,6 +82,26 @@
     },
     "open_questions": {
       "type": "array"
+    },
+    "family_resource_production": {
+      "type": "array",
+      "minItems": 14,
+      "description": "Family-restricted raw resource production methods; exact form eligibility may remain unresolved."
+    },
+    "processed_sale_examples": {
+      "type": "array",
+      "minItems": 26
+    },
+    "facility_stock_capacity_by_level": {
+      "type": "object"
+    },
+    "dream_spark_recipe_note_unlocks": {
+      "type": "array",
+      "minItems": 9
+    },
+    "recipe_unlock_categories": {
+      "type": "array",
+      "minItems": 5
     }
   },
   "additionalProperties": true
