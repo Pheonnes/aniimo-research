@@ -1,4 +1,4 @@
-Last updated: 2026-12-02
+Last updated: 2026-12-02 — byproduct and Mine storage reconciliation
 Capture date: 2026-12-02
 Status: SOURCE-NATIVE FIRST-PASS CAPTURE — four primary resource systems
 Scope: AniimoTools and Aniimo Camp visible station rows; no client screenshots required for facts already published in these sources.
@@ -349,5 +349,78 @@ Milestone score remains 2/5 complete. No gate is promoted merely because partial
 - Metabot Well: https://metabot.gg/en/aniimo/homeland/facilities/well
 - Aniimo.gg/Beskor: https://aniimo.gg/homeland/recipes/
 - Aniiland raw-material catalogue: https://aniiland.pages.dev/field-library/recipes-materials
+
+Last updated: 2026-12-02.
+
+## Byproduct reconciliation — Woodland Wood Block and Mine Mineral Sand — 2026-12-02
+
+### Canonical classification
+
+Wood Block and Mineral Sand are secondary outputs of regular facility jobs, not independent planted/processed formulas. Canonical production links each byproduct to its parent formula and execution method. Do not count either byproduct as an additional independent job.
+
+### Woodland — Wood Block
+
+The 17 Woodland formula rows group by facility level. Cross-source row comparisons support the Wood Block quantity being determined by Woodland facility level, not tree species. Every regular or Quick formula at the same facility level returns the same Wood Block quantity.
+
+| Woodland level | Formula outputs in that level | Wood Block/job | Growth timer |
+| --- | --- | ---: | --- |
+| 1 | Willow Wood ×5 | 1 | 10 min 40 sec |
+| 2 | Bamboo ×10; Lemon ×8 | 8 | 40 min |
+| 3 | Apple ×8; Cherry Blossom ×7; Maple Syrup ×9; Quick Bamboo ×23 | 21 | 40 min |
+| 4 | Palm Bark ×6; Chestnut ×7; Walnut ×6; Quick Lemon ×42 | 47 | 40 min |
+| 5 | Coconut ×5; Natural Rubber ×3; Quick Maple Syrup ×30 | 75 | 40 min |
+| 6 | Cocoa ×6; Orange Flower ×8; Quick Coconut ×8 | 122 | 40 min |
+
+Wood Block is therefore a Woodland byproduct, not an extra tree formula or a no-input independent job. AniimoData's complete level-by-level table and Wikily item/recipe records support this grouping; AniimoTools' crop table independently shows the same byproduct quantity across different crops at a given level. AniimoVerse's short progression table associates one representative tree with each amount and describes the tree as the deciding factor; this is retained as a wording conflict, while the broader formula-row evidence supports the facility-level model.
+
+Downstream edge: Rough Lumber consumes Wood Block ×8 per batch.
+
+### Mine — Mineral Sand
+
+All seven Mine jobs return Mineral Sand alongside their primary ore. Mineral Sand is not an eighth independent timed Mine job. Aniiland's separate Mineral Sand row is a source-native item/byproduct representation and is linked to the seven primary Mine formulas in the canonical model.
+
+| Mine level | Primary output | Primary yield | Mineral Sand/job | Workload | Electric timer |
+| --- | --- | ---: | ---: | ---: | --- |
+| 1 | Rock | 6 | 3 | 900 | 15 min |
+| 2 | Clay | 10 | 16 | 2,250 | 30 min |
+| 3 | Shell | 6 | 32 | 2,250 | 30 min |
+| 4 | Copper Ore | 5 | 56 | 2,700 | 30 min |
+| 5 | Quartz Ore | 4 | 86 | 2,700 | 30 min |
+| 6 | Gem | 2 | 122 | 2,700 | 30 min |
+| 7 | Silver Ore | 2 | 165 | 2,700 | 30 min |
+
+Downstream edge: Coarse-Sifted Ore consumes Mineral Sand ×8 per batch.
+
+### Mine capacity and execution crosswalk
+
+| Mine level | RV unlock | Storage | Electric draw |
+| --- | ---: | ---: | ---: |
+| 1 | RV 3 | 120 | 30 |
+| 2 | RV 6 | 200 | 60 |
+| 3 | RV 9 | 200 | 90 |
+| 4 | RV 12 | 200 | 120 |
+| 5 | RV 15 | 200 | 150 |
+| 6 | RV 18 | 200 | 180 |
+| 7 | RV 21 | 200 | 210 |
+
+Mine placement: 2 available from RV3; capacity rises to 10 by RV19. Electric mode opens at RV12. This supersedes the earlier “Mine storage not captured” note and refines the placement-cap statement from “RV22” to “reaches 10 at RV19.”
+
+### Sources and confidence
+
+- AniimoTools Mine: https://aniimotools.dev/systems/homeland/stations/mine/
+- AniimoCamp system recipes: https://aniimocamp.com/library/system-recipes/
+- AniimoVerse Homeland progression: https://www.aniimoverse.com/guides/homeland-priorities
+- AniimoData Homeland materials: https://aniimodata.com/homeland-materials.html
+- Wikily Wood Block and Natural Rubber: https://wikily.gg/aniimo/items/wood-block/ and https://wikily.gg/aniimo/homeland-crafting/recipes/natural-rubber-4001029
+- Beskor item records: https://aniimo.gg/item/wood-block/ and https://aniimo.gg/item/mineral-sand/
+
+These are community-maintained secondary sources, not official developer documentation or live-client verification. Multiple independent source matches now support the byproduct quantities; live-client verification remains desirable.
+
+### HPF-1B impact
+
+- Gate C remains OPEN because AniimoPlay Mine detail and complete Beskor Farmland coverage remain incomplete.
+- Gate D advances: Wood Block and Mineral Sand are canonically classified, with parent byproduct edges and downstream consumers. Remaining aliases and the full 23-station graph are unfinished.
+- Gate E remains OPEN: Mine capacity/byproduct baselines are documented, but live-client validation, environment effects, timer conflicts, complete staffing/throughput and end-to-end logistics remain.
+- HPF-1B remains 2/5 fully closed gates. HPF-1A remains 0/7.
 
 Last updated: 2026-12-02.
