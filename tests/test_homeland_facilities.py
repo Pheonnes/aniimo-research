@@ -109,6 +109,19 @@ class HomelandFacilityCatalogTests(unittest.TestCase):
         self.assertEqual(power["range_rules"]["power_pole"], "7×7 area")
         self.assertEqual(power["generator_output_watts_by_level"], [600, 800, 1000, 1200, 1500])
 
+    def test_mine_outputs_do_not_conflate_mineral_sand(self):
+        mine = next(f for f in self.data["facilities"] if f["facility_id"] == "mine")
+        self.assertIn("Silver Ore", mine["output_examples"])
+        self.assertNotIn("Mineral Sand", mine["output_examples"])
+        self.assertIn("Mineral Sand", mine["unresolved_input_question"])
+
+    def test_e_mode_has_fixed_time_and_still_needs_hauling(self):
+        power = self.data["power_system"]
+        self.assertTrue(power["e_mode_time_model"]["fixed_time"])
+        self.assertTrue(power["e_mode_time_model"]["hauling_still_required"])
+        self.assertEqual(power["generator_level_details"][4]["lightning_level_for_full_output"], 3)
+        self.assertEqual(len(power["eligible_facility_ids"]), 16)
+
 
 if __name__ == "__main__":
     unittest.main()
