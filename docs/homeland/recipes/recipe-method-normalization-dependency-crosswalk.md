@@ -215,3 +215,31 @@ A prior note described an earlier 615 count as an AniimoVerse navigation snapsho
 - HPF-1 remains ACTIVE.
 
 Last updated: 2026-12-02.
+
+
+## Farmland row-level reconciliation — 2026-12-02
+
+The 262-versus-263 facility-row difference is now localized to three named Farmland rows.
+
+| Farmland source | Published count | Captain Spud | Moondew Radish | Waxing Moon Pepper |
+| --- | ---: | --- | --- | --- |
+| AniimoTools | 23 | No | No | No |
+| AniimoPlay | 25 | No | Yes | Yes |
+| Metabot | 26 | Yes | Yes | Yes |
+
+Metabot lists 26 recipes across eight levels and includes all three rows. AniimoPlay lists 25 and includes Moondew Radish and Waxing Moon Pepper as seasonal, but omits Captain Spud. AniimoTools' maximum-level Farmland table lists 23 and omits all three.
+
+- Metabot 26 vs AniimoPlay 25: one-row difference is Captain Spud (collaboration-gated).
+- Metabot 26 vs AniimoTools 23: three-row difference is Captain Spud plus Moondew Radish and Waxing Moon Pepper (Harvest Moon seasonal).
+- AniimoPlay 25 vs AniimoTools 23: two-row difference is Moondew Radish and Waxing Moon Pepper.
+- The 262 vs 263 total difference is therefore fully localized to Captain Spud in the published Farmland counts.
+- This resolves published count arithmetic, not current in-client availability. Keep all three rows in the canonical catalogue with collaboration, seasonal and availability-status fields; do not silently count them as evergreen.
+
+HPF-SRC-007 (AniimoPlay 262 vs Metabot 263 facility rows): RESOLVED at count level. HPF-SRC-009 (23 production / 27 Aniimo-work stations / 29 facilities): OPEN. HPF-SRC-008 (Aniimo.gg 615 row acquisition) and HPF-SRC-010 (historical 615 attribution): OPEN.
+
+Sources:
+- Metabot Farmland: https://metabot.gg/en/aniimo/homeland/facilities/farmland
+- AniimoPlay Farmland: https://aniimoplay.com/homeland/facilities/farmland
+- AniimoTools Crops & Facilities: https://aniimotools.dev/systems/homeland/crops-and-facilities/
+
+Last updated: 2026-12-02.
