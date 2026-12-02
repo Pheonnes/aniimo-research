@@ -26,9 +26,10 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Crackle Generator](crackle-generator.md) — complete five-level auxiliary power, Power Module, output, 120% grid and E-mode capacity audit
 - [Crackle Power Pole](crackle-power-pole.md) — complete single-level 7×7 grid-extension, placement-cap, cost and network audit
 - [Heat Furnace](heat-furnace.md) — complete single-level Fire climate, Warm/Scorching, 9×9 coverage and dependent-output audit
+- [Cooling Unit](cooling-unit.md) — complete single-level Ice climate, Cool/Freeze, 9×9 coverage and dependent-output audit
 
 ## Coverage
-The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-one families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole and Heat Furnace. The other 8 families remain to be functionally audited individually before staffing or profitability conclusions.
+The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-two families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace and Cooling Unit. The other 7 families remain to be functionally audited individually before staffing or profitability conclusions.
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
