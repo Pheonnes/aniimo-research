@@ -81,7 +81,7 @@
     {
       "workstream": "Homeland economy and recipes",
       "status": "CONFLICTING EVIDENCE",
-      "evidence": "Source totals differ (including 783, 640, 240 and 208) and require row-level reconciliation."
+      "evidence": "AniimoGuide lists 29 functional families, including six non-recipe auxiliary/Aniimo families; its 23 recipe-bearing rows sum to 262. Metabot reports 23 recipe facilities, 263 facility recipes and 39 hand-crafting recipes. AniimoVerse reports 783 headline vs 640 detailed formulas. The 29/23 scope difference is provisionally explained; 262/263, job-group 215/263 and 783/640 discrepancies remain unresolved. Worker staffing is form-specific across 261 profiles and 13 abilities."
     },
     {
       "workstream": "Validation and regression",
