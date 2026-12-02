@@ -40,13 +40,16 @@ Source gross/hour is a model from the community recipe table, not a guaranteed c
 - Quick Agave: Farmland Lv8 + Ecological Module Lv9.
 
 ## Formula Notes / Recipe Notes
-- Moondew Radish — Recipe Note; Harvest Moon Festival.
-- Waxing Moon Pepper — Recipe Note; Harvest Moon Festival.
-- Magic Pumpkin — Formula Notes; Magical Wonder Night.
-- Memory Lanternfruit — Formula Notes; source note label says “Memoryglow Fruit”; verify exact client label.
 
-User-provided mechanic: Recipe Notes require Dream Sparks to unlock. The cited table does not state exact Spark costs; leave costs unknown until verified, not zero.
+| Crop | Note | Acquisition source | Dream Spark cost |
+| --- | --- | --- | --- |
+| Moondew Radish | Recipe Note: Moondew Radish | Harvest Under the Moon quest reward | Not a Dream Spark purchase in cited item record |
+| Waxing Moon Pepper | Recipe Note: Waxing Moon Pepper | Harvest Under the Moon quest reward | Not a Dream Spark purchase in cited item record |
+| Magic Pumpkin | Formula Notes · Magic Pumpkin | The Pumpkin God's Journey quest reward | Not a Dream Spark purchase in cited item record |
+| Memory Lanternfruit | Formula Notes - Remembrance Lampfruit | The Pumpkin God's Journey quest reward | Not a Dream Spark purchase in cited item record |
+
+Important distinction: not every Recipe Note/Formula Note costs Dream Sparks. Some are quest rewards; others appear in the Dream Spark Exchange. The central Dream Spark record lists seven Exchange note items at 1 Spark each; current shop rotation and availability must be rechecked. https://metaforge.app/aniimo/database/shops/dream-spark-exchange
 
 *Source explicitly says game files differ for Moondew Radish and Waxing Moon Pepper tending jobs: game files list Dark 1 and Grass 1. Displayed Earth/Grass/Dark combination remains unresolved; inspect live formula panel.
 
-Source: https://aniimoguide.com/homeland/recipes — updated 23 Nov 2026; build 1.1.3846247. Community-maintained.
+Sources: https://aniimoguide.com/homeland/recipes (updated 23 Nov 2026; build 1.1.3846247); https://aniimo.gamevault.in/en/items/recipe-note-moondew-radish/; https://aniimo.gamevault.in/en/items/recipe-note-waxing-moon-pepper/; https://aniimo.gamevault.in/en/items/formula-notes-magic-pumpkin/; https://www.aniimopocket.com/items/formula-notes-remembrance-lampfruit/. Community-maintained.
