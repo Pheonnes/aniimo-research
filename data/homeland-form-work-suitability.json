@@ -140,7 +140,8 @@
         }
       ],
       "acquisition_note": "Early-game wild/basic form",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "emberpup-highland-form",
@@ -166,7 +167,8 @@
         }
       ],
       "acquisition_note": "Regional form adds Earth while retaining Fire and Hauling",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "coraliz-basic-form",
@@ -192,7 +194,8 @@
         }
       ],
       "acquisition_note": "Crescent Bay / Whisperwake access",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "coraliz-rainfall-form",
@@ -213,7 +216,8 @@
         }
       ],
       "acquisition_note": "Rainfall form; loses Water and drops Earth/Hauling levels",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "stellarys-basic-form",
@@ -234,7 +238,8 @@
         }
       ],
       "acquisition_note": "Forest of Falling Stars",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "stellarys-rainfall-form",
@@ -260,7 +265,8 @@
         }
       ],
       "acquisition_note": "Rainfall adds Water",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "stellarys-prismana-form",
@@ -286,7 +292,8 @@
         }
       ],
       "acquisition_note": "Regional Prismana Flow / Pact / event egg",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "luminelle-basic-form",
@@ -307,7 +314,8 @@
         }
       ],
       "acquisition_note": "Evolve Veilfloat; Tideblossom Coast",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "luminelle-rainfall-form",
@@ -333,7 +341,8 @@
         }
       ],
       "acquisition_note": "Rainfall adds Water",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "luminelle-prismana-form",
@@ -359,7 +368,8 @@
         }
       ],
       "acquisition_note": "Regional Prismana Flow / Pact / egg",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "lunara-special-starter",
@@ -380,7 +390,8 @@
         }
       ],
       "acquisition_note": "Choose at opening story; special, not Legendary stage",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "helion-special-starter",
@@ -401,7 +412,8 @@
         }
       ],
       "acquisition_note": "Choose at opening story; special, not Legendary stage",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     },
     {
       "form_id": "irisalis-legendary-form",
@@ -422,7 +434,8 @@
         }
       ],
       "acquisition_note": "Legendary Journey: Student I + 99 Petals + Legendary Aniipod + Rift encounter",
-      "status": "HIGH CONFIDENCE"
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE"
     }
   ],
   "source_scope": [
