@@ -59,7 +59,7 @@ Two additional event products are identified as starter formulas rather than par
 - Sea Salt Roasted Pumpkin — Claw Game Cooker Lv4; Magic Pumpkin ×8 + Sea Salt ×23.
 - Candied Lanternfruit — Pickling Jar Lv2; Memory Lanternfruit ×8 + Rock Candy ×1.
 
-Season dates: Magical Wonder Night began 29 October 2026 and runs through 9 December 2026 (some regional schedule references express the cutoff as 10 December 09:00 KST). On 2 December, the Pumpkin God's Thank-You Gift phase begins. Verify local/server cutoff before planning the final submission window.
+Season dates: Magical Wonder Night began 29 October 2026 and runs through 9 December 2026 (some regional schedule references express the cutoff as 10 December 09:00 KST). Phase 3 / Pumpkin God's Thank-You Gift begins 3 December 2026 at 15:00 KST (06:00 UTC), which is 2 December at 23:00 in Phoenix (MST, UTC−7). The season ends 9 December 23:59 UTC / 10 December 09:00 KST. The game UI uses UTC+8, one hour earlier than KST. Verify the server-local cutoff before planning the final submission window.
 
 ## 5. Seasonal production dependency map
 
@@ -96,11 +96,13 @@ The event currency and Whimsy Point tracks are distinct:
 | Item | Source A | Source B | Working treatment |
 | --- | --- | --- | --- |
 | Magical crop cycle | AniimoTools and Daily Aniimo: about 40 min | MOANIIMO: 30 min | Use 40 min provisionally; timed in-client test required |
-| Event end | Daily Aniimo: Dec 9 | MOANIIMO: Dec 10 09:00 KST | Treat as same regional cutoff; confirm server timezone |
+| Event end | AniimoVerse: Dec 9 23:59 UTC | MOANIIMO: Dec 10 09:00 KST | Same instant expressed in different zones; UI UTC+8 shows 07:59:59 on Dec 10 |
+| Phase 3 start | AniimoVerse: Dec 3 06:00 UTC | MOANIIMO: Dec 3 15:00 KST | Same instant; Phoenix local time is Dec 2 23:00 MST |
+| Phase 3 daily beans | AniimoVerse: up to 1,100/day | MOANIIMO Nov 12 snapshot: gift task reward unknown | Treat 1,100 as source-reported upper estimate pending client check |
 | Crop unlock label | Remembrance Lampfruit | Memory Lanternfruit | Preserve source alias; verify exact client item label |
 | Note acquisition | Dream Spark exchange snapshot vs seasonal/quest shops | Different currencies and channels | Keep channels and currency fields separate |
 
-AniimoTools marks seasonal formulas as available until 9 December 2026. Older Harvest Moon recipes are explicitly marked ended 28 October 2026. Do not merge archived Harvest Moon formulas into the active Magical Wonder Night set.
+AniimoTools marks seasonal formulas as available until 9 December 2026. AniimoVerse gives the phase-3 start as 3 December 06:00 UTC and season end as 9 December 23:59 UTC; MOANIIMO expresses the same end as 10 December 09:00 KST and the phase-3 start as 3 December 15:00 KST. Phoenix local phase-3 start is 2 December 23:00 MST. AniimoVerse reports up to 1,100 Weird Jelly Beans/day in phase 3, while MOANIIMO's earlier snapshot did not confirm a bean reward for the Thank-You Gift task; keep this as an unresolved payout conflict. Older Harvest Moon recipes are explicitly marked ended 28 October 2026. Do not merge archived Harvest Moon formulas into the active Magical Wonder Night set.
 
 ## 8. Dream Spark source inventory — non-recipe sources
 
@@ -134,6 +136,7 @@ P2:
 - AniimoPocket Magical Wonder Night guide: https://www.aniimopocket.com/blog/magical-wonder-night-guide/
 - Daily Aniimo Homeland Part 2 (updated 14 Nov 2026): https://dailyaniimo.com/guides/homeland-part-2
 - Daily Aniimo event dates: https://dailyaniimo.com/events/magical-night
+- AniimoVerse Wonder Night phase schedule and crop guide: https://www.aniimoverse.com/guides/wonder-night-home-season
 - AniimoVerse Homeland Index (updated 14 Nov 2026): https://www.aniimoverse.com/guides/homeland-index
 - Dream Spark Exchange snapshot: https://metaforge.app/aniimo/database/shops/dream-spark-exchange
 - Dream Spark item: https://www.aniimopocket.com/items/dream-spark/
