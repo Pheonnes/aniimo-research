@@ -5,8 +5,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Current checkpoint — 2026-12-02
 
 - Foundation completion: **80%** (qualitative project-management estimate; unchanged pending formal scope recalibration).
-- Homeland facility audits: **17 of 29** focused facility records complete; 12 remain. This is a separate count from overall foundation completion.
-- Latest focused audits: [Bouncy Brew Keg](docs/homeland/facilities/bouncy-brew-keg.md), [Phonolfactory Table](docs/homeland/facilities/phonolfactory-table.md), [Joy Wheel Loom](docs/homeland/facilities/joy-wheel-loom.md), [Blazing Stove](docs/homeland/facilities/blazing-stove.md), [Pickling Jar](docs/homeland/facilities/pickling-jar.md), [Aniipod Maker](docs/homeland/facilities/aniipod-maker.md), [Woodworking Bench](docs/homeland/facilities/woodworking-bench.md) and [Chimney Kiln](docs/homeland/facilities/chimney-kiln.md).
+- Homeland facility audits: **18 of 29** focused facility records complete; 11 remain. This is a separate count from overall foundation completion.
+- Latest focused audits: [Bouncy Brew Keg](docs/homeland/facilities/bouncy-brew-keg.md), [Phonolfactory Table](docs/homeland/facilities/phonolfactory-table.md), [Joy Wheel Loom](docs/homeland/facilities/joy-wheel-loom.md), [Blazing Stove](docs/homeland/facilities/blazing-stove.md), [Pickling Jar](docs/homeland/facilities/pickling-jar.md), [Aniipod Maker](docs/homeland/facilities/aniipod-maker.md), [Dance Pad Polisher](docs/homeland/facilities/dance-pad-polisher.md), [Woodworking Bench](docs/homeland/facilities/woodworking-bench.md) and [Chimney Kiln](docs/homeland/facilities/chimney-kiln.md).
 - Current record dates are refreshed on substantive edits; original creation/source dates remain in version history.
 
 ## Research navigation
