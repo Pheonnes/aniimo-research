@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_safari_patch_table, validate_status_values
+from scripts.validate_data import normalize_section, validate_aniimo_detail_records, validate_json_files, validate_safari_patch_table, validate_skill_count_reconciliation, validate_status_values
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -98,7 +98,51 @@ class RepositoryDataTests(unittest.TestCase):
         skills = data["skill_counts"]
         self.assertEqual(skills[0]["total_skill_records"], 355)
         self.assertEqual(skills[1]["total_skill_count_displayed"], 605)
-        self.assertEqual(skills[1]["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(skills[1]["status"], "PARTIALLY VERIFIED")
+        self.assertIn("disjoint", skills[0]["interpretation"].lower())
+        self.assertIn("assignment", skills[1]["interpretation"].lower())
+
+
+    def test_skill_count_units_and_section_categories_reconcile_without_forcing_one_total(self):
+        data = json.loads((ROOT / "data/skill-count-reconciliation.json").read_text(encoding="utf-8"))
+        self.assertEqual(data["overall_status"], "CONFLICTING EVIDENCE")
+        self.assertIsNone(data["canonical_total"])
+        self.assertEqual(validate_skill_count_reconciliation(data), [])
+        named = next(row for row in data["source_claims"] if row["source_id"] == "aniimoverse-dedicated-skill-catalogue")
+        self.assertEqual(named["breakdown"], {"combat": 282, "ultimate": 53, "innate": 20})
+        self.assertEqual(sum(named["breakdown"].values()), 355)
+        crosswalk = next(row for row in data["crosswalks"] if row["id"] == "355-named-records-vs-605-assignments")
+        self.assertLess(crosswalk["calculation"]["absolute_average_difference"], 0.01)
+
+    def test_skill_count_validator_detects_a_reclassified_ultimate_subset(self):
+        data = json.loads((ROOT / "data/skill-count-reconciliation.json").read_text(encoding="utf-8"))
+        data["source_claims"][0]["breakdown"]["ultimate"] = 0
+        errors = validate_skill_count_reconciliation(data)
+        self.assertTrue(any("disjoint 282 Combat + 53 Ultimate + 20 Innate" in error for error in errors))
+
+    def test_bubbeep_record_and_coverage_are_separate_from_verification_quality(self):
+        records = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        bubbeep = next(row for row in records["records"] if row["name"] == "Bubbeep")
+        self.assertEqual(bubbeep["status"], "CONFLICTING EVIDENCE")
+        self.assertEqual(sum(bubbeep["stats"]["base_stats"].values()), 450)
+        self.assertEqual(len(bubbeep["skills"]), 3)
+        self.assertEqual(bubbeep["resonance_training"]["stage_count"], 7)
+        self.assertEqual(bubbeep["resonance_training"]["level_count"], 21)
+        self.assertEqual([stage["unlock"] for stage in bubbeep["resonance_training"]["stages"]][1:], [
+            "Aniimo level 25", "Aniimo level 35", "Aniimo level 45",
+            "Aniimo level 50", "Aniimo level 55", "Aniimo level 60"
+        ])
+        coverage = json.loads((ROOT / "data/research-completion.json").read_text(encoding="utf-8"))
+        self.assertEqual(coverage["metric_policy"]["numerator"], 3)
+        self.assertEqual(coverage["metric_policy"]["denominator"], 265)
+        self.assertEqual(coverage["metric_policy"]["percent"], 1.13)
+        self.assertEqual(coverage["measured_coverage"]["detailed_records_by_status"]["CONFLICTING EVIDENCE"], 1)
+        self.assertEqual(coverage["measured_coverage"]["aniilog_index_source_rows_transcribed"], 124)
+
+    def test_operational_homeland_labels_do_not_use_research_status_key(self):
+        data = json.loads((ROOT / "data/homeland-production-economy.json").read_text(encoding="utf-8"))
+        self.assertEqual(validate_status_values(data), [])
+        self.assertTrue(any("availability_status" in row for group in data["raw_production"].values() if isinstance(group, list) for entry in group if isinstance(entry, dict) for row in entry.get("outputs", [])))
 
     def test_whisperwake_roster_keeps_14_named_trainers_separate_from_13_markers(self):
         data = json.loads((ROOT / "data/pathfinder-whisperwake-roster.json").read_text(encoding="utf-8"))
