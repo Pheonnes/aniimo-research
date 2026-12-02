@@ -430,3 +430,27 @@ Sources:
 - Aniiland: https://aniiland.pages.dev/field-library/recipes-cooking
 
 Last updated: 2026-12-02.
+
+
+## Phonolfactory Table — source capture, power ceiling and RV7 unlock — 2026-12-02
+
+The 16-formula set is corroborated by AniimoTools, AniimoPlay and Aniiland. Aniimo Camp's station grouping implies 16 records (7 earlier-tier + 9 later-tier), but the accessible captured station text stops after Premium Mixed Perfume (13 visible identities) and does not expose the final Level 7 trio. Treat this as a capture/render coverage limitation, not a proven underlying dataset omission.
+
+The three Level 7 formulas confirmed by the other sources:
+- Coconut Milk Lotion — Coconut Milk ×1 + Aromathyst ×8; 243 work; sale 7,030.
+- Orange Flower Skin Balm — Dried Orange Flower ×1 + Aromathyst ×8 + Snowmelt Cold Spring ×6; 243 work; sale 8,130.
+- Gold Dust Sachet — Dried Flowers ×1 + Gold Dust ×1; 162 work; sale 6,920.
+
+Additional conflicts:
+- Final Level 7 unlock: AniimoTools' 27 Nov 2026 in-game check says RV22; AniimoPlay build 1.1.3846247 and Aniiland 3.1.7 say RV21.
+- Level 7 Electric draw: AniimoTools/AniimoPlay list 105; Aniimo Camp's station header says 90. Retain 105 as the better-corroborated value, but leave live-client verification open.
+
+Do not count the incomplete Camp text extraction as a proven three-formula omission or add three rows to the 83-row net difference. This is source-capture / facility-field discrepancy, not net formula-row progress.
+
+Sources:
+- AniimoTools: https://aniimotools.dev/systems/homeland/stations/phonolfactory-table/
+- AniimoPlay: https://aniimoplay.com/homeland/facilities/phonolfactory-table
+- Aniiland: https://aniiland.pages.dev/field-library/recipes-crafting
+- Aniimo Camp: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
