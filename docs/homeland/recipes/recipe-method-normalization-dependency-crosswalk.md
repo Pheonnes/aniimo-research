@@ -322,3 +322,33 @@ Sources:
 - AniimoCamp Home Recipes: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
+
+
+## Bouncy Brew Keg — station-level source-native row reconciliation — 2026-12-02
+
+This comparison localizes a further 6 of the 83 AniimoTools/Aniimo Camp method-row difference.
+
+| Source | Current identities / rows | Interpretation |
+|---|---:|---|
+| AniimoTools Bouncy Brew Keg | 20 recipe identities | Six facility levels through RV22; three Level 6 formulas are included |
+| AniimoPlay Bouncy Brew Keg | 20 recipe identities | Independent build 1.1.3846247 snapshot; same six-level ladder and 20 identities |
+| AniimoCamp Home Recipes | 17 identities visible in the captured station section | Lists rows through Level 5 and their Electric alternatives; captured section ends after Orange Flower Dew |
+
+### Three Level 6 / RV22 identities absent from the captured AniimoCamp section
+
+1. Cocoa Sweet Cone — Sweet Cone ×2 + Cocoa Spread ×1.
+2. Red Sorghum Rice Drink — Sorghum Fermented Mash ×1.
+3. Sugar Core Sweet Cone — Sweet Cone ×2 + Agave Syrup ×1.
+
+Each identity has a Normal and Electric method in the AniimoTools/AniimoPlay data. The three missing identities therefore account for 6 method rows in the current source comparison.
+
+This is classified as a bounded source-capture coverage gap, not proof that Aniimo Camp's underlying dataset intentionally excludes the recipes. The visible page may be stale, filtered or incompletely rendered; retain the limitation until a refreshed full capture confirms the rows.
+
+Combined with the Blazing Stove checkpoint (5 missing current identities / 10 method rows), 16 of the 83 method-row difference are now localized. The remaining 67 method rows are unexplained. HPF-1A Gate B remains open.
+
+Sources:
+- AniimoTools Bouncy Brew Keg, checked in-game 27 Nov 2026: https://aniimotools.dev/systems/homeland/stations/bouncy-brew-keg/
+- AniimoPlay Bouncy Brew Keg, build 1.1.3846247, checked 31 Oct 2026: https://aniimoplay.com/homeland/facilities/bouncy-brew-keg
+- Aniimo Camp Home Recipes, captured 2 Dec 2026: https://aniimocamp.com/library/system-recipes/
+
+Last updated: 2026-12-02.
