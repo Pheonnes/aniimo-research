@@ -94,3 +94,42 @@ Additional sources:
 11. AniimoGuide Pathfinder Challenge catalogue: https://aniimoguide.com/pathfinder-challenge
    - Type: community_guide; updated 2026-11-02; accessed 2026-12-02.
    - Detailed pre-patch trainer names, teams, levels, effects, elements and rewards.
+
+## Crescent Bay Legendary challenge audit — 2026-12-02
+
+The badge requirements are now separated from the individual Legendary challenge objectives. GameVault's Dreamfoam Ode record lists four badge requirements: unlock the Legendary Crescent Glow badge; own one Sparkling Prismana Gachapus; reach Prismatic research for Bubbeep; and reach Prismatic research for Popapus. The reward is the Poet title and Heart Bond player skill.
+
+Aniimoplay's badge guide says the regional Legendary badge requires completing three Legendary challenges, but the public sources checked do not expose the three challenge names, objectives, teams, modifiers or rewards. The three individual challenge records therefore remain BLOCKED; do not infer them from Dreamfoam Ode's four badge prerequisites.
+
+Crescent Bay's GameVault region page lists 18 collection forms and 31 forms in the wider region reference. It estimates 8, 13 and 18 forms for the 40%, 70% and 100% collection milestones, respectively. Treat these as guide estimates, not an independently verified client formula. The silver badge also requires defeating Alpha Glameep; the gold badge requires five Lumin Amber in Crescent Bay.
+
+New sources:
+12. GameVault Dreamfoam Ode badge: https://aniimo.gamevault.in/en/achievements/badges/dreamfoam-ode/
+   - Type: community_database; accessed 2026-12-02.
+   - Lists four Dreamfoam Ode requirements and the Poet / Heart Bond rewards.
+13. Aniimoplay badge-system guide: https://aniimoplay.com/news/aniimo-badge-system-guide
+   - Type: community_guide_with_attributed_gameplay_video; published 2026-10-23, updated 2026-10-29.
+   - Says the Legendary regional badge requires three area Legendary challenges; does not enumerate Crescent Bay's three individual challenges in the retrieved article text.
+14. AniimoTools achievement tracker: https://aniimotools.dev/achievements/
+   - Type: community_tracker; accessed 2026-12-02.
+   - Independently lists the Dreamfoam Ode badge prerequisites and Bubbeep/Popapus Prismatic targets.
+15. GameVault Crescent Bay region: https://aniimo.gamevault.in/en/world/crescent-bay/
+   - Type: community_database; accessed 2026-12-02.
+   - Lists region levels, forms and four badge requirement cards; collection-form thresholds are explicitly estimates.
+
+## Evidence-based research coverage baseline — 2026-12-02
+
+A conservative, reproducible coverage measure is now stored in `data/research-completion.json`.
+
+- Expanded catalogue target: 265 entries, based on Aniimoplay's reported 124 base forms plus 141 variants.
+- Structured detailed Aniimo records: 2 (Coraliz and Emberpup).
+- Detailed-record coverage: 2 / 265 = **0.75%**.
+- Source-index transcription: 124 / 124 rows = 100%; these rows partition into 86 numbered main-roster, 29 Whisperwake and 9 special/additional rows.
+- The 100% index-transcription figure is not 100% catalogue reconciliation. The 124 index rows have not yet been matched row-by-row to the 124-base / 141-variant scope.
+- Both detailed records remain PARTIALLY VERIFIED. The 0.75% metric measures record existence, not full field verification or total project completion.
+- Pathfinder, patch history, Homeland and other non-species datasets are tracked independently and are not folded into the 265-form denominator.
+
+The headline metric will only increase when additional structured detailed records are added. Merely adding documentation, links or provisional source claims does not increase it.
+
+Dataset: `data/research-completion.json`.
+Crescent Bay challenge audit: `data/crescent-bay-legendary-audit.json`.
