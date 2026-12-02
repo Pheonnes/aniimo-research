@@ -207,7 +207,7 @@
         "MOANIIMO: 2026-12-10 09:00 KST for season and seed window",
         "AniimoTools: through 2026-12-09 without time"
       ],
-      "end_time_status": "CONFLICTING",
+      "end_time_status": "CONFLICTING_SOURCE_MODELS",
       "access": "RV10 plus Home tutorial Act Seven: Festivals of Astra",
       "crops": [
         {
@@ -649,6 +649,14 @@
         {
           "url": "https://www.aniimoverse.com/blog/aniimo-november-5-progress-fixes",
           "role": "2026-11-05 patch explanation: Level 1 facilities can use Season Recipes."
+        },
+        {
+          "url": "https://www.aniimo.com/newslist/detail/100244",
+          "role": "Official 2026-10-27 season update notice with per-server 2026-12-10 03:59 end times."
+        },
+        {
+          "url": "https://aniimoguide.com/events/magical-night",
+          "role": "Event page says Dec 10 03:59 UTC+8 and each server uses its own clock."
         }
       ],
       "event_state": "ACTIVE_AS_OF_2026-12-01",
@@ -658,7 +666,45 @@
         "current_snapshot": "AniimoTools current recipe index lists all nine processing Season Formula rows at T1.",
         "interpretation": "The October 31 facility levels are historical/pre-patch values. Current T1 rows are the current catalogue values. Do not carry pre-patch levels into current production calculations without a client-specific contrary observation.",
         "crop_exception": "Magic Pumpkin and Memory Lanternfruit remain Farmland T5 in AniimoTools and AniimoVerse, with Light required; do not apply the processing-recipe T1 value to crops."
-      }
+      },
+      "alternate_end_reports": [
+        {
+          "source": "Official 2026-10-27 season update notice",
+          "reported": "2026-12-10 03:59 on each server's local clock",
+          "regions": {
+            "Europe": "UTC+0",
+            "Americas": "UTC-4",
+            "Asia-Pacific": "UTC+8"
+          },
+          "url": "https://www.aniimo.com/newslist/detail/100244"
+        },
+        {
+          "source": "Aniimoplay guide published 2026-10-31",
+          "reported": "Phase 3 ends 2026-12-10 03:59 server time; phase switches listed on each server's own clock",
+          "url": "https://aniimoplay.com/news/aniimo-magical-wonder-night-guide"
+        },
+        {
+          "source": "AniimoGuide event page",
+          "reported": "2026-12-10 03:59 UTC+8 for APAC; says each server counts on its own clock",
+          "url": "https://aniimoguide.com/events/magical-night"
+        },
+        {
+          "source": "MOANIIMO guide updated 2026-11-12",
+          "reported": "2026-12-10 09:00 KST; game screen UTC+8 displays 07:59:59",
+          "url": "https://aniimo.kr/en/systems/magical-wonder-night-guide-2026-11-04"
+        },
+        {
+          "source": "AniimoVerse guide updated 2026-11-14",
+          "reported": "2026-12-09 23:59 UTC; says one clock is shared across servers",
+          "url": "https://www.aniimoverse.com/guides/wonder-night-home-season"
+        },
+        {
+          "source": "AniimoTools recipe index",
+          "reported": "Through 2026-12-09; no time or timezone shown",
+          "url": "https://aniimotools.dev/systems/recipes/"
+        }
+      ],
+      "end_time_note": "Official notice, Aniimoplay and AniimoGuide use 03:59 on each server's own clock; MOANIIMO shows 07:59:59 UTC+8 (09:00 KST) and AniimoVerse shows 2026-12-09 23:59 UTC as one worldwide instant. These models differ by four hours for APAC/UTC conversion. The exact client countdown for the user's server is authoritative until this conflict is reconciled."
     },
     {
       "event_id": "starflash-spud-buddies-assemble-2026",
