@@ -17,17 +17,17 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Foundation navigation
 
-- [01. Game & World] (docs/foundations/01-game-world.md) — mapped; catalogues and records remain to be populated.
-- [02. Aniimo Encyclopedia] (docs/foundations/02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; full identity/ability catalogue open.
-- [03. Combat] (docs/foundations/03-combat.md) — elemental matrix and team optimization assigned; formula and skill coverage open.
-- [04. Player Progression] (docs/foundations/04-player-progression.md) — progression route, Pathfinder and currency records assigned; threshold and quest graph work open.
-- [05. Capture & Collection] (docs/foundations/05-capture-collection.md) — foundation mapped; canonical catalogues not yet populated.
-- [06. Homeland] (docs/foundations/06-homeland.md) — existing HPF, facility, recipe, resource, RV and logistics records assigned; source ingestion and client validation remain open.
-- [07. Items & Economy] (docs/foundations/07-items-economy.md) — currency and held-item records assigned; unified item/vendor catalogue open.
-- [08. Multiplayer & Social] (docs/foundations/08-multiplayer-social.md) — foundation mapped; canonical catalogues not yet populated.
-- [09. Activities & Endgame] (docs/foundations/09-activities-endgame.md) — Pathfinder and season-transition records assigned; complete activity census open.
-- [10. Narrative & Quests] (docs/foundations/10-narrative-quests.md) — foundation mapped; quest and lore catalogues remain open.
-- [11. Live Operations & Version History] (docs/foundations/11-live-operations-version-history.md) — official patch, season and build records assigned; build 4047363 filed here.
+- [01. Game & World](docs/foundations/01-game-world.md) — mapped; catalogues and records remain to be populated.
+- [02. Aniimo Encyclopedia](docs/foundations/02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; full identity/ability catalogue open.
+- [03. Combat](docs/foundations/03-combat.md) — elemental matrix and team optimization assigned; formula and skill coverage open.
+- [04. Player Progression](docs/foundations/04-player-progression.md) — progression route, Pathfinder and currency records assigned; threshold and quest graph work open.
+- [05. Capture & Collection](docs/foundations/05-capture-collection.md) — foundation mapped; canonical catalogues not yet populated.
+- [06. Homeland](docs/foundations/06-homeland.md) — existing HPF, facility, recipe, resource, RV and logistics records assigned; source ingestion and client validation remain open.
+- [07. Items & Economy](docs/foundations/07-items-economy.md) — currency and held-item records assigned; unified item/vendor catalogue open.
+- [08. Multiplayer & Social](docs/foundations/08-multiplayer-social.md) — foundation mapped; canonical catalogues not yet populated.
+- [09. Activities & Endgame](docs/foundations/09-activities-endgame.md) — Pathfinder and season-transition records assigned; complete activity census open.
+- [10. Narrative & Quests](docs/foundations/10-narrative-quests.md) — foundation mapped; quest and lore catalogues remain open.
+- [11. Live Operations & Version History](docs/foundations/11-live-operations-version-history.md) — official patch, season and build records assigned; build 4047363 filed here.
 
 ## Research navigation
 
