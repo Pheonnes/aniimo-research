@@ -7,4 +7,7 @@
 - [Recipes & processing chains](carousel-mill/recipes.md)
 - [Timing, staffing & E-mode](carousel-mill/timing-emode.md)
 
-Sources: https://aniimoguide.com/homeland/facilities/carousel-mill · https://aniimoguide.com/homeland/recipes. Community data build 1.1.3846247, checked 23 Nov 2026; not live-client verified.
+Sources: AniimoTools (checked 27 Nov 2026), AniimoPlay (build 1.1.3846247, checked 31 Oct 2026), Aniiland Planner 3.1.7 (updated 31 Oct 2026), and Aniimoguide (checked 23 Nov 2026). Three-source cross-check confirms the 14-formula inventory and seven-level progression; live-client stopwatch and purchase-price verification remain open.
+
+
+Last updated: 2026-12-02.
