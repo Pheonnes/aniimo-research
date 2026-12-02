@@ -8,6 +8,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Stage-based progression and min-max route](docs/progression/stage-based-progression.md)
 - [Pathfinder Challenges and reward optimization](docs/progression/pathfinder-challenges.md)
 - [Currencies and resource economy](docs/progression/currency-economy.md)
+- [Combat foundations and team optimization](docs/combat/combat-foundations-team-optimization.md)
+- [Held Items, Contracts and investment](docs/aniimo/held-items-contracts-investment.md)
 - [Homeland — research index](docs/homeland/README.md)
 - [Homeland foundations](docs/homeland/foundations/README.md)
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
@@ -28,4 +30,4 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Repository conventions
 
-Use one subject per file. Use index pages for navigation only; avoid copying large source tables into multiple locations. Facility source data belongs in facility pages; recipe rows belong in the recipe catalog; cross-facility profitability belongs in economy/optimization pages.
+Use one subject per file. Use index pages for navigation only; avoid copying large source tables into multiple locations. Facility source data belongs in facility pages; recipe rows belong in the recipe catalog; cross-facility profitability belongs in economy/optimization pages. Combat team recommendations reference canonical Aniimo/form/skill records rather than duplicating full skill datasets.
