@@ -81,7 +81,7 @@
     {
       "workstream": "Homeland economy and recipes",
       "status": "CONFLICTING EVIDENCE",
-      "evidence": "Facility scope now has a facility-by-facility baseline: 23 recipe-bearing families, 29 AniimoVerse functional families, and 30 named components in the union because Storage Unit is included only in the AniimoVerse grouping while Generator and Power Pole are split in AniimoGuide/Daily Aniimo. Roles, staffing, environmental dependencies, power eligibility and incubation are catalogued per facility. Recipe rows remain separate units: Metabot 263, AniimoGuide 263 itemized (262 overview defect), Wikily 201 unique cards, AniimoVerse 783 headline vs 640 body. Environmental summary counts (9 heat/7 cooling/5 light) differ from current table output counts (10/8/8) and require row-level reconciliation."
+      "evidence": "Facility-by-facility baseline covers 29 AniimoVerse functional families and 30 named components in the source union; 23 families bear recipes. Source-specific recipe counts: AniimoGuide 262 and Aniimoplay 262 (25 Farmland rows each); Metabot 263 (26 Farmland rows including Captain Spud); AniimoCamp 385 method-specific rows (standard/Electric copies separate); Wikily 201 unique cards; AniimoVerse 783 headline vs 640 body. The 262/263 delta is a source-inclusion difference, likely Captain Spud, not a proven overview defect. Facility abilities conflict at formula level (Farmland/Woodland/Well/Bouncy Water jobs); climate requirements differ across sources. Do not optimize until row-level recipe and Ability Distribution reconciliation advances."
     },
     {
       "workstream": "Validation and regression",
