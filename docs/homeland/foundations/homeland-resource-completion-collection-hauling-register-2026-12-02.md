@@ -337,3 +337,18 @@ Sources:
 Last updated: 2026-12-02.
 
 Dropbox Paper supplement: https://www.dropbox.com/scl/fi/eesf1f5xo0cl8z9qz1weg/Aniimo-Homeland-Well-Leisure-Resource-Producer-Lifecycle-Audit-2026-12-02.paper?rlkey=nvwckqkwzoi8ddi06vp5l3y5p&dl=0
+
+## 13. Processor chain audit — Carousel Mill, Woodworking Bench and Chimney Kiln
+
+Second processor research pass completed 2026-12-02. Dedicated source-reconciled supplement documents 14 Carousel Mill formulas, four Woodworking Bench formulas and four Chimney Kiln formulas, with input/output quantities, workload, facility/RV unlocks, Electric timers and power progression.
+
+Key dependency chains:
+- Woodland Wood Block ×8 → Rough Lumber ×1 → Standard Planks ×1 (8 Rough Lumber) → Laminated Beams ×1 (8 Standard Planks) → Densified Timber Component ×1 (4 Laminated Beams). One Densified Timber Component therefore requires 2,048 Wood Block.
+- Mine Mineral Sand ×8 → Coarse-Sifted Ore ×1 → Sintered Ore Brick ×1 (8 Coarse-Sifted Ore) → Refined Ore ×1 (8 Sintered Ore Brick) → Microcrystalline Ore Plate ×1 (4 Refined Ore). One plate therefore requires 2,048 Mineral Sand.
+- Carousel Mill has 14 distinct formula rows from Wheatmeal through Sorghum Flour; all outputs are one per batch. Its level 7 unlocks at RV21; Electric mode begins at RV12.
+
+All three processors have a listed output cap of 20. Stock-cap unit semantics and live Hauling transfer behavior remain unverified. No live-client stopwatch data was collected.
+
+Dropbox Paper supplement: https://www.dropbox.com/scl/fi/l6jess8xcqhguxn9mxl1a/Aniimo-Homeland-Carousel-Mill-Woodworking-Bench-Chimney-Kiln-Production-Chains-2026-12-02.paper?rlkey=6j9f010qe5cirfmg8brk0v30m&dl=0
+
+Last updated: 2026-12-02.
