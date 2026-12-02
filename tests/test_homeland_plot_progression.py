@@ -55,6 +55,15 @@ class HomelandPlotProgressionTests(unittest.TestCase):
         self.assertEqual(self.levels[21]["farmland_max_placements"], 42)
         self.assertEqual(self.levels[21]["woodland_max_placements"], 21)
 
+    def test_woodland_rv1_source_conflict_is_preserved(self):
+        conflict = self.data["source_conflicts"][0]
+        self.assertIn("RV 1: 3", conflict["issue"])
+        self.assertIn("RV2=3", conflict["resolution"])
+
+    def test_plot_capacity_is_not_worker_capacity(self):
+        self.assertTrue(self.data["production_constraints"])
+        self.assertIn("not worker count", self.data["production_constraints"][0]["finding"].lower())
+
     def test_dataset_retains_scope_and_source_limits(self):
         self.assertEqual(self.data["status"], "PARTIALLY VERIFIED")
         self.assertGreaterEqual(len(self.data["sources"]), 3)
