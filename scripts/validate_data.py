@@ -20,6 +20,8 @@ SECTION_ALIASES = {
     "legacy combat skills": "legacy_combat",
     "innate": "innate",
     "innate skills": "innate",
+    "ultimate": "ultimate",
+    "ultimate skills": "ultimate",
     "legacy innate": "legacy_innate",
     "legacy innate skills": "legacy_innate",
     "traits": "trait",
