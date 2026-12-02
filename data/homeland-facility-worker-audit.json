@@ -449,12 +449,15 @@
   ],
   "findings": [
     "The 29 functional-family count and the 23 recipe-bearing count are useful category totals, but the source membership is not identical: AniimoVerse includes Storage Unit and groups Generator + Power Pole as one family, while AniimoGuide/Daily Aniimo split Generator and Power Pole and omit Storage Unit from their displayed 29-name lists. The union contains 30 named components. Facility roles must be profiled individually; do not treat the category count as a complete operational model.",
-    "AniimoGuide's 23 displayed facility counts sum to 262, one below Metabot's 263 facility recipes. Different data builds and update dates may contribute; exact missing recipe is unidentified.",
+    "AniimoGuide and Aniimoplay each report 262 facility recipe rows and list 25 Farmland recipes. Metabot reports 263 normalized facility rows and 26 Farmland recipes, including Captain Spud, which is absent from the 25-row lists but present in the newer AniimoVerse seasonal crop catalogue. This is a source-inclusion difference, not a proven overview arithmetic defect; the remaining 22 facility lists still need row-level diffing.",
     "AniimoVerse's 783 headline formulas vs 640 detailed formulas remains unexplained.",
-    "Metabot's eight displayed job-group counts sum to 215 ability memberships, not 263 unique recipe rows. Farmland alone demonstrates the unit mismatch: 26 recipe rows, 25 displayed job memberships, with some rows assigned multiple jobs and others showing no job. Do not interpret 48 as a missing-row deficit.",
+    "Metabot's eight displayed job-group counts sum to 215 memberships, not unique recipe rows or all Homeland abilities. The displayed groups are Fire 62, Dark 48, Artisanship 37, Wind 21, Grass 19, Leisure 14, Earth 8 and Lightning 6; Water, Ice, Light, Perfumery and Hauling are absent. Do not interpret this as a missing recipe count or subtract it from 263.",
     "Staffing must be modeled by exact form and selected recipe, not only species or facility.",
     "AniimoGuide's Farmland page has an internal count mismatch: summary labels 25 recipes, while the 26 itemized entries and per-level additions sum to 26. The additional row is not a new missing recipe; it is a summary-count defect.",
-    "Facility-level research shows distinct production, logistics, environment, electrical and incubation roles. Storage requires Hauling; Heat Furnace requires Fire; Cooling Unit requires Ice; Sunlamp requires Light; only Crackle Generator requires Lightning within the power network; Power Poles distribute power without a separate worker assignment; Hatchinator uses an egg timer rather than worker workload."
+    "Facility-level research shows distinct production, logistics, environment, electrical and incubation roles. Storage requires Hauling; Heat Furnace requires Fire; Cooling Unit requires Ice; Sunlamp requires Light; only Crackle Generator requires Lightning within the power network; Power Poles distribute power without a separate worker assignment; Hatchinator uses an egg timer rather than worker workload.",
+    "Facility-level ability lists conflict with recipe-level data: AniimoVerse lists Water for Farmland/Woodland/Well/Bouncy Brew Keg, while Metabot/AniimoGuide/Aniimoplay formula rows show no Water for Farmland/Woodland and dashes for Well/Bouncy Brew Keg. Keep facility-level and formula-level evidence separate; selected in-game Ability Distribution is authoritative.",
+    "Environmental mechanics are not a single binary rule: AniimoVerse says out-of-band formulas stall; AniimoCamp distinguishes enforced requirements; AniimoPocket reports graded speed penalties and climate/power ranges; AniimoFrance documents climate-overlap outcomes. Reconcile by exact formula and current client panel.",
+    "Starfall Hammock and Tidewhisper Sandcastle have more output diversity than the initial profiles captured: Starfall makes Star (Celestis) and Gold-Speck Cap (Coinwisp); Tidewhisper makes Sea Salt (Susuta), Pearl (Shelly) and Sweet Cone (Sugarfish), with different reported climate conditions."
   ],
   "sources": [
     {
@@ -472,16 +475,43 @@
     {
       "url": "https://www.aniimoverse.com/guides/homeland-staffing",
       "supports": "261 exact-form profiles; 13 abilities; facility job map; 20% personality efficiency modifier"
+    },
+    {
+      "name": "AniimoCamp Home Recipes",
+      "url": "https://aniimocamp.com/library/system-recipes/",
+      "updated": "undated; crawled 2026-12-01",
+      "supports": "385 method-specific recipe rows; environmental and species-gated recipe sets"
+    },
+    {
+      "name": "AniimoPocket Home builder",
+      "url": "https://www.aniimopocket.com/homeland/builder/",
+      "updated": "undated; crawled 2026-12-01",
+      "supports": "climate/power range geometry, grid linking and reported speed penalties"
+    },
+    {
+      "name": "AniimoFrance Climate & Abilities",
+      "url": "https://aniimofrance.com/en/homeland/climat-et-aptitudes/",
+      "updated": "undated; crawled 2026-12-01",
+      "supports": "temperature overlap outcomes and facility ability groupings"
+    },
+    {
+      "name": "MOANIIMO Homeland Power",
+      "url": "https://moaniimo.com/guides/homeland-power",
+      "updated": "2026-11-12",
+      "supports": "generator watts, machine draw and power supply model"
     }
   ],
   "next_actions": [
+    "Diff all 23 facility recipe tables across AniimoGuide/Aniimoplay, Metabot and AniimoCamp; keep source snapshots and distinguish normalized recipe rows from Electric-method rows.",
     "Use data/homeland-facility-function-catalog.json as the facility-level baseline; validate every facility/component's function, dependencies, unlocks, staffing and automation against recipe rows and current client evidence.",
     "Diff the 263 Metabot recipe rows against the 262 AniimoGuide per-facility sum by output, inputs, unlock level and job.",
     "Identify why Metabot job groups sum to 215 rather than 263.",
     "Inspect AniimoVerse's 783 and 640 formula datasets to identify their different scopes.",
     "Extract all 261 exact-form worker profiles and 13 abilities.",
     "Capture RV unlocks, recipe levels, ingredients, outputs, workloads, power and hauling rules.",
-    "Resolve environmental support summary counts against itemized formula rows: current guide summary says Heat 9/Cooling 7/Sunlamp 5 while tables list 10/8/8 distinct output names."
+    "Resolve environmental support summary counts against itemized formula rows: current guide summary says Heat 9/Cooling 7/Sunlamp 5 while tables list 10/8/8 distinct output names.",
+    "Resolve formula-level ability conflicts for Farmland, Woodland, Well and Bouncy Brew Keg using current in-game Ability Distribution panels.",
+    "Map all species-gated leisure outputs and environmental conditions, including Coinwisp/Gold-Speck Cap and Sugarfish/Sweet Cone."
   ],
   "derived_reconciliation": {
     "evidence_policy": "Recent community sources updated within six months are usable evidence when scope/date/build are captured; conflicts narrow the question and do not halt unrelated calculations.",
@@ -496,46 +526,52 @@
     "recipe_count_units": [
       {
         "source": "AniimoGuide",
-        "count": 263,
-        "unit": "sum of itemized facility recipe rows; summary page total is understated by one at Farmland",
-        "status": "PARTIALLY VERIFIED",
-        "evidence_label": "PROVISIONAL"
+        "count": 262,
+        "unit": "facility recipe rows; Farmland detail lists 25",
+        "status": "PARTIALLY VERIFIED"
+      },
+      {
+        "source": "Aniimoplay",
+        "count": 262,
+        "unit": "facility recipe rows; Farmland detail lists 25",
+        "status": "PARTIALLY VERIFIED"
       },
       {
         "source": "Metabot",
         "count": 263,
-        "unit": "facility recipe rows",
-        "status": "PARTIALLY VERIFIED",
-        "evidence_label": "PROVISIONAL"
+        "unit": "normalized facility recipe rows; Farmland lists 26 including Captain Spud; powered copies merged",
+        "status": "PARTIALLY VERIFIED"
       },
       {
         "source": "Metabot",
         "count": 39,
         "unit": "hand-crafting recipes",
         "status": "PARTIALLY VERIFIED",
-        "separate_scope": true,
-        "evidence_label": "PROVISIONAL"
+        "separate_scope": true
+      },
+      {
+        "source": "AniimoCamp",
+        "count": 385,
+        "unit": "method-specific recipe rows; standard and Electric versions shown separately",
+        "status": "PARTIALLY VERIFIED"
       },
       {
         "source": "Wikily",
         "count": 201,
-        "unit": "unique recipe cards; each recipe appears once; methods compared within card",
-        "status": "PARTIALLY VERIFIED",
-        "evidence_label": "PROVISIONAL"
+        "unit": "unique recipe cards; methods compared within each card",
+        "status": "PARTIALLY VERIFIED"
       },
       {
         "source": "AniimoVerse headline",
         "count": 783,
         "unit": "headline production formula counter",
-        "status": "CONFLICTING EVIDENCE",
-        "evidence_label": "CONFLICTING"
+        "status": "CONFLICTING EVIDENCE"
       },
       {
         "source": "AniimoVerse body",
         "count": 640,
         "unit": "descriptive production formula count",
-        "status": "CONFLICTING EVIDENCE",
-        "evidence_label": "CONFLICTING"
+        "status": "CONFLICTING EVIDENCE"
       }
     ],
     "calculations": {
@@ -631,5 +667,23 @@
     "named_components": 30,
     "status": "IN PROGRESS",
     "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS"
-  }
+  },
+  "ability_source_conflicts": [
+    {
+      "facilities": [
+        "Farmland",
+        "Woodland"
+      ],
+      "status": "CONFLICTING EVIDENCE",
+      "summary": "Facility guide lists Grass/Water/Dark/Earth; formula rows show Grass/Dark/Earth only."
+    },
+    {
+      "facilities": [
+        "Well",
+        "Bouncy Brew Keg"
+      ],
+      "status": "CONFLICTING EVIDENCE",
+      "summary": "AniimoVerse lists Water; Metabot recipe rows show a dash."
+    }
+  ]
 }
