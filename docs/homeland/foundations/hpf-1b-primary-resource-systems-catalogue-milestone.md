@@ -190,3 +190,16 @@ Sources:
 - Clear the Plot reward: https://aniimo.gamevault.in/en/quests/clear-the-plot-2/
 
 Last updated: 2026-12-02.
+
+
+## Farmland timer-conflict amendment — 2026-12-02
+
+The previous first-pass source manifest preserves 40-minute values for all Farmland rows from AniimoTools. This is a source-native capture, not a resolved client timer baseline. Five formulas now have explicit conflicting evidence: Premium Potato, Quick Agave, Sorghum, Magic Pumpkin and Memory Lanternfruit. AniimoTools reports 40 minutes; AniimoPlay and AniimoGuide report 30 minutes for the three permanent Level 8 formulas; Aniiland reports 30 minutes for all five. AniimoPlay/Guide are treated as one related source cluster; Aniiland and AniimoTools are separate source lineages. Aniimo Camp omits all five formula identities in its current Farmland list.
+
+At 30 minutes, throughput is 2 batches/plot-hour; at 40 minutes, 1.5 batches/plot-hour. This changes the yield/hour and economics baseline by 33.333% for these recipes. Keep parallel scenarios and do not promote either timer to verified live-client truth until a timed in-game validation records build, environment, tonic state and growth-phase timestamps.
+
+Detailed record: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md
+
+Gate E remains OPEN. The timer conflict is now precisely bounded to five named formula identities; it is not a reason to mark all Farmland timings unresolved. Overall foundation remains 85% qualitative and unchanged.
+
+Last updated: 2026-12-02.
