@@ -858,7 +858,8 @@
             "story_or_title_requirement": null,
             "region_or_weather_requirement": "Crescent Bay; weather and time of day can affect which Aniimo appear.",
             "event_or_reward_requirement": null,
-            "status": "PROVISIONAL"
+            "status": "PARTIALLY VERIFIED",
+            "status_label": "PROVISIONAL"
           }
         }
       ],
