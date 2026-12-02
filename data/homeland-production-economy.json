@@ -826,8 +826,8 @@
                 "unit_home_coins": null,
                 "batch_home_coins": null,
                 "quantity_per_harvest": null,
-                "status": "not sold at Co-op Store",
-                "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/"
+                "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
+                "availability_status": "not sold at Co-op Store"
               }
             ]
           }
@@ -848,8 +848,8 @@
           },
           {
             "type": "seasonal_window",
-            "status": "active_as_of_2026-12-02",
-            "ends_on": "2026-12-09"
+            "ends_on": "2026-12-09",
+            "gate_status": "active_as_of_2026-12-02"
           }
         ],
         "method": "seasonal",
@@ -922,8 +922,8 @@
                 "unit_home_coins": null,
                 "batch_home_coins": null,
                 "quantity_per_harvest": null,
-                "status": "not sold at Co-op Store",
-                "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/"
+                "url": "https://aniimotools.dev/systems/homeland/crops-and-facilities/",
+                "availability_status": "not sold at Co-op Store"
               }
             ]
           }
@@ -944,8 +944,8 @@
           },
           {
             "type": "seasonal_window",
-            "status": "active_as_of_2026-12-02",
-            "ends_on": "2026-12-09"
+            "ends_on": "2026-12-09",
+            "gate_status": "active_as_of_2026-12-02"
           }
         ],
         "method": "seasonal",
@@ -1591,8 +1591,8 @@
           },
           {
             "type": "seasonal_window",
-            "status": "ended",
-            "ended_on": "2026-10-28"
+            "ended_on": "2026-10-28",
+            "gate_status": "ended"
           }
         ],
         "method": "seasonal",
@@ -1655,8 +1655,8 @@
           },
           {
             "type": "seasonal_window",
-            "status": "ended",
-            "ended_on": "2026-10-28"
+            "ended_on": "2026-10-28",
+            "gate_status": "ended"
           }
         ],
         "method": "seasonal",
@@ -4259,7 +4259,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Recipe Note",
@@ -4268,7 +4268,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Recipe Note",
@@ -4277,7 +4277,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Recipe Note",
@@ -4286,7 +4286,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Recipe Note",
@@ -4295,7 +4295,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Recipe Note",
@@ -4304,7 +4304,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Formula Notes",
@@ -4313,7 +4313,7 @@
       "exchange_cost_dream_sparks": 1,
       "exchange_limit": 1,
       "source": "Dream Spark Exchange",
-      "status": "SOURCE LISTED"
+      "listing_status": "SOURCE LISTED"
     },
     {
       "note_type": "Formula Notes",
@@ -4322,7 +4322,7 @@
       "exchange_cost_dream_sparks": null,
       "exchange_limit": null,
       "source": "Home Season quest reward",
-      "status": "SOURCE LISTED; NOT A DREAM SPARK EXCHANGE COST"
+      "listing_status": "SOURCE LISTED; NOT A DREAM SPARK EXCHANGE COST"
     },
     {
       "note_type": "Formula Notes",
@@ -4331,7 +4331,7 @@
       "exchange_cost_dream_sparks": null,
       "exchange_limit": null,
       "source": "Home Season quest reward",
-      "status": "SOURCE LISTED; NOT A DREAM SPARK EXCHANGE COST"
+      "listing_status": "SOURCE LISTED; NOT A DREAM SPARK EXCHANGE COST"
     }
   ],
   "processed_sale_examples": [
@@ -5302,8 +5302,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
@@ -5357,8 +5357,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
@@ -5418,8 +5418,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
@@ -5485,8 +5485,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
@@ -5546,8 +5546,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
@@ -5607,8 +5607,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
@@ -5668,8 +5668,8 @@
         },
         {
           "type": "seasonal_window",
-          "status": "active_as_of_2026-12-02",
-          "ends_on": "2026-12-09"
+          "ends_on": "2026-12-09",
+          "gate_status": "active_as_of_2026-12-02"
         }
       ],
       "net_value_note": "Seasonal crop raw values for Magic Pumpkin/Memory Lanternfruit are conflicting (61 Home Coins each versus a source claiming not sold); no canonical raw input opportunity cost is assigned until resolved.",
