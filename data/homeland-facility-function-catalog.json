@@ -245,15 +245,15 @@
         },
         "metabot_formula_rows_show_water": false,
         "conflict": "AniimoVerse staffing guide lists Water as a Farmland facility ability, but Metabot's formula-level summary and AniimoGuide/Aniimoplay Farmland rows show Grass/Dark/Earth only, with some no-job rows. Use the selected in-game formula Ability Distribution as authority; do not assign Water to Farmland based only on the facility-wide list.",
-        "metabot_recipe_rows_with_no_job": [
+        "metabot_job_membership_count": 25,
+        "recipe_row_count": 26,
+        "metabot_recipe_rows_with_dash_job_field": [
           "Moondew Radish",
           "Waxing Moon Pepper",
           "Magic Pumpkin",
           "Memory Lanternfruit",
           "Quick Agave"
-        ],
-        "metabot_job_membership_count": 25,
-        "recipe_row_count": 26
+        ]
       },
       "facility_level_details": {
         "levels": [
@@ -349,12 +349,10 @@
           "Dark": 8,
           "Grass": 8
         },
-        "metabot_recipe_rows_with_no_job": [
-          "Quick Coconut"
-        ],
         "metabot_recipe_rows_show_water": false,
         "metabot_recipe_rows_show_earth": false,
-        "conflict": "AniimoVerse staffing guide lists Water and Earth as Woodland facility abilities, but Metabot's 17 individual recipe rows show Dark 8, Grass 8 and one no-job row; no Water or Earth is listed. The selected in-game formula Ability Distribution remains authoritative."
+        "conflict": "AniimoVerse staffing guide lists Water and Earth as Woodland facility abilities, but Metabot's 17 individual recipe rows show Dark 8, Grass 8 and one no-job row; no Water or Earth is listed. The selected in-game formula Ability Distribution remains authoritative.",
+        "metabot_recipe_rows_with_dash_job_field": 1
       }
     },
     {
@@ -481,7 +479,7 @@
         ],
         "metabot_recipe_rows_job_value": "— on all 10 recipe rows",
         "conflict": "AniimoVerse staffing guide says Well uses Water, but Metabot's ten recipe rows display no job. Do not interpret the dash as proof that no worker is needed; verify the current in-game Ability Distribution.",
-        "metabot_recipe_rows_with_no_job": 10
+        "metabot_recipe_rows_with_dash_job_field": 10
       },
       "facility_level_details": {
         "levels": [
@@ -1328,7 +1326,7 @@
         ],
         "metabot_recipe_rows_job_value": "— across the displayed Bouncy Brew Keg rows",
         "conflict": "AniimoVerse staffing guide says Bouncy Brew Keg uses Water, while Metabot's recipe table displays a dash for the recipe job field. Treat the selected in-game Ability Distribution as authoritative.",
-        "metabot_recipe_rows_with_no_job": 20
+        "metabot_recipe_rows_with_dash_job_field": 20
       }
     },
     {
@@ -1616,8 +1614,8 @@
         "facility_guide_ability_list": [
           "Perfumery"
         ],
-        "metabot_recipe_rows_with_no_job": 16,
-        "conflict": "AniimoVerse staffing guide lists Perfumery for Phonolfactory Table, but Metabot's 16 recipe rows display a dash in the job column. Do not interpret the extraction dash as proof that Perfumery is unnecessary."
+        "conflict": "AniimoVerse staffing guide lists Perfumery for Phonolfactory Table, but Metabot's 16 recipe rows display a dash in the job column. Do not interpret the extraction dash as proof that Perfumery is unnecessary.",
+        "metabot_recipe_rows_with_dash_job_field": 16
       }
     },
     {
@@ -2834,6 +2832,75 @@
     },
     "sum": 215,
     "limitation": "These are the eight job groups displayed on Metabot's facility page, not all 13 Homeland abilities. Water, Ice, Light, Perfumery and Hauling are absent from this displayed grouping. Metabot's individual rows show all job values as dashes for Well (10), Bouncy Brew Keg (20) and Phonolfactory Table (16), despite the staffing guide assigning Water/Perfumery. Farmland and Woodland also omit some facility-wide listed abilities from formula rows.",
+    "status": "PARTIALLY VERIFIED",
+    "interpretation": "215 is the sum of displayed job memberships. It is not a unique recipe-row count. Row-level reconciliation: 263 recipe rows = 211 rows with at least one job field + 52 rows with a dash; 215 memberships = 211 job-bearing rows + 4 extra memberships from multi-job Farmland rows. The apparent 48 difference (263−215) is 52 dash rows minus 4 extra memberships, not a missing-recipe deficit.",
+    "rows_with_dash_job_field": 52,
+    "rows_with_one_or_more_job_fields": 211,
+    "extra_memberships_from_multijob_rows": 4
+  },
+  "recipe_row_job_reconciliation": {
+    "source": "Metabot facility recipe table build 1.0.3857679",
+    "facility_recipe_rows": 263,
+    "displayed_job_memberships": 215,
+    "rows_with_dash_job_field": 52,
+    "rows_with_one_or_more_job_fields": 211,
+    "extra_memberships_from_multi_job_rows": 4,
+    "arithmetic": {
+      "recipe_rows": "263 = 211 rows with at least one job field + 52 rows with a dash job field",
+      "job_memberships": "215 = 211 job-bearing rows + 4 additional memberships from multi-job rows",
+      "raw_difference": "263 - 215 = 48; this is the net result of 52 dash rows minus 4 extra memberships, not a missing-recipe count."
+    },
+    "dash_rows_by_facility": {
+      "Farmland": 5,
+      "Woodland": 1,
+      "Well": 10,
+      "Bouncy Brew Keg": 20,
+      "Phonolfactory Table": 16
+    },
+    "multi_job_rows": [
+      {
+        "facility": "Farmland",
+        "output": "Wheat",
+        "jobs": [
+          "Grass",
+          "Dark"
+        ],
+        "job_memberships": 2,
+        "extra_memberships": 1
+      },
+      {
+        "facility": "Farmland",
+        "output": "Captain Spud",
+        "jobs": [
+          "Earth",
+          "Grass",
+          "Dark"
+        ],
+        "job_memberships": 3,
+        "extra_memberships": 2
+      },
+      {
+        "facility": "Farmland",
+        "output": "Quick Wheat",
+        "jobs": [
+          "Grass",
+          "Dark"
+        ],
+        "job_memberships": 2,
+        "extra_memberships": 1
+      }
+    ],
+    "job_group_totals": {
+      "Fire": 62,
+      "Dark": 48,
+      "Artisanship": 37,
+      "Wind": 21,
+      "Grass": 19,
+      "Leisure": 14,
+      "Earth": 8,
+      "Lightning": 6
+    },
+    "caveat": "A dash in Metabot's job column is a source-field state, not proof that no worker is required. AniimoVerse's facility-wide guide lists Water for Farmland/Woodland/Well/Bouncy and Perfumery for Phonolfactory. Preserve this discrepancy; the current in-game recipe Ability Distribution is authoritative.",
     "status": "PARTIALLY VERIFIED"
   }
 }
