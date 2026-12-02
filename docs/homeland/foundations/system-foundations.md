@@ -24,9 +24,13 @@ Full cycle = preparation + each work stage + growth/recipe timer + environment w
 - Crackle Generators and Power Poles form a connected power grid.
 - Worker food depletion reduces efficiency.
 
+## Patch-sensitive crop rule
+The official 26 Nov 2026 update says rain now waters crops at Home automatically. Older crop recipe snapshots describe watering twice and predate this patch. Re-check each crop formula's live Ability Distribution and post-patch cycle time. The patch headline does not prove that every formula removed Water from staffing or that growth timers/yields changed.
+
 ## Sources
 - https://www.aniimoverse.com/guides/homeland (updated 14 Nov 2026)
 - https://aniimoguide.com/homeland/facilities (build 1.1.3846247; checked 23 Nov 2026)
 - https://aniimo.guide/en/guides/homeland-beginners-guide (in-game help/tutorial extract dated 17 Sep 2026)
+- https://store.steampowered.com/news/app/4126040/view/686396970470736784 (official 26 Nov 2026 update)
 
-These are community-maintained sources, not official developer documentation. Verify numeric values in the live client.
+These community-maintained numeric sources are not official developer documentation. Verify numeric values in the live client.
