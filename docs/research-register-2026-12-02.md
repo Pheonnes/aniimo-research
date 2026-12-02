@@ -16,8 +16,8 @@ Official source: https://www.aniimo.com/newslist/detail/100312 (published 2026-1
 
 | Research item | Status | Current evidence / limitation |
 |---|---|---|
-| Safari revised requirements, Lv. 41–54 | BLOCKED | Official notice confirms reduction only; no numeric table |
-| Exact Safari compensation mail quantity | BLOCKED | Official notice gives no quantity; do not confuse with 500 Glimmer maintenance compensation |
+| Safari revised requirements, Lv. 41–54 | PARTIALLY VERIFIED | Provisional community-guide table recorded for Lv. 41–54; 116,900 pre-patch vs 90,300 post-patch, reduction 26,600; not client-verified |
+| Exact Safari progression-compensation formula | BLOCKED | Exact per-level mail payout remains PENDING IN-GAME SCREENSHOT; 500 Glimmer is separate maintenance compensation |
 | Whisperwake Pathfinder changed trainers and Round 1/2 levels | BLOCKED | Official notice does not name trainers or replacement levels |
 | 13 map markers vs 14 named trainers | IN PROGRESS | Requires map-marker identity reconciliation |
 | Three Crescent Bay Legendary challenges | IN PROGRESS | Need per-challenge identity, team, mechanics and rewards |
@@ -46,6 +46,18 @@ Official source: https://www.aniimo.com/newslist/detail/100312 (published 2026-1
 6. AniimoVerse Homeland: https://www.aniimoverse.com/homeland
    - Type: community_database; accessed 2026-12-02.
    - Search metadata and detailed page expose conflicting formula counts (783 vs 640); record as conflict, do not choose arbitrarily.
+
+
+7. AniimoVerse leveling guide: https://www.aniimoverse.com/guides/leveling
+   - Type: community_guide; updated 2026-11-14.
+   - Provides the pre-November-26 Safari requirement table and cumulative totals; used as the pre-patch baseline only.
+8. Wikily Safaris item page: https://wikily.gg/aniimo/items/safaris/
+   - Type: community_guide; accessed 2026-12-01.
+   - Confirms the Safaris progression-resource context. The post-patch per-level table is recorded from the project-supplied transcription attributed to Wikily; the retrieved item page did not independently expose those rows.
+
+## Safari Lv. 41–54 provisional reconciliation
+
+The feature-branch patch dataset records 14 level rows with pre-patch and post-patch requirements, per-level differences, and post-patch cumulative totals. The supplied table reconciles to 116,900 pre-patch Safaris and 90,300 post-patch Safaris, a reduction of 26,600. The formal status remains `PARTIALLY VERIFIED` under the repository's controlled status vocabulary; its display label is `PROVISIONAL (Community-Verified)`. Official notice 100312 confirms only that requirements were reduced for levels 41–54 and affected players receive in-game mail. The exact per-level progression-compensation formula remains `BLOCKED` / `PENDING IN-GAME SCREENSHOT`. The official 500 Glimmer reward is recorded separately as maintenance compensation.
 
 ## Scope and verification policy
 
