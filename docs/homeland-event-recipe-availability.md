@@ -48,7 +48,7 @@ Captain Spud is a separate Farmland output, not a permanent crop and not a norma
 - Seed Shop price: 1 Home Coin while the collaboration is active.
 - The recipe requires a collaboration note obtained via RedNote/Xiaohongshu participation, post approval and a redemption code.
 - Sources use both Recipe Note: Sweet Potato and Recipe Note: Little Sweet Potato; retain both aliases until client text is checked.
-- Event is region-specific: APAC sources show an earlier December 9 end; Europe and Americas show December 10.
+- Event archive lists four planned UTC end slots (Dec 9 19:59 twice, Dec 10 03:59 and Dec 10 07:59) but explicitly says the slot-to-region mapping is unconfirmed and the dates are not a live schedule. AniimoPocket says the seed disappears Dec 9 without a server/time. Check the in-client timer; do not assign the slots to regions by guess.
 
 ## Current catalogue coverage boundary
 
