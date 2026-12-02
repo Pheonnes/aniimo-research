@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/infra/foundation-2026-12-01/schemas/homeland-recipe-unlock-progression.schema.json",
+  "title": "Aniimo Homeland Recipe Unlock Progression",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "as_of",
+    "status",
+    "methodology",
+    "facility_level_to_rv",
+    "module_gates",
+    "global_modes",
+    "recipe_unlock_examples",
+    "raw_source_scope",
+    "source_register",
+    "open_questions",
+    "dream_spark_recipe_notes",
+    "dream_spark_formula_notes",
+    "module_non_recipe_effects",
+    "sources"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "methodology": {
+      "type": "object"
+    },
+    "facility_level_to_rv": {
+      "type": "object"
+    },
+    "module_gates": {
+      "type": "array",
+      "minItems": 33
+    },
+    "global_modes": {
+      "type": "array"
+    },
+    "recipe_unlock_examples": {
+      "type": "array"
+    },
+    "raw_source_scope": {
+      "type": "object"
+    },
+    "source_register": {
+      "type": "array"
+    },
+    "open_questions": {
+      "type": "array"
+    },
+    "dream_spark_recipe_notes": {
+      "type": "array",
+      "minItems": 6
+    },
+    "dream_spark_formula_notes": {
+      "type": "array",
+      "minItems": 3
+    },
+    "module_non_recipe_effects": {
+      "type": "array",
+      "minItems": 4
+    },
+    "sources": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}
