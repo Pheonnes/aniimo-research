@@ -7,9 +7,12 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Foundation completion: **85%** (qualitative project-management estimate; not a measured fraction of all possible game data).
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
-- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The counts are not directly comparable; the unique formula denominator remains unknown. The 262/263 AniimoPlay/Metabot facility-row difference is now localized to Captain Spud in Farmland; AniimoTools' 23-row Farmland list also excludes the two Harvest Moon crops.
+- Active submilestone: [HPF-1A — Canonical Recipe Catalogue & Dependency Graph](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md), with 0/7 full exit gates closed.
+- New focused submilestone: [HPF-1B — Primary Resource Systems Catalogue & Yield Baselines](docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md). Its first four-system AniimoTools/Aniimo Camp capture is 76 vs 68 visible execution rows (Farmland 25/21, Woodland 17/17, Mine 14/14, Well 20/16); the bounded +8 difference is reconciled, but the global 468/385 difference remains open.
+- Source-native manifests: [Farmland, Woodland, Mine and Well — 2026-12-02](docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md).
+- New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The counts are not directly comparable; the unique formula denominator remains unknown.
 - Last updated: **2026-12-02**.
-- Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration. HPF-1A is the current measurable submilestone; the 468/385 row gap remains unresolved pending station-level comparison.
+- Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
 ## Research navigation
 
@@ -26,6 +29,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [Complete facility index](docs/homeland/foundations/facility-index.md)
 - [HPF-1 production intelligence milestone](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md)
 - [HPF-1A canonical recipe catalogue & dependency graph milestone](docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
+- [HPF-1B primary resource systems catalogue & yield baselines](docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md)
+- [Primary resource systems source-native manifests](docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
 - [HPF-1 source reconciliation and first dependency cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md)
 - [Recipe scope, raw-output economics and timing integration](docs/homeland/foundations/recipe-scope-production-economics-integration.md)
 - [Recipe method normalization & dependency crosswalk](docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
@@ -55,8 +60,6 @@ Use one subject per file. Use index pages for navigation only; avoid copying lar
 
 Substantive research changes must be mirrored across GitHub, Notion and Dropbox in the same work pass. If any store write fails, mark the record UNSYNCED and do not report it as synchronized.
 
-
 ## Farmland source correction — 2026-12-02
 
-Current AniimoTools recipe page lists Farmland as 25 rows, not the older 23-row count: it includes Moondew Radish and Waxing Moon Pepper, excludes Captain Spud, and includes Magic Pumpkin and Memory Lanternfruit seasonal Formula rows. AniimoPlay also lists 25 without Captain Spud; Metabot lists 26 with Captain Spud. The 262/263 difference remains localized to Captain Spud. Aniimo Camp's current list includes Captain Spud and the two Harvest Moon crops; its exact row set remains to be fully transcribed.
-
+Current AniimoTools recipe page lists Farmland as 25 rows, not the older 23-row count. AniimoPlay also lists 25, Metabot 26, and the newly transcribed Aniimo Camp list 21. The AniimoTools/Camp set difference is explicit in the source-native manifest; the AniimoPlay/Metabot/Camp comparisons remain in progress. This correction supersedes older Farmland counts where applicable.
