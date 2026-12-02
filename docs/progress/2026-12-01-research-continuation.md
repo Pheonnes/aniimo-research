@@ -110,3 +110,11 @@ https://www.aniimo.com/newslist/detail/100312
 - Additional commits:
   - `62c968595755a6c545ad833993b4aca79fa703e2` — Emberpup detailed record.
   - `8d6dbf0ef7b43390c6c33deef662ebe407c457a6` — Emberpup extraction regression test.
+
+## Detailed-record CI validation hardening
+- Added dependency-free structural validation for `data/aniimo-detail-records.json`: required fields, allowed scopes/statuses, separate base-stat and observed-stat structures, classified skill sections, provenance presence, and Resonance Training stage/level arithmetic.
+- The validator now fails closed on an unclassified skill section rather than silently treating it as another category.
+- Added regression tests for valid detailed records and an injected invalid `utility` section.
+- Additional commits:
+  - `a92ba2d45cc39ea0ca7961990db232373602b84d` — detailed-record structural validation.
+  - `4b87cc5b2aabb78bbc2bf6dbb1fbc7fa96455b7e` — validation regression tests.
