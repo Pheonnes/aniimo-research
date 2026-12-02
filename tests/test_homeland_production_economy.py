@@ -79,6 +79,13 @@ class HomelandProductionEconomyTests(unittest.TestCase):
         self.assertEqual(rock["worker_plus_player_minutes_at_recommended_level"], 5)
         self.assertEqual(rock["player_alone_minutes"], 7.5)
 
+    def test_processing_examples_calculate_net_value_added(self):
+        soup = next(x for x in self.data["processed_sale_examples"] if x["recipe_id"] == "potato-soup")
+        self.assertEqual(soup["raw_input_opportunity_cost_home_coins"], 488)
+        self.assertEqual(soup["outputs"][0]["sell_value_batch_home_coins"], 750)
+        self.assertEqual(soup["derived_net_value_added_home_coins"], 262)
+        self.assertTrue(soup["player_assistance_applicable"])
+
     def test_dataset_remains_in_progress(self):
         self.assertEqual(self.data["status"], "IN PROGRESS")
         self.assertGreaterEqual(len(self.data["open_questions"]), 5)
