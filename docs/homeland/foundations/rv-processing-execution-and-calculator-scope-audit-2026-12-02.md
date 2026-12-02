@@ -143,3 +143,15 @@ These are independent community-maintained references or calculators, not offici
 - Overall foundation remains 85% qualitative and unchanged.
 
 Last updated: 2026-12-02.
+
+
+## Row-level enumeration of Aniimax's six upstream-unverified outputs — 2026-12-02
+
+The six rows are now enumerated directly from Aniimax commit 25857d170881c1792b32c6d9cded298c1d883345:
+- Nimbus Bed: Wool (yield 4, workload 2,250, facility Lv1); Quick Wool (yield 6, workload 2,700, facility Lv2, Resource Detector 5); Petals (yield 6, workload 2,700, facility Lv3).
+- Starfall Hammock: Star (yield 2, workload 2,700, facility Lv1, Cool environment).
+- Floral Windmill: Scales (yield 8, workload 2,700, facility Lv1, Adequate environment); Quick Scales (yield 12, workload 2,700, facility Lv1, Resource Detector 8, Adequate environment).
+
+Upstream data/unverified.csv names exactly these six. Its README states these three facility families' recipes have not been checked in game. Keep all fields provisional and blocked from numeric planning; do not infer missing inputs or treat the CSV values as client-verified.
+
+Detailed register: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md
