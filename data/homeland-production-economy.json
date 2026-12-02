@@ -719,7 +719,10 @@
             "quantity": 1,
             "unit_cost_home_coins": null,
             "batch_cost_home_coins": null,
-            "cost_source_url": null
+            "cost_source_url": null,
+            "seed_cost_home_coins": null,
+            "seed_cost_weird_jelly_beans": 4,
+            "seed_cost_source_url": "https://www.aniimoverse.com/guides/wonder-night-home-season"
           }
         ],
         "outputs": [
@@ -749,12 +752,13 @@
           {
             "type": "formula_note",
             "note": "Formula Notes - Magic Pumpkin",
-            "dream_spark_cost": null,
-            "source": "Home Season Quests"
+            "source": "Home Season Quests",
+            "dream_spark_cost": null
           },
           {
             "type": "seasonal_window",
-            "status": "season-limited"
+            "status": "active_as_of_2026-12-02",
+            "ends_on": "2026-12-09"
           }
         ],
         "method": "seasonal",
@@ -766,7 +770,9 @@
         "nominal_home_coins_per_growth_hour": 732,
         "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
         "seed_cost_home_coins": null,
-        "net_home_coins_per_growth_hour_after_seed_cost": null
+        "net_home_coins_per_growth_hour_after_seed_cost": null,
+        "seasonal_seed_cost_currency": "Weird Jelly Beans",
+        "seasonal_seed_cost": 4
       },
       {
         "recipe_id": "farmland-13",
@@ -780,7 +786,10 @@
             "quantity": 1,
             "unit_cost_home_coins": null,
             "batch_cost_home_coins": null,
-            "cost_source_url": null
+            "cost_source_url": null,
+            "seed_cost_home_coins": null,
+            "seed_cost_weird_jelly_beans": 4,
+            "seed_cost_source_url": "https://www.aniimoverse.com/guides/wonder-night-home-season"
           }
         ],
         "outputs": [
@@ -810,12 +819,13 @@
           {
             "type": "formula_note",
             "note": "Formula Notes - Remembrance Lampfruit",
-            "dream_spark_cost": null,
-            "source": "Home Season Quests"
+            "source": "Home Season Quests",
+            "dream_spark_cost": null
           },
           {
             "type": "seasonal_window",
-            "status": "season-limited"
+            "status": "active_as_of_2026-12-02",
+            "ends_on": "2026-12-09"
           }
         ],
         "method": "seasonal",
@@ -827,7 +837,9 @@
         "nominal_home_coins_per_growth_hour": 732,
         "nominal_rate_scope": "primary crop/tree output only; excludes worker stages, environmental slowdown, hauling and byproduct sale value",
         "seed_cost_home_coins": null,
-        "net_home_coins_per_growth_hour_after_seed_cost": null
+        "net_home_coins_per_growth_hour_after_seed_cost": null,
+        "seasonal_seed_cost_currency": "Weird Jelly Beans",
+        "seasonal_seed_cost": 4
       },
       {
         "recipe_id": "farmland-14",
@@ -3661,6 +3673,13 @@
       "url": "https://www.aniimopocket.com/items/home-coin/",
       "checked": "2026-12-02",
       "scope": "Home Coin Seed Shop costs for Farmland and Woodland seed types",
+      "confidence": "HIGH CONFIDENCE"
+    },
+    {
+      "source_id": "AniimoVerse Magical Wonder Night Home Season guide",
+      "url": "https://www.aniimoverse.com/guides/wonder-night-home-season",
+      "checked": "2026-12-02",
+      "scope": "Magic Pumpkin and Memory Lanternfruit seeds cost 4 Weird Jelly Beans each; 8 crop yield, 40-minute cycle, Farmland Lv5, seasonal formula notes and event recipe routes",
       "confidence": "HIGH CONFIDENCE"
     }
   ],
