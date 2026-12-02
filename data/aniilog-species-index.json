@@ -1,0 +1,1030 @@
+{
+  "dataset_id": "aniimoverse-aniilog-species-index-snapshot",
+  "status": "PARTIALLY VERIFIED",
+  "as_of": "2026-12-01",
+  "source_snapshot": "AniimoVerse Aniilog page snapshot; page reports 124 Aniimo, 277 forms, 9 elements and 605 skills",
+  "source": {
+    "url": "https://www.aniimoverse.com/aniilog",
+    "source_type": "community_database",
+    "accessed_on": "2026-12-01",
+    "page_snapshot_date": "2026-08-26",
+    "game_version": null,
+    "status": "PARTIALLY VERIFIED",
+    "supports": [
+      "124 displayed Aniimo entries with source number, name, stage and combat role"
+    ],
+    "limitations": "This is a transcription of the 124 visible Aniilog index rows, not client verification. Source numbering has gaps in the main roster and additional Whisperwake/special entries; preserve source_scope and source_number. This index does not yet contain six stats, elements, skills, traits, habitats or evolution requirements."
+  },
+  "counts": {
+    "source_rows": 124,
+    "numbered_main_roster": 86,
+    "whisperwake_roster": 29,
+    "special_or_additional_roster": 9,
+    "source_reported_forms": 277,
+    "source_reported_skill_count": 605
+  },
+  "rows": [
+    {
+      "source_number": 1,
+      "name": "Emberpup",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 2,
+      "name": "Flameruff",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 3,
+      "name": "Scorchhowl",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 4,
+      "name": "Inferlupa",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 5,
+      "name": "Celestis",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 6,
+      "name": "Stellarys",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 7,
+      "name": "Chirpi",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 8,
+      "name": "Tromber",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 9,
+      "name": "Cornet",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10,
+      "name": "Tubster",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 11,
+      "name": "Iris",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 12,
+      "name": "Irisal",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 13,
+      "name": "Skippy",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 14,
+      "name": "Pranky",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 15,
+      "name": "Glacy",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 16,
+      "name": "Leafy",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 17,
+      "name": "Nimbi",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 18,
+      "name": "Turbo",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 19,
+      "name": "Dreaple",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 20,
+      "name": "Hummin",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 21,
+      "name": "Hexxin",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 22,
+      "name": "Tuckin",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 23,
+      "name": "Budclaw",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 24,
+      "name": "Shrubclaw",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 25,
+      "name": "Geoclaw",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 26,
+      "name": "Sparki",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 27,
+      "name": "Flamerion",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 28,
+      "name": "Flutternym",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 29,
+      "name": "Gracewing",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 30,
+      "name": "Somniwing",
+      "source_scope": "numbered_main_roster",
+      "stage": "Legendary",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 31,
+      "name": "Eko",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 32,
+      "name": "Eklue",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 33,
+      "name": "Budsquire",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 34,
+      "name": "Thornblade",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 35,
+      "name": "Melloblum",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 36,
+      "name": "Pomegg",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 37,
+      "name": "Pomawk",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 38,
+      "name": "Dewy",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 39,
+      "name": "Fragrancier",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 40,
+      "name": "Wisptis",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 41,
+      "name": "Ignitis",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 42,
+      "name": "Bonesky",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 43,
+      "name": "Fenrier",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 44,
+      "name": "Glynsera",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 45,
+      "name": "Bolty",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 46,
+      "name": "Blazen",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 47,
+      "name": "Squarrel",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 48,
+      "name": "Squashel",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 49,
+      "name": "Susuta",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 50,
+      "name": "Popota",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 51,
+      "name": "Piopiota",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 52,
+      "name": "Panpanta",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 53,
+      "name": "Shelly",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 54,
+      "name": "Sheldon",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 55,
+      "name": "Sherro",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 56,
+      "name": "Baleetle",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 57,
+      "name": "Waleetle",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 58,
+      "name": "Bouldus",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 59,
+      "name": "Fentuft",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 60,
+      "name": "Fenmane",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 61,
+      "name": "Helmut",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 62,
+      "name": "Pawney",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 63,
+      "name": "Rookey",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 64,
+      "name": "Jawling",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 65,
+      "name": "Helmwhelp",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 66,
+      "name": "Helgon",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 67,
+      "name": "Infergon",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 68,
+      "name": "Cubbo",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 69,
+      "name": "Grizbo",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 70,
+      "name": "Pebbling",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 71,
+      "name": "Lavazar",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 72,
+      "name": "Magmarex",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 73,
+      "name": "Geodeback",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 74,
+      "name": "Minespine",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 75,
+      "name": "Cozite",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 76,
+      "name": "Bailite",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 77,
+      "name": "Bulbly",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 78,
+      "name": "Veilfloat",
+      "source_scope": "numbered_main_roster",
+      "stage": "Gamma",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 79,
+      "name": "Luminelle",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 80,
+      "name": "Fahloo",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 81,
+      "name": "Erlath",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 82,
+      "name": "Besauce",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 86,
+      "name": "Cheekie",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 87,
+      "name": "Wavwal",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 92,
+      "name": "Malangel",
+      "source_scope": "numbered_main_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 93,
+      "name": "Malevsera",
+      "source_scope": "numbered_main_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 1,
+      "name": "Reefish",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 2,
+      "name": "Coraliz",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 3,
+      "name": "Hypnowl",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 4,
+      "name": "Mesmerowl",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 5,
+      "name": "Dewlop",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 6,
+      "name": "Dewple",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 7,
+      "name": "Coinwisp",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 8,
+      "name": "Pouchwisp",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 9,
+      "name": "Bubbeep",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10,
+      "name": "Glameep",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "Heal",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 11,
+      "name": "Popapus",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 12,
+      "name": "Gachapus",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 13,
+      "name": "Sugarfish",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 14,
+      "name": "Sugarslime",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 15,
+      "name": "Sugartini",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 16,
+      "name": "Lilipole",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 17,
+      "name": "Scrubbit",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 18,
+      "name": "Salabask",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 19,
+      "name": "Crocobask",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 20,
+      "name": "Puffby",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 21,
+      "name": "Buffby",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 22,
+      "name": "Royalby",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "REGEN",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 23,
+      "name": "Saws",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 24,
+      "name": "Whirlbite",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 25,
+      "name": "Prawnch",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 26,
+      "name": "Jabster",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 27,
+      "name": "Jeglid",
+      "source_scope": "whisperwake_roster",
+      "stage": "Lumin",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 28,
+      "name": "Jeburst",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 29,
+      "name": "Ekrim",
+      "source_scope": "whisperwake_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10001,
+      "name": "Irisalis",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Legendary",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10002,
+      "name": "Dazmand",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10003,
+      "name": "Fulmintis",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10004,
+      "name": "Hoptail",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10006,
+      "name": "Hypnyto",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Nova",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 10007,
+      "name": "Jaguaraun",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Nova",
+      "role": "BREAK",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 11001,
+      "name": "Sparkelf",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Nova",
+      "role": "Support",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 99996,
+      "name": "Lunara",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Special",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    },
+    {
+      "source_number": 99998,
+      "name": "Helion",
+      "source_scope": "special_or_additional_roster",
+      "stage": "Special",
+      "role": "DPS",
+      "status": "PARTIALLY VERIFIED"
+    }
+  ],
+  "reconciliation_notes": [
+    "The 124 source rows are not a claim that all 124 are base forms in the separate 124-base-form project scope; source rows include Whisperwake and special entries.",
+    "Aniimoplay reports 124 base forms plus 141 variants = 265 expanded entries. This list's source-specific 124 rows must be identity-matched before comparing.",
+    "AniimoVerse separately reports 277 forms; do not force this count to 265.",
+    "No missing number in the source numbering should be invented or backfilled."
+  ],
+  "next_actions": [
+    "Resolve identity and scope for each row against Aniimoplay's 124 base / 141 variant dataset.",
+    "Fetch each detail page and add six stats, elements, skills, traits, habitats, evolution and Resonance Training with per-record source provenance."
+  ]
+}
