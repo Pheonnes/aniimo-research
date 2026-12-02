@@ -109,7 +109,7 @@ class RepositoryDataTests(unittest.TestCase):
 
     def test_detailed_record_skill_sections_are_all_classified(self):
         data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(data["records"]), 1)
+        self.assertEqual(len(data["records"]), 2)
         record = data["records"][0]
         self.assertEqual(record["name"], "Coraliz")
         self.assertEqual(len(record["skills"]), 5)
@@ -119,6 +119,15 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertIsNone(record["stats"]["base_stats"])
         self.assertEqual(record["stats"]["observed_snapshots"][0]["level"], 60)
         self.assertEqual(record["resonance_training"]["stage_count"], 7)
+        self.assertEqual(record["resonance_training"]["level_count"], 21)
+
+    def test_emberpup_detail_record_keeps_level_projection_separate_from_base_stats(self):
+        data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
+        record = next(item for item in data["records"] if item["name"] == "Emberpup")
+        self.assertIsNone(record["stats"]["base_stats"])
+        self.assertEqual(record["stats"]["observed_snapshots"][0]["level"], 60)
+        self.assertEqual(len(record["forms"]), 3)
+        self.assertEqual(len(record["skills"]), 4)
         self.assertEqual(record["resonance_training"]["level_count"], 21)
 
 
