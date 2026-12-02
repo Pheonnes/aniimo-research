@@ -182,3 +182,19 @@ Farmland (RV1–21, 8 levels) has output storage 5/10/15/20/25/30/35/40 and 23 l
 Woodland (RV2–18, 6 levels) has output storage 8/12/16/20/24/28. Its 17 recipe rows produce Wood Block as a byproduct, with quantity varying by recipe. Its recipe rows use combinations of Grass/Water/Earth/Dark; it is not simply a Dark-only timber station. Environment examples include Warm/Cold modifiers and Walnut's mandatory Sunlamp condition.
 
 Source pages: [Farmland](https://aniimotools.dev/systems/homeland/stations/farmland/) and [Woodland](https://aniimotools.dev/systems/homeland/stations/woodland/), both published 2026-11-28 and checked in-game 2026-11-27.
+
+
+## Mine and Woodland quantitative production data
+
+The current AniimoTools Mine page (checked in-game 2026-11-27) gives seven levels unlocked at RV3/6/9/12/15/18/21. Primary outputs by level are Rock×6, Clay×10, Shell×6, Copper Ore×5, Quartz Ore×4, Gem×2 and Silver Ore×2. Mineral Sand is a secondary output at 3/16/32/56/86/122/165 per level respectively; it is not an eighth recipe. Output storage is 120 at level 1 and 200 at levels 2–7. Work amounts are 900/2250/2250/2700/2700/2700/2700, with Earth requirements 1/2/2/3/3/3/3. E-mode power draw is 30/60/90/120/150/180/210 W. The source lists Playful personality (+20% work efficiency).
+
+The Woodland page confirms Wood Block as a secondary output alongside each tree/plant output. It has six levels, RV unlocks 2/4/7/11/14/18, and output storage 8/12/16/20/24/28. Wood Block quantities vary by recipe and level; do not treat Wood Block as a separate recipe row.
+
+The same AniimoTools source gives worker rates by required ability level (work units/minute for Aniimo levels 1–4):
+- Required Lv.1: 60 / 90 / 120 / 150
+- Required Lv.2: 45 / 75 / 105 / 135
+- Required Lv.3: 30 / 60 / 90 / 120
+- Empty food bowl: 20% of normal work.
+- Player assistance adds 120 work units/minute on most steps; this is not assumed universal and does not apply to fixed E-mode timers without evidence.
+
+Sources: [Mine](https://aniimotools.dev/systems/homeland/stations/mine/), [Woodland](https://aniimotools.dev/systems/homeland/stations/woodland/), and [AniimoTools station index](https://aniimotools.dev/systems/homeland/stations/).
