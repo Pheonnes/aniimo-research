@@ -8,13 +8,17 @@
       "facility_level",
       "rv_module_tier",
       "facility_level_plus_module",
+      "recipe_note_dream_spark_exchange",
+      "formula_note_dream_spark_exchange",
+      "formula_note_event_reward",
       "seasonal_or_event_availability",
-      "unknown_or_unverified",
-      "recipe_note"
+      "unknown_or_unverified"
     ],
     "purchase_semantics": "Facility page 'Bought at level' is the cumulative Home Coin cost to buy a facility at that level; it is not a recipe purchase price. Current sources document recipes unlocked by facility level or RV modules; no universal recipe shop-purchase mechanism has been established.",
     "version_boundary": "AniimoGuide facility tables: build 1.1.3846247, checked 2026-11-23. Metabot recipe table: retail build 1.0.3857679, updated 2026-11-05. RV module table is community-maintained. Provisional pending current-client verification.",
-    "recipe_note_rule": "Some recipes are unlocked by using a Recipe Note and paying Dream Sparks. Track this as a separate recipe_note gate, not as a facility-level requirement, RV module tier, production input, or ordinary facility purchase. For each affected recipe, record Recipe Note identity/source, Dream Spark cost, unlock action, availability/lifecycle, and any independent RV, facility-level, module, quest, or event prerequisites. Unknown costs and sources remain null/unverified until evidenced."
+    "recipe_note_rule": "Recipe Note is a named item that teaches a production recipe. Current Dream Spark Exchange data lists six Recipe Notes at 1 Dream Spark each, with a one-item total exchange limit per note. Track note acquisition cost separately from recipe production inputs. Do not assume every Recipe Note is a Dream Spark purchase; some seasonal Recipe Notes may have different or unresolved acquisition routes.",
+    "formula_note_rule": "Formula Notes are a distinct named unlock item class. Their acquisition is note-specific: some are seasonal Home Season quest rewards, while at least one Formula Notes item (Orange Flower Rice Drink) is listed in the Dream Spark Exchange for 1 Dream Spark. Never assign one acquisition route to all Formula Notes.",
+    "dream_spark_acquisition": "AniimoPocket currently lists Dream Spark rewards at RV levels 3, 5 and 6, plus Home Season reward milestones. Exchange stock for each listed Recipe Note is limited to one total purchase."
   },
   "facility_level_to_rv": [
     {
@@ -1029,5 +1033,81 @@
     "Verify if any non-module recipes require a shop purchase, quest, event, seasonal state or other condition.",
     "Premium Mixed Perfume needs both Crafting Module tier 7 (RV19) and Phonolfactory Table level 7 (RV22); effective minimum RV is therefore 22.",
     "Check all current-client unlock screens against the 2026-11 source builds."
+  ],
+  "dream_spark_recipe_notes": [
+    {
+      "note": "Recipe Note: Rose Griddle Cakes",
+      "recipe": "Rose Shortbread",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/recipe-note-rose-griddle-cakes"
+    },
+    {
+      "note": "Recipe Note: Potato Kvass",
+      "recipe": "Potato Kvass",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/recipe-note-potato-kvass"
+    },
+    {
+      "note": "Recipe Note: Ginseng Porridge",
+      "recipe": "Ginseng Porridge",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/recipe-note-ginseng-porridge"
+    },
+    {
+      "note": "Recipe Note: Strawberry Candy",
+      "recipe": "Strawberry Candy",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/recipe-note-strawberry-candy"
+    },
+    {
+      "note": "Recipe Note: Flowers in a Bottle",
+      "recipe": "Flowers in a Bottle",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/recipe-note-flowers-in-a-bottle"
+    },
+    {
+      "note": "Recipe Note: Lotion",
+      "recipe": "Lotion",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/recipe-note-lotion"
+    }
+  ],
+  "dream_spark_formula_notes": [
+    {
+      "note": "Formula Notes - Orange Flower Rice Drink",
+      "recipe": "Orange Flower Rice Drink",
+      "cost": 1,
+      "exchange_limit": 1,
+      "source_url": "https://www.aniimopocket.com/items/dream-spark/"
+    },
+    {
+      "note": "Formula Notes - Magic Pumpkin",
+      "recipe": "Magic Pumpkin",
+      "cost": null,
+      "source": "Home Season quest reward",
+      "source_url": "https://www.aniimopocket.com/blog/magical-wonder-night-guide/"
+    },
+    {
+      "note": "Formula Notes - Remembrance Lampfruit",
+      "recipe": "Memory Lanternfruit",
+      "cost": null,
+      "source": "Home Season quest reward",
+      "source_url": "https://www.aniimopocket.com/blog/magical-wonder-night-guide/"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "AniimoPocket Dream Spark Exchange",
+      "url": "https://www.aniimopocket.com/items/dream-spark/",
+      "checked": "2026-12-02",
+      "scope": "Six Recipe Notes at 1 Dream Spark each with one total exchange purchase; one Formula Notes item at 1 Dream Spark; Dream Spark RV and season reward sources",
+      "confidence": "HIGH CONFIDENCE"
+    }
   ]
 }
