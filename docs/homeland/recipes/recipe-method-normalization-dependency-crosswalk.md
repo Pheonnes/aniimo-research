@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8) and Starfall Hammock (1 visible recipe row) localize 35 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row differences; 48 remain unresolved. Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
+**Current source-row gap checkpoint (2026-12-02):** The named station contributions now localize 57 of the 83 AniimoTools-vs-AniimoCamp net method/recipe-row differences; 26 remain unresolved. Contributions: Blazing Stove (10), Bouncy Brew Keg (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18), and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot and Claw Game Cooker have separately tracked symmetric identity conflicts (4 rows each). Phonolfactory source-capture/field conflicts are not counted as net progress.
 
 ## 1. Scope and source-count reconciliation
 
@@ -817,3 +817,58 @@ Sources:
 - AniimoCamp Home Recipes: https://aniimocamp.com/library/system-recipes/
 
 Last updated: 2026-12-02.
+
+
+## Well — ten identities, downstream demand and source-section capture gap — 2026-12-02
+
+### Recipe identity and output table
+
+| RV / Well Lv | Output | Quantity | Workload | Water ability | Sale / item | Gross batch sale | Unlock |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| RV4 / Lv1 | Well Water | 10 | 1,800 | 1 | 12 | 120 | — |
+| RV5 / Lv1 | Quick Well Water | 15 | 1,800 | 1 | 12 | 180 | Resource Detector Lv1 |
+| RV8 / Lv2 | Plain Fresh Water | 8 | 2,250 | 2 | 46 | 368 | — |
+| RV12 / Lv3 | Quick Fresh Water | 17 | 2,700 | 3 | 46 | 782 | Resource Detector Lv4 |
+| RV13 / Lv4 | Deep Rock Spring Water | 6 | 2,700 | 3 | 150 | 900 | — |
+| RV15 / Lv4 | Quick Deep Rock Spring Water | 9 | 2,700 | 3 | 150 | 1,350 | Resource Detector Lv6 |
+| RV17 / Lv5 | Natural Mineral Spring | 6 | 2,700 | 3 | 250 | 1,500 | — |
+| RV17 / Lv5 | Quick Natural Mineral Spring | 9 | 2,700 | 3 | 250 | 2,250 | Resource Detector Lv7 |
+| RV21 / Lv6 | Snowmelt Cold Spring | 6 | 2,700 | 3 | 385 | 2,310 | — |
+| RV21 / Lv6 | Quick Snowmelt Cold Spring | 9 | 2,700 | 3 | 385 | 3,465 | Resource Detector Lv10 |
+
+All ten formulas have no material inputs. The “Water ability” column is the recommended worker ability level, not a water ingredient quantity. The Well is staffed by Water-capable Aniimo (recommended levels 1–3); Faithful is the source-reported matching personality (+20%). AniimoTools lists 50 Water-capable form profiles: 6 at Lv4, 17 at Lv3, 14 at Lv2 and 13 at Lv1. The six named Lv4 forms are Gachapus, Glacy, Jeburst, Panpanta, Sherro and Whirlbite; verify the exact form in the live worker list.
+
+### Facility, storage and powered operation
+
+Six levels unlock at RV4/8/11/13/17/21. Stock caps are 300 at Levels 1–2 and 340 at Levels 3–6. Placement limits are one from RV4, two from RV8, three from RV14 and four from RV19. Electric mode opens at RV12; power draw by level is 30/60/90/120/150/180. The source model gives a 30-minute powered batch at 100% supply and 25 minutes at 120%. These are source-derived values, not live stopwatch measurements. The facility is 2×2 and adds 10 Comfort.
+
+Workloads: 1,800 for Water Lv1, 2,250 for Water Lv2, 2,700 for Water Lv3. Source estimates at the recommended level are 30 minutes; at Water Lv4 they are 12 minutes, 16m40s and 22m30s respectively. Faithful and food-bowl modifiers remain source-model calculations. E-mode does not require a Water worker, but Hauling is still required after production.
+
+### Downstream consumers
+
+- **Well Water:** Wheat Tea, Toasted Rice Green Tea, Bread, Premium Bread, Pottery, River-Washed Stones, Premium River-Washed Stones, Plain Rice Porridge and Rose Concentrate.
+- **Plain Fresh Water:** Sweet Rice Drink, Premium Sweet Rice Wine, Potato Kvass, Strawberry Juice, Apple Juice, Gleam Fruit Nectar, Rock Candy, Agave Syrup, Golden Lantern Pumpkin Soup, Creamy Potato Soup, Premium Potato Soup, Umbral Hot Pot and Rice Drink.
+- **Deep Rock Spring Water:** Grape Juice, Ginseng Water, Grape Lemon Drink, Walnut Milk, Soap, Premium Soap, Malt Sugar, Jello, Premium Jello and Porcelain.
+- **Natural Mineral Spring:** Agave Drink, Hot Cocoa, Cranberry Juice, Orange Flower Dew, Mixed Perfume, Premium Mixed Perfume and Coconut Milk.
+- **Snowmelt Cold Spring:** Orange Flower Skin Balm, Potato Starch, Sorghum Porridge, Sorghum Fermented Mash, Quicksilver Springstone and Premium Quicksilver Springstone.
+
+Quick-labelled Well outputs are distinct formula identities. The checked downstream recipe lists consume the base water-grade item names; no downstream use for Quick-labelled output items was found in the checked recipe/item lists. Do not merge the formula identities or invent Quick-output consumers.
+
+### Aniimo Camp accessible-section comparison
+
+AniimoTools, AniimoPlay and Aniiland list ten Well identities. The accessible Aniimo Camp Well section exposes eight identities: both Well Water formulas, both Plain Fresh Water formulas, both Deep Rock Spring Water formulas and both Natural Mineral Spring formulas. It does not expose the two Level 6/RV21 Snowmelt Cold Spring identities (×6 and Quick ×9). Each formula has Normal and Electric execution methods; the two missing identities therefore account for **four visible method-row differences**. This is a bounded accessible station-section capture gap, not proof that the underlying Camp database lacks the formulas.
+
+### Corrected global accounting
+
+The earlier 35/83 checkpoint omitted the later Crafting Table comparison. Before Well, the named contributions sum to 53 (10 + 6 + 2 + 4 + 2 + 2 + 8 + 1 + 18), not 52. Adding Well's four method rows yields **57 of 83 localized; 26 remain unexplained**. This is localization of the 468-row AniimoTools vs 385-row Aniimo Camp source difference, not a deduplicated unique-formula total. Phonolfactory's six Level 7 candidate rows remain excluded; Simmering Pot and Claw Game Cooker symmetric identity conflicts remain separately tracked and are not added to the net total.
+
+Sources:
+- AniimoTools Well (in-game checked 27 Nov; page dated 28 Nov): https://aniimotools.dev/systems/homeland/stations/well/
+- AniimoPlay Well (build 1.1.3846247; checked 31 Oct): https://aniimoplay.com/homeland/facilities/well
+- Aniimo Camp Home Recipes: https://aniimocamp.com/library/system-recipes/
+- Aniiland Well table (3.1.7): https://aniiland.pages.dev/field-library/recipes-materials
+- Aniimo Pocket recipes: https://www.aniimopocket.com/items/recipes/
+- Aniimo Pocket water item references: https://www.aniimopocket.com/items/well-water/ ; https://www.aniimopocket.com/items/plain-fresh-water/ ; https://www.aniimopocket.com/items/deep-rock-spring-water/ ; https://www.aniimopocket.com/items/natural-mineral-spring/ ; https://www.aniimopocket.com/items/snowmelt-cold-spring/
+
+Last updated: 2026-12-02.
+
