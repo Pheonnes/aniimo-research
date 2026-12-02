@@ -49,7 +49,9 @@
         "omitted_from_29_name_list": [
           "Storage Unit"
         ],
-        "grouping_rule": "Generator and Power Pole appear as separate named entries; Storage Unit is not in the displayed 29-name list."
+        "grouping_rule": "Generator and Power Pole appear as separate named entries; Storage Unit is not in the displayed 29-name list.",
+        "recipe_bearing_rows": 262,
+        "farmland_rows": 25
       },
       "dailyaniimo": {
         "url": "https://dailyaniimo.com/homeland/facilities",
@@ -66,6 +68,27 @@
           "Storage Unit"
         ],
         "grouping_rule": "Generator and Power Pole appear as separate named entries; Storage Unit is discussed in the wider Homeland system rather than this 29-name list."
+      },
+      "aniimoplay": {
+        "url": "https://aniimoplay.com/homeland/facilities",
+        "reported_facility_rows": 262,
+        "farmland_rows": 25,
+        "build": "1.1.3846247",
+        "checked": "2026-10-31",
+        "note": "The detailed Farmland page lists 25 recipes and does not include Captain Spud."
+      },
+      "metabot": {
+        "url": "https://metabot.gg/en/aniimo/homeland/facilities",
+        "reported_facility_rows": 263,
+        "farmland_rows": 26,
+        "build": "1.0.3857679",
+        "updated": "2026-11-05",
+        "note": "The Farmland page includes Captain Spud as its 26th row. Methodology says powered copies are merged into one row with both times."
+      },
+      "aniimocamp": {
+        "url": "https://aniimocamp.com/library/system-recipes/",
+        "reported_recipe_method_rows": 385,
+        "note": "The page shows normal and Electric copies as separate rows for the same output; do not compare 385 directly with Metabot's normalized 263."
       }
     },
     "component_union_count_calculation": "23 recipe-bearing facilities + Storage Unit + Heat Furnace + Cooling Unit + Sunlamp + Crackle Generator + Crackle Power Pole + Hatchinator = 30 named components."
@@ -151,7 +174,15 @@
         "Grapes",
         "Cranberry",
         "Agave",
-        "seasonal crops"
+        "Premium Wheat",
+        "Premium Potato",
+        "Sorghum",
+        "Moondew Radish",
+        "Waxing Moon Pepper",
+        "Captain Spud",
+        "Magic Pumpkin",
+        "Memory Lanternfruit",
+        "Quick Formula variants"
       ],
       "required_abilities": [
         "Grass",
@@ -167,7 +198,10 @@
       "facility_recipe_rows": 26,
       "personality_bonus_letter": null,
       "electric_mode_eligible": false,
-      "environmental_or_system_dependencies": [],
+      "environmental_or_system_dependencies": [
+        "Some crops require Warm/Scorching, Cool/Freezing or artificial light; recipe-specific setting must be checked",
+        "The current AV guide lists 21 Farmland growables, five seasonal; level 8 unlocks at RV21"
+      ],
       "typical_inputs_or_conditions": [
         "Seeds",
         "temperature/light conditions where required"
@@ -195,7 +229,23 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "formula_ability_evidence": {
+        "facility_guide_ability_list": [
+          "Grass",
+          "Water",
+          "Dark",
+          "Earth"
+        ],
+        "metabot_recipe_job_summary": {
+          "Dark": 13,
+          "Grass": 11,
+          "Earth": 1
+        },
+        "metabot_formula_rows_show_water": false,
+        "conflict": "AniimoVerse staffing guide lists Water as a Farmland facility ability, but Metabot's formula-level summary and AniimoGuide/Aniimoplay Farmland rows show Grass/Dark/Earth only, with some no-job rows. Use the selected in-game formula Ability Distribution as authority; do not assign Water to Farmland based only on the facility-wide list."
+      }
     },
     {
       "facility_id": "woodland",
@@ -260,7 +310,24 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/woodland",
+      "formula_ability_evidence": {
+        "facility_guide_ability_list": [
+          "Grass",
+          "Water",
+          "Dark",
+          "Earth"
+        ],
+        "aniimoplay_recipe_rows_show": [
+          "Grass",
+          "Dark",
+          "Earth"
+        ],
+        "aniimoplay_recipe_rows_show_water": false,
+        "conflict": "AniimoVerse staffing guide lists Water as a Woodland facility ability, but Aniimoplay's individual recipe rows show Grass/Dark/Earth only. The current formula Ability Distribution must decide whether Water is needed."
+      }
     },
     {
       "facility_id": "mine",
@@ -311,7 +378,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/mine"
     },
     {
       "facility_id": "well",
@@ -322,7 +391,8 @@
         "Well Water",
         "Plain Fresh Water",
         "Deep Rock Spring Water",
-        "Natural Mineral Spring"
+        "Natural Mineral Spring",
+        "Snowmelt Cold Spring"
       ],
       "required_abilities": [
         "Water"
@@ -359,7 +429,16 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/well",
+      "formula_ability_evidence": {
+        "facility_guide_ability_list": [
+          "Water"
+        ],
+        "metabot_recipe_rows_job_value": "— on all 10 recipe rows",
+        "conflict": "AniimoVerse staffing guide says Well uses Water, but Metabot's ten recipe rows display no job. Do not interpret the dash as proof that no worker is needed; verify the current in-game Ability Distribution."
+      }
     },
     {
       "facility_id": "nimbus-bed",
@@ -368,6 +447,7 @@
       "role": "Leisure-material station: Nimbi produce Wool; Iris and their evolutions produce Petals at higher facility level.",
       "output_examples": [
         "Wool",
+        "Quick Wool",
         "Petals"
       ],
       "required_abilities": [
@@ -408,6 +488,18 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/nimbus-bed",
+      "species_gated_outputs": [
+        {
+          "output": "Wool",
+          "aniimo": "Nimbi"
+        },
+        {
+          "output": "Petals",
+          "aniimo": "Iris"
+        }
       ]
     },
     {
@@ -417,7 +509,10 @@
       "role": "Leisure-material station: Susuta produce Sea Salt; Shelly produce Pearl after the relevant facility upgrade.",
       "output_examples": [
         "Sea Salt",
-        "Pearl"
+        "Pearl",
+        "Sweet Cone",
+        "Quick Sea Salt",
+        "Quick Pearl"
       ],
       "required_abilities": [
         "Leisure"
@@ -431,7 +526,8 @@
       "personality_bonus_letter": "J",
       "electric_mode_eligible": false,
       "environmental_or_system_dependencies": [
-        "Pearl: Warm temperature reported; verify exact current formula and range interaction"
+        "Pearl: Warm condition reported by AniimoVerse",
+        "Sweet Cone: Cold condition reported by AniimoVerse"
       ],
       "typical_inputs_or_conditions": [
         "Susuta for Sea Salt; Shelly for Pearl"
@@ -458,6 +554,22 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/tidewhisper-sandcastle",
+      "species_gated_outputs": [
+        {
+          "output": "Sea Salt",
+          "aniimo": "Susuta"
+        },
+        {
+          "output": "Pearl",
+          "aniimo": "Shelly"
+        },
+        {
+          "output": "Sweet Cone",
+          "aniimo": "Sugarfish"
+        }
       ]
     },
     {
@@ -466,7 +578,8 @@
       "category": "Materials Production",
       "role": "Species-specific leisure station that produces Aromathyst from Dewy or its evolution Fragrancier.",
       "output_examples": [
-        "Aromathyst"
+        "Aromathyst",
+        "Quick Aromathyst"
       ],
       "required_abilities": [
         "Leisure"
@@ -503,6 +616,14 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/dewy-house",
+      "species_gated_outputs": [
+        {
+          "output": "Aromathyst",
+          "aniimo": "Dewy"
+        }
       ]
     },
     {
@@ -511,7 +632,8 @@
       "category": "Materials Production",
       "role": "Species-specific leisure station where Celestis/Stellarys produce Star; Star has a Cool temperature condition in the detailed facility guide.",
       "output_examples": [
-        "Star"
+        "Star",
+        "Gold-Speck Cap"
       ],
       "required_abilities": [
         "Leisure"
@@ -525,7 +647,8 @@
       "personality_bonus_letter": "F",
       "electric_mode_eligible": false,
       "environmental_or_system_dependencies": [
-        "Star: Cool temperature reported; optimizer environment handling is not fully validated"
+        "Star: Cool condition reported by AniimoVerse",
+        "Gold-Speck Cap: Warm condition reported by AniimoVerse"
       ],
       "typical_inputs_or_conditions": [
         "Celestis or Stellarys"
@@ -551,6 +674,18 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/starfall-hammock",
+      "species_gated_outputs": [
+        {
+          "output": "Star",
+          "aniimo": "Celestis"
+        },
+        {
+          "output": "Gold-Speck Cap",
+          "aniimo": "Coinwisp"
+        }
       ]
     },
     {
@@ -559,7 +694,8 @@
       "category": "Materials Production",
       "role": "Late-RV leisure station where Flutternym, Gracewing and Somniwing produce Scales; Scales are a Crafting Table input.",
       "output_examples": [
-        "Scales"
+        "Scales",
+        "Quick Scales"
       ],
       "required_abilities": [
         "Leisure"
@@ -597,6 +733,14 @@
           "url": "https://dailyaniimo.com/homeland/facilities/floral-windmill",
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
+        }
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/floral-windmill",
+      "species_gated_outputs": [
+        {
+          "output": "Scales",
+          "aniimo": "Flutternym"
         }
       ]
     },
@@ -660,7 +804,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/crafting-table"
     },
     {
       "facility_id": "blazing-stove",
@@ -720,7 +866,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/blazing-stove"
     },
     {
       "facility_id": "claw-game-cooker",
@@ -779,7 +927,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/claw-game-cooker"
     },
     {
       "facility_id": "simmering-pot",
@@ -837,7 +987,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/simmering-pot"
     },
     {
       "facility_id": "chimney-kiln",
@@ -885,7 +1037,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/chimney-kiln"
     },
     {
       "facility_id": "bouncy-brew-keg",
@@ -895,20 +1049,23 @@
       "output_examples": [
         "Toasted Rice Green Tea",
         "Wheat Tea",
-        "Strawberry Juice",
-        "Sugarcane Juice",
         "Apple Juice",
         "Potato Kvass",
-        "Grape Juice",
+        "Strawberry Juice",
+        "Sugarcane Juice",
         "Ginseng Water",
+        "Grape Juice",
         "Grape Lemon Drink",
         "Walnut Milk",
-        "Cranberry Juice",
         "Coconut Cooler",
+        "Cranberry Juice",
+        "Agave Drink",
         "Coconut Cocoa",
         "Hot Cocoa",
         "Orange Flower Dew",
-        "Agave Drink"
+        "Cocoa Sweet Cone",
+        "Red Sorghum Rice Drink",
+        "Sugar Core Sweet Cone"
       ],
       "required_abilities": [
         "Water"
@@ -945,7 +1102,16 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/bouncy-brew-keg",
+      "formula_ability_evidence": {
+        "facility_guide_ability_list": [
+          "Water"
+        ],
+        "metabot_recipe_rows_job_value": "— across the displayed Bouncy Brew Keg rows",
+        "conflict": "AniimoVerse staffing guide says Bouncy Brew Keg uses Water, while Metabot's recipe table displays a dash for the recipe job field. Treat the selected in-game Ability Distribution as authoritative."
+      }
     },
     {
       "facility_id": "pickling-jar",
@@ -999,7 +1165,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/pickling-jar"
     },
     {
       "facility_id": "jukebox-dryer",
@@ -1055,7 +1223,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/jukebox-dryer"
     },
     {
       "facility_id": "carousel-mill",
@@ -1072,7 +1242,11 @@
         "Refined Flour",
         "Coconut Oil",
         "Cocoa Powder",
-        "Coconut Milk"
+        "Coconut Milk",
+        "Pearl Powder",
+        "Bright Silver Powder",
+        "Gold Dust",
+        "Sorghum Flour"
       ],
       "required_abilities": [
         "Wind"
@@ -1109,7 +1283,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/carousel-mill"
     },
     {
       "facility_id": "joy-wheel-loom",
@@ -1159,7 +1335,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/joy-wheel-loom"
     },
     {
       "facility_id": "phonolfactory-table",
@@ -1213,7 +1391,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/phonolfactory-table"
     },
     {
       "facility_id": "woodworking-bench",
@@ -1261,7 +1441,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/woodworking-bench"
     },
     {
       "facility_id": "aniipod-maker",
@@ -1308,7 +1490,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/aniipod-maker"
     },
     {
       "facility_id": "dance-pad-polisher",
@@ -1355,7 +1539,9 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": "Metabot retail-data extraction build 1.0.3857679 (updated 2026-11-05)",
+      "metabot_facility_page": "https://metabot.gg/en/aniimo/homeland/facilities/dance-pad-polisher"
     },
     {
       "facility_id": "storage-unit",
@@ -1398,7 +1584,8 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": null
     },
     {
       "facility_id": "heat-furnace",
@@ -1445,7 +1632,8 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": null
     },
     {
       "facility_id": "cooling-unit",
@@ -1492,7 +1680,8 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": null
     },
     {
       "facility_id": "sunlamp",
@@ -1539,7 +1728,8 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": null
     },
     {
       "facility_id": "crackle-power-network",
@@ -1599,7 +1789,8 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": null
     },
     {
       "facility_id": "hatchinator",
@@ -1642,7 +1833,8 @@
           "updated": "2026-10-14",
           "scope": "Facility-specific guide; game data stated as of 2026-10-09"
         }
-      ]
+      ],
+      "facility_recipe_rows_source": null
     }
   ],
   "named_components": [
@@ -1860,7 +2052,53 @@
       "Available grid supply is sufficient"
     ],
     "source_url": "https://dailyaniimo.com/homeland/facilities/crackle-generator",
-    "status": "PARTIALLY VERIFIED"
+    "status": "PARTIALLY VERIFIED",
+    "generator_output_watts_by_level": [
+      600,
+      800,
+      1000,
+      1200,
+      1500
+    ],
+    "facility_draw_rules": {
+      "processing_facilities": "Facility level × 15 W",
+      "mine_well_aniipod_maker_dance_pad_polisher": "Facility level × 30 W",
+      "source": "MOANIIMO power guide updated 2026-11-12; community-reported in-game measurements",
+      "status": "PROVISIONAL"
+    },
+    "range_rules": {
+      "generator": "11×11 area",
+      "power_pole": "7×7 area",
+      "linkage": "A pole joins a grid when its area overlaps a generator or a linked pole; any part of a machine footprint in powered area counts.",
+      "grid_topology": "Each linked generator group is a separate grid; generators and poles in that group share total supply.",
+      "source": "AniimoPocket Homeland builder rules"
+    },
+    "supply_rule": {
+      "rate": "Power supply / machine draw, capped at 120%",
+      "reported_effect": "At 120% supply rate, powered machines run at 120%; lower supply rate may reduce speed.",
+      "caveat": "AniimoPocket says short-grid slowdown proportionality is not confirmed; retain as provisional."
+    },
+    "source_conflicts": [
+      "AniimoVerse and AniimoPocket both describe linked generators and poles as a shared grid, with disconnected linked groups separate.",
+      "AniimoVerse staffing guide lists Lightning for the combined Generator + Power Pole family; Daily Aniimo's individual Pole page does not identify a separate worker. Model Lightning on the Generator and keep separate Pole assignment unresolved until a client panel confirms."
+    ],
+    "sources": [
+      {
+        "url": "https://www.aniimopocket.com/homeland/builder/",
+        "updated": "2026-11",
+        "scope": "9×9 climate area, 11×11 generator, 7×7 pole, grid linking and reported climate efficiency"
+      },
+      {
+        "url": "https://moaniimo.com/guides/homeland-power",
+        "updated": "2026-11-12",
+        "scope": "Generator output, facility draw, supply rate and powered work-time calculations"
+      },
+      {
+        "url": "https://www.aniimoverse.com/guides/homeland",
+        "updated": "2026-11-14",
+        "scope": "Shared electrical network and auxiliary facility roles"
+      }
+    ]
   },
   "personality_bonus": {
     "effect_reported": "+20% work efficiency for a matching personality letter, applied once to a worker standing in a facility carrying that letter; does not replace job ability and is not an item-yield bonus.",
@@ -1958,7 +2196,80 @@
     ],
     "interpretation": "The current guide's summary counts (9 heat, 7 cooling, 5 light) do not match the number of distinct outputs listed in its tables (10, 8 and 8). These are not to be forced into equality: the source may count formula rows differently from output families, but the exact mapping has not yet been extracted. Daily Aniimo's older Oct 9 snapshot lists fewer environment-dependent outputs (Heat 9, Cooling 7, Sunlamp 5), so version drift is another possibility.",
     "open_status": "CONFLICTING EVIDENCE",
-    "status": "CONFLICTING EVIDENCE"
+    "status": "CONFLICTING EVIDENCE",
+    "aniimocamp_environment_recipe_rows": 25,
+    "aniimocamp_species_specific_recipe_rows": 11,
+    "aniimoverse_species_specific_summary": "AniimoVerse says five additional formulas require a species, but names seven distinct output families (Scales, Wool, Petals, Aromathyst, Star, Pearl, Sea Salt); Metabot adds Gold-Speck Cap and Sweet Cone species-gated outputs.",
+    "temperature_and_light_source_conflict": [
+      {
+        "source": "AniimoVerse 2026-11-14",
+        "claim": "26 formulas: 18 temperature-gated and 8 light-gated; outside the required band the plot stalls."
+      },
+      {
+        "source": "AniimoCamp",
+        "claim": "25 recipe rows carry an environment requirement; enforced requirements stop a recipe, while the page distinguishes other temperature conditions."
+      },
+      {
+        "source": "AniimoPocket",
+        "claim": "A crop one climate step off runs at 80%, two steps at 50%, further at 20%; some light-gated recipes can stop without light."
+      },
+      {
+        "source": "AniimoFrance",
+        "claim": "Overlapping heat/cold zones create derived climates: Scorching + Cool gives Warm; Warm + Freezing gives Cool; Scorching + Freezing gives no climate."
+      }
+    ],
+    "range_and_overlap": {
+      "range": "AniimoPocket reports Heat Furnace, Cooling Unit and Sunlamp each affect a 9×9 area; any part of a field/station overlapping the area counts.",
+      "climate_overlap": "AniimoFrance documents specific mixed climate outcomes. AniimoPocket describes the cold setting being taken off the hot one. AniimoVerse warns against placing a crop in an unsuitable overlapping band. Exact in-client behaviour should be checked by formula and climate overlay.",
+      "requirement_types": "AniimoCamp distinguishes enforced environmental requirements from other temperature preferences; AniimoPocket reports graded efficiency when off-target. Do not apply one all-or-nothing rule to every recipe."
+    },
+    "species_gated_outputs": [
+      {
+        "output": "Scales",
+        "aniimo": "Flutternym",
+        "facility": "Floral Windmill"
+      },
+      {
+        "output": "Wool",
+        "aniimo": "Nimbi",
+        "facility": "Nimbus Bed"
+      },
+      {
+        "output": "Petals",
+        "aniimo": "Iris",
+        "facility": "Nimbus Bed"
+      },
+      {
+        "output": "Aromathyst",
+        "aniimo": "Dewy",
+        "facility": "Dewy House"
+      },
+      {
+        "output": "Star",
+        "aniimo": "Celestis",
+        "facility": "Starfall Hammock"
+      },
+      {
+        "output": "Gold-Speck Cap",
+        "aniimo": "Coinwisp",
+        "facility": "Starfall Hammock"
+      },
+      {
+        "output": "Sea Salt",
+        "aniimo": "Susuta",
+        "facility": "Tidewhisper Sandcastle"
+      },
+      {
+        "output": "Pearl",
+        "aniimo": "Shelly",
+        "facility": "Tidewhisper Sandcastle"
+      },
+      {
+        "output": "Sweet Cone",
+        "aniimo": "Sugarfish",
+        "facility": "Tidewhisper Sandcastle"
+      }
+    ]
   },
   "worker_rules": {
     "exact_form_specific": true,
@@ -1974,12 +2285,18 @@
   },
   "recipe_count_context": {
     "metabot_facility_recipe_rows": 263,
-    "aniimoguide_displayed_overview_sum": 262,
-    "aniimoguide_itemized_facility_rows": 263,
+    "metabot_farmland_rows": 26,
+    "aniimoguide_facility_recipe_rows": 262,
+    "aniimoguide_farmland_rows": 25,
+    "aniimoplay_facility_recipe_rows": 262,
+    "aniimoplay_farmland_rows": 25,
+    "aniimocamp_recipe_method_rows": 385,
+    "aniimocamp_method_scope": "The source displays normal and Electric versions as separate rows for the same output; treat 385 as method-specific rows, not normalized unique facility recipes. Exact mapping of the 122-row difference from Metabot remains open.",
     "wikily_unique_recipe_cards": 201,
     "aniimoverse_headline_formulas": 783,
     "aniimoverse_body_formulas": 640,
-    "rule": "These totals use different or unresolved units. Do not add/subtract them or assume they are interchangeable until recipe-level IDs and method variants are normalized."
+    "reconciliation": "262 versus 263 is a source-inclusion difference, not a proven overview arithmetic defect. AniimoGuide and Aniimoplay each list 25 Farmland recipes and 262 facility rows. Metabot lists 26 Farmland recipes and 263 facility rows; its extra Farmland row is Captain Spud, absent from the 25-row AniimoGuide/Aniimoplay lists but present in current AniimoVerse's five-seasonal-growable list and Metabot. This is the strongest candidate for the one-row delta; retain source-specific totals and verify all 23 facilities row-by-row.",
+    "normalized_units": "Metabot states powered copies of a recipe are merged into one row with both times. AniimoCamp shows normal and Electric copies as separate method rows. Wikily counts unique cards once and compares methods within the card. These are different units."
   },
   "unresolved_tasks": [
     "Extract all individual recipe rows for each of the 23 recipe-bearing facilities, including ingredients, batch outputs, work stages, workload, timer, capacity, unlock level and E-mode variant.",
@@ -2074,7 +2391,112 @@
       "updated": "2026-10-14",
       "type": "individual facility guide",
       "supports": "crop recipe rows, four worker stages, crop-specific stage variation and temperature/light needs"
+    },
+    {
+      "source_id": "aniimoplay-facilities-build-1.1.3846247",
+      "url": "https://aniimoplay.com/homeland/facilities",
+      "updated": "2026-10-31",
+      "type": "structured game-data-derived facility catalogue",
+      "supports": "262 facility recipe rows, 25 Farmland rows, facility unlock levels, recipe jobs, batch times, storage, footprints and power draw"
+    },
+    {
+      "source_id": "aniimoguide-farmland-build-1.1.3846247",
+      "url": "https://aniimoguide.com/homeland/facilities/farmland",
+      "updated": "2026-11-23",
+      "type": "individual facility page",
+      "supports": "25 Farmland rows; no Captain Spud row in its displayed recipe list"
+    },
+    {
+      "source_id": "metabot-facility-methodology-build-1.0.3857679",
+      "url": "https://metabot.gg/en/aniimo/methodology",
+      "updated": "2026-11-05",
+      "type": "structured game-client extraction methodology",
+      "supports": "Retail PC data extraction; powered copies merged into one recipe row"
+    },
+    {
+      "source_id": "aniimocamp-system-recipes",
+      "url": "https://aniimocamp.com/library/system-recipes/",
+      "updated": "2026-12-01",
+      "type": "community recipe calculation database",
+      "supports": "385 method-specific rows, work-time model, environment/species-gated recipe sets"
+    },
+    {
+      "source_id": "aniimopocket-homeland-builder",
+      "url": "https://www.aniimopocket.com/homeland/builder/",
+      "updated": "2026-11",
+      "type": "community layout/mechanics tool",
+      "supports": "climate/power ranges, climate overlap and reported speed penalties"
+    },
+    {
+      "source_id": "aniimofrance-climate-abilities",
+      "url": "https://aniimofrance.com/en/homeland/climat-et-aptitudes/",
+      "updated": "2026-11",
+      "type": "community mechanics guide",
+      "supports": "climate overlap outcomes and facility ability categories"
+    },
+    {
+      "source_id": "moaniimo-homeland-power",
+      "url": "https://moaniimo.com/guides/homeland-power",
+      "updated": "2026-11-12",
+      "type": "community mechanics guide with in-game measurements",
+      "supports": "generator watts, machine draw and powered speed model"
     }
   ],
-  "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS"
+  "catalogue_stage": "PROVISIONAL — FACILITY-BY-FACILITY BASELINE; ROW-LEVEL VALIDATION IN PROGRESS",
+  "ability_source_conflicts": [
+    {
+      "facilities": [
+        "Farmland",
+        "Woodland"
+      ],
+      "guide_ability_list": [
+        "Grass",
+        "Water",
+        "Dark",
+        "Earth"
+      ],
+      "row_level_observation": "AniimoGuide/Aniimoplay recipe rows and Metabot formula summaries show Grass/Dark/Earth only; no Water in listed rows.",
+      "status": "CONFLICTING EVIDENCE",
+      "rule": "Do not assume the facility-wide ability list is the exact requirement for every recipe. The selected in-game Ability Distribution is authoritative."
+    },
+    {
+      "facilities": [
+        "Well",
+        "Bouncy Brew Keg"
+      ],
+      "guide_ability_list": [
+        "Water"
+      ],
+      "row_level_observation": "Metabot recipe rows show a dash in the job column, while AniimoVerse staffing lists Water.",
+      "status": "CONFLICTING EVIDENCE",
+      "rule": "A dash in the extraction is not proof that the in-game recipe needs no worker; verify current panels."
+    },
+    {
+      "facilities": [
+        "Crackle Generator",
+        "Crackle Power Pole"
+      ],
+      "guide_ability_list": [
+        "Lightning"
+      ],
+      "row_level_observation": "Daily Aniimo's individual Power Pole page does not identify a separate worker; staffing guide groups the two as one Lightning family.",
+      "status": "PARTIALLY VERIFIED",
+      "rule": "Assign Lightning to the Generator in the model; keep separate Pole assignment unresolved."
+    }
+  ],
+  "job_count_scope": {
+    "metabot_job_groups": {
+      "Fire": 62,
+      "Dark": 48,
+      "Artisanship": 37,
+      "Wind": 21,
+      "Grass": 19,
+      "Leisure": 14,
+      "Earth": 8,
+      "Lightning": 6
+    },
+    "sum": 215,
+    "limitation": "These are the eight job groups displayed on Metabot's facility page, not all 13 Homeland abilities. Water, Ice, Light, Perfumery and Hauling are absent from this displayed grouping; recipe rows for Well/Bouncy Brew Keg also show a dash despite Water in the staffing guide.",
+    "status": "PARTIALLY VERIFIED"
+  }
 }
