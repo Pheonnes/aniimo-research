@@ -4,7 +4,7 @@ Last updated: 2026-12-02
 Evidence cutoff: public source snapshots checked 2026-12-02
 Status: normalization framework and first-pass source crosswalk; not a complete 468-row transcription and not live-client verification.
 
-**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize **65 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **18 remain unresolved**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18) and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Simmering Pot's four seasonal identity-conflict rows and the other symmetric identity conflicts remain separately tracked, not added to the net total.
+**Current source-row gap checkpoint (2026-12-02):** The named station comparisons now localize **65 of the 83** AniimoTools-vs-AniimoCamp net method/recipe-row differences; **18 remain unresolved**. Contributions: Blazing Stove (10), Bouncy Brew Keg (8), Simmering Pot (6), Pickling Jar (2), Jukebox Dryer (4), Joy Wheel Loom (2), Tidewhisper Sandcastle (2), Carousel Mill (8), Starfall Hammock (1 visible station-section row), Crafting Table (18) and Well (4). Phonolfactory's six RV22 rows remain candidate capture gaps outside confirmed progress. Symmetric identity conflicts remain separate from the net total: Simmering Pot 4 rows, Pickling Jar 6 rows and Claw Game Cooker 4 rows.
 
 ## 1. Scope and source-count reconciliation
 
