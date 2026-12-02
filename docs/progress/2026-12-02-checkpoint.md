@@ -112,3 +112,7 @@ Continue identity-first detailed records from the remaining Whisperwake roster, 
 ### CI correction — 2026-12-02
 - The Actions run on parent commit 5d0a066 failed before testing the Reefish commit because the skill-count validator required an older wording for a rule that the dataset already expressed correctly. Updated the validator to accept the current explicit section-versus-school wording as well as the older phrasing.
 - Completed Reefish's structured Aniilog progression: 16 milestones/160 points across four goals, four accessory-slot research levels, and the Epidermis Field Note. This closes the missing structured fields referenced by the Reefish regression test.
+
+### CI correction — 2026-12-02
+- The Actions run on parent commit 5d0a066 failed before the Reefish commit because the skill-count validator required older wording for a rule the dataset already expressed correctly. Commit 73f97b4 updates the validator to accept both the older wording and the current explicit section-versus-school rule.
+- Completed Reefish's structured Aniilog progression: 16 milestones/160 points across four goals, four accessory-slot research levels, and the Epidermis Field Note. The record now matches its regression test.
