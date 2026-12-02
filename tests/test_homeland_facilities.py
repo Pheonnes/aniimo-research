@@ -286,7 +286,7 @@ class HomelandEventRecipeAvailabilityTests(unittest.TestCase):
         rerun = self.events["harvest-moon-festival-2026"]["rerun_note"]
         self.assertIsNone(rerun["exact_return_date"])
         self.assertIn("future season events", rerun["official_notice"])
-        self.assertIn("does not explicitly promise", rerun["recipe_note_reavailability"])
+        self.assertIn("do not assume", rerun["recipe_note_reavailability"])
 
 
     def test_magical_wonder_night_quest_step_three_unlocks_four_formula_notes(self):
