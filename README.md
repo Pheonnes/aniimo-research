@@ -5,8 +5,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Current checkpoint — 2026-12-02
 
 - Foundation completion: **80%** (qualitative project-management estimate; unchanged pending formal scope recalibration).
-- Homeland facility audits: **11 of 29** focused facility records complete; 18 remain. This is a separate count from overall foundation completion.
-- Latest focused audits: [Bouncy Brew Keg](docs/homeland/facilities/bouncy-brew-keg.md) and [Phonolfactory Table](docs/homeland/facilities/phonolfactory-table.md).
+- Homeland facility audits: **12 of 29** focused facility records complete; 17 remain. This is a separate count from overall foundation completion.
+- Latest focused audits: [Bouncy Brew Keg](docs/homeland/facilities/bouncy-brew-keg.md), [Phonolfactory Table](docs/homeland/facilities/phonolfactory-table.md) and [Woodworking Bench](docs/homeland/facilities/woodworking-bench.md).
 - Current record dates are refreshed on substantive edits; original creation/source dates remain in version history.
 
 ## Research navigation
