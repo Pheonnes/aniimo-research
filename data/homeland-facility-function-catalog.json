@@ -1860,7 +1860,7 @@
       "Available grid supply is sufficient"
     ],
     "source_url": "https://dailyaniimo.com/homeland/facilities/crackle-generator",
-    "status": "PROVISIONAL"
+    "status": "PARTIALLY VERIFIED"
   },
   "personality_bonus": {
     "effect_reported": "+20% work efficiency for a matching personality letter, applied once to a worker standing in a facility carrying that letter; does not replace job ability and is not an item-yield bonus.",
@@ -1915,7 +1915,7 @@
       "Crackle Generator + Crackle Power Pole"
     ],
     "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
-    "status": "PROVISIONAL"
+    "status": "PARTIALLY VERIFIED"
   },
   "environment_rule_inventory": {
     "source_url": "https://www.aniimoverse.com/guides/homeland",
