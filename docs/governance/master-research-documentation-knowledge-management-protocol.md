@@ -3,12 +3,12 @@
 > **Governing core objective — user-adopted 2026-12-02**  
 > This protocol is a binding operating objective for the entire Aniimo project and all research subjects. The goal is a comprehensive, accurate, organized and maintainable knowledge foundation—not an accumulation of disconnected research. Every finding must be verified to the available evidence, classified, documented, filed in the correct subject/subsubject, linked to its evidence and related records, audited, and reflected in the controlled roadmap. A research objective advances only through the defined lifecycle and completion gates. Unresolved matters remain explicitly open. After each audited completion, update the foundation, catalogues and progress register, then define and begin the next dependency-driven objective.  
 >  
-> **Platform roles:** GitHub is the canonical version-controlled documentation and change history; Notion is the structured foundation and progress workspace; Dropbox is the supporting document and evidence archive. Each successful update must be verified; failed synchronization must be reported as unsynced.  
+> **Platform roles (effective 2026-12-03):** Dropbox Research Library is the authoritative permanent Aniimo knowledge foundation, narrative documentation, evidence archive and audit history. GitHub is the version-controlled repository for structured datasets, schemas, code, scripts and technical artifacts; it is not a competing project-wide narrative foundation. Notion is fully retired and must not be accessed, updated, searched, synchronized or treated as an active dependency. Historical Notion-derived material already preserved in Dropbox remains archival evidence only. Verify every Dropbox/GitHub write by read-back; report failed writes as UNSYNCED.  
 >  
 > **Current-chat/project operation:** Continue routine authorized research without requiring repeated “continue” approvals. Work in manageable sections; pause collection to document, classify, file, synchronize and audit before progressing. Do not claim background execution or platform changes that have not occurred.
 
 **Document type:** Project governance / authoritative operating standard  
-**Status:** ACTIVE  
+**Status:** ACTIVE — platform authority corrected 2026-12-03  
 **Effective date:** 2026-12-02  
 **Applies to:** All Aniimo research foundations, subpages, catalogues, records and connected-platform synchronization.
 
@@ -155,11 +155,11 @@ Maintain one appropriate active objective unless a genuine dependency requires p
 
 ## 9. Cross-platform responsibilities
 
-- **GitHub:** version-controlled authoritative research documentation, structured records, technical references, change history and navigation.
-- **Notion:** structured foundation workspace, subpages, catalogues, research records and progress tracking.
-- **Dropbox:** supporting documents, source materials, evidence archives and research assets.
+- **Dropbox:** authoritative permanent Aniimo foundation, narrative research documentation, canonical subject records, source/evidence archive, migration records, synchronization index and audit history.
+- **GitHub:** structured research infrastructure, machine-readable datasets, schemas, validation rules, code, scripts, technical documentation and version history.
+- **Notion:** RETIRED. No active research, browsing, updates, synchronization or dependency. Retained Notion-derived snapshots in Dropbox are historical evidence only.
 
-Avoid competing authoritative copies. GitHub is the canonical version-controlled text/documentation record; Notion is the navigable workspace and status view; Dropbox is the supporting evidence/archive layer. Synchronize meaningful changes where connected and authorized. Verify every write by readback or returned confirmation. Record failed or incomplete synchronization; never claim an update that did not succeed.
+Dropbox is the canonical permanent narrative knowledge foundation. GitHub is authoritative for its version-controlled structured data and technical artifacts, not a competing narrative master. Keep each record in its designated primary destination and link across platforms rather than creating competing copies. Synchronize only where the record has a legitimate counterpart: Dropbox foundation documents and GitHub structured/technical artifacts. Notion is retired and excluded from all active workflows. Verify every write by read-back; record failed or incomplete synchronization as UNSYNCED.
 
 ## 10. Continuous operating rules
 
@@ -192,8 +192,9 @@ Every research objective must contribute to the authoritative foundation. Every 
 - Homeland source ingestion: AniimoTools 0/468 rows formally ingested; Aniimo Camp 0/385 rows formally ingested. The 83-row net difference has been localized by facility, but identity-level crosswalk and ingestion remain open.
 - RV upgrade costs: RV20→21 and RV21→22 Microcrystalline Ore Plate values remain DISPUTED across source families; require authoritative client evidence before selecting a value.
 - Build 4047363: version-history record; four facility-attribution corrections are cross-referenced to Homeland, with prior attributions retained as historical.
-- Notion: hub updated with links to the eleven indexes. Creating separate foundation child pages was blocked by workspace block allowance; no claim of child-page creation is made.
-- Dropbox: foundation filing index exists; protocol copy is to be added below this governance record.
+- Notion: RETIRED on 2026-12-03; no active workspace, source, synchronization target or dependency. Any preserved Notion-derived material is historical only.
+- Dropbox: authoritative foundation and evidence archive; maintain the permanent narrative protocol, subject records, synchronization index and audit trail here.
+- GitHub: maintain structured data, schemas, validation, code and technical documentation; link to Dropbox canonical narrative records where appropriate.
 
 ## 14. Current roadmap — aligned to the Master Research Register
 
