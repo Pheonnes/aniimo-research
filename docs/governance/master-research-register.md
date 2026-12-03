@@ -5,7 +5,7 @@
 **Last reviewed:** 2026-12-03  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** Latest recursive GitHub tree audit (2026-12-03): 162 tracked files (160 Markdown, two non-Markdown support files); tree response not truncated. GOV-001 filing audit remains COMPLETED. Relative Markdown link re-audit pending after the new migration records.
+**Filing inventory:** Latest recursive GitHub tree audit (2026-12-03): 163 tracked files (161 Markdown, two non-Markdown support files); tree response not truncated. GOV-001 filing audit remains COMPLETED. Relative Markdown link re-audit pending after new migration records.
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
@@ -178,9 +178,20 @@
 ## Notion retirement and migration checkpoint — 2026-12-03
 
 - Notion is now a read-only migration source pending retirement. No Notion pages/databases have been deleted, archived or modified as part of this retirement work.
-- Preserved eight major Notion source pages as segmented Dropbox Paper snapshots: Complete Aniimo Encyclopedia; Aniimo Form Records schema; Magical Wonder Night; Currency Catalog; Aniimo Research Reference Ledger; HPF-1A milestone; Homeland Recipes & Products; Homeland Facilities Catalog. Full source-page and linked-child inventory remains open.
+- Preserved 17 major Notion source pages as segmented Dropbox Paper snapshots, including the Hub, Encyclopedia, Form Records, Skills/Traits, Research Architecture, Infrastructure Plan, Currency Catalog, Research Reference Ledger, Magical Wonder Night, HPF-1A, Homeland Master Database, Facility Index, Recipes & Products, Facilities Catalog, Individual Records, Currencies & Resource Economy and Patch Impact. All 17 fetches were non-truncated with zero unknown blocks and zero stable file-block attachment references. This is limited to those 17 pages; linked child pages, databases and attachments elsewhere remain open.
 - Currentness audits: Magical Wonder Night reward and crop timer remain unresolved; Currency Catalog base catch-report Credits updated from the obsolete 1,200 to officially announced 1,600; HPF-1A latest source-row gap is 83/83 localized. Full recipe ingestion remains 0/468 Tools rows and 0/385 Camp rows; live-client validation remains open.
 - Updated GitHub HPF-1A milestone and added [HPF-1A Notion migration reconciliation](../homeland/foundations/hpf-1a-notion-migration-reconciliation-2026-12-03.md). Added [Currency Catalog currentness audit](../items-economy/currency-catalog-currentness-audit-2026-12-03.md).
 - Dropbox preserves the full source snapshots and audit records; GitHub remains the permanent canonical documentation foundation. The Dropbox Current Sync Index records the preservation paths and revisions.
 - Overall foundation completion remains NOT CALIBRATED. Historical 85% figures in Notion/older HPF-1A checkpoints are not current.
 - Notion retirement remains BLOCKED until all pages, databases, child pages and attachments are inventoried, all unique content is reconciled, final destinations are read back, and a final omissions audit is complete.
+
+
+## Expanded Notion discovery and preservation checkpoint — 2026-12-03
+
+- Notion sidebar listing: one top-level private page (Aniimo Research & Optimization Hub); zero shared top-level pages. The Hub contains 43 explicit outbound Notion page links.
+- Latest 12-query search inventory: 149 unique page IDs. An earlier broader run returned 163 unique IDs. The 14-page discrepancy is unresolved because searches are relevance-ranked and capped at 50 results. Neither number is a complete workspace inventory.
+- [Notion Discovered Page Inventory](https://www.dropbox.com/scl/fi/31tzd1m72od4vb840kzzq/Notion-Discovered-Page-Inventory-Aniimo-2026-12-03.paper?rlkey=dtak50b9tsed8m1w99rj84ahz&dl=0) records the search coverage and page IDs. [Snapshot completeness and attachment audit](https://www.dropbox.com/scl/fi/da0ta2oq6ba0zd63hp3s9/Notion-Source-Snapshot-Completeness-Attachment-Audit-2026-12-03.paper?rlkey=3yiu3fbv5vvxb8qavx7lpp5lr&dl=0) verifies 17 major pages are fetch-complete, with no unknown blocks or file-block refs in those pages only.
+- Added [Full-Lifecycle Architecture migration audit](../progression/full-lifecycle-architecture-notion-migration-audit-2026-12-03.md). Current 26 November story gates are already present in GitHub; the large Notion architecture remains only partially reconciled.
+- Dropbox audits also record the infrastructure plan's obsolete Notion platform role and old GitHub 403 blocker. Current roles are GitHub canonical foundation, Dropbox source/evidence archive, and Notion read-only migration source pending retirement.
+- GitHub recursive tree refreshed again: 163 tracked files (161 Markdown, two support files), response not truncated. Relative Markdown link audit remains pending.
+- Notion retirement remains BLOCKED. No deletion, archive or page alteration has been performed.
