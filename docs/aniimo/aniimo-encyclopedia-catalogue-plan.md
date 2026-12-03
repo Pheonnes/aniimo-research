@@ -290,3 +290,8 @@ Added [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-m
 ## Initial source-native identity crosswalk — 2026-12-02
 
 Created [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md) for ten Prismana forms named in the official 2026-10-27 update notice. Initial result against the AniimoWiki 224-entry tracker: nine exact Prismana rows present; Pouchwisp Prismana absent while Pouchwisp Basic is present. AniimoPlay's 2026-11-02 Aniidex shows the parent species entries but the captured list does not expose exact Prismana variant rows; classify as BASE-IDENTITY-ONLY, not exact form match. Cross-source identity reconciliation is now AUDIT IN PROGRESS.
+
+
+## Official wiki Prismana sample validation — 2026-12-02
+
+The official Aniimo Wiki exposes dedicated pages for the ten Prismana forms named in the 2026-10-27 official update notice. Their unordered element sets match the AniimoVerse transcription; nine dual-element forms use opposite display order (official wiki added element first, AniimoVerse base element first). The Pouchwisp Prismana page exists officially but is absent from the AniimoWiki 224 tracker snapshot. See [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md). Cross-source identity reconciliation remains AUDIT IN PROGRESS.
