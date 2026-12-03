@@ -284,3 +284,14 @@ The six upstream-unverified AniimoHomeland calculator rows have been individuall
 Register: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md
 
 Last updated: 2026-12-02.
+
+
+## Final source-row reconciliation update — 2026-12-03
+
+The 23-station source-row comparison is now fully localized: **83/83 method-row differences; 0 unassigned**. The baseline remains AniimoTools 468 method rows versus Aniimo Camp 385, a net difference of 83. The complete station ledger and row identities are preserved in the [Dropbox Recipe Method Normalization & Dependency Crosswalk](https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0) and the [HPF-1A Notion migration reconciliation audit](hpf-1a-notion-migration-reconciliation-2026-12-03.md).
+
+This closes source-row gap localization only. Formal structured ingestion remains **0/468 AniimoTools rows and 0/385 Aniimo Camp rows**. Live-client validation remains open. Symmetric identity conflicts (Simmering Pot 4 method rows, Pickling Jar 6, Claw Game Cooker 4) remain a separate axis and are not included in the 83. Gate B facility scope is complete, but cross-cutting Gate B acceptance remains open; HPF-1C remains 1/5 fully closed gates.
+
+The former 26/83, 52/83, 65/83 and 77/83 checkpoints remain historical intermediate states and are superseded by 83/83. The former 85% overall-foundation estimate is historical only; the current Master Research Register sets overall foundation completion to **NOT CALIBRATED**. Do not use 85% as a current project-completion figure.
+
+Last updated: 2026-12-03.
