@@ -53,3 +53,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 10](detailed-multi-form-records-batch-10.md) — 12 individual form rows for Tromber, Tubster, Waleetle and Wisptis; cumulative detailed progress 157/225 rows across 40/74 species. Preserves the Waleetle Earth/Dark Prismana and Wisptis Dark/Fire Highland element pairs.
 
 - [Detailed Multi-Form Records — Batch 11](detailed-multi-form-records-batch-11.md) — 8 individual form rows for Baleetle, Bolty, Bonesky and Bouldus; cumulative detailed progress 165/225 rows across 44/74 species. Separates morphology counts from branching evolution-family totals.
+
+- [Detailed Multi-Form Records — Batch 12](detailed-multi-form-records-batch-12.md) — 8 individual form rows for Coraliz, Dewlop, Dewple and Ekrim; cumulative detailed progress 173/225 rows across 48/74 species. Records the AniimoWiki tracker omission of Dewlop/Dewple Waterfall forms as a source coverage gap.
