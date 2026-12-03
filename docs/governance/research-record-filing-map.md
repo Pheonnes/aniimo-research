@@ -376,3 +376,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Recorded Sparkelf's 96/98 navigation anomaly and tracker coverage gaps for Scrubbit Rainfall, Sparkelf Prismana and Susuta Nighttime.
 - Expected repository inventory: 154 tracked files / 152 Markdown files, derived from the prior 139/137 checkpoint plus fifteen new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 18 copy and index update are pending.
+
+
+## ANI-001 detailed multi-form catalogue audit — 2026-12-02
+
+- Added [Detailed Multi-Form Catalogue Audit](../aniimo/species-forms/detailed-multi-form-catalogue-audit-2026-12-02.md).
+- Internal census identity/count join: 225/225 rows, 74/74 species, zero duplicate parent/form keys, zero missing/extra species, zero per-species count mismatches; 12 Umbrabow stage values remain NOT STATED.
+- The 225-row source-census transcription subtask is DOCUMENTATION COMPLETE. Cross-source identity reconciliation is AUDIT IN PROGRESS; overall ANI-001 remains IN PROGRESS.
+- Expected repository inventory: 155 tracked files / 153 Markdown files, derived from prior 139/137 checkpoint plus fifteen batch files and one audit report. Full recursive tree refresh and repository-wide link audit remain pending.
+- Dropbox audit report copy and index update pending; Notion remains UNSYNCED due workspace block limit.
