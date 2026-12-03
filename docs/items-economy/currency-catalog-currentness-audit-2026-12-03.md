@@ -1,20 +1,20 @@
-# Currency Catalog & Acquisition Routes — Notion Migration and Currentness Audit
+# Currency Catalog & Acquisition Routes — Dropbox Currentness Audit
 
 **Audit date:** 2026-12-03  
-**Notion source:** [Currency Catalog & Acquisition Routes](https://app.notion.com/p/429201aef33581719f05d1aa25838036)  
-**Notion last edited:** 2026-12-02 06:15:23 UTC  
+**Preserved source:** Imported currency catalog snapshot retained in Dropbox as historical source evidence. Not an active Notion dependency.  
+**Source snapshot date:** 2026-12-03  
 **Dropbox source snapshot:** [Notion Source Snapshot — Currency Catalog & Acquisition Routes — 2026-12-03](https://www.dropbox.com/scl/fi/3pvy3sfph7s7ay3o5qc9b/Notion-Source-Snapshot-Currency-Catalog-Acquisition-Routes-2026-12-03.paper?rlkey=jpqsnal4de977e5fciks3rptj&dl=0)  
-**Status:** DOCUMENTATION IN PROGRESS — one outdated currency value identified and one historical season-conversion rule clarified.
+**Status:** CONTENT AUDIT IN PROGRESS — transfer is treated as complete. One superseded currency value has been identified; shop, cap, reset and event-token claims remain dated evidence pending current-client verification.
 
 ## 1. Confirmed outdated value: base catch-report Credits
 
-The Notion catalog records the ordinary catch-report reward as **1,200 Credits**. This value is superseded.
+The preserved imported catalog records the ordinary catch-report reward as **1,200 Credits**. This value is superseded.
 
 The official Aniimo Team Dev Feedback announcement dated 2026-11-25 states that the base report Credit reward is being raised from 1,200 to 1,600 to compensate for removal of the former first-try bonus. The announcement associates this change with version 1.1.2, delivered in the 2026-11-26 update.
 
 **Disposition: OUTDATED → OFFICIALLY ANNOUNCED / CURRENT PATCH VALUE 1,600 Credits.**
 
-Do not alter the other catch-report tiers based on this change. The Notion table separately lists Wild Surge 800, Alpha 8,000, Perfect 16,000, Umbral 16,000 and Prismana Form 32,000; those values were not changed by the cited announcement and remain subject to their own source/current-client checks.
+Do not alter the other catch-report tiers based on this change. The imported table separately lists Wild Surge 800, Alpha 8,000, Perfect 16,000, Umbral 16,000 and Prismana Form 32,000; those values were not changed by the cited announcement and remain subject to their own source/current-client checks.
 
 Source: Official Aniimo Team Dev Feedback, 2026-11-25: https://steamcommunity.com/app/4126040/announcements/ (Q9, base report Credit reward).
 
@@ -31,7 +31,7 @@ Source: Official Aniimo 26 November update announcement, Homeland → Special No
 
 ## 3. New and changing mode tokens
 
-The Notion page already notes that Aniimo Dash solo weekly quests were added in version 1.1.2 and provide a reliable weekly source of Racing Coins. This is an official announced change, not a Credits or Voxel Coin route. Keep Racing Coins as a separate activity token with its own source and sink.
+The imported catalog notes that Aniimo Dash solo weekly quests were added in version 1.1.2 and provide a weekly source of Racing Coins. This is an official announced change, not a Credits or Voxel Coin route. Keep Racing Coins as a separate activity token with its own source and sink.
 
 Source: Official Aniimo Team Dev Feedback, 2026-11-25, Q7: https://steamcommunity.com/app/4126040/announcements/
 
@@ -48,13 +48,13 @@ These were not fully revalidated in this pass:
 
 Keep these as source-reported values with the source's own date and inclusion scope until individually checked. A current directory listing or guide headline is not proof that an offer is currently available.
 
-## 5. Migration disposition
+## 5. Source preservation and audit disposition
 
-- The complete fetched Notion Currency Catalog page (32,384 characters) has been preserved as a segmented Dropbox Paper source snapshot.
-- The Notion page is not yet marked fully migrated. Its content contains useful economy tables and source links that still require row-level comparison.
+- The imported currency catalog is preserved in Dropbox as a segmented source snapshot; it is historical evidence, not the active canonical economy record.
+- The transfer is treated as complete. Remaining work is content reconciliation and currentness verification within Dropbox/GitHub.
 - The 1,200 Credit catch-report value is outdated and must be replaced in the canonical economy record with 1,600, retaining 1,200 as historical.
 - The seasonal currency conversion rule is preserved as a historical transition, not a permanent route.
-- Do not delete or modify the Notion page during migration.
+- Notion is retired and is not accessed, searched, updated or synchronized.
 
 ## 6. Remaining audit queue
 
@@ -62,7 +62,7 @@ Keep these as source-reported values with the source's own date and inclusion sc
 2. Check every listed currency's sources, sinks, reset schedule, cap, conversion, and expiry.
 3. Separate permanent wallets, progression materials, stamina, mode tokens, event currencies and paid currencies.
 4. Record the source date and currentness class on every value.
-5. Integrate only supported corrections into the canonical GitHub economy catalogue and update the Dropbox index.
+5. Integrate supported corrections into the canonical Dropbox economy record; use GitHub only for version-controlled structured data or technical artifacts that belong there, then update the Dropbox index.
 6. Re-read both destinations and verify the change before closing this audit.
 
 ## Sources
