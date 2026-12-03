@@ -275,3 +275,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved Whisperwake No.010 as a separate source namespace and recorded Timberline vs Mountain Woods as an unresolved taxonomy crosswalk.
 - Expected repository inventory: 143 tracked files / 141 Markdown files, derived from the prior 139/137 checkpoint plus four new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 07 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 08 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 08](../aniimo/species-forms/detailed-multi-form-records-batch-08.md): 12 rows for Helmut, Jabster, Jeburst and Magmarex.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 133/225 rows across 32/74 species.
+- Preserved Whisperwake No.026 / No.028 namespaces and Magmarex Umbrabow's unstated stage.
+- Expected repository inventory: 144 tracked files / 142 Markdown files, derived from the prior 139/137 checkpoint plus five new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 08 copy and index update are pending.
