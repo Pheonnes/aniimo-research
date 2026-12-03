@@ -69,6 +69,29 @@ Crosswalk states:
 4. Preserve category aliases (e.g. Timberline/Mountain Woods) as unresolved until shared source IDs or explicit source mappings are found.
 5. Maintain source-only and tracker-only records rather than deleting unmatched rows.
 
-## 6. Completion gate
+## 6. Umbrabow source-only sample — 12 forms
+
+All 12 Umbrabow rows in the 225-row AniimoVerse subset are present on individual AniimoVerse pages, but targeted exact-name searches of the AniimoWiki 224-entry collection tracker returned no matching “Umbrabow Form” entry for any of these parent/form pairs:
+
+| Parent Aniimo | Form | AniimoVerse individual page | Tracker exact-name search |
+| --- | --- | --- | --- |
+| Scorchhowl | Umbrabow Form | https://www.aniimoverse.com/aniilog/scorchhowl | No matching text |
+| Turbo | Umbrabow Form | https://www.aniimoverse.com/aniilog/turbo | No matching text |
+| Cornet | Umbrabow Form | https://www.aniimoverse.com/aniilog/cornet | No matching text |
+| Ignitis | Umbrabow Form | https://www.aniimoverse.com/aniilog/ignitis | No matching text |
+| Pawney | Umbrabow Form | https://www.aniimoverse.com/aniilog/pawney | No matching text |
+| Thornblade | Umbrabow Form | https://www.aniimoverse.com/aniilog/thornblade | No matching text |
+| Blazen | Umbrabow Form | https://www.aniimoverse.com/aniilog/blazen | No matching text |
+| Hexxin | Umbrabow Form | https://www.aniimoverse.com/aniilog/hexxin | No matching text |
+| Luminelle | Umbrabow Form | https://www.aniimoverse.com/aniilog/luminelle | No matching text |
+| Sherro | Umbrabow Form | https://www.aniimoverse.com/aniilog/sherro | No matching text |
+| Stellarys | Umbrabow Form | https://www.aniimoverse.com/aniilog/stellarys | No matching text |
+| Magmarex | Umbrabow Form | https://www.aniimoverse.com/aniilog/magmarex | No matching text |
+
+The individual AniimoVerse Umbrabow rows also omit their stage values; the 12 stage fields remain NOT STATED. Targeted searches on the official Aniimo Wiki domain did not surface dedicated Umbrabow pages, but search absence is not proof that no such page or game record exists.
+
+**Classification:** OBSERVED / SOURCE-ONLY in AniimoVerse; NOT FOUND in the AniimoWiki tracker exact-name search; official wiki status UNRESOLVED. Do not infer that these forms are unavailable, unreleased or invalid. Do not add a stage or element assignment from parent inheritance.
+
+## 7. Completion gate
 
 This initial 10-form official Prismana sample is documented. The full source-native identity crosswalk remains AUDIT IN PROGRESS until all source populations are matched or each mismatch is classified and evidenced.
