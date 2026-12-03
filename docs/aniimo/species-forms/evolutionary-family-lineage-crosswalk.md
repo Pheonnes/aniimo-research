@@ -117,7 +117,7 @@ The full 57-row table is preserved at the source URL and remains a separate inge
 
 ## Outstanding work
 
-- Join the 118 source family members to exact source-native IDs in the 124-entry Aniilog register.
+- Completed provisionally on 2026-12-02: the 118 family member names were exact-name matched to the 124-entry register, assigning 118 provisional family keys while preserving each register row's source-native ID. Re-audit name identity against official/client records before treating this as publisher-confirmed.
 - Reconcile the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) and the two special out-of-dex records (Lunara, Helion) against the 124-row entry register; do not force them into the 47 family groups.
 - Resolve the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) against the numbered-entry and current client records.
 - Independently capture all 47 family graphs as directed edges (parent → child), not just family member lists.
