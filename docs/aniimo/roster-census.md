@@ -1,137 +1,100 @@
 # Aniimo Roster Census & Dataset Reconciliation
 
-**Audit date:** 2026-12-01  
-**Purpose:** reconcile creature, form, skill and item counts without mixing different dataset scopes.
+**Current review:** 2026-12-02  
+**Status:** DOCUMENTATION IN PROGRESS — source scopes recorded; row-level identity reconciliation incomplete.  
+**Parent:** Aniimo Encyclopedia → Species & Forms  
+**Active objective:** [ANI-001 catalogue plan](aniimo-encyclopedia-catalogue-plan.md)
 
-## Working baseline
+## Current interpretation
 
-Use **124 source-reported Aniimo/index entries** and **277 reported form records** as the current AniimoVerse page snapshot. Do not call the 124 entries 124 evolutionary families: the visible Aniilog list spans multiple ID namespaces and includes entries that may be stages or members of shared lineages. The family count is UNKNOWN until lineage matching is complete. Keep 277 forms provisional: Aniimo Play's November 2 page describes 141 alternate forms plus 124 numbered entries (265 total indexed entries), while Daily Aniimo's October 30 page reports 118 base entries and 252 forms. These counts are not interchangeable until each source's inclusion rules and identifiers are reconciled.
+AniimoVerse's current Aniilog displays **124 Aniimo entries, 277 forms, 9 elements and a 605 skills header counter**. The visible 124-entry listing contains standard numbered IDs, a separate Whisperwake sequence and special IDs. It is therefore not yet a verified count of 124 evolutionary families. The family count remains **UNKNOWN** until the lineage crosswalk is completed.
 
-Do not call any single total a final official game total. The in-client Aniilog is the primary in-game authority for the current account/build; third-party databases are research indexes and may include inaccessible, special, combat, boss or historical variants differently.
+The AniimoVerse dedicated Skills page separately lists **355 skill definitions** (282 Combat, 53 Ultimate and 20 Innate) over five pages. Its Aniilog's 605 counter has no explained denominator in the visible page. Do not infer that 605 is the number of unique definitions or learner associations.
 
-## Source snapshots
+No source total below is treated as an official universal game total. Preserve each source's date, record type and inclusion rules.
 
-| Source | Published/rechecked snapshot | Reported scope | Reconciliation note |
+## Source snapshot register
+
+| Source | Snapshot / recheck | Reported scope | Current disposition |
 |---|---|---|---|
-| AniimoVerse Aniilog | Current page; rechecked date varies by dataset | 124 Aniimo/index entries, 277 forms, 9 elements, 605 skills header counter | Current page observation; 124 is not yet a verified family count and 605 counter semantics are unexplained |
-| AniimoVerse Game Data landing page | Re-checked 2026-08-26 | 124 Aniimo, 355 skills, 5,554 items, 72 traits | Separate landing-page snapshot; dedicated Skills page also lists 355 definitions |
-| Aniimo Play Aniidex | Updated 2026-11-02 | 124 numbered Aniimo + 141 regional/Prismana/combat forms = 265 entries | Explicitly describes alternate forms separately |
-| Daily Aniimo / Cozy Game Guides | Updated 2026-10-30 | 118 base Aniimo, 252 forms | Based on official wiki read 30 Oct; likely an earlier snapshot or different inclusion scope |
-| Aniimo Database | Last verified 2026-09-16 | 86 base entries, 120 alternate forms, 1092 skills | Explicitly limited to creatures published in its official-wiki source; not a complete live roster count |
-| Aniimo.run | Current indexed page | 98 base Aniimo, 235 all forms, 277 unique skill names, 56 traits | Stored reference snapshot; not live availability counts |
-| Aniimo Index | Current indexed page | 227 Aniimo, 338 skills, 2,543 items | Count scope appears to include a broader creature/map index; do not merge without row-level audit |
+| AniimoVerse Aniilog | Current crawl 2026-12-02 | 124 Aniimo entries; 277 forms; 9 elements; 605 skills header counter | OBSERVED page counters. 124 is an entry count, not a verified family count. 605 denominator UNKNOWN. |
+| AniimoVerse dedicated Skills | Checked 2026-12-02 | 355 definitions over 5 pages: 282 Combat, 53 Ultimate, 20 Innate | OBSERVED dedicated definition catalogue; use as the 355-row ingestion baseline, not as an official universal total. |
+| AniimoVerse dedicated Traits | Checked 2026-12-02 | 72 definitions: 44 shared, 28 exclusive | OBSERVED dedicated trait catalogue; row-level ingestion remains open. |
+| AniimoVerse Game Data landing page | Rechecked 2026-08-26 | 124 Aniimo; 355 skills; 5,554 items; 72 traits | Older provider snapshot; same 355 skill headline as dedicated Skills page. |
+| Aniimo Play Aniidex | Updated 2026-11-02 | 124 numbered entries +141 alternate forms =265 indexed entries | Source-specific inclusion model; row-level crosswalk pending. |
+| Cozy Game Guides | Updated 2026-10-30 | 118 base Aniimo; 252 forms (104 regional +30 Prismana) | Earlier snapshot; retain as historical comparison. |
+| Aniimo Database | Verified 2026-09-16 | 86 base entries; 120 alternate forms; 1,092 skills (source-reported) | Historical limited snapshot; skill denominator and coverage need verification. |
+| Aniimo.run | Current indexed page; stored snapshot | 98 base; 235 all-form records; 277 unique skill names; 56 traits | Stored reference snapshot; page states counts are not live availability counts. |
+| Aniimo Index | Current indexed page; date not stated | 227 Aniimo; 338 skills; 2,543 items | Broad index count; inclusion scope and snapshot date unresolved. |
+| Beskor | Current crawl 2026-12-02 | 122 Aniimo; 4,664 items; 1,727 quests; 206 talents | Secondary database count; inclusion rules not stated in landing summary. |
 
-## Why counts differ
+## Why source totals differ
 
-Likely causes to test, not assume:
-- Update timing: the sources were crawled or refreshed on different dates.
-- Species versus form: one source may count numbered species, another may count every form as a separate record.
-- Regional, Prismana, Sparkling, Shadow, Alpha/Omega, combat and boss forms may be included or excluded differently.
-- Evolution stages may be counted as separate Aniimo records in one index and one family in another.
-- Skills may count unique names, per-form learnable skills, combat skills only, innate skills, passives or separate skill variants.
-- Some sources may include unreleased, historical, inaccessible or placeholder records.
-- Data import methods may duplicate the same form under different aliases or regional labels.
+Test these explanations against row identities; do not assume them:
+- Different snapshot dates and patch/build coverage.
+- Numbered entry versus evolutionary family versus form record.
+- Evolution stages counted separately in one dataset and grouped as a family in another.
+- Regional, Prismana, Sparkling, Shadow/Umbral, Alpha/Omega, combat, boss, special and temporary forms included differently.
+- Unreleased, inaccessible, historical, placeholder or client-file records included differently.
+- Skills counted as unique definitions, learner associations, form variants, innate skills, Ultimate skills, passive traits or duplicate aliases.
+- Different source data import methods and source-native identifiers.
+
+## Canonical counting rules
+
+Maintain these as separate totals:
+1. Source-listed Aniimo entries.
+2. Verified evolutionary families/lineages.
+3. Form records, separated by form class.
+4. Mutable states that are not independently indexed forms.
+5. Unique skill definitions by class.
+6. Per-form skill learner associations.
+7. Skill variants and overrides.
+8. Trait definitions.
+9. Per-form trait associations.
+10. Unreleased/client-file discoveries.
+
+Never add these categories into one headline total unless a source explicitly defines that aggregate.
 
 ## Canonical record model
 
-Every canonical species should have a stable record with:
-- Aniimo number / canonical family key
-- Display name and aliases
-- Classification, rarity and evolution line
-- Base element(s), role and stage
-- Base stats and stat-growth source
-- Acquisition status: obtainable, limited, inaccessible, upcoming, historical or unknown
-- First-seen / last-verified game version
+- **Entry record:** source-native ID/namespace, exact source label, source group, stage/role labels, source URL/date and evidence class.
+- **Family record:** project family key, evidenced lineage members, branching and source evidence.
+- **Form record:** form key, parent family key, form class, region, element(s), stats, skills, traits, habitat, acquisition, availability and build.
+- **State record:** mutable state, trigger/requirements, affected attributes and relation to form record.
+- **Skill definition:** unique skill key and exact effect/parameter record.
+- **Learner association:** form key + skill key, stored separately from skill definitions.
 
-Every form should be a linked child record with:
-- Form key and parent family key
-- Form label and classification
-- Element(s), stats, traits and skills where different
-- Habitat / acquisition / unlock condition
-- Availability window and region
-- Evidence type, source date and build
-- Difference summary against base form
+The 124-entry AniimoVerse source transcription is in [Aniilog Numbered-Entry Register](species-forms/numbered-entry-register.md). Family keys are intentionally unresolved there.
 
-Skill totals must be maintained as separate counts:
-1. Unique skill definitions.
-2. Combat skill definitions.
-3. Innate / field skill definitions.
-4. Passive traits.
-5. Per-form skill-learning associations.
-6. Skill variants or upgraded descriptions.
+## Cross-foundation links
 
-Do not add these categories together into a single “total skills” figure unless the source explicitly defines that aggregate.
+- Combat damage, role and matchup interpretation: [Combat → Elemental Matchup Matrix](../combat/elemental-matchup-matrix.md).
+- Homeland work abilities: Homeland workforce and facility records; do not duplicate those records here.
+- Mobility, traversal and capture: Acquisition & Cross-Foundation Links subpage.
+- Held Items: Items & Economy → Held Items; no species catalogue duplication.
 
-## Reconciliation workflow
+## Outstanding reconciliation work
 
-1. Export or transcribe each source's complete numbered roster and form list.
-2. Match species by stable Aniilog number and canonical name, not just display-name text.
-3. Match forms by parent family + form label + element/stat/skill signature.
-4. Record unmatched, duplicate, historical and inaccessible entries in separate buckets.
-5. Compare skill definitions separately from creature-to-skill relationships.
-6. Record source snapshot and version; do not overwrite older counts.
-7. Use the live Aniilog to settle current account-visible names and availability; use official patch announcements for newly released content timing.
-8. Recalculate totals from normalized records only after duplicate and inclusion rules are documented.
+- Match all source-native roster entries by ID, namespace and exact label.
+- Build the evolutionary family/lineage crosswalk; determine which source entries are stages of the same lineage.
+- Match all 277 AniimoVerse form records against Aniimo Play's 141 alternate records and the historical 252/235 scopes.
+- Classify released, regional, Prismana, special/combat/boss, mutable state, unreleased portrait-only and historical records.
+- Capture all 355 skill definitions and separate their learner associations and variants.
+- Determine the 605 Aniilog counter's meaning from a documented schema or row-level export.
+- Reconcile trait definitions and per-form trait associations.
+- Verify current availability and patch-sensitive values in the current client.
 
 ## Sources
 
-- [AniimoVerse Aniilog / database](https://www.aniimoverse.com/database) — 124 Aniimo, 355 skills and 5,554 items on the landing page, re-checked 2026-08-26; its Aniilog dataset reports a different forms/skills summary.
-- [Aniimo Play Aniidex](https://aniimoplay.com/aniidex) — 124 numbered entries plus 141 alternate forms; updated 2026-11-02.
-- [Daily Aniimo / Cozy Game Guides Aniilog](https://cozygameguides.com/aniimo/aniilog/) — 118 base entries and 252 forms; updated 2026-10-30.
-- [Aniimo Database](https://aniimodatabase.com/) — 86 base entries and 120 alternate forms; last verified 2026-09-16.
-- [Aniimo.run creature index](https://aniimo.run/aniimo) — 98 base entries and 235 all-form records.
-- [Aniimo Index](https://aniimoindex.com/) — broad indexed roster and map database.
+- [AniimoVerse Aniilog](https://www.aniimoverse.com/aniilog) — current 124 /277 /9 /605 page counters.
+- [AniimoVerse Game Data](https://www.aniimoverse.com/database) — 124 /355 /5,554; 72 traits; rechecked 2026-08-26.
+- [AniimoVerse Skills](https://www.aniimoverse.com/skills) — 355 dedicated definitions; five pages.
+- [AniimoVerse Traits](https://www.aniimoverse.com/traits) — 72 definitions; 44 shared /28 exclusive.
+- [AniimoVerse About](https://www.aniimoverse.com/about) — source provenance and independent fan-project status.
+- [Aniimo Play Aniidex](https://aniimoplay.com/aniidex) — 124 numbered +141 alternate entries; updated 2026-11-02.
+- [Cozy Game Guides Aniilog](https://cozygameguides.com/aniimo/aniilog/) — 118 /252; updated 2026-10-30.
+- [Aniimo.run](https://aniimo.run/aniimo) — 98 /235 stored reference snapshot.
+- [Aniimo Database](https://aniimodatabase.com/) — 86 /120 historical snapshot, verified 2026-09-16.
+- [Beskor Aniilog](https://www.aniimo.gg/aniilog/) — current secondary database index.
 
-**Status:** source-specific entry/form observations recorded; evolutionary family count and full row-level reconciliation remain open. See [ANI-001 catalogue plan](aniimo-encyclopedia-catalogue-plan.md) and [Aniilog numbered-entry register](species-forms/numbered-entry-register.md).
-
-
-## Fresh roster and matchup audit — 2026-12-01
-
-### Current crawl recheck
-
-The AniimoVerse Aniilog page crawled on 2026-12-01 still advertises **124 numbered Aniimo, 277 forms, 9 elements and 605 skills**. The separately indexed AniimoVerse Game Data landing page still advertises **124 Aniimo, 355 skills, 5,554 items, 72 traits (28 exclusive)** and a recheck date of 2026-08-26. The 605 vs 355 skill discrepancy is therefore still present across the provider's own surfaces. It is not safe to treat either as a deduplicated count of distinct skill definitions until the data schema is compared row by row.
-
-Cozy Game Guides' 30 Oct snapshot remains 118 base Aniimo / 252 forms. Its roster is explicitly based on the official wiki as read on 30 Oct and includes 104 regional plus 30 Prismana forms. Keep it as an earlier independent comparison, not a correction to the 124/277 index.
-
-### Elemental matchup baseline
-
-AniimoVerse's Type Chart lists all 81 attacker/defender pairs across Fire, Water, Grass, Lightning, Ice, Earth, Wind, Light and Dark. It reports ×1.6 super-effective, ×1.0 neutral and ×0.625 resisted, with no immunities; same-element attacks are resisted except Dark vs Dark, which is neutral. It also reports 17 dual-type Aniimo and states that both matchup multipliers are multiplied together. Full matrix and calculated examples are in `docs/combat/elemental-matchup-matrix.md`.
-
-The chart page says it was verified 10 Aug 2026. Treat the matrix as a community-source transcription with medium-high confidence, not as a fresh live-client test. Dual-type multiplication is a medium-confidence source claim pending client damage checks.
-
-### Form roster note
-
-The AniimoVerse chart's any-element census reports counts by element that include primary and secondary typing; those counts overlap for dual-element Aniimo and must not be summed as unique species. Form typing must be stored on each form record, not inferred from a species' base form.
-
-### Outstanding reconciliation tasks
-
-- [ ] Export/match all 124 AniimoVerse numbered entries against the official Aniilog and the 118-entry Cozy snapshot.
-- [ ] Match all 277 AniimoVerse form records to regional, Prismana, special and combat/boss classifications.
-- [ ] Reconcile the 605 Aniilog skill headline against the 355 distinct-skill index (282 Combat, 53 Ultimate, 20 Innate); separate skill definitions from learner associations and form variants.
-- [ ] Reconcile dual-type roster membership at form level and validate product-of-matchups behavior in the client.
-- [ ] Capture current live-client type multiplier tests with same Aniimo/skill/target and defense conditions, including a dual-type defender.
-
-### Sources
-
-- [AniimoVerse Aniilog](https://www.aniimoverse.com/aniilog) — current crawl: 124 / 277 / 9 / 605.
-- [AniimoVerse Game Data](https://www.aniimoverse.com/database) — 124 / 355 / 5,554; 72 traits; page states rechecked 2026-08-26.
-- [AniimoVerse Type Chart](https://www.aniimoverse.com/type-chart) — 81 matchups; chart page verified 2026-08-10.
-- [Cozy Game Guides Aniilog](https://cozygameguides.com/aniimo/aniilog/) — 118 / 252; updated 2026-10-30.
-
-
-## Current source recheck — 2026-12-02
-
-The AniimoVerse Aniilog page currently advertises 124 Aniimo, 277 forms, 9 elements and 605 skills. Its tier-board page, updated 1 Dec 2026, independently describes 277 votable forms representing 124 Aniimo. This supports treating 124/277 as a current AniimoVerse index scope, but it does not settle whether 277 means all form listings inclusive of base forms or a count of alternate forms. The separate AniimoVerse Game Data landing page still reports 355 skills (282 Combat, 53 Ultimate, 20 Innate) and says it was rechecked 26 Aug 2026. The 605 vs 355 skill discrepancy remains unresolved.
-
-Aniimo Play's Aniidex continues to state 124 numbered entries plus 141 regional/Prismana/combat forms = 265 entries, updated 2 Nov 2026. This is not arithmetically reconcilable with AniimoVerse's 277 without row-level inclusion and identity matching. Keep both as source-specific observations.
-
-Newly checked comparison: Aniimo.run explicitly describes 98 base /235 all-form records as a stored reference snapshot, and includes client-file portraits whose availability is unconfirmed. This is not a live release roster and must not be used to subtract or challenge the current 124-family baseline.
-
-### Updated source references
-- AniimoVerse Aniilog (current crawl, 2026-12-02): https://www.aniimoverse.com/aniilog — 124 /277 /9 /605.
-- AniimoVerse tier board (updated 2026-12-01): https://www.aniimoverse.com/tier-list — 277 votable forms across 124 Aniimo.
-- AniimoVerse Game Data (rechecked 2026-08-26): https://www.aniimoverse.com/database — 124 /355 /5,554; 72 traits.
-- Aniimo Play Aniidex (updated 2026-11-02): https://aniimoplay.com/aniidex — 124 numbered +141 alternate =265 entries.
-- Aniimo.run stored reference: https://aniimo.run/aniimo — 98 base /235 all forms; availability of client-file portraits unconfirmed.
-
-**Disposition:** source count claims remain CORROBORATED as reports of what each index displays, but the universal roster/form total and skill total remain DISPUTED/UNKNOWN pending row-level reconciliation. Do not mark the canonical census complete.
+**Completion rule:** Do not mark the census complete until row-level identities, lineage links, form classes and source-specific counting rules have been reconciled.
