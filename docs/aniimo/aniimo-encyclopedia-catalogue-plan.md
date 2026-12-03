@@ -300,3 +300,8 @@ The official Aniimo Wiki exposes dedicated pages for the ten Prismana forms name
 ## Known tracker coverage gaps — 2026-12-02
 
 Targeted crosswalk checks have identified 22 AniimoVerse form rows without exact matches in the AniimoWiki 224-entry tracker: ten non-Umbrabow variants (Pouchwisp Prismana; Dewlop/Dewple Waterfall; Budsquire Towerwood; Helgon/Helmwhelp/Hummin Mountain; Scrubbit Rainfall; Sparkelf Prismana; Susuta Nighttime) plus 12 Umbrabow forms. This list is non-exhaustive and does not establish unavailability. See [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md). Full 225-row source reconciliation remains AUDIT IN PROGRESS.
+
+
+## Morphology count-level reconciliation — 2026-12-02
+
+AniimoVerse's 151 alternate forms vs AniimoPlay's 141 can be reconciled at category-count level: AniimoPlay omits the 12 Umbrabow category entries but lists two more Prismana variants (37 vs 35), yielding 151 −12 +2 =141. The 277 vs265 full-roster difference is also 12, matching Umbrabow's count. Timberline/Mountain Woods and Flowerfield/Sea of Flowers are provisional aliases; Rainfall8 vs Rainfall2+Rainstorm6 is a provisional split. AniimoPlay's own 0/261 collection counter vs 265 headline is a separate four-entry internal discrepancy. This is a strong count-level hypothesis, not row-level proof; exact identities remain AUDIT IN PROGRESS. See [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md).
