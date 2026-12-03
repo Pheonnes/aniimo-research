@@ -1,0 +1,110 @@
+# Detailed Multi-Form Catalogue Audit — 2026-12-02
+
+**Parent:** Aniimo Foundation → Aniimo Encyclopedia → Species & Forms → Catalogue Audits  
+**Audit status:** AUDIT IN PROGRESS  
+**Evidence class:** OBSERVED audit of the project's own transcribed secondary-source records; not publisher-certified or live-client verified.  
+**Audit date:** 2026-12-02  
+**Canonical scope:** [Multi-Form Species & Morphology Census](multi-form-species-and-morphology-census.md) and [Detailed Form Record Batches 01–18](README.md).
+
+## 1. Audit scope
+
+Audit the 225 individual form rows transcribed from AniimoVerse individual Aniilog pages for the 74-species multi-form census. Checks performed:
+
+- row count by batch;
+- unique species coverage;
+- join against the 74-species census;
+- expected total forms per species versus transcribed rows;
+- duplicate identity key detection using Parent Aniimo + exact form label;
+- missing/extra species detection;
+- explicit handling of source-omitted stage labels.
+
+This audit does not yet establish publisher accuracy, current-client availability, complete source-native IDs, or equivalence with the separate 224-form collection tracker and 277-form AniimoVerse headline.
+
+## 2. Results
+
+<badge>PASS — census identity/count join</badge>
+
+| Check | Result | Outcome |
+| --- | ---: | --- |
+| Individual form rows parsed | 225 | PASS |
+| Expected rows in source census | 225 | PASS |
+| Unique species represented | 74 | PASS |
+| Expected census species | 74 | PASS |
+| Species missing from transcription | 0 | PASS |
+| Species not in census | 0 | PASS |
+| Duplicate Parent Aniimo + exact form label keys | 0 | PASS |
+| Species whose transcribed row count differs from census total | 0 | PASS |
+| Form rows with non-empty source evidence URL | 225 | PASS |
+| Form rows with stage explicitly NOT STATED | 12 | PASS — source omission preserved |
+
+**Interpretation:** all 225 transcribed rows join to the 74 species in the census; every species has exactly the number of rows stated in that census; no duplicate parent/form identity key or missing/extra species was detected in the current 18 batch files.
+
+## 3. Batch row counts
+
+| Batch | Rows | Scope |
+| --- | ---: | --- |
+| 01 | 26 | Iris, Irisal, Scorchhowl, Turbo |
+| 02 | 20 | Cornet, Ignitis, Pawney, Thornblade |
+| 03 | 16 | Blazen, Budclaw, Flamerion, Flutternym |
+| 04 | 16 | Glacy, Gracewing, Hexxin, Luminelle |
+| 05 | 16 | Nimbi, Pomawk, Pomegg, Sherro |
+| 06 | 15 | Shrubclaw, Sparki, Stellarys, Chirpi |
+| 07 | 12 | Emberpup, Flameruff, Glameep, Glynsera |
+| 08 | 12 | Helmut, Jabster, Jeburst, Magmarex |
+| 09 | 12 | Panpanta, Pranky, Rookey, Skippy |
+| 10 | 12 | Tromber, Tubster, Waleetle, Wisptis |
+| 11 | 8 | Baleetle, Bolty, Bonesky, Bouldus |
+| 12 | 8 | Coraliz, Dewlop, Dewple, Ekrim |
+| 13 | 8 | Fenmane, Fenrier, Fulmintis, Gachapus |
+| 14 | 8 | Budsquire backfill, Grizbo, Helgon, Helmwhelp |
+| 15 | 8 | Hummin, Hypnyto, Infergon, Inferlupa |
+| 16 | 8 | Jawling, Jeglid, Melloblum, Piopiota |
+| 17 | 8 | Popota, Pouchwisp, Reefish, Royalby |
+| 18 | 12 | Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin, Whirlbite |
+| **Total** | **225** | **74 species** |
+
+## 4. Source-omitted stage values
+
+The 12 form rows below do not state a stage in the individual source form-row text. They remain NOT STATED; no stage was inherited from the parent species:
+
+- Scorchhowl — Umbrabow
+- Turbo — Umbrabow
+- Cornet — Umbrabow
+- Ignitis — Umbrabow
+- Pawney — Umbrabow
+- Thornblade — Umbrabow
+- Blazen — Umbrabow
+- Hexxin — Umbrabow
+- Luminelle — Umbrabow
+- Sherro — Umbrabow
+- Stellarys — Umbrabow
+- Magmarex — Umbrabow
+
+## 5. Census backfill and corrections preserved
+
+The row-level join caught Budsquire (census position 45) missing from Batches 01–13. Batch 14 added its Basic and Towerwood rows. The earlier unique-species count of 52/74 was numerically correct but did not imply contiguous census coverage. The missing row is now filled; the current 74/74 join has no missing species.
+
+Batches 12 and 13 were clarified as capture-queue batches rather than consecutive census ranges because the Budsquire gap was discovered later. Historical batches remain preserved; no records were silently overwritten.
+
+## 6. Outstanding audit items
+
+The census join passes, but the broader catalogue is not yet complete. Remaining work:
+
+1. Join the 225 records against AniimoWiki's 224-entry collection tracker by exact parent/form identity.
+2. Join against AniimoGuide's 141 alternate-form list, preserving the distinction between alternate forms and other morphology categories.
+3. Reconcile the 225-row subset against AniimoVerse's 277-form headline and identify the additional 52 forms or scope differences.
+4. Investigate seven individual Aniilog pages showing /98 navigation while the landing page advertises 124 entries (Sparki, Pranky, Grizbo, Helgon, Helmwhelp, Reefish, Sparkelf).
+5. Resolve known collection-tracker omissions and source-specific naming differences (e.g. Timberline/Mountain Woods, Waterfall forms, Rainfall/Nighttime/Prismana coverage).
+6. Assign stable project form keys and record source-native IDs/namespace prefixes where available.
+7. Verify elements, stages, form availability and form-change requirements against authoritative primary data or the current game client.
+8. Audit all row-level source descriptions for transcription accuracy and publication/update dates.
+
+## 7. Status and next objective
+
+**Subtask — 225-row source-census transcription:** DOCUMENTATION COMPLETE; census join PASS.
+
+**Subtask — cross-source identity reconciliation:** QUEUED / next active audit.
+
+**Overall ANI-001 — Aniimo Encyclopedia canonical catalogues:** IN PROGRESS.
+
+The next objective is a source-native identity crosswalk that joins each parent/form pair to the 224 tracker, the 141 alternate-form list and the full 277-form inventory without conflating regional, weather, Prismana, Umbrabow or other categories. Only after this join and discrepancy review can the 225-row subset be considered fully audited.
