@@ -54,3 +54,10 @@ The December 10 Season 2 announcement previews new content. Do not record any un
 - [AniimoTools update timeline](https://aniimotools.dev/patch-notes/); November 13 Voxel Coin cap notice and November 25 development feedback summary of Racing Coins.
 
 **Open verification:** inspect the full November 13 Voxel Coin cap notice; confirm current Primegy cap/regeneration, Glimmer shop prices and daily reward limits; identify exact current Part II stamp name and expiry; catalogue all activity tokens with their current sinks and reset clocks.
+
+
+## 2026-12-03 correction — base catch-report Credit reward
+
+The prior imported currency snapshot lists the ordinary catch-report reward as 1,200 Credits. This is outdated. Official Aniimo Team Dev Feedback dated 2026-11-25 states that the base report reward increases from 1,200 to **1,600 Credits** in version 1.1.2, delivered with the 2026-11-26 update. Retain 1,200 only as the historical pre-1.1.2 value. Do not infer changes to Wild Surge, Alpha, Perfect, Umbral or Prismana report tiers from this adjustment; those tiers require separate evidence.
+
+**Currentness:** OFFICIALLY ANNOUNCED for the 1.1.2 patch value; confirm in the current client if calculating exact route yield. Source: [Official Aniimo Team Dev Feedback, 2026-11-25](https://steamcommunity.com/app/4126040/announcements/) (Q9).
