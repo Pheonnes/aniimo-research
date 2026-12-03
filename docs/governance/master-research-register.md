@@ -4,7 +4,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 115 tracked files enumerated; content-level audit in progress
+**Filing inventory:** 117 tracked files enumerated; content-level audit in progress
 
 ## Active objective
 
@@ -26,7 +26,7 @@
 
 ## GOV-001 inventory checkpoint — 2026-12-02
 
-- GitHub recursive tree enumerated 115 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
+- GitHub recursive tree enumerated 117 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
 - Existing paths were retained; no bulk moves or destructive deletions performed.
 - Added canonical [Homeland → RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md) subpage.
 - RV20→21 / RV21→22 plate-cost report is now canonically filed there and remains DISPUTED. Its former path is a backward-compatible navigation pointer.
