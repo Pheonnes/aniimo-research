@@ -393,3 +393,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Updated Evolution & Growth navigation and ANI-001 cross-source reconciliation. Evidence is OFFICIALLY ANNOUNCED; current-client implementation, item IDs/costs and current availability remain open.
 - Expected repository inventory: 156 tracked files / 154 Markdown files. Full recursive tree refresh and repository-wide link audit remain pending.
 - Dropbox synchronization pending; Notion remains UNSYNCED due the workspace block limit.
+
+
+## Form source snapshot matrix — 2026-12-02
+
+- Added [Form Source Snapshot & Count Matrix](../aniimo/species-forms/form-source-snapshot-matrix.md), preserving dated source scopes and reported totals across AniimoVerse, AniimoPlay/AniimoGuide, AniimoWiki, CozyGameGuides, AniimoGG, AniimoGame.wiki and Aniimo FR.
+- Recorded two unresolved count arithmetic issues: 225 subset + 50 single-form species implies 275 vs AniimoVerse's 277; AniimoPlay's 265 vs AniimoVerse's 277 differs by 12.
+- Updated Species & Forms index, cross-source reconciliation, detailed audit and ANI-001 catalogue plan.
+- Expected repository inventory: 157 tracked files / 155 Markdown files; full recursive tree refresh and repository-wide link audit remain pending.
+- Dropbox synchronization pending; Notion remains UNSYNCED due the workspace block limit.
