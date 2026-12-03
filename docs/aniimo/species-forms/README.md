@@ -67,3 +67,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 17](detailed-multi-form-records-batch-17.md) — 8 individual form rows for Popota, Pouchwisp, Reefish and Royalby; cumulative detailed progress 213/225 rows across 68/74 species. Records Reefish's 83/98 navigation anomaly and Whisperwake identifiers.
 
 - [Detailed Multi-Form Records — Batch 18](detailed-multi-form-records-batch-18.md) — 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite; completes transcription at 225/225 rows across 74/74 species. Final subset transcription now awaits row-level audit and cross-source reconciliation.
+
+- [Detailed Multi-Form Catalogue Audit — 2026-12-02](detailed-multi-form-catalogue-audit-2026-12-02.md) — 225/225 rows joined to all 74 census species; zero duplicate parent/form keys, zero missing/extra species and zero per-species count mismatches. Cross-source reconciliation remains open.
