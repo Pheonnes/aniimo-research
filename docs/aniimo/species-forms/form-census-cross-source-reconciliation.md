@@ -78,6 +78,8 @@ The official Aniimo update notice published 2026-10-27 for the 2026-10-29 mainte
 
 Classification: OFFICIALLY ANNOUNCED for the named forms and system behaviour in the notice. This does not independently verify current-client implementation, exact per-species eligibility, item quantities or current event availability. Full record: [Prismana Form-Change System](../evolution-growth/prismana-form-change-system.md). Official source: https://www.aniimo.com/pt/newslist/detail/100244 (published 2026-10-27).
 
+- **Umbrabow source-only set:** 12 Umbrabow rows are present on AniimoVerse individual pages (Scorchhowl, Turbo, Cornet, Ignitis, Pawney, Thornblade, Blazen, Hexxin, Luminelle, Sherro, Stellarys and Magmarex), but exact-name searches of the AniimoWiki 224-entry tracker found no matching Umbrabow entries. Targeted official Aniimo Wiki searches did not surface dedicated Umbrabow pages. The 12 stage fields remain NOT STATED in the AniimoVerse form rows. Status: OBSERVED / SOURCE-ONLY; official wiki status UNRESOLVED. Absence from search results does not prove in-game unavailability. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) for the complete list and page URLs.
+
 ## Unreleased / portrait-only client assets
 
 AniimoVerse's current Aniilog page separately reports 16 species and 17 alternate forms with finished compendium portraits in client files but no journal record attached, with no stats, skills or spawn data. These are not to be merged into the 124 released/source-listed Aniimo or the 277 current form headline unless the source demonstrates they are included in that count.
