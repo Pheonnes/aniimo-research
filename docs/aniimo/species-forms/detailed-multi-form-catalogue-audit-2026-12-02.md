@@ -120,6 +120,15 @@ AniimoPlay also displays a collection progress counter of 0/261 while its headli
 
 See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) for exact category counts and source definitions.
 
+## 8. Prismana source-count discrepancy — 34 / 35 / 37
+
+Prismana counts differ across three source pages:
+- AniimoVerse 225-form regional census: 35 Prismana forms.
+- AniimoVerse dedicated Prismana guide, updated 2026-09-23: 34 forms; its named list omits Sparkelf.
+- AniimoPlay Aniidex, updated 2026-11-02: 37 Prismana forms.
+
+The official Aniimo Wiki has a dedicated Irisalis Prismana page (No.10001), and the full AniimoVerse Aniilog lists Irisalis as a special/Legendary entry; Irisalis is absent from the 74-species/225-form census. It is a candidate for one of the two additional Prismana records in AniimoPlay's 37, but exact inclusion is UNVERIFIED. The second additional record remains unidentified. The source matrix and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) preserve this as an unresolved row-identity question.
+
 ## 9. Status and next objective
 
 **Subtask — 225-row source-census transcription:** DOCUMENTATION COMPLETE; census join PASS.
