@@ -45,6 +45,11 @@ RV progression; facilities; production/recipes; primary resource gathering; work
 - [`docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md`](../homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
 - [`docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md`](../homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md)
 
+## Unverified and disputed subpage
+
+- [RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md)
+- [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](../homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — DISPUTED; conditional scenarios only, pending current-client confirmation.
+
 ## Named subsubjects and filing boundaries
 
 - Open subsubject: Formal source-row ingestion: Tools 0/468; Camp 0/385
