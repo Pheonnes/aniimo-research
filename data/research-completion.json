@@ -1,6 +1,6 @@
 {
   "dataset_id": "aniimo-research-completion",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "status": "IN PROGRESS",
   "metric_policy": {
     "headline_metric": "detailed_aniimo_record_coverage",
@@ -130,5 +130,37 @@
       "evidence": "Bubbeep's 16/160 and Gachapus's conflicting 15/180 versus 14/160 snapshots remain recorded. Reefish adds 16 milestones/160 points across four goals, four research levels each granting one accessory slot, and the Epidermis Field Note (photograph a buried Reefish). No in-client capture."
     }
   ],
-  "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added."
+  "next_measurement_rule": "Recalculate after each substantive batch from repository records and explicit denominators. Do not raise the headline percentage merely because documentation pages or source links were added.",
+  "latest_checkpoint": {
+    "date": "2026-12-03",
+    "detailed_record_coverage": {
+      "numerator": 5,
+      "denominator": 265,
+      "percent": 1.89,
+      "label": "detailed-record coverage only"
+    },
+    "aniilog_index": {
+      "transcribed": 124,
+      "reported": 124,
+      "transcription_percent": 100,
+      "identity_reconciliation": "IN PROGRESS"
+    },
+    "note": "Audit confirmed five existing structured records (Coraliz, Emberpup, Bubbeep, Gachapus, Reefish); no new detailed record was added in this checkpoint, so coverage did not increase. Season 1 wrap-up and Season 2 transition remain announcement-level until post-maintenance client verification.",
+    "sources": [
+      {
+        "url": "https://www.aniimo.com/newslist/detail/100359",
+        "source_type": "official_notice",
+        "published_on": "2026-12-02",
+        "accessed_on": "2026-12-03",
+        "supports": "Season 1 closeout deadlines, reward carryover/conversion/reset rules, Season 2 start after maintenance"
+      },
+      {
+        "url": "https://www.aniimo.com/newslist/detail/100342",
+        "source_type": "official_notice",
+        "published_on": "2026-11-27",
+        "accessed_on": "2026-12-03",
+        "supports": "Season 2 launch announcement and pre-registration period"
+      }
+    ]
+  }
 }
