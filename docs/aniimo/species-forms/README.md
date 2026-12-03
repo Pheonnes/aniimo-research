@@ -27,3 +27,5 @@ The AniimoVerse Aniilog currently advertises 124 Aniimo entries and 277 forms; i
 
 ## Acceptance gate
 A species or form record is not complete until its source-native ID, parent relationship, exact label, classification, attributes, skills, traits, habitat/acquisition, version/build, evidence class and unresolved fields are recorded.
+
+- [Form Census & Cross-Source Reconciliation](form-census-cross-source-reconciliation.md) — OBSERVED snapshot comparison: AniimoVerse 124/277, AniimoGuide 124+141=265, 225-form multi-form subset, historical counts and 12-record headline gap; row-level join NOT STARTED.
