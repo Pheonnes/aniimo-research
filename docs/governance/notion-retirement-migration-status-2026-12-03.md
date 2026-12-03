@@ -46,11 +46,14 @@ No deletion or archive action has been taken. Empty research templates may be tr
 
 
 
-### Latest source-capture checkpoint — Batch 21
 
-The Species Directory source-ID audit now confirms 104/124 unique page IDs preserved (83.87%), with 20 remaining. Batch 21 adds 081 Erlath, 082 Besauce, 086 Cheekie, 087 Wavwal and 092 Malangel. Dropbox snapshot: [Batch 21](https://www.dropbox.com/scl/fi/emb96muet190fmcdy1ifs/Notion-Individual-Aniimo-Source-Snapshots-Batch-21-2026-12-03.paper?rlkey=xiajmcfd1wjkwl8ke9y1774qg&dl=0).
+### Species Directory source capture completed — 2026-12-03
 
-Source capture remains distinct from factual verification and exact destination equivalence.
+All 124 explicit individual Aniimo page links have now been preserved as Dropbox source snapshots across Batches 01–25. The final ten source pages were captured in:
+- [Batch 24](https://www.dropbox.com/scl/fi/dkzhbbpo1pocrj2j4u45g/Notion-Individual-Aniimo-Source-Snapshots-Batch-24-2026-12-03.paper?rlkey=i8tuodnky836uks2aqi4lm5ur&dl=0): 029 Ekrim, 10001 Irisalis, 10002 Dazmand, 10003 Fulmintis, 10004 Hoptail.
+- [Batch 25](https://www.dropbox.com/scl/fi/dxpqewwkcol0s9fskgh2d/Notion-Individual-Aniimo-Source-Snapshots-Batch-25-2026-12-03.paper?rlkey=7kggxdz3h0q88dlps0bx9gr7j&dl=0): 10006 Hypnyto, 10007 Jaguaraun, 11001 Sparkelf, 99996 Lunara, 99998 Helion.
+
+**Species Directory source capture: 124/124 (100%) by explicit page ID.** This is preservation only—not factual verification, full content equivalence, or workspace retirement clearance. The wider Notion page graph, databases/data sources, saved views, attachments, comments/discussions and operational dependencies remain to be inventoried and reconciled.
 
 ## Current status
 
