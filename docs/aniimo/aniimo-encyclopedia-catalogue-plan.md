@@ -275,3 +275,8 @@ Captured the final 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Su
 ## Detailed multi-form subset audit — 2026-12-02
 
 The 225/225 transcription across 74/74 census species has passed the internal census identity/count join: 225 rows parsed, 74 species represented, zero duplicate Parent Aniimo + exact form label keys, zero missing/extra species and zero per-species row-count mismatches. Twelve Umbrabow stage values remain NOT STATED because the individual source rows omit them. See [Detailed Multi-Form Catalogue Audit](species-forms/detailed-multi-form-catalogue-audit-2026-12-02.md). Subtask status: census transcription DOCUMENTATION COMPLETE; cross-source identity reconciliation AUDIT IN PROGRESS. Overall ANI-001 remains IN PROGRESS.
+
+
+## Official Prismana primary-source capture — 2026-12-02
+
+Captured the official Aniimo update notice published 2026-10-27 for the 2026-10-29 update. It names four season-exclusive Prismana forms (Jeburst, Glameep, Pouchwisp, Royalby), four regional Prismana forms (Gachapus, Sugartini, Jabster, Whirlbite), Hypnyto and its Prismana Form through the Companion Handbook, and Prismana Ekrim as a Season Achievement exclusive. It also announces the general Prismana Orb eligibility expansion, retention of Acquired Potential/Mutation/Personality and the Whisperwake Isles-specific Orb. See [Prismana Form-Change System](evolution-growth/prismana-form-change-system.md). Classification: OFFICIALLY ANNOUNCED; current-client validation and item details remain open.
