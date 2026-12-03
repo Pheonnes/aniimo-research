@@ -31,3 +31,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Form Census & Cross-Source Reconciliation](form-census-cross-source-reconciliation.md) — OBSERVED snapshot comparison: AniimoVerse 124/277, AniimoGuide 124+141=265, 225-form multi-form subset, historical counts and 12-record headline gap; row-level join NOT STARTED.
 
 - [Multi-Form Species & Morphology Census](multi-form-species-and-morphology-census.md) — OBSERVED AniimoVerse aggregate transcription: 74 multi-form species / 225 total forms (74 Basic + 151 alternatives) / 20 alternate-form types; 54 species change element in at least one form.
+
+- [Detailed Multi-Form Records — Batch 01](detailed-multi-form-records-batch-01.md) — 26 individual form rows transcribed for Iris, Irisal, Scorchhowl and Turbo (4/74 species; 26/225 subset records); source-page and taxonomy validation pending.
