@@ -329,3 +329,13 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Recorded count-level corroboration for the two morphologies of each species from the AniimoWiki collection tracker.
 - Expected repository inventory: 149 tracked files / 147 Markdown files, derived from the prior 139/137 checkpoint plus ten new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 13 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 14 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 14](../aniimo/species-forms/detailed-multi-form-records-batch-14.md): eight rows for Budsquire, Grizbo, Helgon and Helmwhelp.
+- Backfilled Budsquire at census position 45, which was missing from batches 01–13 despite the 52-species unique count.
+- Updated the Species & Forms index, ANI-001 catalogue plan and form census reconciliation; cumulative detailed subset transcription is 189/225 rows across 56/74 species.
+- Recorded three more 98/124 individual-page navigation anomalies and collection-tracker omissions for Budsquire Towerwood, Helgon Mountain and Helmwhelp Mountain.
+- Expected repository inventory: 150 tracked files / 148 Markdown files, derived from the prior 139/137 checkpoint plus eleven new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 14 copy and index update are pending.
