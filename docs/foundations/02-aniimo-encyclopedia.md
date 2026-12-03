@@ -34,6 +34,9 @@ Species/forms, identity, attributes/types, abilities, traits, evolution or form 
 - [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md)
 - [Aniilog numbered-entry register](../aniimo/species-forms/numbered-entry-register.md)
 - [Skill definition catalogue schema](../aniimo/abilities-traits/skill-definition-catalogue-schema.md)
+- [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md)
+- [Aniilog numbered-entry register](../aniimo/species-forms/numbered-entry-register.md)
+- [Skill definition catalogue schema](../aniimo/abilities-traits/skill-definition-catalogue-schema.md)
 
 Held Item equipment records are assigned to [Items & Economy → Held Items](../items-economy/held-items/README.md); Aniimo compatibility and signature-skill links remain cross-foundation references, not duplicate item records.
 
