@@ -137,14 +137,14 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | Catalogue / work unit | Source denominator | Ingested / completed | Status |
 |---|---:|---:|---|
 | AniimoVerse numbered/index entries | 124 | 124 source-list rows transcribed | DOCUMENTATION IN PROGRESS; family keys unresolved |
-| Evolutionary family/lineage crosswalk | 47 families / 118 member names (AniimoVerse guide) + 124 Aniilog entries | 47 headings / 118 names transcribed; 118 provisional family keys assigned; 4 no-requirement records and 2 specials explicitly dispositioned; directed edges pending | DOCUMENTATION IN PROGRESS |
+| Evolutionary family/lineage crosswalk | 47 main-list families / 118 nodes + 2 supplemental family pairs / 4 nodes + 2 specials | 49 observed regular lineages (47 + 2 supplemental pairs); all 122 regular Aniimo assigned provisional family keys; source-internal requirement conflict documented | DOCUMENTATION IN PROGRESS |
 | AniimoVerse form records | 277 | 0 | NOT STARTED |
 | AniimoVerse dedicated skill definitions | 355 | 0 | DOCUMENTATION IN PROGRESS; schema and page ledger created |
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
 | Form-level attributes and stat blocks | 124+ forms; exact row denominator pending | 0 | NOT STARTED |
-| Evolution prerequisites and branches | 57 form-specific routes + base requirement table (denominator pending) | 57/57 form-specific route rows transcribed; base level/material requirements and directed family edges pending | DOCUMENTATION IN PROGRESS |
+| Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 base rows and 57/57 form-specific rows transcribed; two additional individual-page paths documented separately; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
 The 124 source-entry transcription is available in [Aniilog Numbered-Entry Register](species-forms/numbered-entry-register.md). It preserves the source ID namespace, display name, stage and role label; every family key remains UNRESOLVED. The 355-skill schema and source ledger is available in [Skill Definition Catalogue — Schema & Source Ledger](abilities-traits/skill-definition-catalogue-schema.md). No form, skill or trait definition rows are yet counted as ingested.
@@ -164,3 +164,12 @@ The crosswalk deliberately does not yet assign source-native Aniilog IDs or fina
 ## Form-specific evolution route checkpoint — 2026-12-02
 
 All 57 form-specific evolution-route rows displayed in the AniimoVerse evolution-line guide were transcribed into [Form-Specific Evolution Route Register](evolution-growth/form-specific-evolution-route-register.md). The source reports 57 routes across 26 species; the register preserves source order, source form, target form and additional condition, plus provisional family keys. This is a secondary-source capture only. Exact form IDs, base prerequisites/material costs, directed edge IDs and independent current-client validation remain outstanding.
+
+
+## Supplemental family-pair reconciliation — 2026-12-02
+
+The current individual Aniilog pages show Cheekie → Wavwal (level 53; defeat one Cheekie using Cheekie; Freeze Stone ×1) and Malangel → Malevsera (level 53; Freeze Stone ×1). This conflicts with the 19 September evolution-line guide's section 07, which says the client had no requirement rows for these four records. The four are now assigned provisional family keys (FAM-Cheekie and FAM-Malangel) in the numbered-entry register. The 47 main-list families / 118 nodes remain the guide's published aggregate; the two supplemental pairs add four regular Aniimo and two observed family groupings. Thus 49 displayed regular lineages are counted when both sets are included, with the 47 headline preserved as the source's narrower main-list count.
+
+## Base-form evolution route checkpoint — 2026-12-02
+
+The 71 base-form evolution rows in the AniimoVerse Evolution Conditions and Materials guide (updated 2026-11-14) were transcribed into [Base-Form Evolution Requirements Register](evolution-growth/base-form-evolution-requirements-register.md). The two additional individual-page routes above are recorded separately because the 71-row table omits them. The register is a source transcription, not current-client verification. Item ID 540220 remains unresolved to a display name.
