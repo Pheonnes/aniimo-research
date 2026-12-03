@@ -31,7 +31,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Governance and filing audit
 
-- [Research Record Filing Map](docs/governance/research-record-filing-map.md) — 115 tracked files inventoried; content-level verification and cross-link audit remain in progress.
+- [Research Record Filing Map](docs/governance/research-record-filing-map.md) — 117 tracked files inventoried; content-level verification and cross-link audit remain in progress.
 - [Homeland RV Unverified & Disputed Findings](docs/homeland/rv-progression/unverified-disputed/README.md) — disputed RV costs are segregated from confirmed progression data.
 
 ## Research navigation
