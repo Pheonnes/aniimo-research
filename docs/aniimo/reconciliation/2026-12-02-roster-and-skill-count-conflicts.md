@@ -40,6 +40,8 @@ The 605 Aniilog header counter has no stated denominator in the visible page. Th
 - AniimoVerse Game Data: https://www.aniimoverse.com/database — 124 Aniimo / 355 skills / 5,554 items / 72 traits; page says rechecked 26 Aug 2026.
 - AniimoVerse dedicated Skills catalogue: https://www.aniimoverse.com/skills — 355 skill records (282 Combat, 53 Ultimate, 20 Innate), five pages; checked 2 Dec 2026.
 - AniimoVerse dedicated Traits catalogue: https://www.aniimoverse.com/traits — 72 traits, 44 shared and 28 exclusive; checked 2 Dec 2026.
+- AniimoVerse dedicated Skills catalogue: https://www.aniimoverse.com/skills — 355 skill records (282 Combat, 53 Ultimate, 20 Innate), five pages; checked 2 Dec 2026.
+- AniimoVerse dedicated Traits catalogue: https://www.aniimoverse.com/traits — 72 traits, 44 shared and 28 exclusive; checked 2 Dec 2026.
 - Aniimo Play Aniidex: https://aniimoplay.com/aniidex — 124 numbered +141 alternate; updated 2 Nov 2026.
 - Cozy Game Guides: https://cozygameguides.com/aniimo/aniilog/ — 118 basic +104 regional +30 Prismana; updated 30 Oct 2026.
 - Aniimo.run: https://aniimo.run/aniimo — 98 base /235 all forms; source notes stored snapshot and client portraits with availability unconfirmed.
@@ -56,4 +58,5 @@ The 605 Aniilog header counter has no stated denominator in the visible page. Th
 
 ## Revision history
 - 2026-12-02: Consolidated source-specific roster and skill count discrepancies. No universal total promoted to confirmed.
+- 2026-12-02: Corrected the 124 count label to indexed entries, not evolutionary families; added dedicated 355-skill and 72-trait catalogues; 605 Aniilog header counter remains unexplained.
 - 2026-12-02: Corrected the 124 count label to indexed entries, not evolutionary families; added dedicated 355-skill and 72-trait catalogues; 605 Aniilog header counter remains unexplained.
