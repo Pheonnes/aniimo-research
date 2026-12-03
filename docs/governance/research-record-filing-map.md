@@ -3,7 +3,7 @@
 **Inventory date:** 2026-12-02  
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
-**Inventory result:** 126 tracked files.  
+**Inventory result:** 127 tracked files.  
 **Audit status:** AUDIT IN PROGRESS — this is a path-level inventory and provisional canonical filing map, not a claim that all file contents have been fully re-reviewed.
 
 ## Purpose and interpretation
@@ -29,11 +29,12 @@ The inventory establishes existence and current filing. It does **not** independ
 
 ## Content-level review checkpoint — 2026-12-02
 
-A targeted review of the governance register, filing architecture, Aniimo reconciliation records, Homeland navigation, the canonical RV disputed report, its legacy pointer and both Held Item legacy pointers is documented in [GOV-001 Content-Level Filing Audit Checkpoint](gov-001-content-level-filing-audit-checkpoint-2026-12-02.md). Two navigation corrections were written and read back: the Homeland foundation now links to the canonical RV disputed subpage, and the Homeland research index exposes existing canonical source manifests, production/RV audits and unresolved findings. This is a partial sample, not a full content-level disposition of all 126 tracked files. The remaining rows below retain their provisional path assignments until individually reviewed.
+A targeted review of the governance register, filing architecture, Aniimo reconciliation records, Homeland navigation, the canonical RV disputed report, its legacy pointer and both Held Item legacy pointers is documented in [GOV-001 Content-Level Filing Audit Checkpoint](gov-001-content-level-filing-audit-checkpoint-2026-12-02.md). Two navigation corrections were written and read back: the Homeland foundation now links to the canonical RV disputed subpage, and the Homeland research index exposes existing canonical source manifests, production/RV audits and unresolved findings. This is a partial sample, not a full content-level disposition of all 127 tracked files. The remaining rows below retain their provisional path assignments until individually reviewed.
 
 ## Complete tracked-file inventory
 
 | Existing file path | Primary filing destination | Inventory disposition |
+| `docs/governance/gov-001-content-level-filing-audit-checkpoint-2026-12-02.md` | Project Governance → GOV-001 Content-Level Audit | New audit checkpoint; records sampled content review, verified navigation corrections and outstanding repository-wide audit gates |
 |---|---|---|
 | `.github/workflows/data-validation.yml` | Repository Operations | Existing path retained; verify content and cross-links before any future relocation |
 | `.gitignore` | Repository Operations | Existing path retained; verify content and cross-links before any future relocation |
