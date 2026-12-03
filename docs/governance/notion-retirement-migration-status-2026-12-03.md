@@ -48,15 +48,23 @@ No deletion or archive action has been taken. Empty research templates may be tr
 
 
 
-### Expanded Notion page-graph discovery — 2026-12-03
 
-An expanded 11-query Notion search returned 154 unique search-result page IDs. Compared with the earlier 149-page discovery inventory and the 124 explicit Species Directory child IDs, 69 directory child pages were absent from the old inventory and eight additional page IDs fell outside both sets. The current known page-graph lower bound is **226 unique page IDs** (149 + 69 + 8). This is not an exhaustive workspace total; searches remain relevance-ranked and capped.
+### Expanded source preservation — Batches 28–34
 
-The explicit Species Directory child-page source capture is complete at **124/124** across Dropbox Batches 01–25. Seven additional pages were preserved in:
-- [Batch 26](https://www.dropbox.com/scl/fi/rx3vkqbynxp4sb5pzossi/Notion-Additional-Discovery-Source-Snapshots-Batch-26-2026-12-03.paper?rlkey=khxljr2a5jxcjn0vrrww08yne&dl=0): Pathfinder Challenges, Pathfinder Rematches Database, 03 Experience & Leveling, Team Compositions & Role Synergies, 05 Builds & Team Optimization.
-- [Batch 27](https://www.dropbox.com/scl/fi/ho00l2r28152xj6xhtg5m/Notion-Additional-Discovery-Source-Snapshots-Batch-27-2026-12-03.paper?rlkey=k20i6v0i1yd1pzwpddjbd4kuz&dl=0): Species Directory root and Mine — Outputs & Byproducts.
+Additional Notion pages have been preserved in Dropbox:
+- [Batch 28](https://www.dropbox.com/scl/fi/emjytjhmeph4t2l7mh0sy/Notion-Additional-Discovery-Source-Snapshots-Batch-28-2026-12-03.paper?dl=0): Recipe Notes, RV6–22, RV2–22, Experience Requirements, Player Progression.
+- [Batch 29](https://www.dropbox.com/scl/fi/iok8qr4azi1ug5dtfisaq/Notion-Additional-Discovery-Source-Snapshots-Batch-29-2026-12-03.paper?dl=0): Version Tracking, Game Information & Mechanics, Elite Pathfinder & Rematches.
+- [Batch 30](https://www.dropbox.com/scl/fi/kgo59pliliy8jj1tpmu4x/Notion-Additional-Discovery-Source-Snapshots-Batch-30-2026-12-03.paper?dl=0): Community Discoveries, Elite Pathfinder Encounter Index, Item Catalog.
+- [Batch 31](https://www.dropbox.com/scl/fi/zkxgsht5tl5mnaki1szzp/Notion-Additional-Discovery-Source-Snapshots-Batch-31-2026-12-03.paper?rlkey=lup0nf2pk9f98vq15lhgv0hhf&dl=0): Held Item Catalogue — 28 Equipable Types.
+- [Batch 32](https://www.dropbox.com/scl/fi/6vz4fp2mv14gd1ultkqtr/Notion-Additional-Discovery-Source-Snapshots-Batch-32-2026-12-03.paper?rlkey=9blo36obf9cd5ddkkgxoco7wo&dl=0): RV Levels and four Homeland system pages.
+- [Batch 33](https://www.dropbox.com/scl/fi/0l5b18jb2f032onw003ep/Notion-Additional-Discovery-Source-Snapshots-Batch-33-2026-12-03.paper?rlkey=io3jr9pb6l50h25djkrrmagju&dl=0): four Homeland system pages.
+- [Batch 34](https://www.dropbox.com/scl/fi/d7bir24cie400a8no8cnw/Notion-Additional-Discovery-Source-Snapshots-Batch-34-2026-12-03.paper?rlkey=s4re2ofbnqxbeoi0h5vqm6ttb&dl=0): Currencies, raw/processed economy, two distinct Chimney Kiln pages, and Woodworking Bench errata.
 
-Official Patch Notes Archive was already preserved separately. This source capture is not content equivalence or workspace retirement clearance. Recursive children, databases/data sources, saved views, attachments, comments/discussions and operational dependencies remain open.
+The explicit Aniimo Species Directory child-page capture remains complete at 124/124. Expanded page-graph lower bound is now **227 unique page IDs** (149 original discovery IDs + 69 additional directory children + eight other pages + the Held Item Catalogue child). This is a lower bound, not an exhaustive workspace census.
+
+### Remaining technical blockers
+
+No native data-source tags or stable file-block references surfaced in the sampled 17 major pages or 15 Homeland Master Database child/mention pages; this is not a workspace-wide absence finding. The Notion comments/discussions connector returned only `suggested_edits_status=upgrade_required` for the Hub, Homeland Master Database, Magical Wonder Night and 15 facility pages. Comments, discussions and suggested edits therefore remain unverified, not empty. Full database/data-source/saved-view enumeration, attachment audit, discussion export, content equivalence and final dependency/omission checks remain open.
 
 ## Current status
 
