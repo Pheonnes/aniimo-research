@@ -97,6 +97,8 @@ AniimoPlay's page also displays a collection progress counter of **0/261** while
 
 Detailed category counts and source scope are maintained in the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md).
 
+- **Prismana count discrepancy:** AniimoVerse's 225-form census lists 35 Prismana forms; its dedicated Prismana guide (updated 2026-09-23) lists 34 and omits Sparkelf; AniimoPlay's 2026-11-02 Aniidex lists 37. The official Aniimo Wiki has an Irisalis Prismana page (No.10001), although Irisalis is absent from the 74-species/225-form census. Irisalis is a candidate for one of the two extra Prismana forms in AniimoPlay's count; the second remains unidentified. Status: DISPUTED source-count difference with a candidate explanation, not row-level proof. See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
+
 ## Unreleased / portrait-only client assets
 
 AniimoVerse's current Aniilog page separately reports 16 species and 17 alternate forms with finished compendium portraits in client files but no journal record attached, with no stats, skills or spawn data. These are not to be merged into the 124 released/source-listed Aniimo or the 277 current form headline unless the source demonstrates they are included in that count.
