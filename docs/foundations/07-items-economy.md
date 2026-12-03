@@ -13,7 +13,7 @@ Item identity/aliases, currencies, materials and consumables, vendors/exchange, 
 - Currencies and exchange rates
 - Materials, consumables and resource classification
 - Vendors, shops and acquisition costs
-- Equipment, held items and enhancement
+- [Equipment, held items and enhancement](../items-economy/held-items/README.md)
 - Economy loops, valuation and optimization
 
 ## Catalogue index
@@ -22,14 +22,14 @@ Item identity/aliases, currencies, materials and consumables, vendors/exchange, 
 - Currency catalogue
 - Material and consumable catalogue
 - Vendor and exchange catalogue
-- Equipment/held-item catalogue
+- [Equipment/held-item catalogue](../items-economy/held-items/catalogue.md)
 - Cost and economy model catalogue
 
 ## Existing canonical research records
 
-- [`docs/progression/currency-economy.md`](../progression/currency-economy.md)
-- [`docs/aniimo/held-items-contracts-investment.md`](../aniimo/held-items-contracts-investment.md)
-- [`docs/aniimo/held-item-catalog.md`](../aniimo/held-item-catalog.md)
+- [Currency economy](../progression/currency-economy.md)
+- [Held Item catalogue](../items-economy/held-items/catalogue.md)
+- [Held Items, Contracts & Investment](../items-economy/held-items/contracts-enhancement-investment.md)
 
 ## Named subsubjects and filing boundaries
 
@@ -37,6 +37,7 @@ Item identity/aliases, currencies, materials and consumables, vendors/exchange, 
 - Open subsubject: Vendor inventory and price history
 - Open subsubject: Economy loop and conversion validation
 - Open subsubject: Item acquisition sources and availability conditions
+- Open subsubject: Held Item Core Effects, Advanced Effects, enhancement and Contracts
 
 ## Open research and validation gaps
 
@@ -44,6 +45,7 @@ Item identity/aliases, currencies, materials and consumables, vendors/exchange, 
 - Vendor inventory and price history
 - Economy loop and conversion validation
 - Item acquisition sources and availability conditions
+- Complete current-client Held Item effect and contract validation
 
 ## Record acceptance requirements
 
