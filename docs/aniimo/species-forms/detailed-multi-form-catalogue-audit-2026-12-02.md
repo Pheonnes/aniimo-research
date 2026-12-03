@@ -120,16 +120,17 @@ AniimoPlay also displays a collection progress counter of 0/261 while its headli
 
 See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) for exact category counts and source definitions.
 
-## 8. Prismana source-count discrepancy — 34 / 35 / 37
+## 9. Prismana source-count discrepancy — 27 / 34 / 35 / 37
 
-Prismana counts differ across three source pages:
+Prismana counts differ across four source pages:
+- AniimoPlay's older Forms Explained guide: 27 Prismana forms; it separately reports 77 regional and 18 weather/time forms, and 185 Umbral roll-bearing entries. Its itemized regional counts sum to 79, two above its 77 headline.
 - AniimoVerse 225-form regional census: 35 Prismana forms.
 - AniimoVerse dedicated Prismana guide, updated 2026-09-23: 34 forms; its named list omits Sparkelf.
 - AniimoPlay Aniidex, updated 2026-11-02: 37 Prismana forms.
 
-The official Aniimo Wiki has dedicated Prismana pages for Irisalis (No.10001) and Somniwing (No.030). AniimoPlay labels each species' only form as Prismana Form, and neither is in the 74-species/225-form census. They are the two leading candidates for the 35-to-37 Prismana difference; exact inclusion in the 141 variant total and base-entry counting treatment remain UNVERIFIED. AniimoPlay IDs differ (Irisalis No.013; Somniwing No.031). The source matrix and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) preserve this as an unresolved row-identity question.
+The official Aniimo Wiki has dedicated Prismana pages for Irisalis (No.10001) and Somniwing (No.030). AniimoPlay labels each species' only form as Prismana Form, and neither is in the 74-species/225-form census. They are the two leading candidates for the 35-to-37 Prismana difference; exact inclusion in the 141 variant total and base-entry counting treatment remain UNVERIFIED. AniimoPlay IDs differ (Irisalis No.013; Somniwing No.031). The 27-to-37 difference may reflect version/scope changes around the official 2026-10-29 update, which names ten Prismana releases/categories, but exact row overlap is not demonstrated. The source matrix and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) preserve this as an unresolved row-identity question.
 
-## 9. Status and next objective
+## 10. Status and next objective
 
 **Subtask — 225-row source-census transcription:** DOCUMENTATION COMPLETE; census join PASS.
 
