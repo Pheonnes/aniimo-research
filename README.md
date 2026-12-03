@@ -89,3 +89,9 @@ Substantive research changes must be mirrored across GitHub, Notion and Dropbox 
 ## Farmland source correction — 2026-12-02
 
 Current AniimoTools recipe page lists Farmland as 25 rows, not the older 23-row count. AniimoPlay also lists 25, Metabot 26, and the newly transcribed Aniimo Camp list 21. The AniimoTools/Camp set difference is explicit in the source-native manifest; the AniimoPlay/Metabot/Camp comparisons remain in progress. This correction supersedes older Farmland counts where applicable.
+
+
+## Project governance
+
+- [Master Research Protocol](docs/governance/master-research-documentation-knowledge-management-protocol.md) — authoritative research lifecycle, evidence classification, filing and platform rules.
+- [Master Research Register](docs/governance/master-research-register.md) — active objective, controlled roadmap, statuses, blockers and completion gates.
