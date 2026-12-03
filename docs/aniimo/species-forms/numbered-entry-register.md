@@ -99,10 +99,10 @@ The source page also displays 277 forms and a 605 skills header counter. These a
 | 080 | Fahloo | Main Aniilog | Lumin | REGEN | FAM-Fahloo |
 | 081 | Erlath | Main Aniilog | Nova | REGEN | FAM-Fahloo |
 | 082 | Besauce | Main Aniilog | Nova | REGEN | FAM-Besauce |
-| 086 | Cheekie | Main Aniilog | Lumin | BREAK | UNRESOLVED—NO REQUIREMENT TREE |
-| 087 | Wavwal | Main Aniilog | Nova | BREAK | UNRESOLVED—NO REQUIREMENT TREE |
-| 092 | Malangel | Main Aniilog | Lumin | DPS | UNRESOLVED—NO REQUIREMENT TREE |
-| 093 | Malevsera | Main Aniilog | Nova | DPS | UNRESOLVED—NO REQUIREMENT TREE |
+| 086 | Cheekie | Main Aniilog | Lumin | BREAK | FAM-Cheekie |
+| 087 | Wavwal | Main Aniilog | Nova | BREAK | FAM-Cheekie |
+| 092 | Malangel | Main Aniilog | Lumin | DPS | FAM-Malangel |
+| 093 | Malevsera | Main Aniilog | Nova | DPS | FAM-Malangel |
 | Whisperwake-001 | Reefish | Whisperwake | Lumin | REGEN | FAM-Reefish |
 | Whisperwake-002 | Coraliz | Whisperwake | Nova | REGEN | FAM-Reefish |
 | Whisperwake-003 | Hypnowl | Whisperwake | Lumin | REGEN | FAM-Hypnowl |
@@ -154,3 +154,8 @@ The source page also displays 277 forms and a 605 skills header counter. These a
 ## Acceptance gate
 
 The entry register is accepted as a transcription only when every row retains its source ID and label. Family keys remain UNRESOLVED until the evolution-lineage crosswalk is complete. This register does not complete the Species & Forms catalogue.
+
+
+## Family-key correction — 2026-12-02
+
+The four records previously marked UNRESOLVED—NO REQUIREMENT TREE are now assigned provisional lineage keys from their individual Aniilog pages: Cheekie → Wavwal (FAM-Cheekie) and Malangel → Malevsera (FAM-Malangel). The 19 September 2026 evolution-line guide lists these four under a separate “no evolution requirement in the client yet” section, but the current individual Aniilog pages now display explicit evolution paths and requirements. This is a source-internal version/snapshot conflict, not an unresolved family relationship. See the crosswalk and base-route catalogue for evidence and preserve the older guide statement as historical source context.
