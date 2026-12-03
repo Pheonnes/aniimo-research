@@ -44,6 +44,16 @@ Notion workspace content is not eligible for deletion or archive until all of th
 
 No deletion or archive action has been taken. Empty research templates may be treated as redundant only after their identity labels, unique metadata and inbound/outbound links are represented in the canonical destination.
 
+
+### Latest source-capture checkpoint — Batch 20
+
+The Species Directory source-ID audit now confirms 99/124 unique page IDs preserved (79.84%), with 25 remaining. Batches 18–20 added:
+- Batch 18: 066 Helgon, 067 Infergon, 068 Cubbo, 069 Grizbo, 070 Pebbling.
+- Batch 19: 071 Lavazar, 072 Magmarex, 073 Geodeback, 074 Minespine, 075 Cozite.
+- Batch 20: 076 Bailite, 077 Bulbly, 078 Veilfloat, 079 Luminelle, 080 Fahloo.
+
+Dropbox snapshots are linked in the migration register and sync index. Source capture remains distinct from factual verification and exact destination equivalence.
+
 ## Current status
 
 **NOTION PLATFORM RETIRED — SOURCE MIGRATION AND DEPENDENCY AUDIT IN PROGRESS.**
