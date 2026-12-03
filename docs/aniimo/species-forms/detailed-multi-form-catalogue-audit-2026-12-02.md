@@ -107,7 +107,7 @@ An official Aniimo update notice dated 2026-10-27 (for the 2026-10-29 update) na
 
 **Subtask — 225-row source-census transcription:** DOCUMENTATION COMPLETE; census join PASS.
 
-**Subtask — cross-source identity reconciliation:** QUEUED / next active audit.
+**Subtask — cross-source identity reconciliation:** AUDIT IN PROGRESS. Initial official Prismana sample: 9/10 tracker exact matches, Pouchwisp Prismana absent from tracker, AniimoPlay exposes parent identities but not exact variant rows in the captured list. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
 
 **Overall ANI-001 — Aniimo Encyclopedia canonical catalogues:** IN PROGRESS.
 
