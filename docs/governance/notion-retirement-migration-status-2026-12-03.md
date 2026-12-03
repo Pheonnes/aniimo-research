@@ -62,6 +62,13 @@ Additional Notion pages have been preserved in Dropbox:
 
 The explicit Aniimo Species Directory child-page capture remains complete at 124/124. Expanded page-graph lower bound is now **227 unique page IDs** (149 original discovery IDs + 69 additional directory children + eight other pages + the Held Item Catalogue child). This is a lower bound, not an exhaustive workspace census.
 
+
+### Saved-view discovery update — Batch 35
+
+The expanded "saved view" search surfaced one additional page outside the previous 227-page lower bound: **Home views** (Notion page ID `c27c80e7-5374-4e84-b3d0-2933c887d7dd`). Its fetch returned an empty content body (zero characters); last-edited, verification and completeness metadata were not reported. It is preserved in Dropbox [Batch 35](https://www.dropbox.com/scl/fi/bqnw4qu8abhjwclre4s3g/Notion-Additional-Discovery-Source-Snapshots-Batch-35-2026-12-03.paper?rlkey=az5fhmklwjzpqkdxufu0r17pe&dl=0).
+
+The known page-graph lower bound is now **228 unique page IDs**, still not an exhaustive workspace total. The empty page body does not prove saved-view configuration is absent. Workspace-wide private/shared page and sidebar enumeration calls returned internal errors, so full saved-view/database inventory remains blocked. No Notion content was edited, archived or deleted.
+
 ### Remaining technical blockers
 
 No native data-source tags or stable file-block references surfaced in the sampled 17 major pages or 15 Homeland Master Database child/mention pages; this is not a workspace-wide absence finding. The Notion comments/discussions connector returned only `suggested_edits_status=upgrade_required` for the Hub, Homeland Master Database, Magical Wonder Night and 15 facility pages. Comments, discussions and suggested edits therefore remain unverified, not empty. Full database/data-source/saved-view enumeration, attachment audit, discussion export, content equivalence and final dependency/omission checks remain open.
