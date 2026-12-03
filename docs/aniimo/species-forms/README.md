@@ -61,3 +61,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 14](detailed-multi-form-records-batch-14.md) — 8 individual form rows backfilling Budsquire (census position 45) and adding Grizbo, Helgon and Helmwhelp; cumulative detailed progress 189/225 rows across 56/74 species. Records further 98/124 page-navigation anomalies and tracker coverage gaps.
 
 - [Detailed Multi-Form Records — Batch 15](detailed-multi-form-records-batch-15.md) — 8 individual form rows for Hummin, Hypnyto, Infergon and Inferlupa; cumulative detailed progress 197/225 rows across 60/74 species. Preserves special source IDs and Prismana element differences.
+
+- [Detailed Multi-Form Records — Batch 16](detailed-multi-form-records-batch-16.md) — 8 individual form rows for Jawling, Jeglid, Melloblum and Piopiota; cumulative detailed progress 205/225 rows across 64/74 species. Includes cross-source corroboration for Jawling and Jeglid and preserves Whisperwake No.027.
