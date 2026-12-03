@@ -320,3 +320,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved Whisperwake No.002 / No.005 / No.006 / No.029 source identifiers and documented the Dewlop/Dewple Waterfall omission in the AniimoWiki collection tracker.
 - Expected repository inventory: 148 tracked files / 146 Markdown files, derived from the prior 139/137 checkpoint plus nine new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 12 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 13 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 13](../aniimo/species-forms/detailed-multi-form-records-batch-13.md): eight rows for Fenmane, Fenrier, Fulmintis and Gachapus.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 181/225 rows across 52/74 species.
+- Recorded count-level corroboration for the two morphologies of each species from the AniimoWiki collection tracker.
+- Expected repository inventory: 149 tracked files / 147 Markdown files, derived from the prior 139/137 checkpoint plus ten new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 13 copy and index update are pending.
