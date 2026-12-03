@@ -295,3 +295,8 @@ Created [Source-Native Form Identity Crosswalk](species-forms/source-native-form
 ## Official wiki Prismana sample validation — 2026-12-02
 
 The official Aniimo Wiki exposes dedicated pages for the ten Prismana forms named in the 2026-10-27 official update notice. Their unordered element sets match the AniimoVerse transcription; nine dual-element forms use opposite display order (official wiki added element first, AniimoVerse base element first). The Pouchwisp Prismana page exists officially but is absent from the AniimoWiki 224 tracker snapshot. See [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md). Cross-source identity reconciliation remains AUDIT IN PROGRESS.
+
+
+## Known tracker coverage gaps — 2026-12-02
+
+Targeted crosswalk checks have identified 22 AniimoVerse form rows without exact matches in the AniimoWiki 224-entry tracker: ten non-Umbrabow variants (Pouchwisp Prismana; Dewlop/Dewple Waterfall; Budsquire Towerwood; Helgon/Helmwhelp/Hummin Mountain; Scrubbit Rainfall; Sparkelf Prismana; Susuta Nighttime) plus 12 Umbrabow forms. This list is non-exhaustive and does not establish unavailability. See [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md). Full 225-row source reconciliation remains AUDIT IN PROGRESS.
