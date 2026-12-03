@@ -45,12 +45,12 @@
 - Five subpage indexes established: Species & Forms; Attributes & Types; Abilities, Skills & Traits; Evolution, Form Changes & Growth; Acquisition & Cross-Foundation Links.
 - Added roster/form and skill-count reconciliation record; the current 124/277 AniimoVerse index scope is retained as a source claim, while 605 vs 355 skill totals remain unresolved.
 - Held Item records were reassigned to Items & Economy → Held Items. Canonical copies are in docs/items-economy/held-items; legacy docs/aniimo paths are pointers.
-- Filing map refreshed to 127 tracked files. No species/form or skill/trait row-level catalogue has been claimed complete.
+- At the original Aniimo filing checkpoint, the map contained 127 tracked files. Four subsequent ANI-001/GOV-001 documents were added and assigned explicit dispositions; the current map contains 131 tracked files. No species/form or skill/trait row-level catalogue has been claimed complete.
 - GOV-001 completed its filing/classification gate. ANI-001 is now IN PROGRESS; see the [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md).
 
 ## GOV-001 completion decision — 2026-12-02
 
-- All 127 tracked paths have explicit primary filing destinations and content-purpose/evidence dispositions in the [Research Record Filing Map](research-record-filing-map.md).
+- All 131 current tracked paths have explicit primary filing destinations and content-purpose/evidence dispositions in the [Research Record Filing Map](research-record-filing-map.md).
 - All 129 Markdown files were checked against the tracked Markdown path set; zero broken relative Markdown links were found.
 - Canonical/legacy pointers, disputed records, unverified rows, cumulative working registers and short source summaries were explicitly classified. No destructive cleanup was performed.
 - Completion applies to repository filing and navigation, not independent re-testing of every game fact. External URLs and source facts remain subject to domain-specific research.
@@ -95,4 +95,4 @@
 - 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
 
 - 2026-12-02: Refreshed repository inventory to 127 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers.
-- 2026-12-02: Completed GOV-001 repository filing audit: 127/131 paths classified, 129 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
+- 2026-12-02: Completed GOV-001 at 127 tracked paths; subsequent ANI-001/GOV-001 additions were also classified. Current inventory is 131/131 paths, 129 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
