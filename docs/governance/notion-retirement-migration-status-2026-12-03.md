@@ -76,6 +76,14 @@ Workspace-wide private/shared page and sidebar-tab enumeration returned internal
 
 No native data-source tags or stable file-block references surfaced in the sampled 17 major pages or 15 Homeland Master Database child/mention pages; this is not a workspace-wide absence finding. The Notion comments/discussions connector returned only `suggested_edits_status=upgrade_required` for the Hub, Homeland Master Database, Magical Wonder Night and 15 facility pages. Comments, discussions and suggested edits therefore remain unverified, not empty. Full database/data-source/saved-view enumeration, attachment audit, discussion export, content equivalence and final dependency/omission checks remain open.
 
+
+
+### Final dependency-audit access blocker — 2026-12-03
+
+An attempt to enumerate backlinks for the Research & Optimization Hub, Species Directory root, Homeland Master Database and a representative individual Aniimo page returned internal errors. Inbound page references, property mentions and comment mentions therefore remain uncertified. Together with failed private/shared/sidebar enumeration and `suggested_edits_status=upgrade_required` on sampled comment requests, the current Notion connection cannot certify a complete workspace graph, saved-view inventory or discussion export.
+
+**No destructive retirement action is safe at this stage.** Keep Notion read-only; do not delete or archive pages until a reliable export/access route allows full backlink, discussion and destination-equivalence checks.
+
 ## Current status
 
 **NOTION PLATFORM RETIRED — SOURCE MIGRATION AND DEPENDENCY AUDIT IN PROGRESS.**
