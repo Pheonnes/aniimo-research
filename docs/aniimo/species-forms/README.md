@@ -65,3 +65,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 16](detailed-multi-form-records-batch-16.md) — 8 individual form rows for Jawling, Jeglid, Melloblum and Piopiota; cumulative detailed progress 205/225 rows across 64/74 species. Includes cross-source corroboration for Jawling and Jeglid and preserves Whisperwake No.027.
 
 - [Detailed Multi-Form Records — Batch 17](detailed-multi-form-records-batch-17.md) — 8 individual form rows for Popota, Pouchwisp, Reefish and Royalby; cumulative detailed progress 213/225 rows across 68/74 species. Records Reefish's 83/98 navigation anomaly and Whisperwake identifiers.
+
+- [Detailed Multi-Form Records — Batch 18](detailed-multi-form-records-batch-18.md) — 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite; completes transcription at 225/225 rows across 74/74 species. Final subset transcription now awaits row-level audit and cross-source reconciliation.
