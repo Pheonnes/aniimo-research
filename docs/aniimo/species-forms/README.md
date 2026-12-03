@@ -71,3 +71,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Catalogue Audit — 2026-12-02](detailed-multi-form-catalogue-audit-2026-12-02.md) — 225/225 rows joined to all 74 census species; zero duplicate parent/form keys, zero missing/extra species and zero per-species count mismatches. Cross-source reconciliation remains open.
 
 - [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) — dated comparison of AniimoVerse 225/277, AniimoPlay 265, AniimoWiki 206/224, CozyGameGuides 252, AniimoGG 130, AniimoGame.wiki 223 and Aniimo FR's 53 regional-form species; raw totals are not directly comparable.
+
+- [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) — initial 10-form official Prismana sample; 9 exact tracker matches, one Pouchwisp Prismana tracker gap; AniimoPlay parent-only identity in this sample. Full 225-row join remains in progress.
