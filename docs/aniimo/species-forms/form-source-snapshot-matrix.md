@@ -11,6 +11,7 @@
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | AniimoVerse Multi-Form Census | Current source page; date not stated in captured record | 74 multi-form species | 151 alternatives | 225 total forms | 74 Basic + 151 alternatives across 20 morphology types; subset, not full roster | OBSERVED |
 | AniimoVerse Aniilog | Crawled 2026-12-02 | 124 Aniimo | 277 forms total | 277 form entries | Full Aniilog headline; source does not expose a stable row-level export in the captured snapshot | OBSERVED |
+| Official Aniimo Wiki | Current crawl 2026-12-02 | Individual base and form pages by source-native item ID | No complete global form total asserted in this audit | Not stated | Official per-Aniimo pages expose exact form labels, elements, attributes, skills and habitats; use for primary row-level validation | CONFIRMED official reference pages |
 | AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries | 124 base + 141 named alternate-form entries | OBSERVED secondary-source snapshot |
 | CozyGameGuides Aniilog index | Updated 2026-10-30 | 118 Aniimo | 104 regional + 30 Prismana | 252 forms | 118 base + 134 alternate records; source states data read from wiki.aniimo.com | OBSERVED secondary-source snapshot |
 | AniimoWiki Aniilog database (aniimo-wiki.org) | Source snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 records | Earlier official-index snapshot; older roster scope | OBSERVED dated snapshot |
@@ -31,7 +32,11 @@ The official Aniimo update notice published 2026-10-27 for the 2026-10-29 update
 
 Classification: OFFICIALLY ANNOUNCED for those named forms and system changes. This notice does not establish the complete global roster count or every current form's eligibility. See [Prismana Form-Change System](../evolution-growth/prismana-form-change-system.md). Official source: https://www.aniimo.com/pt/newslist/detail/100244.
 
-## 3. Count arithmetic and unresolved differences
+## 3. Primary-source form validation
+
+The official Aniimo Wiki provides individual form pages under source-native item IDs. The ten Prismana forms in the initial crosswalk sample have dedicated official pages, and their unordered element sets match the AniimoVerse transcription. For nine dual-element sample forms the official wiki displays the added element first; AniimoVerse displays the base element first. This is a display-order convention observed in the sample, not an element-set conflict. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
+
+## 4. Count arithmetic and unresolved differences
 
 ### 3.1 AniimoVerse 225 subset versus 277 headline
 
@@ -56,8 +61,9 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 - The 2026-08-21 AniimoWiki form sweep (57 species, 130 additional form pages) is an earlier taxonomy baseline, not the current 74-species/225-form census.
 - The 2026-11-06 AniimoGG compendium (118 Basic +12 Prismana) explicitly covers only a restricted set of official form records, not the full form universe.
 
-## 4. Sources and exact URLs
+## 5. Sources and exact URLs
 
+- Official Aniimo Wiki: https://wiki.aniimo.com/
 - AniimoVerse Aniilog: https://www.aniimoverse.com/aniilog
 - AniimoVerse multi-form guide/census: https://www.aniimoverse.com/guides/regional-forms
 - AniimoPlay / AniimoGuide Aniidex: https://aniimoplay.com/aniidex
@@ -70,7 +76,7 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 - Aniimo FR: https://aniimofrance.com/en/formes/
 - Official update notice: https://www.aniimo.com/pt/newslist/detail/100244
 
-## 5. Reconciliation controls
+## 6. Reconciliation controls
 
 - Never compare raw totals without preserving the source's definition of base, alternate, regional, weather, Prismana, combat, Umbrabow, seasonal and other form categories.
 - Preserve source publication/update date and the exact count wording.
@@ -79,7 +85,7 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 - Treat AniimoWiki's 224-entry collection tracker as a separate checklist population until exact row-level join is complete.
 - Treat AniimoPlay's 141 alternate-form list as a different category scope until exact row-level join is complete.
 
-## 6. Outstanding work
+## 7. Outstanding work
 
 1. Obtain/parse row-level exports for the 224 tracker, 141 alternate-form list and 277 AniimoVerse forms.
 2. Create a parent/form/source-ID crosswalk with explicit MATCH, ALIAS, SOURCE-ONLY, CENSUS-ONLY, DUPLICATE and UNRESOLVED states.
@@ -88,6 +94,6 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 5. Resolve the 224 tracker population and known omitted form records.
 6. Validate official announcement claims and current form availability against the live client or authoritative data.
 
-## 7. Completion gate
+## 8. Completion gate
 
 This matrix is a dated source-scope snapshot, not a completed row-level crosswalk. It is complete only when each source population is defined, its row identities are mapped, discrepancies are classified, and unresolved differences are explicitly recorded.
