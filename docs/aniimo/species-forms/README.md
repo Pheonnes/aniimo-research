@@ -35,3 +35,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 01](detailed-multi-form-records-batch-01.md) — 26 individual form rows transcribed for Iris, Irisal, Scorchhowl and Turbo (4/74 species; 26/225 subset records); source-page and taxonomy validation pending.
 
 - [Detailed Multi-Form Records — Batch 02](detailed-multi-form-records-batch-02.md) — 20 individual form rows for Cornet, Ignitis, Pawney and Thornblade; combined detailed progress 46/225 rows across 8/74 species.
+
+- [Detailed Multi-Form Records — Batch 03](detailed-multi-form-records-batch-03.md) — 16 individual form rows for Blazen, Budclaw, Flamerion and Flutternym; combined detailed progress 62/225 rows across 12/74 species.
