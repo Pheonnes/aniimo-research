@@ -2,7 +2,7 @@
 
 **Parent:** Aniimo Encyclopedia → Species & Forms → Evolutionary Family / Lineage Crosswalk  
 **Status:** DOCUMENTATION IN PROGRESS  
-**Evidence class:** OBSERVED — secondary-source transcription; not publisher-certified and not independently validated against a live client in this pass.  
+**Evidence class:** OBSERVED — secondary-source transcription and source-internal reconciliation; not publisher-certified and not independently validated against a live client in this pass.  
 **Source:** https://www.aniimoverse.com/guides/evolution-lines  
 **Source update date:** 2026-09-19  
 **Retrieved:** 2026-12-02
@@ -11,7 +11,7 @@
 
 AniimoVerse's evolution-line guide reports **118 Aniimo in 47 evolution families**, comprising **23 linear families, 19 branching families and 5 standalone families**. It separately labels **2 out-of-dex specials**. The guide's 47 family headings and member lists transcribe to 118 named records (47 groups; 118 member-name occurrences).
 
-This is a source-specific family model, not an official universal roster count. It must not be merged mechanically with the 124-row Aniilog numbered-entry register. The 124-row register is a source-list transcription with multiple ID namespaces; family membership must be joined by exact source-native identity and separately reconciled. No numeric ID has been assigned here where the evolution guide does not expose one.
+This is a source-specific family model, not an official universal roster count. The guide separately lists four additional records (Cheekie, Wavwal, Malangel, Malevsera) in a no-requirement section, while their current individual Aniilog pages now display two explicit two-node family paths. The main 47-family table contains 118 named nodes; the two supplemental pairs add four regular Aniimo and two additional family groupings. Counting all displayed lineages yields 49 groupings (47 main-list + 2 supplemental pairs), but AniimoVerse's headline remains 47. Preserve both counts with scope labels rather than silently replacing the published headline. The 124-row register includes 122 regular Aniimo plus two special out-of-dex records. The 124-row register is a source-list transcription with multiple ID namespaces; family membership is joined by exact names and preserved source-native IDs.
 
 The source says Lumin, Gamma and Nova are ordinary stages; Irisalis and Somniwing are labelled Legendary, but that label is not an additional evolution step. It also describes Lunara and Helion as special out-of-dex records whose Ultimate transformations to Fennelun and Soleon are temporary combat transformations, not permanent evolution branches.
 
@@ -67,11 +67,22 @@ The source says Lumin, Gamma and Nova are ordinary stages; Irisalis and Somniwin
 | FAM-Susuta | Susuta; Popota; Piopiota; Panpanta | 4 | Lumin → Gamma; two listed Nova destinations |
 | FAM-Wisptis | Wisptis; Ignitis; Fulmintis | 3 | Lumin root; two listed Nova destinations |
 
+## Supplemental family pairs and source-internal requirement conflict
+
+The guide's section 07 says Cheekie, Wavwal, Malangel and Malevsera belong to family lines shown there, but says the client had no level, condition or material requirement rows configured. The current individual Aniilog pages now expose the following two complete paths:
+
+| Supplemental family key | Directed edge | Individual Aniilog page requirements | Source record |
+|---|---|---|---|
+| FAM-Cheekie | Cheekie → Wavwal | Aniimo level 53; use Cheekie to defeat 1 Cheekie; 1 Freeze Stone | [Cheekie Aniilog](https://www.aniimoverse.com/aniilog/cheekie) and [Wavwal Aniilog](https://www.aniimoverse.com/aniilog/wavwal) |
+| FAM-Malangel | Malangel → Malevsera | Aniimo level 53; 1 Freeze Stone | [Malangel Aniilog](https://www.aniimoverse.com/aniilog/malangel) and [Malevsera Aniilog](https://www.aniimoverse.com/aniilog/malevsera) |
+
+These individual Aniilog pages are newer/currently crawled records than the guide's 19 September 2026 article snapshot, but the pages do not expose a clear per-record update timestamp. Classify the guide statement as OUTDATED relative to the current individual-page data, while retaining it as historical source evidence. The individual pages are still a secondary-source database and do not constitute publisher certification or a direct live-client capture. Do not mark the four as requirement-free. The base route register keeps these two edges separate from the guide's 71-row base-route table because that table omits them.
+
 ## Standalone and special-record distinctions
 
-- Five single-member families in the source's family register: Besauce, Irisalis, Jaguaraun, Somniwing and Sparkelf.
+- Five single-member families in the source's 47-family main list: Besauce, Irisalis, Jaguaraun, Somniwing and Sparkelf. The two supplemental pairs above are additional to that main-list count.
 - Two special out-of-dex records: Lunara and Helion. The guide describes their Ultimate-triggered transformations to Fennelun and Soleon as temporary and ending when combat ends. These are not permanent Lumin/Gamma/Nova evolution steps.
-- The guide separately identifies four Aniimo with no evolution requirement rows configured in the client at the source snapshot: Cheekie, Wavwal, Malangel and Malevsera. It states their family shape is known, but this crosswalk does not assign them to a family without an explicit tree/member mapping in the captured page. Their records remain unresolved against the 124-entry register.
+- The 19 September guide separately identifies Cheekie, Wavwal, Malangel and Malevsera as belonging to two additional family lines but having no requirement rows at that time. Current individual Aniilog pages show Cheekie → Wavwal and Malangel → Malevsera, including requirements. Their provisional family keys are now assigned.
 - The 47 family headings above contain 118 member-name occurrences. The guide's 118 count is not independently confirmed here against official index IDs.
 
 ## Explicitly documented branch examples
@@ -119,7 +130,7 @@ The full 57-row table is preserved at the source URL and remains a separate inge
 
 - Completed provisionally on 2026-12-02: the 118 family member names were exact-name matched to the 124-entry register, assigning 118 provisional family keys while preserving each register row's source-native ID. Re-audit name identity against official/client records before treating this as publisher-confirmed.
 - Reconcile the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) and the two special out-of-dex records (Lunara, Helion) against the 124-row entry register; do not force them into the 47 family groups.
-- Resolve the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) against the numbered-entry and current client records.
+- Capture official/client evidence for the two supplemental edges and their level/material requirements; current values are secondary-source only.
 - Independently capture all 47 family graphs as directed edges (parent → child), not just family member lists.
 - Reconcile 23 / 19 / 5 topology counts against the explicit graph.
 - Capture all 57 form-specific route rows with conditions and cross-link to form records.
@@ -128,4 +139,13 @@ The full 57-row table is preserved at the source URL and remains a separate inge
 
 ## Completion gate
 
-The family crosswalk is not complete until all family nodes have stable source-native identities, directed edges are captured, all 124 Aniilog entry rows are reconciled or explicitly dispositioned, all 57 form-specific routes are accounted for, and disagreements are recorded with evidence and status.
+The family crosswalk is not complete until all 122 regular Aniimo family nodes have stable source-native identities, all 49 observed family groupings (47 main-list + 2 supplemental pairs) have directed edges captured, all 124 Aniilog entry rows are reconciled or explicitly dispositioned, all 57 form-specific routes are accounted for, and disagreements are recorded with evidence and status.
+
+
+## Evidence references — supplemental family pairs
+
+- Evolution-line guide, 19 September 2026: https://www.aniimoverse.com/guides/evolution-lines
+- Cheekie individual Aniilog page: https://www.aniimoverse.com/aniilog/cheekie — Cheekie Lumin → Wavwal Nova; level 53, defeat one Cheekie using Cheekie, Freeze Stone ×1.
+- Wavwal individual Aniilog page: https://www.aniimoverse.com/aniilog/wavwal — confirms Cheekie → Wavwal and the same requirement.
+- Malangel individual Aniilog page: https://www.aniimoverse.com/aniilog/malangel — Malangel Lumin → Malevsera Nova; level 53, Freeze Stone ×1.
+- Malevsera individual Aniilog page: https://www.aniimoverse.com/aniilog/malevsera — confirms Malangel → Malevsera and the same requirement.
