@@ -96,7 +96,7 @@ AniimoVerse's evolution conditions guide reports 71 base-form species routes and
 | Cheekie | Wavwal | 53 | Use Cheekie to defeat 1 Cheekie | 1 Freeze Stone | FAM-Cheekie | https://www.aniimoverse.com/aniilog/cheekie ; https://www.aniimoverse.com/aniilog/wavwal |
 | Malangel | Malevsera | 53 | No additional condition listed | 1 Freeze Stone | FAM-Malangel | https://www.aniimoverse.com/aniilog/malangel ; https://www.aniimoverse.com/aniilog/malevsera |
 
-These two routes are a discrepancy against the 19 September guide's section 07, which says the client has no requirement rows for the four Aniimo. The current individual pages show level/material requirements (and a candidate-specific defeat condition for Cheekie). Treat the guide statement as OUTDATED relative to the individual page snapshot, but retain it in the historical source record. No direct client validation is claimed.
+These two routes are a discrepancy against the 19 September guide's section 07, which says the client has no requirement rows for the four Aniimo. The current individual pages show level/material requirements (and a candidate-specific defeat condition for Cheekie). Classify the guide statement as DISPUTED against the individual-page snapshot. The guide has a 19 September update date, but the individual pages expose no per-record update timestamp; temporal precedence is not established. Retain both source claims pending official/client validation. No direct client validation is claimed.
 
 ## Route-shape and cost controls
 
