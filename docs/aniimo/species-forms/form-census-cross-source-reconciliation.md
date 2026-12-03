@@ -90,7 +90,7 @@ Do not match forms by name alone when the same morphology label occurs on multip
 
 ## Outstanding work
 
-- Individual form ingestion has reached 46/225 multi-form subset rows across 8/74 species: [Batch 01](detailed-multi-form-records-batch-01.md) covers Iris, Irisal, Scorchhowl and Turbo; [Batch 02](detailed-multi-form-records-batch-02.md) covers Cornet, Ignitis, Pawney and Thornblade. Continue the remaining 66 species, then obtain/export all 277 AniimoVerse form rows and preserve source-native form IDs and parent Aniimo IDs.
+- Individual form ingestion has reached 62/225 multi-form subset rows across 12/74 species: [Batch 01](detailed-multi-form-records-batch-01.md) covers Iris, Irisal, Scorchhowl and Turbo; [Batch 02](detailed-multi-form-records-batch-02.md) covers Cornet, Ignitis, Pawney and Thornblade; [Batch 03](detailed-multi-form-records-batch-03.md) covers Blazen, Budclaw, Flamerion and Flutternym. Continue the remaining 62 species, then obtain/export all 277 AniimoVerse form rows and preserve source-native form IDs and parent Aniimo IDs.
 - Obtain/export all 141 AniimoGuide alternate-form rows and 124 numbered entries.
 - Match the two sources by parent Aniimo identity + form type, then identify the 12-record headline gap.
 - Determine whether Fennelun and Soleon are counted as forms, combat transformations or special records by each source.
