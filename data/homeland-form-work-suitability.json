@@ -144,7 +144,11 @@
       "confidence": "HIGH CONFIDENCE",
       "sources": [
         "https://www.aniimoverse.com/guides/homeland-staffing",
-        "https://aniimotools.dev/aniidex/emberpup"
+        "https://aniimotools.dev/aniidex/emberpup",
+        "https://aniimolab.com/form/1005100",
+        "https://wikily.gg/aniimo/aniilog/emberpup/homeland",
+        "https://aniimo.gamevault.in/en/aniimo/emberpup",
+        "https://wiki.aniimo.com/item/001/basic-form"
       ]
     },
     {
@@ -175,7 +179,12 @@
       "confidence": "HIGH CONFIDENCE",
       "sources": [
         "https://www.aniimoverse.com/guides/homeland-staffing",
-        "https://www.aniimo.gg/aniimo/emberpup-1005101/"
+        "https://www.aniimo.gg/aniimo/emberpup-1005101/",
+        "https://aniimolab.com/form/1005101",
+        "https://wikily.gg/aniimo/aniilog/emberpup-highland-form/homeland",
+        "https://aniimo.gamevault.in/en/aniimo/emberpup",
+        "https://game8.co/games/Aniimo/archives/621560",
+        "https://wiki.aniimo.com/item/001/highland-form"
       ]
     },
     {
@@ -506,6 +515,35 @@
         "https://www.aniimo.com/newslist/detail/100145",
         "https://aniimowiki.dev/aniimo/irisalis",
         "https://game8.co/games/Aniimo/archives/621647"
+      ]
+    },
+    {
+      "form_id": "emberpup-timberline",
+      "species": "Emberpup",
+      "form": "Timberline Form",
+      "form_type": "Regional",
+      "elements": [
+        "Fire"
+      ],
+      "homeland_abilities": [
+        {
+          "ability": "Fire",
+          "level": 1
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ],
+      "acquisition_note": "Timberline Form; exact acquisition route not yet reconciled",
+      "status": "PARTIALLY VERIFIED",
+      "confidence": "HIGH CONFIDENCE",
+      "sources": [
+        "https://wiki.aniimo.com/item/001/timberline-form",
+        "https://wikily.gg/aniimo/aniilog/emberpup-mountain-woods-form/homeland",
+        "https://gamewith.ai/aniimo/en/aniimo/emberpup-timberline-form",
+        "https://aniimo.gamevault.in/en/aniimo/emberpup",
+        "https://aniimopocket.com/aniilog/emberpup"
       ]
     }
   ],
