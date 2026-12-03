@@ -8,7 +8,7 @@
 
 ## Scope
 
-This batch captures the next four species in the 74-species multi-form census: Fenmane, Fenrier, Fulmintis and Gachapus. Each individual Aniilog page lists two morphologies, adding eight rows. Cumulative detailed transcription becomes 181/225 rows across 52/74 species. The 225 denominator remains the source-defined multi-form subset (74 Basic + 151 alternatives), not the full roster.
+This batch captures the next four species in the active transcription queue: Fenmane, Fenrier, Fulmintis and Gachapus. Each individual Aniilog page lists two morphologies, adding eight rows. Cumulative detailed transcription becomes 181/225 rows across 52/74 species. The 225 denominator remains the source-defined multi-form subset (74 Basic + 151 alternatives), not the full roster.
 
 ## Form record rows
 
