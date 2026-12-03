@@ -280,3 +280,8 @@ The 225/225 transcription across 74/74 census species has passed the internal ce
 ## Official Prismana primary-source capture — 2026-12-02
 
 Captured the official Aniimo update notice published 2026-10-27 for the 2026-10-29 update. It names four season-exclusive Prismana forms (Jeburst, Glameep, Pouchwisp, Royalby), four regional Prismana forms (Gachapus, Sugartini, Jabster, Whirlbite), Hypnyto and its Prismana Form through the Companion Handbook, and Prismana Ekrim as a Season Achievement exclusive. It also announces the general Prismana Orb eligibility expansion, retention of Acquired Potential/Mutation/Personality and the Whisperwake Isles-specific Orb. See [Prismana Form-Change System](evolution-growth/prismana-form-change-system.md). Classification: OFFICIALLY ANNOUNCED; current-client validation and item details remain open.
+
+
+## Cross-source count scope baseline — 2026-12-02
+
+Added [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md), preserving dated counts from AniimoVerse (74/225 subset; 124/277 full Aniilog), AniimoPlay (124 +141 =265, updated 2026-11-02), CozyGameGuides (118 +134 =252, updated 2026-10-30), AniimoWiki dated snapshots, AniimoGG, AniimoGame.wiki and Aniimo FR's regional-only index. Count arithmetic highlights unresolved differences: 225 subset +50 single-form species implies 275, two below the 277 headline; AniimoPlay's 265 is 12 below AniimoVerse's 277. These are source-scope discrepancies, not normalized facts. Next subtask: row-level source-native identity crosswalk.
