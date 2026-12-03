@@ -51,3 +51,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 09](detailed-multi-form-records-batch-09.md) — 12 individual form rows for Panpanta, Pranky, Rookey and Skippy; cumulative detailed progress 145/225 rows across 36/74 species. Records Pranky's 14/98 page-navigation anomaly and Panpanta's Water-only Prismana element display.
 
 - [Detailed Multi-Form Records — Batch 10](detailed-multi-form-records-batch-10.md) — 12 individual form rows for Tromber, Tubster, Waleetle and Wisptis; cumulative detailed progress 157/225 rows across 40/74 species. Preserves the Waleetle Earth/Dark Prismana and Wisptis Dark/Fire Highland element pairs.
+
+- [Detailed Multi-Form Records — Batch 11](detailed-multi-form-records-batch-11.md) — 8 individual form rows for Baleetle, Bolty, Bonesky and Bouldus; cumulative detailed progress 165/225 rows across 44/74 species. Separates morphology counts from branching evolution-family totals.
