@@ -58,7 +58,7 @@ The table is a net row-count reconciliation, not a statement that every source i
 - HPF-1A fully closed exit gates: **0/7** (milestone-wide acceptance is stricter than count localization).
 - HPF-1B fully closed gates: **2/5** (bounded four-system source manifests and reconciliation).
 - Homeland facility-family audits: **29/29** focused facility records complete; this is facility coverage, not formula ingestion.
-- Overall Aniimo foundation: **85% qualitative**, unchanged. No percentage increase is justified by localizing the count gap alone.
+- Overall Aniimo foundation: **NOT CALIBRATED**. The former 85% qualitative figure is a historical estimate and must not be reported as a current completion measure.
 
 ## Next execution order
 
@@ -72,7 +72,7 @@ The table is a net row-count reconciliation, not a statement that every source i
 
 ## Evidence and source boundaries
 
-This checkpoint uses the current Notion HPF-1A ledger and the repository's source-native manifests and recipe-method crosswalk. The underlying sources are community-maintained databases unless explicitly identified otherwise. No claim of live-client validation is made.
+This checkpoint uses the preserved Dropbox HPF-1A source snapshot together with the repository's source-native manifests and recipe-method crosswalk. Notion is retired and is not an active research dependency. The underlying sources are community-maintained databases unless explicitly identified otherwise. No claim of live-client validation is made.
 
 Key source pages:
 - AniimoTools recipes: https://aniimotools.dev/systems/recipes/
