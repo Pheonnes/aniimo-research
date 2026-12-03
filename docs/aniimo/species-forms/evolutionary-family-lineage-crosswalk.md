@@ -1,0 +1,131 @@
+# Evolutionary Family & Lineage Crosswalk — AniimoVerse Snapshot
+
+**Parent:** Aniimo Encyclopedia → Species & Forms → Evolutionary Family / Lineage Crosswalk  
+**Status:** DOCUMENTATION IN PROGRESS  
+**Evidence class:** OBSERVED — secondary-source transcription; not publisher-certified and not independently validated against a live client in this pass.  
+**Source:** https://www.aniimoverse.com/guides/evolution-lines  
+**Source update date:** 2026-09-19  
+**Retrieved:** 2026-12-02
+
+## Scope and interpretation
+
+AniimoVerse's evolution-line guide reports **118 Aniimo in 47 evolution families**, comprising **23 linear families, 19 branching families and 5 standalone families**. It separately labels **2 out-of-dex specials**. The guide's 47 family headings and member lists transcribe to 118 named records (47 groups; 118 member-name occurrences).
+
+This is a source-specific family model, not an official universal roster count. It must not be merged mechanically with the 124-row Aniilog numbered-entry register. The 124-row register is a source-list transcription with multiple ID namespaces; family membership must be joined by exact source-native identity and separately reconciled. No numeric ID has been assigned here where the evolution guide does not expose one.
+
+The source says Lumin, Gamma and Nova are ordinary stages; Irisalis and Somniwing are labelled Legendary, but that label is not an additional evolution step. It also describes Lunara and Helion as special out-of-dex records whose Ultimate transformations to Fennelun and Soleon are temporary combat transformations, not permanent evolution branches.
+
+## Source-transcribed family register
+
+| Family key (provisional root label) | Members in source order | Member count | Source stage / topology note |
+|---|---|---:|---|
+| FAM-Baleetle | Baleetle; Waleetle; Bouldus | 3 | Lumin root; two listed Nova destinations |
+| FAM-Besauce | Besauce | 1 | Standalone |
+| FAM-Bolty | Bolty; Blazen; Hoptail | 3 | Lumin root; two listed Nova destinations |
+| FAM-Bonesky | Bonesky; Fenrier; Glynsera | 3 | Lumin → Gamma → Nova sequence |
+| FAM-Bubbeep | Bubbeep; Glameep | 2 | Lumin → Nova |
+| FAM-Budclaw | Budclaw; Shrubclaw; Geoclaw | 3 | Lumin root; two listed Nova destinations |
+| FAM-Budsquire | Budsquire; Thornblade; Melloblum | 3 | Lumin root; two listed Nova destinations |
+| FAM-Bulbly | Bulbly; Veilfloat; Luminelle | 3 | Lumin → Gamma → Nova sequence |
+| FAM-Celestis | Celestis; Stellarys | 2 | Lumin → Nova |
+| FAM-Chirpi | Chirpi; Tromber; Cornet; Tubster | 4 | Lumin root; three listed Nova destinations |
+| FAM-Coinwisp | Coinwisp; Pouchwisp | 2 | Lumin → Nova |
+| FAM-Cozite | Cozite; Bailite | 2 | Lumin → Nova |
+| FAM-Cubbo | Cubbo; Grizbo | 2 | Lumin → Nova |
+| FAM-Dewlop | Dewlop; Dewple | 2 | Lumin → Nova |
+| FAM-Dewy | Dewy; Fragrancier | 2 | Lumin → Nova |
+| FAM-Eko | Eko; Eklue; Ekrim | 3 | Lumin root; two listed Nova destinations |
+| FAM-Emberpup | Emberpup; Flameruff; Scorchhowl; Inferlupa | 4 | Lumin → Gamma; two listed Nova destinations |
+| FAM-Fahloo | Fahloo; Erlath | 2 | Lumin → Nova |
+| FAM-Fentuft | Fentuft; Fenmane | 2 | Lumin → Nova |
+| FAM-Flutternym | Flutternym; Gracewing | 2 | Lumin → Nova |
+| FAM-Helmut | Helmut; Pawney; Rookey | 3 | Lumin root; two listed Nova destinations |
+| FAM-Hummin | Hummin; Hexxin; Tuckin | 3 | Lumin root; two listed Nova destinations |
+| FAM-Hypnowl | Hypnowl; Mesmerowl; Hypnyto | 3 | Lumin root; two listed Nova destinations |
+| FAM-Iris | Iris; Irisal | 2 | Lumin → Nova |
+| FAM-Irisalis | Irisalis | 1 | Standalone; Legendary label |
+| FAM-Jaguaraun | Jaguaraun | 1 | Standalone |
+| FAM-Jawling | Jawling; Helmwhelp; Helgon; Infergon | 4 | Lumin → Gamma; two listed Nova destinations |
+| FAM-Jeglid | Jeglid; Jeburst | 2 | Lumin → Nova |
+| FAM-Lilipole | Lilipole; Scrubbit | 2 | Lumin → Nova |
+| FAM-Nimbi | Nimbi; Turbo; Dreaple | 3 | Lumin root; two listed Nova destinations |
+| FAM-Pebbling | Pebbling; Lavazar; Geodeback; Magmarex; Minespine | 5 | Lumin root; Gamma intermediates and two listed Nova destinations |
+| FAM-Pomegg | Pomegg; Pomawk; Dazmand | 3 | Lumin root; two listed Nova destinations |
+| FAM-Popapus | Popapus; Gachapus | 2 | Lumin → Nova |
+| FAM-Prawnch | Prawnch; Jabster | 2 | Lumin → Nova |
+| FAM-Puffby | Puffby; Buffby; Royalby | 3 | Lumin root; two listed Nova destinations |
+| FAM-Reefish | Reefish; Coraliz | 2 | Lumin → Nova |
+| FAM-Salabask | Salabask; Crocobask | 2 | Lumin → Nova |
+| FAM-Saws | Saws; Whirlbite | 2 | Lumin → Nova |
+| FAM-Shelly | Shelly; Sheldon; Sherro | 3 | Lumin → Gamma → Nova |
+| FAM-Skippy | Skippy; Pranky; Glacy; Leafy | 4 | Lumin → Gamma; two listed Nova destinations |
+| FAM-Somniwing | Somniwing | 1 | Standalone; Legendary label |
+| FAM-Sparkelf | Sparkelf | 1 | Standalone |
+| FAM-Sparki | Sparki; Flamerion | 2 | Lumin → Nova |
+| FAM-Squarrel | Squarrel; Squashel | 2 | Lumin → Nova |
+| FAM-Sugarfish | Sugarfish; Sugarslime; Sugartini | 3 | Lumin root; two listed Nova destinations |
+| FAM-Susuta | Susuta; Popota; Piopiota; Panpanta | 4 | Lumin → Gamma; two listed Nova destinations |
+| FAM-Wisptis | Wisptis; Ignitis; Fulmintis | 3 | Lumin root; two listed Nova destinations |
+
+## Standalone and special-record distinctions
+
+- Five single-member families in the source's family register: Besauce, Irisalis, Jaguaraun, Somniwing and Sparkelf.
+- Two special out-of-dex records: Lunara and Helion. The guide describes their Ultimate-triggered transformations to Fennelun and Soleon as temporary and ending when combat ends. These are not permanent Lumin/Gamma/Nova evolution steps.
+- The guide separately identifies four Aniimo with no evolution requirement rows configured in the client at the source snapshot: Cheekie, Wavwal, Malangel and Malevsera. It states their family shape is known, but this crosswalk does not assign them to a family without an explicit tree/member mapping in the captured page. Their records remain unresolved against the 124-entry register.
+- The 47 family headings above contain 118 member-name occurrences. The guide's 118 count is not independently confirmed here against official index IDs.
+
+## Explicitly documented branch examples
+
+The guide explicitly describes these as branching in its branch-planning section:
+- Chirpi → Tromber, Cornet or Tubster (three final routes).
+- Baleetle → Waleetle or Bouldus.
+- Bolty → Blazen or Hoptail.
+- Budclaw → Shrubclaw or Geoclaw.
+- Budsquire → Thornblade or Melloblum.
+- Eko → Eklue or Ekrim.
+- Emberpup → Scorchhowl or Inferlupa (after Flameruff).
+- Helmut → Pawney or Rookey.
+
+It separately warns that Helmwhelp belongs to the Jawling family, while Helmut is a different family. This is a useful identity control: similar labels or visual/role similarity must not override the source's explicit lineage assignment.
+
+The guide's aggregate topology is 23 linear, 19 branching and 5 standalone. The complete per-family edge list and exact 19-branch classification still require a structured edge-level transcription from the source trees / in-client evolution data; do not infer every edge solely from member order.
+
+## Form-specific evolution routes
+
+The source reports 57 regional, weather, night and Prismana form-specific routes across 26 species. It says these routes retain the basic route's level and item cost while adding a location, time, weather or other form-specific condition. This is a separate layer from family identity and must be catalogued in the Evolution Prerequisite and Form-Specific Route register, not duplicated as new families.
+
+Representative source-listed examples include:
+- Emberpup Highland → Flameruff Highland; Emberpup Timberline → Flameruff Timberline.
+- Chirpi Highland / Beach routes to its three destinations.
+- Popota Nighttime branches to Panpanta or Piopiota with different personality requirements.
+- Hummin Mountain routes to Hexxin or Tuckin.
+- Bonesky Nighttime → Fenrier Nighttime.
+- Iris regional forms → Irisal with location/time conditions.
+
+The full 57-row table is preserved at the source URL and remains a separate ingestion task; this document does not claim all 57 rows have been transcribed.
+
+## Identity and reconciliation rules
+
+1. Family key identifies a lineage graph, not a form, source ID, stage label, or temporary combat state.
+2. A family root is a provisional stable key based on the source's named root; do not treat it as an official internal game ID.
+3. Preserve every source-native Aniilog ID and namespace in the numbered-entry register; link to this family key only after exact name + ID reconciliation.
+4. Do not infer missing family members from numeric ID gaps.
+5. Do not treat regional, weather, Prismana, Sparkling, Umbral, boss or other mutable forms as new evolutionary families unless a source explicitly establishes a separate lineage.
+6. Do not treat a standalone label as proof that the Aniimo can never evolve in a later build; it means no branch is listed in this source snapshot.
+7. Keep source claims, direct client observations, official statements and derived interpretations in separate evidence fields.
+8. Any conflict with official index or in-client evolution display remains DISPUTED until resolved by a dated, reproducible comparison.
+
+## Outstanding work
+
+- Join the 118 source family members to exact source-native IDs in the 124-entry Aniilog register.
+- Account for all six unmatched / out-of-scope entry rows without assuming their family status.
+- Resolve the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) against the numbered-entry and current client records.
+- Independently capture all 47 family graphs as directed edges (parent → child), not just family member lists.
+- Reconcile 23 / 19 / 5 topology counts against the explicit graph.
+- Capture all 57 form-specific route rows with conditions and cross-link to form records.
+- Compare the family graph against the official index and dated in-client evolution previews.
+- Reassess after game updates; source snapshot is 2026-09-19.
+
+## Completion gate
+
+The family crosswalk is not complete until all family nodes have stable source-native identities, directed edges are captured, all 124 Aniilog entry rows are reconciled or explicitly dispositioned, all 57 form-specific routes are accounted for, and disagreements are recorded with evidence and status.
