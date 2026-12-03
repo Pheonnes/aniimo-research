@@ -9,37 +9,39 @@ Species/forms, identity, attributes/types, abilities, traits, evolution or form 
 
 ## Subpage index
 
-- Species and form identity
-- Attributes and elemental/type taxonomy
-- Abilities, traits and passive effects
-- Evolution/form changes and growth
-- Roster identity and acquisition cross-links
+- [Species & Forms](../aniimo/species-forms/README.md)
+- [Attributes & Types](../aniimo/attributes-types/README.md)
+- [Abilities, Skills & Traits](../aniimo/abilities-traits/README.md)
+- [Evolution, Form Changes & Growth](../aniimo/evolution-growth/README.md)
+- [Acquisition & Cross-Foundation Links](../aniimo/acquisition-crosslinks/README.md)
+- [Roster & Skill Count Reconciliation](../aniimo/reconciliation/2026-12-02-roster-and-skill-count-conflicts.md)
 
 ## Catalogue index
 
-- Canonical Aniimo roster
-- Species/form aliases and IDs
-- Attribute and type catalogue
-- Ability and trait catalogue
+- Canonical Aniimo roster — IN PROGRESS; row-level ingestion not complete
+- Species/form aliases and IDs — NOT STARTED
+- Attribute and type catalogue — NOT STARTED
+- Ability and trait catalogue — NOT STARTED
+- Evolution and form-change graph — NOT STARTED
+- Habitat/acquisition crosswalk — NOT STARTED
 
 ## Existing canonical research records
 
-- [`docs/aniimo/README.md`](../aniimo/README.md)
-- [`docs/aniimo/roster-census.md`](../aniimo/roster-census.md)
-- [`docs/aniimo/held-items-contracts-investment.md`](../aniimo/held-items-contracts-investment.md)
-- [`docs/aniimo/held-item-catalog.md`](../aniimo/held-item-catalog.md)
+- [Aniimo Encyclopedia index](../aniimo/README.md)
+- [Roster census and dataset reconciliation](../aniimo/roster-census.md)
+- [Form record schema](../aniimo/form-record-schema.md)
+- [Roster and skill count conflict register](../aniimo/reconciliation/2026-12-02-roster-and-skill-count-conflicts.md)
 
-## Named subsubjects and filing boundaries
-
-- Open subsubject: Complete species/form census with stable IDs
-- Open subsubject: Ability/trait source reconciliation
-- Open subsubject: Evolution/form change rules and client verification
+Held Item equipment records are assigned to [Items & Economy → Held Items](../items-economy/held-items/README.md); Aniimo compatibility and signature-skill links remain cross-foundation references, not duplicate item records.
 
 ## Open research and validation gaps
 
-- Complete species/form census with stable IDs
-- Ability/trait source reconciliation
+- Complete species/form census with stable IDs and row-level source matching
+- Ability/trait source reconciliation, including 605 vs 355 skill count discrepancy
 - Evolution/form change rules and client verification
+- Current build verification for each species/form and patch-affected skills
+- Habitat, acquisition, mobility and Home Ability cross-links
+- Exact separation of base species, form, stage, mutable state and unreleased client-file discoveries
 
 ## Record acceptance requirements
 
