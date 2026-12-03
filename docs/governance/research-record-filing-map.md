@@ -339,3 +339,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Recorded three more 98/124 individual-page navigation anomalies and collection-tracker omissions for Budsquire Towerwood, Helgon Mountain and Helmwhelp Mountain.
 - Expected repository inventory: 150 tracked files / 148 Markdown files, derived from the prior 139/137 checkpoint plus eleven new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 14 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 15 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 15](../aniimo/species-forms/detailed-multi-form-records-batch-15.md): eight rows for Hummin, Hypnyto, Infergon and Inferlupa.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 197/225 rows across 60/74 species.
+- Preserved special source IDs and Prismana element differences; recorded Hummin Mountain as a possible collection-tracker coverage gap.
+- Expected repository inventory: 151 tracked files / 149 Markdown files, derived from the prior 139/137 checkpoint plus twelve new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 15 copy and index update are pending.
