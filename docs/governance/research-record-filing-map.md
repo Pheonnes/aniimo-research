@@ -29,7 +29,7 @@ The inventory now records content purpose, primary destination and evidence/disp
 
 ## Repository-wide content-level disposition — 2026-12-02
 
-All **127 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
+All **131 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
 
 A relative-link audit was run across all **129 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
 
@@ -44,14 +44,13 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 ## Complete tracked-file inventory
 
 | Existing file path | Primary filing destination | Inventory disposition |
-| `docs/governance/gov-001-content-level-filing-audit-checkpoint-2026-12-02.md` | Project Governance → GOV-001 Content-Level Audit | Governance audit record; sampled content review and verified navigation corrections; not proof every game fact is independently re-tested. |
 |---|---|---|
+| `docs/governance/gov-001-content-level-filing-audit-checkpoint-2026-12-02.md` | Project Governance → GOV-001 Content-Level Audit | Governance audit record; sampled content review and verified navigation corrections; not proof every game fact is independently re-tested. |
 | `.github/workflows/data-validation.yml` | Repository Operations | Repository validation workflow; checks JSON syntax and Python scripts only. No game-mechanic evidence. |
 | `.gitignore` | Repository Operations | Repository configuration; no game-mechanic claims or research evidence. |
 | `README.md` | Repository-wide navigation | Project navigation/status summary; 11 foundations mapped, overall completion NOT CALIBRATED; legacy pointer links retained. |
 | `docs/aniimo/README.md` | Aniimo Encyclopedia → Core Records / Navigation | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
-| `docs/aniimo/abilities-traits/README.md` | Aniimo Encyclopedia → Abilities, Skills & Traits |
- Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
+| `docs/aniimo/abilities-traits/README.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/acquisition-crosslinks/README.md` | Aniimo Encyclopedia → Acquisition & Cross-Foundation Links | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/attributes-types/README.md` | Aniimo Encyclopedia → Attributes & Types | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/evolution-growth/README.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
@@ -173,7 +172,10 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 | `docs/progression/stage-based-progression.md` | Player Progression | Player Progression source synthesis; official patch gates separated from dated community-guide values; post-patch details remain open where stated. |
 | `docs/version-history/2026-11-26-patch-impact.md` | Live Operations & Version History | Version-history record; official publisher claims separated from community data-diff signals; post-maintenance validation pending where stated. |
 | `docs/version-history/2026-12-02-season-transition-and-hotfix.md` | Live Operations & Version History | Version-history record; official publisher claims separated from community data-diff signals; post-maintenance validation pending where stated. |
-
+| `docs/aniimo/aniimo-encyclopedia-catalogue-plan.md` | Aniimo Encyclopedia → Catalogue Governance | Active ANI-001 scope, subcatalogue boundaries, source hierarchy and completion gates; plan only, row-level cataloguing remains in progress. |
+| `docs/aniimo/abilities-traits/skill-definition-catalogue-schema.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Dedicated 355-definition source ledger/schema; ingestion 0/355; Aniilog 605 header counter semantics UNKNOWN. |
+| `docs/aniimo/species-forms/numbered-entry-register.md` | Aniimo Encyclopedia → Species & Forms → Numbered Entry Register | OBSERVED transcription of 124 AniimoVerse source-listed entries; source ID namespaces preserved; family key unresolved pending lineage crosswalk. |
+| `docs/governance/gov-001-completion-record-2026-12-02.md` | Project Governance → GOV-001 Completion Record | Historical closeout record at 127 tracked paths; Notion sync UNSYNCED. Current repository subsequently expanded to 131 paths during ANI-001. |
 ## Aniimo Encyclopedia filing audit checkpoint — 2026-12-02
 
 - Added five subject subpage indexes: Species & Forms; Attributes & Types; Abilities, Skills & Traits; Evolution, Form Changes & Growth; Acquisition & Cross-Foundation Links.
