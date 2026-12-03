@@ -1,4 +1,4 @@
-Last updated: 2026-12-02 — Mine and Woodland byproduct classification advanced
+Last updated: 2026-12-03 — platform authority and synchronization instructions corrected; source findings retain their original capture dates
 Status: ACTIVE — measurable submilestone beneath HPF-1A
 Parent: HPF-1 — Complete Homeland Production Intelligence Foundation
 Upstream milestone: HPF-1A — Canonical Recipe Catalogue & Dependency Graph
@@ -98,7 +98,7 @@ Current gate score: 2/5 complete; gates C and D have substantial partial evidenc
 - Prioritize shared high-volume inputs and multi-stage chains.
 - Do not use sale price alone as profit; include raw input opportunity cost, seed cost, time, worker, power, logistics and storage in later economics.
 - Update Last updated on every substantive revision. Preserve original source dates and older snapshots as history.
-- Mirror every substantive change to GitHub, Notion and Dropbox in the same pass. If a write fails, mark it UNSYNCED.
+- Synchronize each substantive change to the appropriate active destination: Dropbox for permanent narrative foundation records and GitHub for structured/technical artifacts. Verify every write by read-back; mark failures UNSYNCED. Notion is retired and must never be used.
 
 ## Relationship to the wider project
 
@@ -106,7 +106,7 @@ Current gate score: 2/5 complete; gates C and D have substantial partial evidenc
 - HPF-1A remains active for complete recipe ingestion, all-source reconciliation, canonical catalogue and dependency graph.
 - HPF-1B is a focused submilestone to make the four primary resource systems measurable and reliable.
 - Completion of HPF-1B does not equal completion of HPF-1A or the entire Aniimo project.
-- Overall foundation estimate remains 85% qualitative and unchanged until broader acceptance criteria are met.
+- Overall foundation status remains INCOMPLETE; no overall completion percentage is asserted until all required foundation acceptance criteria are met.
 
 ## First next actions
 
@@ -154,7 +154,7 @@ Current next actions:
 
 Full model:
 - GitHub: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md
-- Notion: https://app.notion.com/p/42a201aef335811c8f43f38d6f7e90f5
+- Historical Notion source reference (retired; do not access): https://app.notion.com/p/42a201aef335811c8f43f38d6f7e90f5
 - Dropbox: https://www.dropbox.com/scl/fi/su0zng8mxtnb57ypa5x7r/RV6-22-Dual-Chain-Production-Model-Woodworking-Ore-Processing-2026-12-02.paper?rlkey=j82kt365dy2w7h7tu7rsltgx4&dl=0
 
 Last updated: 2026-12-02.
@@ -200,7 +200,7 @@ At 30 minutes, throughput is 2 batches/plot-hour; at 40 minutes, 1.5 batches/plo
 
 Detailed record: https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md
 
-Gate E remains OPEN. The timer conflict is now precisely bounded to five named formula identities; it is not a reason to mark all Farmland timings unresolved. Overall foundation remains 85% qualitative and unchanged.
+Gate E remains OPEN. The timer conflict is now precisely bounded to five named formula identities; it is not a reason to mark all Farmland timings unresolved. Overall foundation remains INCOMPLETE; no overall completion percentage is asserted.
 
 Last updated: 2026-12-02.
 
