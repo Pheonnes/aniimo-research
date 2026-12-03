@@ -305,3 +305,8 @@ Targeted crosswalk checks have identified 22 AniimoVerse form rows without exact
 ## Morphology count-level reconciliation — 2026-12-02
 
 AniimoVerse's 151 alternate forms vs AniimoPlay's 141 can be reconciled at category-count level: AniimoPlay omits the 12 Umbrabow category entries but lists two more Prismana variants (37 vs 35), yielding 151 −12 +2 =141. The 277 vs265 full-roster difference is also 12, matching Umbrabow's count. Timberline/Mountain Woods and Flowerfield/Sea of Flowers are provisional aliases; Rainfall8 vs Rainfall2+Rainstorm6 is a provisional split. AniimoPlay's own 0/261 collection counter vs 265 headline is a separate four-entry internal discrepancy. This is a strong count-level hypothesis, not row-level proof; exact identities remain AUDIT IN PROGRESS. See [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md).
+
+
+## Prismana count discrepancy — 2026-12-02
+
+The AniimoVerse 225-form census lists 35 Prismana forms; the dedicated AniimoVerse Prismana guide (updated 2026-09-23) lists 34 and omits Sparkelf; AniimoPlay's 2026-11-02 Aniidex lists 37. The official Aniimo Wiki has an Irisalis Prismana page (No.10001), but Irisalis is absent from the 74-species/225-form census and is a candidate for one of the two additional Prismana records. The second additional record remains unidentified. Resolve this alongside the 151−12+2=141 category arithmetic. See [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md) and [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md).
