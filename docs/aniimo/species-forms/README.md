@@ -47,3 +47,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 07](detailed-multi-form-records-batch-07.md) — 12 individual form rows for Emberpup, Flameruff, Glameep and Glynsera; cumulative detailed progress 121/225 rows across 28/74 species. Preserves Whisperwake No.010 and the unresolved Timberline/Mountain Woods taxonomy difference.
 
 - [Detailed Multi-Form Records — Batch 08](detailed-multi-form-records-batch-08.md) — 12 individual form rows for Helmut, Jabster, Jeburst and Magmarex; cumulative detailed progress 133/225 rows across 32/74 species. Preserves Whisperwake namespaces and Magmarex Umbrabow's unstated stage.
+
+- [Detailed Multi-Form Records — Batch 09](detailed-multi-form-records-batch-09.md) — 12 individual form rows for Panpanta, Pranky, Rookey and Skippy; cumulative detailed progress 145/225 rows across 36/74 species. Records Pranky's 14/98 page-navigation anomaly and Panpanta's Water-only Prismana element display.
