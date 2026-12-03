@@ -12175,11 +12175,36 @@
       },
       "arithmetic_check": "29 + 12 + 56 + 11 = 108",
       "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
-      "cross_source_note": "AniimoTools reports 56 Aniimo plus 11 forms, with displayed level groups totalling 65; this grouped unit is not equivalent to 108 exact form rows. Fennelun and Soleon temporary evolutions remain attached to Lunara and Helion.",
+      "cross_source_note": "AniimoTools' 2026-11-28 page headline reports 56 Aniimo and 11 forms. TinyFish retest found 65 visible level-group entries: 54 base Aniimo entries plus 11 Prismana forms. The page separately notes '+2 more not yet in the Aniilog'; these two additional Aniimo are included in the headline count but have no visible level rows in the captured catalogue. Thus 56 Aniimo + 11 forms = 67 total profile entries by headline, while 65 are currently visible in the level groups. This is a source-scope/coverage distinction, not a direct count conflict with AniimoVerse's 108 exact form-to-Hauling membership rows. Do not infer abilities or levels for the two not-yet-in-Aniilog Aniimo.",
       "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
       "notes": [
         "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
-      ]
+      ],
+      "aniimotools_retest": {
+        "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+        "page_update_date": "2026-11-28",
+        "headline_counts": {
+          "aniimo": 56,
+          "forms": 11,
+          "total": 67
+        },
+        "visible_level_rows": 65,
+        "visible_base_aniimo_entries": 54,
+        "visible_prismana_form_entries": 11,
+        "additional_aniimo_not_yet_in_aniilog": 2,
+        "visible_level_counts": {
+          "1": 16,
+          "2": 6,
+          "3": 32,
+          "4": 11
+        },
+        "interpretation": "54 visible base Aniimo + 11 visible Prismana forms = 65 visible rows; page headline includes 2 additional Aniimo not yet in the Aniilog. No abilities or levels are inferred for those two unlisted entries.",
+        "tinyfish_runs": [
+          "a5b29518-c2c9-4741-a835-f877d2808c5c",
+          "92f27b39-5728-4905-ba8e-37e2a2a7bd1d",
+          "912b98e3-289c-4111-be2b-2900a10b4f1f"
+        ]
+      }
     },
     "Artisanship": {
       "source_url": "https://www.aniimoverse.com/homeland/work-abilities/artisanship-1101",
