@@ -1,0 +1,51 @@
+# Aniimo Master Research Register
+
+**Governance:** [Master Research, Documentation & Knowledge Management Protocol](master-research-documentation-knowledge-management-protocol.md)  
+**Last reviewed:** 2026-12-02  
+**Overall foundation completion:** NOT CALIBRATED  
+**Active objective count:** 1
+
+## Active objective
+
+| ID | Objective | Status | Scope | Acceptance criteria |
+|---|---|---|---|---|
+| GOV-001 | Inventory and canonically file existing research records | IN PROGRESS | Review existing repository records; assign one primary foundation/subpage/catalogue; link cross-domain dependencies; identify duplicates, gaps and historical records; update navigation and progress register. | Every existing record has a canonical location, evidence/provenance status, related-record links, and an explicit gap or disposition. Filing audit completed. |
+
+## Research roadmap
+
+| ID | Objective | Status | Dependencies / completion gate |
+|---|---|---|---|
+| ANI-001 | Consolidate Aniimo Encyclopedia source records into canonical catalogues | QUEUED | Complete record inventory; stable roster IDs/aliases, forms, attributes, abilities and traits have source provenance and verification classes. |
+| COM-001 | Consolidate Combat source records into canonical catalogues | QUEUED | ANI identity/type crosswalk; combat rules, elemental interactions, skills/status, team and enemy records separated and sourced. |
+| PRO-001 | Reconcile Player Progression thresholds, rank gates and quest dependencies | QUEUED | Source/build scope and official announcements separated from implemented/client-observed values. |
+| HOM-001 | Formal Homeland recipe/source-row ingestion and identity crosswalk | QUEUED | Existing Homeland source manifests; preserve source-native IDs, 468 Tools and 385 Camp rows; classify conflicts and complete audit. |
+| HOM-002 | Resolve RV20→21 and RV21→22 Microcrystalline Ore Plate cost dispute | BLOCKED | Requires authoritative current-client upgrade evidence or definitive primary data. Do not select a disputed value without it. |
+| ECO-001 | Build unified Items & Economy item-ID/alias catalogue | QUEUED | Cross-link Aniimo and Homeland material records; preserve aliases and source-specific identifiers. |
+| BASE-001 | Populate remaining foundations: Game & World, Capture & Collection, Multiplayer & Social, Activities & Endgame, Narrative & Quests | QUEUED | Dependency-driven scopes and source registers to be defined when each becomes active. |
+
+## Current branch-level evidence and status
+
+| Area | Current state | Qualification |
+|---|---|---|
+| Foundation architecture | 11 indexes established | Mapping only; not research completion. |
+| Homeland facility audit | 29/29 focused facility-family audits | Does not imply complete recipes, timings, worker variants or client validation. |
+| AniimoTools recipe rows | 0/468 formally ingested | Count gap localization is complete, row-level ingestion is not. |
+| Aniimo Camp recipe rows | 0/385 formally ingested | Count gap localization is complete, row-level ingestion is not. |
+| RV late-level ore costs | DISPUTED | Source families conflict for RV20→21 and RV21→22. |
+| Build 4047363 | Documented in version history | Four facility-attribution corrections cross-linked to Homeland; historical values retained. |
+| Overall project | NOT CALIBRATED | Former 85% checkpoint is historical only. |
+
+## Status definitions
+
+- NOT STARTED — no substantive work begun.
+- QUEUED — scoped for future work.
+- IN PROGRESS — research and source investigation underway.
+- DOCUMENTATION IN PROGRESS — evidence gathered; records/catalogues being written.
+- AUDIT IN PROGRESS — completeness, evidence, consistency and filing being checked.
+- COMPLETED — all protocol acceptance criteria passed.
+- BLOCKED — cannot proceed responsibly without missing evidence, access or a user decision.
+- REQUIRES REASSESSMENT — scope, evidence or prior conclusion needs review.
+
+## Update log
+
+- 2026-12-02: Established master protocol and initial controlled roadmap. Set overall completion to NOT CALIBRATED. Recorded known Homeland ingestion and RV cost blockers.
