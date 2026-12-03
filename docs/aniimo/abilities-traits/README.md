@@ -13,10 +13,13 @@
 7. Home Abilities and levels (cross-link to Homeland workforce)
 8. Mobility / exploration abilities (cross-link to Capture & Collection and Game & World)
 
-## Count conflict
-AniimoVerse's Aniilog headline reports 605 skills. Its separate Game Data landing page reports 355 skills, subdivided into 282 Combat, 53 Ultimate and 20 Innate. The provider's own surfaces therefore disagree by 250 in the headline total. Do not combine the figures or select one as a universal total until the row schema and inclusion rules are compared.
+## Canonical skill-definition register
+- [Skill Definition Catalogue — Schema & Source Ledger](skill-definition-catalogue-schema.md) — 355 dedicated catalogue records across five pages; row-level ingestion currently 0/355.
 
-AniimoVerse Game Data also reports 72 traits, 28 exclusive. Treat these as provider-published index counts, not a completed independent census.
+## Count reconciliation
+AniimoVerse's dedicated Skills page lists 355 records: 282 Combat, 53 Ultimate and 20 Innate. The Aniilog page separately displays a 605 skills header counter without exposing its denominator. The Game Data landing page also lists 355 skills and is marked rechecked 26 Aug 2026. Treat 355 as the dedicated definition-catalogue ingestion baseline, not an official universal total. The meaning of 605 remains UNKNOWN; do not assume it counts learner associations.
+
+AniimoVerse's Traits page lists 72 definitions, 44 shared and 28 exclusive. These are provider-published catalogue counts, not an independently completed census.
 
 ## Required skill fields
 Stable source ID, exact name, skill class, element, might/power, cooldown, EP cost, targeting/range, scaling, effect text, duration, stack rules, status interactions, learners, form-specific variation, source/build and verification class.
