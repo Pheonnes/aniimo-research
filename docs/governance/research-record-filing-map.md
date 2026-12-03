@@ -266,3 +266,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Added explicit source-scope and discrepancy notes: AniimoVerse 74 multi-form species vs Aniimo FR 53 regional-form species; Chirpi family overview count vs individual morphology count; Sparki page navigation denominator 26/98; Sparki evolution material quantity ×1 vs ×3.
 - Expected repository inventory: 142 tracked files / 140 Markdown files, derived from the prior 139/137 audited checkpoint plus three new Markdown files. The three new files have been checked for their known relative links; a fresh repository-wide tree/link audit is still required before claiming full inventory verification.
 - Notion update for this checkpoint was rejected by the workspace block allowance. Notion remains UNSYNCED for this batch; no new Notion content is claimed.
+
+
+## ANI-001 detailed form records — batch 07 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 07](../aniimo/species-forms/detailed-multi-form-records-batch-07.md): 12 rows for Emberpup, Flameruff, Glameep and Glynsera.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 121/225 rows across 28/74 species.
+- Preserved Whisperwake No.010 as a separate source namespace and recorded Timberline vs Mountain Woods as an unresolved taxonomy crosswalk.
+- Expected repository inventory: 143 tracked files / 141 Markdown files, derived from the prior 139/137 checkpoint plus four new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 07 copy and index update are pending.
