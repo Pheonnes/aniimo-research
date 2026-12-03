@@ -1,0 +1,93 @@
+# Form Source Snapshot & Count Matrix
+
+**Parent:** Aniimo Foundation → Aniimo Encyclopedia → Species & Forms → Cross-Source Reconciliation  
+**Status:** AUDIT IN PROGRESS  
+**Research date:** 2026-12-02  
+**Purpose:** Preserve each source's own snapshot, population and category definitions so incompatible totals are not treated as direct contradictions.
+
+## 1. Source snapshot matrix
+
+| Source | Snapshot / update date | Base roster / species count | Alternate / form count | Reported total | Source-defined scope | Evidence classification |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| AniimoVerse Multi-Form Census | Current source page; date not stated in captured record | 74 multi-form species | 151 alternatives | 225 total forms | 74 Basic + 151 alternatives across 20 morphology types; subset, not full roster | OBSERVED |
+| AniimoVerse Aniilog | Crawled 2026-12-02 | 124 Aniimo | 277 forms total | 277 form entries | Full Aniilog headline; source does not expose a stable row-level export in the captured snapshot | OBSERVED |
+| AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries | 124 base + 141 named alternate-form entries | OBSERVED secondary-source snapshot |
+| CozyGameGuides Aniilog index | Updated 2026-10-30 | 118 Aniimo | 104 regional + 30 Prismana | 252 forms | 118 base + 134 alternate records; source states data read from wiki.aniimo.com | OBSERVED secondary-source snapshot |
+| AniimoWiki Aniilog database (aniimo-wiki.org) | Source snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 records | Earlier official-index snapshot; older roster scope | OBSERVED dated snapshot |
+| AniimoWiki form sweep (aniimo.wiki) | Full sweep 2026-08-21; page updated 2026-09-09 | 94 roster species | 130 additional form pages across 57 species | 224 implied pages if base and extra forms are combined | Pre-launch/launch-era form-page sweep; separate from later collection tracker | OBSERVED dated snapshot |
+| AniimoWiki collection tracker (aniimowiki.dev) | Page snapshot date not stated | Not consistently separated | 224 listed form entries | 224 tracker entries | Collection checklist; not equivalent to 225-row multi-form subset | OBSERVED; row-level scope join pending |
+| AniimoGG compendium | Public index snapshot 2026-11-06 | 118 Basic forms | 12 Prismana forms | 130 records | Explicitly limited to official form records in that public index; not all regional/seasonal forms | OBSERVED secondary-source snapshot |
+| AniimoGame.wiki AniideX | Current Steam package data; snapshot date not stated | 100 base Aniimo | 123 forms | 223 entries | Steam package-derived records plus retained official-profile families | OBSERVED secondary-source snapshot |
+| Aniimo FR regional forms | Current page; snapshot date not stated | 53 Aniimo with regional forms | Regional variants only in its index | Not a full roster total | Regional-form index; not equivalent to all morphology categories | OBSERVED secondary-source snapshot |
+
+## 2. Primary-source evidence captured
+
+The official Aniimo update notice published 2026-10-27 for the 2026-10-29 update explicitly names:
+- Four season-exclusive Prismana forms: Jeburst, Glameep, Pouchwisp and Royalby.
+- Four regional Prismana forms: Gachapus, Sugartini, Jabster and Whirlbite.
+- Hypnyto and its Prismana Form through the Companion Handbook.
+- Prismana Ekrim as a Season Achievement exclusive.
+- Prismana Orb eligibility expansion, retention of Acquired Potential/Mutation/Personality and a new Whisperwake Isles-specific Orb.
+
+Classification: OFFICIALLY ANNOUNCED for those named forms and system changes. This notice does not establish the complete global roster count or every current form's eligibility. See [Prismana Form-Change System](../evolution-growth/prismana-form-change-system.md). Official source: https://www.aniimo.com/pt/newslist/detail/100244.
+
+## 3. Count arithmetic and unresolved differences
+
+### 3.1 AniimoVerse 225 subset versus 277 headline
+
+The source-defined subset states 74 multi-form species and 225 total forms (74 Basic + 151 alternatives). The full Aniilog headline states 124 Aniimo and 277 forms.
+
+If the 74 multi-form species account for 225 forms and the remaining 50 species each contribute one Basic form, the implied total would be 275 forms. The 277 headline is two higher.
+
+**Status:** DISPUTED / REQUIRES REASSESSMENT. Possible explanations include two forms omitted from the 74-species census, different snapshot dates, or different treatment of special forms. None is established. Do not silently adjust the census.
+
+### 3.2 AniimoPlay 265 versus AniimoVerse 277
+
+AniimoPlay's 2026-11-02 Aniidex states 124 numbered Aniimo plus 141 regional, Prismana and combat forms =265 entries. AniimoVerse's headline states 124 Aniimo and 277 forms.
+
+With the same 124 base entries, the reported alternate-form totals differ by 12 (141 vs 153 if 277 is interpreted as total form entries). The exact category inclusion and row-level overlap are not yet reconciled.
+
+**Status:** DISPUTED / REQUIRES REASSESSMENT. Preserve both source totals and definitions.
+
+### 3.3 Older snapshots
+
+- The 2026-09-16 AniimoWiki snapshot (86 base +120 alternate =206) predates the 2026-10-29 official update and must remain historical.
+- The 2026-10-30 CozyGameGuides snapshot (118 base +134 alternate =252) predates AniimoPlay's 2026-11-02 snapshot (124 base +141 alternate =265).
+- The 2026-08-21 AniimoWiki form sweep (57 species, 130 additional form pages) is an earlier taxonomy baseline, not the current 74-species/225-form census.
+- The 2026-11-06 AniimoGG compendium (118 Basic +12 Prismana) explicitly covers only a restricted set of official form records, not the full form universe.
+
+## 4. Sources and exact URLs
+
+- AniimoVerse Aniilog: https://www.aniimoverse.com/aniilog
+- AniimoVerse multi-form guide/census: https://www.aniimoverse.com/guides/regional-forms
+- AniimoPlay / AniimoGuide Aniidex: https://aniimoplay.com/aniidex
+- CozyGameGuides: https://cozygameguides.com/aniimo/aniilog/
+- AniimoWiki dated Aniilog database: https://aniimo-wiki.org/aniimo/
+- AniimoWiki form sweep: https://aniimo.wiki/guides/aniimo-forms/
+- AniimoWiki collection tracker: https://aniimowiki.dev/collection/
+- AniimoGG compendium: https://aniimogg.com/guides/confirmed-aniimo/
+- AniimoGame.wiki: https://aniimogame.wiki/aniidex
+- Aniimo FR: https://aniimofrance.com/en/formes/
+- Official update notice: https://www.aniimo.com/pt/newslist/detail/100244
+
+## 5. Reconciliation controls
+
+- Never compare raw totals without preserving the source's definition of base, alternate, regional, weather, Prismana, combat, Umbrabow, seasonal and other form categories.
+- Preserve source publication/update date and the exact count wording.
+- Keep historical snapshots even when newer sources disagree.
+- The 225-row internal census join passed, but it is not proof that the 225 rows exhaust the full 277 AniimoVerse form universe.
+- Treat AniimoWiki's 224-entry collection tracker as a separate checklist population until exact row-level join is complete.
+- Treat AniimoPlay's 141 alternate-form list as a different category scope until exact row-level join is complete.
+
+## 6. Outstanding work
+
+1. Obtain/parse row-level exports for the 224 tracker, 141 alternate-form list and 277 AniimoVerse forms.
+2. Create a parent/form/source-ID crosswalk with explicit MATCH, ALIAS, SOURCE-ONLY, CENSUS-ONLY, DUPLICATE and UNRESOLVED states.
+3. Identify the two-record arithmetic difference between 225 subset + 50 remaining Basic entries and the 277 headline.
+4. Identify the 12-record difference between AniimoPlay's 265 entries and AniimoVerse's 277 headline.
+5. Resolve the 224 tracker population and known omitted form records.
+6. Validate official announcement claims and current form availability against the live client or authoritative data.
+
+## 7. Completion gate
+
+This matrix is a dated source-scope snapshot, not a completed row-level crosswalk. It is complete only when each source population is defined, its row identities are mapped, discrepancies are classified, and unresolved differences are explicitly recorded.
