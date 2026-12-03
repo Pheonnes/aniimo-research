@@ -99,6 +99,10 @@
 
 ## Update log
 
+- 2026-12-02: Synchronized the permanent foundation development and research-batch management directive into the GitHub master protocol and Dropbox sync index. The Notion hub's existing governing-objective block was updated in place and read back. Platform roles remain: GitHub canonical documentation/history; Notion structured foundation/progress; Dropbox supporting evidence/archive. Each destination's write/readback status is recorded in the current synchronization audit.
+
+## Update log
+
 - 2026-12-02: Established master protocol and initial controlled roadmap. Set overall completion to NOT CALIBRATED. Recorded known Homeland ingestion and RV cost blockers.
 - 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
 
