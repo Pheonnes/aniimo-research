@@ -4,19 +4,19 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 127 tracked files enumerated; content-level audit in progress
+**Filing inventory:** 127 tracked files; GOV-001 filing audit COMPLETED; Notion sync UNSYNCED
 
 ## Active objective
 
 | ID | Objective | Status | Scope | Acceptance criteria |
 |---|---|---|---|---|
-| GOV-001 | Inventory and canonically file existing research records | IN PROGRESS | Review existing repository records; assign one primary foundation/subpage/catalogue; link cross-domain dependencies; identify duplicates, gaps and historical records; update navigation and progress register. | Every existing record has a canonical location, evidence/provenance status, related-record links, and an explicit gap or disposition. Filing audit completed. |
+| GOV-001 | Inventory and canonically file existing research records | COMPLETED | Review existing repository records; assign one primary foundation/subpage/catalogue; link cross-domain dependencies; identify duplicates, gaps and historical records; update navigation and progress register. | Every existing record has a canonical location, evidence/provenance status, related-record links, and an explicit gap or disposition. Filing audit completed. |
 
 ## Research roadmap
 
 | ID | Objective | Status | Dependencies / completion gate |
 |---|---|---|---|
-| ANI-001 | Consolidate Aniimo Encyclopedia source records into canonical catalogues | QUEUED | Complete record inventory; stable roster IDs/aliases, forms, attributes, abilities and traits have source provenance and verification classes. |
+| ANI-001 | Consolidate Aniimo Encyclopedia source records into canonical catalogues | IN PROGRESS | [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md); establish numbered-entry vs family identity, form crosswalk, 355 skill definitions vs 605 header counter, trait and attribute registers, source provenance and evidence classes. |
 | COM-001 | Consolidate Combat source records into canonical catalogues | QUEUED | ANI identity/type crosswalk; combat rules, elemental interactions, skills/status, team and enemy records separated and sourced. |
 | PRO-001 | Reconcile Player Progression thresholds, rank gates and quest dependencies | QUEUED | Source/build scope and official announcements separated from implemented/client-observed values. |
 | HOM-001 | Formal Homeland recipe/source-row ingestion and identity crosswalk | QUEUED | Existing Homeland source manifests; preserve source-native IDs, 468 Tools and 385 Camp rows; classify conflicts and complete audit. |
@@ -30,8 +30,7 @@
 - Existing paths were retained; no bulk moves or destructive deletions performed.
 - Added canonical [Homeland → RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md) subpage.
 - RV20→21 / RV21→22 plate-cost report is now canonically filed there and remains DISPUTED. Its former path is a backward-compatible navigation pointer.
-- Initial path-to-foundation assignments are recorded. Full content-level evidence re-rating, duplicate/alias checks, cross-link audit and remaining foundation gap review are still outstanding.
-- GOV-001 remains IN PROGRESS; this inventory checkpoint does not meet its completion gate.
+- Initial path-to-foundation assignments were recorded. This inventory checkpoint was superseded by the completed content-disposition and relative-link audit documented below.
 
 ## Content-level audit checkpoint — 2026-12-02
 
@@ -39,7 +38,7 @@
 - Corrected the Homeland foundation's stale RV conflict link and expanded the Homeland navigation index; both writes were fetched and matched after update.
 - Confirmed the RV cost conflict remains DISPUTED, roster/skill totals remain source-specific and unresolved, and Held Item legacy paths are pointers rather than competing canonical records.
 - Detailed sample and remaining completion gates: [GOV-001 Content-Level Filing Audit Checkpoint](gov-001-content-level-filing-audit-checkpoint-2026-12-02.md).
-- GOV-001 remains IN PROGRESS; this sampled review does not complete the 127-file content audit.
+- This sampled checkpoint was superseded by the repository-wide disposition and link audit; see the [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md).
 
 ## Aniimo Encyclopedia filing audit checkpoint — 2026-12-02
 
@@ -47,7 +46,16 @@
 - Added roster/form and skill-count reconciliation record; the current 124/277 AniimoVerse index scope is retained as a source claim, while 605 vs 355 skill totals remain unresolved.
 - Held Item records were reassigned to Items & Economy → Held Items. Canonical copies are in docs/items-economy/held-items; legacy docs/aniimo paths are pointers.
 - Filing map refreshed to 127 tracked files. No species/form or skill/trait row-level catalogue has been claimed complete.
-- GOV-001 remains IN PROGRESS; content-level audit, provenance classification and cross-link/duplicate checks continue. ANI-001 remains QUEUED pending GOV-001 completion.
+- GOV-001 completed its filing/classification gate. ANI-001 is now IN PROGRESS; see the [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md).
+
+## GOV-001 completion decision — 2026-12-02
+
+- All 127 tracked paths have explicit primary filing destinations and content-purpose/evidence dispositions in the [Research Record Filing Map](research-record-filing-map.md).
+- All 125 Markdown files were checked against the tracked Markdown path set; zero broken relative Markdown links were found.
+- Canonical/legacy pointers, disputed records, unverified rows, cumulative working registers and short source summaries were explicitly classified. No destructive cleanup was performed.
+- Completion applies to repository filing and navigation, not independent re-testing of every game fact. External URLs and source facts remain subject to domain-specific research.
+- Dropbox sync index is being updated with this completion. Notion remains UNSYNCED due the workspace block allowance; no Notion update is claimed.
+- [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md).
 
 ## Current branch-level evidence and status
 
@@ -60,6 +68,15 @@
 | RV late-level ore costs | DISPUTED | Source families conflict for RV20→21 and RV21→22. |
 | Build 4047363 | Documented in version history | Four facility-attribution corrections cross-linked to Homeland; historical values retained. |
 | Overall project | NOT CALIBRATED | Former 85% checkpoint is historical only. |
+
+## ANI-001 initial research checkpoint — 2026-12-02
+
+- The dedicated AniimoVerse Skills catalogue currently lists 355 definitions: 282 Combat, 53 Ultimate and 20 Innate. It displays five pages and describes learner links separately.
+- The Aniilog page header displays 605 skills, but the count basis is not explained in the visible page. Do not interpret 605 as unique skill definitions or learner associations without further evidence.
+- AniimoVerse Traits lists 72 definitions: 44 shared and 28 exclusive.
+- The AniimoVerse Aniilog lists 124 entries and 277 forms. The 124 entries include multiple entry namespaces (ordinary numbered entries, Whisperwake entries and special IDs); they must not be described as 124 evolutionary families without a lineage crosswalk.
+- The AniimoVerse client-file section reports 16 species portraits and 17 alternate-form portraits without journal records, plus four additional Prismana records. Keep these separate from released/obtainable records.
+- These are dated source observations from an independent fan database, not official publisher certification or fresh live-client verification.
 
 ## Status definitions
 
@@ -77,4 +94,5 @@
 - 2026-12-02: Established master protocol and initial controlled roadmap. Set overall completion to NOT CALIBRATED. Recorded known Homeland ingestion and RV cost blockers.
 - 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
 
-- 2026-12-02: Refreshed repository inventory to 127 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers. GOV-001 remains IN PROGRESS; ANI-001 remains QUEUED.
+- 2026-12-02: Refreshed repository inventory to 127 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers.
+- 2026-12-02: Completed GOV-001 repository filing audit: 127/127 paths classified, 125 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
