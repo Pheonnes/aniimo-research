@@ -5,7 +5,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 139 tracked files; GOV-001 filing audit COMPLETED; Notion summary/link sync VERIFIED (hub + encyclopedia page read back); Dropbox Paper supporting snapshot revision 11 VERIFIED; new Notion child-page creation remains BLOCKED by workspace allowance
+**Filing inventory:** 142 tracked files expected (139 prior verified inventory + 3 new batch files); 140 Markdown files in the current audited set (137 prior + batches 04–06); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 136 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
@@ -112,6 +112,7 @@
 - 2026-12-02: Added the 74-species multi-form and 20-type morphology census; source counts reconcile to 225 forms = 74 Basic + 151 alternatives. Current inventory: 136 tracked files / 134 Markdown files.
 - 2026-12-02: Added 26 individual form records for Iris, Irisal, Scorchhowl and Turbo (4/74 multi-form species; 26/225 subset records). Current inventory: 137 tracked files / 135 Markdown files.
 - 2026-12-02: Added 20 more individual form rows for Cornet, Ignitis, Pawney and Thornblade; cumulative detailed form ingestion 46/225 rows across 8/74 species. Current inventory: 138 tracked files / 136 Markdown files.
-- 2026-12-02: Added 16 individual form rows for Blazen, Budclaw, Flamerion and Flutternym; cumulative detailed form ingestion 62/225 rows across 12/74 species. Current inventory: 139 tracked files / 137 Markdown files.
+- 2026-12-02: Added 16 individual form rows for Blazen, Budclaw, Flamerion and Flutternym; cumulative detailed form ingestion 62/225 rows across 12/74 species. Prior inventory checkpoint: 139 tracked files / 137 Markdown files.
+- 2026-12-02: Added Batch 04 (16 rows; 78/225, 16/74), Batch 05 (16 rows; 94/225, 20/74) and Batch 06 (15 rows; 109/225, 24/74). Updated species index, ANI-001 plan, form census reconciliation, and the disputed Sparki material-cost note. Three new Markdown files bring the expected tracked inventory to 142 files / 140 Markdown; full recursive tree refresh and link audit remain pending. Dropbox Paper index and Batch 06 copy read back successfully. Latest Notion update failed due the free workspace block limit; Notion status is UNSYNCED for this checkpoint.
 
 - 2026-12-02: Added Detailed Multi-Form Records Batch 06 (Shrubclaw, Sparki, Stellarys, Chirpi): +15 rows; cumulative subset transcription 109/225 across 24/74 species. Updated Species & Forms index, ANI-001 catalogue plan and form-count reconciliation. Recorded cross-source scope differences (74 multi-form vs 53 regional-form species), Sparki's 26/98 page navigation anomaly, and the Sparki evolution-material quantity discrepancy for follow-up. ANI-001 remains IN PROGRESS; no full-roster form, skill or trait catalogue is marked complete.
