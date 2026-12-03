@@ -10,7 +10,13 @@
 
 | ID | Objective | Status | Scope | Acceptance criteria |
 |---|---|---|---|---|
-| GOV-001 | Inventory and canonically file existing research records | COMPLETED | Review existing repository records; assign one primary foundation/subpage/catalogue; link cross-domain dependencies; identify duplicates, gaps and historical records; update navigation and progress register. | Every existing record has a canonical location, evidence/provenance status, related-record links, and an explicit gap or disposition. Filing audit completed. |
+| ANI-001 | Consolidate Aniimo Encyclopedia source records into canonical catalogues | IN PROGRESS | Build canonical source-aware catalogues for numbered entries, evolutionary families, forms, attributes, skills, learner associations, traits, evolution, acquisition and cross-foundation links. | Stable source IDs and aliases; family/form boundaries reconciled; skill definitions separated from learner associations; evidence/source/build metadata on every row; all conflicts and unknowns explicit; catalogues read back and cross-linked. |
+
+## Completed objectives
+
+| ID | Objective | Status | Completion record |
+|---|---|---|---|
+| GOV-001 | Inventory and canonically file existing research records | COMPLETED | [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md) — 131 current paths classified; 129 Markdown files checked; zero broken relative Markdown links. Notion remains UNSYNCED. |
 
 ## Research roadmap
 
@@ -54,7 +60,7 @@
 - All 129 Markdown files were checked against the tracked Markdown path set; zero broken relative Markdown links were found.
 - Canonical/legacy pointers, disputed records, unverified rows, cumulative working registers and short source summaries were explicitly classified. No destructive cleanup was performed.
 - Completion applies to repository filing and navigation, not independent re-testing of every game fact. External URLs and source facts remain subject to domain-specific research.
-- Dropbox sync index is being updated with this completion. Notion remains UNSYNCED due the workspace block allowance; no Notion update is claimed.
+- Dropbox sync index updated and read back at revision 112. Notion remains UNSYNCED due the workspace block allowance; no Notion update is claimed.
 - [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md).
 
 ## Current branch-level evidence and status
