@@ -4,7 +4,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 117 tracked files enumerated; content-level audit in progress
+**Filing inventory:** 126 tracked files enumerated; content-level audit in progress
 
 ## Active objective
 
@@ -26,12 +26,20 @@
 
 ## GOV-001 inventory checkpoint — 2026-12-02
 
-- GitHub recursive tree enumerated 117 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
+- GitHub recursive tree enumerated 126 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
 - Existing paths were retained; no bulk moves or destructive deletions performed.
 - Added canonical [Homeland → RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md) subpage.
 - RV20→21 / RV21→22 plate-cost report is now canonically filed there and remains DISPUTED. Its former path is a backward-compatible navigation pointer.
 - Initial path-to-foundation assignments are recorded. Full content-level evidence re-rating, duplicate/alias checks, cross-link audit and remaining foundation gap review are still outstanding.
 - GOV-001 remains IN PROGRESS; this inventory checkpoint does not meet its completion gate.
+
+## Aniimo Encyclopedia filing audit checkpoint — 2026-12-02
+
+- Five subpage indexes established: Species & Forms; Attributes & Types; Abilities, Skills & Traits; Evolution, Form Changes & Growth; Acquisition & Cross-Foundation Links.
+- Added roster/form and skill-count reconciliation record; the current 124/277 AniimoVerse index scope is retained as a source claim, while 605 vs 355 skill totals remain unresolved.
+- Held Item records were reassigned to Items & Economy → Held Items. Canonical copies are in docs/items-economy/held-items; legacy docs/aniimo paths are pointers.
+- Filing map refreshed to 126 tracked files. No species/form or skill/trait row-level catalogue has been claimed complete.
+- GOV-001 remains IN PROGRESS; content-level audit, provenance classification and cross-link/duplicate checks continue. ANI-001 remains QUEUED pending GOV-001 completion.
 
 ## Current branch-level evidence and status
 
@@ -59,4 +67,6 @@
 ## Update log
 
 - 2026-12-02: Established master protocol and initial controlled roadmap. Set overall completion to NOT CALIBRATED. Recorded known Homeland ingestion and RV cost blockers.
-- 2026-12-02: Enumerated 115 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
+- 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
+
+- 2026-12-02: Refreshed repository inventory to 126 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers. GOV-001 remains IN PROGRESS; ANI-001 remains QUEUED.
