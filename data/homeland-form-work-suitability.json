@@ -462,8 +462,8 @@
     {
       "form_id": "irisalis-legendary",
       "species": "Irisalis",
-      "form": "Legendary Form",
-      "form_type": "Legendary",
+      "form": "Prismana Form",
+      "form_type": "Prismana",
       "elements": [
         "Grass"
       ],
@@ -482,7 +482,9 @@
       "confidence": "HIGH CONFIDENCE",
       "sources": [
         "https://lum.gg/aniimo/irisalis",
-        "https://www.aniimo.com/newslist/detail/100145"
+        "https://www.aniimo.com/newslist/detail/100145",
+        "https://aniimowiki.dev/aniimo/irisalis",
+        "https://game8.co/games/Aniimo/archives/621647"
       ]
     }
   ],
