@@ -143,13 +143,15 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
-| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 62/225 individual form rows ingested for 12 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
+| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 109/225 individual form rows ingested for 24 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
 | Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 guide base rows + 2 supplemental individual-page routes (73 directed base edges total) and 57/57 form-specific rows transcribed; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
 The 124 source-entry transcription is available in [Aniilog Numbered-Entry Register](species-forms/numbered-entry-register.md). It preserves the source ID namespace, display name, stage and role label; every family key remains UNRESOLVED. The 355-skill schema and source ledger is available in [Skill Definition Catalogue — Schema & Source Ledger](abilities-traits/skill-definition-catalogue-schema.md). No form, skill or trait definition rows are yet counted as ingested.
 
-**Current state:** ANI-001 is active. Source baselines, the 124-entry transcription, the canonical catalogue plan and the skill-definition schema are documented; family lineage, 277 form records, 355 skill definitions and 72 trait definitions remain to be ingested and reconciled.
+**Current state:** ANI-001 is active. Source baselines, the 124-entry transcription, the canonical catalogue plan and the skill-definition schema are documented; family lineage, the full 277-form export (109/225 rows from the multi-form subset are transcribed), 355 skill definitions and 72 trait definitions remain to be ingested and reconciled.
+
+**Detailed subset progress:** 109/225 individual form rows across 24/74 species; [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) are now indexed.
 
 
 ## Evolutionary family crosswalk checkpoint — 2026-12-02
@@ -203,3 +205,8 @@ Captured 20 additional individual form rows for Cornet (5), Ignitis (5), Pawney 
 ## Detailed form record ingestion — batch 03 — 2026-12-02
 
 Captured 16 additional individual form rows for Blazen (4), Budclaw (4), Flamerion (4) and Flutternym (4) in [Detailed Multi-Form Records — Batch 03](species-forms/detailed-multi-form-records-batch-03.md). Combined progress is 62/225 rows across 12/74 species. Exact morphology labels, displayed stages, elements and source descriptions are preserved; Blazen Umbrabow stage remains NOT STATED.
+
+
+## Detailed form record ingestion — batches 04–06 — 2026-12-02
+
+Captured 16 individual form rows for Glacy, Gracewing, Hexxin and Luminelle (Batch 04), 16 for Nimbi, Pomawk, Pomegg and Sherro (Batch 05), and 15 for Shrubclaw, Sparki, Stellarys and Chirpi (Batch 06). The cumulative multi-form subset transcription is 109/225 rows across 24/74 species. Exact labels, stage omissions and element order are preserved. Batch 06 records cross-source scope differences and the Sparki page-specific navigation count anomaly; route details are linked to the canonical evolution registers rather than duplicated. This remains OBSERVED secondary-source work, not a complete full-roster form catalogue or live-client verification.
