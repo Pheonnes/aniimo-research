@@ -111,6 +111,19 @@ Targeted checks of the 224-entry collection tracker have found the following Ani
 
 The 12 Umbrabow rows are separately enumerated in Section 6 above. These 22 rows are known gaps from targeted spot-checks, not an exhaustive count of every missing tracker entry. A source-only result is not evidence that a form is unavailable or invalid.
 
-## 8. Completion gate
+## 8. Morphology category crosswalk — count-level only
+
+The AniimoVerse and AniimoPlay category totals expose a promising scope mapping:
+- Timberline (12) ↔ Mountain Woods (12): provisional alias.
+- Flowerfield (9) ↔ Sea of Flowers (9): provisional alias.
+- Rainfall (8) ↔ Rainfall (2) + Rainstorm (6): provisional split.
+- Umbrabow (12) has no corresponding AniimoPlay category.
+- Prismana is 35 in the AniimoVerse 74-species subset and 37 in AniimoPlay (+2).
+
+The category arithmetic is **151 − 12 Umbrabow + 2 Prismana = 141**, matching AniimoPlay's alternate-form count. The full headline difference 277 − 265 =12 also equals the Umbrabow count. These are count-level correspondences only; the two extra Prismana rows and all 12 Umbrabow identities still require exact row matching. AniimoPlay's 0/261 progress counter vs 265 headline is a separate internal four-entry discrepancy.
+
+See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md). Do not treat the provisional category aliases/splits as confirmed until source-native row IDs and labels are joined.
+
+## 9. Completion gate
 
 This initial 10-form official Prismana sample is documented. The full source-native identity crosswalk remains AUDIT IN PROGRESS until all source populations are matched or each mismatch is classified and evidenced.
