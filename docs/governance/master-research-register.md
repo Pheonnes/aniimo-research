@@ -1,5 +1,6 @@
 # Aniimo Master Research Register
 
+**Governing core objective:** This protocol is binding across every foundation and research stream; research collection, evidence classification, filing, audit and synchronized progression are mandatory gates.  
 **Governance:** [Master Research, Documentation & Knowledge Management Protocol](master-research-documentation-knowledge-management-protocol.md)  
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
