@@ -1,22 +1,22 @@
-# HPF-1A Notion Migration and Canonical Reconciliation Audit
+# HPF-1A Source Snapshot Reconciliation & Currentness Audit
 
 **Audit date:** 2026-12-03  
-**Notion source:** [HPF-1A — Canonical Recipe Catalogue & Dependency Graph Milestone](https://app.notion.com/p/42a201aef3358104b13cd4832698f20e)  
-**Notion last edited:** 2026-12-02 23:44:10 UTC  
-**Preserved Notion snapshot:** [Dropbox source snapshot](https://www.dropbox.com/scl/fi/dpy7cqpebk4rr0iqnc1xd/Notion-Source-Snapshot-HPF-1A-Canonical-Recipe-Catalogue-Dependency-Graph-Milestone-2026-12-03.paper?rlkey=f4id3sun399q4lhtj7vfvnmmu&dl=0)  
+**Historical source identity:** HPF-1A — Canonical Recipe Catalogue & Dependency Graph Milestone (legacy Notion page; retired, no active access).  
+**Historical source last-edited timestamp:** 2026-12-02 23:44:10 UTC  
+**Preserved Dropbox source snapshot:** [Historical source snapshot](https://www.dropbox.com/scl/fi/dpy7cqpebk4rr0iqnc1xd/Notion-Source-Snapshot-HPF-1A-Canonical-Recipe-Catalogue-Dependency-Graph-Milestone-2026-12-03.paper?rlkey=f4id3sun399q4lhtj7vfvnmmu&dl=0)  
 **GitHub canonical:** [HPF-1A milestone](https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)  
 **Dropbox canonical crosswalk:** [Recipe Method Normalization & Dependency Crosswalk](https://www.dropbox.com/scl/fi/2aol06ychrk7wvlg2wqxa/Aniimo-Homeland-Recipe-Method-Normalization-Dependency-Crosswalk-2026-12-02.paper?dl=0)  
-**Status:** AUDIT IN PROGRESS — content is not a byte-for-byte duplicate; latest row reconciliation is already in Dropbox but GitHub milestone was stale.
+**Status:** CONTENT RECONCILIATION IN PROGRESS — source snapshot is preserved in Dropbox. Use the Dropbox canonical crosswalk and GitHub milestone as active records; no Notion access is part of this work.
 
 ## 1. Source comparison
 
 | Source | Captured size | Current contents |
 | --- | ---: | --- |
-| Notion HPF-1A | 69,904 characters | 39+ headings, multiple dated facility checkpoints, latest 83/83 source-gap reconciliation and complete 83-row ledger |
+| Preserved HPF-1A source snapshot | 69,904 characters | 39+ headings, dated facility checkpoints, latest 83/83 source-gap reconciliation and complete 83-row ledger |
 | GitHub HPF-1A | 23,092 characters | Foundational scope and early checkpoints; latest recorded station gap checkpoint remains 52/83 |
 | Dropbox canonical crosswalk | 109,814 characters / 1,107 lines | Later 77/83 and final 83/83 reconciliation, full 83-row ledger, separate symmetric identity conflicts, and current ingestion/validation boundaries |
 
-The current Dropbox crosswalk is not merely a backup copy. It already contains the newer research that the Notion page repeats and extends. The GitHub milestone does not yet reflect the final reconciliation and must be updated.
+The Dropbox crosswalk is the active detailed reconciliation record. This audit documents the provenance of the preserved source snapshot and identifies any remaining differences between Dropbox and GitHub. Notion is retired.
 
 ## 2. Latest accepted research state
 
@@ -35,19 +35,19 @@ This closes source-row gap localization only:
 ## 3. Migration classification
 
 - **ALREADY PRESENT:** the final 83/83 reconciliation and complete source-gap ledger are present in the Dropbox canonical crosswalk (revision 56).
-- **REQUIRES UPDATE:** GitHub HPF-1A milestone is behind the current Dropbox crosswalk and Notion checkpoint; update its latest status section and preserve older checkpoints as historical.
+- **REQUIRES UPDATE:** GitHub HPF-1A milestone must reflect the latest verified Dropbox crosswalk state; preserve older checkpoints as dated history.
 - **HISTORICAL:** prior 26/83, 52/83, 65/83 and 77/83 checkpoints are valid dated intermediate states but superseded by 83/83.
 - **CONFLICTING / OUTDATED:** Notion's 85% overall-foundation statement conflicts with the current Master Research Register's NOT CALIBRATED status. Preserve 85% only as a historical checkpoint.
-- **UNRESOLVED:** full row-by-row comparison of all Notion HPF-1A sections, child pages and linked facility records against Dropbox and GitHub remains open. A full snapshot has been preserved, so no content needs to be discarded while this continues.
+- **UNRESOLVED:** remaining content differences between the preserved Dropbox snapshot, canonical Dropbox crosswalk, GitHub milestone and linked facility records require reconciliation. No Notion access is required.
 
 ## 4. Actions completed / required
 
-- Preserved the complete Notion HPF-1A page in Dropbox as 12 contiguous source segments.
+- Preserved the complete historical HPF-1A source page in Dropbox as 12 contiguous source segments.
 - Confirmed Dropbox crosswalk revision 56 includes the final 83/83 ledger and current 0/468, 0/385 ingestion boundary.
 - Update GitHub HPF-1A milestone with the latest checkpoint and explicit NOT CALIBRATED overall status.
 - Retain the Dropbox crosswalk as the detailed method-row reconciliation record; do not create a competing duplicate.
-- Continue comparing the remaining Notion HPF-1A sections and linked facility-level records.
+- Continue comparing the preserved Dropbox source snapshot with the canonical crosswalk and linked facility-level records.
 
-## 5. Retirement disposition
+## 5. Legacy source disposition
 
-The Notion HPF-1A page is preserved, but it is not yet cleared for deletion. The source snapshot plus this comparison audit preserve its provenance; retirement still depends on full child-page/attachment coverage and final section-level reconciliation.
+The user has declared the Notion-to-Dropbox transfer complete and Notion retired. This Dropbox snapshot is retained as historical provenance. The audit does not authorize or require further Notion access, deletion, or dependency. Any remaining quality work is performed against the preserved Dropbox snapshot and active canonical records.
