@@ -77,7 +77,7 @@ Prismana is counted three different ways:
 
 The official Aniimo Wiki has dedicated Prismana pages for Irisalis (No.10001) and Somniwing (No.030). AniimoPlay lists each species with “Prismana Form” as its only form, while neither appears in the 74-species / 225-form multi-form census. These are the two leading candidates for the difference between 35 and 37 Prismana entries. Their inclusion in AniimoPlay's 141 alternate-form total and the exact counting treatment of their single-form species records remain to be verified. Their source-native IDs differ in AniimoPlay (Irisalis No.013; Somniwing No.031), so IDs must remain namespaced. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
 
-### 4.2 Count-level reconciliation hypothesis
+### 4.2 Count-level arithmetic observation — not yet a reconciliation
 
 The published category totals yield this exact arithmetic:
 
@@ -85,9 +85,9 @@ The published category totals yield this exact arithmetic:
 - Remove the 12 Umbrabow entries not represented in AniimoPlay's morphology list: 151 − 12 = 139
 - Add the two additional Prismana variants shown by AniimoPlay (37 vs 35): 139 + 2 = 141
 
-Thus **151 − 12 + 2 = 141**, matching AniimoPlay's alternate-form total. This is a strong count-level reconciliation hypothesis, not yet a row-level proof. The two Prismana-only species (Irisalis and Somniwing) are leading candidates for the 35-to-37 difference; verify whether AniimoPlay counts them in the 141 variant total and how the 124 base-entry total treats them. The 12 Umbrabow records must be checked against the full 277-form inventory.
+Thus **151 − 12 + 2 = 141**, matching AniimoPlay's alternate-form total numerically. The two Prismana-only species (Irisalis and Somniwing) are leading candidates for the 35-to-37 Prismana difference. However, this arithmetic is NOT proof that AniimoPlay excludes 12 Umbrabow forms: its separate Forms Explained guide says **Umbral** is a dark catch roll, not a form with its own page, and does not mention **Umbrabow**. These are different labels and must not be equated. Treat the 12 Umbrabow entries as OBSERVED / SOURCE-ONLY in AniimoVerse until authoritative identity evidence is found.
 
-The full-roster headline difference is also 277 − 265 = 12, equal to the AniimoVerse Umbrabow count. This suggests the 12 Umbrabow forms may account for the full-roster gap, but this remains UNVERIFIED until exact form identities are matched across the complete inventories.
+The full-roster headline difference is also 277 − 265 = 12, equal to the AniimoVerse Umbrabow count. The numerical equality suggests a possible relationship, but it does not establish that Umbrabow forms account for the full-roster gap. The 12 Umbrabow rows are not listed in AniimoPlay's morphology taxonomy; whether they are valid forms, a source-specific category, or a separate concept remains UNVERIFIED.
 
 ### 4.3 AniimoPlay guide vs Aniidex snapshot
 
@@ -113,7 +113,7 @@ If the 74 multi-form species account for 225 forms and the remaining 50 species 
 
 AniimoPlay's 2026-11-02 Aniidex states 124 numbered Aniimo plus 141 regional, Prismana and combat forms =265 entries. AniimoVerse's headline states 124 Aniimo and 277 forms.
 
-With the same 124 base entries, the reported alternate-form totals differ by 12 (141 vs 153 if 277 is interpreted as total form entries). AniimoVerse's 12 Umbrabow entries are absent from AniimoPlay's 20-category list, and 277 −265 =12. This is the leading explanation for the headline difference.
+With the same 124 base entries, the reported alternate-form totals differ by 12 (141 vs 153 if 277 is interpreted as total form entries). AniimoVerse's 12 Umbrabow entries are absent from AniimoPlay's 20-category list, and 277 −265 =12. This is a numerical candidate only, not an established explanation.
 
 **Status:** CORROBORATED count-level hypothesis; row-level identity proof remains UNVERIFIED. Match all 12 Umbrabow rows against the full 277 inventory and verify whether their exclusion explains the entire gap. Preserve both source totals and definitions.
 
@@ -157,7 +157,7 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 1. Obtain/parse row-level exports for the 224 tracker, 141 alternate-form list and 277 AniimoVerse forms.
 2. Create a parent/form/source-ID crosswalk with explicit MATCH, ALIAS, SOURCE-ONLY, CENSUS-ONLY, DUPLICATE and UNRESOLVED states.
 3. Verify the Irisalis and Somniwing Prismana-only entries against the 37 Prismana total and resolve their base-entry/variant counting treatment.
-4. Row-match all 12 Umbrabow forms and verify whether their exclusion accounts for the 277 vs265 difference.
+4. Investigate the 12 AniimoVerse Umbrabow rows against authoritative sources; keep them separate from AniimoPlay's Umbral catch-roll mechanic unless a source explicitly equates them.
 5. Resolve AniimoPlay's internal 265 headline vs 261 collection-progress counter (four-record difference).
 6. Resolve the 224 tracker population and known omitted form records.
 7. Validate official announcement claims and current form availability against the live client or authoritative data.
