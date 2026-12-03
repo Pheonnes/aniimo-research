@@ -5,7 +5,7 @@
 **Last reviewed:** 2026-12-03  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 158 tracked files expected (139 prior verified inventory + 15 new batch files + four audit/system/crosswalk records); 156 Markdown files in the current audited set (137 prior + batches 04–18 + four audit/system/crosswalk records); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 163 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
+**Filing inventory:** Latest recursive GitHub tree audit (2026-12-03): 162 tracked files (160 Markdown, two non-Markdown support files); tree response not truncated. GOV-001 filing audit remains COMPLETED. Relative Markdown link re-audit pending after the new migration records.
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
@@ -99,7 +99,7 @@
 
 ## Update log
 
-- 2026-12-02: Synchronized the permanent foundation development and research-batch management directive into the GitHub master protocol and Dropbox sync index. The Notion hub's existing governing-objective block was updated in place and read back. Platform roles remain: GitHub canonical documentation/history; Notion structured foundation/progress; Dropbox supporting evidence/archive. Each destination's write/readback status is recorded in the current synchronization audit.
+- 2026-12-02: Synchronized the permanent foundation development and research-batch management directive into the GitHub master protocol and Dropbox sync index. The Notion hub's existing governing-objective block was updated in place and read back. This is a historical platform checkpoint; the current platform roles are GitHub canonical documentation/history, Dropbox evidence/source archive and migration/synchronization index, and Notion read-only migration source pending retirement. Notion is no longer an active foundation or progress tracker.
 
 ## Update log
 
@@ -173,3 +173,14 @@
 - Overall foundation completion remains NOT CALIBRATED; the former 85% figure is historical only.
 - Notion remains UNSYNCED from the prior workspace block-allowance failure. No claim of three-platform synchronization is made.
 - Full recursive GitHub tree refresh and comparison of all remaining Dropbox records remain open.
+
+
+## Notion retirement and migration checkpoint — 2026-12-03
+
+- Notion is now a read-only migration source pending retirement. No Notion pages/databases have been deleted, archived or modified as part of this retirement work.
+- Preserved eight major Notion source pages as segmented Dropbox Paper snapshots: Complete Aniimo Encyclopedia; Aniimo Form Records schema; Magical Wonder Night; Currency Catalog; Aniimo Research Reference Ledger; HPF-1A milestone; Homeland Recipes & Products; Homeland Facilities Catalog. Full source-page and linked-child inventory remains open.
+- Currentness audits: Magical Wonder Night reward and crop timer remain unresolved; Currency Catalog base catch-report Credits updated from the obsolete 1,200 to officially announced 1,600; HPF-1A latest source-row gap is 83/83 localized. Full recipe ingestion remains 0/468 Tools rows and 0/385 Camp rows; live-client validation remains open.
+- Updated GitHub HPF-1A milestone and added [HPF-1A Notion migration reconciliation](../homeland/foundations/hpf-1a-notion-migration-reconciliation-2026-12-03.md). Added [Currency Catalog currentness audit](../items-economy/currency-catalog-currentness-audit-2026-12-03.md).
+- Dropbox preserves the full source snapshots and audit records; GitHub remains the permanent canonical documentation foundation. The Dropbox Current Sync Index records the preservation paths and revisions.
+- Overall foundation completion remains NOT CALIBRATED. Historical 85% figures in Notion/older HPF-1A checkpoints are not current.
+- Notion retirement remains BLOCKED until all pages, databases, child pages and attachments are inventoried, all unique content is reconciled, final destinations are read back, and a final omissions audit is complete.
