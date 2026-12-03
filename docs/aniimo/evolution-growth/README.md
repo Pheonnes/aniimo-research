@@ -7,9 +7,10 @@
 Lumin, Gamma and Nova stage labels; evolution family relationships; evolution prerequisites and materials; branching lines; form changes; level and stat growth; Potential and other mutable states.
 
 ## Separate registers
-- Evolution family graph — DOCUMENTATION IN PROGRESS; 47 family headings / 118 member names transcribed and provisionally joined to 124-entry register; directed edges pending
+- Evolution family graph — DOCUMENTATION IN PROGRESS; 47 main-list families / 118 nodes plus 2 supplemental family pairs / 4 nodes; 49 observed lineages total; directed-edge audit pending
 - [Form-Specific Evolution Route Register](form-specific-evolution-route-register.md) — DOCUMENTATION IN PROGRESS; 57/57 AniimoVerse source rows transcribed; exact form IDs and client validation pending
-- Evolution prerequisite/material catalogue — NOT STARTED
+- [Base-Form Evolution Requirements Register](base-form-evolution-requirements-register.md) — DOCUMENTATION IN PROGRESS; 71/71 guide rows transcribed plus 2 additional individual-page routes in a separate discrepancy ledger
+- Evolution prerequisite/material catalogue — DOCUMENTATION IN PROGRESS; source route transcription exists, structured requirement dimensions and client validation pending
 - Stage label and source-code crosswalk — NOT STARTED
 - Form-change conditions — NOT STARTED
 - Stat-growth and level-scaling model — NOT STARTED
