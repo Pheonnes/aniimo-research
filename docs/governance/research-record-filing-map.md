@@ -366,3 +366,13 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved Pouchwisp/Royalby Whisperwake source IDs and recorded Reefish's 83/98 page-navigation anomaly.
 - Expected repository inventory: 153 tracked files / 151 Markdown files, derived from the prior 139/137 checkpoint plus fourteen new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 17 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 18 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 18](../aniimo/species-forms/detailed-multi-form-records-batch-18.md): 12 rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite.
+- Updated the Species & Forms index and ANI-001 catalogue plan; the source-defined multi-form subset transcription is now 225/225 rows across 74/74 species.
+- The subtask is AUDIT IN PROGRESS, not COMPLETED. Next audit must check row identities, duplicates, source labels, parent assignment, elements, stage omissions, source disagreements and all 74 census joins.
+- Recorded Sparkelf's 96/98 navigation anomaly and tracker coverage gaps for Scrubbit Rainfall, Sparkelf Prismana and Susuta Nighttime.
+- Expected repository inventory: 154 tracked files / 152 Markdown files, derived from the prior 139/137 checkpoint plus fifteen new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 18 copy and index update are pending.
