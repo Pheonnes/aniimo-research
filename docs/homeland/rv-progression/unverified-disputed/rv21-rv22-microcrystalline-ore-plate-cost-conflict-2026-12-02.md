@@ -1,7 +1,7 @@
 # RV 21–22 Microcrystalline Ore Plate cost conflict — 2026-12-02
 
 Status: HIGH-IMPACT SOURCE CONFLICT; LIVE-CLIENT SCREENSHOT REQUIRED
-Parent: HPF-1B Primary Resource Systems Catalogue & Yield Baselines
+Parent: Homeland → RV Progression → Unverified & Disputed Findings
 Supersedes: any prior statement that 3,720 / 10,500 are the settled RV 20→21 / RV 21→22 values.
 
 ## Executive result
@@ -83,7 +83,7 @@ If the player cannot currently access those levels, obtain a current build data-
 - High-impact raw ore planning affected: **YES**.
 - Source provenance captured: **7 source records / 3 apparent source clusters**.
 - Live-client confirmation: **0/2 levels in this pass**.
-- Overall foundation estimate: **85% qualitative, unchanged**. This audit reopens a previously overconfident cost conclusion; it does not increase completion.
+- Overall foundation completion: **NOT CALIBRATED**. The former 85% figure is a historical project checkpoint only and is not a valid whole-game completion estimate. This audit reopens a previously overconfident cost conclusion; it does not increase completion.
 
 ## Sources
 
