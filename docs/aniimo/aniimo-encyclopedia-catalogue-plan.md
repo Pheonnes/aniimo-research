@@ -143,7 +143,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
-| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 189/225 individual form rows ingested for 56 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
+| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 197/225 individual form rows ingested for 60 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
 | Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 guide base rows + 2 supplemental individual-page routes (73 directed base edges total) and 57/57 form-specific rows transcribed; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
@@ -151,7 +151,7 @@ The 124 source-entry transcription is available in [Aniilog Numbered-Entry Regis
 
 **Current state:** ANI-001 is active. Source baselines, the 124-entry transcription, the canonical catalogue plan and the skill-definition schema are documented; family lineage, the full 277-form export (109/225 rows from the multi-form subset are transcribed), 355 skill definitions and 72 trait definitions remain to be ingested and reconciled.
 
-**Detailed subset progress:** 189/225 individual form rows across 56/74 species; [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) and [Batch 07](species-forms/detailed-multi-form-records-batch-07.md) and [Batch 08](species-forms/detailed-multi-form-records-batch-08.md) and [Batch 09](species-forms/detailed-multi-form-records-batch-09.md) and [Batch 10](species-forms/detailed-multi-form-records-batch-10.md) and [Batch 11](species-forms/detailed-multi-form-records-batch-11.md) and [Batch 12](species-forms/detailed-multi-form-records-batch-12.md) and [Batch 13](species-forms/detailed-multi-form-records-batch-13.md) and [Batch 14](species-forms/detailed-multi-form-records-batch-14.md) are now indexed.
+**Detailed subset progress:** 197/225 individual form rows across 60/74 species; [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) and [Batch 07](species-forms/detailed-multi-form-records-batch-07.md) and [Batch 08](species-forms/detailed-multi-form-records-batch-08.md) and [Batch 09](species-forms/detailed-multi-form-records-batch-09.md) and [Batch 10](species-forms/detailed-multi-form-records-batch-10.md) and [Batch 11](species-forms/detailed-multi-form-records-batch-11.md) and [Batch 12](species-forms/detailed-multi-form-records-batch-12.md) and [Batch 13](species-forms/detailed-multi-form-records-batch-13.md) and [Batch 14](species-forms/detailed-multi-form-records-batch-14.md) and [Batch 15](species-forms/detailed-multi-form-records-batch-15.md) are now indexed.
 
 
 ## Evolutionary family crosswalk checkpoint — 2026-12-02
@@ -250,3 +250,8 @@ Captured eight individual form rows for Fenmane, Fenrier, Fulmintis and Gachapus
 ## Detailed form record ingestion — batch 14 — 2026-12-02
 
 Captured eight individual form rows for Budsquire, Grizbo, Helgon and Helmwhelp. This includes a census-gap backfill: Budsquire (position 45) was missing from batches 01–13 and is now captured. Cumulative detailed multi-form subset transcription is 189/225 rows across 56/74 species. The census-to-record join now identifies 18 remaining species; this is a unique-species coverage count, not a claim that all preceding census positions were complete before this backfill. 98/124 page-navigation anomalies and tracker coverage gaps remain unresolved.
+
+
+## Detailed form record ingestion — batch 15 — 2026-12-02
+
+Captured eight individual form rows for Hummin, Hypnyto, Infergon and Inferlupa. Cumulative detailed multi-form subset transcription is 197/225 rows across 60/74 species. Preserved source IDs No.10006 and No.067 and the distinct Prismana element changes (Hypnyto Wind/Light; Infergon Fire/Wind; Inferlupa Dark/Fire unchanged). This remains OBSERVED secondary-source transcription; full-roster identity and current-client validation remain open.
