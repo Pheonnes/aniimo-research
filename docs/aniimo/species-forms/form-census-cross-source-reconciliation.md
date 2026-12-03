@@ -171,3 +171,8 @@ See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswal
 ## Official wiki validation of Prismana sample — 2026-12-02
 
 The official Aniimo Wiki has dedicated Prismana pages for all ten forms in the initial sample: Jeburst, Glameep, Pouchwisp, Royalby, Gachapus, Sugartini, Jabster, Whirlbite, Hypnyto and Ekrim. Their unordered element sets match the AniimoVerse form-row transcriptions for all ten. For nine dual-element forms, the official wiki displays the added element first and the base element second, while AniimoVerse displays base first; retain source-specific order rather than treating this as an element-assignment conflict. Pouchwisp Prismana is present on the official wiki and absent from the AniimoWiki 224 tracker snapshot. Full details and exact official page URLs: [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
+
+
+## Known tracker coverage gap register — 2026-12-02
+
+The initial source-native crosswalk records 22 known AniimoVerse forms with no exact matching entry in the AniimoWiki 224-entry tracker: Pouchwisp Prismana; Dewlop/Dewple Waterfall; Budsquire Towerwood; Helgon/Helmwhelp/Hummin Mountain; Scrubbit Rainfall; Sparkelf Prismana; Susuta Nighttime; and 12 Umbrabow forms (Scorchhowl, Turbo, Cornet, Ignitis, Pawney, Thornblade, Blazen, Hexxin, Luminelle, Sherro, Stellarys, Magmarex). This is a targeted, non-exhaustive gap list; it is not proof those forms are unavailable. Full row evidence and URLs: [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
