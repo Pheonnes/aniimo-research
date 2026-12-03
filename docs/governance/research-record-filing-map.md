@@ -348,3 +348,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved special source IDs and Prismana element differences; recorded Hummin Mountain as a possible collection-tracker coverage gap.
 - Expected repository inventory: 151 tracked files / 149 Markdown files, derived from the prior 139/137 checkpoint plus twelve new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 15 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 16 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 16](../aniimo/species-forms/detailed-multi-form-records-batch-16.md): eight rows for Jawling, Jeglid, Melloblum and Piopiota.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 205/225 rows across 64/74 species.
+- Recorded secondary-source corroboration for Jawling Basic/Mountain and Jeglid Basic/Tempest; preserved Whisperwake No.027.
+- Expected repository inventory: 152 tracked files / 150 Markdown files, derived from the prior 139/137 checkpoint plus thirteen new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 16 copy and index update are pending.
