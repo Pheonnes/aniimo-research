@@ -4,7 +4,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 132 tracked files; GOV-001 filing audit COMPLETED; Notion sync UNSYNCED
+**Filing inventory:** 133 tracked files; GOV-001 filing audit COMPLETED; Notion sync UNSYNCED
 
 ## Active objective
 
@@ -101,6 +101,7 @@
 - 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
 
 - 2026-12-02: Refreshed repository inventory to 127 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers.
-- 2026-12-02: Completed GOV-001 at 127 tracked paths; subsequent ANI-001/GOV-001 additions were also classified. Current inventory is 132/132 paths, 130 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
+- 2026-12-02: Completed GOV-001 at 127 tracked paths; subsequent ANI-001/GOV-001 additions were also classified. Current inventory is 133/133 paths, 131 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
 
 - 2026-12-02: Added AniimoVerse evolution-line source transcription (47 families / 118 names), provisionally joined all 118 names to the 124-entry register, explicitly dispositioned four no-requirement records and two out-of-dex specials, and updated the repository inventory to 132 paths / 130 Markdown files.
+- 2026-12-02: Transcribed all 57 AniimoVerse form-specific evolution-route rows into a dedicated Evolution & Growth register, linked it from the subpage index, and updated repository inventory to 133 paths / 131 Markdown files.
