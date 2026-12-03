@@ -66,7 +66,7 @@ The two sources each report 20 morphology categories, but their category labels 
 | Waterfall | 2 | Waterfall | 2 | Count match |
 | **Total** | **151** | **Total** | **141** | **Net difference: 10** |
 
-### 3.1 Count-level reconciliation hypothesis
+### 4.1 Count-level reconciliation hypothesis
 
 The published category totals yield this exact arithmetic:
 
@@ -80,7 +80,7 @@ The full-roster headline difference is also 277 − 265 = 12, equal to the Aniim
 
 ## 5. Count arithmetic and unresolved differences
 
-### 3.1 AniimoVerse 225 subset versus 277 headline
+### 5.1 AniimoVerse 225 subset versus 277 headline
 
 The source-defined subset states 74 multi-form species and 225 total forms (74 Basic + 151 alternatives). The full Aniilog headline states 124 Aniimo and 277 forms.
 
@@ -88,7 +88,7 @@ If the 74 multi-form species account for 225 forms and the remaining 50 species 
 
 **Status:** DISPUTED / REQUIRES REASSESSMENT. Possible explanations include two forms omitted from the 74-species census, different snapshot dates, or different treatment of special forms. None is established. Do not silently adjust the census.
 
-### 3.2 AniimoPlay 265 versus AniimoVerse 277
+### 5.2 AniimoPlay 265 versus AniimoVerse 277
 
 AniimoPlay's 2026-11-02 Aniidex states 124 numbered Aniimo plus 141 regional, Prismana and combat forms =265 entries. AniimoVerse's headline states 124 Aniimo and 277 forms.
 
@@ -96,7 +96,7 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 
 **Status:** DISPUTED / REQUIRES REASSESSMENT. Preserve both source totals and definitions.
 
-### 3.3 Older snapshots
+### 5.3 Older snapshots
 
 - The 2026-09-16 AniimoWiki snapshot (86 base +120 alternate =206) predates the 2026-10-29 official update and must remain historical.
 - The 2026-10-30 CozyGameGuides snapshot (118 base +134 alternate =252) predates AniimoPlay's 2026-11-02 snapshot (124 base +141 alternate =265).
