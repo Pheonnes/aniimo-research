@@ -137,14 +137,14 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | Catalogue / work unit | Source denominator | Ingested / completed | Status |
 |---|---:|---:|---|
 | AniimoVerse numbered/index entries | 124 | 124 source-list rows transcribed | DOCUMENTATION IN PROGRESS; family keys unresolved |
-| Evolutionary family/lineage crosswalk | 47 families / 118 member names (AniimoVerse guide) + 124 Aniilog entries | 47 headings / 118 names transcribed; 118 provisional family keys assigned; 4 no-requirement records and 2 specials explicitly dispositioned | DOCUMENTATION IN PROGRESS |
+| Evolutionary family/lineage crosswalk | 47 families / 118 member names (AniimoVerse guide) + 124 Aniilog entries | 47 headings / 118 names transcribed; 118 provisional family keys assigned; 4 no-requirement records and 2 specials explicitly dispositioned; directed edges pending | DOCUMENTATION IN PROGRESS |
 | AniimoVerse form records | 277 | 0 | NOT STARTED |
 | AniimoVerse dedicated skill definitions | 355 | 0 | DOCUMENTATION IN PROGRESS; schema and page ledger created |
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
 | Form-level attributes and stat blocks | 124+ forms; exact row denominator pending | 0 | NOT STARTED |
-| Evolution prerequisites and branches | Unknown | 0 | NOT STARTED |
+| Evolution prerequisites and branches | 57 form-specific routes + base requirement table (denominator pending) | 57/57 form-specific route rows transcribed; base level/material requirements and directed family edges pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
 The 124 source-entry transcription is available in [Aniilog Numbered-Entry Register](species-forms/numbered-entry-register.md). It preserves the source ID namespace, display name, stage and role label; every family key remains UNRESOLVED. The 355-skill schema and source ledger is available in [Skill Definition Catalogue — Schema & Source Ledger](abilities-traits/skill-definition-catalogue-schema.md). No form, skill or trait definition rows are yet counted as ingested.
@@ -159,3 +159,8 @@ The AniimoVerse evolution-line guide was transcribed into [Evolutionary Family &
 The crosswalk deliberately does not yet assign source-native Aniilog IDs or final directed edges. Four records with no evolution-requirement rows in that source snapshot (Cheekie, Wavwal, Malangel, Malevsera) are kept outside the 47 transcribed family member lists pending explicit tree/ID reconciliation. Lunara and Helion are kept as special out-of-dex temporary-transformation records, not permanent family steps. The 124-row register therefore remains a separate source-entry inventory; no universal 124-family claim is made.
 
 **Next execution:** revalidate the provisional name-to-ID joins against official/client records, then capture the 47 directed family graphs and 57 form-specific routes. Do not mark the crosswalk complete until the acceptance gate in the crosswalk is met.
+
+
+## Form-specific evolution route checkpoint — 2026-12-02
+
+All 57 form-specific evolution-route rows displayed in the AniimoVerse evolution-line guide were transcribed into [Form-Specific Evolution Route Register](evolution-growth/form-specific-evolution-route-register.md). The source reports 57 routes across 26 species; the register preserves source order, source form, target form and additional condition, plus provisional family keys. This is a secondary-source capture only. Exact form IDs, base prerequisites/material costs, directed edge IDs and independent current-client validation remain outstanding.
