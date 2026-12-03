@@ -137,7 +137,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | Catalogue / work unit | Source denominator | Ingested / completed | Status |
 |---|---:|---:|---|
 | AniimoVerse numbered/index entries | 124 | 124 source-list rows transcribed | DOCUMENTATION IN PROGRESS; family keys unresolved |
-| Evolutionary family/lineage crosswalk | Unknown | 0 | NOT STARTED |
+| Evolutionary family/lineage crosswalk | 47 families / 118 member names (AniimoVerse guide) | 47 family headings and 118 member-name occurrences transcribed; edge-level and ID reconciliation pending | DOCUMENTATION IN PROGRESS |
 | AniimoVerse form records | 277 | 0 | NOT STARTED |
 | AniimoVerse dedicated skill definitions | 355 | 0 | DOCUMENTATION IN PROGRESS; schema and page ledger created |
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
@@ -150,3 +150,12 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 The 124 source-entry transcription is available in [Aniilog Numbered-Entry Register](species-forms/numbered-entry-register.md). It preserves the source ID namespace, display name, stage and role label; every family key remains UNRESOLVED. The 355-skill schema and source ledger is available in [Skill Definition Catalogue — Schema & Source Ledger](abilities-traits/skill-definition-catalogue-schema.md). No form, skill or trait definition rows are yet counted as ingested.
 
 **Current state:** ANI-001 is active. Source baselines, the 124-entry transcription, the canonical catalogue plan and the skill-definition schema are documented; family lineage, 277 form records, 355 skill definitions and 72 trait definitions remain to be ingested and reconciled.
+
+
+## Evolutionary family crosswalk checkpoint — 2026-12-02
+
+The AniimoVerse evolution-line guide was transcribed into [Evolutionary Family & Lineage Crosswalk](species-forms/evolutionary-family-lineage-crosswalk.md). Its source-specific baseline is 118 named Aniimo across 47 family headings (23 linear, 19 branching, 5 standalone), plus two out-of-dex special records. The 47 headings and 118 member-name occurrences were captured. This is a secondary-source transcription, not publisher certification or independent client verification.
+
+The crosswalk deliberately does not yet assign source-native Aniilog IDs or final directed edges. Four records with no evolution-requirement rows in that source snapshot (Cheekie, Wavwal, Malangel, Malevsera) are kept outside the 47 transcribed family member lists pending explicit tree/ID reconciliation. Lunara and Helion are kept as special out-of-dex temporary-transformation records, not permanent family steps. The 124-row register therefore remains a separate source-entry inventory; no universal 124-family claim is made.
+
+**Next execution:** join family member names to the 124 source-native entry rows, resolve the four no-requirement records and two specials, then capture the 47 directed family graphs and 57 form-specific routes. Do not mark the crosswalk complete until the acceptance gate in the crosswalk is met.
