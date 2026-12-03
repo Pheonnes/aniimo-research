@@ -69,3 +69,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 18](detailed-multi-form-records-batch-18.md) — 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite; completes transcription at 225/225 rows across 74/74 species. Final subset transcription now awaits row-level audit and cross-source reconciliation.
 
 - [Detailed Multi-Form Catalogue Audit — 2026-12-02](detailed-multi-form-catalogue-audit-2026-12-02.md) — 225/225 rows joined to all 74 census species; zero duplicate parent/form keys, zero missing/extra species and zero per-species count mismatches. Cross-source reconciliation remains open.
+
+- [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) — dated comparison of AniimoVerse 225/277, AniimoPlay 265, AniimoWiki 206/224, CozyGameGuides 252, AniimoGG 130, AniimoGame.wiki 223 and Aniimo FR's 53 regional-form species; raw totals are not directly comparable.
