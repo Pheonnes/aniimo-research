@@ -6,7 +6,7 @@ Operate Aniimo as a controlled, continuously progressing research and knowledge-
 
 Structured, source-aware research for Aniimo. The repository is organized so that a facility, recipe family, worker profile, or mechanic can be updated without rewriting an entire audit.
 
-## Current checkpoint — 2026-12-02
+## Current checkpoint — 2026-12-03
 
 - Overall Aniimo foundation completion: **not yet calibrated**. The former 85% figure is retained as a historical project checkpoint only; it is not a defensible whole-game completion percentage until the foundation inventory and exit criteria are defined. Homeland facility coverage and HPF milestone gates remain separate branch-level measures.
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
@@ -92,9 +92,13 @@ Use one subject per file. Use index pages for navigation only; avoid copying lar
 ## Research synchronization
 
 - [Current Dropbox Sync Index — 2026-12-02](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp/Aniimo-Research-Current-Dropbox-Sync-Index-2026-12-02.paper?rlkey=ksihc78y592rz8j5x900jrscp&dl=0)
-- Current Notion hub: https://app.notion.com/p/429201aef335816bb346c1404400f387
+## Platform authority
 
-Substantive research changes must be mirrored across GitHub, Notion and Dropbox in the same work pass. If any store write fails, mark the record UNSYNCED and do not report it as synchronized.
+- **Dropbox `/Aniimo Research/Research Library`:** authoritative permanent Aniimo knowledge foundation, narrative documentation, source/evidence archive, migration records and audit history.
+- **GitHub `Pheonnes/aniimo-research`:** structured datasets, schemas, validation rules, code, scripts, technical documentation and version-controlled history. It is not a competing narrative master.
+- **Notion:** RETIRED. Do not access, search, update, synchronize or depend on Notion. Preserved Notion-derived Dropbox snapshots are historical evidence only.
+
+Synchronize a substantive change only to the active destination(s) appropriate to that record. Dropbox remains authoritative for permanent narrative knowledge; GitHub remains authoritative for structured and technical artifacts. Verify every write by read-back and mark failures UNSYNCED.
 
 ## Farmland source correction — 2026-12-02
 
