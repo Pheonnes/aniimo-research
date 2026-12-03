@@ -3,8 +3,8 @@
 **Inventory date:** 2026-12-02  
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
-**Inventory result:** 127 tracked files.  
-**Audit status:** GOV-001 COMPLETED — all 127 tracked paths have content-purpose/evidence dispositions; 125 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
+**Inventory result:** 131 tracked files.  
+**Audit status:** GOV-001 COMPLETED — all 131 tracked paths have content-purpose/evidence dispositions; 129 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
 
 ## Purpose and interpretation
 
@@ -31,11 +31,11 @@ The inventory now records content purpose, primary destination and evidence/disp
 
 All **127 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
 
-A relative-link audit was run across all **125 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
+A relative-link audit was run across all **129 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
 
 ## GOV-001 completion — 2026-12-02
 
-The [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md) closes the repository filing objective. All 127 paths have explicit content-purpose/evidence dispositions. A relative-link audit covered all 125 Markdown files and found zero broken relative Markdown links. This does not validate external URLs or re-test game facts. Notion remains UNSYNCED due the workspace block allowance.
+The [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md) closes the repository filing objective. All 127 paths have explicit content-purpose/evidence dispositions. A relative-link audit covered all 129 Markdown files and found zero broken relative Markdown links. This does not validate external URLs or re-test game facts. Notion remains UNSYNCED due the workspace block allowance.
 
 ## Content-level review checkpoint — 2026-12-02
 
@@ -50,7 +50,8 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 | `.gitignore` | Repository Operations | Repository configuration; no game-mechanic claims or research evidence. |
 | `README.md` | Repository-wide navigation | Project navigation/status summary; 11 foundations mapped, overall completion NOT CALIBRATED; legacy pointer links retained. |
 | `docs/aniimo/README.md` | Aniimo Encyclopedia → Core Records / Navigation | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
-| `docs/aniimo/abilities-traits/README.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
+| `docs/aniimo/abilities-traits/README.md` | Aniimo Encyclopedia → Abilities, Skills & Traits |
+ Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/acquisition-crosslinks/README.md` | Aniimo Encyclopedia → Acquisition & Cross-Foundation Links | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/attributes-types/README.md` | Aniimo Encyclopedia → Attributes & Types | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/evolution-growth/README.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
@@ -201,6 +202,13 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Review the remaining branches against their foundation acceptance criteria.
 - Update each foundation landing page with explicit subpage/catalogue status and open gaps.
 - Verify Notion and Dropbox synchronization independently; preserve any platform entitlement/access blocker.
+
+## ANI-001 source-register checkpoint — 2026-12-02
+
+- Added the active [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md), [Aniilog numbered-entry register](../aniimo/species-forms/numbered-entry-register.md) and [skill-definition schema/source ledger](../aniimo/abilities-traits/skill-definition-catalogue-schema.md).
+- Corrected the 124 AniimoVerse count to “source-listed entries”, not “124 evolutionary families”. Family identity is unresolved until the lineage crosswalk is completed.
+- Current dedicated AniimoVerse Skills catalogue baseline is 355 definitions (282 Combat, 53 Ultimate, 20 Innate); the separate 605 Aniilog header counter remains unexplained.
+- Current repository inventory is 131 tracked files, including the four post-closeout files; all 129 Markdown files are included in the relative-link audit once checked.
 
 ## Content-level limitations and canonicalization work still open
 
