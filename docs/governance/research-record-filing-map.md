@@ -3,8 +3,8 @@
 **Inventory date:** 2026-12-02  
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
-**Inventory result:** 131 tracked files.  
-**Audit status:** GOV-001 COMPLETED — all 131 tracked paths have content-purpose/evidence dispositions; 129 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
+**Inventory result:** 132 tracked files.  
+**Audit status:** GOV-001 COMPLETED — all 132 tracked paths have content-purpose/evidence dispositions; 130 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
 
 ## Purpose and interpretation
 
@@ -29,9 +29,9 @@ The inventory now records content purpose, primary destination and evidence/disp
 
 ## Repository-wide content-level disposition — 2026-12-02
 
-All **131 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
+All **132 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
 
-A relative-link audit was run across all **129 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
+A relative-link audit was run across all **130 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
 
 ## GOV-001 completion — 2026-12-02
 
@@ -174,7 +174,8 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 | `docs/version-history/2026-12-02-season-transition-and-hotfix.md` | Live Operations & Version History | Version-history record; official publisher claims separated from community data-diff signals; post-maintenance validation pending where stated. |
 | `docs/aniimo/aniimo-encyclopedia-catalogue-plan.md` | Aniimo Encyclopedia → Catalogue Governance | Active ANI-001 scope, subcatalogue boundaries, source hierarchy and completion gates; plan only, row-level cataloguing remains in progress. |
 | `docs/aniimo/abilities-traits/skill-definition-catalogue-schema.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Dedicated 355-definition source ledger/schema; ingestion 0/355; Aniilog 605 header counter semantics UNKNOWN. |
-| `docs/aniimo/species-forms/numbered-entry-register.md` | Aniimo Encyclopedia → Species & Forms → Numbered Entry Register | OBSERVED transcription of 124 AniimoVerse source-listed entries; source ID namespaces preserved; family key unresolved pending lineage crosswalk. |
+| `docs/aniimo/species-forms/evolutionary-family-lineage-crosswalk.md` | Aniimo Encyclopedia → Species & Forms → Evolutionary Family / Lineage Crosswalk | OBSERVED AniimoVerse snapshot: 47 family headings / 118 member names; 118 provisional family keys joined to the 124-entry register; directed edges and independent validation pending. |
+| `docs/aniimo/species-forms/numbered-entry-register.md` | Aniimo Encyclopedia → Species & Forms → Numbered Entry Register | OBSERVED transcription of 124 AniimoVerse source-listed entries; 118 provisional family keys, 4 no-requirement records unresolved, 2 special out-of-dex records; source ID namespaces preserved. |
 | `docs/governance/gov-001-completion-record-2026-12-02.md` | Project Governance → GOV-001 Completion Record | Historical closeout record at 127 tracked paths; Notion sync UNSYNCED. Current repository subsequently expanded to 131 paths during ANI-001. |
 ## Aniimo Encyclopedia filing audit checkpoint — 2026-12-02
 
@@ -210,7 +211,7 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Added the active [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md), [Aniilog numbered-entry register](../aniimo/species-forms/numbered-entry-register.md) and [skill-definition schema/source ledger](../aniimo/abilities-traits/skill-definition-catalogue-schema.md).
 - Corrected the 124 AniimoVerse count to “source-listed entries”, not “124 evolutionary families”. Family identity is unresolved until the lineage crosswalk is completed.
 - Current dedicated AniimoVerse Skills catalogue baseline is 355 definitions (282 Combat, 53 Ultimate, 20 Innate); the separate 605 Aniilog header counter remains unexplained.
-- Current repository inventory is 131 tracked files, including the four post-closeout files; all 129 Markdown files are included in the relative-link audit once checked.
+- Current repository inventory is 132 tracked files, including the evolutionary family crosswalk; 130 Markdown files checked with zero broken relative Markdown links.
 
 ## Content-level limitations and canonicalization work still open
 
@@ -225,3 +226,10 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - 2026-12-02: GOV-001 closeout was recorded at 127 tracked paths. Four later ANI-001/GOV-001 files were added, classified and included in the current 131-path inventory. The four new Markdown files were link-checked; total current Markdown path count is 129 with zero broken relative links.
 
 - 2026-12-02: Refreshed complete path inventory from the GitHub recursive tree; 127 tracked files recorded. Added Aniimo Encyclopedia subpage hierarchy and moved held-item records to Items & Economy while retaining legacy pointers. Added canonical Homeland RV Unverified & Disputed Findings subpage and redirected the former conflict-report path to it. Content-level audit remains in progress.
+
+
+## ANI-001 family crosswalk filing update — 2026-12-02
+
+- Added [Evolutionary Family & Lineage Crosswalk](../aniimo/species-forms/evolutionary-family-lineage-crosswalk.md) under Aniimo Encyclopedia → Species & Forms.
+- Updated the 124-entry register: 118 provisional family keys, 4 no-requirement records explicitly unresolved, and 2 special out-of-dex records separately classified.
+- Repository inventory now contains 132 tracked files, including 130 Markdown files. The new crosswalk contains no relative links; its navigation link from Species & Forms README resolves to the new file. The prior 129-file audit plus the new crosswalk and navigation update yields 130 Markdown files checked with zero broken relative Markdown links.
