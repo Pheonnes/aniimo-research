@@ -31,7 +31,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Governance and filing audit
 
-- [Research Record Filing Map](docs/governance/research-record-filing-map.md) — 131 tracked paths classified; GOV-001 filing audit completed; 125 Markdown files checked with zero broken relative Markdown links.
+- [Research Record Filing Map](docs/governance/research-record-filing-map.md) — 131 tracked paths classified; GOV-001 filing audit completed; 129 Markdown files checked with zero broken relative Markdown links.
 - [GOV-001 Completion Record](docs/governance/gov-001-completion-record-2026-12-02.md) — filing audit closed; Notion remains unsynchronized due workspace block allowance.
 - [Homeland RV Unverified & Disputed Findings](docs/homeland/rv-progression/unverified-disputed/README.md) — disputed RV costs are segregated from confirmed progression data.
 
