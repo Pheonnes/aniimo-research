@@ -1,5 +1,12 @@
 # Aniimo Master Research, Documentation & Knowledge Management Protocol
 
+> **Governing core objective — user-adopted 2026-12-02**  
+> This protocol is a binding operating objective for the entire Aniimo project and all research subjects. The goal is a comprehensive, accurate, organized and maintainable knowledge foundation—not an accumulation of disconnected research. Every finding must be verified to the available evidence, classified, documented, filed in the correct subject/subsubject, linked to its evidence and related records, audited, and reflected in the controlled roadmap. A research objective advances only through the defined lifecycle and completion gates. Unresolved matters remain explicitly open. After each audited completion, update the foundation, catalogues and progress register, then define and begin the next dependency-driven objective.  
+>  
+> **Platform roles:** GitHub is the canonical version-controlled documentation and change history; Notion is the structured foundation and progress workspace; Dropbox is the supporting document and evidence archive. Each successful update must be verified; failed synchronization must be reported as unsynced.  
+>  
+> **Current-chat/project operation:** Continue routine authorized research without requiring repeated “continue” approvals. Work in manageable sections; pause collection to document, classify, file, synchronize and audit before progressing. Do not claim background execution or platform changes that have not occurred.
+
 **Document type:** Project governance / authoritative operating standard  
 **Status:** ACTIVE  
 **Effective date:** 2026-12-02  
