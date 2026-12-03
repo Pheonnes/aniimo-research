@@ -3,7 +3,7 @@
 **Inventory date:** 2026-12-02  
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
-**Inventory result:** 115 tracked files.  
+**Inventory result:** 117 tracked files.  
 **Audit status:** AUDIT IN PROGRESS — this is a path-level inventory and provisional canonical filing map, not a claim that all file contents have been fully re-reviewed.
 
 ## Purpose and interpretation
@@ -54,6 +54,7 @@ The inventory establishes existence and current filing. It does **not** independ
 | `docs/foundations/aniimo-foundation-architecture-and-filing-standard-2026-12-02.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/governance/master-research-documentation-knowledge-management-protocol.md` | Project Governance | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/governance/master-research-register.md` | Project Governance | Existing path retained; content-level evidence classification and cross-link audit pending |
+| `docs/governance/research-record-filing-map.md` | Project Governance | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/homeland/README.md` | Homeland → Foundation navigation | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/homeland/facilities/README.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/homeland/facilities/aniipod-maker.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
@@ -138,6 +139,7 @@ The inventory establishes existence and current filing. It does **not** independ
 | `docs/homeland/foundations/work-ability-timing.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md` | Homeland → Production & Recipes | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/homeland/recipes/recipe-notes-dream-sparks.md` | Homeland → Production & Recipes | Existing path retained; content-level evidence classification and cross-link audit pending |
+| `docs/homeland/rv-progression/unverified-disputed/README.md` | Homeland → RV Progression → Unverified & Disputed Findings | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md` | Homeland → RV Progression → Unverified & Disputed Findings | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/progression/README.md` | Player Progression | Existing path retained; content-level evidence classification and cross-link audit pending |
 | `docs/progression/currency-economy.md` | Player Progression | Existing path retained; content-level evidence classification and cross-link audit pending |
@@ -169,4 +171,4 @@ The inventory establishes existence and current filing. It does **not** independ
 
 ## Revision log
 
-- 2026-12-02: First complete path inventory from the GitHub recursive tree; 115 tracked files recorded. Added canonical Homeland RV Unverified & Disputed Findings subpage and redirected the former conflict-report path to it. Content-level audit remains in progress.
+- 2026-12-02: First complete path inventory from the GitHub recursive tree; 117 tracked files recorded. Added canonical Homeland RV Unverified & Disputed Findings subpage and redirected the former conflict-report path to it. Content-level audit remains in progress.
