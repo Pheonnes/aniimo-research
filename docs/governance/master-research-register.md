@@ -5,7 +5,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 143 tracked files expected (139 prior verified inventory + 4 new batch files); 141 Markdown files in the current audited set (137 prior + batches 04–07); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 136 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
+**Filing inventory:** 144 tracked files expected (139 prior verified inventory + 5 new batch files); 142 Markdown files in the current audited set (137 prior + batches 04–08); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 136 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
@@ -118,3 +118,5 @@
 - 2026-12-02: Added Detailed Multi-Form Records Batch 06 (Shrubclaw, Sparki, Stellarys, Chirpi): +15 rows; cumulative subset transcription 109/225 across 24/74 species. Updated Species & Forms index, ANI-001 catalogue plan and form-count reconciliation. Recorded cross-source scope differences (74 multi-form vs 53 regional-form species), Sparki's 26/98 page navigation anomaly, and the Sparki evolution-material quantity discrepancy for follow-up. ANI-001 remains IN PROGRESS; no full-roster form, skill or trait catalogue is marked complete.
 
 - 2026-12-02: Added Batch 07 (12 rows; cumulative 121/225 across 28/74 species) for Emberpup, Flameruff, Glameep and Glynsera. Updated Species & Forms index, ANI-001 catalogue plan and form census reconciliation. Preserved Whisperwake No.010 namespace and Timberline/Mountain Woods taxonomy difference as unresolved. Expected repository inventory: 143 tracked files / 141 Markdown; full recursive tree refresh and link audit remain pending. Dropbox synchronization pending; Notion remains UNSYNCED due workspace block limit.
+
+- 2026-12-02: Added Batch 08 (12 rows; cumulative 133/225 across 32/74 species) for Helmut, Jabster, Jeburst and Magmarex. Updated Species & Forms index, ANI-001 catalogue plan and form census reconciliation. Preserved Whisperwake namespaces and Magmarex Umbrabow's unstated stage. Expected repository inventory: 144 tracked files / 142 Markdown; full recursive tree refresh and link audit remain pending. Dropbox synchronization pending; Notion remains UNSYNCED due workspace block limit.
