@@ -222,4 +222,6 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 
 ## Revision log
 
+- 2026-12-02: GOV-001 closeout was recorded at 127 tracked paths. Four later ANI-001/GOV-001 files were added, classified and included in the current 131-path inventory. The four new Markdown files were link-checked; total current Markdown path count is 129 with zero broken relative links.
+
 - 2026-12-02: Refreshed complete path inventory from the GitHub recursive tree; 127 tracked files recorded. Added Aniimo Encyclopedia subpage hierarchy and moved held-item records to Items & Economy while retaining legacy pointers. Added canonical Homeland RV Unverified & Disputed Findings subpage and redirected the former conflict-report path to it. Content-level audit remains in progress.
