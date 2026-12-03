@@ -683,6 +683,214 @@
         "Fragrancier and Dewy also have Leisure memberships; these are two cross-ability records, not additional unique forms.",
         "Full source comparison and exact rows are documented in Dropbox Currentness Review."
       ]
+    },
+    "Fire": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/fire-1000",
+      "exact_form_rows": 34,
+      "level_counts": {
+        "1": 5,
+        "2": 11,
+        "3": 14,
+        "4": 4
+      },
+      "arithmetic_check": "5 + 11 + 14 + 4 = 34",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools form/species groupings mapped to the category roster; exact row labels preserved in Dropbox Currentness Review.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Water": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/water-1002",
+      "exact_form_rows": 60,
+      "level_counts": {
+        "1": 15,
+        "2": 16,
+        "3": 23,
+        "4": 6
+      },
+      "arithmetic_check": "15 + 16 + 23 + 6 = 60",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools reports grouped Aniimo/form entries (29 Aniimo and 15 forms; visible level groups total 44). This is a different count unit; no level conflict identified in mapped records.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Grass": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/grass-1001",
+      "exact_form_rows": 56,
+      "level_counts": {
+        "1": 23,
+        "2": 6,
+        "3": 21,
+        "4": 6
+      },
+      "arithmetic_check": "23 + 6 + 21 + 6 = 56",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools' 32 grouped entries map to corresponding AniimoVerse records at the same levels; AniimoVerse includes additional exact regional variants.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Earth": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/earth-1003",
+      "exact_form_rows": 35,
+      "level_counts": {
+        "1": 15,
+        "2": 5,
+        "3": 13,
+        "4": 2
+      },
+      "arithmetic_check": "15 + 5 + 13 + 2 = 35",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools' 24 grouped entries (16 Aniimo and 8 forms) map to corresponding AniimoVerse records at the same levels; AniimoVerse includes additional environment variants.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Lightning": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/lightning-1004",
+      "exact_form_rows": 26,
+      "level_counts": {
+        "1": 5,
+        "2": 6,
+        "3": 11,
+        "4": 4
+      },
+      "arithmetic_check": "5 + 6 + 11 + 4 = 26",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools' 23 grouped entries map to corresponding AniimoVerse records; AniimoVerse includes three additional exact variants.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Ice": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/ice-1005",
+      "exact_form_rows": 32,
+      "level_counts": {
+        "1": 9,
+        "2": 11,
+        "3": 9,
+        "4": 3
+      },
+      "arithmetic_check": "9 + 11 + 9 + 3 = 32",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools' 26 grouped entries map to corresponding AniimoVerse records; AniimoVerse includes six additional exact variants.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Wind": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/wind-1006",
+      "exact_form_rows": 52,
+      "level_counts": {
+        "1": 17,
+        "2": 4,
+        "3": 27,
+        "4": 4
+      },
+      "arithmetic_check": "17 + 4 + 27 + 4 = 52",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools' 29 grouped entries map to corresponding AniimoVerse records; AniimoVerse includes additional exact variants.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Dark": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/dark-1007",
+      "exact_form_rows": 50,
+      "level_counts": {
+        "1": 12,
+        "2": 6,
+        "3": 25,
+        "4": 7
+      },
+      "arithmetic_check": "12 + 6 + 25 + 7 = 50",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools' 38 grouped entries (16 Aniimo and 22 forms) map to corresponding AniimoVerse records; AniimoVerse includes 12 additional exact variants.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Light": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/light-1008",
+      "exact_form_rows": 13,
+      "level_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 13,
+        "4": 0
+      },
+      "arithmetic_check": "0 + 0 + 13 + 0 = 13",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools lists nine Prismana plus Lunara and Helion (11 grouped entries); AniimoVerse also exposes Fennelun and Soleon temporary-evolution morphology rows. Canonical identity attaches these temporary forms to their starter parents; do not treat them as additional species.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Hauling": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+      "exact_form_rows": 108,
+      "level_counts": {
+        "1": 29,
+        "2": 12,
+        "3": 56,
+        "4": 11
+      },
+      "arithmetic_check": "29 + 12 + 56 + 11 = 108",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoTools reports 56 Aniimo plus 11 forms, with displayed level groups totalling 65; this grouped unit is not equivalent to 108 exact form rows. Fennelun and Soleon temporary evolutions remain attached to Lunara and Helion.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
+    },
+    "Artisanship": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/artisanship-1101",
+      "exact_form_rows": 56,
+      "level_counts": {
+        "1": 15,
+        "2": 4,
+        "3": 25,
+        "4": 12
+      },
+      "arithmetic_check": "15 + 4 + 25 + 12 = 56",
+      "count_unit": "Exact form-to-ability membership rows; category lists overlap and do not sum to unique form profiles.",
+      "cross_source_note": "AniimoCalc independently reproduces the same 56 exact form rows and level split. AniimoTools' 26 Aniimo plus 12 forms (38 grouped entries) is a different count unit.",
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact row-level roster and label notes are documented in Dropbox Currentness Review."
+      ]
     }
+  },
+  "category_membership_baseline": {
+    "total_memberships": 585,
+    "category_count": 13,
+    "count_unit": "Form-to-ability membership rows; not unique Aniimo forms.",
+    "counts": {
+      "Fire": 34,
+      "Water": 60,
+      "Grass": 56,
+      "Earth": 35,
+      "Lightning": 26,
+      "Ice": 32,
+      "Wind": 52,
+      "Dark": 50,
+      "Light": 13,
+      "Hauling": 108,
+      "Artisanship": 56,
+      "Leisure": 61,
+      "Perfumery": 2
+    },
+    "status": "SOURCE-LEVEL CATEGORY COUNTS RECONCILED; UNIQUE FORM DEDUPLICATION AND IN-CLIENT VERIFICATION PENDING"
   }
 }
