@@ -124,6 +124,17 @@ The category arithmetic is **151 − 12 Umbrabow + 2 Prismana = 141**, matching 
 
 See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md). Do not treat the provisional category aliases/splits as confirmed until source-native row IDs and labels are joined.
 
-## 9. Completion gate
+## 9. Candidate additional Prismana outside the 74-species census
+
+**Irisalis — Prismana Form** is a candidate for one of the two Prismana records counted by AniimoPlay (37) but not present in the 225-row / 74-species census (35 Prismana forms).
+
+- Official Aniimo Wiki form page: https://wiki.aniimo.com/item/10001/prismana-form/1000
+- AniimoVerse full Aniilog lists Irisalis as No.10001, a Legendary entry: https://www.aniimoverse.com/aniilog
+- Irisalis does not appear in the 74-species / 225-form multi-form census or its 35 Prismana category list.
+- The dedicated AniimoVerse Prismana guide lists 34 forms and does not include Irisalis; the 225-form census lists 35 and includes Sparkelf; AniimoPlay lists 37.
+
+**Classification:** CONFIRMED — official wiki Prismana page exists for Irisalis. **Candidate mapping to the +2 AniimoPlay Prismana difference:** UNVERIFIED until the exact AniimoPlay variant row is exposed and the second extra Prismana record is identified. Do not treat this as a confirmed explanation of the count.
+
+## 10. Completion gate
 
 This initial 10-form official Prismana sample is documented. The full source-native identity crosswalk remains AUDIT IN PROGRESS until all source populations are matched or each mismatch is classified and evidenced.
