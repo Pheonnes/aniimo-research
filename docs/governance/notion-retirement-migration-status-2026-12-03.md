@@ -63,11 +63,14 @@ Additional Notion pages have been preserved in Dropbox:
 The explicit Aniimo Species Directory child-page capture remains complete at 124/124. Expanded page-graph lower bound is now **227 unique page IDs** (149 original discovery IDs + 69 additional directory children + eight other pages + the Held Item Catalogue child). This is a lower bound, not an exhaustive workspace census.
 
 
-### Saved-view discovery update — Batch 35
 
-The expanded "saved view" search surfaced one additional page outside the previous 227-page lower bound: **Home views** (Notion page ID `c27c80e7-5374-4e84-b3d0-2933c887d7dd`). Its fetch returned an empty content body (zero characters); last-edited, verification and completeness metadata were not reported. It is preserved in Dropbox [Batch 35](https://www.dropbox.com/scl/fi/bqnw4qu8abhjwclre4s3g/Notion-Additional-Discovery-Source-Snapshots-Batch-35-2026-12-03.paper?rlkey=az5fhmklwjzpqkdxufu0r17pe&dl=0).
+### Bounded saved-view / database reference scan — 2026-12-03
 
-The known page-graph lower bound is now **228 unique page IDs**, still not an exhaustive workspace total. The empty page body does not prove saved-view configuration is absent. Workspace-wide private/shared page and sidebar enumeration calls returned internal errors, so full saved-view/database inventory remains blocked. No Notion content was edited, archived or deleted.
+An archived-body scan across 52 Dropbox source-batch documents found zero `view://` references, zero `collection://` references, zero `<database>` tags and zero `<view>` tags. This is a bounded snapshot-text finding, not a workspace-wide absence finding.
+
+The expanded "saved view" search returned 17 pages; 16 were already known and one additional page, **Home views**, was preserved in [Batch 35](https://www.dropbox.com/scl/fi/bqnw4qu8abhjwclre4s3g/Notion-Additional-Discovery-Source-Snapshots-Batch-35-2026-12-03.paper?rlkey=az5fhmklwjzpqkdxufu0r17pe&dl=0). Its fetch body was empty. It does not prove there are no saved-view configurations.
+
+Workspace-wide private/shared page and sidebar-tab enumeration returned internal errors. Full sidebar, database/data-source and saved-view inventory therefore remains blocked/incomplete. Comments/discussions also remain blocked: `notion_get_comments` returned only `suggested_edits_status=upgrade_required` on the sampled Hub, master database, event database and facility pages.
 
 ### Remaining technical blockers
 
