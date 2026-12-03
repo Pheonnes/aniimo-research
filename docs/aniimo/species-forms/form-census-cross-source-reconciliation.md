@@ -177,7 +177,7 @@ The 18 detailed form batches were parsed and joined against the 74-species censu
 
 ## Source-scope matrix
 
-The count sources use different populations and snapshot dates. See the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) for a structured comparison of AniimoVerse 225/277, AniimoPlay 265, AniimoWiki 206/224, CozyGameGuides 252, AniimoGG 130, AniimoGame.wiki 223 and Aniimo FR's regional-only 53 species. The matrix records the 2-record arithmetic difference between the 225-row subset + 50 remaining Basic species (275) and the 277 headline, and the 12-record difference between AniimoPlay's 265 and AniimoVerse's 277. Both remain unresolved; no count is silently normalized.
+The count sources use different populations and snapshot dates. See the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) for a structured comparison of AniimoVerse 225/277, AniimoPlay 265, AniimoWiki 206/224, CozyGameGuides 252, AniimoGG 130, AniimoGame.wiki 223 and Aniimo FR's regional-only 53 species. The matrix records a count-level hypothesis: the 277 headline may equal 225 subset rows +50 remaining Basic forms +2 additional Prismana forms; AniimoPlay's 265 vs AniimoVerse's 277 differs by12, equal to the 12 Umbrabow entries omitted from AniimoPlay's morphology list. These mappings are CORROBORATED at category-count level but remain unverified at row identity level.
 
 
 ## Initial source-native identity crosswalk — official Prismana sample — 2026-12-02
