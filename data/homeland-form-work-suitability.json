@@ -410,7 +410,7 @@
     {
       "form_id": "lunara-special-starter",
       "species": "Lunara",
-      "form": "Special Starter",
+      "form": "Base Form",
       "form_type": "Special",
       "elements": [
         "Light"
@@ -429,13 +429,14 @@
       "status": "PARTIALLY VERIFIED",
       "confidence": "HIGH CONFIDENCE",
       "sources": [
+        "https://www.aniimoverse.com/aniilog/lunara",
         "https://aniimotools.dev/guides/starters/"
       ]
     },
     {
       "form_id": "helion-special-starter",
       "species": "Helion",
-      "form": "Special Starter",
+      "form": "Base Form",
       "form_type": "Special",
       "elements": [
         "Light"
@@ -454,6 +455,7 @@
       "status": "PARTIALLY VERIFIED",
       "confidence": "HIGH CONFIDENCE",
       "sources": [
+        "https://www.aniimoverse.com/aniilog/helion",
         "https://aniimotools.dev/guides/starters/"
       ]
     },
