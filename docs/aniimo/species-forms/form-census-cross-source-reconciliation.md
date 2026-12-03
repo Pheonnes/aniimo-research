@@ -80,6 +80,23 @@ Classification: OFFICIALLY ANNOUNCED for the named forms and system behaviour in
 
 - **Umbrabow source-only set:** 12 Umbrabow rows are present on AniimoVerse individual pages (Scorchhowl, Turbo, Cornet, Ignitis, Pawney, Thornblade, Blazen, Hexxin, Luminelle, Sherro, Stellarys and Magmarex), but exact-name searches of the AniimoWiki 224-entry tracker found no matching Umbrabow entries. Targeted official Aniimo Wiki searches did not surface dedicated Umbrabow pages. The 12 stage fields remain NOT STATED in the AniimoVerse form rows. Status: OBSERVED / SOURCE-ONLY; official wiki status UNRESOLVED. Absence from search results does not prove in-game unavailability. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) for the complete list and page URLs.
 
+## Morphology taxonomy and count-level reconciliation — 2026-12-02
+
+AniimoVerse's 151 alternate forms and AniimoPlay's 141 alternate forms can be reconciled arithmetically at category level:
+
+- AniimoVerse reports Umbrabow 12; AniimoPlay's 20-type list has no Umbrabow category.
+- AniimoVerse reports Prismana 35; AniimoPlay reports Prismana 37 (+2).
+- Timberline 12 vs Mountain Woods 12 is a provisional category alias.
+- Flowerfield 9 vs Sea of Flowers 9 is a provisional category alias.
+- AniimoVerse Rainfall 8 vs AniimoPlay Rainfall 2 + Rainstorm 6 is a provisional split.
+- The remaining category counts match exactly.
+
+Therefore **151 − 12 Umbrabow + 2 Prismana = 141**. This matches AniimoPlay's reported alternate-form total. The full-roster headline difference **277 − 265 = 12** also equals the Umbrabow count. This is a strong count-level reconciliation hypothesis, not yet a row-level proof: the two additional Prismana records must be identified, and all 12 Umbrabow identities must be matched against the full 277 inventory.
+
+AniimoPlay's page also displays a collection progress counter of **0/261** while its headline and FAQ state **265 total entries**. This is a separate four-entry internal discrepancy. Do not assume the four records are non-collectible or excluded without evidence.
+
+Detailed category counts and source scope are maintained in the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md).
+
 ## Unreleased / portrait-only client assets
 
 AniimoVerse's current Aniilog page separately reports 16 species and 17 alternate forms with finished compendium portraits in client files but no journal record attached, with no stats, skills or spawn data. These are not to be merged into the 124 released/source-listed Aniimo or the 277 current form headline unless the source demonstrates they are included in that count.
