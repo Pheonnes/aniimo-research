@@ -88,9 +88,9 @@ All 12 Umbrabow rows in the 225-row AniimoVerse subset are present on individual
 | Stellarys | Umbrabow Form | https://www.aniimoverse.com/aniilog/stellarys | No matching text |
 | Magmarex | Umbrabow Form | https://www.aniimoverse.com/aniilog/magmarex | No matching text |
 
-The individual AniimoVerse Umbrabow rows also omit their stage values; the 12 stage fields remain NOT STATED. Targeted searches on the official Aniimo Wiki domain did not surface dedicated Umbrabow pages, but search absence is not proof that no such page or game record exists.
+The individual AniimoVerse Umbrabow rows also omit their stage values; the 12 stage fields remain NOT STATED. Targeted searches on the official Aniimo Wiki domain did not surface dedicated Umbrabow pages. AniimoPlay's separate Forms Explained guide says **Umbral** is a dark catch roll, not a form with its own page; it does not mention **Umbrabow**. These labels are not proven to describe the same mechanic or form category. Search absence is not proof that no Umbrabow page or game record exists.
 
-**Classification:** OBSERVED / SOURCE-ONLY in AniimoVerse; NOT FOUND in the AniimoWiki tracker exact-name search; official wiki status UNRESOLVED. Do not infer that these forms are unavailable, unreleased or invalid. Do not add a stage or element assignment from parent inheritance.
+**Classification:** OBSERVED / SOURCE-ONLY in AniimoVerse; NOT FOUND in the AniimoWiki tracker exact-name search; official wiki status UNRESOLVED; relationship to AniimoPlay's Umbral catch-roll mechanic UNKNOWN. Do not infer that these forms are unavailable, unreleased or invalid. Do not add a stage or element assignment from parent inheritance.
 
 ## 7. Known AniimoWiki tracker coverage gaps — non-exhaustive
 
