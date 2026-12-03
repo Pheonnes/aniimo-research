@@ -270,3 +270,8 @@ Captured eight individual form rows for Popota, Pouchwisp, Reefish and Royalby. 
 ## Detailed form record ingestion — batch 18 — 2026-12-02
 
 Captured the final 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite. The source-defined multi-form subset now has 225/225 individual form rows transcribed across 74/74 species. Status for this subtask advances to AUDIT IN PROGRESS: row-level joins, duplicate checks, exact source labels, parent assignment, element pairs and discrepancies must be audited before the subset can be marked COMPLETED. This does not reconcile the full 277 AniimoVerse forms or certify current-client availability.
+
+
+## Detailed multi-form subset audit — 2026-12-02
+
+The 225/225 transcription across 74/74 census species has passed the internal census identity/count join: 225 rows parsed, 74 species represented, zero duplicate Parent Aniimo + exact form label keys, zero missing/extra species and zero per-species row-count mismatches. Twelve Umbrabow stage values remain NOT STATED because the individual source rows omit them. See [Detailed Multi-Form Catalogue Audit](species-forms/detailed-multi-form-catalogue-audit-2026-12-02.md). Subtask status: census transcription DOCUMENTATION COMPLETE; cross-source identity reconciliation AUDIT IN PROGRESS. Overall ANI-001 remains IN PROGRESS.
