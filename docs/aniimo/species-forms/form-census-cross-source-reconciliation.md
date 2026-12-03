@@ -171,3 +171,8 @@ The count sources use different populations and snapshot dates. See the [Form So
 ## Initial source-native identity crosswalk — official Prismana sample — 2026-12-02
 
 See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md). Ten officially named Prismana forms were compared against the AniimoWiki collection tracker and AniimoPlay Aniidex. Nine of ten exact Prismana entries are visible in the tracker; Pouchwisp Prismana is absent while Pouchwisp Basic is present. AniimoPlay's visible list supplies parent identity but not exact Prismana variant labels for this sample. This is a targeted sample only; the full 225-row join remains AUDIT IN PROGRESS.
+
+
+## Official wiki validation of Prismana sample — 2026-12-02
+
+The official Aniimo Wiki has dedicated Prismana pages for all ten forms in the initial sample: Jeburst, Glameep, Pouchwisp, Royalby, Gachapus, Sugartini, Jabster, Whirlbite, Hypnyto and Ekrim. Their unordered element sets match the AniimoVerse form-row transcriptions for all ten. For nine dual-element forms, the official wiki displays the added element first and the base element second, while AniimoVerse displays base first; retain source-specific order rather than treating this as an element-assignment conflict. Pouchwisp Prismana is present on the official wiki and absent from the AniimoWiki 224 tracker snapshot. Full details and exact official page URLs: [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
