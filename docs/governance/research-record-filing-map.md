@@ -4,13 +4,13 @@
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
 **Inventory result:** 127 tracked files.  
-**Audit status:** AUDIT IN PROGRESS — this is a path-level inventory and provisional canonical filing map, not a claim that all file contents have been fully re-reviewed.
+**Audit status:** GOV-001 COMPLETED — all 127 tracked paths have content-purpose/evidence dispositions; 125 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
 
 ## Purpose and interpretation
 
-This register assigns every tracked file a primary domain based on its current repository location and filename/content purpose. It preserves all existing paths and history. Cross-foundation links do not create duplicate canonical records.
+This register assigns every tracked file a primary domain based on repository location and reviewed content purpose. It preserves all existing paths and history. Cross-foundation links do not create duplicate canonical records.
 
-The inventory establishes existence and current filing. It does **not** independently re-verify the factual contents, source lineage, build applicability or evidence class of every record. Those require content-level review. Where this register says “content-level audit pending”, do not infer CONFIRMED, OFFICIALLY ANNOUNCED or any other verification state. Retain the status recorded in the individual document until it is audited against its sources.
+The inventory now records content purpose, primary destination and evidence/disposition for every tracked path. This does not independently re-test every game mechanic or source claim. Retain the individual record's verification class; community-source claims remain attributed to their source.
 
 ## Filing rules
 
@@ -32,6 +32,10 @@ The inventory establishes existence and current filing. It does **not** independ
 All **127 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
 
 A relative-link audit was run across all **125 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
+
+## GOV-001 completion — 2026-12-02
+
+The [GOV-001 Completion Record](gov-001-completion-record-2026-12-02.md) closes the repository filing objective. All 127 paths have explicit content-purpose/evidence dispositions. A relative-link audit covered all 125 Markdown files and found zero broken relative Markdown links. This does not validate external URLs or re-test game facts. Notion remains UNSYNCED due the workspace block allowance.
 
 ## Content-level review checkpoint — 2026-12-02
 
