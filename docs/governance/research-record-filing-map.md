@@ -255,3 +255,14 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Corrected the four previously unresolved roster family keys: Cheekie → Wavwal and Malangel → Malevsera.
 - Documented the source-internal conflict between the 19 September evolution-line guide's no-requirement statement and current individual Aniilog pages showing level/material requirements.
 - Repository inventory now contains 134 tracked files, including 132 Markdown files. The new route register contains no relative links; its navigation link from Evolution & Growth resolves. The prior 131-file audit plus this new file and updated navigation yields 132 Markdown files checked with zero broken relative Markdown links.
+
+
+## ANI-001 detailed form records — batches 04–06 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 04](../aniimo/species-forms/detailed-multi-form-records-batch-04.md): 16 rows for Glacy, Gracewing, Hexxin and Luminelle.
+- Added [Detailed Multi-Form Records — Batch 05](../aniimo/species-forms/detailed-multi-form-records-batch-05.md): 16 rows for Nimbi, Pomawk, Pomegg and Sherro.
+- Added [Detailed Multi-Form Records — Batch 06](../aniimo/species-forms/detailed-multi-form-records-batch-06.md): 15 rows for Shrubclaw, Sparki, Stellarys and Chirpi; links to canonical evolution-route registers rather than duplicating them.
+- Updated the Species & Forms index and ANI-001 catalogue plan. Detailed multi-form subset progress is now 109/225 rows across 24/74 species.
+- Added explicit source-scope and discrepancy notes: AniimoVerse 74 multi-form species vs Aniimo FR 53 regional-form species; Chirpi family overview count vs individual morphology count; Sparki page navigation denominator 26/98; Sparki evolution material quantity ×1 vs ×3.
+- Expected repository inventory: 142 tracked files / 140 Markdown files, derived from the prior 139/137 audited checkpoint plus three new Markdown files. The three new files have been checked for their known relative links; a fresh repository-wide tree/link audit is still required before claiming full inventory verification.
+- Notion update for this checkpoint was rejected by the workspace block allowance. Notion remains UNSYNCED for this batch; no new Notion content is claimed.
