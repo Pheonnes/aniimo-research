@@ -125,3 +125,13 @@ Each row above is a directed edge: source Aniimo → destination Aniimo. Family 
 ## Completion gate
 
 The source transcription is complete at 71/71 guide rows plus 2 separately documented individual-page routes. The catalogue remains DOCUMENTATION IN PROGRESS until exact IDs, all prerequisite dimensions, materials and current-client evidence are reconciled.
+
+
+## Cross-source material quantity discrepancy — Sparki → Flamerion
+
+**Status:** DISPUTED — preserve source-specific values; do not normalize without build- and unit-level evidence.
+
+- AniimoVerse individual Sparki page displays Blaze Stone ×1 for the base route and states that one Flux Crystal can replace one Blaze Stone: https://www.aniimoverse.com/aniilog/sparki.
+- Aniimo FR's evolution overview displays ×3 Blaze Stone for Sparki → Flamerion: https://aniimofrance.com/en/formes/.
+- Possible explanations (unverified): different material unit conventions, source update/build mismatch, or a transcription error. None is established.
+- Required resolution: inspect current in-client evolution UI or an authoritative primary data source; record build/version and exact item quantity before changing the canonical value.
