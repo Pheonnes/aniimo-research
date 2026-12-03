@@ -311,3 +311,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved the distinction between morphology counts and evolutionary branch counts for Baleetle and Bolty.
 - Expected repository inventory: 147 tracked files / 145 Markdown files, derived from the prior 139/137 checkpoint plus eight new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 11 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 12 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 12](../aniimo/species-forms/detailed-multi-form-records-batch-12.md): eight rows for Coraliz, Dewlop, Dewple and Ekrim.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 173/225 rows across 48/74 species.
+- Preserved Whisperwake No.002 / No.005 / No.006 / No.029 source identifiers and documented the Dewlop/Dewple Waterfall omission in the AniimoWiki collection tracker.
+- Expected repository inventory: 148 tracked files / 146 Markdown files, derived from the prior 139/137 checkpoint plus nine new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 12 copy and index update are pending.
