@@ -4,7 +4,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 127 tracked files; GOV-001 filing audit COMPLETED; Notion sync UNSYNCED
+**Filing inventory:** 131 tracked files; GOV-001 filing audit COMPLETED; Notion sync UNSYNCED
 
 ## Active objective
 
@@ -26,7 +26,7 @@
 
 ## GOV-001 inventory checkpoint — 2026-12-02
 
-- GitHub recursive tree enumerated 127 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
+- GitHub recursive tree enumerated 131 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
 - Existing paths were retained; no bulk moves or destructive deletions performed.
 - Added canonical [Homeland → RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md) subpage.
 - RV20→21 / RV21→22 plate-cost report is now canonically filed there and remains DISPUTED. Its former path is a backward-compatible navigation pointer.
@@ -51,7 +51,7 @@
 ## GOV-001 completion decision — 2026-12-02
 
 - All 127 tracked paths have explicit primary filing destinations and content-purpose/evidence dispositions in the [Research Record Filing Map](research-record-filing-map.md).
-- All 125 Markdown files were checked against the tracked Markdown path set; zero broken relative Markdown links were found.
+- All 129 Markdown files were checked against the tracked Markdown path set; zero broken relative Markdown links were found.
 - Canonical/legacy pointers, disputed records, unverified rows, cumulative working registers and short source summaries were explicitly classified. No destructive cleanup was performed.
 - Completion applies to repository filing and navigation, not independent re-testing of every game fact. External URLs and source facts remain subject to domain-specific research.
 - Dropbox sync index is being updated with this completion. Notion remains UNSYNCED due the workspace block allowance; no Notion update is claimed.
@@ -95,4 +95,4 @@
 - 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
 
 - 2026-12-02: Refreshed repository inventory to 127 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers.
-- 2026-12-02: Completed GOV-001 repository filing audit: 127/127 paths classified, 125 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
+- 2026-12-02: Completed GOV-001 repository filing audit: 127/131 paths classified, 129 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
