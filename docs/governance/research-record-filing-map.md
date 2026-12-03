@@ -284,3 +284,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved Whisperwake No.026 / No.028 namespaces and Magmarex Umbrabow's unstated stage.
 - Expected repository inventory: 144 tracked files / 142 Markdown files, derived from the prior 139/137 checkpoint plus five new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 08 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 09 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 09](../aniimo/species-forms/detailed-multi-form-records-batch-09.md): 12 rows for Panpanta, Pranky, Rookey and Skippy.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 145/225 rows across 36/74 species.
+- Preserved Pranky's page-specific 14/98 navigation denominator anomaly and Panpanta Prismana's Water-only element display.
+- Expected repository inventory: 145 tracked files / 143 Markdown files, derived from the prior 139/137 checkpoint plus six new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 09 copy and index update are pending.
