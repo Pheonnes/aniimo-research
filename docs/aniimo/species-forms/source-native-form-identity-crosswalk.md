@@ -23,24 +23,26 @@ Crosswalk states:
 - BASE-IDENTITY-ONLY — parent Aniimo appears in a roster, but the exact form row is not exposed there.
 - UNRESOLVED — evidence is incomplete or the source's category does not expose exact form identity.
 
-## 2. Official Prismana form sample
+## 2. Official Prismana form sample — official wiki cross-check
 
-| Parent Aniimo | Exact form | AniimoVerse individual page | Official notice | AniimoWiki 224 tracker | AniimoPlay Aniidex | Current crosswalk status |
-| --- | --- | --- | --- | --- | --- | --- |
-| Jeburst | Prismana Form | Present; Batch 10 | Named season-exclusive Prismana | Present | Parent Jeburst No.028 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Glameep | Prismana Form | Present; Batch 07 | Named season-exclusive Prismana | Present | Parent Glameep No.010 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Pouchwisp | Prismana Form | Present; Batch 17 | Named season-exclusive Prismana | Not visible; tracker shows Basic only | Parent Pouchwisp No.008 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED; tracker SOURCE-ONLY gap |
-| Royalby | Prismana Form | Present; Batch 17 | Named season-exclusive Prismana | Present | Parent Royalby No.022 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Gachapus | Prismana Form | Present; Batch 13 | Named regional Prismana | Present | Parent Gachapus No.012 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Sugartini | Prismana Form | Present; Batch 18 | Named regional Prismana | Present | Parent Sugartini No.015 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Jabster | Prismana Form | Present; Batch 08 | Named regional Prismana | Present | Parent Jabster No.026 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Whirlbite | Prismana Form | Present; Batch 18 | Named regional Prismana | Present | Parent Whirlbite No.024 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Hypnyto | Prismana Form | Present; Batch 15 | Companion Handbook grants Hypnyto and its Prismana Form | Present | Parent Hypnyto No.10006 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
-| Ekrim | Prismana Form | Present; Batch 12 | Named Season Achievement exclusive | Present | Parent Ekrim No.029 present; exact variant row not exposed in list | OFFICIALLY ANNOUNCED + tracker MATCH |
+| Parent Aniimo | Exact form | AniimoVerse elements | Official wiki elements | Element set | Official wiki page | Official notice | AniimoWiki 224 tracker | AniimoPlay Aniidex |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Jeburst | Prismana Form | Water / Dark | Dark / Water | MATCH | https://wiki.aniimo.com/item/028/prismana-form/1000 | Season-exclusive | Present | Parent No.028; no exact variant row |
+| Glameep | Prismana Form | Grass / Dark | Dark / Grass | MATCH | https://wiki.aniimo.com/item/010/prismana-form/1000 | Season-exclusive | Present | Parent No.010; no exact variant row |
+| Pouchwisp | Prismana Form | Dark | Dark | MATCH | https://wiki.aniimo.com/item/008/prismana-form/1000 | Season-exclusive | Not visible; tracker shows Basic only | Parent No.008; no exact variant row |
+| Royalby | Prismana Form | Wind / Light | Light / Wind | MATCH | https://wiki.aniimo.com/item/022/prismana-form/1000 | Season-exclusive | Present | Parent No.022; no exact variant row |
+| Gachapus | Prismana Form | Water / Dark | Dark / Water | MATCH | https://wiki.aniimo.com/de/item/012/prismana-form/300301 | Regional Prismana | Present | Parent No.012; no exact variant row |
+| Sugartini | Prismana Form | Ice / Water | Water / Ice | MATCH | https://wiki.aniimo.com/item/015/prismana-form/300301 | Regional Prismana | Present | Parent No.015; no exact variant row |
+| Jabster | Prismana Form | Ice / Lightning | Lightning / Ice | MATCH | https://wiki.aniimo.com/item/026/prismana-form/300301 | Regional Prismana | Present | Parent No.026; no exact variant row |
+| Whirlbite | Prismana Form | Water / Dark | Dark / Water | MATCH | https://wiki.aniimo.com/item/024/prismana-form/300301 | Regional Prismana | Present | Parent No.024; no exact variant row |
+| Hypnyto | Prismana Form | Wind / Light | Light / Wind | MATCH | https://wiki.aniimo.com/item/10006/prismana-form/1000 | Companion Handbook | Present | Parent No.10006; no exact variant row |
+| Ekrim | Prismana Form | Dark / Fire | Fire / Dark | MATCH | https://wiki.aniimo.com/item/029/prismana-form/1000 | Season Achievement exclusive | Present | Parent No.029; no exact variant row |
 
-**Sample result:** 9 of 10 named Prismana forms are visible as exact entries in the AniimoWiki tracker. Pouchwisp Prismana is the one observed gap: AniimoVerse and the official notice include it, while the tracker snapshot shows Pouchwisp Basic only.
+**Official wiki result:** all ten Prismana form pages are present on the official Aniimo Wiki. The unordered element set matches the AniimoVerse transcription for all ten. For the nine dual-element forms, the official wiki consistently displays the added element first and the base element second, while AniimoVerse displays the base element first and the added element second. Preserve each source's exact display order; compare element membership as an unordered set unless the source explicitly defines primary/secondary order.
 
-AniimoPlay's Aniidex exposes the parent species entries and aggregate category totals, but the captured list does not expose an exact Prismana variant row for these ten. Record AniimoPlay as BASE-IDENTITY-ONLY for this sample, not as an exact variant match.
+**Tracker result:** 9 of 10 named Prismana forms are visible as exact entries in the AniimoWiki tracker. Pouchwisp Prismana is the observed gap: AniimoVerse and the official notice include it, and the official wiki has a dedicated page, while the tracker snapshot shows Pouchwisp Basic only.
+
+**AniimoPlay result:** the Aniidex exposes parent species entries and aggregate category totals, but the captured list does not expose exact Prismana variant rows for these ten. Record it as BASE-IDENTITY-ONLY, not as an exact variant match.
 
 ## 3. Evidence sources
 
