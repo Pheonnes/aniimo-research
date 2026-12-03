@@ -357,3 +357,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Recorded secondary-source corroboration for Jawling Basic/Mountain and Jeglid Basic/Tempest; preserved Whisperwake No.027.
 - Expected repository inventory: 152 tracked files / 150 Markdown files, derived from the prior 139/137 checkpoint plus thirteen new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 16 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 17 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 17](../aniimo/species-forms/detailed-multi-form-records-batch-17.md): eight rows for Popota, Pouchwisp, Reefish and Royalby.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 213/225 rows across 68/74 species.
+- Preserved Pouchwisp/Royalby Whisperwake source IDs and recorded Reefish's 83/98 page-navigation anomaly.
+- Expected repository inventory: 153 tracked files / 151 Markdown files, derived from the prior 139/137 checkpoint plus fourteen new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 17 copy and index update are pending.
