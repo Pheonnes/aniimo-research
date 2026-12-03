@@ -293,3 +293,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved Pranky's page-specific 14/98 navigation denominator anomaly and Panpanta Prismana's Water-only element display.
 - Expected repository inventory: 145 tracked files / 143 Markdown files, derived from the prior 139/137 checkpoint plus six new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 09 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 10 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 10](../aniimo/species-forms/detailed-multi-form-records-batch-10.md): 12 rows for Tromber, Tubster, Waleetle and Wisptis.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 157/225 rows across 40/74 species.
+- Preserved Waleetle's Earth/Dark Prismana and Wisptis's Dark/Fire Highland element pairs.
+- Expected repository inventory: 146 tracked files / 144 Markdown files, derived from the prior 139/137 checkpoint plus seven new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 10 copy and index update are pending.
