@@ -84,3 +84,10 @@ The remaining migration-quality question is limited to whether all useful legacy
 **Current operational status:** Dropbox authenticated with read/write operations exercised and read-back verified; GitHub authenticated with repository read/write/commit operations exercised and read-back verified; Notion retired; TinyFish public research/browser automation available. Its browser profile currently has no saved signed-in sites; a GitHub browser sign-in setup has been initiated and is pending the user's sign-in/save action. The Aniimo foundation remains INCOMPLETE. The 85% figure is historical only and is not a current completion measure.
 
 **Verification boundary:** This audit correction updates platform governance and active synchronization instructions. It does not certify full content equivalence of all 83+ Dropbox files, complete recursive repository inventory, or completion of ANI-001 / HPF-1A / HPF-1B.
+
+
+## 9. Dropbox recursive inventory refresh after governance initialization — 2026-12-03
+
+A fresh recursive listing of `/Aniimo Research/Research Library` returned **197 entries: 171 files and 26 folders**. Pagination completed with `has_more=false`. This is the current post-initialization inventory and supersedes the earlier 108-entry snapshot in Section 7 for current counts. Earlier counts remain preserved as dated historical snapshots.
+
+The new governance protocol Paper document is present at `/Aniimo Research/Research Library/00 - Project Governance/Aniimo Master Research, Documentation & Knowledge Management Protocol — 2026-12-03.paper` and was read back at revision 3. The updated current Dropbox Sync Index was read back at revision 246 before this inventory addendum. The inventory count does not imply that all 171 files have been individually compared against one another or against GitHub; repository-wide content-level reconciliation remains incomplete.
