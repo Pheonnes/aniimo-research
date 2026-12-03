@@ -118,7 +118,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 7. **Evolution graph:** link stages and branches only when source evidence supports the relation.
 8. **Acquisition crosswalk:** habitats, conditions, capture, mobility and Homeland abilities; keep event windows dated.
 9. **Quality audit:** duplicates, orphan records, unresolved IDs, broken links, evidence classes and source/build provenance.
-10. **Synchronized release:** update GitHub and Dropbox; Notion remains UNSYNCED until workspace block capacity permits a successful update.
+10. **Synchronized release:** publish the verified permanent foundation record in Dropbox; retain GitHub only for version-controlled structured data and technical artifacts that belong there. Notion is retired and is not a synchronization target.
 
 ## Completion gates
 
