@@ -43,8 +43,9 @@ These were not fully revalidated in this pass:
 - Windchaser Stamp weekly stock, prices and reset boundary.
 - Current Aniipod/Aniipod Pro discounts and purchase caps.
 - Credits and Home Coin shop prices, daily limits and vendor rotations.
-- The current status and exchange routes for legacy Windborn Stamps versus Windchaser Stamps.
-- Any event-limited currencies and Season 2 transition conversions.
+- Season 1 Windchaser Stamp end-of-season conversion and the earlier completed Windborn Stamp conversion (keep the two season boundaries distinct).
+- Numeric Voxel Coin cap and exact covered activities; the cap issue itself was officially listed as fixed on 13 November, but the notice does not state the amount.
+- Current Windchaser Stamp shop stock/prices and live reset execution; the Season 1 end conversion is officially announced at 1 Stamp : 2,000 Credits, mailed at the start of Season 2.
 
 Keep these as source-reported values with the source's own date and inclusion scope until individually checked. A current directory listing or guide headline is not proof that an offer is currently available.
 
@@ -52,7 +53,8 @@ Keep these as source-reported values with the source's own date and inclusion sc
 
 - The imported currency catalog is preserved in Dropbox as a segmented source snapshot; it is historical evidence, not the active canonical economy record.
 - The transfer is treated as complete. Remaining work is content reconciliation and currentness verification within Dropbox/GitHub.
-- The 1,200 Credit catch-report value is outdated and must be replaced in the canonical economy record with 1,600, retaining 1,200 as historical.
+- The 1,200 Credit catch-report value is outdated and is superseded by 1,600 under version 1.1.2; retain 1,200 as historical.
+- Season 1 Windchaser Stamps are officially announced to convert at 1:2,000 Credits at the start of Season 2; this is distinct from the completed Windborn conversion at the Part I → Part II transition.
 - The seasonal currency conversion rule is preserved as a historical transition, not a permanent route.
 - Notion is retired and is not accessed, searched, updated or synchronized.
 
