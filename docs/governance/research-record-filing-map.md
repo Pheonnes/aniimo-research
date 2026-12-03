@@ -26,6 +26,11 @@ The inventory establishes existence and current filing. It does **not** independ
 
 - [RV20→21 and RV21→22 Microcrystalline Ore Plate cost conflict](../homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — classification DISPUTED; source values and conditional calculations preserved. The previous foundations-folder path is now a navigation pointer for backward compatibility.
 
+
+## Content-level review checkpoint — 2026-12-02
+
+A targeted review of the governance register, filing architecture, Aniimo reconciliation records, Homeland navigation, the canonical RV disputed report, its legacy pointer and both Held Item legacy pointers is documented in [GOV-001 Content-Level Filing Audit Checkpoint](gov-001-content-level-filing-audit-checkpoint-2026-12-02.md). Two navigation corrections were written and read back: the Homeland foundation now links to the canonical RV disputed subpage, and the Homeland research index exposes existing canonical source manifests, production/RV audits and unresolved findings. This is a partial sample, not a full content-level disposition of all 126 tracked files. The remaining rows below retain their provisional path assignments until individually reviewed.
+
 ## Complete tracked-file inventory
 
 | Existing file path | Primary filing destination | Inventory disposition |
