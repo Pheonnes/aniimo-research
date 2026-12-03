@@ -118,7 +118,7 @@ The full 57-row table is preserved at the source URL and remains a separate inge
 ## Outstanding work
 
 - Join the 118 source family members to exact source-native IDs in the 124-entry Aniilog register.
-- Account for all six unmatched / out-of-scope entry rows without assuming their family status.
+- Reconcile the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) and the two special out-of-dex records (Lunara, Helion) against the 124-row entry register; do not force them into the 47 family groups.
 - Resolve the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) against the numbered-entry and current client records.
 - Independently capture all 47 family graphs as directed edges (parent → child), not just family member lists.
 - Reconcile 23 / 19 / 5 topology counts against the explicit graph.
