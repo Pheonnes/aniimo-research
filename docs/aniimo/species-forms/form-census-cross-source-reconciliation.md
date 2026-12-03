@@ -86,7 +86,7 @@ Do not match forms by name alone when the same morphology label occurs on multip
 - AniimoGuide Aniidex: 124 numbered Aniimo + 141 alternate-form entries = 265.
 - Cross-source gap: 12 between the two full-roster headline totals; unresolved.
 - Unreleased client portrait assets: 16 species + 17 alternate-form portraits, separately tracked.
-- Form-level row reconciliation: NOT STARTED as a complete 277-row / 265-row join; this document establishes the count and schema baseline only.
+- Form-level row reconciliation: NOT STARTED as a complete 277-row / 265-row join; the [Multi-Form Species & Morphology Census](multi-form-species-and-morphology-census.md) now captures 74 multi-form species / 225 records / 151 alternatives / 20 morphology types as an aggregate baseline.
 
 ## Outstanding work
 
