@@ -78,4 +78,4 @@ The species-specific evolution and form-route conditions displayed on these Anii
 
 ## Completion gate
 
-Batch 06 is complete as a 15-row individual-page transcription for four species, with a separate source-specific evolution-observation table and explicit cross-source discrepancies. Cumulative detailed transcription is 109/225 form rows across 24/74 species. The detailed multi-form catalogue remains DOCUMENTATION IN PROGRESS.
+Batch 06 is complete as a 15-row individual-page transcription for four species, with linked canonical evolution-route registers and explicit cross-source discrepancies. Cumulative detailed transcription is 109/225 form rows across 24/74 species. The detailed multi-form catalogue remains DOCUMENTATION IN PROGRESS.
