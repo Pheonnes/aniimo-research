@@ -284,7 +284,7 @@ Captured the official Aniimo update notice published 2026-10-27 for the 2026-10-
 
 ## Cross-source count scope baseline — 2026-12-02
 
-Added [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md), preserving dated counts from AniimoVerse (74/225 subset; 124/277 full Aniilog), AniimoPlay (124 +141 =265, updated 2026-11-02), CozyGameGuides (118 +134 =252, updated 2026-10-30), AniimoWiki dated snapshots, AniimoGG, AniimoGame.wiki and Aniimo FR's regional-only index. Count arithmetic highlights unresolved differences: 225 subset +50 single-form species implies 275, two below the 277 headline; AniimoPlay's 265 is 12 below AniimoVerse's 277. These are source-scope discrepancies, not normalized facts. Next subtask: row-level source-native identity crosswalk.
+Added [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md), preserving dated counts from AniimoVerse (74/225 subset; 124/277 full Aniilog), AniimoPlay (124 +141 =265, updated 2026-11-02), CozyGameGuides (118 +134 =252, updated 2026-10-30), AniimoWiki dated snapshots, AniimoGG, AniimoGame.wiki and Aniimo FR's regional-only index. Count-level hypothesis: 225 subset +50 remaining Basic forms +2 additional Prismana forms may explain the 277 headline; AniimoPlay's 265 vs AniimoVerse's 277 differs by12, matching the 12 Umbrabow forms omitted from AniimoPlay's morphology list. Exact row identities remain unverified. Next subtask: row-level source-native identity crosswalk.
 
 
 ## Initial source-native identity crosswalk — 2026-12-02
