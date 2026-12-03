@@ -9,11 +9,12 @@ RV progression; facilities; production/recipes; primary resource gathering; work
 
 ## Subpage index
 
-- RV progression and upgrade gates
-- Facilities and placement
-- Production and recipes
-- Primary resource systems
-- Workforce and worker abilities
+- [Homeland system foundations and navigation](../homeland/README.md)
+- [Facilities and facility-specific catalogues](../homeland/facilities/README.md)
+- [Production, recipes and dependency crosswalk](../homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
+- [Primary resource systems and source-native manifests](../homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
+- [RV progression — unverified and disputed findings](../homeland/rv-progression/unverified-disputed/README.md)
+- Workforce, work abilities and timing
 - Power, climate and environment
 - Storage, hauling and logistics
 - Homeland economy and optimization
@@ -31,44 +32,45 @@ RV progression; facilities; production/recipes; primary resource gathering; work
 
 ## Existing canonical research records
 
-- [`docs/homeland/README.md`](../homeland/README.md)
-- [`docs/homeland/foundations/README.md`](../homeland/foundations/README.md)
-- [`docs/homeland/facilities/README.md`](../homeland/facilities/README.md)
-- [`docs/homeland/foundations/hpf-1-production-intelligence-milestone.md`](../homeland/foundations/hpf-1-production-intelligence-milestone.md)
-- [`docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md`](../homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
-- [`docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md`](../homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md)
-- [`docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md`](../homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
-- [`docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md`](../homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md)
-- [`docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md`](../homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md)
-- [`docs/homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md`](../homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md)
-- [`docs/homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md`](../homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md)
-- [`docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md`](../homeland/recipes/recipe-method-normalization-dependency-crosswalk.md)
-- [`docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md`](../homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md)
+- [Homeland research navigation](../homeland/README.md)
+- [System foundations and facility index](../homeland/foundations/README.md)
+- [Focused facility audits](../homeland/facilities/README.md)
+- [HPF-1 — Production intelligence milestone](../homeland/foundations/hpf-1-production-intelligence-milestone.md)
+- [HPF-1A — Recipe catalogue and dependency graph milestone](../homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
+- [HPF-1B — Primary resource systems milestone](../homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md)
+- [Primary resource source-native manifests](../homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
+- [Source-row gap localization and ingestion status](../homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md)
+- [RV processing execution and calculator-scope audit](../homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md)
+- [Build 4047363 facility-attribution audit](../homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md)
+- [Aniimax unverified output-row register](../homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md)
 
 ## Unverified and disputed subpage
 
 - [RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md)
-- [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](../homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — DISPUTED; conditional scenarios only, pending current-client confirmation.
+- [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](../homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — **DISPUTED**; conditional scenarios only, pending current-client confirmation.
+
+The former record under `homeland/foundations/` is a backward-compatible navigation pointer, not the canonical report.
 
 ## Named subsubjects and filing boundaries
 
-- Open subsubject: Formal source-row ingestion: Tools 0/468; Camp 0/385
-- Open subsubject: RV20→21 and RV21→22 plate cost conflict requires client screenshots
-- Open subsubject: Tools/Camp recipe attributes and source count reconciliation
-- Open subsubject: Full item ID/alias crosswalk and 23-station dependency graph
-- Open subsubject: Operational throughput, hauling/storage and client validation
+- Formal source-row ingestion: AniimoTools 0/468; Aniimo Camp 0/385
+- RV20→21 and RV21→22 plate-cost conflict; client screenshots or definitive primary data required
+- Tools/Camp recipe attributes and source-count reconciliation
+- Full item ID/alias crosswalk and 23-station dependency graph
+- Operational throughput, hauling/storage and client validation
+- Build 4047363 version evidence routes to the affected recipe/facility records; it is not a separate Homeland foundation
 
 ## Open research and validation gaps
 
 - Formal source-row ingestion: Tools 0/468; Camp 0/385
-- RV20→21 and RV21→22 plate cost conflict requires client screenshots
-- Tools/Camp recipe attributes and source count reconciliation
+- RV20→21 and RV21→22 plate-cost conflict remains unresolved
+- Tools/Camp recipe attributes and source-count reconciliation
 - Full item ID/alias crosswalk and 23-station dependency graph
 - Operational throughput, hauling/storage and client validation
 
 ## Placement rules
 
-HPF-1A is a Homeland → Production & Recipes work package. HPF-1B is a Homeland → Primary Resource Systems work package. They are not top-level foundations. Build 4047363 is filed in Foundation 11; its four corrected facility-attribution values are cross-linked here.
+HPF-1A is a Homeland → Production & Recipes work package. HPF-1B is a Homeland → Primary Resource Systems work package. They are not top-level foundations. Build 4047363 is filed in Foundation 11; its four corrected facility-attribution values are cross-linked to the affected Homeland recipe records.
 
 ## Record acceptance requirements
 
