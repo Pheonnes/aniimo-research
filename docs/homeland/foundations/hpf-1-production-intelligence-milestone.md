@@ -53,7 +53,7 @@ G. Validation and release — complete when high-impact conflicts have been test
 - Report completed rows, total rows, unresolved rows and source coverage separately. Never use a percentage without its denominator and definition.
 
 ## Current starting point — 2026-12-02
-- Overall Aniimo foundation estimate: 85% qualitative; not a measured fraction of all possible game data.
+- Overall Aniimo foundation completion: NOT CALIBRATED. The former 85% figure is a historical qualitative checkpoint only and must not be reported as current completion.
 - Homeland focused facility audits: 29/29 complete. This measures facility-family coverage only.
 - Recipe method normalization and dependency crosswalk: schema established; source A (AniimoTools 468) and source B (Aniimo Camp 385) identified; 83-row difference unresolved.
 - First dependency cluster: 26 formula rows sampled across Farmland, Carousel Mill, Jukebox Dryer and Blazing Stove; not counted as full ingestion.
@@ -187,7 +187,7 @@ Last updated: 2026-12-02.
 
 ## HPF-1A submilestone launched — 2026-12-02
 
-HPF-1A — Canonical Recipe Catalogue & Dependency Graph is now the measurable execution goal beneath HPF-1. Its exit gates cover source manifests, row-level reconciliation, canonical items, formula/variant catalogue, dependency graph, timing/unlock crosswalk and synchronized release. HPF-1 remains the parent foundation objective; full Aniimo research remains the ultimate goal. Overall 85% estimate remains qualitative and unchanged.
+HPF-1A — Canonical Recipe Catalogue & Dependency Graph is now the measurable execution goal beneath HPF-1. Its exit gates cover source manifests, row-level reconciliation, canonical items, formula/variant catalogue, dependency graph, timing/unlock crosswalk and synchronized release. HPF-1 remains the parent foundation objective; full Aniimo research remains the ultimate goal. Overall Aniimo foundation completion remains NOT CALIBRATED; the former 85% figure is historical only.
 
 The 468 AniimoTools vs 385 Aniimo Camp gap remains unresolved. Both current pages display Electric alternatives; count treatment and row inclusion must be checked station by station. Aniimo.gg displays 615 records with underlying row definition still open.
 
