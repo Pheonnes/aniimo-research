@@ -225,3 +225,14 @@ No Notion content was deleted or changed during this correction. Historical migr
 - GitHub repository read/write/commit access remains verified; current repository permission response includes admin, maintain, pull, push and triage.
 - TinyFish public research and browser automation are available. No browser sign-in sites are currently saved; GitHub browser sign-in setup is pending the user's sign-in/save action. This is separate from the working GitHub API connector.
 - Full Dropbox file-by-file content reconciliation and fresh repository-wide relative Markdown link audit remain open. The 197-entry inventory is not proof of content equivalence.
+
+
+## Structured form catalogue ingestion checkpoint — 2026-12-03
+
+- Created canonical structured dataset at [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json), using the 18 existing detailed-form Markdown batches as the input source.
+- Extracted 225 records across the 74-species source-defined multi-form subset. All 225 parent/form keys are unique; no duplicate keys or missing parent/form/source URL fields were found in the extraction.
+- 36 records have no element value in their source table. Those values remain null and are listed in `field_gaps`; no elements were inferred.
+- Every record retains source URL, batch number, source batch blob SHA, raw source row, OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION evidence class and NOT_INDEPENDENTLY_VERIFIED status.
+- Added the common record schema at [data/aniimo/schemas/form-record.schema.json](../../../data/aniimo/schemas/form-record.schema.json) and the structured-data directory guide at [data/aniimo/README.md](../../../data/aniimo/README.md).
+- This milestone is source transcription and structured normalization only. It does not complete the 265 AniimoPlay entries, reconcile the 277 AniimoVerse headline, verify the 225 rows against the official Wiki/current client, or populate all stats, skills, traits, habitats and acquisition fields.
+- Next gate: audit all 225 records against official Wiki IDs and the 141 alternate-form Aniidex list, then add separately keyed full-roster, attribute, skill-definition, learner-association and trait records.
