@@ -3,6 +3,7 @@
 **Governing core objective:** This protocol is binding across every foundation and research stream; research collection, evidence classification, filing, audit and synchronized progression are mandatory gates.  
 **Governance:** [Master Research, Documentation & Knowledge Management Protocol](master-research-documentation-knowledge-management-protocol.md)  
 **Last reviewed:** 2026-12-03  
+**Platform authority (current 2026-12-03):** Dropbox `/Aniimo Research/Research Library` is the authoritative permanent Aniimo narrative foundation and evidence archive. GitHub `Pheonnes/aniimo-research` is authoritative for structured datasets, schemas, validation, code, scripts and technical artifacts. Notion is RETIRED and excluded from all active access, research, editing, synchronization and dependency workflows. Historical Notion-derived Dropbox snapshots remain archival evidence only.
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
 **Filing inventory:** Latest recursive GitHub tree audit (2026-12-03): 163 tracked files (161 Markdown, two non-Markdown support files); tree response not truncated. GOV-001 filing audit remains COMPLETED. Relative Markdown link re-audit pending after new migration records.
@@ -204,3 +205,14 @@
 - Idyll and Whisperwake Isles source-number namespaces remain separate. Numeric ID alone is not a safe join key.
 - Individual-page Notion fetches omitted explicit truncation/unknown-block metadata; the Dropbox batch register corrects earlier default false/zero values to NOT REPORTED. Source captures were read back successfully.
 - Currentness audit and row-level GitHub integration for these 30 records remain open. Notion retirement remains BLOCKED; no pages have been deleted.
+
+
+## Current platform authority and operational retirement checkpoint — 2026-12-03
+
+The current platform authority map supersedes earlier dated checkpoint statements that describe Notion as a pending, read-only or blocked migration source. Notion is RETIRED from active operations. Do not access, search, edit, synchronize or depend on Notion. The user's transfer-complete declaration is the operational retirement decision; this does not assert that every historical page, database, attachment, comment or relationship has been proven equivalent in Dropbox.
+
+Dropbox is the permanent narrative foundation and evidence archive. GitHub is the version-controlled structured-data and technical-artifact repository. Preserved Notion-derived source snapshots and migration registers in Dropbox are historical evidence. Any residual content-quality review must use those preserved records and active Dropbox/GitHub sources only; it must not reopen Notion.
+
+The platform governance correction and selected cross-platform synchronization have been completed and read back. The active research objective therefore remains **ANI-001 — Aniimo Encyclopedia canonical catalogue consolidation**, IN PROGRESS. Continue from the latest verified Dropbox source snapshots and GitHub structured records. The overall Aniimo foundation remains **INCOMPLETE**; no overall completion percentage is asserted.
+
+No Notion content was deleted or changed during this correction. Historical migration checkpoints remain preserved as dated evidence, not current operating instructions.
