@@ -2,7 +2,7 @@
 
 **Governing core objective:** This protocol is binding across every foundation and research stream; research collection, evidence classification, filing, audit and synchronized progression are mandatory gates.  
 **Governance:** [Master Research, Documentation & Knowledge Management Protocol](master-research-documentation-knowledge-management-protocol.md)  
-**Last reviewed:** 2026-12-02  
+**Last reviewed:** 2026-12-03  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
 **Filing inventory:** 158 tracked files expected (139 prior verified inventory + 15 new batch files + four audit/system/crosswalk records); 156 Markdown files in the current audited set (137 prior + batches 04–18 + four audit/system/crosswalk records); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 163 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
@@ -162,3 +162,14 @@
 - 2026-12-02: Identified a three-way Prismana count discrepancy: AniimoVerse 225-form census 35; AniimoVerse dedicated Prismana guide 34 (Sparkelf omitted); AniimoPlay 37. Official wiki Prismana pages for Irisalis (No.10001) and Somniwing (No.030), both labelled Prismana-only in AniimoPlay, are the leading candidates for AniimoPlay's two extra Prismana records beyond the 74-species census. AniimoPlay IDs differ (Irisalis No.013; Somniwing No.031); exact inclusion in the 141 variant total remains unverified. Exact row join remains pending.
 
 - 2026-12-02: Added AniimoPlay's older Forms Explained snapshot: 27 Prismana, 77 regional, 18 weather/time, and 185 Umbral catch-roll entries; its itemized regional counts sum to 79, two above its 77 headline. The guide defines Umbral as a dark catch roll, not a form with its own page, and does not mention AniimoVerse's Umbrabow. The 151−12+2=141 and 277−265=12 matches are numerical only; Umbral and Umbrabow must not be equated. Source matrix, crosswalk and audit now preserve this distinction.
+
+
+## Platform reconciliation checkpoint — 2026-12-03
+
+- [Platform Reconciliation Audit](platform-reconciliation-audit-2026-12-03.md) records the Dropbox inventory, preservation moves, private repository status, and selected GitHub/Dropbox document synchronization.
+- Dropbox recursive inventory: 107 entries (82 files, 25 folders), complete listing; project root contains only `Research Library`.
+- HPF-1, HPF-1A and HPF-1B Dropbox Paper records were updated from GitHub canonical records and returned revisions 4, 13 and 11 respectively.
+- The Form Source Snapshot & Count Matrix was added to GitHub and linked from the Aniimo roster census.
+- Overall foundation completion remains NOT CALIBRATED; the former 85% figure is historical only.
+- Notion remains UNSYNCED from the prior workspace block-allowance failure. No claim of three-platform synchronization is made.
+- Full recursive GitHub tree refresh and comparison of all remaining Dropbox records remain open.
