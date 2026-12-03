@@ -302,3 +302,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Preserved Waleetle's Earth/Dark Prismana and Wisptis's Dark/Fire Highland element pairs.
 - Expected repository inventory: 146 tracked files / 144 Markdown files, derived from the prior 139/137 checkpoint plus seven new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
 - Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 10 copy and index update are pending.
+
+
+## ANI-001 detailed form records — batch 11 — 2026-12-02
+
+- Added [Detailed Multi-Form Records — Batch 11](../aniimo/species-forms/detailed-multi-form-records-batch-11.md): eight rows for Baleetle, Bolty, Bonesky and Bouldus.
+- Updated the Species & Forms index and ANI-001 catalogue plan; cumulative detailed subset transcription is 165/225 rows across 44/74 species.
+- Preserved the distinction between morphology counts and evolutionary branch counts for Baleetle and Bolty.
+- Expected repository inventory: 147 tracked files / 145 Markdown files, derived from the prior 139/137 checkpoint plus eight new Markdown batches. Full recursive tree refresh and repository-wide link audit remain pending.
+- Notion update remains UNSYNCED due the workspace block limit; Dropbox batch 11 copy and index update are pending.
