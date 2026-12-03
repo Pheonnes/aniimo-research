@@ -143,7 +143,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
-| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 225 subset total verified; 12-record full-roster headline gap unresolved; individual form row matching pending | DOCUMENTATION IN PROGRESS |
+| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; first 26/225 individual form rows ingested for 4 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
 | Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 guide base rows + 2 supplemental individual-page routes (73 directed base edges total) and 57/57 form-specific rows transcribed; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
@@ -188,3 +188,8 @@ Added [Form Census & Cross-Source Reconciliation](species-forms/form-census-cros
 ## Multi-form species census checkpoint — 2026-12-02
 
 Transcribed AniimoVerse's 74 multi-form species and their per-species form counts into [Multi-Form Species & Morphology Census](species-forms/multi-form-species-and-morphology-census.md). The species counts sum to 225 form records (74 Basic + 151 alternatives). The 20 alternate-form type counts also sum to 151. The guide reports 54 of 74 species change element in at least one form; its distribution (20 zero, 30 one, 13 two, 8 three, 3 four shifts) sums to 74. This is an aggregate source transcription, not the individual 225-row form catalogue.
+
+
+## Detailed form record ingestion — batch 01 — 2026-12-02
+
+Captured 26 individual form rows for Iris (7), Irisal (7), Scorchhowl (6) and Turbo (6) in [Detailed Multi-Form Records — Batch 01](species-forms/detailed-multi-form-records-batch-01.md). Exact form labels, morphology type, displayed stage, element(s), source description and individual Aniilog URL are recorded. “Mountain Woods Form” is preserved exactly and not normalized to “Mountain Form”; Umbrabow rows with no displayed stage are marked NOT STATED. Next batch continues the remaining 70 species in the 74-species multi-form census.
