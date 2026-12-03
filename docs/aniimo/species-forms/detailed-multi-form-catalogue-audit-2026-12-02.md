@@ -22,7 +22,7 @@ This audit does not yet establish publisher accuracy, current-client availabilit
 
 ## 2. Results
 
-<badge>PASS — census identity/count join</badge>
+**Audit checkpoint: PASS — census identity/count join.**
 
 | Check | Result | Outcome |
 | --- | ---: | --- |
