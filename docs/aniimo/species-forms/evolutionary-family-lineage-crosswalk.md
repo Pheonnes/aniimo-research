@@ -9,7 +9,7 @@
 
 ## Scope and interpretation
 
-AniimoVerse's evolution-line guide reports **118 Aniimo in 47 evolution families**, comprising **23 linear families, 19 branching families and 5 standalone families**. It separately labels **2 out-of-dex specials**. The guide's 47 family headings and member lists transcribe to 118 named records (47 groups; 118 member-name occurrences).
+AniimoVerse's 19 September evolution-line guide reports **118 Aniimo in 47 main-list families**, comprising **23 linear families, 19 branching families and 5 standalone families**. It separately labels **2 out-of-dex specials** and four more regular Aniimo in two additional family pairs. The 47 main-list headings transcribe to 118 named nodes; adding Cheekie → Wavwal and Malangel → Malevsera produces **122 regular Aniimo across 49 observed lineage groupings**. Including the two out-of-dex records gives 124 Aniilog entries.
 
 This is a source-specific family model, not an official universal roster count. The guide separately lists four additional records (Cheekie, Wavwal, Malangel, Malevsera) in a no-requirement section, while their current individual Aniilog pages now display two explicit two-node family paths. The main 47-family table contains 118 named nodes; the two supplemental pairs add four regular Aniimo and two additional family groupings. Counting all displayed lineages yields 49 groupings (47 main-list + 2 supplemental pairs), but AniimoVerse's headline remains 47. Preserve both counts with scope labels rather than silently replacing the published headline. The 124-row register includes 122 regular Aniimo plus two special out-of-dex records. The 124-row register is a source-list transcription with multiple ID namespaces; family membership is joined by exact names and preserved source-native IDs.
 
@@ -131,15 +131,15 @@ The full 57-row table is preserved at the source URL and remains a separate inge
 - Completed provisionally on 2026-12-02: the 118 family member names were exact-name matched to the 124-entry register, assigning 118 provisional family keys while preserving each register row's source-native ID. Re-audit name identity against official/client records before treating this as publisher-confirmed.
 - Reconcile the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) and the two special out-of-dex records (Lunara, Helion) against the 124-row entry register; do not force them into the 47 family groups.
 - Capture official/client evidence for the two supplemental edges and their level/material requirements; current values are secondary-source only.
-- Independently capture all 47 family graphs as directed edges (parent → child), not just family member lists.
-- Reconcile 23 / 19 / 5 topology counts against the explicit graph.
+- Source-level directed-edge capture is now complete: 71/71 guide base-form routes plus 2 supplemental individual-page routes = **73 directed base edges** across 49 observed lineages. Independent official/client validation remains pending.
+- Reconcile the guide's 23 / 19 / 5 topology labels with the 2 supplemental linear families; the combined observed grouping is 25 linear, 19 branching and 5 standalone, subject to official/client validation.
 - Capture all 57 form-specific route rows with conditions and cross-link to form records.
 - Compare the family graph against the official index and dated in-client evolution previews.
 - Reassess after game updates; source snapshot is 2026-09-19.
 
 ## Completion gate
 
-The family crosswalk is not complete until all 122 regular Aniimo family nodes have stable source-native identities, all 49 observed family groupings (47 main-list + 2 supplemental pairs) have directed edges captured, all 124 Aniilog entry rows are reconciled or explicitly dispositioned, all 57 form-specific routes are accounted for, and disagreements are recorded with evidence and status.
+The family crosswalk is not complete until all 122 regular Aniimo family nodes have stable source-native identities, all 49 observed family groupings (47 main-list + 2 supplemental pairs) have 73 source-transcribed directed base edges captured, all 124 Aniilog entry rows are reconciled or explicitly dispositioned, all 57 form-specific routes are accounted for, and disagreements are recorded with evidence and status.
 
 
 ## Evidence references — supplemental family pairs
