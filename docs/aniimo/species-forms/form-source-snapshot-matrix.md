@@ -38,6 +38,46 @@ Classification: OFFICIALLY ANNOUNCED for those named forms and system changes. T
 
 The official Aniimo Wiki provides individual form pages under source-native item IDs. The ten Prismana forms in the initial crosswalk sample have dedicated official pages, and their unordered element sets match the AniimoVerse transcription. For nine dual-element sample forms the official wiki displays the added element first; AniimoVerse displays the base element first. This is a display-order convention observed in the sample, not an element-set conflict. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
 
+## 3. Morphology taxonomy comparison — AniimoVerse vs AniimoPlay
+
+The two sources each report 20 morphology categories, but their category labels and counts differ. The following count-level comparison is based on the source pages' published category totals; alias/split mappings are provisional until individual rows are joined.
+
+| AniimoVerse category | AniimoVerse count | AniimoPlay category | AniimoPlay count | Current interpretation |
+| --- | ---: | --- | ---: | --- |
+| Prismana | 35 | Prismana | 37 | AniimoPlay has two more Prismana variants; exact two rows not yet identified |
+| Highland | 15 | Highland | 15 | Count match |
+| Timberline | 12 | Mountain Woods | 12 | Provisional category alias; row-level join required |
+| Umbrabow | 12 | No corresponding category | 0 listed | AniimoPlay taxonomy omits Umbrabow; source coverage/scope gap candidate |
+| Snowfield | 11 | Snowfield | 11 | Count match |
+| Flowerfield | 9 | Sea of Flowers | 9 | Provisional label alias; row-level join required |
+| Nighttime | 9 | Nighttime | 9 | Count match |
+| Rainfall | 8 | Rainfall + Rainstorm | 2 + 6 | Provisional category split; row-level join required |
+| Beach | 6 | Beach | 6 | Count match |
+| Forest | 6 | Forest | 6 | Count match |
+| Mountain | 6 | Mountain | 6 | Count match |
+| Plateau | 4 | Plateau | 4 | Count match |
+| Tempest | 3 | Tempest | 3 | Count match |
+| Thunderstorm | 3 | Thunderstorm | 3 | Count match |
+| Bay | 2 | Bay | 2 | Count match |
+| Cloudmist | 2 | Cloudmist | 2 | Count match |
+| Grassland | 2 | Grassland | 2 | Count match |
+| Mudflat | 2 | Mudflat | 2 | Count match |
+| Towerwood | 2 | Towerwood | 2 | Count match |
+| Waterfall | 2 | Waterfall | 2 | Count match |
+| **Total** | **151** | **Total** | **141** | **Net difference: 10** |
+
+### 3.1 Count-level reconciliation hypothesis
+
+The published category totals yield this exact arithmetic:
+
+- AniimoVerse subset alternatives: 151
+- Remove the 12 Umbrabow entries not represented in AniimoPlay's morphology list: 151 − 12 = 139
+- Add the two additional Prismana variants shown by AniimoPlay (37 vs 35): 139 + 2 = 141
+
+Thus **151 − 12 + 2 = 141**, matching AniimoPlay's alternate-form total. This is a strong count-level reconciliation hypothesis, not yet a row-level proof. The two additional Prismana records must be identified, and the 12 Umbrabow records must be checked against the full 277-form inventory.
+
+The full-roster headline difference is also 277 − 265 = 12, equal to the AniimoVerse Umbrabow count. This suggests the 12 Umbrabow forms may account for the full-roster gap, but this remains UNVERIFIED until exact form identities are matched across the complete inventories.
+
 ## 4. Count arithmetic and unresolved differences
 
 ### 3.1 AniimoVerse 225 subset versus 277 headline
