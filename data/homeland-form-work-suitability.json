@@ -219,17 +219,20 @@
       "homeland_abilities": [
         {
           "ability": "Earth",
-          "level": 1
+          "level": 3
         },
         {
           "ability": "Hauling",
-          "level": 1
+          "level": 3
         }
       ],
       "acquisition_note": "Rainfall form; loses Water and drops Earth/Hauling levels",
       "status": "PARTIALLY VERIFIED",
       "confidence": "HIGH CONFIDENCE",
       "sources": [
+        "https://www.aniimoverse.com/aniilog/coraliz/rainstorm-form",
+        "https://www.aniimoverse.com/homeland/work-abilities/earth-1003",
+        "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
         "https://gamewith.ai/aniimo/en/aniimo/coraliz-rainfall-form"
       ]
     },
