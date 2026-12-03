@@ -86,6 +86,8 @@ The 124-entry AniimoVerse source transcription is in [Aniilog Numbered-Entry Reg
 
 ## Sources
 
+- [Form Source Snapshot & Count Matrix — 2026-12-02](species-forms/form-source-snapshot-count-matrix-2026-12-02.md) — preserves source-specific roster/form totals, taxonomy scopes and unresolved count differences.
+
 - [AniimoVerse Aniilog](https://www.aniimoverse.com/aniilog) — current 124 /277 /9 /605 page counters.
 - [AniimoVerse Game Data](https://www.aniimoverse.com/database) — 124 /355 /5,554; 72 traits; rechecked 2026-08-26.
 - [AniimoVerse Skills](https://www.aniimoverse.com/skills) — 355 dedicated definitions; five pages.
