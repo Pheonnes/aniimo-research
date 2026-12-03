@@ -99,7 +99,11 @@ The census join passes, but the broader catalogue is not yet complete. Remaining
 7. Verify elements, stages, form availability and form-change requirements against authoritative primary data or the current game client.
 8. Audit all row-level source descriptions for transcription accuracy and publication/update dates.
 
-## 7. Status and next objective
+## 7. Official primary-source evidence added
+
+An official Aniimo update notice dated 2026-10-27 (for the 2026-10-29 update) names ten Prismana form releases/categories relevant to the transcribed subset: Jeburst, Glameep, Pouchwisp, Royalby, Gachapus, Sugartini, Jabster, Whirlbite, Hypnyto and Ekrim. It also announces the Prismana Orb eligibility expansion, retention of Acquired Potential/Mutation/Personality, and the new Whisperwake Isles Orb. These claims are classified OFFICIALLY ANNOUNCED, not independently client-verified. The complete mapping is in [Prismana Form-Change System](../evolution-growth/prismana-form-change-system.md). Official source: https://www.aniimo.com/pt/newslist/detail/100244.
+
+## 8. Status and next objective
 
 **Subtask — 225-row source-census transcription:** DOCUMENTATION COMPLETE; census join PASS.
 
