@@ -3,8 +3,8 @@
 **Inventory date:** 2026-12-02  
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
-**Inventory result:** 133 tracked files.  
-**Audit status:** GOV-001 COMPLETED — all 133 tracked paths have content-purpose/evidence dispositions; 131 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
+**Inventory result:** 134 tracked files.  
+**Audit status:** GOV-001 COMPLETED — all 134 tracked paths have content-purpose/evidence dispositions; 132 Markdown files checked with zero broken relative Markdown links. Domain research and independent client validation remain open.
 
 ## Purpose and interpretation
 
@@ -29,9 +29,9 @@ The inventory now records content purpose, primary destination and evidence/disp
 
 ## Repository-wide content-level disposition — 2026-12-02
 
-All **133 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
+All **134 tracked paths** have an explicit content-purpose and evidence/disposition note in the inventory table. The notes distinguish governance/configuration, navigation-only indexes, legacy pointers, source-reported catalogues, derived models, disputed records, unverified source rows, and cumulative working registers. This filing classification does not claim that every underlying game mechanic has been independently re-tested.
 
-A relative-link audit was run across all **131 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
+A relative-link audit was run across all **132 Markdown files** against the actual tracked Markdown path set: **0 broken relative Markdown links found**. External URL availability, fragment anchors, source-page freshness and source lineage are not certified by this check.
 
 ## GOV-001 completion — 2026-12-02
 
@@ -53,7 +53,7 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 | `docs/aniimo/abilities-traits/README.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/acquisition-crosslinks/README.md` | Aniimo Encyclopedia → Acquisition & Cross-Foundation Links | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
 | `docs/aniimo/attributes-types/README.md` | Aniimo Encyclopedia → Attributes & Types | Aniimo Encyclopedia navigation/catalogue scaffold; subcatalogue records and row-level ingestion remain open. |
-| `docs/aniimo/evolution-growth/README.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth | Evolution family crosswalk and 57-row form-specific route register linked; directed edges, base requirements and validation remain open. |
+| `docs/aniimo/evolution-growth/README.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth | Family crosswalk, 71-row base-route register and 57-row form-specific route register linked; source conflicts and client validation remain open. |
 | `docs/aniimo/form-record-schema.md` | Aniimo Encyclopedia → Core Records / Navigation | Canonical identity/form schema and source hierarchy; older counts are dated snapshots, not canonical totals. |
 | `docs/aniimo/held-item-catalog.md` | Legacy navigation pointer → Items & Economy → Held Items | Legacy navigation pointer to Items & Economy canonical Held Item records; do not maintain duplicate content here. |
 | `docs/aniimo/held-items-contracts-investment.md` | Legacy navigation pointer → Items & Economy → Held Items | Legacy navigation pointer to Items & Economy canonical Held Item records; do not maintain duplicate content here. |
@@ -174,7 +174,7 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 | `docs/version-history/2026-12-02-season-transition-and-hotfix.md` | Live Operations & Version History | Version-history record; official publisher claims separated from community data-diff signals; post-maintenance validation pending where stated. |
 | `docs/aniimo/aniimo-encyclopedia-catalogue-plan.md` | Aniimo Encyclopedia → Catalogue Governance | Active ANI-001 scope, subcatalogue boundaries, source hierarchy and completion gates; plan only, row-level cataloguing remains in progress. |
 | `docs/aniimo/abilities-traits/skill-definition-catalogue-schema.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Dedicated 355-definition source ledger/schema; ingestion 0/355; Aniilog 605 header counter semantics UNKNOWN. |
-| `docs/aniimo/evolution-growth/form-specific-evolution-route-register.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth → Form-Specific Evolution Routes | OBSERVED transcription of 57 AniimoVerse route rows across 26 species; source form/target/condition captured; exact IDs and client validation pending. |
+| `docs/aniimo/evolution-growth/base-form-evolution-requirements-register.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth → Base-Form Evolution Requirements | OBSERVED transcription of 71 AniimoVerse base-form routes plus 2 separately documented individual-page paths; IDs and live-client validation pending. |\n| `docs/aniimo/evolution-growth/form-specific-evolution-route-register.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth → Form-Specific Evolution Routes | OBSERVED transcription of 57 AniimoVerse route rows across 26 species; source form/target/condition captured; exact IDs and client validation pending. |
 | `docs/aniimo/species-forms/evolutionary-family-lineage-crosswalk.md` | Aniimo Encyclopedia → Species & Forms → Evolutionary Family / Lineage Crosswalk | OBSERVED AniimoVerse snapshot: 47 family headings / 118 member names; 118 provisional family keys joined to the 124-entry register; directed edges and independent validation pending. |
 | `docs/aniimo/species-forms/numbered-entry-register.md` | Aniimo Encyclopedia → Species & Forms → Numbered Entry Register | OBSERVED transcription of 124 AniimoVerse source-listed entries; 118 provisional family keys, 4 no-requirement records unresolved, 2 special out-of-dex records; source ID namespaces preserved. |
 | `docs/governance/gov-001-completion-record-2026-12-02.md` | Project Governance → GOV-001 Completion Record | Historical closeout record at 127 tracked paths; Notion sync UNSYNCED. Current repository subsequently expanded to 131 paths during ANI-001. |
@@ -212,7 +212,7 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Added the active [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md), [Aniilog numbered-entry register](../aniimo/species-forms/numbered-entry-register.md) and [skill-definition schema/source ledger](../aniimo/abilities-traits/skill-definition-catalogue-schema.md).
 - Corrected the 124 AniimoVerse count to “source-listed entries”, not “124 evolutionary families”. Family identity is unresolved until the lineage crosswalk is completed.
 - Current dedicated AniimoVerse Skills catalogue baseline is 355 definitions (282 Combat, 53 Ultimate, 20 Innate); the separate 605 Aniilog header counter remains unexplained.
-- Current repository inventory is 133 tracked files, including the 57-row form-specific evolution route register; 131 Markdown files checked with zero broken relative Markdown links.
+- Current repository inventory is 134 tracked files, including the 71-row base-form evolution requirements register; 132 Markdown files checked with zero broken relative Markdown links.
 
 ## Content-level limitations and canonicalization work still open
 
@@ -241,3 +241,11 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Added [Form-Specific Evolution Route Register](../aniimo/evolution-growth/form-specific-evolution-route-register.md), containing 57 source-listed form-specific evolution routes across 26 species.
 - Linked the route register from Evolution, Form Changes & Growth; updated the ANI-001 plan and subpage status.
 - Repository inventory now contains 133 tracked files, including 131 Markdown files. The new route register contains one relative link to the family crosswalk, which resolves; the updated navigation link resolves to the route register. The prior 130-file audit plus this new file and updated navigation yields 131 Markdown files checked with zero broken relative Markdown links.
+
+
+## ANI-001 base-form evolution route filing update — 2026-12-02
+
+- Added [Base-Form Evolution Requirements Register](../aniimo/evolution-growth/base-form-evolution-requirements-register.md) with all 71 rows from the AniimoVerse guide plus two separately tracked individual-page routes.
+- Corrected the four previously unresolved roster family keys: Cheekie → Wavwal and Malangel → Malevsera.
+- Documented the source-internal conflict between the 19 September evolution-line guide's no-requirement statement and current individual Aniilog pages showing level/material requirements.
+- Repository inventory now contains 134 tracked files, including 132 Markdown files. The new route register contains no relative links; its navigation link from Evolution & Growth resolves. The prior 131-file audit plus this new file and updated navigation yields 132 Markdown files checked with zero broken relative Markdown links.
