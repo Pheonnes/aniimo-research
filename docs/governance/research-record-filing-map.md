@@ -3,7 +3,7 @@
 **Inventory date:** 2026-12-02  
 **Repository:** `Pheonnes/aniimo-research`  
 **Inventory method:** GitHub recursive tree of the default branch; exact paths enumerated from the returned tree.  
-**Inventory result:** 117 tracked files.  
+**Inventory result:** 126 tracked files.  
 **Audit status:** AUDIT IN PROGRESS — this is a path-level inventory and provisional canonical filing map, not a claim that all file contents have been fully re-reviewed.
 
 ## Purpose and interpretation
@@ -30,123 +30,140 @@ The inventory establishes existence and current filing. It does **not** independ
 
 | Existing file path | Primary filing destination | Inventory disposition |
 |---|---|---|
-| `.github/workflows/data-validation.yml` | Repository Operations (not game research) | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `.gitignore` | Repository Operations (not game research) | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `README.md` | Repository-wide navigation | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/aniimo/README.md` | Aniimo Encyclopedia | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/aniimo/form-record-schema.md` | Aniimo Encyclopedia | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/aniimo/held-item-catalog.md` | Aniimo Encyclopedia | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/aniimo/held-items-contracts-investment.md` | Aniimo Encyclopedia | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/aniimo/roster-census.md` | Aniimo Encyclopedia | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/combat/combat-foundations-team-optimization.md` | Combat | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/combat/elemental-matchup-matrix.md` | Combat | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/01-game-world.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/02-aniimo-encyclopedia.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/03-combat.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/04-player-progression.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/05-capture-collection.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/06-homeland.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/07-items-economy.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/08-multiplayer-social.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/09-activities-endgame.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/10-narrative-quests.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/11-live-operations-version-history.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/foundations/aniimo-foundation-architecture-and-filing-standard-2026-12-02.md` | Foundation Navigation / Architecture | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/governance/master-research-documentation-knowledge-management-protocol.md` | Project Governance | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/governance/master-research-register.md` | Project Governance | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/governance/research-record-filing-map.md` | Project Governance | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/README.md` | Homeland → Foundation navigation | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/README.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/aniipod-maker.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/blazing-stove.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/bouncy-brew-keg.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/carousel-mill.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/carousel-mill/recipes.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/carousel-mill/timing-emode.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/carousel-mill/upgrades.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/chimney-kiln.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/claw-game-cooker.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/cooling-unit.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/crackle-generator.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/crackle-power-pole.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/crafting-table.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/crafting-table/recipes.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/crafting-table/timing-emode.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/crafting-table/upgrades.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/dance-pad-polisher.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/dewy-house.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/farmland.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/farmland/recipes.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/farmland/upgrades.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/farmland/watering-timing.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/floral-windmill.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/hatchinator.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/heat-furnace.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/joy-wheel-loom.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/jukebox-dryer.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/mine-well-woodland.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/mine.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/mine/outputs.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/mine/timing-staffing.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/mine/upgrades.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/nimbus-bed.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/phonolfactory-table.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/pickling-jar.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/simmering-pot.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/starfall-hammock.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/sunlamp.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/tidewhisper-sandcastle.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/well.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/well/outputs.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/well/timing-staffing.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/well/upgrades.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/woodland.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/woodland/outputs.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/woodland/timing-environment.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/woodland/upgrades.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/facilities/woodworking-bench.md` | Homeland → Facilities | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/README.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/economy-logistics.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/facility-index.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/farmland-cross-source-scope-reconciliation-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/growables-raw-materials.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/hpf-1-production-intelligence-milestone.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/primary-resource-co-output-classification-correction-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/recipe-scope-production-economics-integration.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/rv-progression-modules.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/simmering-pot-formula-lifecycle-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/system-foundations.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/foundations/work-ability-timing.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md` | Homeland → Production & Recipes | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/recipes/recipe-notes-dream-sparks.md` | Homeland → Production & Recipes | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/rv-progression/unverified-disputed/README.md` | Homeland → RV Progression → Unverified & Disputed Findings | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md` | Homeland → RV Progression → Unverified & Disputed Findings | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/progression/README.md` | Player Progression | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/progression/currency-economy.md` | Player Progression | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/progression/pathfinder-challenges.md` | Player Progression | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/progression/stage-based-progression.md` | Player Progression | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/version-history/2026-11-26-patch-impact.md` | Live Operations & Version History | Existing path retained; content-level evidence classification and cross-link audit pending |
-| `docs/version-history/2026-12-02-season-transition-and-hotfix.md` | Live Operations & Version History | Existing path retained; content-level evidence classification and cross-link audit pending |
+| `.github/workflows/data-validation.yml` | Repository Operations | Existing path retained; verify content and cross-links before any future relocation |
+| `.gitignore` | Repository Operations | Existing path retained; verify content and cross-links before any future relocation |
+| `README.md` | Repository-wide navigation | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/README.md` | Aniimo Encyclopedia → Core Records / Navigation | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/abilities-traits/README.md` | Aniimo Encyclopedia → Abilities, Skills & Traits | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/acquisition-crosslinks/README.md` | Aniimo Encyclopedia → Acquisition & Cross-Foundation Links | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/attributes-types/README.md` | Aniimo Encyclopedia → Attributes & Types | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/evolution-growth/README.md` | Aniimo Encyclopedia → Evolution, Form Changes & Growth | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/form-record-schema.md` | Aniimo Encyclopedia → Core Records / Navigation | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/held-item-catalog.md` | Legacy navigation pointer → Items & Economy → Held Items | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/held-items-contracts-investment.md` | Legacy navigation pointer → Items & Economy → Held Items | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/reconciliation/2026-12-02-roster-and-skill-count-conflicts.md` | Aniimo Encyclopedia → Reconciliation | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/roster-census.md` | Aniimo Encyclopedia → Core Records / Navigation | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/aniimo/species-forms/README.md` | Aniimo Encyclopedia → Species & Forms | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/combat/combat-foundations-team-optimization.md` | Combat | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/combat/elemental-matchup-matrix.md` | Combat | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/01-game-world.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/02-aniimo-encyclopedia.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/03-combat.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/04-player-progression.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/05-capture-collection.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/06-homeland.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/07-items-economy.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/08-multiplayer-social.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/09-activities-endgame.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/10-narrative-quests.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/11-live-operations-version-history.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/foundations/aniimo-foundation-architecture-and-filing-standard-2026-12-02.md` | Foundation Navigation / Architecture | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/governance/master-research-documentation-knowledge-management-protocol.md` | Project Governance | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/governance/master-research-register.md` | Project Governance | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/governance/research-record-filing-map.md` | Project Governance | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/README.md` | Homeland → Foundation navigation | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/README.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/aniipod-maker.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/blazing-stove.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/bouncy-brew-keg.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/carousel-mill.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/carousel-mill/recipes.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/carousel-mill/timing-emode.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/carousel-mill/upgrades.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/chimney-kiln.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/claw-game-cooker.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/cooling-unit.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/crackle-generator.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/crackle-power-pole.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/crafting-table.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/crafting-table/recipes.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/crafting-table/timing-emode.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/crafting-table/upgrades.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/dance-pad-polisher.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/dewy-house.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/farmland.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/farmland/recipes.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/farmland/upgrades.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/farmland/watering-timing.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/floral-windmill.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/hatchinator.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/heat-furnace.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/joy-wheel-loom.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/jukebox-dryer.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/mine-well-woodland.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/mine.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/mine/outputs.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/mine/timing-staffing.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/mine/upgrades.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/nimbus-bed.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/phonolfactory-table.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/pickling-jar.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/simmering-pot.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/starfall-hammock.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/sunlamp.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/tidewhisper-sandcastle.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/well.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/well/outputs.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/well/timing-staffing.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/well/upgrades.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/woodland.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/woodland/outputs.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/woodland/timing-environment.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/woodland/upgrades.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/facilities/woodworking-bench.md` | Homeland → Facilities | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/README.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/economy-logistics.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/facility-index.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/farmland-cross-source-scope-reconciliation-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/growables-raw-materials.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/hpf-1-production-intelligence-milestone.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/primary-resource-co-output-classification-correction-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/recipe-scope-production-economics-integration.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/rv-progression-modules.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/simmering-pot-formula-lifecycle-audit-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/system-foundations.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/foundations/work-ability-timing.md` | Homeland → System Foundations / relevant HPF subpage | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md` | Homeland → Production & Recipes | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/recipes/recipe-notes-dream-sparks.md` | Homeland → Production & Recipes | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/rv-progression/unverified-disputed/README.md` | Homeland → RV Progression → Unverified & Disputed Findings | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md` | Homeland → RV Progression → Unverified & Disputed Findings | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/items-economy/held-items/README.md` | Items & Economy → Equipment / Held Items / Enhancement | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/items-economy/held-items/catalogue.md` | Items & Economy → Equipment / Held Items / Enhancement | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/items-economy/held-items/contracts-enhancement-investment.md` | Items & Economy → Equipment / Held Items / Enhancement | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/progression/README.md` | Player Progression | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/progression/currency-economy.md` | Player Progression | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/progression/pathfinder-challenges.md` | Player Progression | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/progression/stage-based-progression.md` | Player Progression | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/version-history/2026-11-26-patch-impact.md` | Live Operations & Version History | Existing path retained; verify content and cross-links before any future relocation |
+| `docs/version-history/2026-12-02-season-transition-and-hotfix.md` | Live Operations & Version History | Existing path retained; verify content and cross-links before any future relocation |
+
+## Aniimo Encyclopedia filing audit checkpoint — 2026-12-02
+
+- Added five subject subpage indexes: Species & Forms; Attributes & Types; Abilities, Skills & Traits; Evolution, Form Changes & Growth; Acquisition & Cross-Foundation Links.
+- Added a roster and skill count conflict register; source counts remain source-specific and unresolved, not a settled official total.
+- Added a current source recheck to the roster census. 124 numbered Aniimo is a provisional working baseline; 277 forms is a current AniimoVerse index claim, not a proven universal count. The 605 vs 355 skill discrepancy remains unresolved.
+- Corrected filing: Held Item catalogue and Contracts/Investment research belong under Items & Economy. Canonical copies now live in docs/items-economy/held-items; previous docs/aniimo paths are navigation pointers.
+- No individual species/form rows or complete skill/trait definitions have yet been ingested in this checkpoint. The subpage structure is not catalogue completion.
 
 ## Initial findings and gaps
 
@@ -171,4 +188,4 @@ The inventory establishes existence and current filing. It does **not** independ
 
 ## Revision log
 
-- 2026-12-02: First complete path inventory from the GitHub recursive tree; 117 tracked files recorded. Added canonical Homeland RV Unverified & Disputed Findings subpage and redirected the former conflict-report path to it. Content-level audit remains in progress.
+- 2026-12-02: Refreshed complete path inventory from the GitHub recursive tree; 126 tracked files recorded. Added Aniimo Encyclopedia subpage hierarchy and moved held-item records to Items & Economy while retaining legacy pointers. Added canonical Homeland RV Unverified & Disputed Findings subpage and redirected the former conflict-report path to it. Content-level audit remains in progress.
