@@ -310,3 +310,14 @@ AniimoVerse's 151 alternate forms vs AniimoPlay's 141 produce the numerical equa
 ## Prismana count discrepancy — 2026-12-02
 
 The AniimoPlay Forms Explained guide lists 27 Prismana forms (older launch-client snapshot); the dedicated AniimoVerse Prismana guide (updated 2026-09-23) lists 34 and omits Sparkelf; the AniimoVerse 225-form census lists 35; AniimoPlay's 2026-11-02 Aniidex lists 37. The official Aniimo Wiki has dedicated Prismana pages for Irisalis (No.10001) and Somniwing (No.030); AniimoPlay labels each as Prismana Form with no other forms, and neither is in the 74-species/225-form census. They are the two leading candidates for the 35-to-37 Prismana difference. Their inclusion in the 141 variant total and their base-entry counting treatment remain unverified; AniimoPlay uses different IDs (Irisalis No.013; Somniwing No.031). Resolve this alongside the source-scope differences and the Umbral/Umbrabow distinction; do not treat the count arithmetic as proof. See [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md) and [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md).
+
+
+## Structured form catalogue ingestion checkpoint — 2026-12-03
+
+- Created canonical structured dataset at [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json), using the 18 existing detailed-form Markdown batches as the input source.
+- Extracted 225 records across the 74-species source-defined multi-form subset. All 225 parent/form keys are unique; no duplicate keys or missing parent/form/source URL fields were found in the extraction.
+- 36 records have no element value in their source table. Those values remain null and are listed in `field_gaps`; no elements were inferred.
+- Every record retains source URL, batch number, source batch blob SHA, raw source row, OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION evidence class and NOT_INDEPENDENTLY_VERIFIED status.
+- Added the common record schema at [data/aniimo/schemas/form-record.schema.json](../../../data/aniimo/schemas/form-record.schema.json) and the structured-data directory guide at [data/aniimo/README.md](../../../data/aniimo/README.md).
+- This milestone is source transcription and structured normalization only. It does not complete the 265 AniimoPlay entries, reconcile the 277 AniimoVerse headline, verify the 225 rows against the official Wiki/current client, or populate all stats, skills, traits, habitats and acquisition fields.
+- Next gate: audit all 225 records against official Wiki IDs and the 141 alternate-form Aniidex list, then add separately keyed full-roster, attribute, skill-definition, learner-association and trait records.
