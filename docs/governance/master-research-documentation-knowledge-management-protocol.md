@@ -67,6 +67,18 @@ Every research objective follows this sequence:
 11. Finalize only when completion requirements are met.
 12. Define the next logical research objective.
 
+### 3.1 Permanent foundation development and research-batch management
+
+The permanent foundation is the project's primary deliverable. Research batches are temporary collection and processing areas only; they must never become competing knowledge repositories.
+
+Every batch must pass this complete sequence: (1) define objective, scope and completion criteria; (2) research in detail; (3) investigate and verify; (4) classify findings; (5) finalize documentation; (6) assign correct foundation destinations; (7) integrate actual findings; (8) update catalogues and supporting records; (9) preserve source references and evidence; (10) audit completeness, accuracy, contradictions, duplication and currency; (11) reconcile the batch against the foundation; (12) mark COMPLETED and archive only after successful integration; and (13) update the roadmap and establish the next highest-priority objective.
+
+A batch cannot close until integration is confirmed. Its completion record must retain scope, completion date, links to permanent records, unresolved findings, unique evidence and a lightweight historical record. Archive temporary working material; remove redundant copies only after confirming no unique information or evidence will be lost.
+
+Continuously assess incomplete subjects, missing subsubjects and catalogues, unfinished documentation, unverified/disputed/outdated findings, missing evidence and unresolved requirements. Prioritize foundation completion over unrelated subject discovery. New findings about previously completed subjects are supplementary updates to their existing canonical locations.
+
+Measure progress by foundation completeness, accuracy, organization and reliability—not research volume. Never silently discard or overwrite historical information. Synchronization is complete only after each destination write is confirmed; failed destinations remain UNSYNCED.
+
 ## 4. Verification classifications
 
 Use these exact classifications:
