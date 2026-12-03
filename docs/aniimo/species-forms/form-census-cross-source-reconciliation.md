@@ -90,7 +90,7 @@ Do not match forms by name alone when the same morphology label occurs on multip
 
 ## Outstanding work
 
-- Obtain/export all 277 AniimoVerse form rows and preserve source-native form IDs and parent Aniimo IDs.
+- Started individual form ingestion: [Detailed Multi-Form Records — Batch 01](detailed-multi-form-records-batch-01.md) captures 26/225 multi-form subset rows for Iris, Irisal, Scorchhowl and Turbo. Continue remaining 70 species, then obtain/export all 277 AniimoVerse form rows and preserve source-native form IDs and parent Aniimo IDs.
 - Obtain/export all 141 AniimoGuide alternate-form rows and 124 numbered entries.
 - Match the two sources by parent Aniimo identity + form type, then identify the 12-record headline gap.
 - Determine whether Fennelun and Soleon are counted as forms, combat transformations or special records by each source.
