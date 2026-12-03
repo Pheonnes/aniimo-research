@@ -1,14 +1,35 @@
 # Homeland Research
 
-## Foundations
+## Foundation and subpage navigation
+
+- [Homeland Foundation landing page](../foundations/06-homeland.md)
+- [System foundations and facility index](foundations/README.md)
+- [Facilities and facility-specific records](facilities/README.md)
+- [Production recipe and method crosswalk](recipes/recipe-method-normalization-dependency-crosswalk.md)
+- [RV Progression → Unverified & Disputed Findings](rv-progression/unverified-disputed/README.md)
+
+## System foundations and catalogues
+
 - [System foundations](foundations/system-foundations.md)
 - [Complete facility index](foundations/facility-index.md)
 - [RV progression and modules](foundations/rv-progression-modules.md)
 - [Growables and raw materials](foundations/growables-raw-materials.md)
 - [Work ability and timing model](foundations/work-ability-timing.md)
 - [Economy and logistics model](foundations/economy-logistics.md)
+- [HPF-1 — Production intelligence milestone](foundations/hpf-1-production-intelligence-milestone.md)
+- [HPF-1A — Canonical recipe catalogue and dependency graph](foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
+- [HPF-1B — Primary resource systems catalogue and yield baselines](foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md)
+
+## Primary resource systems
+
+- [Source-native manifests](foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
+- [AniimoPlay recipe-index crosswalk](foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md)
+- [Source-row gap localization and ingestion status](foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md)
+- [Primary-resource co-output classification correction](foundations/primary-resource-co-output-classification-correction-2026-12-02.md)
+- [Homeland resource completion, collection and hauling register](foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md)
 
 ## Facilities
+
 - [Facility index](facilities/README.md)
 - [Farmland](facilities/farmland.md)
 - [Mine](facilities/mine.md)
@@ -17,13 +38,29 @@
 - [Carousel Mill](facilities/carousel-mill.md)
 - [Crafting Table](facilities/crafting-table.md)
 
-## Recipes and production
-- [Recipe Notes — Dream Spark Unlocks](recipes/recipe-notes-dream-sparks.md)
+## Recipes, production and RV progression
 
-## Version changes
-- [Patch impact — 26 November 2026](../version-history/2026-11-26-patch-impact.md)
+- [Recipe Notes — Dream Spark Unlocks](recipes/recipe-notes-dream-sparks.md)
+- [Recipe method normalization and dependency crosswalk](recipes/recipe-method-normalization-dependency-crosswalk.md)
+- [RV processing execution and calculator-scope audit](foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md)
+- [Chimney Kiln RV ore-chain reconciliation](foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md)
+- [RV6–22 dual-chain production model](foundations/rv6-22-dual-chain-production-model-2026-12-02.md)
+- [RV2–22 phased resource-supply upgrade-gate model](foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md)
+- [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — **DISPUTED**
+
+## Version changes and source audits
+
+- [Build 4047363 source-scope and facility-attribution audit](foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md)
+- [Farmland 30-versus-40-minute growth-time conflict](foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md)
+- [Farmland cross-source scope reconciliation](foundations/farmland-cross-source-scope-reconciliation-2026-12-02.md)
+- [Blazing Stove formula lifecycle audit](foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md)
+- [Simmering Pot formula lifecycle audit](foundations/simmering-pot-formula-lifecycle-audit-2026-12-02.md)
+- [Phonolfactory Table formula lifecycle audit](foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md)
+- [Jukebox Dryer, Bouncy Brew Keg and Claw Game Cooker audit](foundations/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md)
+- [Aniimax six unverified output-row register](foundations/aniimax-six-unverified-output-row-register-2026-12-02.md)
 
 ## Data boundaries
+
 - Facility pages: unlocks, upgrades, storage, slots, recipe availability, environment, power and facility-specific outputs/byproducts.
 - Recipe pages: one normalized record per output/recipe variant, including inputs, workload, yield and source. Recipe Note/Dream Spark unlock cost is a separate one-time unlock field, not a per-batch ingredient.
 - Worker pages: exact Aniimo form, work abilities, levels, personality and assignment constraints.
@@ -33,4 +70,13 @@
 Do not duplicate canonical recipe rows or profitability calculations across facility pages.
 
 ## Timing standard
+
 Record workload, worker-stage time, growth/timer time, preparation, hauling and storage transfer separately. A displayed workload is not automatically an elapsed-time measurement.
+
+## Evidence baseline
+
+AniimoTools, Aniimo Camp, AniimoPlay, AniimoVerse and other community-maintained databases are research sources, not official developer documentation unless explicitly stated. Record their exact snapshot/build and source-native scope. Validate live-client values after patches.
+
+**Current known ingestion gaps:** AniimoTools 0/468 recipe rows; Aniimo Camp 0/385 recipe rows. These are source-row ingestion counts, not evidence that the source datasets contain no records.
+
+Last organized: 2026-12-02.
