@@ -46,6 +46,7 @@ Crosswalk states:
 
 ## 3. Evidence sources
 
+- Official Aniimo Wiki individual form pages: https://wiki.aniimo.com/ (the ten dedicated Prismana URLs are listed in the table above)
 - Official Aniimo update notice, published 2026-10-27 for 2026-10-29 maintenance: https://www.aniimo.com/pt/newslist/detail/100244
 - AniimoVerse Aniilog: https://www.aniimoverse.com/aniilog
 - AniimoWiki collection tracker: https://aniimowiki.dev/collection/
@@ -54,11 +55,11 @@ Crosswalk states:
 
 ## 4. Evidence boundaries
 
-- OFFICIALLY ANNOUNCED confirms the official notice names the form/category; it does not by itself verify present-day client availability.
+- The official Aniimo Wiki pages CONFIRM the existence, exact Prismana form label and element set for all ten sample forms. The official update notice separately classifies the named release categories as OFFICIALLY ANNOUNCED. Neither source alone proves present-day client availability or current unlockability.
 - Tracker MATCH is exact label presence in the captured tracker text, not proof of unlockability.
 - Pouchwisp Prismana's absence from the tracker is SOURCE-ONLY / coverage gap, not proof the form is unavailable.
 - AniimoPlay's parent listing is not an exact alternate-form row. Do not count it as a match for the Prismana form.
-- Exact element values remain OBSERVED from individual Aniilog pages unless separately published by an authoritative source.
+- Exact element sets for these ten Prismana forms are now CONFIRMED by the official Aniimo Wiki. Display order differs consistently: official wiki shows the added element first for nine dual-element sample forms, while AniimoVerse shows the base element first. Preserve both source orders; compare unordered element membership for cross-source matching.
 
 ## 5. Next crosswalk work
 
