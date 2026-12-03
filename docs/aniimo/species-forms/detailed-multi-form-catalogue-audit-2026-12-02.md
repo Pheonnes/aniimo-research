@@ -94,10 +94,11 @@ The census join passes, but the broader catalogue is not yet complete. Remaining
 2. Join against AniimoPlay/AniimoGuide's 141 alternate-form list, preserving the distinction between alternate forms and other morphology categories.
 3. Reconcile the 225-row subset against AniimoVerse's 277-form headline; first resolve the count arithmetic and snapshot scope recorded in the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md).
 4. Investigate seven individual Aniilog pages showing /98 navigation while the landing page advertises 124 entries (Sparki, Pranky, Grizbo, Helgon, Helmwhelp, Reefish, Sparkelf).
-5. Resolve known collection-tracker omissions and source-specific naming differences (e.g. Timberline/Mountain Woods, Waterfall forms, Rainfall/Nighttime/Prismana coverage).
-6. Assign stable project form keys and record source-native IDs/namespace prefixes where available.
-7. Verify elements, stages, form availability and form-change requirements against authoritative primary data or the current game client.
-8. Audit all row-level source descriptions for transcription accuracy and publication/update dates.
+5. Reconcile the 12 Umbrabow rows: AniimoVerse individual pages contain them, exact-name searches of the AniimoWiki tracker returned no matching Umbrabow entries, and targeted official wiki searches did not surface dedicated Umbrabow pages. Preserve them as OBSERVED / SOURCE-ONLY; do not infer availability or stage.
+6. Resolve known collection-tracker omissions and source-specific naming differences (e.g. Timberline/Mountain Woods, Waterfall forms, Rainfall/Nighttime/Prismana coverage).
+7. Assign stable project form keys and record source-native IDs/namespace prefixes where available.
+8. Verify elements, stages, form availability and form-change requirements against authoritative primary data or the current game client.
+9. Audit all row-level source descriptions for transcription accuracy and publication/update dates.
 
 ## 7. Official primary-source evidence added
 
