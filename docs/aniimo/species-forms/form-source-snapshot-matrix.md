@@ -12,7 +12,7 @@
 | AniimoVerse Multi-Form Census | Current source page; date not stated in captured record | 74 multi-form species | 151 alternatives | 225 total forms | 74 Basic + 151 alternatives across 20 morphology types; subset, not full roster | OBSERVED |
 | AniimoVerse Aniilog | Crawled 2026-12-02 | 124 Aniimo | 277 forms total | 277 form entries | Full Aniilog headline; source does not expose a stable row-level export in the captured snapshot | OBSERVED |
 | Official Aniimo Wiki | Current crawl 2026-12-02 | Individual base and form pages by source-native item ID | No complete global form total asserted in this audit | Not stated | Official per-Aniimo pages expose exact form labels, elements, attributes, skills and habitats; use for primary row-level validation | CONFIRMED official reference pages |
-| AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries | 124 base + 141 named alternate-form entries | OBSERVED secondary-source snapshot |
+| AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries | 124 base + 141 named alternate-form entries; same page's collection progress counter shows 0/261, four below its 265 headline | OBSERVED secondary-source snapshot |
 | CozyGameGuides Aniilog index | Updated 2026-10-30 | 118 Aniimo | 104 regional + 30 Prismana | 252 forms | 118 base + 134 alternate records; source states data read from wiki.aniimo.com | OBSERVED secondary-source snapshot |
 | AniimoWiki Aniilog database (aniimo-wiki.org) | Source snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 records | Earlier official-index snapshot; older roster scope | OBSERVED dated snapshot |
 | AniimoWiki form sweep (aniimo.wiki) | Full sweep 2026-08-21; page updated 2026-09-09 | 94 roster species | 130 additional form pages across 57 species | 224 implied pages if base and extra forms are combined | Pre-launch/launch-era form-page sweep; separate from later collection tracker | OBSERVED dated snapshot |
@@ -134,9 +134,10 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 1. Obtain/parse row-level exports for the 224 tracker, 141 alternate-form list and 277 AniimoVerse forms.
 2. Create a parent/form/source-ID crosswalk with explicit MATCH, ALIAS, SOURCE-ONLY, CENSUS-ONLY, DUPLICATE and UNRESOLVED states.
 3. Identify the two-record arithmetic difference between 225 subset + 50 remaining Basic entries and the 277 headline.
-4. Identify the 12-record difference between AniimoPlay's 265 entries and AniimoVerse's 277 headline.
-5. Resolve the 224 tracker population and known omitted form records.
-6. Validate official announcement claims and current form availability against the live client or authoritative data.
+4. Identify the 12-record difference between AniimoPlay's 265 entries and AniimoVerse's 277 headline; assess the count-level Umbrabow hypothesis.
+5. Resolve AniimoPlay's internal 265 headline vs 261 collection-progress counter (four-record difference).
+6. Resolve the 224 tracker population and known omitted form records.
+7. Validate official announcement claims and current form availability against the live client or authoritative data.
 
 ## 9. Completion gate
 
