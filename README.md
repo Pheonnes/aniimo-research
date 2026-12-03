@@ -108,4 +108,5 @@ Current AniimoTools recipe page lists Farmland as 25 rows, not the older 23-row 
 ## Project governance
 
 - [Master Research Protocol](docs/governance/master-research-documentation-knowledge-management-protocol.md) — authoritative research lifecycle, evidence classification, filing and platform rules.
+- [Dropbox Master Research Governance Protocol](https://www.dropbox.com/scl/fi/ocx0yy1n3483y3flzka8j/Aniimo-Master-Research-Documentation-Knowledge-Management-Protocol-2026-12-03.paper?rlkey=ojghksg5xwo3eu5f4gvxmzn8h&dl=0) — canonical permanent narrative copy in the Aniimo Research Library.
 - [Master Research Register](docs/governance/master-research-register.md) — active objective, controlled roadmap, statuses, blockers and completion gates.
