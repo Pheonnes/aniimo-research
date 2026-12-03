@@ -13,7 +13,8 @@
 | AniimoVerse Prismana guide | Updated 2026-09-23 | Not a full roster | 34 Prismana forms | 34 forms | Dedicated Prismana hunting guide; names 34 species, a separate count from the 35 Prismana category in the 225-form census | OBSERVED secondary-source snapshot |
 | AniimoVerse Aniilog | Crawled 2026-12-02 | 124 Aniimo | 277 forms total | 277 form entries | Full Aniilog headline; source does not expose a stable row-level export in the captured snapshot | OBSERVED |
 | Official Aniimo Wiki | Current crawl 2026-12-02 | Individual base and form pages by source-native item ID | No complete global form total asserted in this audit | Not stated | Official per-Aniimo pages expose exact form labels, elements, attributes, skills and habitats; use for primary row-level validation | CONFIRMED official reference pages |
-| AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries | 124 base + 141 named alternate-form entries; same page's collection progress counter shows 0/261, four below its 265 headline | OBSERVED secondary-source snapshot |
+| AniimoPlay Forms Explained guide | Published approx. 3 months before 2026-12-02; exact date not exposed | Not a base roster count | 27 Prismana; 77 regional; 18 weather/time; 185 Umbral rolls | 122 listed form categories + 185 Umbral roll-bearing entries | Older launch-client taxonomy guide; states Umbral is a catch roll, not a form with its own page; itemized regional category counts sum 79, not 77 | OBSERVED secondary-source snapshot |
+| AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms; 37 Prismana | 265 entries | 124 base + 141 named alternate-form entries; same page's collection progress counter shows 0/261, four below its 265 headline | OBSERVED secondary-source snapshot |
 | CozyGameGuides Aniilog index | Updated 2026-10-30 | 118 Aniimo | 104 regional + 30 Prismana | 252 forms | 118 base + 134 alternate records; source states data read from wiki.aniimo.com | OBSERVED secondary-source snapshot |
 | AniimoWiki Aniilog database (aniimo-wiki.org) | Source snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 records | Earlier official-index snapshot; older roster scope | OBSERVED dated snapshot |
 | AniimoWiki form sweep (aniimo.wiki) | Full sweep 2026-08-21; page updated 2026-09-09 | 94 roster species | 130 additional form pages across 57 species | 224 implied pages if base and extra forms are combined | Pre-launch/launch-era form-page sweep; separate from later collection tracker | OBSERVED dated snapshot |
@@ -88,6 +89,16 @@ Thus **151 − 12 + 2 = 141**, matching AniimoPlay's alternate-form total. This 
 
 The full-roster headline difference is also 277 − 265 = 12, equal to the AniimoVerse Umbrabow count. This suggests the 12 Umbrabow forms may account for the full-roster gap, but this remains UNVERIFIED until exact form identities are matched across the complete inventories.
 
+### 4.3 AniimoPlay guide vs Aniidex snapshot
+
+AniimoPlay's older *Forms Explained* guide reports 27 Prismana forms, 77 regional forms, 18 weather/time forms and 185 entries carrying an Umbral roll. It explicitly states that Umbral is a dark catch roll, not a form with its own page. Its itemized regional counts add to 79, two above the stated 77.
+
+The later Aniidex (updated 2026-11-02) reports 37 Prismana forms and 141 regional/Prismana/combat forms across 20 morphology labels. The 27-to-37 Prismana change is a ten-entry difference. The official 2026-10-27 update notice names ten Prismana releases/categories, which is a possible version explanation, but exact row overlap is not yet demonstrated.
+
+The Aniidex labels Irisalis and Somniwing as Prismana Form and states each has no other forms; both have dedicated official Aniimo Wiki pages. These Prismana-only species are plausible contributors to the 37 count, but their inclusion in the 141 total and the page's base-entry counting model remain to be confirmed.
+
+**Umbral is not the same string or proven concept as AniimoVerse's Umbrabow.** Keep Umbral catch-roll data separate from the 12 AniimoVerse Umbrabow morphology rows. Do not equate them without primary-source evidence.
+
 ## 5. Count arithmetic and unresolved differences
 
 ### 5.1 AniimoVerse 225 subset versus 277 headline
@@ -120,6 +131,7 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 - AniimoVerse multi-form guide/census: https://www.aniimoverse.com/guides/regional-forms
 - AniimoVerse dedicated Prismana guide: https://www.aniimoverse.com/guides/prismana
 - AniimoPlay / AniimoGuide Aniidex: https://aniimoplay.com/aniidex
+- AniimoPlay Forms Explained guide: https://aniimoplay.com/news/aniimo-forms-complete-guide
 - CozyGameGuides: https://cozygameguides.com/aniimo/aniilog/
 - AniimoWiki dated Aniilog database: https://aniimo-wiki.org/aniimo/
 - AniimoTools 2026-09-16 snapshot: https://aniimotools.com/aniimo/
