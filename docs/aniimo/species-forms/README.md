@@ -23,7 +23,7 @@ Canonical numbered Aniimo families, base records, regional forms, Prismana forms
 - Never infer inherited stats, skills, habitats or Home Abilities.
 
 ## Current baseline and unresolved scope
-The AniimoVerse Aniilog currently advertises 124 Aniimo entries and 277 forms; its tier board independently describes 277 votable forms representing 124 Aniimo. The 124 source entries must not be called 124 evolutionary families until the lineage crosswalk is complete. Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 alternate forms (265 indexed entries). These are source-specific scopes, not reconciled universal totals.
+The AniimoVerse Aniilog currently advertises 124 Aniimo entries and 277 forms; its tier board independently describes 277 votable forms representing 124 Aniimo. Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 alternate forms (265 indexed entries). These are source-specific scopes, not reconciled universal totals.
 
 ## Acceptance gate
 A species or form record is not complete until its source-native ID, parent relationship, exact label, classification, attributes, skills, traits, habitat/acquisition, version/build, evidence class and unresolved fields are recorded.
@@ -37,3 +37,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 02](detailed-multi-form-records-batch-02.md) — 20 individual form rows for Cornet, Ignitis, Pawney and Thornblade; combined detailed progress 46/225 rows across 8/74 species.
 
 - [Detailed Multi-Form Records — Batch 03](detailed-multi-form-records-batch-03.md) — 16 individual form rows for Blazen, Budclaw, Flamerion and Flutternym; combined detailed progress 62/225 rows across 12/74 species.
+
+- [Detailed Multi-Form Records — Batch 04](detailed-multi-form-records-batch-04.md) — 16 individual form rows for Glacy, Gracewing, Hexxin and Luminelle; combined detailed progress 78/225 rows across 16/74 species. Two Umbrabow stage labels remain NOT STATED because the source form rows omit them.
