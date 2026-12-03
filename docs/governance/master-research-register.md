@@ -4,7 +4,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 138 tracked files; GOV-001 filing audit COMPLETED; Notion summary/link sync VERIFIED (hub + encyclopedia page read back); Dropbox Paper supporting snapshot revision 10 VERIFIED; new Notion child-page creation remains BLOCKED by workspace allowance
+**Filing inventory:** 139 tracked files; GOV-001 filing audit COMPLETED; Notion summary/link sync VERIFIED (hub + encyclopedia page read back); Dropbox Paper supporting snapshot revision 10 VERIFIED; new Notion child-page creation remains BLOCKED by workspace allowance
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
@@ -102,7 +102,7 @@
 - 2026-12-02: Enumerated 117 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
 
 - 2026-12-02: Refreshed repository inventory to 127 tracked files; established five Aniimo Encyclopedia subpage indexes and a roster/skill count conflict register; moved Held Item records to Items & Economy with legacy pointers.
-- 2026-12-02: Completed GOV-001 at 127 tracked paths; subsequent ANI-001/GOV-001 additions were also classified. Current inventory is 138/138 paths, 136 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
+- 2026-12-02: Completed GOV-001 at 127 tracked paths; subsequent ANI-001/GOV-001 additions were also classified. Current inventory is 139/139 paths, 137 Markdown files checked, zero broken relative Markdown links. Activated ANI-001 and recorded the 355-definition vs 605-counter distinction and 124-entry vs family-count boundary.
 
 - 2026-12-02: Added AniimoVerse evolution-line source transcription (47 families / 118 names), provisionally joined all 118 names to the 124-entry register, explicitly dispositioned four no-requirement records and two out-of-dex specials, and updated the repository inventory to 132 paths / 130 Markdown files.
 - 2026-12-02: Transcribed all 57 AniimoVerse form-specific evolution-route rows into a dedicated Evolution & Growth register, linked it from the subpage index, and updated repository inventory to 133 paths / 131 Markdown files.
@@ -111,3 +111,4 @@
 - 2026-12-02: Added the 74-species multi-form and 20-type morphology census; source counts reconcile to 225 forms = 74 Basic + 151 alternatives. Current inventory: 136 tracked files / 134 Markdown files.
 - 2026-12-02: Added 26 individual form records for Iris, Irisal, Scorchhowl and Turbo (4/74 multi-form species; 26/225 subset records). Current inventory: 137 tracked files / 135 Markdown files.
 - 2026-12-02: Added 20 more individual form rows for Cornet, Ignitis, Pawney and Thornblade; cumulative detailed form ingestion 46/225 rows across 8/74 species. Current inventory: 138 tracked files / 136 Markdown files.
+- 2026-12-02: Added 16 individual form rows for Blazen, Budclaw, Flamerion and Flutternym; cumulative detailed form ingestion 62/225 rows across 12/74 species. Current inventory: 139 tracked files / 137 Markdown files.
