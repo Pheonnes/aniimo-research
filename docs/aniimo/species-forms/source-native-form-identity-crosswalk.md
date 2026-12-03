@@ -92,6 +92,25 @@ The individual AniimoVerse Umbrabow rows also omit their stage values; the 12 st
 
 **Classification:** OBSERVED / SOURCE-ONLY in AniimoVerse; NOT FOUND in the AniimoWiki tracker exact-name search; official wiki status UNRESOLVED. Do not infer that these forms are unavailable, unreleased or invalid. Do not add a stage or element assignment from parent inheritance.
 
-## 7. Completion gate
+## 7. Known AniimoWiki tracker coverage gaps — non-exhaustive
+
+Targeted checks of the 224-entry collection tracker have found the following AniimoVerse individual-page forms without a matching tracker entry. For the first nine rows, the tracker snapshot visibly shows the parent Basic form but not the alternate form. For the Umbrabow group, exact-name searches returned no matching Umbrabow entry.
+
+| Parent Aniimo | Exact form absent from tracker | AniimoVerse individual page | Tracker observation | Evidence classification |
+| --- | --- | --- | --- | --- |
+| Pouchwisp | Prismana Form | https://www.aniimoverse.com/aniilog/pouchwisp | Basic only; official wiki Prismana page exists | SOURCE-ONLY; official form CONFIRMED |
+| Dewlop | Waterfall Form | https://www.aniimoverse.com/aniilog/dewlop | Basic only | OBSERVED source-only |
+| Dewple | Waterfall Form | https://www.aniimoverse.com/aniilog/dewple | Basic only | OBSERVED source-only |
+| Budsquire | Towerwood Form | https://www.aniimoverse.com/aniilog/budsquire | Basic only | OBSERVED source-only |
+| Helgon | Mountain Form | https://www.aniimoverse.com/aniilog/helgon | Basic only | OBSERVED source-only |
+| Helmwhelp | Mountain Form | https://www.aniimoverse.com/aniilog/helmwhelp | Basic only | OBSERVED source-only |
+| Hummin | Mountain Form | https://www.aniimoverse.com/aniilog/hummin | Basic only | OBSERVED source-only |
+| Scrubbit | Rainfall Form | https://www.aniimoverse.com/aniilog/scrubbit | Basic only | OBSERVED source-only |
+| Sparkelf | Prismana Form | https://www.aniimoverse.com/aniilog/sparkelf | Basic only | OBSERVED source-only |
+| Susuta | Nighttime Form | https://www.aniimoverse.com/aniilog/susuta | Basic only | OBSERVED source-only |
+
+The 12 Umbrabow rows are separately enumerated in Section 6 above. These 22 rows are known gaps from targeted spot-checks, not an exhaustive count of every missing tracker entry. A source-only result is not evidence that a form is unavailable or invalid.
+
+## 8. Completion gate
 
 This initial 10-form official Prismana sample is documented. The full source-native identity crosswalk remains AUDIT IN PROGRESS until all source populations are matched or each mismatch is classified and evidenced.
