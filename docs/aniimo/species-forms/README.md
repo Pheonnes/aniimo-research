@@ -39,3 +39,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 03](detailed-multi-form-records-batch-03.md) — 16 individual form rows for Blazen, Budclaw, Flamerion and Flutternym; combined detailed progress 62/225 rows across 12/74 species.
 
 - [Detailed Multi-Form Records — Batch 04](detailed-multi-form-records-batch-04.md) — 16 individual form rows for Glacy, Gracewing, Hexxin and Luminelle; combined detailed progress 78/225 rows across 16/74 species. Two Umbrabow stage labels remain NOT STATED because the source form rows omit them.
+
+- [Detailed Multi-Form Records — Batch 05](detailed-multi-form-records-batch-05.md) — 16 individual form rows for Nimbi, Pomawk, Pomegg and Sherro; combined detailed progress 94/225 rows across 20/74 species. Preserves source entry numbers and the exact “Sea of Flowers Form” label for Pomegg.
