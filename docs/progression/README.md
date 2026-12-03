@@ -27,3 +27,8 @@ Stage-based player guidance, first-clear optimization, currency priorities and e
 ## Latest changes
 
 The December 1 audit reconciled the 9 badge-holding Elite count against an 11-name fixed-level/high-end Pathfinder list, added the official November 26 progression gates and limited-time Fantasy Resonance acquisition route, and added conditional Primegy arithmetic plus currency-token taxonomy rules. See the individual records for evidence and unresolved questions.
+
+
+## Notion migration reconciliation — 2026-12-03
+
+- [Full-Lifecycle Research Architecture migration audit](full-lifecycle-architecture-notion-migration-audit-2026-12-03.md): official November 26 progression gates are already represented here; the larger Notion page remains partially migrated pending section-level reconciliation.
