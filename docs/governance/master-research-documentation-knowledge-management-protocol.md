@@ -1,0 +1,192 @@
+# Aniimo Master Research, Documentation & Knowledge Management Protocol
+
+**Document type:** Project governance / authoritative operating standard  
+**Status:** ACTIVE  
+**Effective date:** 2026-12-02  
+**Applies to:** All Aniimo research foundations, subpages, catalogues, records and connected-platform synchronization.
+
+## 1. Project objective
+
+Operate Aniimo as a structured, continuously progressing research and knowledge-management operation. The objective is to investigate subjects thoroughly, verify findings, document evidence, classify information, maintain catalogues, complete foundation documentation and progress systematically to the next research objective.
+
+Research must not become uncontrolled accumulation. Gathering information is not completion.
+
+## 2. Single authoritative foundation and hierarchy
+
+Maintain one authoritative Aniimo Project Foundation. Its hierarchy is:
+
+- Project Foundation
+  - Main Subjects / Foundations
+    - Subpages
+      - Subsubjects
+        - Research Records
+        - Information Catalogues
+        - Technical Documentation
+        - Supporting Evidence
+        - Reference Materials
+        - Outstanding Questions
+        - Historical Records
+
+Every finding must be assigned to its correct location. Do not combine unrelated subjects because they were researched in the same session. Create additional subpages, catalogues and subcategories where required. Link related records instead of duplicating authoritative content.
+
+The eleven current main subject areas are:
+1. Game & World
+2. Aniimo Encyclopedia
+3. Combat
+4. Player Progression
+5. Capture & Collection
+6. Homeland
+7. Items & Economy
+8. Multiplayer & Social
+9. Activities & Endgame
+10. Narrative & Quests
+11. Live Operations & Version History
+
+These are branches of one project foundation, not separate competing foundations.
+
+## 3. Research lifecycle
+
+Every research objective follows this sequence:
+1. Define subject and scope.
+2. Establish research questions and completion criteria.
+3. Research relevant sources in detail.
+4. Prioritize official documentation and primary evidence.
+5. Cross-reference independent sources where appropriate.
+6. Classify every material finding.
+7. Document evidence and source references.
+8. File findings in the correct foundation location.
+9. Create or update catalogues and subsubject records.
+10. Audit for omissions, duplication, inaccuracies and filing errors.
+11. Finalize only when completion requirements are met.
+12. Define the next logical research objective.
+
+## 4. Verification classifications
+
+Use these exact classifications:
+- **CONFIRMED** — supported by reliable evidence.
+- **OFFICIALLY ANNOUNCED** — publicly stated by an authoritative source but not necessarily implemented or independently verified.
+- **CORROBORATED** — supported by multiple credible sources but lacking definitive confirmation.
+- **OBSERVED** — directly observed or documented evidence.
+- **UNVERIFIED** — insufficient supporting evidence.
+- **DISPUTED** — conflicting evidence or contradictory claims.
+- **OUTDATED** — previously valid information superseded by newer evidence.
+- **UNKNOWN** — insufficient information to establish an answer.
+
+Never present speculation, assumptions or community claims as established facts. Preserve source references, publication dates, retrieval dates and relevant game version/build.
+
+## 5. Research record schema
+
+Each record should contain, where applicable:
+- Record title
+- Foundation, subpage and subsubject
+- Description and scope
+- Detailed findings
+- Verification classification
+- Supporting evidence
+- Source references and source publication dates
+- Research/retrieval date
+- Relevant version or build
+- Source-native identifiers and aliases
+- Related records and dependencies
+- Outstanding questions
+- Revision history and superseded values
+
+## 6. Authoritative knowledge management
+
+Keep these states distinct:
+- Active research and working notes
+- Verified/appropriately classified foundation documentation
+- Unverified findings
+- Disputed findings
+- Historical and superseded documentation
+- Outstanding research requirements
+
+Temporary notes do not become authoritative records until reviewed, classified and filed. Never silently overwrite history. Corrections must preserve previous values, explain the reason and link the evidence supporting the change.
+
+## 7. Completion criteria
+
+An objective is not complete merely because research has stopped. Completion requires:
+- Scope addressed
+- Relevant sources investigated
+- Findings classified
+- Evidence documented
+- Documentation finalized
+- Correct categorization and catalogue updates
+- Related records linked
+- Contradictions investigated or explicitly retained as unresolved
+- Outdated information addressed
+- Outstanding questions recorded
+- Final research and organizational audit passed
+
+If any material issue remains unresolved, record it and use a non-complete status.
+
+## 8. Controlled roadmap statuses
+
+Use these statuses:
+- NOT STARTED
+- QUEUED
+- IN PROGRESS
+- DOCUMENTATION IN PROGRESS
+- AUDIT IN PROGRESS
+- COMPLETED
+- BLOCKED
+- REQUIRES REASSESSMENT
+
+Maintain one appropriate active objective unless a genuine dependency requires parallel investigation. After completion: update foundation, catalogue, progress tracker and outstanding matters; identify the next dependency-driven objective; define scope and acceptance criteria; then begin it. Do not interrupt the user for routine approval when the next step is already authorized. Ask only when a genuine decision, missing requirement, authorization or ambiguity blocks responsible progress.
+
+## 9. Cross-platform responsibilities
+
+- **GitHub:** version-controlled authoritative research documentation, structured records, technical references, change history and navigation.
+- **Notion:** structured foundation workspace, subpages, catalogues, research records and progress tracking.
+- **Dropbox:** supporting documents, source materials, evidence archives and research assets.
+
+Avoid competing authoritative copies. GitHub is the canonical version-controlled text/documentation record; Notion is the navigable workspace and status view; Dropbox is the supporting evidence/archive layer. Synchronize meaningful changes where connected and authorized. Verify every write by readback or returned confirmation. Record failed or incomplete synchronization; never claim an update that did not succeed.
+
+## 10. Continuous operating rules
+
+Work in manageable research sections. When a substantial body of information has been gathered, pause expansion and complete documentation, categorization, cataloguing and audit before continuing. Do not invent background execution or schedules. Work proceeds during active authorized sessions and through explicitly configured automations only.
+
+## 11. Progress reporting
+
+Maintain a concise report containing:
+- Active research objective and status
+- Completed subjects
+- Subjects awaiting documentation
+- Subjects awaiting verification
+- Subjects awaiting audit
+- Outstanding questions
+- Foundation updates completed
+- Next research objective
+- Blockers and required user decisions
+
+Report actual completed work, not intentions. Keep foundation mapping progress separate from catalogue ingestion, verification and client validation.
+
+## 12. Governing principle
+
+Every research objective must contribute to the authoritative foundation. Every finding must have a proper place and an identifiable verification status. Every completed subject must pass a research and organizational audit. Every completed objective must establish a logical next step. Never prioritize accumulation over verification, documentation, cataloguing and maintenance.
+
+## 13. Initial operating state — 2026-12-02
+
+- Foundation architecture: eleven main subject indexes established in GitHub; these are navigation structures, not proof that subject research is complete.
+- Overall project completion: **NOT CALIBRATED**. The former 85% estimate is historical only and must not be used as a whole-game completion measure.
+- Homeland: facility-family focused audits 29/29; this is not full recipe, worker, output, timing or client validation.
+- Homeland source ingestion: AniimoTools 0/468 rows formally ingested; Aniimo Camp 0/385 rows formally ingested. The 83-row net difference has been localized by facility, but identity-level crosswalk and ingestion remain open.
+- RV upgrade costs: RV20→21 and RV21→22 Microcrystalline Ore Plate values remain DISPUTED across source families; require authoritative client evidence before selecting a value.
+- Build 4047363: version-history record; four facility-attribution corrections are cross-referenced to Homeland, with prior attributions retained as historical.
+- Notion: hub updated with links to the eleven indexes. Creating separate foundation child pages was blocked by workspace block allowance; no claim of child-page creation is made.
+- Dropbox: foundation filing index exists; protocol copy is to be added below this governance record.
+
+## 14. Immediate roadmap
+
+**Active objective — IN PROGRESS:** apply the master protocol to existing Aniimo material by inventorying repository records, mapping each to one canonical foundation/subpage/catalogue, identifying duplicates and gaps, and updating foundation navigation and progress tracking.
+
+**Next dependency-driven objectives:**
+1. Establish a master research register and record-level filing map for existing documents.
+2. Consolidate Aniimo Encyclopedia source records into canonical catalogues.
+3. Consolidate Combat source records into canonical catalogues.
+4. Reconcile Player Progression thresholds, rank gates and quest dependencies.
+5. Continue Homeland formal row ingestion, source identity crosswalk and unresolved client validation.
+6. Build the unified Items & Economy item-ID/alias catalogue.
+7. Populate remaining foundations based on missing foundational coverage.
+
+Each objective must receive explicit scope, questions, acceptance criteria, status and audit outcome before it can be marked COMPLETED.
