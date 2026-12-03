@@ -105,9 +105,9 @@ The Aniidex labels Irisalis and Somniwing as Prismana Form and states each has n
 
 The source-defined subset states 74 multi-form species and 225 total forms (74 Basic + 151 alternatives). The full Aniilog headline states 124 Aniimo and 277 forms.
 
-If the 74 multi-form species account for 225 forms and the remaining 50 species each contribute one Basic form, the implied total is 275. The 277 headline is two higher. Category counts show AniimoVerse's subset has 35 Prismana forms while AniimoPlay lists 37. This suggests two additional Prismana forms outside the 225-row subset: 225 subset +50 remaining Basic forms +2 additional Prismana forms =277.
+If the 74 multi-form species account for 225 forms and the remaining 50 species each contribute one form, the implied total is 275. The 277 headline is two higher. AniimoVerse's subset has 35 Prismana forms while AniimoPlay lists 37. Irisalis and Somniwing are Prismana-only species outside the 74-species census and are leading candidates for the 35-to-37 difference. However, both are part of the 124-species roster, so whether their Prismana-only records are counted as the species' single form or as additional form entries is unclear. Do not add them to the 50 remaining species without resolving that counting model.
 
-**Status:** CORROBORATED count-level hypothesis, exact identities UNVERIFIED. Identify the two Prismana records and confirm why they are outside the 74-species/225-form subset before treating the 277 total as reconciled. Do not silently adjust the census.
+**Status:** DISPUTED / REQUIRES REASSESSMENT. Irisalis and Somniwing are strong candidates for the Prismana count difference, but the 277 vs275 arithmetic remains unresolved until the source's base-entry and Prismana-only counting rules are established. Do not silently adjust the census.
 
 ### 5.2 AniimoPlay 265 versus AniimoVerse 277
 
