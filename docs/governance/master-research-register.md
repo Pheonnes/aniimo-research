@@ -216,3 +216,12 @@ Dropbox is the permanent narrative foundation and evidence archive. GitHub is th
 The platform governance correction and selected cross-platform synchronization have been completed and read back. The active research objective therefore remains **ANI-001 — Aniimo Encyclopedia canonical catalogue consolidation**, IN PROGRESS. Continue from the latest verified Dropbox source snapshots and GitHub structured records. The overall Aniimo foundation remains **INCOMPLETE**; no overall completion percentage is asserted.
 
 No Notion content was deleted or changed during this correction. Historical migration checkpoints remain preserved as dated evidence, not current operating instructions.
+
+
+## Post-initialization infrastructure checkpoint — 2026-12-03
+
+- Dropbox `/Aniimo Research/Research Library` recursive inventory: 197 entries (171 files, 26 folders), pagination complete. This supersedes earlier dated 108-entry snapshots for current inventory reporting.
+- Dropbox master governance protocol is present and read back at Paper revision 3. The Current Dropbox Sync Index is read back at revision 248 and records the latest platform corrections and inventory refresh.
+- GitHub repository read/write/commit access remains verified; current repository permission response includes admin, maintain, pull, push and triage.
+- TinyFish public research and browser automation are available. No browser sign-in sites are currently saved; GitHub browser sign-in setup is pending the user's sign-in/save action. This is separate from the working GitHub API connector.
+- Full Dropbox file-by-file content reconciliation and fresh repository-wide relative Markdown link audit remain open. The 197-entry inventory is not proof of content equivalence.
