@@ -143,7 +143,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
-| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 46/225 individual form rows ingested for 8 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
+| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 62/225 individual form rows ingested for 12 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
 | Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 guide base rows + 2 supplemental individual-page routes (73 directed base edges total) and 57/57 form-specific rows transcribed; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
@@ -198,3 +198,8 @@ Captured 26 individual form rows for Iris (7), Irisal (7), Scorchhowl (6) and Tu
 ## Detailed form record ingestion — batch 02 — 2026-12-02
 
 Captured 20 additional individual form rows for Cornet (5), Ignitis (5), Pawney (5) and Thornblade (5) in [Detailed Multi-Form Records — Batch 02](species-forms/detailed-multi-form-records-batch-02.md). Combined progress is 46/225 rows across 8/74 species. Exact form labels, morphology type, displayed stage, element(s), source description and source URL are preserved. Umbrabow stage omissions remain NOT STATED rather than inferred.
+
+
+## Detailed form record ingestion — batch 03 — 2026-12-02
+
+Captured 16 additional individual form rows for Blazen (4), Budclaw (4), Flamerion (4) and Flutternym (4) in [Detailed Multi-Form Records — Batch 03](species-forms/detailed-multi-form-records-batch-03.md). Combined progress is 62/225 rows across 12/74 species. Exact morphology labels, displayed stages, elements and source descriptions are preserved; Blazen Umbrabow stage remains NOT STATED.
