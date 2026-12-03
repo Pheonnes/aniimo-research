@@ -114,7 +114,7 @@ AniimoVerse reports 151 alternate forms across 20 categories; AniimoPlay reports
 - Rainfall 8 vs Rainfall 2 + Rainstorm 6 (provisional split).
 - Other category counts match.
 
-This yields **151 − 12 Umbrabow + 2 Prismana = 141**. The full-roster difference **277 − 265 = 12** also equals the Umbrabow count. This is a CORROBORATED count-level hypothesis, not a row-level proof. The two additional Prismana rows and the 12 Umbrabow identities still require exact matching.
+This yields **151 − 12 Umbrabow + 2 Prismana = 141**. The full-roster difference **277 − 265 = 12** also equals the Umbrabow count. This is an arithmetic observation, not a proven reconciliation. AniimoPlay's separate Forms Explained guide defines Umbral as a catch roll, not a form with its own page; it does not mention Umbrabow. Do not equate the labels. The 12 Umbrabow rows remain OBSERVED / SOURCE-ONLY in AniimoVerse pending authoritative validation.
 
 AniimoPlay also displays a collection progress counter of 0/261 while its headline/FAQ state 265 entries, creating a separate four-entry internal discrepancy. No explanation is established.
 
