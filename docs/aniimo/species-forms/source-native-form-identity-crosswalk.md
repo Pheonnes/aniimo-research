@@ -124,16 +124,22 @@ The category arithmetic is **151 − 12 Umbrabow + 2 Prismana = 141**, matching 
 
 See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md). Do not treat the provisional category aliases/splits as confirmed until source-native row IDs and labels are joined.
 
-## 9. Candidate additional Prismana outside the 74-species census
+## 9. Prismana-only species outside the 74-species census
 
-**Irisalis — Prismana Form** is a candidate for one of the two Prismana records counted by AniimoPlay (37) but not present in the 225-row / 74-species census (35 Prismana forms).
+Two AniimoPlay Aniidex entries are labelled **Prismana Form** and state that the Aniimo has no other forms. Both have dedicated official Aniimo Wiki form pages and are absent from the 74-species / 225-form multi-form census:
 
-- Official Aniimo Wiki form page: https://wiki.aniimo.com/item/10001/prismana-form/1000
-- AniimoVerse full Aniilog lists Irisalis as No.10001, a Legendary entry: https://www.aniimoverse.com/aniilog
-- Irisalis does not appear in the 74-species / 225-form multi-form census or its 35 Prismana category list.
-- The dedicated AniimoVerse Prismana guide lists 34 forms and does not include Irisalis; the 225-form census lists 35 and includes Sparkelf; AniimoPlay lists 37.
+| Aniimo | Official Wiki ID / page | AniimoVerse ID | AniimoPlay ID | Aniidex form field | Other forms stated | Cross-source interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Irisalis | No.10001 — https://wiki.aniimo.com/item/10001/prismana-form/1000 | No.10001 | No.013 | Prismana Form | None | Prismana-only species; candidate for one of the two entries in AniimoPlay's 37 Prismana count beyond the 35-form census |
+| Somniwing | No.030 — https://wiki.aniimo.com/item/030/prismana-form | No.030 | No.031 | Prismana Form | None | Prismana-only species; candidate for the second additional entry in AniimoPlay's 37 Prismana count |
 
-**Classification:** CONFIRMED — official wiki Prismana page exists for Irisalis. **Candidate mapping to the +2 AniimoPlay Prismana difference:** UNVERIFIED until the exact AniimoPlay variant row is exposed and the second extra Prismana record is identified. Do not treat this as a confirmed explanation of the count.
+Evidence:
+- AniimoVerse lists Irisalis as No.10001 and Somniwing as No.030: https://www.aniimoverse.com/aniilog/irisalis and https://www.aniimoverse.com/aniilog/somniwing
+- AniimoPlay lists Irisalis as No.013 and Somniwing as No.031, and labels each “Prismana Form” with no other forms: https://aniimoplay.com/aniidex/irisalis and https://aniimoplay.com/aniidex/somniwing
+- Official Aniimo Wiki has dedicated pages for both forms (URLs above).
+- Neither species appears in the 74-species / 225-form multi-form census. The dedicated AniimoVerse Prismana guide lists 34 variants and omits both; the 225-form census lists 35 and includes Sparkelf; AniimoPlay lists 37.
+
+**Classification:** CONFIRMED — official wiki form pages exist for both; OBSERVED — AniimoPlay pages identify them as each species' only form. **Count mapping:** CORROBORATED candidate that Irisalis and Somniwing account for the two-entry difference between 35 and 37 Prismana counts; exact inclusion in AniimoPlay's 141 variant total is not exposed in a row-level export. Numeric IDs are source-native and must not be merged across sources without a namespace mapping: Irisalis 10001 vs 013; Somniwing 030 vs 031.
 
 ## 10. Completion gate
 
