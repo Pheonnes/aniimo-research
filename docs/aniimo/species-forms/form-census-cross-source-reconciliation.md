@@ -1,7 +1,7 @@
 # Form Census & Cross-Source Reconciliation — AniimoVerse / AniimoGuide / Historical Snapshots
 
 **Parent:** Aniimo Encyclopedia → Species & Forms → Form Census & Cross-Source Reconciliation  
-**Status:** DOCUMENTATION IN PROGRESS  
+**Status:** AUDIT IN PROGRESS  
 **Evidence class:** OBSERVED — secondary-source snapshot comparison; no universal publisher-certified count established.  
 **Retrieved:** 2026-12-02
 
@@ -11,14 +11,7 @@ This record reconciles published form and Aniimo-entry totals without assuming t
 
 ## Source snapshot matrix
 
-| Source | Snapshot / update date | Creature / species count | Form / alternate count | Displayed total | Scope and caveat |
-|---|---|---:|---:|---:|---|
-| AniimoVerse Aniilog | Current page retrieved 2026-12-02 | 124 Aniimo entries | 277 forms (source headline) | 124 entries | The page shows “124 Aniimo / 277 forms / 9 elements / 605 skills”. It does not define in the headline whether 277 includes basic forms, temporary transformations or other special records. Do not silently convert it to “153 alternate forms”. |
-| AniimoVerse Regional Forms guide | Updated 2026-09-19 | 74 multi-form species | 225 forms = 74 Basic + 151 alternatives | 225 within the multi-form subset | Explicitly a subset of 74 multi-form species and 20 alternate form types; the guide tells readers to browse the Aniilog for additional forms. Not a full-roster total. |
-| AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries (124 + 141) | Explicitly states all 124 numbered Aniimo plus 141 alternate forms. Page separately displays a “Missing only Regional & Prismana forms” list of 126 entries; do not confuse that filtered display with total roster count. |
-| Cozy Game Guides | Updated 2026-10-30 | 118 Aniimo | 252 forms total; page describes 104 regional + 30 Prismana forms | 252 | Older official-wiki snapshot; its 118 roster and 252-form scope differ from later 124-entry datasets. |
-| AniimoTools | Snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 implied | Explicitly says it is an official-source snapshot, not a live roster. Preserve as historical, not current. |
-| Aniilog.gg | Current page retrieved 2026-12-02 | 126 creatures | 261 forms | 126 creatures | Community tracker; its own 48-family / 261-form headline differs from the AniimoVerse and AniimoGuide snapshots. Treat as an additional community dataset, not a replacement. |
+The full dated comparison is maintained in [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md). It includes AniimoVerse 74/225 subset and 124/277 full Aniilog headline; AniimoPlay 124 +141 =265 (2026-11-02); CozyGameGuides 118 +134 =252 (2026-10-30); AniimoWiki 86+120 historical snapshot and 224-entry collection tracker; AniimoWiki form sweep 57 species /130 additional forms; AniimoGG 118 Basic +12 Prismana; AniimoGame.wiki 100+123; AniimoTools 86+120; Aniilog.gg 126/261; and Aniimo FR's regional-only 53 species. Source populations and snapshot dates differ; do not compare raw totals without the matrix's scope notes.
 
 ## Directly comparable differences
 
@@ -128,11 +121,11 @@ Do not match forms by name alone when the same morphology label occurs on multip
 - AniimoGuide Aniidex: 124 numbered Aniimo + 141 alternate-form entries = 265.
 - Cross-source gap: 12 between the two full-roster headline totals; unresolved.
 - Unreleased client portrait assets: 16 species + 17 alternate-form portraits, separately tracked.
-- Form-level row reconciliation: NOT STARTED as a complete 277-row / 265-row join; the [Multi-Form Species & Morphology Census](multi-form-species-and-morphology-census.md) now captures 74 multi-form species / 225 records / 151 alternatives / 20 morphology types as an aggregate baseline.
+- Internal census identity/count audit: PASS — 225/225 rows joined to 74/74 species, zero duplicates, zero missing/extra species and zero per-species count mismatches. Cross-source row-level reconciliation remains AUDIT IN PROGRESS; see [Detailed Multi-Form Catalogue Audit](detailed-multi-form-catalogue-audit-2026-12-02.md) and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
 
 ## Outstanding work
 
-- Individual form ingestion has reached 225/225 multi-form subset rows across 74/74 species: [Batch 01](detailed-multi-form-records-batch-01.md) covers Iris, Irisal, Scorchhowl and Turbo; [Batch 02](detailed-multi-form-records-batch-02.md) covers Cornet, Ignitis, Pawney and Thornblade; [Batch 03](detailed-multi-form-records-batch-03.md) covers Blazen, Budclaw, Flamerion and Flutternym; [Batch 04](detailed-multi-form-records-batch-04.md) covers Glacy, Gracewing, Hexxin and Luminelle; [Batch 05](detailed-multi-form-records-batch-05.md) covers Nimbi, Pomawk, Pomegg and Sherro; [Batch 06](detailed-multi-form-records-batch-06.md) covers Shrubclaw, Sparki, Stellarys and Chirpi. Remaining: 50 species / 116 aggregate form rows. Next obtain/export all 277 AniimoVerse form rows and preserve source-native form IDs and parent Aniimo IDs.
+- Individual form ingestion is DOCUMENTATION COMPLETE at 225/225 subset rows across 74/74 species; the internal census identity/count audit passes. All 18 batch documents are indexed in the [Species & Forms catalogue](README.md). The next active work is exact source-native matching against the 224-entry collection tracker, 141 alternate-form list and 277-form AniimoVerse inventory.
 - Obtain/export all 141 AniimoGuide alternate-form rows and 124 numbered entries.
 - Match the two sources by parent Aniimo identity + form type, then identify the 12-record headline gap.
 - Determine whether Fennelun and Soleon are counted as forms, combat transformations or special records by each source.
