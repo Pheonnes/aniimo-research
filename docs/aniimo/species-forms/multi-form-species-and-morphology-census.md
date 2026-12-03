@@ -13,17 +13,86 @@ AniimoVerse's Regional Forms guide reports 74 species with more than one catalog
 
 ## Multi-form species census
 
-| Forms per species | Species | Count |
-|---:|---|---:|
-| 7 | Iris, Irisal | 2 |
-| 6 | Scorchhowl, Turbo | 2 |
-| 5 | Cornet, Ignitis, Pawney, Thornblade | 4 |
-| 4 | Blazen, Budclaw, Flamerion, Flutternym, Glacy, Gracewing, Hexxin, Luminelle, Nimbi, Pomawk, Pomegg, Sherro, Shrubclaw, Sparki, Stellarys | 15 |
-| 3 | Chirpi, Emberpup, Flameruff, Glameep, Glynsera, Helmut, Jabster, Jeburst, Magmarex, Panpanta, Pranky, Rookey, Skippy, Tromber, Tubster, Waleetle, Wisptis | 17 |
-| 2 | Baleetle, Bolty, Bonesky, Bouldus, Budsquire, Coraliz, Dewlop, Dewple, Ekrim, Fenmane, Fenrier, Fulmintis, Gachapus, Grizbo, Helgon, Helmwhelp, Hummin, Hypnyto, Infergon, Inferlupa, Jawling, Jeglid, Melloblum, Piopiota, Popota, Pouchwisp, Reefish, Royalby, Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin, Whirlbite | 34 |
-| **Total** | **74 species** | **74** |
+The 74 species are listed individually below, sorted by form count (descending) and then name.
 
-The species rows above sum to 225 total form records when multiplied by their listed forms-per-species counts. This is a source-transcribed aggregate; individual form names and source-native form IDs remain to be ingested separately.
+| # | Aniimo species | Total catalogued forms |
+|---:|---|---:|
+| 1 | Iris | 7 |
+| 2 | Irisal | 7 |
+| 3 | Scorchhowl | 6 |
+| 4 | Turbo | 6 |
+| 5 | Cornet | 5 |
+| 6 | Ignitis | 5 |
+| 7 | Pawney | 5 |
+| 8 | Thornblade | 5 |
+| 9 | Blazen | 4 |
+| 10 | Budclaw | 4 |
+| 11 | Flamerion | 4 |
+| 12 | Flutternym | 4 |
+| 13 | Glacy | 4 |
+| 14 | Gracewing | 4 |
+| 15 | Hexxin | 4 |
+| 16 | Luminelle | 4 |
+| 17 | Nimbi | 4 |
+| 18 | Pomawk | 4 |
+| 19 | Pomegg | 4 |
+| 20 | Sherro | 4 |
+| 21 | Shrubclaw | 4 |
+| 22 | Sparki | 4 |
+| 23 | Stellarys | 4 |
+| 24 | Chirpi | 3 |
+| 25 | Emberpup | 3 |
+| 26 | Flameruff | 3 |
+| 27 | Glameep | 3 |
+| 28 | Glynsera | 3 |
+| 29 | Helmut | 3 |
+| 30 | Jabster | 3 |
+| 31 | Jeburst | 3 |
+| 32 | Magmarex | 3 |
+| 33 | Panpanta | 3 |
+| 34 | Pranky | 3 |
+| 35 | Rookey | 3 |
+| 36 | Skippy | 3 |
+| 37 | Tromber | 3 |
+| 38 | Tubster | 3 |
+| 39 | Waleetle | 3 |
+| 40 | Wisptis | 3 |
+| 41 | Baleetle | 2 |
+| 42 | Bolty | 2 |
+| 43 | Bonesky | 2 |
+| 44 | Bouldus | 2 |
+| 45 | Budsquire | 2 |
+| 46 | Coraliz | 2 |
+| 47 | Dewlop | 2 |
+| 48 | Dewple | 2 |
+| 49 | Ekrim | 2 |
+| 50 | Fenmane | 2 |
+| 51 | Fenrier | 2 |
+| 52 | Fulmintis | 2 |
+| 53 | Gachapus | 2 |
+| 54 | Grizbo | 2 |
+| 55 | Helgon | 2 |
+| 56 | Helmwhelp | 2 |
+| 57 | Hummin | 2 |
+| 58 | Hypnyto | 2 |
+| 59 | Infergon | 2 |
+| 60 | Inferlupa | 2 |
+| 61 | Jawling | 2 |
+| 62 | Jeglid | 2 |
+| 63 | Melloblum | 2 |
+| 64 | Piopiota | 2 |
+| 65 | Popota | 2 |
+| 66 | Pouchwisp | 2 |
+| 67 | Reefish | 2 |
+| 68 | Royalby | 2 |
+| 69 | Scrubbit | 2 |
+| 70 | Sparkelf | 2 |
+| 71 | Sugartini | 2 |
+| 72 | Susuta | 2 |
+| 73 | Tuckin | 2 |
+| 74 | Whirlbite | 2 |
+
+The species rows sum to 225 total form records when their counts are added. This is a source-transcribed aggregate; individual form names and source-native form IDs remain to be ingested separately.
 
 ## Alternate-form type census
 
