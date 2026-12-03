@@ -43,3 +43,5 @@ A species or form record is not complete until its source-native ID, parent rela
 - [Detailed Multi-Form Records — Batch 05](detailed-multi-form-records-batch-05.md) — 16 individual form rows for Nimbi, Pomawk, Pomegg and Sherro; combined detailed progress 94/225 rows across 20/74 species. Preserves source entry numbers and the exact “Sea of Flowers Form” label for Pomegg.
 
 - [Detailed Multi-Form Records — Batch 06](detailed-multi-form-records-batch-06.md) — 15 individual form rows for Shrubclaw, Sparki, Stellarys and Chirpi; cumulative detailed progress 109/225 rows across 24/74 species. Includes cross-source morphology/evolution count scope notes and a Sparki source-page navigation denominator anomaly.
+
+- [Detailed Multi-Form Records — Batch 07](detailed-multi-form-records-batch-07.md) — 12 individual form rows for Emberpup, Flameruff, Glameep and Glynsera; cumulative detailed progress 121/225 rows across 28/74 species. Preserves Whisperwake No.010 and the unresolved Timberline/Mountain Woods taxonomy difference.
