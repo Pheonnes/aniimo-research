@@ -1,0 +1,114 @@
+# Form Census & Cross-Source Reconciliation — AniimoVerse / AniimoGuide / Historical Snapshots
+
+**Parent:** Aniimo Encyclopedia → Species & Forms → Form Census & Cross-Source Reconciliation  
+**Status:** DOCUMENTATION IN PROGRESS  
+**Evidence class:** OBSERVED — secondary-source snapshot comparison; no universal publisher-certified count established.  
+**Retrieved:** 2026-12-02
+
+## Purpose
+
+This record reconciles published form and Aniimo-entry totals without assuming that “Aniimo”, “form”, “alternate form”, “Aniidex entry”, “regional form” and “portrait-only client asset” share one denominator. Counts must be compared only after their scope, inclusion rules and snapshot date are explicit.
+
+## Source snapshot matrix
+
+| Source | Snapshot / update date | Creature / species count | Form / alternate count | Displayed total | Scope and caveat |
+|---|---|---:|---:|---:|---|
+| AniimoVerse Aniilog | Current page retrieved 2026-12-02 | 124 Aniimo entries | 277 forms (source headline) | 124 entries | The page shows “124 Aniimo / 277 forms / 9 elements / 605 skills”. It does not define in the headline whether 277 includes basic forms, temporary transformations or other special records. Do not silently convert it to “153 alternate forms”. |
+| AniimoVerse Regional Forms guide | Updated 2026-09-19 | 74 multi-form species | 225 forms = 74 Basic + 151 alternatives | 225 within the multi-form subset | Explicitly a subset of 74 multi-form species and 20 alternate form types; the guide tells readers to browse the Aniilog for additional forms. Not a full-roster total. |
+| AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries (124 + 141) | Explicitly states all 124 numbered Aniimo plus 141 alternate forms. Page separately displays a “Missing only Regional & Prismana forms” list of 126 entries; do not confuse that filtered display with total roster count. |
+| Cozy Game Guides | Updated 2026-10-30 | 118 Aniimo | 252 forms total; page describes 104 regional + 30 Prismana forms | 252 | Older official-wiki snapshot; its 118 roster and 252-form scope differ from later 124-entry datasets. |
+| AniimoTools | Snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 implied | Explicitly says it is an official-source snapshot, not a live roster. Preserve as historical, not current. |
+| Aniilog.gg | Current page retrieved 2026-12-02 | 126 creatures | 261 forms | 126 creatures | Community tracker; its own 48-family / 261-form headline differs from the AniimoVerse and AniimoGuide snapshots. Treat as an additional community dataset, not a replacement. |
+
+## Directly comparable differences
+
+### AniimoVerse 277 vs AniimoGuide 265
+
+- AniimoVerse's current Aniilog headline: 277 forms.
+- AniimoGuide's 2 November Aniidex: 124 numbered Aniimo + 141 regional, Prismana and combat forms = 265 entries.
+- Headline difference: **12 records**.
+- The source pages do not provide a shared row-level export or a common inclusion schema in the cited snapshots. The 12-record difference is therefore UNRESOLVED, not evidence that either source is wrong.
+- Potential causes to test include different retained/historical forms, special combat transformations, additional morphology categories, duplicate or alias handling, and page-update timing. These are hypotheses only and must not be assigned to specific rows without a crosswalk.
+
+### AniimoVerse 225 multi-form subset vs full-roster totals
+
+- The 225 figure is explicitly 74 Basic forms plus 151 alternatives across 20 alternate form types.
+- It covers 74 multi-form species, not every numbered Aniimo.
+- It should not be compared directly with 265 or 277 as though all three were full-roster totals.
+- The 74 multi-form species count and the 151 alternatives are useful subset denominators for building the detailed form register.
+
+### Historical snapshots
+
+- Cozy Game Guides' 118 / 252 snapshot (2026-10-30) and AniimoTools' 86 / 120 snapshot (2026-09-16) remain useful historical baselines.
+- They must not overwrite current 124-entry or 277-form source observations.
+- The older 118 / 252 and 86 / 120 figures may reflect earlier roster coverage, different source extraction dates or scope differences. Their exact deltas require row-level reconciliation.
+
+## Unreleased / portrait-only client assets
+
+AniimoVerse's current Aniilog page separately reports 16 species and 17 alternate forms with finished compendium portraits in client files but no journal record attached, with no stats, skills or spawn data. These are not to be merged into the 124 released/source-listed Aniimo or the 277 current form headline unless the source demonstrates they are included in that count.
+
+Maintain separate classifications:
+- RELEASED / CURRENTLY LISTED — present in the source's regular Aniilog roster.
+- SPECIAL OUT-OF-DEX — Lunara and Helion starter records, tracked separately from the ordinary numbered roster.
+- PORTRAIT-ONLY / UNRELEASED — source-reported client asset with no journal record and no gameplay data.
+- HISTORICAL / RETAINED — older or removed forms kept for provenance.
+- TEMPORARY COMBAT TRANSFORMATION — e.g. Fennelun and Soleon, not permanent species evolutions.
+- FORM VARIANT — morphology of an existing Aniimo identity, not a new species or family.
+
+The 16 + 17 portrait-only counts are secondary-source observations. They are not proof that all assets are currently accessible or scheduled for release.
+
+## Reconciliation model
+
+Use separate identifiers and counts for:
+1. Canonical Aniimo identity (source-native number / namespace).
+2. Evolutionary family key.
+3. Form record (form type + source-native form identifier, where available).
+4. Temporary transformation / combat state.
+5. Unreleased portrait-only asset.
+6. Historical or retained form.
+
+Each form record should preserve:
+- Source and source-native ID.
+- Parent Aniimo identity.
+- Form display label and source taxonomy.
+- Element / stat / skill differences, if documented.
+- Acquisition and availability status.
+- Whether it is an evolution target, a mutable form, a temporary transformation or portrait-only.
+- Snapshot date, build/version if known, evidence class and confidence.
+- Cross-source match status: EXACT MATCH, PROBABLE MATCH, NAME MATCH ONLY, CONFLICT, SOURCE-ONLY, UNMATCHED.
+
+Do not match forms by name alone when the same morphology label occurs on multiple species. Match by parent identity + form type + element/stat/skill signature + source-native identifier where available.
+
+## Current working baseline
+
+- AniimoVerse current Aniilog: 124 source-listed Aniimo entries and 277 headline forms.
+- AniimoVerse regional-form guide: 74 multi-form species and 225 form records in that subset (74 Basic + 151 alternatives).
+- AniimoGuide Aniidex: 124 numbered Aniimo + 141 alternate-form entries = 265.
+- Cross-source gap: 12 between the two full-roster headline totals; unresolved.
+- Unreleased client portrait assets: 16 species + 17 alternate-form portraits, separately tracked.
+- Form-level row reconciliation: NOT STARTED as a complete 277-row / 265-row join; this document establishes the count and schema baseline only.
+
+## Outstanding work
+
+- Obtain/export all 277 AniimoVerse form rows and preserve source-native form IDs and parent Aniimo IDs.
+- Obtain/export all 141 AniimoGuide alternate-form rows and 124 numbered entries.
+- Match the two sources by parent Aniimo identity + form type, then identify the 12-record headline gap.
+- Determine whether Fennelun and Soleon are counted as forms, combat transformations or special records by each source.
+- Compare AniimoVerse's 151 alternatives across 20 types against AniimoGuide's 141 alternate forms; do not assume all 10/12 differences have the same cause.
+- Reconcile the 225-form subset against the 277 total and document the 52-record scope difference without treating it as a direct error.
+- Capture the 16 portrait-only species and 17 portrait-only forms into a separate unreleased asset register.
+- Reconcile the historical 252-form and 206-implied-form snapshots against later records.
+- Independently validate the released/obtainable status of each record against the current client and official index.
+
+## Completion gate
+
+The form census is not complete until the 277 AniimoVerse headline and 265 AniimoGuide entries are row-level matched or explicitly dispositioned; all 12 headline-gap records are explained or retained as UNRESOLVED; the 225 multi-form subset and historical snapshots are mapped to their parent identities; and portrait-only / temporary / historical records are segregated from released form records.
+
+## Sources
+
+- AniimoVerse Aniilog: https://www.aniimoverse.com/aniilog
+- AniimoVerse Regional Forms guide (2026-09-19): https://www.aniimoverse.com/guides/regional-forms
+- AniimoGuide Aniidex (2026-11-02): https://aniimoguide.com/aniidex
+- Cozy Game Guides Aniilog snapshot (2026-10-30): https://cozygameguides.com/aniimo/aniilog/
+- AniimoTools official-source snapshot (2026-09-16): https://aniimotools.com/aniimo/
+- Aniilog.gg community tracker: https://aniilog.gg/aniimo/
