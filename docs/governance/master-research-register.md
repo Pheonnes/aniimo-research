@@ -3,7 +3,8 @@
 **Governance:** [Master Research, Documentation & Knowledge Management Protocol](master-research-documentation-knowledge-management-protocol.md)  
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
-**Active objective count:** 1
+**Active objective count:** 1  
+**Filing inventory:** 115 tracked files enumerated; content-level audit in progress
 
 ## Active objective
 
@@ -22,6 +23,15 @@
 | HOM-002 | Resolve RV20→21 and RV21→22 Microcrystalline Ore Plate cost dispute | BLOCKED | Requires authoritative current-client upgrade evidence or definitive primary data. Do not select a disputed value without it. |
 | ECO-001 | Build unified Items & Economy item-ID/alias catalogue | QUEUED | Cross-link Aniimo and Homeland material records; preserve aliases and source-specific identifiers. |
 | BASE-001 | Populate remaining foundations: Game & World, Capture & Collection, Multiplayer & Social, Activities & Endgame, Narrative & Quests | QUEUED | Dependency-driven scopes and source registers to be defined when each becomes active. |
+
+## GOV-001 inventory checkpoint — 2026-12-02
+
+- GitHub recursive tree enumerated 115 tracked files (including repository support files); exact paths are catalogued in the [Research Record Filing Map](research-record-filing-map.md).
+- Existing paths were retained; no bulk moves or destructive deletions performed.
+- Added canonical [Homeland → RV Progression → Unverified & Disputed Findings](../homeland/rv-progression/unverified-disputed/README.md) subpage.
+- RV20→21 / RV21→22 plate-cost report is now canonically filed there and remains DISPUTED. Its former path is a backward-compatible navigation pointer.
+- Initial path-to-foundation assignments are recorded. Full content-level evidence re-rating, duplicate/alias checks, cross-link audit and remaining foundation gap review are still outstanding.
+- GOV-001 remains IN PROGRESS; this inventory checkpoint does not meet its completion gate.
 
 ## Current branch-level evidence and status
 
@@ -49,3 +59,4 @@
 ## Update log
 
 - 2026-12-02: Established master protocol and initial controlled roadmap. Set overall completion to NOT CALIBRATED. Recorded known Homeland ingestion and RV cost blockers.
+- 2026-12-02: Enumerated 115 tracked GitHub files and created the Research Record Filing Map. Added the Homeland RV Unverified & Disputed Findings subpage; RV plate-cost conflict remains DISPUTED. GOV-001 remains IN PROGRESS pending content-level audit and cross-link/duplicate review.
