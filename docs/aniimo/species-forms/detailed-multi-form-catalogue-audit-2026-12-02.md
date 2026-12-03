@@ -127,7 +127,7 @@ Prismana counts differ across three source pages:
 - AniimoVerse dedicated Prismana guide, updated 2026-09-23: 34 forms; its named list omits Sparkelf.
 - AniimoPlay Aniidex, updated 2026-11-02: 37 Prismana forms.
 
-The official Aniimo Wiki has a dedicated Irisalis Prismana page (No.10001), and the full AniimoVerse Aniilog lists Irisalis as a special/Legendary entry; Irisalis is absent from the 74-species/225-form census. It is a candidate for one of the two additional Prismana records in AniimoPlay's 37, but exact inclusion is UNVERIFIED. The second additional record remains unidentified. The source matrix and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) preserve this as an unresolved row-identity question.
+The official Aniimo Wiki has dedicated Prismana pages for Irisalis (No.10001) and Somniwing (No.030). AniimoPlay labels each species' only form as Prismana Form, and neither is in the 74-species/225-form census. They are the two leading candidates for the 35-to-37 Prismana difference; exact inclusion in the 141 variant total and base-entry counting treatment remain UNVERIFIED. AniimoPlay IDs differ (Irisalis No.013; Somniwing No.031). The source matrix and [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) preserve this as an unresolved row-identity question.
 
 ## 9. Status and next objective
 
