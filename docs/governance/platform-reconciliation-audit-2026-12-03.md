@@ -71,3 +71,16 @@ The next work should continue ANI-001 from the canonical GitHub records, use Dro
 ## 7. Post-audit artifact inventory refresh — 2026-12-03
 
 After the Dropbox Paper audit record itself was created in the Version History folder, a fresh recursive listing returned **108 entries: 83 files and 25 folders**. Pagination was complete. This supersedes the pre-audit-artifact snapshot of 107 entries (82 files and 25 folders) recorded in Section 2. The project root remains unchanged and contains only `Research Library`.
+
+
+## 8. Current platform authority and Notion retirement correction — 2026-12-03
+
+The current authoritative platform map supersedes earlier migration-status wording in Sections 5–7. Dropbox `/Aniimo Research/Research Library` is the permanent Aniimo knowledge foundation and evidence archive. GitHub `Pheonnes/aniimo-research` is the structured-data and technical-artifact repository. Notion is RETIRED and excluded from all active research, browsing, editing, synchronization and dependency workflows.
+
+Earlier statements that Notion retirement was BLOCKED describe the migration checkpoint at the time they were recorded. They are retained as historical audit evidence and must not be interpreted as a current instruction to resume Notion access. Historical Notion-derived source snapshots already preserved in Dropbox remain archival material; their presence does not make Notion active or prove every legacy page was migrated with full content equivalence.
+
+The remaining migration-quality question is limited to whether all useful legacy content, relationships, attachments and provenance have been preserved in Dropbox. This can be audited using the already-preserved Dropbox snapshots without reopening or relying on Notion. No deletion of Notion data is authorized or claimed by this correction.
+
+**Current operational status:** Dropbox authenticated/readable; GitHub authenticated/read/write; Notion retired; TinyFish available with authenticated website sessions conditional on website authorization. The Aniimo foundation remains INCOMPLETE. The 85% figure is historical only and is not a current completion measure.
+
+**Verification boundary:** This audit correction updates platform governance and active synchronization instructions. It does not certify full content equivalence of all 83+ Dropbox files, complete recursive repository inventory, or completion of ANI-001 / HPF-1A / HPF-1B.
