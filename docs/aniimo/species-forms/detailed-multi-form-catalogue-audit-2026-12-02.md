@@ -91,8 +91,8 @@ Batches 12 and 13 were clarified as capture-queue batches rather than consecutiv
 The census join passes, but the broader catalogue is not yet complete. Remaining work:
 
 1. Join the 225 records against AniimoWiki's 224-entry collection tracker by exact parent/form identity.
-2. Join against AniimoGuide's 141 alternate-form list, preserving the distinction between alternate forms and other morphology categories.
-3. Reconcile the 225-row subset against AniimoVerse's 277-form headline and identify the additional 52 forms or scope differences.
+2. Join against AniimoPlay/AniimoGuide's 141 alternate-form list, preserving the distinction between alternate forms and other morphology categories.
+3. Reconcile the 225-row subset against AniimoVerse's 277-form headline; first resolve the count arithmetic and snapshot scope recorded in the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md).
 4. Investigate seven individual Aniilog pages showing /98 navigation while the landing page advertises 124 entries (Sparki, Pranky, Grizbo, Helgon, Helmwhelp, Reefish, Sparkelf).
 5. Resolve known collection-tracker omissions and source-specific naming differences (e.g. Timberline/Mountain Woods, Waterfall forms, Rainfall/Nighttime/Prismana coverage).
 6. Assign stable project form keys and record source-native IDs/namespace prefixes where available.
@@ -111,4 +111,4 @@ An official Aniimo update notice dated 2026-10-27 (for the 2026-10-29 update) na
 
 **Overall ANI-001 — Aniimo Encyclopedia canonical catalogues:** IN PROGRESS.
 
-The next objective is a source-native identity crosswalk that joins each parent/form pair to the 224 tracker, the 141 alternate-form list and the full 277-form inventory without conflating regional, weather, Prismana, Umbrabow or other categories. Only after this join and discrepancy review can the 225-row subset be considered fully audited.
+The next objective is a source-native identity crosswalk that joins each parent/form pair to the 224 tracker, AniimoPlay's 141 alternate-form list and the full 277-form inventory. Use the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) to preserve the different source populations and count arithmetic before matching rows. Only after this join and discrepancy review can the 225-row subset be considered fully audited.
