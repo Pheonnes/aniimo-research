@@ -12,7 +12,8 @@ Lumin, Gamma and Nova stage labels; evolution family relationships; evolution pr
 - [Base-Form Evolution Requirements Register](base-form-evolution-requirements-register.md) — DOCUMENTATION IN PROGRESS; 71/71 guide rows transcribed plus 2 additional individual-page routes in a separate discrepancy ledger
 - Evolution prerequisite/material catalogue — DOCUMENTATION IN PROGRESS; source route transcription exists, structured requirement dimensions and client validation pending
 - Stage label and source-code crosswalk — NOT STARTED
-- Form-change conditions — NOT STARTED
+- [Prismana Form-Change System](prismana-form-change-system.md) — DOCUMENTATION IN PROGRESS; official 2026-10-27 announcement captured for Orb eligibility, retained Acquired Potential/Mutation/Personality, and named Prismana releases; item IDs, costs, acquisition and current-client validation pending
+- Form-change conditions catalogue — IN PROGRESS; system-level official baseline captured, per-species eligibility and costs remain open
 - Stat-growth and level-scaling model — NOT STARTED
 - Mutable-state register (Potential, Sparkling, Umbral etc.) — NOT STARTED
 
