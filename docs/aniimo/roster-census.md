@@ -117,3 +117,21 @@ The AniimoVerse chart's any-element census reports counts by element that includ
 - [AniimoVerse Game Data](https://www.aniimoverse.com/database) — 124 / 355 / 5,554; 72 traits; page states rechecked 2026-08-26.
 - [AniimoVerse Type Chart](https://www.aniimoverse.com/type-chart) — 81 matchups; chart page verified 2026-08-10.
 - [Cozy Game Guides Aniilog](https://cozygameguides.com/aniimo/aniilog/) — 118 / 252; updated 2026-10-30.
+
+
+## Current source recheck — 2026-12-02
+
+The AniimoVerse Aniilog page currently advertises 124 Aniimo, 277 forms, 9 elements and 605 skills. Its tier-board page, updated 1 Dec 2026, independently describes 277 votable forms representing 124 Aniimo. This supports treating 124/277 as a current AniimoVerse index scope, but it does not settle whether 277 means all form listings inclusive of base forms or a count of alternate forms. The separate AniimoVerse Game Data landing page still reports 355 skills (282 Combat, 53 Ultimate, 20 Innate) and says it was rechecked 26 Aug 2026. The 605 vs 355 skill discrepancy remains unresolved.
+
+Aniimo Play's Aniidex continues to state 124 numbered entries plus 141 regional/Prismana/combat forms = 265 entries, updated 2 Nov 2026. This is not arithmetically reconcilable with AniimoVerse's 277 without row-level inclusion and identity matching. Keep both as source-specific observations.
+
+Newly checked comparison: Aniimo.run explicitly describes 98 base /235 all-form records as a stored reference snapshot, and includes client-file portraits whose availability is unconfirmed. This is not a live release roster and must not be used to subtract or challenge the current 124-family baseline.
+
+### Updated source references
+- AniimoVerse Aniilog (current crawl, 2026-12-02): https://www.aniimoverse.com/aniilog — 124 /277 /9 /605.
+- AniimoVerse tier board (updated 2026-12-01): https://www.aniimoverse.com/tier-list — 277 votable forms across 124 Aniimo.
+- AniimoVerse Game Data (rechecked 2026-08-26): https://www.aniimoverse.com/database — 124 /355 /5,554; 72 traits.
+- Aniimo Play Aniidex (updated 2026-11-02): https://aniimoplay.com/aniidex — 124 numbered +141 alternate =265 entries.
+- Aniimo.run stored reference: https://aniimo.run/aniimo — 98 base /235 all forms; availability of client-file portraits unconfirmed.
+
+**Disposition:** source count claims remain CORROBORATED as reports of what each index displays, but the universal roster/form total and skill total remain DISPUTED/UNKNOWN pending row-level reconciliation. Do not mark the canonical census complete.
