@@ -385,3 +385,11 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - The 225-row source-census transcription subtask is DOCUMENTATION COMPLETE. Cross-source identity reconciliation is AUDIT IN PROGRESS; overall ANI-001 remains IN PROGRESS.
 - Expected repository inventory: 155 tracked files / 153 Markdown files, derived from prior 139/137 checkpoint plus fifteen batch files and one audit report. Full recursive tree refresh and repository-wide link audit remain pending.
 - Dropbox audit report copy and index update pending; Notion remains UNSYNCED due workspace block limit.
+
+
+## Official Prismana system evidence — 2026-12-02
+
+- Added [Prismana Form-Change System](../aniimo/evolution-growth/prismana-form-change-system.md), documenting the official 2026-10-27 update notice: four season-exclusive Prismana forms, four regional Prismana forms, Hypnyto/Prismana Hypnyto, Prismana Ekrim, general Orb eligibility expansion, retained Acquired Potential/Mutation/Personality and Whisperwake Isles-specific Orb.
+- Updated Evolution & Growth navigation and ANI-001 cross-source reconciliation. Evidence is OFFICIALLY ANNOUNCED; current-client implementation, item IDs/costs and current availability remain open.
+- Expected repository inventory: 156 tracked files / 154 Markdown files. Full recursive tree refresh and repository-wide link audit remain pending.
+- Dropbox synchronization pending; Notion remains UNSYNCED due the workspace block limit.
