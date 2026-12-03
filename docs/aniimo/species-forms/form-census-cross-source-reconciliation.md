@@ -166,3 +166,8 @@ The 18 detailed form batches were parsed and joined against the 74-species censu
 ## Source-scope matrix
 
 The count sources use different populations and snapshot dates. See the [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) for a structured comparison of AniimoVerse 225/277, AniimoPlay 265, AniimoWiki 206/224, CozyGameGuides 252, AniimoGG 130, AniimoGame.wiki 223 and Aniimo FR's regional-only 53 species. The matrix records the 2-record arithmetic difference between the 225-row subset + 50 remaining Basic species (275) and the 277 headline, and the 12-record difference between AniimoPlay's 265 and AniimoVerse's 277. Both remain unresolved; no count is silently normalized.
+
+
+## Initial source-native identity crosswalk — official Prismana sample — 2026-12-02
+
+See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md). Ten officially named Prismana forms were compared against the AniimoWiki collection tracker and AniimoPlay Aniidex. Nine of ten exact Prismana entries are visible in the tracker; Pouchwisp Prismana is absent while Pouchwisp Basic is present. AniimoPlay's visible list supplies parent identity but not exact Prismana variant labels for this sample. This is a targeted sample only; the full 225-row join remains AUDIT IN PROGRESS.
