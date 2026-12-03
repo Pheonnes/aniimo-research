@@ -1,0 +1,135 @@
+# ANI-001 — Aniimo Encyclopedia Catalogue Consolidation Plan
+
+**Parent:** Aniimo Foundation → Aniimo Encyclopedia  
+**Objective status:** IN PROGRESS  
+**Opened:** 2026-12-02  
+**Dependency:** GOV-001 completed; repository filing and relative-link audit passed.  
+**Overall Aniimo foundation completion:** NOT CALIBRATED.
+
+## Objective
+
+Build canonical, source-aware Aniimo Encyclopedia catalogues that distinguish family identity, numbered roster entries, forms, evolution stages, mutable states, skills, learner associations, traits, attributes and acquisition records. No source counter is accepted as a universal total until its scope and row identities are reconciled.
+
+## Canonical subpage structure
+
+### 1. Species & Forms
+
+**Canonical catalogues**
+- Species/family master register — one record per verified evolutionary family/lineage.
+- Numbered Aniilog entry register — one record per source-native numbered entry, preserving gaps and source IDs.
+- Form master register — one record per separately indexed form.
+- Form-to-family crosswalk — source-native ID, family parent, stage, form class and aliases.
+- Alias/duplicate identity register.
+- Unreleased/client-file discovery register — separate from released/obtainable records.
+
+**Current research cautions**
+- AniimoVerse currently displays 124 Aniimo and 277 forms; its list includes ordinary numbered entries, Whisperwake entries and special numbered IDs. The 124 count must not automatically be called 124 evolutionary families.
+- Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 regional/Prismana/combat forms, for 265 indexed entries. Row-level identity matching remains necessary.
+- AniimoVerse separately lists 16 species and 17 alternate-form compendium portraits without journal records, and four additional Prismana records. These are source-specific client-file/discovery claims, not proof of release or obtainability.
+- The source page's visible list and total counters must be captured separately; do not infer missing entries from numeric gaps.
+
+### 2. Attributes & Types
+
+**Canonical catalogues**
+- Form-level element/type register, including dual typing.
+- Form-level six-stat register with exact UI labels and raw source keys.
+- Combat role register, distinct from element and stage.
+- Stat/role/element alias dictionary.
+- Missing, conflicting and superseded attribute register.
+
+**Rules**
+- Never inherit base-form typing or stats without evidence.
+- Preserve raw source fields and source-native names.
+- Mark missing values UNKNOWN rather than filling them from related forms.
+
+### 3. Abilities, Skills & Traits
+
+**Separate catalogues**
+- Skill-definition register: one row per unique skill definition, stable source ID if available, exact name, class, element, type, power, EP cost, scaling, effects, duration, cooldown and source/build.
+- Skill-to-Aniimo learner association register: one row per form/skill relationship; do not count these as new skill definitions.
+- Skill variant/override register.
+- Trait-definition register.
+- Trait-to-form association register.
+- Trait exclusivity and shared-line register.
+
+**Count conflict to resolve**
+- AniimoVerse dedicated Skills page: 355 catalogue records, divided into 282 Combat, 53 Ultimate and 20 Innate.
+- AniimoVerse Game Data landing page: 355 skills, rechecked 26 August 2026.
+- AniimoVerse Aniilog header: 605 skills. The counting basis is not explained by the visible page and must not be assumed to mean unique definitions or learner associations.
+- AniimoVerse Traits page: 72 trait definitions, 44 shared and 28 exclusive.
+- AniimoVerse states that each skill record links to the Aniimo that learns it. Preserve definitions and learner associations as separate tables.
+
+### 4. Evolution, Form Changes & Growth
+
+**Canonical catalogues**
+- Evolution family graph.
+- Stage/lineage register.
+- Evolution prerequisite and material register.
+- Branching/alternative evolution register.
+- Mutable-state register (Potential, Sparkling, Umbral and other state labels).
+- Form change and special transformation register.
+
+**Rules**
+- Evolution stages are not automatically separate families.
+- Mutable states are not automatically distinct forms.
+- Portraits, client-file IDs and unused assets do not prove release.
+
+### 5. Acquisition & Cross-Foundation Links
+
+**Canonical catalogues**
+- Form-to-habitat and spawn-condition register.
+- Capture-method and catch-modifier register.
+- Egg source and hatch-condition register.
+- Availability/event-window history.
+- Mobility/traversal capability register.
+- Homeland work-ability crosswalk.
+
+## Source hierarchy and evidence
+
+1. Official publisher notices and official in-client text establish announcements and explicitly stated rules.
+2. Official index/wiki and current-client observations establish displayed identity and current availability where captured.
+3. Community databases and tools provide structured secondary datasets; preserve their snapshot date, build and scope.
+4. Datamines and client-file assets are data-file-derived observations, not proof of release or obtainability.
+5. Calculations and inferred family relationships remain derived until validated.
+
+Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CORROBORATED, OBSERVED, UNVERIFIED, DISPUTED, OUTDATED, UNKNOWN.
+
+## Source baseline — 2026-12-02
+
+| Source | Current observed scope | Evidence limitation |
+|---|---|---|
+| AniimoVerse Aniilog | 124 Aniimo; 277 forms; 9 elements; 605 header skills counter | Independent fan database; source states it combines game data, official index and public datamines. 605 counter semantics unresolved. |
+| AniimoVerse Skills | 355 unique catalogue entries: 282 Combat, 53 Ultimate, 20 Innate | Dedicated skill index, compiled from Aniimo Wiki dex entries; learner associations are displayed separately. |
+| AniimoVerse Traits | 72 traits: 44 shared, 28 exclusive | Dedicated trait catalogue; source transcription, not independent client test in this pass. |
+| AniimoVerse Game Data landing page | 124 Aniimo; 355 skills; 5,554 items; 72 traits | Page says rechecked 26 Aug 2026; older snapshot than current Aniilog page. |
+| Aniimo Play Aniidex | 124 numbered entries + 141 regional/Prismana/combat forms = 265 indexed entries | Updated 2 Nov 2026; row-level crosswalk not yet captured. |
+| Cozy Game Guides | 118 base Aniimo / 252 forms | Updated 30 Oct 2026; source snapshot and inclusion scope differ. |
+| Aniimo.run | 98 base Aniimo / 235 all-form records; 277 unique skill records; 56 traits | Stored reference snapshot; page explicitly says these are not live availability counts. |
+| AniimoVerse client-file section | 16 species and 17 alternate-form portraits without journal records; additional four Prismana records | Source-reported client-file discoveries; no stats/skills/spawn data for portrait-only records. |
+
+## Immediate execution order
+
+1. **Identity model and source row capture:** establish source-native entry IDs and a numbered-entry register; do not assume every numbered entry is an evolutionary family.
+2. **Roster reconciliation:** compare 124 AniimoVerse entries, 124 Aniimo Play numbered entries and 118/98 historical source scopes by ID and label; identify additions, removals, duplicate aliases and different entry types.
+3. **Form reconciliation:** enumerate 277 AniimoVerse forms and Aniimo Play's 141 alternate forms; classify base, regional, Prismana, combat/special, state, unreleased and historical records.
+4. **Skill count audit:** capture all five pages of the 355-skill catalogue; compare skill IDs/names/classes and inspect the 605 header counter's possible source definition without guessing.
+5. **Trait register:** capture 72 traits and learner associations separately; reconcile shared/exclusive counts.
+6. **Attribute register:** ingest form-specific elements, roles and stats; compare discrepancies.
+7. **Evolution graph:** link stages and branches only when source evidence supports the relation.
+8. **Acquisition crosswalk:** habitats, conditions, capture, mobility and Homeland abilities; keep event windows dated.
+9. **Quality audit:** duplicates, orphan records, unresolved IDs, broken links, evidence classes and source/build provenance.
+10. **Synchronized release:** update GitHub and Dropbox; Notion remains UNSYNCED until workspace block capacity permits a successful update.
+
+## Completion gates
+
+- Every roster entry has a source-native ID, exact label, source date/build and record class.
+- Family relationships and form relationships are separately represented.
+- No source-specific total is promoted to a universal total without row-level reconciliation.
+- Every skill definition is distinct from learner associations and variants.
+- Traits and learner links are fully catalogued with provenance.
+- Attributes and evolution data are form/family scoped and missing fields remain explicit.
+- Acquisition and cross-foundation relationships are linked to the correct foundation.
+- All conflicts and unknowns have explicit statuses and next evidence requirements.
+- Canonical catalogues have stable IDs and are read back after writes.
+
+**Current state:** plan and source baseline documented. Row-level cataloguing has not yet been completed.
