@@ -74,7 +74,7 @@ Exit gate: every known input/output maps to a canonical item or explicit unresol
 - Separate growth time, work units, staffed elapsed time, Electric timer, queue, replenishment, collection and hauling.
 - Compute baseline output per plot/placement-hour only after yield and cycle assumptions are explicit.
 - Verify high-impact conflicts against live client or independent evidence; label community-only values.
-- Update current document dates and synchronize GitHub, Notion and Dropbox; read back each write.
+- Update current document dates and synchronize the Dropbox foundation record and relevant GitHub structured/technical artifacts; read back each write. Notion is retired and excluded.
 
 Exit gate: all four resource-system records and their source reconciliation are current, traceable, verified to stated evidence level, and synchronized.
 
