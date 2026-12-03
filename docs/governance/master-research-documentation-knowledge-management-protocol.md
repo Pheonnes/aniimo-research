@@ -183,17 +183,16 @@ Every research objective must contribute to the authoritative foundation. Every 
 - Notion: hub updated with links to the eleven indexes. Creating separate foundation child pages was blocked by workspace block allowance; no claim of child-page creation is made.
 - Dropbox: foundation filing index exists; protocol copy is to be added below this governance record.
 
-## 14. Immediate roadmap
+## 14. Current roadmap — aligned to the Master Research Register
 
-**Active objective — IN PROGRESS:** apply the master protocol to existing Aniimo material by inventorying repository records, mapping each to one canonical foundation/subpage/catalogue, identifying duplicates and gaps, and updating foundation navigation and progress tracking.
+**Single active objective — ANI-001 — IN PROGRESS:** consolidate Aniimo Encyclopedia source records into canonical catalogues. Scope includes numbered-entry identity, evolutionary family/form crosswalks, attributes, skills, learner associations, traits, evolution, acquisition and cross-foundation links. Acceptance criteria are maintained in `docs/governance/master-research-register.md` and `docs/aniimo/aniimo-encyclopedia-catalogue-plan.md`.
 
 **Next dependency-driven objectives:**
-1. Establish a master research register and record-level filing map for existing documents.
-2. Consolidate Aniimo Encyclopedia source records into canonical catalogues.
-3. Consolidate Combat source records into canonical catalogues.
-4. Reconcile Player Progression thresholds, rank gates and quest dependencies.
-5. Continue Homeland formal row ingestion, source identity crosswalk and unresolved client validation.
-6. Build the unified Items & Economy item-ID/alias catalogue.
-7. Populate remaining foundations based on missing foundational coverage.
+1. COM-001 — consolidate Combat source records into canonical catalogues.
+2. PRO-001 — reconcile Player Progression thresholds, rank gates and quest dependencies.
+3. HOM-001 — formal Homeland recipe/source-row ingestion and identity crosswalk.
+4. HOM-002 — resolve the RV20→21 and RV21→22 Microcrystalline Ore Plate cost dispute; remains BLOCKED pending authoritative current-client evidence.
+5. ECO-001 — build the unified Items & Economy item-ID/alias catalogue.
+6. BASE-001 — populate remaining foundations based on missing foundational coverage.
 
-Each objective must receive explicit scope, questions, acceptance criteria, status and audit outcome before it can be marked COMPLETED.
+GOV-001 filing and navigation audit is COMPLETED. The filing inventory and current objective/status are maintained in the Master Research Register; this section is a roadmap summary and must be kept aligned with that register. Each objective must receive explicit scope, questions, acceptance criteria, status and audit outcome before it can be marked COMPLETED.
