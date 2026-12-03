@@ -22,7 +22,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Foundation navigation
 
 - [01. Game & World](docs/foundations/01-game-world.md) — mapped; catalogues and records remain to be populated.
-- [02. Aniimo Encyclopedia](docs/foundations/02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; ANI-001 active. Detailed multi-form subset transcription: 189/225 rows across 56/74 species; full identity/ability catalogue remains open.
+- [02. Aniimo Encyclopedia](docs/foundations/02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; ANI-001 active. Detailed multi-form subset transcription: 197/225 rows across 60/74 species; full identity/ability catalogue remains open.
 - [03. Combat](docs/foundations/03-combat.md) — elemental matrix and team optimization assigned; formula and skill coverage open.
 - [04. Player Progression](docs/foundations/04-player-progression.md) — progression route, Pathfinder and currency records assigned; threshold and quest graph work open.
 - [05. Capture & Collection](docs/foundations/05-capture-collection.md) — foundation mapped; canonical catalogues not yet populated.
