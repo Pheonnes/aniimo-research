@@ -1,6 +1,6 @@
 {
   "dataset_id": "homeland-exact-form-work-suitability-and-progression",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "status": "IN PROGRESS",
   "model": {
     "rule": "Exact form is the staffing unit. Do not inherit abilities from another form of the same species.",
@@ -579,6 +579,22 @@
     {
       "url": "https://aniimotools.dev/guides/starters/",
       "scope": "Lunara/Helion special starter identity and current Home abilities."
+    },
+    {
+      "url": "https://www.aniimoverse.com/homeland/work-abilities/leisure-1102",
+      "scope": "Leisure exact-form roster: 61 rows; level split Lv1 22, Lv2 3, Lv3 27, Lv4 9; TinyFish extraction and independent AniimoCalc cross-check completed 2026-12-03."
+    },
+    {
+      "url": "https://aniimocalc.com/abilities/leisure/",
+      "scope": "Independent Leisure exact-form list: 61 entries; level split 22/3/27/9; page attributes source data to AniimoTools updated 2026-11-17."
+    },
+    {
+      "url": "https://www.aniimoverse.com/homeland/work-abilities/perfumery-1103",
+      "scope": "Perfumery exact-form roster: Fragrancier Basic Lv3 and Dewy Basic Lv1; TinyFish extraction completed 2026-12-03."
+    },
+    {
+      "url": "https://aniimocalc.com/abilities/perfumery/",
+      "scope": "Independent Perfumery list: 2 entries; Fragrancier Lv3 and Dewy Lv1; page attributes source data to AniimoTools updated 2026-11-17."
     }
   ],
   "open_questions": [
@@ -587,5 +603,86 @@
     "Verify all 13 work abilities and levels per exact form in the live client.",
     "Audit evolution-stage changes as well as regional, weather, Prismana, Umbral and special forms.",
     "Verify Irisalis pod crafting and acquisition after Windchaser's Departure closes; saved petals do not prove post-event acquisition remains possible."
-  ]
+  ],
+  "category_roster_audits": {
+    "Leisure": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/leisure-1102",
+      "exact_form_rows": 61,
+      "level_counts": {
+        "1": 22,
+        "2": 3,
+        "3": 27,
+        "4": 9
+      },
+      "arithmetic_check": "22 + 3 + 27 + 9 = 61",
+      "independent_cross_check": {
+        "source_url": "https://aniimocalc.com/abilities/leisure/",
+        "exact_form_rows": 61,
+        "level_counts": {
+          "1": 22,
+          "2": 3,
+          "3": 27,
+          "4": 9
+        },
+        "source_data_attribution": "AniimoTools, updated 2026-11-17"
+      },
+      "headline_cross_check": {
+        "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+        "reported_form_profiles": 61,
+        "maximum_level": 4
+      },
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Exact form labels retained from AniimoVerse; calculator labels may add the word Form to some regional names.",
+        "Count unit is exact form-to-Leisure membership, not unique species.",
+        "Full exact row list is documented in Dropbox Currentness Review."
+      ]
+    },
+    "Perfumery": {
+      "source_url": "https://www.aniimoverse.com/homeland/work-abilities/perfumery-1103",
+      "exact_form_rows": 2,
+      "level_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "arithmetic_check": "1 + 0 + 1 + 0 = 2",
+      "exact_rows": [
+        {
+          "species": "Fragrancier",
+          "form": "Basic",
+          "ability": "Perfumery",
+          "level": 3
+        },
+        {
+          "species": "Dewy",
+          "form": "Basic",
+          "ability": "Perfumery",
+          "level": 1
+        }
+      ],
+      "independent_cross_check": {
+        "source_url": "https://aniimocalc.com/abilities/perfumery/",
+        "exact_form_rows": 2,
+        "level_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 0
+        },
+        "source_data_attribution": "AniimoTools, updated 2026-11-17"
+      },
+      "headline_cross_check": {
+        "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+        "reported_form_profiles": 2,
+        "maximum_level": 3
+      },
+      "status": "SOURCE-RECONCILED; IN-CLIENT VERIFICATION PENDING",
+      "notes": [
+        "Fragrancier and Dewy also have Leisure memberships; these are two cross-ability records, not additional unique forms.",
+        "Full source comparison and exact rows are documented in Dropbox Currentness Review."
+      ]
+    }
+  }
 }
