@@ -31,13 +31,16 @@ Species/forms, identity, attributes/types, abilities, traits, evolution or form 
 - [Roster census and dataset reconciliation](../aniimo/roster-census.md)
 - [Form record schema](../aniimo/form-record-schema.md)
 - [Roster and skill count conflict register](../aniimo/reconciliation/2026-12-02-roster-and-skill-count-conflicts.md)
+- [ANI-001 catalogue plan](../aniimo/aniimo-encyclopedia-catalogue-plan.md)
+- [Aniilog numbered-entry register](../aniimo/species-forms/numbered-entry-register.md)
+- [Skill definition catalogue schema](../aniimo/abilities-traits/skill-definition-catalogue-schema.md)
 
 Held Item equipment records are assigned to [Items & Economy → Held Items](../items-economy/held-items/README.md); Aniimo compatibility and signature-skill links remain cross-foundation references, not duplicate item records.
 
 ## Open research and validation gaps
 
-- Complete species/form census with stable IDs and row-level source matching
-- Ability/trait source reconciliation, including 605 vs 355 skill count discrepancy
+- Complete source-entry/form census with stable IDs and separate evolutionary family crosswalk
+- Ability/trait source reconciliation, including the unexplained 605 Aniilog header counter vs 355 dedicated skill definitions
 - Evolution/form change rules and client verification
 - Current build verification for each species/form and patch-affected skills
 - Habitat, acquisition, mobility and Home Ability cross-links
