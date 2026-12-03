@@ -84,17 +84,17 @@ The full-roster headline difference is also 277 − 265 = 12, equal to the Aniim
 
 The source-defined subset states 74 multi-form species and 225 total forms (74 Basic + 151 alternatives). The full Aniilog headline states 124 Aniimo and 277 forms.
 
-If the 74 multi-form species account for 225 forms and the remaining 50 species each contribute one Basic form, the implied total would be 275 forms. The 277 headline is two higher.
+If the 74 multi-form species account for 225 forms and the remaining 50 species each contribute one Basic form, the implied total is 275. The 277 headline is two higher. Category counts show AniimoVerse's subset has 35 Prismana forms while AniimoPlay lists 37. This suggests two additional Prismana forms outside the 225-row subset: 225 subset +50 remaining Basic forms +2 additional Prismana forms =277.
 
-**Status:** DISPUTED / REQUIRES REASSESSMENT. Possible explanations include two forms omitted from the 74-species census, different snapshot dates, or different treatment of special forms. None is established. Do not silently adjust the census.
+**Status:** CORROBORATED count-level hypothesis, exact identities UNVERIFIED. Identify the two Prismana records and confirm why they are outside the 74-species/225-form subset before treating the 277 total as reconciled. Do not silently adjust the census.
 
 ### 5.2 AniimoPlay 265 versus AniimoVerse 277
 
 AniimoPlay's 2026-11-02 Aniidex states 124 numbered Aniimo plus 141 regional, Prismana and combat forms =265 entries. AniimoVerse's headline states 124 Aniimo and 277 forms.
 
-With the same 124 base entries, the reported alternate-form totals differ by 12 (141 vs 153 if 277 is interpreted as total form entries). The exact category inclusion and row-level overlap are not yet reconciled.
+With the same 124 base entries, the reported alternate-form totals differ by 12 (141 vs 153 if 277 is interpreted as total form entries). AniimoVerse's 12 Umbrabow entries are absent from AniimoPlay's 20-category list, and 277 −265 =12. This is the leading explanation for the headline difference.
 
-**Status:** DISPUTED / REQUIRES REASSESSMENT. Preserve both source totals and definitions.
+**Status:** CORROBORATED count-level hypothesis; row-level identity proof remains UNVERIFIED. Match all 12 Umbrabow rows against the full 277 inventory and verify whether their exclusion explains the entire gap. Preserve both source totals and definitions.
 
 ### 5.3 Older snapshots
 
@@ -133,8 +133,8 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 
 1. Obtain/parse row-level exports for the 224 tracker, 141 alternate-form list and 277 AniimoVerse forms.
 2. Create a parent/form/source-ID crosswalk with explicit MATCH, ALIAS, SOURCE-ONLY, CENSUS-ONLY, DUPLICATE and UNRESOLVED states.
-3. Identify the two-record arithmetic difference between 225 subset + 50 remaining Basic entries and the 277 headline.
-4. Identify the 12-record difference between AniimoPlay's 265 entries and AniimoVerse's 277 headline; assess the count-level Umbrabow hypothesis.
+3. Identify the two Prismana forms present in the full 277 inventory but not in the 225 subset.
+4. Row-match all 12 Umbrabow forms and verify whether their exclusion accounts for the 277 vs265 difference.
 5. Resolve AniimoPlay's internal 265 headline vs 261 collection-progress counter (four-record difference).
 6. Resolve the 224 tracker population and known omitted form records.
 7. Validate official announcement claims and current form availability against the live client or authoritative data.
