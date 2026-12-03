@@ -132,4 +132,21 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 - All conflicts and unknowns have explicit statuses and next evidence requirements.
 - Canonical catalogues have stable IDs and are read back after writes.
 
-**Current state:** plan and source baseline documented. Row-level cataloguing has not yet been completed.
+## Current progress checkpoint — 2026-12-02
+
+| Catalogue / work unit | Source denominator | Ingested / completed | Status |
+|---|---:|---:|---|
+| AniimoVerse numbered/index entries | 124 | 124 source-list rows transcribed | DOCUMENTATION IN PROGRESS; family keys unresolved |
+| Evolutionary family/lineage crosswalk | Unknown | 0 | NOT STARTED |
+| AniimoVerse form records | 277 | 0 | NOT STARTED |
+| AniimoVerse dedicated skill definitions | 355 | 0 | DOCUMENTATION IN PROGRESS; schema and page ledger created |
+| AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
+| AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
+| Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
+| Form-level attributes and stat blocks | 124+ forms; exact row denominator pending | 0 | NOT STARTED |
+| Evolution prerequisites and branches | Unknown | 0 | NOT STARTED |
+| Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
+
+The 124 source-entry transcription is available in [Aniilog Numbered-Entry Register](species-forms/numbered-entry-register.md). It preserves the source ID namespace, display name, stage and role label; every family key remains UNRESOLVED. The 355-skill schema and source ledger is available in [Skill Definition Catalogue — Schema & Source Ledger](abilities-traits/skill-definition-catalogue-schema.md). No form, skill or trait definition rows are yet counted as ingested.
+
+**Current state:** ANI-001 is active. Source baselines, the 124-entry transcription, the canonical catalogue plan and the skill-definition schema are documented; family lineage, 277 form records, 355 skill definitions and 72 trait definitions remain to be ingested and reconciled.
