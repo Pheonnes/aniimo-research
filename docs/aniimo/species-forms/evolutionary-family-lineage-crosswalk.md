@@ -99,7 +99,7 @@ The guide explicitly describes these as branching in its branch-planning section
 
 It separately warns that Helmwhelp belongs to the Jawling family, while Helmut is a different family. This is a useful identity control: similar labels or visual/role similarity must not override the source's explicit lineage assignment.
 
-The guide's aggregate topology is 23 linear, 19 branching and 5 standalone. The complete per-family edge list and exact 19-branch classification still require a structured edge-level transcription from the source trees / in-client evolution data; do not infer every edge solely from member order.
+The guide's aggregate topology is 23 linear, 19 branching and 5 standalone. The 71 guide base-form routes plus two supplemental individual-page routes have now been transcribed as 73 directed base edges. The main-list topology is 23 linear / 19 branching / 5 standalone; adding the two supplemental linear pairs yields 25 / 19 / 5 observed groupings. Independent official/client graph validation remains open.
 
 ## Form-specific evolution routes
 
@@ -113,7 +113,7 @@ Representative source-listed examples include:
 - Bonesky Nighttime → Fenrier Nighttime.
 - Iris regional forms → Irisal with location/time conditions.
 
-The full 57-row table is preserved at the source URL and remains a separate ingestion task; this document does not claim all 57 rows have been transcribed.
+All 57 source-listed form-specific routes have been transcribed into the separate [Form-Specific Evolution Route Register](../evolution-growth/form-specific-evolution-route-register.md). Exact form IDs and current-client validation remain open.
 
 ## Identity and reconciliation rules
 
@@ -128,12 +128,12 @@ The full 57-row table is preserved at the source URL and remains a separate inge
 
 ## Outstanding work
 
-- Completed provisionally on 2026-12-02: the 118 family member names were exact-name matched to the 124-entry register, assigning 118 provisional family keys while preserving each register row's source-native ID. Re-audit name identity against official/client records before treating this as publisher-confirmed.
-- Reconcile the four no-requirement records (Cheekie, Wavwal, Malangel, Malevsera) and the two special out-of-dex records (Lunara, Helion) against the 124-row entry register; do not force them into the 47 family groups.
+- Completed provisionally on 2026-12-02: the 118 main-list family member names and four supplemental family-pair members were exact-name matched to the 124-entry register, assigning 122 provisional family keys while preserving each register row's source-native ID. Re-audit name identity against official/client records before treating this as publisher-confirmed.
+- The four supplemental family-pair records and two special out-of-dex records are now explicitly classified in the 124-row register; independently validate the source-native IDs and official/client family placement.
 - Capture official/client evidence for the two supplemental edges and their level/material requirements; current values are secondary-source only.
 - Source-level directed-edge capture is now complete: 71/71 guide base-form routes plus 2 supplemental individual-page routes = **73 directed base edges** across 49 observed lineages. Independent official/client validation remains pending.
 - Reconcile the guide's 23 / 19 / 5 topology labels with the 2 supplemental linear families; the combined observed grouping is 25 linear, 19 branching and 5 standalone, subject to official/client validation.
-- Capture all 57 form-specific route rows with conditions and cross-link to form records.
+- Revalidate all 57 form-specific route rows against exact form IDs and current-client conditions; cross-link to the 277-form register.
 - Compare the family graph against the official index and dated in-client evolution previews.
 - Reassess after game updates; source snapshot is 2026-09-19.
 
