@@ -5,20 +5,20 @@
 
 ## Working baseline
 
-Use **124 numbered Aniimo families** and **277 reported form records** as the current working reference because AniimoVerse's Aniilog and Aniimo Play's November 2 Aniidex both report 124 numbered entries. Keep 277 forms provisional: Aniimo Play's November 2 page describes 141 alternate forms plus 124 numbered entries (265 total indexed entries), while Daily Aniimo's October 30 page reports 118 base entries and 252 forms. These counts are not interchangeable until each source's inclusion rules and identifiers are reconciled.
+Use **124 source-reported Aniimo/index entries** and **277 reported form records** as the current AniimoVerse page snapshot. Do not call the 124 entries 124 evolutionary families: the visible Aniilog list spans multiple ID namespaces and includes entries that may be stages or members of shared lineages. The family count is UNKNOWN until lineage matching is complete. Keep 277 forms provisional: Aniimo Play's November 2 page describes 141 alternate forms plus 124 numbered entries (265 total indexed entries), while Daily Aniimo's October 30 page reports 118 base entries and 252 forms. These counts are not interchangeable until each source's inclusion rules and identifiers are reconciled.
 
-Do not call any single total a final official game total. The live Aniilog is the best in-game authority for the current account/build; third-party databases are research indexes and may include inaccessible, special, combat, boss or historical variants differently.
+Do not call any single total a final official game total. The in-client Aniilog is the primary in-game authority for the current account/build; third-party databases are research indexes and may include inaccessible, special, combat, boss or historical variants differently.
 
 ## Source snapshots
 
 | Source | Published/rechecked snapshot | Reported scope | Reconciliation note |
 |---|---|---|---|
-| AniimoVerse Aniilog | Current page; rechecked date varies by dataset | 124 numbered Aniimo, 277 forms, 9 elements, 605 skills (Aniilog dataset) | Working baseline; inspect the definition of “form” and “skill” |
-| AniimoVerse Game Data landing page | Re-checked 2026-08-26 | 124 Aniimo, 355 skills, 5,554 items | Separate landing-page dataset; skill count differs from Aniilog index |
+| AniimoVerse Aniilog | Current page; rechecked date varies by dataset | 124 Aniimo/index entries, 277 forms, 9 elements, 605 skills header counter | Current page observation; 124 is not yet a verified family count and 605 counter semantics are unexplained |
+| AniimoVerse Game Data landing page | Re-checked 2026-08-26 | 124 Aniimo, 355 skills, 5,554 items, 72 traits | Separate landing-page snapshot; dedicated Skills page also lists 355 definitions |
 | Aniimo Play Aniidex | Updated 2026-11-02 | 124 numbered Aniimo + 141 regional/Prismana/combat forms = 265 entries | Explicitly describes alternate forms separately |
 | Daily Aniimo / Cozy Game Guides | Updated 2026-10-30 | 118 base Aniimo, 252 forms | Based on official wiki read 30 Oct; likely an earlier snapshot or different inclusion scope |
 | Aniimo Database | Last verified 2026-09-16 | 86 base entries, 120 alternate forms, 1092 skills | Explicitly limited to creatures published in its official-wiki source; not a complete live roster count |
-| Aniimo.run | Current indexed page | 98 base Aniimo, 235 all forms, 277 unique skills | Counts unique skill names and stored reference snapshot; its own scope note explains profile-level and form-level distinctions |
+| Aniimo.run | Current indexed page | 98 base Aniimo, 235 all forms, 277 unique skill names, 56 traits | Stored reference snapshot; not live availability counts |
 | Aniimo Index | Current indexed page | 227 Aniimo, 338 skills, 2,543 items | Count scope appears to include a broader creature/map index; do not merge without row-level audit |
 
 ## Why counts differ
@@ -82,7 +82,7 @@ Do not add these categories together into a single “total skills” figure unl
 - [Aniimo.run creature index](https://aniimo.run/aniimo) — 98 base entries and 235 all-form records.
 - [Aniimo Index](https://aniimoindex.com/) — broad indexed roster and map database.
 
-**Status:** provisional roster baseline established; full row-level reconciliation remains open.
+**Status:** source-specific entry/form observations recorded; evolutionary family count and full row-level reconciliation remain open. See [ANI-001 catalogue plan](aniimo-encyclopedia-catalogue-plan.md) and [Aniilog numbered-entry register](species-forms/numbered-entry-register.md).
 
 
 ## Fresh roster and matchup audit — 2026-12-01
