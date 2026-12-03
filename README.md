@@ -1,5 +1,9 @@
 # Aniimo Research
 
+## Governing core objective
+
+Operate Aniimo as a controlled, continuously progressing research and knowledge-management project. Build one accurate, organized and maintainable foundation. Every finding must be sourced, classified, documented, filed in its correct subject/subsubject, linked to supporting evidence, audited and reflected in the roadmap. Do not treat collection as completion; unresolved matters stay explicit. After an objective passes its research and organizational completion gates, update the foundation, catalogues and progress register, then begin the next dependency-driven objective. Follow the [Master Research, Documentation & Knowledge Management Protocol](docs/governance/master-research-documentation-knowledge-management-protocol.md) as the binding project operating standard.
+
 Structured, source-aware research for Aniimo. The repository is organized so that a facility, recipe family, worker profile, or mechanic can be updated without rewriting an entire audit.
 
 ## Current checkpoint — 2026-12-02
