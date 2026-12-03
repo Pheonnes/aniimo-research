@@ -402,3 +402,12 @@ A targeted review of the governance register, filing architecture, Aniimo reconc
 - Updated Species & Forms index, cross-source reconciliation, detailed audit and ANI-001 catalogue plan.
 - Expected repository inventory: 157 tracked files / 155 Markdown files; full recursive tree refresh and repository-wide link audit remain pending.
 - Dropbox synchronization pending; Notion remains UNSYNCED due the workspace block limit.
+
+
+## Source-native form identity crosswalk — 2026-12-02
+
+- Added [Source-Native Form Identity Crosswalk](../aniimo/species-forms/source-native-form-identity-crosswalk.md), beginning with ten officially announced Prismana forms.
+- Initial AniimoWiki tracker comparison: 9/10 exact Prismana entries present; Pouchwisp Prismana absent while Basic is present. AniimoPlay's captured list exposes parent identities but not exact variant rows.
+- Cross-source identity reconciliation status advanced from QUEUED to AUDIT IN PROGRESS.
+- Expected repository inventory: 158 tracked files / 156 Markdown files; full recursive tree refresh and repository-wide link audit remain pending.
+- Dropbox crosswalk copy and index update pending; Notion remains UNSYNCED due workspace block limit.
