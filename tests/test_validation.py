@@ -231,7 +231,7 @@ class RepositoryDataTests(unittest.TestCase):
         self.assertEqual(audit["count_evidence_status"], "PARTIALLY VERIFIED")
         self.assertEqual(audit["status"], "BLOCKED")
         self.assertEqual(audit["names"], [])
-        self.assertTrue(any(source["source_id"] == "sargeeva-aniimo-badges-dreamfoam-2026-10-30" for source in data["sources"]))
+        self.assertIn("sargeeva-aniimo-badges-dreamfoam-2026-10-30", audit["count_evidence_sources"])
 
     def test_aniilog_index_has_124_rows_with_separate_source_scopes(self):
         data = json.loads((ROOT / "data/aniilog-species-index.json").read_text(encoding="utf-8"))
@@ -248,7 +248,7 @@ class RepositoryDataTests(unittest.TestCase):
 
     def test_detailed_record_skill_sections_are_all_classified(self):
         data = json.loads((ROOT / "data/aniimo-detail-records.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(data["records"]), 4)
+        self.assertEqual(len(data["records"]), 5)
         record = data["records"][0]
         self.assertEqual(record["name"], "Coraliz")
         self.assertEqual(len(record["skills"]), 5)
