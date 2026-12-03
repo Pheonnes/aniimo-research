@@ -143,7 +143,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
-| Form-level attributes and stat blocks | 124+ forms; exact row denominator pending | 0 | NOT STARTED |
+| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; row-level join pending | Source count reconciliation documented; 12-record headline gap unresolved; row-level matching not started | DOCUMENTATION IN PROGRESS |
 | Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 guide base rows + 2 supplemental individual-page routes (73 directed base edges total) and 57/57 form-specific rows transcribed; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
@@ -178,3 +178,8 @@ The 71 base-form evolution rows in the AniimoVerse Evolution Conditions and Mate
 ## Directed family graph source-capture checkpoint — 2026-12-02
 
 The 71 base-form routes in the AniimoVerse guide plus the two supplemental individual-page routes (Cheekie → Wavwal and Malangel → Malevsera) produce 73 source-transcribed directed base edges. These edges span 49 observed regular lineage groupings (47 main-list + 2 supplemental pairs) and 122 regular Aniimo. The 57 form-specific route rows remain a separate form-scoped layer, not new family nodes. Source capture is complete for these 73 base edges; official/client identity and requirement validation remains open.
+
+
+## Form census reconciliation checkpoint — 2026-12-02
+
+Added [Form Census & Cross-Source Reconciliation](species-forms/form-census-cross-source-reconciliation.md). It separates AniimoVerse's 277-form headline, its 225-form subset covering 74 multi-form species (74 Basic + 151 alternatives), AniimoGuide's 124 numbered + 141 alternate = 265 Aniidex entries, and historical 252 / 206-implied snapshots. The 12-record difference between the two full-roster headlines remains UNRESOLVED pending row-level matching. Portrait-only client assets (16 species / 17 alternate forms per AniimoVerse) remain a separate unreleased asset category.
