@@ -285,3 +285,8 @@ Captured the official Aniimo update notice published 2026-10-27 for the 2026-10-
 ## Cross-source count scope baseline — 2026-12-02
 
 Added [Form Source Snapshot & Count Matrix](species-forms/form-source-snapshot-matrix.md), preserving dated counts from AniimoVerse (74/225 subset; 124/277 full Aniilog), AniimoPlay (124 +141 =265, updated 2026-11-02), CozyGameGuides (118 +134 =252, updated 2026-10-30), AniimoWiki dated snapshots, AniimoGG, AniimoGame.wiki and Aniimo FR's regional-only index. Count arithmetic highlights unresolved differences: 225 subset +50 single-form species implies 275, two below the 277 headline; AniimoPlay's 265 is 12 below AniimoVerse's 277. These are source-scope discrepancies, not normalized facts. Next subtask: row-level source-native identity crosswalk.
+
+
+## Initial source-native identity crosswalk — 2026-12-02
+
+Created [Source-Native Form Identity Crosswalk](species-forms/source-native-form-identity-crosswalk.md) for ten Prismana forms named in the official 2026-10-27 update notice. Initial result against the AniimoWiki 224-entry tracker: nine exact Prismana rows present; Pouchwisp Prismana absent while Pouchwisp Basic is present. AniimoPlay's 2026-11-02 Aniidex shows the parent species entries but the captured list does not expose exact Prismana variant rows; classify as BASE-IDENTITY-ONLY, not exact form match. Cross-source identity reconciliation is now AUDIT IN PROGRESS.
