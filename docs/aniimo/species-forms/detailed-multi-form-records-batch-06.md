@@ -39,27 +39,13 @@ This batch captures the next four species in the 74-species multi-form census: S
 | Stellarys | 4 | 4 | Basic Dark; Rainfall adds Water; Prismana and Umbrabow add Ice |
 | Chirpi | 3 | 3 | Basic Wind; Beach adds Water; Highland adds Grass |
 
-## Separate evolution and form-change observations
+## Related evolution and form-change documentation
 
-These are source-page observations, not proof of current live-client implementation. Keep them in the Evolution, Form Changes & Growth catalogue rather than treating them as form identity fields.
+The species-specific evolution and form-route conditions displayed on these Aniilog pages belong in the canonical Evolution, Form Changes & Growth subpage, not duplicated as a second authoritative route table here.
 
-| Parent → target | Source-displayed condition | Material / form-change note | Evidence |
-| --- | --- | --- | --- |
-| Budclaw → Shrubclaw Basic | Level 21 | Loam Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/shrubclaw |
-| Budclaw → Shrubclaw Mudflat | Level 21; Tideblossom Coast | Loam Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/shrubclaw |
-| Budclaw → Shrubclaw Beach | Level 21 | Loam Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/shrubclaw |
-| Budclaw → Shrubclaw Bay | Level 21; Argent Strait, daytime | Loam Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/shrubclaw |
-| Sparki → Flamerion Basic | Level 21 | Blaze Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/sparki |
-| Sparki → Flamerion Highland | Level 21; Russet Highlands, at night | Blaze Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/sparki |
-| Sparki → Flamerion Forest | Level 21; Mistwoods, at night | Blaze Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/sparki |
-| Sparki → Flamerion Sea of Flowers | Level 21; Sea of Flowers, at night | Blaze Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/sparki |
-| Celestis → Stellarys Basic | Defeat Alpha Stellarys; level 18 | Night Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/stellarys |
-| Chirpi → Tromber Basic/Beach | Level 18; Acquired HP Potential ≥6; learn passive talent Magic Horn | Gust Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/chirpi |
-| Chirpi → Tromber Highland | Level 18; Russet Highlands; Acquired HP Potential ≥6; learn Magic Horn | Gust Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/chirpi |
-| Chirpi → Cornet Basic/Beach | Level 18 | Gust Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/chirpi |
-| Chirpi → Cornet Highland | Level 18; Russet Highlands | Gust Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/chirpi |
-| Chirpi → Tubster Basic/Beach | Defeat Alpha Tubster; level 18; Acquired BREAK Potential ≥6 | Gust Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/chirpi |
-| Chirpi → Tubster Highland | Defeat Alpha Tubster; level 18; Acquired BREAK Potential ≥6 | Gust Stone ×1; Flux Crystal substitution shown | https://www.aniimoverse.com/aniilog/chirpi |
+- Base-form requirements: [Base-Form Evolution Requirements Register](../evolution-growth/base-form-evolution-requirements-register.md) — includes Budclaw → Shrubclaw, Sparki → Flamerion, Celestis → Stellarys and Chirpi's three branches.
+- Form-scoped routes: [Form-Specific Evolution Route Register](../evolution-growth/form-specific-evolution-route-register.md) — includes Shrubclaw's Mudflat/Beach/Bay routes, Sparki's Highland/Forest/Flowerfield routes and Chirpi's Beach/Highland branches.
+- The source page additionally displays per-form material costs and Flux Crystal substitutions. Existing registers are the canonical route layer; any newly observed material quantity or substitution must be recorded there as a source-specific field after checking whether it is already represented. Do not overwrite a conflicting source value.
 
 ## Cross-source reconciliation notes
 
