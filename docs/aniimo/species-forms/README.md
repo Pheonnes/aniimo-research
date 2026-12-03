@@ -8,11 +8,11 @@ Canonical numbered Aniimo families, base records, regional forms, Prismana forms
 
 ## Canonical catalogues
 - [Aniilog numbered-entry register — 124 source-listed entries](numbered-entry-register.md) — OBSERVED source transcription; family key intentionally unresolved pending lineage matching.
-- [Aniilog numbered-entry register — 124 source-listed entries](numbered-entry-register.md) — OBSERVED source transcription; family key intentionally unresolved pending lineage matching.
+- [Evolutionary Family & Lineage Crosswalk](evolutionary-family-lineage-crosswalk.md) — OBSERVED AniimoVerse snapshot: 47 family headings / 118 member names; source-ID and edge reconciliation pending.
 - [Roster identity and count reconciliation](../roster-census.md)
 - [Form record schema](../form-record-schema.md)
 - Canonical species master register — NOT STARTED; requires source-row ingestion by stable Aniilog ID
-- Form-to-family identity crosswalk — NOT STARTED; requires row-level matching
+- Form-to-family identity crosswalk — IN PROGRESS; secondary-source family-name baseline transcribed; source-ID matching and directed-edge capture pending
 - Alias and duplicate register — NOT STARTED
 
 ## Record boundaries
