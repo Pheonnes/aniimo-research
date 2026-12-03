@@ -1,0 +1,68 @@
+# Aniimo Platform Reconciliation Audit — 2026-12-03
+
+**Status:** AUDIT IN PROGRESS  
+**Scope:** Aniimo Research Dropbox organization, GitHub repository state, selected cross-platform document reconciliation, and preservation of historical records.  
+**Project isolation:** This audit applies only to Aniimo Research. Universal Research Governance remains a separate project.
+
+## 1. Platform identity and access
+
+- GitHub repository: [Pheonnes/aniimo-research](https://github.com/Pheonnes/aniimo-research)
+- Visibility: PRIVATE.
+- Default branch: `main`.
+- Authenticated repository permissions: admin, maintain, pull, push and triage.
+- Separate governance repository: [Pheonnes/universal-research-governance](https://github.com/Pheonnes/universal-research-governance), PRIVATE.
+- Dropbox project root: `/Aniimo Research`.
+- The Dropbox project root contains only `Research Library`; no governance-project material was placed in the Aniimo root.
+
+## 2. Dropbox inventory and organization
+
+A recursive Dropbox listing of `/Aniimo Research/Research Library` returned 107 entries: 82 files and 25 folders. Pagination was complete (`has_more=false`). The root-level check confirmed that `/Aniimo Research` contains only `Research Library`.
+
+The following items were moved into their designated preservation areas:
+
+- Four title-only or explicitly superseded records were moved to `08 - Version History and Audits/Superseded Placeholders`: the duplicate Form Source Snapshot title-only document, the title-only Chimney Kiln reconciliation document, and the explicitly superseded Mine and Farmland placeholders.
+- The earlier full HPF-1 milestone version was moved to `08 - Version History and Audits/Previous Snapshots`.
+- The second identical master backup copy was moved to `08 - Version History and Audits/Recovery Copies` under a distinct filename. The other recovery copy remains preserved.
+- No files were deleted or overwritten.
+
+The placeholder folder is now a preservation area, not a deletion queue. The full Form Source Snapshot, full Chimney Kiln reconciliation, and current Mine/Farmland audits remain in their subject areas.
+
+## 3. GitHub and Dropbox document reconciliation
+
+The following Dropbox Paper records were updated from the corresponding current GitHub Markdown records and their resulting revisions were returned successfully:
+
+| Record | GitHub canonical path | Dropbox Paper revision |
+| --- | --- | --- |
+| HPF-1 | `docs/homeland/foundations/hpf-1-production-intelligence-milestone.md` | 4 |
+| HPF-1A | `docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md` | 13 |
+| HPF-1B | `docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md` | 11 |
+
+HPF-1 was corrected in GitHub and Dropbox to state **Overall Aniimo foundation completion: NOT CALIBRATED**. The former 85% estimate is retained only as a historical qualitative checkpoint and must not be presented as current completion.
+
+The full Dropbox Form Source Snapshot & Count Matrix was also added to GitHub at [form-source-snapshot-count-matrix-2026-12-02.md](../aniimo/species-forms/form-source-snapshot-count-matrix-2026-12-02.md). The related [roster census](../aniimo/roster-census.md) now links to it. The title-only duplicate is preserved under Superseded Placeholders.
+
+## 4. Current synchronization index
+
+The Dropbox [Current Dropbox Sync Index](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp) was corrected at revision 164:
+
+- Overall foundation completion is NOT CALIBRATED.
+- The former 85% estimate is historical only.
+- 29/29 refers only to focused Homeland facility-family documentation coverage.
+
+A separate Paper audit record is maintained at `08 - Version History and Audits/Aniimo Platform Reconciliation Audit — 2026-12-03.paper`.
+
+## 5. Explicitly unsynchronized or incomplete work
+
+- Notion was not modified during this audit. The prior register records a Notion ANI-001 update as UNSYNCED due to workspace block-allowance restrictions; this remains UNSYNCED until a successful write and readback occur.
+- The complete recursive GitHub tree has not yet been re-enumerated. The Master Research Register's expected inventory count is not being represented as a freshly verified tree count.
+- The remaining 82 Dropbox files have not all been individually compared against GitHub canonical documents.
+- Duplicate full-content documents still require version-level comparison before any canonical designation or archival decision.
+- The full Aniimo foundation remains NOT CALIBRATED; no overall completion percentage is asserted.
+
+## 6. Research continuation checkpoint
+
+The current GitHub Master Research Register still identifies ANI-001 — Aniimo Encyclopedia canonical catalogue consolidation — as the single active objective. Its source identity, form/family, attributes, skills, learner associations, traits, evolution and acquisition crosswalk work remains in progress.
+
+The next work should continue ANI-001 from the canonical GitHub records, use Dropbox as the supporting archive, preserve all source-specific count definitions, and mark every failed or incomplete platform write UNSYNCED.
+
+**Audit conclusion:** Dropbox organization and selected GitHub/Dropbox synchronization steps succeeded. Full repository-wide and three-platform reconciliation is not complete.
