@@ -73,6 +73,18 @@ This record reconciles published form and Aniimo-entry totals without assuming t
 - **Seventh 98/124 navigation anomaly — Sparkelf:** Sparkelf No.11001 displays 96/98 while the Aniilog landing page advertises 124. This joins the six previously recorded /98 page-navigation anomalies. Status: DISPUTED page-level metadata inconsistency; do not infer a global roster reduction. Source: https://www.aniimoverse.com/aniilog/sparkelf.
 - **Additional collection tracker coverage gaps:** Scrubbit Rainfall, Sparkelf Prismana and Susuta Nighttime appear on the individual AniimoVerse pages but are not visible in the AniimoWiki 224-entry collection list, which shows their Basic forms. Treat as tracker coverage/version gaps, not proof of unavailability. Sources: https://aniimowiki.dev/collection/, https://www.aniimoverse.com/aniilog/scrubbit, https://www.aniimoverse.com/aniilog/sparkelf, https://www.aniimoverse.com/aniilog/susuta.
 
+## Official primary-source evidence — Prismana forms and form-change system — 2026-10-27
+
+The official Aniimo update notice published 2026-10-27 for the 2026-10-29 maintenance update explicitly announces:
+- Four season-exclusive Prismana forms: Jeburst, Glameep, Pouchwisp and Royalby.
+- Four regional Prismana forms: Gachapus, Sugartini, Jabster and Whirlbite.
+- Hypnyto and its Prismana Form through the Companion Handbook.
+- Prismana Ekrim as a Season Achievement exclusive.
+- General Prismana Orb eligibility expanded from Breezy Plains Aniimo to any Aniimo that has unlocked Prismana Form; Acquired Potential, Mutation and Personality are retained.
+- New Prismana Orb: Whisperwake Isles for Whisperwake Isles Aniimo, plus a general Prismana Orb for Aniimo forms from anywhere in the world.
+
+Classification: OFFICIALLY ANNOUNCED for the named forms and system behaviour in the notice. This does not independently verify current-client implementation, exact per-species eligibility, item quantities or current event availability. Full record: [Prismana Form-Change System](../evolution-growth/prismana-form-change-system.md). Official source: https://www.aniimo.com/pt/newslist/detail/100244 (published 2026-10-27).
+
 ## Unreleased / portrait-only client assets
 
 AniimoVerse's current Aniilog page separately reports 16 species and 17 alternate forms with finished compendium portraits in client files but no journal record attached, with no stats, skills or spawn data. These are not to be merged into the 124 released/source-listed Aniimo or the 277 current form headline unless the source demonstrates they are included in that count.
