@@ -10,6 +10,7 @@
 | Source | Snapshot / update date | Base roster / species count | Alternate / form count | Reported total | Source-defined scope | Evidence classification |
 | --- | --- | ---: | ---: | ---: | --- | --- |
 | AniimoVerse Multi-Form Census | Current source page; date not stated in captured record | 74 multi-form species | 151 alternatives | 225 total forms | 74 Basic + 151 alternatives across 20 morphology types; subset, not full roster | OBSERVED |
+| AniimoVerse Prismana guide | Updated 2026-09-23 | Not a full roster | 34 Prismana forms | 34 forms | Dedicated Prismana hunting guide; names 34 species, a separate count from the 35 Prismana category in the 225-form census | OBSERVED secondary-source snapshot |
 | AniimoVerse Aniilog | Crawled 2026-12-02 | 124 Aniimo | 277 forms total | 277 form entries | Full Aniilog headline; source does not expose a stable row-level export in the captured snapshot | OBSERVED |
 | Official Aniimo Wiki | Current crawl 2026-12-02 | Individual base and form pages by source-native item ID | No complete global form total asserted in this audit | Not stated | Official per-Aniimo pages expose exact form labels, elements, attributes, skills and habitats; use for primary row-level validation | CONFIRMED official reference pages |
 | AniimoPlay / AniimoGuide Aniidex | Updated 2026-11-02 | 124 numbered Aniimo | 141 regional, Prismana and combat forms | 265 entries | 124 base + 141 named alternate-form entries; same page's collection progress counter shows 0/261, four below its 265 headline | OBSERVED secondary-source snapshot |
@@ -66,7 +67,16 @@ The two sources each report 20 morphology categories, but their category labels 
 | Waterfall | 2 | Waterfall | 2 | Count match |
 | **Total** | **151** | **Total** | **141** | **Net difference: 10** |
 
-### 4.1 Count-level reconciliation hypothesis
+### 4.1 Prismana count disagreement across sources
+
+Prismana is counted three different ways:
+- AniimoVerse 225-form regional census: 35 Prismana forms.
+- AniimoVerse dedicated Prismana hunting guide, updated 2026-09-23: 34 Prismana forms; its named-species list omits Sparkelf.
+- AniimoPlay Aniidex, updated 2026-11-02: 37 Prismana forms.
+
+The official Aniimo Wiki has a dedicated Irisalis Prismana page (No.10001), while Irisalis is not one of the 74 species in the 225-form census. This is a candidate for one Prismana record outside the 225 subset, but its inclusion in AniimoPlay's 37 has not been proven. The second additional Prismana record remains unidentified. See [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md).
+
+### 4.2 Count-level reconciliation hypothesis
 
 The published category totals yield this exact arithmetic:
 
@@ -74,7 +84,7 @@ The published category totals yield this exact arithmetic:
 - Remove the 12 Umbrabow entries not represented in AniimoPlay's morphology list: 151 − 12 = 139
 - Add the two additional Prismana variants shown by AniimoPlay (37 vs 35): 139 + 2 = 141
 
-Thus **151 − 12 + 2 = 141**, matching AniimoPlay's alternate-form total. This is a strong count-level reconciliation hypothesis, not yet a row-level proof. The two additional Prismana records must be identified, and the 12 Umbrabow records must be checked against the full 277-form inventory.
+Thus **151 − 12 + 2 = 141**, matching AniimoPlay's alternate-form total. This is a strong count-level reconciliation hypothesis, not yet a row-level proof. The two additional Prismana records must be identified (Irisalis is one candidate), and the 12 Umbrabow records must be checked against the full 277-form inventory.
 
 The full-roster headline difference is also 277 − 265 = 12, equal to the AniimoVerse Umbrabow count. This suggests the 12 Umbrabow forms may account for the full-roster gap, but this remains UNVERIFIED until exact form identities are matched across the complete inventories.
 
@@ -108,6 +118,7 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 - Official Aniimo Wiki: https://wiki.aniimo.com/
 - AniimoVerse Aniilog: https://www.aniimoverse.com/aniilog
 - AniimoVerse multi-form guide/census: https://www.aniimoverse.com/guides/regional-forms
+- AniimoVerse dedicated Prismana guide: https://www.aniimoverse.com/guides/prismana
 - AniimoPlay / AniimoGuide Aniidex: https://aniimoplay.com/aniidex
 - CozyGameGuides: https://cozygameguides.com/aniimo/aniilog/
 - AniimoWiki dated Aniilog database: https://aniimo-wiki.org/aniimo/
