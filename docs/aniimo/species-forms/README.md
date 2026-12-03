@@ -1,0 +1,27 @@
+# Species & Forms
+
+**Parent:** Aniimo Encyclopedia  
+**Status:** DOCUMENTATION IN PROGRESS
+
+## Scope
+Canonical numbered Aniimo families, base records, regional forms, Prismana forms, Sparkling/Umbral states, special forms, combat/boss forms and unreleased/client-file discoveries.
+
+## Canonical catalogues
+- [Roster identity and count reconciliation](../roster-census.md)
+- [Form record schema](../form-record-schema.md)
+- Canonical species master register — NOT STARTED; requires source-row ingestion by stable Aniilog ID
+- Form-to-family identity crosswalk — NOT STARTED; requires row-level matching
+- Alias and duplicate register — NOT STARTED
+
+## Record boundaries
+- Species/family and form are distinct entities.
+- Evolution stages are not automatically separate families.
+- Mutable states such as Potential or Sparkling are not separate forms unless a source explicitly indexes them as such.
+- Keep unreleased client-file portraits separate from announced or obtainable content.
+- Never infer inherited stats, skills, habitats or Home Abilities.
+
+## Current baseline and unresolved scope
+The AniimoVerse Aniilog currently advertises 124 numbered Aniimo and 277 forms; its tier board independently describes 277 votable forms representing 124 Aniimo. Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 alternate forms (265 indexed entries). These are source-specific scopes, not reconciled universal totals.
+
+## Acceptance gate
+A species or form record is not complete until its source-native ID, parent relationship, exact label, classification, attributes, skills, traits, habitat/acquisition, version/build, evidence class and unresolved fields are recorded.
