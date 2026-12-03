@@ -104,7 +104,23 @@ The census join passes, but the broader catalogue is not yet complete. Remaining
 
 Official Aniimo Wiki individual form pages now confirm ten Prismana forms in the initial crosswalk sample. The official Aniimo update notice dated 2026-10-27 (for the 2026-10-29 update) names the same ten Prismana form releases/categories relevant to the transcribed subset: Jeburst, Glameep, Pouchwisp, Royalby, Gachapus, Sugartini, Jabster, Whirlbite, Hypnyto and Ekrim. It also announces the Prismana Orb eligibility expansion, retention of Acquired Potential/Mutation/Personality, and the new Whisperwake Isles Orb. These release-category/system claims are OFFICIALLY ANNOUNCED. The ten dedicated official Aniimo Wiki pages CONFIRM the exact Prismana form labels and unordered element sets as official reference data; current-client availability/unlockability remains untested. The complete mapping is in [Source-Native Form Identity Crosswalk](source-native-form-identity-crosswalk.md) and [Prismana Form-Change System](../evolution-growth/prismana-form-change-system.md). Official sources: https://wiki.aniimo.com/ and https://www.aniimo.com/pt/newslist/detail/100244. The unordered element set matches AniimoVerse for all ten; nine dual-element pages use opposite display order.
 
-## 8. Status and next objective
+## 8. Morphology taxonomy and count-level reconciliation hypothesis
+
+AniimoVerse reports 151 alternate forms across 20 categories; AniimoPlay reports 141 across 20 categories. Category totals show:
+- Umbrabow: AniimoVerse 12; AniimoPlay no corresponding category.
+- Prismana: AniimoVerse 35; AniimoPlay 37 (+2).
+- Timberline 12 vs Mountain Woods 12 (provisional alias).
+- Flowerfield 9 vs Sea of Flowers 9 (provisional alias).
+- Rainfall 8 vs Rainfall 2 + Rainstorm 6 (provisional split).
+- Other category counts match.
+
+This yields **151 − 12 Umbrabow + 2 Prismana = 141**. The full-roster difference **277 − 265 = 12** also equals the Umbrabow count. This is a CORROBORATED count-level hypothesis, not a row-level proof. The two additional Prismana rows and the 12 Umbrabow identities still require exact matching.
+
+AniimoPlay also displays a collection progress counter of 0/261 while its headline/FAQ state 265 entries, creating a separate four-entry internal discrepancy. No explanation is established.
+
+See [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) for exact category counts and source definitions.
+
+## 9. Status and next objective
 
 **Subtask — 225-row source-census transcription:** DOCUMENTATION COMPLETE; census join PASS.
 
