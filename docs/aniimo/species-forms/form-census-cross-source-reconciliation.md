@@ -142,3 +142,10 @@ The form census is not complete until the 277 AniimoVerse headline and 265 Aniim
 - Cozy Game Guides Aniilog snapshot (2026-10-30): https://cozygameguides.com/aniimo/aniilog/
 - AniimoTools official-source snapshot (2026-09-16): https://aniimotools.com/aniimo/
 - Aniilog.gg community tracker: https://aniilog.gg/aniimo/
+
+
+## Internal 225-row census identity/count audit — 2026-12-02
+
+The 18 detailed form batches were parsed and joined against the 74-species census. Result: 225 individual form rows; 74 unique species; zero missing species; zero extra species; zero duplicate Parent Aniimo + exact form label keys; zero per-species row-count mismatches. Twelve Umbrabow stage values are explicitly NOT STATED because the individual source form rows omit them. This is an internal census integrity pass, not cross-source or publisher verification. Full results: [Detailed Multi-Form Catalogue Audit](detailed-multi-form-catalogue-audit-2026-12-02.md).
+
+**Next audit:** row-level join to AniimoWiki's 224-entry collection tracker, AniimoGuide's 141 alternate-form list and AniimoVerse's 277-form inventory; investigate seven /98 page-navigation anomalies and all recorded tracker/taxonomy gaps.
