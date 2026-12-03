@@ -1,6 +1,6 @@
 # HPF-1A — Canonical Recipe Catalogue & Dependency Graph Milestone
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03 — active platform authority corrected
 Status: ACTIVE — newly established execution milestone
 Parent milestone: HPF-1 — Complete Homeland Production Intelligence Foundation
 Ultimate objective: Full Aniimo research, documentation, validation and optimization completion
@@ -110,7 +110,7 @@ Exit gate: every formula has its known execution method, timing model and gating
 - Recheck high-impact conflicts against at least two independent sources and the client where possible.
 - Maintain a short test queue for source disagreements, especially timers, E-mode behavior, recipe unlocks and yields.
 - Update source dates and document Last updated dates on every substantive change.
-- Synchronize GitHub, Notion and Dropbox in the same pass; verify each write by read-back.
+- Synchronize the canonical Dropbox foundation record and relevant GitHub structured/technical artifacts; verify each write by read-back. Notion is retired and must never be used as a synchronization destination.
 
 Exit gate: all milestone artefacts agree on status, counts, dates, links and unresolved issues. Any failed store write is marked UNSYNCED.
 
@@ -149,18 +149,18 @@ Exit gate: all milestone artefacts agree on status, counts, dates, links and unr
 | Dependency graph | 26 sample formula rows | All accessible formula chains linked |
 | Unlock/variant crosswalk | Partial | All known gates and execution variants classified |
 | Timing/staffing model | Public work-rate tables captured; not client-validated | Every formula's known timer/work model represented |
-| Synchronized release | Existing records synchronized | HPF-1A artefacts verified in all three stores |
+| Synchronized release | Existing records synchronized | HPF-1A artefacts verified in their appropriate active destinations (Dropbox foundation and GitHub structured/technical records) |
 
 # Definition of milestone completion
 
-HPF-1A is complete only when the exit gates A–G are satisfied, all accessible source rows are represented, every count mismatch is explained or explicitly documented as an inaccessible-source limitation, the canonical item/formula catalogue and dependency graph are usable, and GitHub, Notion and Dropbox have been read-back verified.
+HPF-1A is complete only when the exit gates A–G are satisfied, all accessible source rows are represented, every count mismatch is explained or explicitly documented as an inaccessible-source limitation, the canonical item/formula catalogue and dependency graph are usable, and the appropriate active destinations (Dropbox and GitHub where applicable) have been read-back verified. Notion is excluded.
 
 A source that cannot be fully accessed does not block honest progress forever, but its coverage must be bounded and marked. It cannot be counted as fully ingested.
 
 # Current status and first actions
 
 - Status: ACTIVE.
-- Overall Aniimo foundation estimate remains 85% qualitative; HPF-1A does not automatically increase it.
+- Overall Aniimo foundation status remains INCOMPLETE; no overall completion percentage is asserted. HPF-1A progress does not establish whole-foundation completion.
 - First action: create source-native row manifests and reconcile AniimoTools 468 against Aniimo Camp 385 by station, with explicit accounting for Electric-mode variants.
 - Second action: reconcile Aniimo.gg 615 against the canonical station/formula list.
 - Third action: normalize the 23 recipe-producing facility families and all upstream raw-material outputs.
@@ -177,7 +177,7 @@ Last updated: 2026-12-02.
 - Row-level sample: 26 formula rows; direct processing-value sample: 5 comparisons. These do not count as full ingestion.
 - 468 vs 385 remains unresolved. Both AniimoTools and Aniimo Camp display Electric alternatives; exact count semantics and unmatched rows still require station-by-station matching.
 - Farmland correction: current AniimoTools list is 25 rows (not the stale 23 count); AniimoPlay 25; Metabot 26. Captain Spud is absent from AniimoTools/AniimoPlay lists and present in Metabot; Aniimo Camp's current list includes Captain Spud and the two Harvest Moon crops.
-- Overall foundation estimate: 85% qualitative, unchanged. HPF-1A progress is not used to inflate the parent percentage.
+- Overall foundation status: INCOMPLETE. No overall completion percentage is asserted; HPF-1A progress is not a whole-foundation completion measure.
 - Next concrete action: build source-native station manifests, beginning with Farmland, Woodland, Mine and Well, then reconcile each production station and Electric method separately.
 
 Last updated: 2026-12-02.
@@ -189,12 +189,12 @@ HPF-1B — Primary Resource Systems Catalogue & Yield Baselines — has been cre
 
 - GitHub milestone: [HPF-1B](hpf-1b-primary-resource-systems-catalogue-milestone.md)
 - GitHub source-native manifests: [Farmland, Woodland, Mine and Well](primary-resource-systems-source-native-manifests-2026-12-02.md)
-- Notion milestone: https://app.notion.com/p/42a201aef33581a79c27da623df38ec1
-- Notion source-native manifests: https://app.notion.com/p/42a201aef33581b983ecd12033b78f06
+- Historical Notion source reference (retired; do not access): https://app.notion.com/p/42a201aef33581a79c27da623df38ec1
+- Historical Notion source-manifest reference (retired; do not access): https://app.notion.com/p/42a201aef33581b983ecd12033b78f06
 - Dropbox milestone: https://www.dropbox.com/scl/fi/uhcis1kboaers82w5rgle/Aniimo-HPF-1B-Primary-Resource-Systems-Catalogue-Yield-Baselines-2026-12-02.paper?rlkey=c6tkr78zutod93kdsfusql2su&dl=0
 - Dropbox source-native manifests: https://www.dropbox.com/scl/fi/rz3mcwb9qdpsnmk96re23/Aniimo-Primary-Resource-Systems-Source-Native-Manifests-2026-12-02.paper?rlkey=1bfq0tj3c2goz48q9yjzngkwk&dl=0
 
-HPF-1B status: ACTIVE, 2/5 gates complete (bounded to AniimoTools and Aniimo Camp for the four systems). HPF-1A remains ACTIVE with 0/7 fully closed exit gates. Overall foundation estimate remains 85% qualitative and unchanged.
+HPF-1B status: ACTIVE, 2/5 gates complete (bounded to AniimoTools and Aniimo Camp for the four systems). HPF-1A remains ACTIVE with 0/7 fully closed exit gates. Overall foundation status remains INCOMPLETE; no overall completion percentage is asserted.
 
 Last updated: 2026-12-02.
 
