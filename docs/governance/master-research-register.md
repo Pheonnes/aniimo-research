@@ -195,3 +195,12 @@
 - Dropbox audits also record the infrastructure plan's obsolete Notion platform role and old GitHub 403 blocker. Current roles are GitHub canonical foundation, Dropbox source/evidence archive, and Notion read-only migration source pending retirement.
 - GitHub recursive tree refreshed again: 163 tracked files (161 Markdown, two support files), response not truncated. Relative Markdown link audit remains pending.
 - Notion retirement remains BLOCKED. No deletion, archive or page alteration has been performed.
+
+
+## Individual Aniimo page migration checkpoint — 2026-12-03
+
+- Search discovery identified 93 numbered individual Aniimo Notion pages across six queries. Thirty have been preserved in six Dropbox source batches; 63 remain in the discovery queue. The count is search-derived and may increase with further page-graph traversal.
+- [Notion Individual Aniimo Source Migration Register](https://www.dropbox.com/scl/fi/n8k4si2m8hwdruqq1y6dh/Notion-Individual-Aniimo-Source-Migration-Register-2026-12-03.paper?rlkey=bo191qrmyg9jtb6dpk70ej0fy&dl=0) lists all 30 captured records, source links, batch destinations and namespace rules.
+- Idyll and Whisperwake Isles source-number namespaces remain separate. Numeric ID alone is not a safe join key.
+- Individual-page Notion fetches omitted explicit truncation/unknown-block metadata; the Dropbox batch register corrects earlier default false/zero values to NOT REPORTED. Source captures were read back successfully.
+- Currentness audit and row-level GitHub integration for these 30 records remain open. Notion retirement remains BLOCKED; no pages have been deleted.
