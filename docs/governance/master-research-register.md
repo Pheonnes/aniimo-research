@@ -33,6 +33,14 @@
 - Initial path-to-foundation assignments are recorded. Full content-level evidence re-rating, duplicate/alias checks, cross-link audit and remaining foundation gap review are still outstanding.
 - GOV-001 remains IN PROGRESS; this inventory checkpoint does not meet its completion gate.
 
+## Content-level audit checkpoint — 2026-12-02
+
+- Targeted content review inspected the governance register and filing architecture, representative foundation landing pages, Aniimo roster/form records, Homeland navigation, canonical RV disputed report and legacy Held Item pointers.
+- Corrected the Homeland foundation's stale RV conflict link and expanded the Homeland navigation index; both writes were fetched and matched after update.
+- Confirmed the RV cost conflict remains DISPUTED, roster/skill totals remain source-specific and unresolved, and Held Item legacy paths are pointers rather than competing canonical records.
+- Detailed sample and remaining completion gates: [GOV-001 Content-Level Filing Audit Checkpoint](gov-001-content-level-filing-audit-checkpoint-2026-12-02.md).
+- GOV-001 remains IN PROGRESS; this sampled review does not complete the 126-file content audit.
+
 ## Aniimo Encyclopedia filing audit checkpoint — 2026-12-02
 
 - Five subpage indexes established: Species & Forms; Attributes & Types; Abilities, Skills & Traits; Evolution, Form Changes & Growth; Acquisition & Cross-Foundation Links.
