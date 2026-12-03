@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/data/aniimo/schemas/form-record.schema.json",
+  "title": "Aniimo Form Record",
+  "type": "object",
+  "required": [
+    "form_id",
+    "parent_aniimo",
+    "form_name",
+    "evidence_class",
+    "verification_status",
+    "source_url"
+  ],
+  "properties": {
+    "form_id": {
+      "type": "string",
+      "pattern": "^ANI-FORM-[a-z0-9-]+$"
+    },
+    "parent_aniimo": {
+      "type": "string"
+    },
+    "form_name": {
+      "type": "string"
+    },
+    "morphology_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stage_as_reported": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "elements": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_entry_label": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "census_position": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "source_description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_batch": {
+      "type": "string"
+    },
+    "source_batch_row": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source_batch_blob_sha": {
+      "type": "string"
+    },
+    "evidence_class": {
+      "const": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION"
+    },
+    "verification_status": {
+      "enum": [
+        "NOT_INDEPENDENTLY_VERIFIED",
+        "CORROBORATED",
+        "CONFIRMED",
+        "DISPUTED",
+        "OUTDATED"
+      ]
+    },
+    "raw_source_row": {
+      "type": "string"
+    },
+    "field_gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
