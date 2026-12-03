@@ -16,6 +16,8 @@
 | CozyGameGuides Aniilog index | Updated 2026-10-30 | 118 Aniimo | 104 regional + 30 Prismana | 252 forms | 118 base + 134 alternate records; source states data read from wiki.aniimo.com | OBSERVED secondary-source snapshot |
 | AniimoWiki Aniilog database (aniimo-wiki.org) | Source snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 records | Earlier official-index snapshot; older roster scope | OBSERVED dated snapshot |
 | AniimoWiki form sweep (aniimo.wiki) | Full sweep 2026-08-21; page updated 2026-09-09 | 94 roster species | 130 additional form pages across 57 species | 224 implied pages if base and extra forms are combined | Pre-launch/launch-era form-page sweep; separate from later collection tracker | OBSERVED dated snapshot |
+| AniimoTools | Snapshot 2026-09-16 | 86 base Aniimo | 120 alternate forms | 206 implied records | Separate community-maintained official-source snapshot; may overlap with other 86/120 snapshot pages but not assumed identical | OBSERVED dated snapshot |
+| Aniilog.gg | Current page retrieved 2026-12-02 | 126 creatures | 261 forms | 126 creature identities | Community tracker with its own 48-family / 261-form headline; not interchangeable with AniimoVerse or AniimoPlay counts | OBSERVED secondary-source snapshot |
 | AniimoWiki collection tracker (aniimowiki.dev) | Page snapshot date not stated | Not consistently separated | 224 listed form entries | 224 tracker entries | Collection checklist; not equivalent to 225-row multi-form subset | OBSERVED; row-level scope join pending |
 | AniimoGG compendium | Public index snapshot 2026-11-06 | 118 Basic forms | 12 Prismana forms | 130 records | Explicitly limited to official form records in that public index; not all regional/seasonal forms | OBSERVED secondary-source snapshot |
 | AniimoGame.wiki AniideX | Current Steam package data; snapshot date not stated | 100 base Aniimo | 123 forms | 223 entries | Steam package-derived records plus retained official-profile families | OBSERVED secondary-source snapshot |
@@ -69,6 +71,8 @@ With the same 124 base entries, the reported alternate-form totals differ by 12 
 - AniimoPlay / AniimoGuide Aniidex: https://aniimoplay.com/aniidex
 - CozyGameGuides: https://cozygameguides.com/aniimo/aniilog/
 - AniimoWiki dated Aniilog database: https://aniimo-wiki.org/aniimo/
+- AniimoTools 2026-09-16 snapshot: https://aniimotools.com/aniimo/
+- Aniilog.gg community tracker: https://aniilog.gg/aniimo/
 - AniimoWiki form sweep: https://aniimo.wiki/guides/aniimo-forms/
 - AniimoWiki collection tracker: https://aniimowiki.dev/collection/
 - AniimoGG compendium: https://aniimogg.com/guides/confirmed-aniimo/
