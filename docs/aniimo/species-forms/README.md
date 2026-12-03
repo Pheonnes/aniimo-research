@@ -7,6 +7,7 @@
 Canonical numbered Aniimo families, base records, regional forms, Prismana forms, Sparkling/Umbral states, special forms, combat/boss forms and unreleased/client-file discoveries.
 
 ## Canonical catalogues
+- [Aniilog numbered-entry register — 124 source-listed entries](numbered-entry-register.md) — OBSERVED source transcription; family key intentionally unresolved pending lineage matching.
 - [Roster identity and count reconciliation](../roster-census.md)
 - [Form record schema](../form-record-schema.md)
 - Canonical species master register — NOT STARTED; requires source-row ingestion by stable Aniilog ID
@@ -21,7 +22,7 @@ Canonical numbered Aniimo families, base records, regional forms, Prismana forms
 - Never infer inherited stats, skills, habitats or Home Abilities.
 
 ## Current baseline and unresolved scope
-The AniimoVerse Aniilog currently advertises 124 numbered Aniimo and 277 forms; its tier board independently describes 277 votable forms representing 124 Aniimo. Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 alternate forms (265 indexed entries). These are source-specific scopes, not reconciled universal totals.
+The AniimoVerse Aniilog currently advertises 124 Aniimo entries and 277 forms; its tier board independently describes 277 votable forms representing 124 Aniimo. The 124 source entries must not be called 124 evolutionary families until the lineage crosswalk is complete. Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 alternate forms (265 indexed entries). These are source-specific scopes, not reconciled universal totals.
 
 ## Acceptance gate
 A species or form record is not complete until its source-native ID, parent relationship, exact label, classification, attributes, skills, traits, habitat/acquisition, version/build, evidence class and unresolved fields are recorded.
