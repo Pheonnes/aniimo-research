@@ -5,7 +5,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 151 tracked files expected (139 prior verified inventory + 12 new batch files); 149 Markdown files in the current audited set (137 prior + batches 04–15); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 136 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
+**Filing inventory:** 152 tracked files expected (139 prior verified inventory + 13 new batch files); 150 Markdown files in the current audited set (137 prior + batches 04–16); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 136 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
@@ -134,3 +134,5 @@
 - 2026-12-02: Added Batch 14 (8 rows; cumulative 189/225 across 56/74 species) for Budsquire, Grizbo, Helgon and Helmwhelp. Row-level census audit identified Budsquire at position 45 as a missing record; Batch 14 backfills it. Updated Species & Forms index, ANI-001 catalogue plan, census reconciliation and filing map. Recorded additional 98/124 navigation anomalies and collection-tracker omissions. Expected repository inventory: 150 tracked files / 148 Markdown; full recursive tree refresh and link audit remain pending. Dropbox synchronization pending; Notion remains UNSYNCED due workspace block limit.
 
 - 2026-12-02: Added Batch 15 (8 rows; cumulative 197/225 across 60/74 species) for Hummin, Hypnyto, Infergon and Inferlupa. Updated Species & Forms index, ANI-001 catalogue plan and form census reconciliation. Expected repository inventory: 151 tracked files / 149 Markdown; full recursive tree refresh and link audit remain pending. Dropbox synchronization pending; Notion remains UNSYNCED due workspace block limit.
+
+- 2026-12-02: Added Batch 16 (8 rows; cumulative 205/225 across 64/74 species) for Jawling, Jeglid, Melloblum and Piopiota. Updated Species & Forms index, ANI-001 catalogue plan and form census reconciliation. Expected repository inventory: 152 tracked files / 150 Markdown; full recursive tree refresh and link audit remain pending. Dropbox synchronization pending; Notion remains UNSYNCED due workspace block limit.
