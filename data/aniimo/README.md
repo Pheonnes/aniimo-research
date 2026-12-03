@@ -1,0 +1,19 @@
+# Aniimo structured data
+
+This directory contains canonical structured records for ANI-001. GitHub is the version-controlled source of truth for structured data; Dropbox holds narrative research, source evidence, revision history and audit records.
+
+## Current catalogue
+
+- [225-row multi-form source transcription](forms/multi-form-catalogue-225.json) — 225 unique parent/form records transcribed from the 18 GitHub detailed-form batches. Scope is 74 multi-form species only, not the complete 265/277 universe.
+- [Form record schema](schemas/form-record.schema.json) — common form-record shape.
+
+## Evidence and status
+
+Every record retains its source URL, source batch, source blob SHA, raw Markdown row, evidence class and verification status. All 225 records are secondary-source transcriptions and remain NOT_INDEPENDENTLY_VERIFIED. The 36 rows whose source tables omit an element value keep `elements: null` and identify that gap; no value is inferred.
+
+## Next ingestion gates
+
+1. Reconcile all 225 forms against official Wiki IDs and the AniimoPlay 141 alternate-form list.
+2. Add remaining full-roster records only after source-native identity mapping.
+3. Populate form-level stats, skills, traits, habitat, acquisition and mobility as linked records; never inherit fields without evidence.
+4. Build separate species/family, numbered-entry, skill-definition, learner-association and trait catalogues.
