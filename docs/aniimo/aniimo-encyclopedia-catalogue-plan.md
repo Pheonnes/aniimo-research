@@ -143,7 +143,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 | AniimoVerse skill learner associations | Not separately counted | 0 | NOT STARTED |
 | AniimoVerse trait definitions | 72 | 0 | NOT STARTED |
 | Trait learner associations and overrides | Unknown | 0 | NOT STARTED |
-| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 121/225 individual form rows ingested for 28 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
+| Form-level attributes and stat blocks | AniimoVerse 277 headline / AniimoGuide 265 entries; 74 multi-form species / 225 subset rows | 74 species and 20 morphology-type counts transcribed; 133/225 individual form rows ingested for 32 species; 12-record full-roster headline gap unresolved | DOCUMENTATION IN PROGRESS |
 | Evolution prerequisites and branches | 71 base routes + 57 form-specific routes; 2 supplemental individual-page routes | 71/71 guide base rows + 2 supplemental individual-page routes (73 directed base edges total) and 57/57 form-specific rows transcribed; structured IDs and client validation pending | DOCUMENTATION IN PROGRESS |
 | Habitat, acquisition and mobility crosswalk | Unknown | 0 | NOT STARTED |
 
@@ -151,7 +151,7 @@ The 124 source-entry transcription is available in [Aniilog Numbered-Entry Regis
 
 **Current state:** ANI-001 is active. Source baselines, the 124-entry transcription, the canonical catalogue plan and the skill-definition schema are documented; family lineage, the full 277-form export (109/225 rows from the multi-form subset are transcribed), 355 skill definitions and 72 trait definitions remain to be ingested and reconciled.
 
-**Detailed subset progress:** 121/225 individual form rows across 28/74 species; [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) and [Batch 07](species-forms/detailed-multi-form-records-batch-07.md) are now indexed.
+**Detailed subset progress:** 133/225 individual form rows across 32/74 species; [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) and [Batch 07](species-forms/detailed-multi-form-records-batch-07.md) and [Batch 08](species-forms/detailed-multi-form-records-batch-08.md) are now indexed.
 
 
 ## Evolutionary family crosswalk checkpoint — 2026-12-02
@@ -215,3 +215,8 @@ Captured 16 individual form rows for Glacy, Gracewing, Hexxin and Luminelle (Bat
 ## Detailed form record ingestion — batch 07 — 2026-12-02
 
 Captured 12 individual form rows for Emberpup, Flameruff, Glameep and Glynsera. Cumulative detailed multi-form subset transcription is 121/225 rows across 28/74 species. Preserved Whisperwake No.010 as a separate source namespace and recorded the Timberline vs Mountain Woods naming difference as UNRESOLVED pending source-ID reconciliation. This is OBSERVED secondary-source transcription, not full-roster completion or current-client validation.
+
+
+## Detailed form record ingestion — batch 08 — 2026-12-02
+
+Captured 12 individual form rows for Helmut, Jabster, Jeburst and Magmarex. Cumulative detailed multi-form subset transcription is 133/225 rows across 32/74 species. Preserved Whisperwake No.026 and No.028 namespaces and Magmarex Umbrabow's unstated stage. This remains OBSERVED secondary-source transcription; full-roster identity and current-client validation remain open.
