@@ -5,7 +5,7 @@
 **Last reviewed:** 2026-12-02  
 **Overall foundation completion:** NOT CALIBRATED  
 **Active objective count:** 1  
-**Filing inventory:** 158 tracked files expected (139 prior verified inventory + 15 new batch files + four audit/system/crosswalk records); 156 Markdown files in the current audited set (137 prior + batches 04–18 + four audit/system/crosswalk records); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 160 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
+**Filing inventory:** 158 tracked files expected (139 prior verified inventory + 15 new batch files + four audit/system/crosswalk records); 156 Markdown files in the current audited set (137 prior + batches 04–18 + four audit/system/crosswalk records); full recursive tree refresh pending. GOV-001 filing audit COMPLETED. Dropbox Paper index revision 161 and Batch 06 document revision 4 read back VERIFIED. Latest Notion ANI-001 update UNSYNCED because Notion rejected block creation at its free workspace limit; previous hub content remains present.
 **Dropbox synchronized catalogue:** [Aniimo Evolutionary Lineage & Requirements Catalogue](https://www.dropbox.com/scl/fi/0n8m8gmhfy0dnb7btn615/Aniimo-Evolutionary-Lineage-Requirements-Catalogue-2026-12-02.paper?rlkey=e967bmrj4fwk492tlkztjbxd7&dl=0) — revision 5, read back 2026-12-02.
 
 ## Active objective
