@@ -29,6 +29,11 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - [10. Narrative & Quests](docs/foundations/10-narrative-quests.md) — foundation mapped; quest and lore catalogues remain open.
 - [11. Live Operations & Version History](docs/foundations/11-live-operations-version-history.md) — official patch, season and build records assigned; build 4047363 filed here.
 
+## Governance and filing audit
+
+- [Research Record Filing Map](docs/governance/research-record-filing-map.md) — 115 tracked files inventoried; content-level verification and cross-link audit remain in progress.
+- [Homeland RV Unverified & Disputed Findings](docs/homeland/rv-progression/unverified-disputed/README.md) — disputed RV costs are segregated from confirmed progression data.
+
 ## Research navigation
 
 - [Aniimo Foundation Architecture & Research Filing Standard](docs/foundations/aniimo-foundation-architecture-and-filing-standard-2026-12-02.md) — defines the Foundation → Subpage → Catalogue → Subsubject → Evidence hierarchy, maps the 11 initial game foundations, and locates HPF-1A/1B and build 4047363 correctly.
