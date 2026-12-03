@@ -14,7 +14,7 @@ The September 19 currency guide is a useful broad index, but its terminology is 
 - whether acquisition is first-clear, recurring, account-wide or character-specific;
 - latest verified version and evidence class.
 
-Do not merge similarly named seasonal stamps. The September guide labels the Season 1 token “Windborn Stamps”, while later Part II sources refer to “Windchaser Stamps”. Preserve both labels with their season and source; confirm current client naming and conversion before any recommendation.
+Do not merge similarly named seasonal stamps. Season 1 Part I used Windborn Stamps; they converted at 1:2,000 Credits when Part II opened on 29 October. Part II uses Windchaser Stamps; the official 2 December Season 1 wrap-up states that any unused Windchaser Stamps will convert at 1:2,000 Credits by mail at the start of Season 2. These are two separate season-boundary conversions, not one continuous balance. Confirm the live Stamp Shop balance and final mail execution in-client.
 
 ### Primegy arithmetic and decision model
 
@@ -61,3 +61,12 @@ The December 10 Season 2 announcement previews new content. Do not record any un
 The prior imported currency snapshot lists the ordinary catch-report reward as 1,200 Credits. This is outdated. Official Aniimo Team Dev Feedback dated 2026-11-25 states that the base report reward increases from 1,200 to **1,600 Credits** in version 1.1.2, delivered with the 2026-11-26 update. Retain 1,200 only as the historical pre-1.1.2 value. Do not infer changes to Wild Surge, Alpha, Perfect, Umbral or Prismana report tiers from this adjustment; those tiers require separate evidence.
 
 **Currentness:** OFFICIALLY ANNOUNCED for the 1.1.2 patch value; confirm in the current client if calculating exact route yield. Source: [Official Aniimo Team Dev Feedback, 2026-11-25](https://steamcommunity.com/app/4126040/announcements/) (Q9).
+
+
+## 2026-12-03 official season-end currency ruling
+
+- **Windchaser Stamps:** unused balances convert to Credits at 1:2,000 at the start of Season 2; converted Credits are sent by in-game mail.
+- **Stamp Shop:** closes when Season 1 ends. The Wisptis Scythe is removed at the same boundary; stock and purchase limits reset after the Season 2 update.
+- **Voxel Coin:** the 13 November Known Issues & Fixes notice says the Voxel Coin cap issue was fixed. It does not publish the numeric cap or list the covered activities; keep the amount and scope unverified until the current client counter is checked.
+
+Sources: [Official Season 1 Wrap-Up, 2 December 2026](https://steamcommunity.com/app/4126040/announcements/) and [Official Known Issues & Fixes, 13 November 2026](https://aniimo.com/newslist/detail/100275).
