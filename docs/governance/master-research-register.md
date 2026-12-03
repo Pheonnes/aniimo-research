@@ -167,7 +167,7 @@
 ## Platform reconciliation checkpoint — 2026-12-03
 
 - [Platform Reconciliation Audit](platform-reconciliation-audit-2026-12-03.md) records the Dropbox inventory, preservation moves, private repository status, and selected GitHub/Dropbox document synchronization.
-- Dropbox recursive inventory: 107 entries (82 files, 25 folders), complete listing; project root contains only `Research Library`.
+- Dropbox recursive inventory after adding the audit Paper record: 108 entries (83 files, 25 folders), complete listing; the pre-audit-artifact snapshot was 107 entries. Project root contains only `Research Library`.
 - HPF-1, HPF-1A and HPF-1B Dropbox Paper records were updated from GitHub canonical records and returned revisions 4, 13 and 11 respectively.
 - The Form Source Snapshot & Count Matrix was added to GitHub and linked from the Aniimo roster census.
 - Overall foundation completion remains NOT CALIBRATED; the former 85% figure is historical only.
