@@ -14,6 +14,11 @@ This folder holds system-level rules and navigation. Individual facility, recipe
 - [HPF-1B — Primary Resource Systems Catalogue & Yield Baselines](hpf-1b-primary-resource-systems-catalogue-milestone.md)
 - [Primary Resource Systems — Source-Native Manifests (2026-12-02)](primary-resource-systems-source-native-manifests-2026-12-02.md)
 
+## RV progression — unverified and disputed findings
+
+- [Unverified & Disputed Findings](../rv-progression/unverified-disputed/README.md) — isolated register for RV upgrade costs and other requirements awaiting current-client or primary-source verification.
+- [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](../rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — DISPUTED; do not use a single definitive cost.
+
 ## Evidence baseline
 AniimoVerse Homeland guide updated 14 Nov 2026; Aniimo Guide facility data build 1.1.3846247, checked 23 Nov 2026. Community-maintained, not official developer documentation. Validate live-client values after patches.
 
