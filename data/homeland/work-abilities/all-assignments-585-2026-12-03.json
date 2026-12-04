@@ -1,0 +1,2246 @@
+{
+  "record_id": "HWA-ASSIGNMENT-CATALOGUE-2026-12-03",
+  "source": "AniimoVerse 13-category Homeland work-abilities directory",
+  "captured_at": "2026-12-03",
+  "counting_unit": "one exact species-form-work-ability-level assignment per row",
+  "assignment_count": 371,
+  "unique_species_form_pairs_in_partial_batch": 222,
+  "expected_total_categories": 13,
+  "included_categories": [
+    "Artisanship",
+    "Dark",
+    "Earth",
+    "Fire",
+    "Grass",
+    "Hauling",
+    "Ice"
+  ],
+  "rows": [
+    {
+      "species": "Blazen",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Ekrim",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Gachapus",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Hexxin",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Ignitis",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Jabster",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Luminelle",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Melloblum",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Royalby",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Thornblade",
+      "form": "Prismana",
+      "ability": "Artisanship",
+      "level": 4
+    },
+    {
+      "species": "Blazen",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Blazen",
+      "form": "Timberline Form",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Dazmand",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Eklue",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Ekrim",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Gachapus",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Hoptail",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Forest",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Highland Form",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Rainfall Form",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Rainfall Form",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Melloblum",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Snowfield",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Highland Form",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Flowerfield",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Popapus",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Prawnch",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Thunderstorm",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Towerwood Form",
+      "ability": "Artisanship",
+      "level": 3
+    },
+    {
+      "species": "Hexxin",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 2
+    },
+    {
+      "species": "Hexxin",
+      "form": "Mountain",
+      "ability": "Artisanship",
+      "level": 2
+    },
+    {
+      "species": "Squashel",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 2
+    },
+    {
+      "species": "Veilfloat",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 2
+    },
+    {
+      "species": "Besauce",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Bolty",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Bolty",
+      "form": "Timberline Form",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Budsquire",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Budsquire",
+      "form": "Towerwood Form",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Bulbly",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Eko",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Snowfield",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Highland Form",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Flowerfield",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Squarrel",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Basic",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Forest",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Highland Form",
+      "ability": "Artisanship",
+      "level": 1
+    },
+    {
+      "species": "Ekrim",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Hexxin",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Ignitis",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Pawney",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Pouchwisp",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Stellarys",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 4
+    },
+    {
+      "species": "Blazen",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Dreaple",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Ekrim",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Fragrancier",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Gachapus",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Glameep",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Grizbo",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Forest",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Highland Form",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Magmarex",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Snowfield",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Timberline Form",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Pouchwisp",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Snowfield",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Timberline Form",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Rainfall Form",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Prismana",
+      "ability": "Dark",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Nighttime",
+      "ability": "Dark",
+      "level": 2
+    },
+    {
+      "species": "Gracewing",
+      "form": "Nighttime",
+      "ability": "Dark",
+      "level": 2
+    },
+    {
+      "species": "Hexxin",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 2
+    },
+    {
+      "species": "Hexxin",
+      "form": "Mountain",
+      "ability": "Dark",
+      "level": 2
+    },
+    {
+      "species": "Jabster",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 2
+    },
+    {
+      "species": "Piopiota",
+      "form": "Nighttime",
+      "ability": "Dark",
+      "level": 2
+    },
+    {
+      "species": "Bonesky",
+      "form": "Nighttime",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Celestis",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Coinwisp",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Dewy",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Fenrier",
+      "form": "Nighttime",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Nighttime",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Snowfield",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Timberline Form",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Basic",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Forest",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Highland Form",
+      "ability": "Dark",
+      "level": 1
+    },
+    {
+      "species": "Grizbo",
+      "form": "Prismana",
+      "ability": "Earth",
+      "level": 4
+    },
+    {
+      "species": "Waleetle",
+      "form": "Prismana",
+      "ability": "Earth",
+      "level": 4
+    },
+    {
+      "species": "Bailite",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Snowfield",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Rainfall Form",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Grizbo",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Minespine",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Mudflat Form",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Beach Form",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Bay Form",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Snowfield",
+      "ability": "Earth",
+      "level": 3
+    },
+    {
+      "species": "Geodeback",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 2
+    },
+    {
+      "species": "Gracewing",
+      "form": "Timberline Form",
+      "ability": "Earth",
+      "level": 2
+    },
+    {
+      "species": "Magmarex",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 2
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Highland Form",
+      "ability": "Earth",
+      "level": 2
+    },
+    {
+      "species": "Tuckin",
+      "form": "Mountain",
+      "ability": "Earth",
+      "level": 2
+    },
+    {
+      "species": "Baleetle",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Baleetle",
+      "form": "Snowfield",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Mudflat Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Beach Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Bay Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Cozite",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Cubbo",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Flameruff",
+      "form": "Highland Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Timberline Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Lavazar",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Pebbling",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Reefish",
+      "form": "Basic",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Reefish",
+      "form": "Rainfall Form",
+      "ability": "Earth",
+      "level": 1
+    },
+    {
+      "species": "Infergon",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 4
+    },
+    {
+      "species": "Magmarex",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 4
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 4
+    },
+    {
+      "species": "Sparkelf",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 4
+    },
+    {
+      "species": "Ekrim",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Forest",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Flowerfield",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Infergon",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Prismana",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Magmarex",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Thunderstorm",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Timberline Form",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Sparkelf",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 3
+    },
+    {
+      "species": "Flameruff",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Timberline Form",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Ignitis",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Lavazar",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Forest",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Flowerfield",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Squashel",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 2
+    },
+    {
+      "species": "Emberpup",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Timberline Form",
+      "ability": "Fire",
+      "level": 1
+    },
+    {
+      "species": "Squarrel",
+      "form": "Basic",
+      "ability": "Fire",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Highland Form",
+      "ability": "Fire",
+      "level": 1
+    },
+    {
+      "species": "Glameep",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 4
+    },
+    {
+      "species": "Irisal",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 4
+    },
+    {
+      "species": "Irisalis",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 4
+    },
+    {
+      "species": "Melloblum",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 4
+    },
+    {
+      "species": "Somniwing",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 4
+    },
+    {
+      "species": "Thornblade",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 4
+    },
+    {
+      "species": "Crocobask",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Glameep",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Glameep",
+      "form": "Tempest Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Hexxin",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Forest",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Grassland Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Plateau Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Timberline Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Leafy",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Melloblum",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Snowfield",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Flowerfield",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Thunderstorm",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Towerwood Form",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Mountain",
+      "ability": "Grass",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 2
+    },
+    {
+      "species": "Gracewing",
+      "form": "Flowerfield",
+      "ability": "Grass",
+      "level": 2
+    },
+    {
+      "species": "Ignitis",
+      "form": "Forest",
+      "ability": "Grass",
+      "level": 2
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 2
+    },
+    {
+      "species": "Tromber",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 2
+    },
+    {
+      "species": "Tubster",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 2
+    },
+    {
+      "species": "Bubbeep",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Budsquire",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Budsquire",
+      "form": "Towerwood Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Chirpi",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Flowerfield",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Hexxin",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Hexxin",
+      "form": "Mountain",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Hummin",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Hummin",
+      "form": "Mountain",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Forest",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Grassland Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Prismana",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Plateau Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Timberline Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Snowfield",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Highland Form",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Flowerfield",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Salabask",
+      "form": "Basic",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Forest",
+      "ability": "Grass",
+      "level": 1
+    },
+    {
+      "species": "Glacy",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Glynsera",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Grizbo",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Infergon",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Jeburst",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Magmarex",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Pawney",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Waleetle",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 4
+    },
+    {
+      "species": "Bailite",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Rainfall Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Crocobask",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Dewlop",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Dewlop",
+      "form": "Waterfall Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Waterfall Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Fenmane",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Fennelun",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Geoclaw",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Flowerfield",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Nighttime",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Grizbo",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Helgon",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Helgon",
+      "form": "Mountain",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Helion",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Hypnyto",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Infergon",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Jaguaraun",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Tempest Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Leafy",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Lunara",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Magmarex",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Mesmerowl",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Minespine",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Timberline Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Timberline Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Highland Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Thunderstorm",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Timberline Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Mudflat Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Beach Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Bay Form",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Soleon",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Sugarslime",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Mountain",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 3
+    },
+    {
+      "species": "Fenrier",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Fenrier",
+      "form": "Nighttime",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Highland Form",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Timberline Form",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Geodeback",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Helmwhelp",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Helmwhelp",
+      "form": "Mountain",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Lavazar",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Flowerfield",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 2
+    },
+    {
+      "species": "Baleetle",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Baleetle",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Nighttime",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Mudflat Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Beach Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Bay Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Cozite",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Cubbo",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Timberline Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Fentuft",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Timberline Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Hypnowl",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Jawling",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Jawling",
+      "form": "Mountain",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Tempest Form",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Pebbling",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Salabask",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Saws",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Flowerfield",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Snowfield",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Sugarfish",
+      "form": "Basic",
+      "ability": "Hauling",
+      "level": 1
+    },
+    {
+      "species": "Glynsera",
+      "form": "Prismana",
+      "ability": "Ice",
+      "level": 4
+    },
+    {
+      "species": "Jabster",
+      "form": "Prismana",
+      "ability": "Ice",
+      "level": 4
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "ability": "Ice",
+      "level": 4
+    },
+    {
+      "species": "Geoclaw",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Nighttime",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Rainfall Form",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Prawnch",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Prismana",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Sugarslime",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Fenrier",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Fenrier",
+      "form": "Nighttime",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Glacy",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Glacy",
+      "form": "Flowerfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Glacy",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Pawney",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Pomawk",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Rookey",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Turbo",
+      "form": "Plateau Form",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Waleetle",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 2
+    },
+    {
+      "species": "Baleetle",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Nighttime",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Plateau Form",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Pranky",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Snowfield",
+      "ability": "Ice",
+      "level": 1
+    },
+    {
+      "species": "Sugarfish",
+      "form": "Basic",
+      "ability": "Ice",
+      "level": 1
+    }
+  ]
+}
