@@ -3,7 +3,7 @@
 **Record:** DB-FOUNDATION-OPT-2026-12-04  
 **Snapshot:** 2026-12-04  
 **Status:** Active implementation plan  
-**Scope:** Database organization, canonical ownership, schemas, identifiers, relationships, provenance, lookup and calculation readiness. Application integration is outside the current work scope.
+**Scope:** Database organization, canonical ownership, schemas, identifiers, relationships, provenance, lookup and calculation readiness.
 
 ## 1. Objective
 
