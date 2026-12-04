@@ -81,7 +81,15 @@
       "Version history": 1
     },
     "formal_schema_mappings": 55,
-    "formal_validation_claims": 55
+    "formal_validation_claims": 55,
+    "floot_runtime_status_counts": {
+      "reference_only": 32,
+      "planned_runtime_feed": 13,
+      "project_operations_only": 5,
+      "live_runtime_feed": 2,
+      "test_capture_only": 3
+    },
+    "downstream_consumer_declarations": 55
   },
   "datasets": [
     {
