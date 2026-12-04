@@ -58,6 +58,8 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Floral Windmill](floral-windmill.md) — complete single-level Scales ×8/×12, Leisure family restriction, Nimble and Light-gated audit
 - [Hatchinator](hatchinator.md) — complete RV2–9 placement, ten-device Home cap, incubation, Caress and Outpost comparison audit
 
+- [Infrastructure and Hatchinator coverage audit](infrastructure-and-hatchinator-coverage-audit-2026-12-04.md) — power generation/grid, climate/light coverage and egg incubation workflow.
+
 ## Coverage
 The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-nine families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace, Cooling Unit, Sunlamp, Tidewhisper Sandcastle, Nimbus Bed, Dewy House, Starfall Hammock, Floral Windmill and Hatchinator. No facility families remain unaudited to be functionally audited individually before staffing or profitability conclusions.
 
