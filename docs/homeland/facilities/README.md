@@ -28,6 +28,7 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Woodland](woodland.md) — [upgrades](woodland/upgrades.md) · [outputs/byproducts](woodland/outputs.md) · [timing/environment](woodland/timing-environment.md)
 
 ## Materials processing
+- [Materials processing coverage audit](processing-facility-coverage-audit-2026-12-04.md) — all 12 processing facilities, 178 canonical formulas, seasonal/source conflicts and method-row gaps.
 - [Carousel Mill](carousel-mill.md) — [upgrades/power](carousel-mill/upgrades.md) · [recipes](carousel-mill/recipes.md) · [timing/E-mode](carousel-mill/timing-emode.md)
 - [Crafting Table](crafting-table.md) — [upgrades/power](crafting-table/upgrades.md) · [recipes](crafting-table/recipes.md) · [timing/E-mode](crafting-table/timing-emode.md)
 - [Jukebox Dryer](jukebox-dryer.md) — complete facility, recipe, staffing and E-mode audit
