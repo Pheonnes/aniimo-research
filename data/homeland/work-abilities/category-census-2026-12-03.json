@@ -1,0 +1,356 @@
+{
+  "record_id": "HWA-CENSUS-2026-12-03",
+  "captured_at": "2026-12-03",
+  "directory_source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities",
+    "page_title": "Aniimo Homeland Work Abilities & Workers · AniimoVerse",
+    "displayed_category_count": 13,
+    "pagination": "1 of 1",
+    "page_update_date": null
+  },
+  "comparison_source": {
+    "site": "AniimoTools",
+    "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_update_date": "2026-11-28",
+    "counting_note": "AniimoTools presents grouped Aniimo and explicitly named form rows by ability level. It is not the same counting unit as AniimoVerse exact species-form rows."
+  },
+  "total_categories": 13,
+  "aniimoverse_total_exact_form_rows": 585,
+  "categories": [
+    {
+      "category": "Artisanship",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/artisanship-1101",
+      "aniimoverse_displayed_rows": 56,
+      "aniimoverse_level_counts": {
+        "1": 15,
+        "2": 4,
+        "3": 25,
+        "4": 12
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 38,
+      "aniimotools_level_counts": {
+        "1": 8,
+        "2": 3,
+        "3": 15,
+        "4": 12
+      },
+      "aniimotools_header_aniimo_count": 26,
+      "aniimotools_header_form_count": 12,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 18,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Dark",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/dark-1007",
+      "aniimoverse_displayed_rows": 50,
+      "aniimoverse_level_counts": {
+        "1": 12,
+        "2": 6,
+        "3": 25,
+        "4": 7
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 38,
+      "aniimotools_level_counts": {
+        "1": 8,
+        "2": 5,
+        "3": 18,
+        "4": 7
+      },
+      "aniimotools_header_aniimo_count": 16,
+      "aniimotools_header_form_count": 22,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 12,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Earth",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/earth-1003",
+      "aniimoverse_displayed_rows": 35,
+      "aniimoverse_level_counts": {
+        "1": 15,
+        "2": 5,
+        "3": 13,
+        "4": 2
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 24,
+      "aniimotools_level_counts": {
+        "1": 10,
+        "2": 5,
+        "3": 7,
+        "4": 2
+      },
+      "aniimotools_header_aniimo_count": 16,
+      "aniimotools_header_form_count": 8,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 11,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Fire",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/fire-1000",
+      "aniimoverse_displayed_rows": 34,
+      "aniimoverse_level_counts": {
+        "1": 5,
+        "2": 11,
+        "3": 14,
+        "4": 4
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 21,
+      "aniimotools_level_counts": {
+        "1": 3,
+        "2": 6,
+        "3": 8,
+        "4": 4
+      },
+      "aniimotools_header_aniimo_count": 12,
+      "aniimotools_header_form_count": 9,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 13,
+      "row_level_crosswalk_status": "21/21 shared species-level/explicit-form assignments matched; 13 additional exact AniimoVerse rows"
+    },
+    {
+      "category": "Grass",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/grass-1001",
+      "aniimoverse_displayed_rows": 56,
+      "aniimoverse_level_counts": {
+        "1": 23,
+        "2": 6,
+        "3": 21,
+        "4": 6
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 32,
+      "aniimotools_level_counts": {
+        "1": 11,
+        "2": 6,
+        "3": 9,
+        "4": 6
+      },
+      "aniimotools_header_aniimo_count": 19,
+      "aniimotools_header_form_count": 13,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 24,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Hauling",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+      "aniimoverse_displayed_rows": 108,
+      "aniimoverse_level_counts": {
+        "1": 29,
+        "2": 12,
+        "3": 56,
+        "4": 11
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Checkbox enabled; no additional rows appeared",
+      "aniimotools_level_rows": 65,
+      "aniimotools_level_counts": {
+        "1": 16,
+        "2": 6,
+        "3": 32,
+        "4": 11
+      },
+      "aniimotools_header_aniimo_count": 56,
+      "aniimotools_header_form_count": 11,
+      "aniimotools_additional_not_yet_in_aniilog": 2,
+      "aniimoverse_minus_aniimotools_visible_rows": 43,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Ice",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/ice-1005",
+      "aniimoverse_displayed_rows": 32,
+      "aniimoverse_level_counts": {
+        "1": 9,
+        "2": 11,
+        "3": 9,
+        "4": 3
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 26,
+      "aniimotools_level_counts": {
+        "1": 8,
+        "2": 8,
+        "3": 7,
+        "4": 3
+      },
+      "aniimotools_header_aniimo_count": 10,
+      "aniimotools_header_form_count": 16,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 6,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Leisure",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/leisure-1102",
+      "aniimoverse_displayed_rows": 61,
+      "aniimoverse_level_counts": {
+        "1": 22,
+        "2": 3,
+        "3": 27,
+        "4": 9
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 32,
+      "aniimotools_level_counts": {
+        "1": 9,
+        "2": 2,
+        "3": 12,
+        "4": 9
+      },
+      "aniimotools_header_aniimo_count": 25,
+      "aniimotools_header_form_count": 7,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 29,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Light",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/light-1008",
+      "aniimoverse_displayed_rows": 13,
+      "aniimoverse_level_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 13,
+        "4": 0
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 11,
+      "aniimotools_level_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 11,
+        "4": 0
+      },
+      "aniimotools_header_aniimo_count": 2,
+      "aniimotools_header_form_count": 9,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 2,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Lightning",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/lightning-1004",
+      "aniimoverse_displayed_rows": 26,
+      "aniimoverse_level_counts": {
+        "1": 5,
+        "2": 6,
+        "3": 11,
+        "4": 4
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 23,
+      "aniimotools_level_counts": {
+        "1": 4,
+        "2": 6,
+        "3": 9,
+        "4": 4
+      },
+      "aniimotools_header_aniimo_count": 12,
+      "aniimotools_header_form_count": 11,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 3,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Perfumery",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/perfumery-1103",
+      "aniimoverse_displayed_rows": 2,
+      "aniimoverse_level_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 2,
+      "aniimotools_level_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 0
+      },
+      "aniimotools_header_aniimo_count": 2,
+      "aniimotools_header_form_count": 0,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 0,
+      "row_level_crosswalk_status": "2/2 rows and level split match"
+    },
+    {
+      "category": "Water",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/water-1002",
+      "aniimoverse_displayed_rows": 60,
+      "aniimoverse_level_counts": {
+        "1": 15,
+        "2": 16,
+        "3": 23,
+        "4": 6
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 44,
+      "aniimotools_level_counts": {
+        "1": 11,
+        "2": 13,
+        "3": 14,
+        "4": 6
+      },
+      "aniimotools_header_aniimo_count": 29,
+      "aniimotools_header_form_count": 15,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 16,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    },
+    {
+      "category": "Wind",
+      "aniimoverse_url": "https://www.aniimoverse.com/homeland/work-abilities/wind-1006",
+      "aniimoverse_displayed_rows": 52,
+      "aniimoverse_level_counts": {
+        "1": 17,
+        "2": 4,
+        "3": 27,
+        "4": 4
+      },
+      "aniimoverse_arithmetic_verified": true,
+      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "aniimotools_level_rows": 29,
+      "aniimotools_level_counts": {
+        "1": 8,
+        "2": 3,
+        "3": 14,
+        "4": 4
+      },
+      "aniimotools_header_aniimo_count": 21,
+      "aniimotools_header_form_count": 8,
+      "aniimotools_additional_not_yet_in_aniilog": 0,
+      "aniimoverse_minus_aniimotools_visible_rows": 23,
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+    }
+  ],
+  "validation_notes": [
+    "All 13 AniimoVerse category pages were inspected with TinyFish. Their displayed level badges were independently summed to the displayed category total.",
+    "The 585-row total is the sum of the 13 category-page counts and is a sum of category-specific species-form records, not a unique Aniimo count.",
+    "AniimoTools counts/grouping differ from AniimoVerse exact-form rows; count deltas must not be interpreted as missing or extra Aniimo species without row-level joins.",
+    "Fire has a completed row-level comparison: all 21 AniimoTools entries match species/level assignments in AniimoVerse; AniimoVerse lists 13 additional regional-form rows.",
+    "Perfumery has a matching total and level split across sources; a full row-level join is still to be documented.",
+    "Hauling page reports two more entries not yet in the Aniilog on the AniimoTools guide; its visible level rows total 65 while header reports 56 Aniimo plus 11 forms.",
+    "Most AniimoVerse category pages showed Include unavailable entries unchecked. Hauling was checked and no additional rows appeared. Complete unavailable-entry coverage remains open."
+  ]
+}
