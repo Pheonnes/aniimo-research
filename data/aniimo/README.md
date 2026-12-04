@@ -7,6 +7,8 @@ This directory contains canonical structured records for ANI-001. GitHub is the 
 - [225-row multi-form source transcription](forms/multi-form-catalogue-225.json) — 225 unique parent/form records transcribed from the 18 GitHub detailed-form batches. Scope is 74 multi-form species only, not the complete 265/277 universe.
 - [Form record schema](schemas/form-record.schema.json) — common form-record shape.
 
+- [Form–skill–trait identity crosswalk](forms/form-skill-trait-identity-crosswalk.json) — links 50 Official Wiki detail records to 39 form IDs, 253 skill IDs and 50 trait IDs; 11 details remain outside the 225-form subset.
+
 ## Evidence and status
 
 Every record retains its source URL, source batch, source blob SHA, raw Markdown row, evidence class and verification status. All 225 records are secondary-source transcriptions and remain NOT_INDEPENDENTLY_VERIFIED. The 36 rows whose source tables omit an element value keep `elements: null` and identify that gap; no value is inferred.
