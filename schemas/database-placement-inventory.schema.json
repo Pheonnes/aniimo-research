@@ -15,7 +15,8 @@
       "format": "date"
     },
     "source_systems": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     },
     "github_records": {
       "type": "array",
