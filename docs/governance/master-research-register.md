@@ -82,3 +82,8 @@ A live browser audit observed the page headline of 265 entries, the 0/261 tracke
 - Paired AniimoVerse comparison: 10/10 identity, element, role, base ATK and trait agreement; all 36 named skill rows found. 34 descriptions match after normalization. Eko and Eklue Arc Strike differ: Official Wiki describes a stun; AniimoVerse adds Ice damage and Frozen. Power 20 and EP cost 10 match. This remains an open source conflict.
 - Structured data: [Official Wiki details 031–040](../../../data/aniimo/forms/official-wiki-base-form-details-031-040.json); [cross-source audit 031–040](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json).
 - No live-client verification claimed.
+
+
+## Paired source audit summary — Official Wiki and AniimoVerse entries 001–040 — 2026-12-03
+
+Forty Official Wiki page records are now captured and paired with AniimoVerse pages (39 Basic Form pages plus Somniwing Prismana Form 030). Aggregate structured coverage: 168 named-skill rows, 208 skill rows including ATK basic attacks, 40 traits, 80 visible Resonance Training rows; 31 exact links to the 225-row multi-form subset and nine records outside that subset. Cross-source agreement: 40/40 identities, 38/40 element sets, 40/40 roles, 39/40 base ATK values, 40/40 stat-sum calculations and 40/40 trait names. 163/168 skill descriptions match after normalization. Five open conflict groups are preserved: Tornado, Verdant Beam, Arc Strike, Rock/Earth element terminology, and Hexxin ATK. See [aggregate audit JSON](../../../data/aniimo/forms/cross-source-audit-summary-001-040.json) and [aggregate report](../species-forms/cross-source-audit-summary-001-040.md).
