@@ -16,7 +16,10 @@
     "exact_matches": 57,
     "suffix_normalized_matches": 150,
     "ambiguous": 0,
-    "unmatched": 54
+    "unmatched": 54,
+    "roster_unique_matches": 235,
+    "roster_ambiguous_names": 24,
+    "roster_not_found": 2
   },
   "sources": [
     {
@@ -26,6 +29,10 @@
     {
       "path": "data/aniimo/forms/multi-form-catalogue-225.json",
       "role": "form_identity_target"
+    },
+    {
+      "path": "data/aniimo/roster/official-wiki-index-entries-2026-12-03.json",
+      "role": "species_identity_index"
     }
   ],
   "records": [
@@ -47,7 +54,15 @@
       "candidate_form_ids": [
         "ANI-FORM-blazen-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-046-blazen-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-046-blazen-01"
+      ],
+      "official_wiki_source_numbers": [
+        "046"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Ekrim",
@@ -67,7 +82,16 @@
       "candidate_form_ids": [
         "ANI-FORM-ekrim-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-029-ekrim-01",
+        "ANI-WIKI-INDEX-029-ekrim-03"
+      ],
+      "official_wiki_source_numbers": [
+        "029"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Fenmane",
@@ -88,7 +112,15 @@
       "candidate_form_ids": [
         "ANI-FORM-fenmane-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-060-fenmane-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-060-fenmane-01"
+      ],
+      "official_wiki_source_numbers": [
+        "060"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fulmintis",
@@ -108,7 +140,15 @@
       "candidate_form_ids": [
         "ANI-FORM-fulmintis-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10003-fulmintis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10003-fulmintis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Gachapus",
@@ -128,7 +168,15 @@
       "candidate_form_ids": [
         "ANI-FORM-gachapus-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-gachapus-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-gachapus-02"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hexxin",
@@ -148,7 +196,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hexxin-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-021-hexxin-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-021-hexxin-01"
+      ],
+      "official_wiki_source_numbers": [
+        "021"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Ignitis",
@@ -168,7 +224,15 @@
       "candidate_form_ids": [
         "ANI-FORM-ignitis-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-041-ignitis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-041-ignitis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "041"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jabster",
@@ -188,7 +252,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jabster-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-jabster-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-jabster-02"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Luminelle",
@@ -208,7 +280,15 @@
       "candidate_form_ids": [
         "ANI-FORM-luminelle-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-079-luminelle-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-079-luminelle-01"
+      ],
+      "official_wiki_source_numbers": [
+        "079"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Melloblum",
@@ -228,7 +308,16 @@
       "candidate_form_ids": [
         "ANI-FORM-melloblum-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-035-melloblum-01",
+        "ANI-WIKI-INDEX-035-melloblum-02"
+      ],
+      "official_wiki_source_numbers": [
+        "035"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Royalby",
@@ -248,7 +337,16 @@
       "candidate_form_ids": [
         "ANI-FORM-royalby-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-022-royalby-01",
+        "ANI-WIKI-INDEX-022-royalby-03"
+      ],
+      "official_wiki_source_numbers": [
+        "022"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Thornblade",
@@ -268,7 +366,15 @@
       "candidate_form_ids": [
         "ANI-FORM-thornblade-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-034-thornblade-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-034-thornblade-01"
+      ],
+      "official_wiki_source_numbers": [
+        "034"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Blazen",
@@ -286,7 +392,15 @@
       "candidate_form_ids": [
         "ANI-FORM-blazen-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-046-blazen-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-046-blazen-01"
+      ],
+      "official_wiki_source_numbers": [
+        "046"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Blazen",
@@ -304,7 +418,15 @@
       "candidate_form_ids": [
         "ANI-FORM-blazen-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-046-blazen-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-046-blazen-01"
+      ],
+      "official_wiki_source_numbers": [
+        "046"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dazmand",
@@ -320,7 +442,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10002-dazmand-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10002-dazmand-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10002"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Eklue",
@@ -336,7 +466,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-032-eklue-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-032-eklue-01"
+      ],
+      "official_wiki_source_numbers": [
+        "032"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Ekrim",
@@ -354,7 +492,16 @@
       "candidate_form_ids": [
         "ANI-FORM-ekrim-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-029-ekrim-01",
+        "ANI-WIKI-INDEX-029-ekrim-03"
+      ],
+      "official_wiki_source_numbers": [
+        "029"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Fulmintis",
@@ -372,7 +519,15 @@
       "candidate_form_ids": [
         "ANI-FORM-fulmintis-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10003-fulmintis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10003-fulmintis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Gachapus",
@@ -390,7 +545,15 @@
       "candidate_form_ids": [
         "ANI-FORM-gachapus-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-gachapus-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-gachapus-02"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hoptail",
@@ -408,7 +571,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10004-hoptail-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10004-hoptail-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10004"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Ignitis",
@@ -426,7 +597,15 @@
       "candidate_form_ids": [
         "ANI-FORM-ignitis-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-041-ignitis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-041-ignitis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "041"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Ignitis",
@@ -446,7 +625,15 @@
       "candidate_form_ids": [
         "ANI-FORM-ignitis-forest-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-041-ignitis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-041-ignitis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "041"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Ignitis",
@@ -466,7 +653,15 @@
       "candidate_form_ids": [
         "ANI-FORM-ignitis-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-041-ignitis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-041-ignitis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "041"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jabster",
@@ -486,7 +681,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jabster-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-jabster-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-jabster-02"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jabster",
@@ -506,7 +709,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jabster-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-jabster-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-jabster-02"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Luminelle",
@@ -524,7 +735,15 @@
       "candidate_form_ids": [
         "ANI-FORM-luminelle-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-079-luminelle-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-079-luminelle-01"
+      ],
+      "official_wiki_source_numbers": [
+        "079"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Luminelle",
@@ -544,7 +763,15 @@
       "candidate_form_ids": [
         "ANI-FORM-luminelle-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-079-luminelle-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-079-luminelle-01"
+      ],
+      "official_wiki_source_numbers": [
+        "079"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Melloblum",
@@ -562,7 +789,16 @@
       "candidate_form_ids": [
         "ANI-FORM-melloblum-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-035-melloblum-01",
+        "ANI-WIKI-INDEX-035-melloblum-02"
+      ],
+      "official_wiki_source_numbers": [
+        "035"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Pomawk",
@@ -580,7 +816,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomawk-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-037-pomawk-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-037-pomawk-01"
+      ],
+      "official_wiki_source_numbers": [
+        "037"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomawk",
@@ -600,7 +844,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomawk-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-037-pomawk-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-037-pomawk-01"
+      ],
+      "official_wiki_source_numbers": [
+        "037"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomawk",
@@ -618,7 +870,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomawk-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-037-pomawk-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-037-pomawk-01"
+      ],
+      "official_wiki_source_numbers": [
+        "037"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomawk",
@@ -636,7 +896,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomawk-flowerfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-037-pomawk-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-037-pomawk-01"
+      ],
+      "official_wiki_source_numbers": [
+        "037"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Popapus",
@@ -652,7 +920,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-popapus-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-popapus-02"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Prawnch",
@@ -668,7 +944,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-025-prawnch-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-025-prawnch-02"
+      ],
+      "official_wiki_source_numbers": [
+        "025"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Thornblade",
@@ -686,7 +970,15 @@
       "candidate_form_ids": [
         "ANI-FORM-thornblade-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-034-thornblade-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-034-thornblade-01"
+      ],
+      "official_wiki_source_numbers": [
+        "034"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Thornblade",
@@ -706,7 +998,15 @@
       "candidate_form_ids": [
         "ANI-FORM-thornblade-thunderstorm-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-034-thornblade-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-034-thornblade-01"
+      ],
+      "official_wiki_source_numbers": [
+        "034"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Thornblade",
@@ -724,7 +1024,15 @@
       "candidate_form_ids": [
         "ANI-FORM-thornblade-towerwood-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-034-thornblade-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-034-thornblade-01"
+      ],
+      "official_wiki_source_numbers": [
+        "034"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hexxin",
@@ -744,7 +1052,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hexxin-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-021-hexxin-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-021-hexxin-01"
+      ],
+      "official_wiki_source_numbers": [
+        "021"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hexxin",
@@ -764,7 +1080,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hexxin-mountain-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-021-hexxin-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-021-hexxin-01"
+      ],
+      "official_wiki_source_numbers": [
+        "021"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Squashel",
@@ -780,7 +1104,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-048-squashel-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-048-squashel-01"
+      ],
+      "official_wiki_source_numbers": [
+        "048"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Veilfloat",
@@ -796,7 +1128,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-078-veilfloat-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-078-veilfloat-01"
+      ],
+      "official_wiki_source_numbers": [
+        "078"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Besauce",
@@ -813,7 +1153,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-082-besauce-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-082-besauce-01"
+      ],
+      "official_wiki_source_numbers": [
+        "082"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bolty",
@@ -831,7 +1179,15 @@
       "candidate_form_ids": [
         "ANI-FORM-bolty-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-045-bolty-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-045-bolty-01"
+      ],
+      "official_wiki_source_numbers": [
+        "045"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bolty",
@@ -849,7 +1205,15 @@
       "candidate_form_ids": [
         "ANI-FORM-bolty-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-045-bolty-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-045-bolty-01"
+      ],
+      "official_wiki_source_numbers": [
+        "045"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Budsquire",
@@ -867,7 +1231,15 @@
       "candidate_form_ids": [
         "ANI-FORM-budsquire-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-033-budsquire-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-033-budsquire-01"
+      ],
+      "official_wiki_source_numbers": [
+        "033"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Budsquire",
@@ -885,7 +1257,15 @@
       "candidate_form_ids": [
         "ANI-FORM-budsquire-towerwood-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-033-budsquire-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-033-budsquire-01"
+      ],
+      "official_wiki_source_numbers": [
+        "033"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bulbly",
@@ -901,7 +1281,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-077-bulbly-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-077-bulbly-01"
+      ],
+      "official_wiki_source_numbers": [
+        "077"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Eko",
@@ -917,7 +1305,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-031-eko-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-031-eko-01"
+      ],
+      "official_wiki_source_numbers": [
+        "031"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomegg",
@@ -935,7 +1331,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomegg-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-036-pomegg-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-036-pomegg-01"
+      ],
+      "official_wiki_source_numbers": [
+        "036"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomegg",
@@ -954,7 +1358,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomegg-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-036-pomegg-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-036-pomegg-01"
+      ],
+      "official_wiki_source_numbers": [
+        "036"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomegg",
@@ -972,7 +1384,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pomegg-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-036-pomegg-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-036-pomegg-01"
+      ],
+      "official_wiki_source_numbers": [
+        "036"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pomegg",
@@ -988,7 +1408,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-036-pomegg-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-036-pomegg-01"
+      ],
+      "official_wiki_source_numbers": [
+        "036"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Squarrel",
@@ -1004,7 +1432,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-047-squarrel-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-047-squarrel-01"
+      ],
+      "official_wiki_source_numbers": [
+        "047"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Wisptis",
@@ -1022,7 +1458,15 @@
       "candidate_form_ids": [
         "ANI-FORM-wisptis-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-040-wisptis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-040-wisptis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "040"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Wisptis",
@@ -1041,7 +1485,15 @@
       "candidate_form_ids": [
         "ANI-FORM-wisptis-forest-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-040-wisptis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-040-wisptis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "040"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Wisptis",
@@ -1060,7 +1512,15 @@
       "candidate_form_ids": [
         "ANI-FORM-wisptis-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-040-wisptis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-040-wisptis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "040"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Inferlupa",
@@ -1080,7 +1540,16 @@
       "candidate_form_ids": [
         "ANI-FORM-inferlupa-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-004-inferlupa-01",
+        "ANI-WIKI-INDEX-004-inferlupa-02"
+      ],
+      "official_wiki_source_numbers": [
+        "004"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Pawney",
@@ -1098,7 +1567,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pawney-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-062-pawney-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-062-pawney-01"
+      ],
+      "official_wiki_source_numbers": [
+        "062"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pouchwisp",
@@ -1116,7 +1593,16 @@
       "candidate_form_ids": [
         "ANI-FORM-pouchwisp-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-008-pouchwisp-01",
+        "ANI-WIKI-INDEX-008-pouchwisp-03"
+      ],
+      "official_wiki_source_numbers": [
+        "008"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Stellarys",
@@ -1136,7 +1622,15 @@
       "candidate_form_ids": [
         "ANI-FORM-stellarys-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-006-stellarys-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-006-stellarys-01"
+      ],
+      "official_wiki_source_numbers": [
+        "006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dreaple",
@@ -1152,7 +1646,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-019-dreaple-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-019-dreaple-01"
+      ],
+      "official_wiki_source_numbers": [
+        "019"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fragrancier",
@@ -1169,7 +1671,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-039-fragrancier-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-039-fragrancier-01"
+      ],
+      "official_wiki_source_numbers": [
+        "039"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glameep",
@@ -1188,7 +1698,16 @@
       "candidate_form_ids": [
         "ANI-FORM-glameep-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-010-glameep-01",
+        "ANI-WIKI-INDEX-010-glameep-03"
+      ],
+      "official_wiki_source_numbers": [
+        "010"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Grizbo",
@@ -1208,7 +1727,15 @@
       "candidate_form_ids": [
         "ANI-FORM-grizbo-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-069-grizbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-069-grizbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "069"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Inferlupa",
@@ -1228,7 +1755,16 @@
       "candidate_form_ids": [
         "ANI-FORM-inferlupa-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-004-inferlupa-01",
+        "ANI-WIKI-INDEX-004-inferlupa-02"
+      ],
+      "official_wiki_source_numbers": [
+        "004"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Jeburst",
@@ -1248,7 +1784,16 @@
       "candidate_form_ids": [
         "ANI-FORM-jeburst-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-jeburst-01",
+        "ANI-WIKI-INDEX-028-jeburst-03"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Magmarex",
@@ -1268,7 +1813,15 @@
       "candidate_form_ids": [
         "ANI-FORM-magmarex-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-072-magmarex-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-072-magmarex-01"
+      ],
+      "official_wiki_source_numbers": [
+        "072"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pawney",
@@ -1286,7 +1839,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pawney-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-062-pawney-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-062-pawney-01"
+      ],
+      "official_wiki_source_numbers": [
+        "062"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pawney",
@@ -1306,7 +1867,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pawney-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-062-pawney-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-062-pawney-01"
+      ],
+      "official_wiki_source_numbers": [
+        "062"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pawney",
@@ -1324,7 +1893,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pawney-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-062-pawney-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-062-pawney-01"
+      ],
+      "official_wiki_source_numbers": [
+        "062"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pouchwisp",
@@ -1342,7 +1919,16 @@
       "candidate_form_ids": [
         "ANI-FORM-pouchwisp-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-008-pouchwisp-01",
+        "ANI-WIKI-INDEX-008-pouchwisp-03"
+      ],
+      "official_wiki_source_numbers": [
+        "008"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Rookey",
@@ -1360,7 +1946,15 @@
       "candidate_form_ids": [
         "ANI-FORM-rookey-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-063-rookey-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-063-rookey-01"
+      ],
+      "official_wiki_source_numbers": [
+        "063"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Rookey",
@@ -1380,7 +1974,15 @@
       "candidate_form_ids": [
         "ANI-FORM-rookey-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-063-rookey-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-063-rookey-01"
+      ],
+      "official_wiki_source_numbers": [
+        "063"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Rookey",
@@ -1398,7 +2000,15 @@
       "candidate_form_ids": [
         "ANI-FORM-rookey-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-063-rookey-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-063-rookey-01"
+      ],
+      "official_wiki_source_numbers": [
+        "063"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Stellarys",
@@ -1416,7 +2026,15 @@
       "candidate_form_ids": [
         "ANI-FORM-stellarys-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-006-stellarys-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-006-stellarys-01"
+      ],
+      "official_wiki_source_numbers": [
+        "006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Stellarys",
@@ -1436,7 +2054,15 @@
       "candidate_form_ids": [
         "ANI-FORM-stellarys-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-006-stellarys-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-006-stellarys-01"
+      ],
+      "official_wiki_source_numbers": [
+        "006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Turbo",
@@ -1456,7 +2082,15 @@
       "candidate_form_ids": [
         "ANI-FORM-turbo-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-018-turbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-018-turbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "018"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Waleetle",
@@ -1476,7 +2110,16 @@
       "candidate_form_ids": [
         "ANI-FORM-waleetle-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-057-waleetle-01",
+        "ANI-WIKI-INDEX-057-waleetle-02"
+      ],
+      "official_wiki_source_numbers": [
+        "057"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Whirlbite",
@@ -1495,7 +2138,15 @@
       "candidate_form_ids": [
         "ANI-FORM-whirlbite-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-024-whirlbite-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-024-whirlbite-02"
+      ],
+      "official_wiki_source_numbers": [
+        "024"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glynsera",
@@ -1515,7 +2166,16 @@
       "candidate_form_ids": [
         "ANI-FORM-glynsera-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-044-glynsera-01",
+        "ANI-WIKI-INDEX-044-glynsera-02"
+      ],
+      "official_wiki_source_numbers": [
+        "044"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Gracewing",
@@ -1535,7 +2195,15 @@
       "candidate_form_ids": [
         "ANI-FORM-gracewing-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-029-gracewing-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-029-gracewing-02"
+      ],
+      "official_wiki_source_numbers": [
+        "029"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Piopiota",
@@ -1555,7 +2223,15 @@
       "candidate_form_ids": [
         "ANI-FORM-piopiota-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-051-piopiota-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-051-piopiota-01"
+      ],
+      "official_wiki_source_numbers": [
+        "051"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bonesky",
@@ -1574,7 +2250,15 @@
       "candidate_form_ids": [
         "ANI-FORM-bonesky-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-042-bonesky-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-042-bonesky-01"
+      ],
+      "official_wiki_source_numbers": [
+        "042"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Celestis",
@@ -1590,7 +2274,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-005-celestis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-005-celestis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "005"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Coinwisp",
@@ -1606,7 +2298,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-007-coinwisp-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-007-coinwisp-02"
+      ],
+      "official_wiki_source_numbers": [
+        "007"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dewy",
@@ -1623,7 +2323,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-038-dewy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-038-dewy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "038"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fenrier",
@@ -1643,7 +2351,15 @@
       "candidate_form_ids": [
         "ANI-FORM-fenrier-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-043-fenrier-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-043-fenrier-01"
+      ],
+      "official_wiki_source_numbers": [
+        "043"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flutternym",
@@ -1662,7 +2378,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flutternym-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-028-flutternym-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-flutternym-02"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helmut",
@@ -1680,7 +2404,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helmut-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-061-helmut-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-061-helmut-01"
+      ],
+      "official_wiki_source_numbers": [
+        "061"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helmut",
@@ -1699,7 +2431,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helmut-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-061-helmut-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-061-helmut-01"
+      ],
+      "official_wiki_source_numbers": [
+        "061"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helmut",
@@ -1717,7 +2457,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helmut-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-061-helmut-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-061-helmut-01"
+      ],
+      "official_wiki_source_numbers": [
+        "061"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bailite",
@@ -1733,7 +2481,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-076-bailite-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-076-bailite-01"
+      ],
+      "official_wiki_source_numbers": [
+        "076"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bouldus",
@@ -1751,7 +2507,15 @@
       "candidate_form_ids": [
         "ANI-FORM-bouldus-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-058-bouldus-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-058-bouldus-01"
+      ],
+      "official_wiki_source_numbers": [
+        "058"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bouldus",
@@ -1771,7 +2535,15 @@
       "candidate_form_ids": [
         "ANI-FORM-bouldus-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-058-bouldus-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-058-bouldus-01"
+      ],
+      "official_wiki_source_numbers": [
+        "058"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Coraliz",
@@ -1791,7 +2563,15 @@
       "candidate_form_ids": [
         "ANI-FORM-coraliz-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-002-coraliz-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-002-coraliz-02"
+      ],
+      "official_wiki_source_numbers": [
+        "002"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Coraliz",
@@ -1809,7 +2589,15 @@
       "candidate_form_ids": [
         "ANI-FORM-coraliz-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-002-coraliz-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-002-coraliz-02"
+      ],
+      "official_wiki_source_numbers": [
+        "002"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Grizbo",
@@ -1827,7 +2615,15 @@
       "candidate_form_ids": [
         "ANI-FORM-grizbo-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-069-grizbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-069-grizbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "069"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Minespine",
@@ -1843,7 +2639,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-074-minespine-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-074-minespine-01"
+      ],
+      "official_wiki_source_numbers": [
+        "074"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Shrubclaw",
@@ -1863,7 +2667,15 @@
       "candidate_form_ids": [
         "ANI-FORM-shrubclaw-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-024-shrubclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-024-shrubclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "024"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Shrubclaw",
@@ -1881,7 +2693,15 @@
       "candidate_form_ids": [
         "ANI-FORM-shrubclaw-mudflat-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-024-shrubclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-024-shrubclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "024"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Shrubclaw",
@@ -1899,7 +2719,15 @@
       "candidate_form_ids": [
         "ANI-FORM-shrubclaw-beach-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-024-shrubclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-024-shrubclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "024"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Shrubclaw",
@@ -1917,7 +2745,15 @@
       "candidate_form_ids": [
         "ANI-FORM-shrubclaw-bay-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-024-shrubclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-024-shrubclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "024"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Waleetle",
@@ -1935,7 +2771,16 @@
       "candidate_form_ids": [
         "ANI-FORM-waleetle-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-057-waleetle-01",
+        "ANI-WIKI-INDEX-057-waleetle-02"
+      ],
+      "official_wiki_source_numbers": [
+        "057"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Waleetle",
@@ -1955,7 +2800,16 @@
       "candidate_form_ids": [
         "ANI-FORM-waleetle-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-057-waleetle-01",
+        "ANI-WIKI-INDEX-057-waleetle-02"
+      ],
+      "official_wiki_source_numbers": [
+        "057"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Geodeback",
@@ -1971,7 +2825,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-073-geodeback-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-073-geodeback-01"
+      ],
+      "official_wiki_source_numbers": [
+        "073"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Gracewing",
@@ -1991,7 +2853,15 @@
       "candidate_form_ids": [
         "ANI-FORM-gracewing-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-029-gracewing-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-029-gracewing-02"
+      ],
+      "official_wiki_source_numbers": [
+        "029"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Magmarex",
@@ -2011,7 +2881,15 @@
       "candidate_form_ids": [
         "ANI-FORM-magmarex-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-072-magmarex-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-072-magmarex-01"
+      ],
+      "official_wiki_source_numbers": [
+        "072"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Scorchhowl",
@@ -2031,7 +2909,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scorchhowl-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-003-scorchhowl-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-003-scorchhowl-01"
+      ],
+      "official_wiki_source_numbers": [
+        "003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tuckin",
@@ -2051,7 +2937,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tuckin-mountain-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-022-tuckin-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-022-tuckin-02"
+      ],
+      "official_wiki_source_numbers": [
+        "022"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Baleetle",
@@ -2069,7 +2963,15 @@
       "candidate_form_ids": [
         "ANI-FORM-baleetle-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-056-baleetle-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-056-baleetle-01"
+      ],
+      "official_wiki_source_numbers": [
+        "056"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Baleetle",
@@ -2088,7 +2990,15 @@
       "candidate_form_ids": [
         "ANI-FORM-baleetle-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-056-baleetle-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-056-baleetle-01"
+      ],
+      "official_wiki_source_numbers": [
+        "056"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Budclaw",
@@ -2107,7 +3017,15 @@
       "candidate_form_ids": [
         "ANI-FORM-budclaw-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-023-budclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-023-budclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "023"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Budclaw",
@@ -2125,7 +3043,15 @@
       "candidate_form_ids": [
         "ANI-FORM-budclaw-mudflat-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-023-budclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-023-budclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "023"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Budclaw",
@@ -2143,7 +3069,15 @@
       "candidate_form_ids": [
         "ANI-FORM-budclaw-beach-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-023-budclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-023-budclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "023"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Budclaw",
@@ -2161,7 +3095,15 @@
       "candidate_form_ids": [
         "ANI-FORM-budclaw-bay-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-023-budclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-023-budclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "023"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Cozite",
@@ -2177,7 +3119,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-075-cozite-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-075-cozite-01"
+      ],
+      "official_wiki_source_numbers": [
+        "075"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Cubbo",
@@ -2193,7 +3143,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-068-cubbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-068-cubbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "068"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Emberpup",
@@ -2212,7 +3170,15 @@
       "candidate_form_ids": [
         "ANI-FORM-emberpup-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-001-emberpup-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-001-emberpup-01"
+      ],
+      "official_wiki_source_numbers": [
+        "001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flameruff",
@@ -2232,7 +3198,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flameruff-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-002-flameruff-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-002-flameruff-01"
+      ],
+      "official_wiki_source_numbers": [
+        "002"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flutternym",
@@ -2251,7 +3225,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flutternym-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-028-flutternym-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-flutternym-02"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Lavazar",
@@ -2269,7 +3251,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-071-lavazar-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-071-lavazar-01"
+      ],
+      "official_wiki_source_numbers": [
+        "071"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pebbling",
@@ -2285,7 +3275,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-070-pebbling-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-070-pebbling-01"
+      ],
+      "official_wiki_source_numbers": [
+        "070"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Reefish",
@@ -2303,7 +3301,15 @@
       "candidate_form_ids": [
         "ANI-FORM-reefish-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-001-reefish-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-001-reefish-02"
+      ],
+      "official_wiki_source_numbers": [
+        "001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Reefish",
@@ -2318,7 +3324,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-001-reefish-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-001-reefish-02"
+      ],
+      "official_wiki_source_numbers": [
+        "001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Infergon",
@@ -2338,7 +3352,16 @@
       "candidate_form_ids": [
         "ANI-FORM-infergon-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-067-infergon-01",
+        "ANI-WIKI-INDEX-067-infergon-02"
+      ],
+      "official_wiki_source_numbers": [
+        "067"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Scorchhowl",
@@ -2356,7 +3379,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scorchhowl-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-003-scorchhowl-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-003-scorchhowl-01"
+      ],
+      "official_wiki_source_numbers": [
+        "003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sparkelf",
@@ -2373,7 +3404,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sparkelf-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-11001-sparkelf-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-11001-sparkelf-01"
+      ],
+      "official_wiki_source_numbers": [
+        "11001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flamerion",
@@ -2390,7 +3429,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flamerion-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-027-flamerion-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-027-flamerion-01"
+      ],
+      "official_wiki_source_numbers": [
+        "027"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flamerion",
@@ -2407,7 +3454,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flamerion-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-027-flamerion-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-027-flamerion-01"
+      ],
+      "official_wiki_source_numbers": [
+        "027"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flamerion",
@@ -2424,7 +3479,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flamerion-forest-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-027-flamerion-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-027-flamerion-01"
+      ],
+      "official_wiki_source_numbers": [
+        "027"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flamerion",
@@ -2441,7 +3504,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flamerion-flowerfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-027-flamerion-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-027-flamerion-01"
+      ],
+      "official_wiki_source_numbers": [
+        "027"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Infergon",
@@ -2459,7 +3530,16 @@
       "candidate_form_ids": [
         "ANI-FORM-infergon-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-067-infergon-01",
+        "ANI-WIKI-INDEX-067-infergon-02"
+      ],
+      "official_wiki_source_numbers": [
+        "067"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Scorchhowl",
@@ -2477,7 +3557,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scorchhowl-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-003-scorchhowl-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-003-scorchhowl-01"
+      ],
+      "official_wiki_source_numbers": [
+        "003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Scorchhowl",
@@ -2497,7 +3585,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scorchhowl-thunderstorm-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-003-scorchhowl-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-003-scorchhowl-01"
+      ],
+      "official_wiki_source_numbers": [
+        "003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Scorchhowl",
@@ -2515,7 +3611,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scorchhowl-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-003-scorchhowl-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-003-scorchhowl-01"
+      ],
+      "official_wiki_source_numbers": [
+        "003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sparkelf",
@@ -2532,7 +3636,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sparkelf-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-11001-sparkelf-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-11001-sparkelf-01"
+      ],
+      "official_wiki_source_numbers": [
+        "11001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flameruff",
@@ -2550,7 +3662,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flameruff-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-002-flameruff-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-002-flameruff-01"
+      ],
+      "official_wiki_source_numbers": [
+        "002"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flameruff",
@@ -2568,7 +3688,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flameruff-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-002-flameruff-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-002-flameruff-01"
+      ],
+      "official_wiki_source_numbers": [
+        "002"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sparki",
@@ -2585,7 +3713,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sparki-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-sparki-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-sparki-01"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sparki",
@@ -2602,7 +3738,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sparki-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-sparki-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-sparki-01"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sparki",
@@ -2619,7 +3763,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sparki-forest-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-sparki-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-sparki-01"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sparki",
@@ -2634,7 +3786,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-026-sparki-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-026-sparki-01"
+      ],
+      "official_wiki_source_numbers": [
+        "026"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Emberpup",
@@ -2652,7 +3812,15 @@
       "candidate_form_ids": [
         "ANI-FORM-emberpup-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-001-emberpup-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-001-emberpup-01"
+      ],
+      "official_wiki_source_numbers": [
+        "001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Emberpup",
@@ -2670,7 +3838,15 @@
       "candidate_form_ids": [
         "ANI-FORM-emberpup-timberline-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-001-emberpup-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-001-emberpup-01"
+      ],
+      "official_wiki_source_numbers": [
+        "001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisal",
@@ -2688,7 +3864,15 @@
       "candidate_form_ids": [
         "ANI-FORM-irisal-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisalis",
@@ -2704,7 +3888,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10001-irisalis-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10001-irisalis-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10001"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Somniwing",
@@ -2722,7 +3914,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-030-somniwing-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-030-somniwing-01"
+      ],
+      "official_wiki_source_numbers": [
+        "030"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Crocobask",
@@ -2740,7 +3940,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-019-crocobask-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-019-crocobask-02"
+      ],
+      "official_wiki_source_numbers": [
+        "019"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glameep",
@@ -2759,7 +3967,16 @@
       "candidate_form_ids": [
         "ANI-FORM-glameep-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-010-glameep-01",
+        "ANI-WIKI-INDEX-010-glameep-03"
+      ],
+      "official_wiki_source_numbers": [
+        "010"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Glameep",
@@ -2778,7 +3995,16 @@
       "candidate_form_ids": [
         "ANI-FORM-glameep-tempest-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-010-glameep-01",
+        "ANI-WIKI-INDEX-010-glameep-03"
+      ],
+      "official_wiki_source_numbers": [
+        "010"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Irisal",
@@ -2796,7 +4022,15 @@
       "candidate_form_ids": [
         "ANI-FORM-irisal-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisal",
@@ -2814,7 +4048,15 @@
       "candidate_form_ids": [
         "ANI-FORM-irisal-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisal",
@@ -2832,7 +4074,15 @@
       "candidate_form_ids": [
         "ANI-FORM-irisal-forest-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisal",
@@ -2850,7 +4100,15 @@
       "candidate_form_ids": [
         "ANI-FORM-irisal-grassland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisal",
@@ -2868,7 +4126,15 @@
       "candidate_form_ids": [
         "ANI-FORM-irisal-plateau-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Irisal",
@@ -2884,7 +4150,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-012-irisal-01"
+      ],
+      "official_wiki_source_numbers": [
+        "012"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Leafy",
@@ -2902,7 +4176,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-016-leafy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-016-leafy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "016"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tuckin",
@@ -2920,7 +4202,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tuckin-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-022-tuckin-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-022-tuckin-02"
+      ],
+      "official_wiki_source_numbers": [
+        "022"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Cornet",
@@ -2939,7 +4229,15 @@
       "candidate_form_ids": [
         "ANI-FORM-cornet-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-009-cornet-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-009-cornet-01"
+      ],
+      "official_wiki_source_numbers": [
+        "009"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Gracewing",
@@ -2959,7 +4257,15 @@
       "candidate_form_ids": [
         "ANI-FORM-gracewing-flowerfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-029-gracewing-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-029-gracewing-02"
+      ],
+      "official_wiki_source_numbers": [
+        "029"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tromber",
@@ -2978,7 +4284,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tromber-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-008-tromber-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-008-tromber-02"
+      ],
+      "official_wiki_source_numbers": [
+        "008"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tubster",
@@ -2997,7 +4311,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tubster-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-010-tubster-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-010-tubster-02"
+      ],
+      "official_wiki_source_numbers": [
+        "010"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bubbeep",
@@ -3013,7 +4335,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-009-bubbeep-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-009-bubbeep-02"
+      ],
+      "official_wiki_source_numbers": [
+        "009"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Chirpi",
@@ -3031,7 +4361,15 @@
       "candidate_form_ids": [
         "ANI-FORM-chirpi-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-007-chirpi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-007-chirpi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "007"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flutternym",
@@ -3050,7 +4388,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flutternym-flowerfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-028-flutternym-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-flutternym-02"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hummin",
@@ -3067,7 +4413,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hummin-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-020-hummin-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-020-hummin-01"
+      ],
+      "official_wiki_source_numbers": [
+        "020"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hummin",
@@ -3084,7 +4438,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hummin-mountain-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-020-hummin-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-020-hummin-01"
+      ],
+      "official_wiki_source_numbers": [
+        "020"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3102,7 +4464,15 @@
       "candidate_form_ids": [
         "ANI-FORM-iris-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3120,7 +4490,15 @@
       "candidate_form_ids": [
         "ANI-FORM-iris-highland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3138,7 +4516,15 @@
       "candidate_form_ids": [
         "ANI-FORM-iris-forest-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3156,7 +4542,15 @@
       "candidate_form_ids": [
         "ANI-FORM-iris-grassland-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3174,7 +4568,15 @@
       "candidate_form_ids": [
         "ANI-FORM-iris-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3192,7 +4594,15 @@
       "candidate_form_ids": [
         "ANI-FORM-iris-plateau-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Iris",
@@ -3208,7 +4618,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-011-iris-01"
+      ],
+      "official_wiki_source_numbers": [
+        "011"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Salabask",
@@ -3225,7 +4643,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-018-salabask-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-018-salabask-02"
+      ],
+      "official_wiki_source_numbers": [
+        "018"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glacy",
@@ -3245,7 +4671,15 @@
       "candidate_form_ids": [
         "ANI-FORM-glacy-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-015-glacy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-015-glacy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "015"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glynsera",
@@ -3265,7 +4699,16 @@
       "candidate_form_ids": [
         "ANI-FORM-glynsera-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-044-glynsera-01",
+        "ANI-WIKI-INDEX-044-glynsera-02"
+      ],
+      "official_wiki_source_numbers": [
+        "044"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Sugartini",
@@ -3286,7 +4729,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sugartini-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-015-sugartini-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-015-sugartini-02"
+      ],
+      "official_wiki_source_numbers": [
+        "015"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dewlop",
@@ -3304,7 +4755,15 @@
       "candidate_form_ids": [
         "ANI-FORM-dewlop-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-005-dewlop-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-005-dewlop-02"
+      ],
+      "official_wiki_source_numbers": [
+        "005"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dewlop",
@@ -3322,7 +4781,15 @@
       "candidate_form_ids": [
         "ANI-FORM-dewlop-waterfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-005-dewlop-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-005-dewlop-02"
+      ],
+      "official_wiki_source_numbers": [
+        "005"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dewple",
@@ -3340,7 +4807,15 @@
       "candidate_form_ids": [
         "ANI-FORM-dewple-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-006-dewple-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-006-dewple-02"
+      ],
+      "official_wiki_source_numbers": [
+        "006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Dewple",
@@ -3358,7 +4833,15 @@
       "candidate_form_ids": [
         "ANI-FORM-dewple-waterfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-006-dewple-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-006-dewple-02"
+      ],
+      "official_wiki_source_numbers": [
+        "006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fenmane",
@@ -3376,7 +4859,15 @@
       "candidate_form_ids": [
         "ANI-FORM-fenmane-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-060-fenmane-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-060-fenmane-01"
+      ],
+      "official_wiki_source_numbers": [
+        "060"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fennelun",
@@ -3392,7 +4883,11 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [],
+      "official_wiki_source_numbers": [],
+      "roster_identity_status": "not_in_official_wiki_index"
     },
     {
       "species": "Geoclaw",
@@ -3408,7 +4903,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-025-geoclaw-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-025-geoclaw-01"
+      ],
+      "official_wiki_source_numbers": [
+        "025"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glacy",
@@ -3428,7 +4931,15 @@
       "candidate_form_ids": [
         "ANI-FORM-glacy-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-015-glacy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-015-glacy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "015"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glacy",
@@ -3448,7 +4959,15 @@
       "candidate_form_ids": [
         "ANI-FORM-glacy-flowerfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-015-glacy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-015-glacy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "015"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glacy",
@@ -3468,7 +4987,15 @@
       "candidate_form_ids": [
         "ANI-FORM-glacy-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-015-glacy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-015-glacy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "015"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Glynsera",
@@ -3486,7 +5013,16 @@
       "candidate_form_ids": [
         "ANI-FORM-glynsera-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-044-glynsera-01",
+        "ANI-WIKI-INDEX-044-glynsera-02"
+      ],
+      "official_wiki_source_numbers": [
+        "044"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Helgon",
@@ -3504,7 +5040,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helgon-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-066-helgon-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-066-helgon-01"
+      ],
+      "official_wiki_source_numbers": [
+        "066"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helgon",
@@ -3522,7 +5066,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helgon-mountain-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-066-helgon-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-066-helgon-01"
+      ],
+      "official_wiki_source_numbers": [
+        "066"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helion",
@@ -3538,7 +5090,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-99998-helion-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-99998-helion-01"
+      ],
+      "official_wiki_source_numbers": [
+        "99998"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hypnyto",
@@ -3556,7 +5116,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hypnyto-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10006-hypnyto-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10006-hypnyto-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jaguaraun",
@@ -3572,7 +5140,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10007-jaguaraun-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10007-jaguaraun-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10007"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jeburst",
@@ -3590,7 +5166,16 @@
       "candidate_form_ids": [
         "ANI-FORM-jeburst-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-jeburst-01",
+        "ANI-WIKI-INDEX-028-jeburst-03"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Jeburst",
@@ -3610,7 +5195,16 @@
       "candidate_form_ids": [
         "ANI-FORM-jeburst-tempest-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-jeburst-01",
+        "ANI-WIKI-INDEX-028-jeburst-03"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Lunara",
@@ -3626,7 +5220,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-99996-lunara-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-99996-lunara-01"
+      ],
+      "official_wiki_source_numbers": [
+        "99996"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Mesmerowl",
@@ -3642,7 +5244,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-004-mesmerowl-03",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-004-mesmerowl-03"
+      ],
+      "official_wiki_source_numbers": [
+        "004"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Soleon",
@@ -3658,7 +5268,11 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [],
+      "official_wiki_source_numbers": [],
+      "roster_identity_status": "not_in_official_wiki_index"
     },
     {
       "species": "Sugarslime",
@@ -3675,7 +5289,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-014-sugarslime-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-014-sugarslime-02"
+      ],
+      "official_wiki_source_numbers": [
+        "014"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sugartini",
@@ -3694,7 +5316,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sugartini-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-015-sugartini-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-015-sugartini-02"
+      ],
+      "official_wiki_source_numbers": [
+        "015"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Whirlbite",
@@ -3712,7 +5342,15 @@
       "candidate_form_ids": [
         "ANI-FORM-whirlbite-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-024-whirlbite-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-024-whirlbite-02"
+      ],
+      "official_wiki_source_numbers": [
+        "024"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fenrier",
@@ -3730,7 +5368,15 @@
       "candidate_form_ids": [
         "ANI-FORM-fenrier-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-043-fenrier-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-043-fenrier-01"
+      ],
+      "official_wiki_source_numbers": [
+        "043"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helmwhelp",
@@ -3748,7 +5394,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helmwhelp-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-065-helmwhelp-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-065-helmwhelp-01"
+      ],
+      "official_wiki_source_numbers": [
+        "065"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Helmwhelp",
@@ -3766,7 +5420,15 @@
       "candidate_form_ids": [
         "ANI-FORM-helmwhelp-mountain-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-065-helmwhelp-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-065-helmwhelp-01"
+      ],
+      "official_wiki_source_numbers": [
+        "065"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pranky",
@@ -3784,7 +5446,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pranky-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-014-pranky-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-014-pranky-01"
+      ],
+      "official_wiki_source_numbers": [
+        "014"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pranky",
@@ -3800,7 +5470,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-014-pranky-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-014-pranky-01"
+      ],
+      "official_wiki_source_numbers": [
+        "014"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Pranky",
@@ -3820,7 +5498,15 @@
       "candidate_form_ids": [
         "ANI-FORM-pranky-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-014-pranky-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-014-pranky-01"
+      ],
+      "official_wiki_source_numbers": [
+        "014"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Bonesky",
@@ -3838,7 +5524,15 @@
       "candidate_form_ids": [
         "ANI-FORM-bonesky-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-042-bonesky-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-042-bonesky-01"
+      ],
+      "official_wiki_source_numbers": [
+        "042"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fentuft",
@@ -3854,7 +5548,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-059-fentuft-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-059-fentuft-01"
+      ],
+      "official_wiki_source_numbers": [
+        "059"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hypnowl",
@@ -3870,7 +5572,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-003-hypnowl-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-003-hypnowl-02"
+      ],
+      "official_wiki_source_numbers": [
+        "003"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jawling",
@@ -3888,7 +5598,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jawling-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-064-jawling-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-064-jawling-01"
+      ],
+      "official_wiki_source_numbers": [
+        "064"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jawling",
@@ -3906,7 +5624,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jawling-mountain-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-064-jawling-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-064-jawling-01"
+      ],
+      "official_wiki_source_numbers": [
+        "064"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jeglid",
@@ -3924,7 +5650,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jeglid-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-027-jeglid-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-027-jeglid-02"
+      ],
+      "official_wiki_source_numbers": [
+        "027"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Jeglid",
@@ -3943,7 +5677,15 @@
       "candidate_form_ids": [
         "ANI-FORM-jeglid-tempest-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-027-jeglid-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-027-jeglid-02"
+      ],
+      "official_wiki_source_numbers": [
+        "027"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Saws",
@@ -3959,7 +5701,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-023-saws-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-023-saws-02"
+      ],
+      "official_wiki_source_numbers": [
+        "023"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Skippy",
@@ -3977,7 +5727,15 @@
       "candidate_form_ids": [
         "ANI-FORM-skippy-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-013-skippy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-013-skippy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "013"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Skippy",
@@ -3995,7 +5753,15 @@
       "candidate_form_ids": [
         "ANI-FORM-skippy-flowerfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-013-skippy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-013-skippy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "013"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Skippy",
@@ -4014,7 +5780,15 @@
       "candidate_form_ids": [
         "ANI-FORM-skippy-snowfield-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-013-skippy-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-013-skippy-01"
+      ],
+      "official_wiki_source_numbers": [
+        "013"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sugarfish",
@@ -4031,7 +5805,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-013-sugarfish-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-013-sugarfish-02"
+      ],
+      "official_wiki_source_numbers": [
+        "013"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Turbo",
@@ -4051,7 +5833,15 @@
       "candidate_form_ids": [
         "ANI-FORM-turbo-plateau-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-018-turbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-018-turbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "018"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Nimbi",
@@ -4070,7 +5860,15 @@
       "candidate_form_ids": [
         "ANI-FORM-nimbi-plateau-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-017-nimbi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-017-nimbi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "017"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Panpanta",
@@ -4088,7 +5886,15 @@
       "candidate_form_ids": [
         "ANI-FORM-panpanta-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-052-panpanta-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-052-panpanta-01"
+      ],
+      "official_wiki_source_numbers": [
+        "052"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sherro",
@@ -4108,7 +5914,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sherro-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-055-sherro-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-055-sherro-01"
+      ],
+      "official_wiki_source_numbers": [
+        "055"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Gracewing",
@@ -4126,7 +5940,15 @@
       "candidate_form_ids": [
         "ANI-FORM-gracewing-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-029-gracewing-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-029-gracewing-02"
+      ],
+      "official_wiki_source_numbers": [
+        "029"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Panpanta",
@@ -4144,7 +5966,15 @@
       "candidate_form_ids": [
         "ANI-FORM-panpanta-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-052-panpanta-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-052-panpanta-01"
+      ],
+      "official_wiki_source_numbers": [
+        "052"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Panpanta",
@@ -4162,7 +5992,15 @@
       "candidate_form_ids": [
         "ANI-FORM-panpanta-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-052-panpanta-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-052-panpanta-01"
+      ],
+      "official_wiki_source_numbers": [
+        "052"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Piopiota",
@@ -4180,7 +6018,15 @@
       "candidate_form_ids": [
         "ANI-FORM-piopiota-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-051-piopiota-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-051-piopiota-01"
+      ],
+      "official_wiki_source_numbers": [
+        "051"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sherro",
@@ -4198,7 +6044,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sherro-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-055-sherro-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-055-sherro-01"
+      ],
+      "official_wiki_source_numbers": [
+        "055"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sherro",
@@ -4218,7 +6072,15 @@
       "candidate_form_ids": [
         "ANI-FORM-sherro-thunderstorm-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-055-sherro-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-055-sherro-01"
+      ],
+      "official_wiki_source_numbers": [
+        "055"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Turbo",
@@ -4236,7 +6098,15 @@
       "candidate_form_ids": [
         "ANI-FORM-turbo-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-018-turbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-018-turbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "018"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Turbo",
@@ -4256,7 +6126,15 @@
       "candidate_form_ids": [
         "ANI-FORM-turbo-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-018-turbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-018-turbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "018"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Turbo",
@@ -4274,7 +6152,15 @@
       "candidate_form_ids": [
         "ANI-FORM-turbo-cloudmist-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-018-turbo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-018-turbo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "018"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Popota",
@@ -4292,7 +6178,15 @@
       "candidate_form_ids": [
         "ANI-FORM-popota-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-050-popota-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-050-popota-01"
+      ],
+      "official_wiki_source_numbers": [
+        "050"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Popota",
@@ -4310,7 +6204,15 @@
       "candidate_form_ids": [
         "ANI-FORM-popota-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-050-popota-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-050-popota-01"
+      ],
+      "official_wiki_source_numbers": [
+        "050"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Sheldon",
@@ -4326,7 +6228,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-054-sheldon-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-054-sheldon-01"
+      ],
+      "official_wiki_source_numbers": [
+        "054"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Flutternym",
@@ -4344,7 +6254,15 @@
       "candidate_form_ids": [
         "ANI-FORM-flutternym-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-028-flutternym-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-028-flutternym-02"
+      ],
+      "official_wiki_source_numbers": [
+        "028"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Nimbi",
@@ -4362,7 +6280,15 @@
       "candidate_form_ids": [
         "ANI-FORM-nimbi-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-017-nimbi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-017-nimbi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "017"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Nimbi",
@@ -4381,7 +6307,15 @@
       "candidate_form_ids": [
         "ANI-FORM-nimbi-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-017-nimbi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-017-nimbi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "017"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Nimbi",
@@ -4399,7 +6333,15 @@
       "candidate_form_ids": [
         "ANI-FORM-nimbi-cloudmist-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-017-nimbi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-017-nimbi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "017"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Shelly",
@@ -4415,7 +6357,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-053-shelly-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-053-shelly-01"
+      ],
+      "official_wiki_source_numbers": [
+        "053"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Susuta",
@@ -4433,7 +6383,15 @@
       "candidate_form_ids": [
         "ANI-FORM-susuta-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-049-susuta-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-049-susuta-01"
+      ],
+      "official_wiki_source_numbers": [
+        "049"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Susuta",
@@ -4451,7 +6409,15 @@
       "candidate_form_ids": [
         "ANI-FORM-susuta-nighttime-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-049-susuta-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-049-susuta-01"
+      ],
+      "official_wiki_source_numbers": [
+        "049"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Hypnyto",
@@ -4470,7 +6436,15 @@
       "candidate_form_ids": [
         "ANI-FORM-hypnyto-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-10006-hypnyto-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-10006-hypnyto-01"
+      ],
+      "official_wiki_source_numbers": [
+        "10006"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Cornet",
@@ -4489,7 +6463,15 @@
       "candidate_form_ids": [
         "ANI-FORM-cornet-prismana-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-009-cornet-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-009-cornet-01"
+      ],
+      "official_wiki_source_numbers": [
+        "009"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Erlath",
@@ -4504,7 +6486,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-081-erlath-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-081-erlath-01"
+      ],
+      "official_wiki_source_numbers": [
+        "081"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Scrubbit",
@@ -4521,7 +6511,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scrubbit-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-017-scrubbit-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-017-scrubbit-02"
+      ],
+      "official_wiki_source_numbers": [
+        "017"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Scrubbit",
@@ -4538,7 +6536,15 @@
       "candidate_form_ids": [
         "ANI-FORM-scrubbit-rainfall-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-017-scrubbit-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-017-scrubbit-02"
+      ],
+      "official_wiki_source_numbers": [
+        "017"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Cornet",
@@ -4557,7 +6563,15 @@
       "candidate_form_ids": [
         "ANI-FORM-cornet-beach-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-009-cornet-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-009-cornet-01"
+      ],
+      "official_wiki_source_numbers": [
+        "009"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tromber",
@@ -4576,7 +6590,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tromber-beach-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-008-tromber-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-008-tromber-02"
+      ],
+      "official_wiki_source_numbers": [
+        "008"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tubster",
@@ -4595,7 +6617,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tubster-beach-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-010-tubster-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-010-tubster-02"
+      ],
+      "official_wiki_source_numbers": [
+        "010"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Chirpi",
@@ -4613,7 +6643,15 @@
       "candidate_form_ids": [
         "ANI-FORM-chirpi-beach-form"
       ],
-      "match_rule": "species_and_form_exact"
+      "match_rule": "species_and_form_exact",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-007-chirpi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-007-chirpi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "007"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Fahloo",
@@ -4628,7 +6666,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-080-fahloo-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-080-fahloo-01"
+      ],
+      "official_wiki_source_numbers": [
+        "080"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Lilipole",
@@ -4643,7 +6689,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-016-lilipole-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-016-lilipole-02"
+      ],
+      "official_wiki_source_numbers": [
+        "016"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Buffby",
@@ -4658,7 +6712,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-021-buffby-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-021-buffby-02"
+      ],
+      "official_wiki_source_numbers": [
+        "021"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Cornet",
@@ -4675,7 +6737,15 @@
       "candidate_form_ids": [
         "ANI-FORM-cornet-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-009-cornet-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-009-cornet-01"
+      ],
+      "official_wiki_source_numbers": [
+        "009"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Royalby",
@@ -4692,7 +6762,16 @@
       "candidate_form_ids": [
         "ANI-FORM-royalby-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": null,
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-022-royalby-01",
+        "ANI-WIKI-INDEX-022-royalby-03"
+      ],
+      "official_wiki_source_numbers": [
+        "022"
+      ],
+      "roster_identity_status": "ambiguous_duplicate_name"
     },
     {
       "species": "Tromber",
@@ -4709,7 +6788,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tromber-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-008-tromber-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-008-tromber-02"
+      ],
+      "official_wiki_source_numbers": [
+        "008"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Tubster",
@@ -4726,7 +6813,15 @@
       "candidate_form_ids": [
         "ANI-FORM-tubster-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-010-tubster-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-010-tubster-02"
+      ],
+      "official_wiki_source_numbers": [
+        "010"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Chirpi",
@@ -4743,7 +6838,15 @@
       "candidate_form_ids": [
         "ANI-FORM-chirpi-basic-form"
       ],
-      "match_rule": "append_form_suffix_to_source_label"
+      "match_rule": "append_form_suffix_to_source_label",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-007-chirpi-01",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-007-chirpi-01"
+      ],
+      "official_wiki_source_numbers": [
+        "007"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     },
     {
       "species": "Puffby",
@@ -4758,7 +6861,15 @@
       "match_status": "no_catalogue_match",
       "form_id": null,
       "candidate_form_ids": [],
-      "match_rule": "no_identity_match"
+      "match_rule": "no_identity_match",
+      "official_wiki_entry_id": "ANI-WIKI-INDEX-020-puffby-02",
+      "official_wiki_entry_ids": [
+        "ANI-WIKI-INDEX-020-puffby-02"
+      ],
+      "official_wiki_source_numbers": [
+        "020"
+      ],
+      "roster_identity_status": "unique_species_name_match"
     }
   ]
 }
