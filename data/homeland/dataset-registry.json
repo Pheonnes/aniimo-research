@@ -6,7 +6,7 @@
   "authority_rules": [
     "GitHub data files are canonical structured records; Markdown pages explain and navigate them.",
     "Dropbox stores source evidence and long-form audit material; it is not a second structured database.",
-    "Floot consumes canonical GitHub data and must not silently maintain competing copies.",
+    "External consumers must read canonical GitHub data and must not silently maintain competing copies.",
     "A dataset marked partial or source-reconciled must not be presented as complete live-client truth.",
     "Null means unknown or not supplied; it never means zero.",
     "A player's active facility selection is a planner configuration, not a filter that deletes the complete catalogue."
@@ -33,7 +33,7 @@
         "full facility upgrade and power records"
       ],
       "consumers": [
-        "Floot production planner",
+        "Production planning and dependency lookup",
         "recipe dependency explorer",
         "input demand calculator"
       ],
@@ -73,7 +73,7 @@
         "recipe/unlock/staffing values"
       ],
       "consumers": [
-        "Floot facility selector",
+        "Facility selection and lookup",
         "documentation navigation"
       ],
       "update_rule": "Navigation metadata only; numeric mechanics belong to dedicated datasets."
@@ -140,7 +140,7 @@
       ],
       "consumers": [
         "staffing calculator",
-        "Floot recommendation engine"
+        "recommendation engine"
       ],
       "update_rule": "Separate source mechanics from derived staffing recommendations."
     },
@@ -179,7 +179,7 @@
         "RV staffing assignments and constraints"
       ],
       "consumers": [
-        "Floot staffing planner"
+        "staffing planner"
       ],
       "update_rule": "Regenerate from source roster, facility demand and selected operating scope."
     },
@@ -218,7 +218,7 @@
         "recipe-specific family and ability gates already owned by formula records"
       ],
       "consumers": [
-        "Floot facility selector",
+        "Facility selection and lookup",
         "production planner",
         "RV unlock and infrastructure planner",
         "staffing eligibility joins"
@@ -245,7 +245,7 @@
       "consumers": [
         "worker eligibility lookup",
         "Aniimo encyclopedia identity joins",
-        "Floot cross-domain search (planned)"
+        "Cross-domain identity and eligibility search"
       ],
       "update_rule": "Regenerate from the declared source catalogues and consolidated assignment IDs; retain exact, suffix-normalized and unmatched statuses separately. Never silently promote suffix-normalized candidates to independently verified matches."
     },
