@@ -81,7 +81,7 @@
       "Version history": 1
     },
     "formal_schema_mappings": 57,
-    "formal_validation_claims": 56,
+    "formal_validation_claims": 57,
     "floot_runtime_status_counts": {
       "reference_only": 32,
       "planned_runtime_feed": 15,
@@ -1181,7 +1181,7 @@
       "primary_key": "detail_record_id",
       "schema_path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "automated_validation_pending",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "derived from five official-wiki detail captures and three canonical catalogues; source URLs and record IDs retained",
       "downstream_consumers": [
         "Aniimo encyclopedia form detail",
