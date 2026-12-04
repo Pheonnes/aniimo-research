@@ -238,3 +238,7 @@ A file can be in the correct folder and still be incomplete. A catalogue can be 
 - [Cross-platform foundation inventory](cross-platform-foundation-inventory-2026-12-04.md) and [canonical subject map](canonical-subject-map-github-dropbox-2026-12-04.md) remain useful overview documents, but use this path-level inventory for exact current placement.
 
 Last audited: 2026-12-04.
+
+## Inventory refresh after redesign work
+
+The machine-readable inventory now covers **355 GitHub files** and **182 Dropbox Research Library files**. The GitHub tree contains 411 entries across 56 directories. The original 324-file inventory was refreshed with 31 redesign additions: two cross-domain identity crosswalks, 26 shared JSON Schemas and three validation scripts. All 31 were classified as KEEP in their current correct locations; the existing relocation candidates remain pending reference-safe migration.
