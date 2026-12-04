@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Research Monitor Runtime State",
+  "type": "object",
+  "required": [
+    "sources"
+  ],
+  "properties": {
+    "sources": {
+      "type": [
+        "object",
+        "array"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
