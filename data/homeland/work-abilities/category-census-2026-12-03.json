@@ -569,6 +569,7 @@
     "guide_claimed_unique_form_profiles": 261,
     "deduplicated_species_form_pairs_from_13_category_rows": 261,
     "matches": true,
-    "status": "HEADLINE_COUNT_MATCHES"
+    "status": "HEADLINE_COUNT_MATCHES",
+    "same_site_consistency_check": true
   }
 }
