@@ -11,23 +11,23 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 132,
+    "canonical_items": 140,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 56,
-    "total_formulas": 70,
-    "total_input_edges": 134,
-    "total_output_edges": 70,
-    "normalized_downstream_formulas": 56,
+    "downstream_facility_formulas": 69,
+    "total_formulas": 83,
+    "total_input_edges": 148,
+    "total_output_edges": 83,
+    "normalized_downstream_formulas": 69,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 2,
     "bouncy_brew_keg_formulas": 2,
     "claw_game_cooker_formulas": 2,
     "pickling_jar_formulas": 12,
-    "jukebox_dryer_formulas": 1,
+    "jukebox_dryer_formulas": 14,
     "crafting_table_formulas": 3
   },
   "sources": [
@@ -1364,6 +1364,86 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-potato-chips",
+      "canonical_name": "Potato Chips",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dried-lemon-slices",
+      "canonical_name": "Dried Lemon Slices",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dried-apple-slices",
+      "canonical_name": "Dried Apple Slices",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dried-strawberries",
+      "canonical_name": "Dried Strawberries",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-nuts",
+      "canonical_name": "Nuts",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dried-grapes",
+      "canonical_name": "Dried Grapes",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dried-cranberries",
+      "canonical_name": "Dried Cranberries",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-agave-fiber",
+      "canonical_name": "Agave Fiber",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
       ],
       "aliases": [],
       "notes": []
@@ -3072,6 +3152,214 @@
       "source_reported_sale_value": 6440,
       "source_path": "docs/homeland/facilities/pickling-jar.md",
       "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-potato-chips",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-potato-chips",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Dark",
+      "required_ability_level": 1,
+      "facility_level": 1,
+      "rv_unlock": 4,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 110,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-lemon-slices",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-lemon-slices",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Dark",
+      "required_ability_level": 1,
+      "facility_level": 2,
+      "rv_unlock": 5,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 190,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-cherry-blossom",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-cherry-blossom",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 7,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 410,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-apple-slices",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-apple-slices",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": 10,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 510,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-strawberries",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-strawberries",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": 10,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 690,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-ginseng",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-ginseng",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1120,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-nuts",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-nuts",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1980,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-grapes",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-grapes",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 14,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1210,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-shredded-coconut",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-shredded-coconut",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 14,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1470,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-cranberries",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-cranberries",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2080,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-flowers",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-flowers",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1990,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-agave-fiber",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-agave-fiber",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 8,
+      "rv_unlock": 21,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2280,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "jukebox-dryer-dried-orange-flower",
+      "facility_id": "jukebox-dryer",
+      "output_item_id": "item-dried-orange-flower",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 8,
+      "rv_unlock": 21,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2660,
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
     }
   ],
   "input_edges": [
@@ -4012,6 +4300,104 @@
       "quantity": 6,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-potato",
+      "to_formula_id": "jukebox-dryer-potato-chips",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-lemon",
+      "to_formula_id": "jukebox-dryer-dried-lemon-slices",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-cherry-blossom",
+      "to_formula_id": "jukebox-dryer-dried-cherry-blossom",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-apple",
+      "to_formula_id": "jukebox-dryer-dried-apple-slices",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-strawberry",
+      "to_formula_id": "jukebox-dryer-dried-strawberries",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-ginseng",
+      "to_formula_id": "jukebox-dryer-dried-ginseng",
+      "quantity": 3,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-chestnut",
+      "to_formula_id": "jukebox-dryer-nuts",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-walnut",
+      "to_formula_id": "jukebox-dryer-nuts",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-grapes",
+      "to_formula_id": "jukebox-dryer-dried-grapes",
+      "quantity": 9,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-coconut",
+      "to_formula_id": "jukebox-dryer-shredded-coconut",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-cranberry",
+      "to_formula_id": "jukebox-dryer-dried-cranberries",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-petals",
+      "to_formula_id": "jukebox-dryer-dried-flowers",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-agave",
+      "to_formula_id": "jukebox-dryer-agave-fiber",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-orange-flower",
+      "to_formula_id": "jukebox-dryer-dried-orange-flower",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
     }
   ],
   "output_edges": [
@@ -4504,6 +4890,97 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-potato-chips",
+      "to_item_id": "item-potato-chips",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-lemon-slices",
+      "to_item_id": "item-dried-lemon-slices",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-cherry-blossom",
+      "to_item_id": "item-dried-cherry-blossom",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-apple-slices",
+      "to_item_id": "item-dried-apple-slices",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-strawberries",
+      "to_item_id": "item-dried-strawberries",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-ginseng",
+      "to_item_id": "item-dried-ginseng",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-nuts",
+      "to_item_id": "item-nuts",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-grapes",
+      "to_item_id": "item-dried-grapes",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-shredded-coconut",
+      "to_item_id": "item-shredded-coconut",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-cranberries",
+      "to_item_id": "item-dried-cranberries",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-flowers",
+      "to_item_id": "item-dried-flowers",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-agave-fiber",
+      "to_item_id": "item-agave-fiber",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "jukebox-dryer-dried-orange-flower",
+      "to_item_id": "item-dried-orange-flower",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/jukebox-dryer.md"
     }
   ],
   "byproduct_rules": [
