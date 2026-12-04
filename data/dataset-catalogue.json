@@ -85,7 +85,7 @@
       "Homeland external sources": 1
     },
     "formal_schema_mappings": 60,
-    "formal_validation_claims": 56,
+    "formal_validation_claims": 57,
     "floot_runtime_status_counts": {
       "reference_only": 35,
       "planned_runtime_feed": 15,
@@ -536,7 +536,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 57,
+      "record_count": 60,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -579,7 +579,7 @@
       "record_role": "dataset_registry",
       "authority_status": "supporting_not_primary",
       "primary_collection": "datasets",
-      "record_count": 13,
+      "record_count": 16,
       "primary_key": "id",
       "schema_path": "schemas/homeland-dataset-registry.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -735,7 +735,7 @@
       "record_count": 1064,
       "primary_key": "item_id / formula_id / edge IDs",
       "schema_path": "schemas/homeland-production-graph.schema.json",
-      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "All 240 canonical item records now carry explicit source_refs; 281 links to source-native resource rows, normalized formula outputs and byproduct source fields. Automated link validation pending; this is not source-accuracy verification.",
       "downstream_consumers": [
         "production calculator",
