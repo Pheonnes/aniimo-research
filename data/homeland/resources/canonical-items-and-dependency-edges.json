@@ -11,21 +11,21 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 204,
+    "canonical_items": 212,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 128,
-    "total_formulas": 142,
-    "total_input_edges": 259,
-    "total_output_edges": 142,
-    "normalized_downstream_formulas": 128,
+    "downstream_facility_formulas": 136,
+    "total_formulas": 150,
+    "total_input_edges": 276,
+    "total_output_edges": 150,
+    "normalized_downstream_formulas": 136,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 17,
     "bouncy_brew_keg_formulas": 20,
-    "claw_game_cooker_formulas": 2,
+    "claw_game_cooker_formulas": 17,
     "pickling_jar_formulas": 12,
     "jukebox_dryer_formulas": 14,
     "crafting_table_formulas": 32
@@ -1977,6 +1977,70 @@
       "known_acquisition_routes": [
         "Simmering Pot"
       ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-roasted-waxing-moon-pepper",
+      "canonical_name": "Roasted Waxing Moon Pepper",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sea-salt-roasted-pumpkin",
+      "canonical_name": "Sea Salt Roasted Pumpkin",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-roasted-soybeans",
+      "canonical_name": "Roasted Soybeans",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-maple-candy-roasted-potatoes",
+      "canonical_name": "Maple Candy Roasted Potatoes",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-apple-candy",
+      "canonical_name": "Apple Candy",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-caramel-nut-chips",
+      "canonical_name": "Caramel Nut Chips",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-grape-candy",
+      "canonical_name": "Grape Candy",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-maple-candy-star",
+      "canonical_name": "Maple Candy Star",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [],
       "aliases": [],
       "notes": []
     }
@@ -4906,6 +4970,152 @@
       "source_path": "docs/homeland/facilities/simmering-pot.md",
       "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
       "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "claw-game-cooker-roasted-waxing-moon-pepper",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-roasted-waxing-moon-pepper",
+      "output_quantity": 1,
+      "formula_variant": "seasonal",
+      "workload": 162,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 1,
+      "rv_unlock": 4,
+      "facility_tier": "Lv1 / RV4",
+      "unlock_condition": "Recipe Note: Roasted Waxing Moon Pepper; seasonal window",
+      "source_reported_sale_value": 1520,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified",
+      "seasonal_window": "limited seasonal availability; current event status not confirmed"
+    },
+    {
+      "formula_id": "claw-game-cooker-sea-salt-roasted-pumpkin",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-sea-salt-roasted-pumpkin",
+      "output_quantity": 1,
+      "formula_variant": "seasonal",
+      "workload": 135,
+      "required_ability": "Fire",
+      "required_ability_level": 2,
+      "facility_level": 1,
+      "rv_unlock": 4,
+      "facility_tier": "Lv1 / RV4",
+      "unlock_condition": "Formula Notes - Salt-Roasted Pumpkin; seasonal window",
+      "source_reported_sale_value": 1180,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified",
+      "seasonal_window": "limited seasonal availability; current event status not confirmed"
+    },
+    {
+      "formula_id": "claw-game-cooker-roasted-soybeans",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-roasted-soybeans",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 108,
+      "required_ability": "Fire",
+      "required_ability_level": 1,
+      "facility_level": 2,
+      "rv_unlock": 5,
+      "facility_tier": "Lv2 / RV5",
+      "unlock_condition": "facility progression",
+      "source_reported_sale_value": 450,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-maple-candy-roasted-potatoes",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 203,
+      "required_ability": "Fire",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 7,
+      "facility_tier": "Lv3 / RV7",
+      "unlock_condition": "facility progression",
+      "source_reported_sale_value": 850,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "claw-game-cooker-apple-candy",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-apple-candy",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 203,
+      "required_ability": "Fire",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": 9,
+      "facility_tier": "Lv4 / RV9",
+      "unlock_condition": "facility progression",
+      "source_reported_sale_value": 1980,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "claw-game-cooker-caramel-nut-chips",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-caramel-nut-chips",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "facility_tier": "Lv5 / RV12",
+      "unlock_condition": "facility progression",
+      "source_reported_sale_value": 3130,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "claw-game-cooker-grape-candy",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-grape-candy",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "facility_tier": "Lv5 / RV12",
+      "unlock_condition": "facility progression",
+      "source_reported_sale_value": 2850,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "claw-game-cooker-maple-candy-star",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-maple-candy-star",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 16,
+      "facility_tier": "Lv6 / RV16",
+      "unlock_condition": "facility progression",
+      "source_reported_sale_value": 2810,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "source_section": "Complete recipe ledger; source reconciliation",
+      "evidence_status": "source-transcribed; not live-client verified"
     }
   ],
   "input_edges": [
@@ -6721,6 +6931,125 @@
       "quantity": 1,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_item_id": "item-waxing-moon-pepper",
+      "to_formula_id": "claw-game-cooker-roasted-waxing-moon-pepper",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "claw-game-cooker-roasted-waxing-moon-pepper",
+      "quantity": 23,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-magic-pumpkin",
+      "to_formula_id": "claw-game-cooker-sea-salt-roasted-pumpkin",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "claw-game-cooker-sea-salt-roasted-pumpkin",
+      "quantity": 23,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-soybean",
+      "to_formula_id": "claw-game-cooker-roasted-soybeans",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "claw-game-cooker-roasted-soybeans",
+      "quantity": 10,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-potato",
+      "to_formula_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-maple-syrup",
+      "to_formula_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+      "quantity": 9,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+      "quantity": 10,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-apple",
+      "to_formula_id": "claw-game-cooker-apple-candy",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-rock-candy",
+      "to_formula_id": "claw-game-cooker-apple-candy",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-nuts",
+      "to_formula_id": "claw-game-cooker-caramel-nut-chips",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-maple-syrup",
+      "to_formula_id": "claw-game-cooker-caramel-nut-chips",
+      "quantity": 9,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-grapes",
+      "to_formula_id": "claw-game-cooker-grape-candy",
+      "quantity": 9,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-rock-candy",
+      "to_formula_id": "claw-game-cooker-grape-candy",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-maple-sugar-chunk",
+      "to_formula_id": "claw-game-cooker-maple-candy-star",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-star",
+      "to_formula_id": "claw-game-cooker-maple-candy-star",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
     }
   ],
   "output_edges": [
@@ -7717,6 +8046,62 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-roasted-waxing-moon-pepper",
+      "to_item_id": "item-roasted-waxing-moon-pepper",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-sea-salt-roasted-pumpkin",
+      "to_item_id": "item-sea-salt-roasted-pumpkin",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-roasted-soybeans",
+      "to_item_id": "item-roasted-soybeans",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+      "to_item_id": "item-maple-candy-roasted-potatoes",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-apple-candy",
+      "to_item_id": "item-apple-candy",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-caramel-nut-chips",
+      "to_item_id": "item-caramel-nut-chips",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-grape-candy",
+      "to_item_id": "item-grape-candy",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-maple-candy-star",
+      "to_item_id": "item-maple-candy-star",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
     }
   ],
   "byproduct_rules": [
@@ -8082,6 +8467,8 @@
     "Phonolfactory Table E-mode is available from RV12, but per-recipe Electric timer values were not transcribed in this expansion; no timer has been inferred.",
     "Golden Lantern Pumpkin Soup is represented as a seasonal formula; event-window availability must be confirmed before production planning.",
     "Umbral Sweet Spicy Sauce is archived Harvest Moon content and intentionally excluded from the active formula graph.",
-    "Simmering Pot E-mode timer values remain source-reported/modelled; no new live-client validation was performed."
+    "Simmering Pot E-mode timer values remain source-reported/modelled; no new live-client validation was performed.",
+    "Claw Game Cooker: Roasted Waxing Moon Pepper and Sea Salt Roasted Pumpkin are retained as seasonal formulas; current event rotation/availability is not confirmed.",
+    "Claw Game Cooker: Sea Salt and Star acquisition/opportunity cost should be connected to canonical acquisition records before profitability calculations."
   ]
 }
