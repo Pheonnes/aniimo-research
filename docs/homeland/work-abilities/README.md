@@ -16,13 +16,13 @@ This catalogue records exact Aniimo species-form rows by Homeland work-ability l
 
 | Work ability | Captured page rows | Current status |
 | --- | ---: | --- |
-| Artisanship | 56 | 38/38 AniimoTools assignments match; 18 additional AniimoVerse forms; row-level crosswalk verified |
+| Artisanship | 56 | 38/38 AniimoTools assignments match; 18 additional forms; unavailable filter tested with no additions; Jabster label/URL mismatch documented |
 | Dark | 50 | Page capture verified; AniimoTools has 38 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
 | Earth | 35 | Page capture verified; AniimoTools has 24 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
 | Fire | 34 | 34 rows reconciled against AniimoTools; 21 shared assignments match and 13 extra regional forms are AniimoVerse-only at current source granularity |
 | Grass | 56 | Page capture verified; AniimoTools has 32 visible level assignments; exact row crosswalk pending |
 | Hauling | 108 | Page capture verified; AniimoTools has 65 visible assignments plus 2 not yet in the Aniilog; exact row crosswalk pending |
-| Ice | 32 | Page capture verified; AniimoTools has 26 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
+| Ice | 32 | Page capture verified; unavailable filter tested with no additions; AniimoTools has 26 visible assignments; row crosswalk pending |
 | Leisure | 61 | 32/32 AniimoTools assignments match; 29 additional AniimoVerse forms; row-level crosswalk verified |
 | Light | 13 | Page capture verified; AniimoTools has 11 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
 | Lightning | 26 | Page capture verified; AniimoTools has 23 visible level assignments; exact row crosswalk pending |
