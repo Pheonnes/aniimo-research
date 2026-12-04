@@ -48,9 +48,17 @@ def main() -> int:
             "Trait records are missing required record-level provenance fields.")
 
     assignments = load("data/homeland/work-abilities/all-assignments-585-2026-12-03.json")
-    require(len(assignments.get("rows", [])) == 585, "Consolidated work-ability assignment count changed from 585.")
-    require(bool(assignments.get("source")) and bool(assignments.get("captured_at")),
-            "Consolidated work-ability catalogue needs file-level source and capture timestamp.")
+    assignment_rows = assignments.get("rows", [])
+    require(len(assignment_rows) == 585, "Consolidated work-ability assignment count changed from 585.")
+    require(all(row.get("assignment_id") and row.get("source_ref") for row in assignment_rows),
+            "Consolidated work-ability rows are missing stable assignment IDs or row-level source references.")
+    require(all(row["source_ref"].get("source_dataset_path")
+                and row["source_ref"].get("source_record_id")
+                and row["source_ref"].get("source_row_index") is not None
+                and row["source_ref"].get("source_url")
+                and row["source_ref"].get("source_captured_at")
+                for row in assignment_rows),
+            "Consolidated work-ability source references are missing required source-row metadata.")
 
     facilities = load("data/homeland/facilities/facility-specifications.json")["facilities"]
     require(len(facilities) == 29, "Facility specification count changed from 29.")
@@ -150,7 +158,7 @@ def main() -> int:
     print(f"Core provenance checks executed: {checks}.")
     print(f"Record-level provenance checked: {len(forms)} Aniimo forms, {len(skills)} skills, {len(traits)} traits, "
           f"{len(weather.get('spawn_assignments', []))} weather spawns and {len(weather.get('prismana_assignments', []))} Prismana assignments.")
-    print(f"File-level source metadata checked: 585 work-ability assignments, 22 RV costs, 23 quest rewards and 21 RV baseline rows.")
+    print(f"Record-level source lineage checked: {len(assignment_rows)} work-ability assignments. File-level source metadata checked: 22 RV costs, 23 quest rewards and 21 RV baseline rows.")
     print(f"Facility source paths/field statuses checked: {len(facilities)}. Production formula/edge paths checked; "
           f"{item_count} item identities and {item_ref_count} item-source links checked.")
     if failures:
