@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Cross-Source Audit Batch",
+  "type": "object",
+  "required": [
+    "sources",
+    "record_comparisons",
+    "skill_comparisons",
+    "findings",
+    "limits"
+  ],
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "record_comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_number",
+          "aniimo"
+        ],
+        "properties": {
+          "source_number": {
+            "type": "string"
+          },
+          "aniimo": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "skill_comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
