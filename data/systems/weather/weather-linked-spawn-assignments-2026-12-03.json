@@ -297,6 +297,16 @@
         "Wind"
       ],
       "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Russet Highlands",
+      "species": "Pawney",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "source_snapshot": "AniimoVerse updated 2026-09-19",
+      "verification_status": "source_specific_conflict_not_in_AniimoGuide_2026-11-02"
     }
   ],
   "unresolved": [
@@ -306,7 +316,7 @@
     },
     {
       "issue": "Snowfield roster count",
-      "details": "AniimoGuide lists five region/form entries; AniimoVerse lists seven snow spawn records including Pawney. Requires current client/data comparison."
+      "details": "AniimoGuide lists five distinct Snowfield forms across six region-form assignments; AniimoVerse lists six distinct forms across seven region-form assignments, including Pawney. Requires current client/data comparison."
     },
     {
       "issue": "Rainfall versus Rainstorm",
