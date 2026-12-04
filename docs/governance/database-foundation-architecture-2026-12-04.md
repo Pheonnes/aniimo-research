@@ -11,7 +11,7 @@ Make the repository a coherent database rather than a collection of loosely rela
 
 | Layer | Owns | Must not become |
 |---|---|---|
-| Structured data (`data/`) | Normalized records, source-native structured captures, relationship tables, calculations, registries and operational metadata | Long-form research notes or duplicated evidence narratives |
+| Structured data (`data/`) | Normalized records, source-native structured captures, relationship tables, calculations, registries and operational metadata | Long-form research notes, duplicated evidence narratives or application-specific runtime state |
 | Schemas (`schemas/` and domain schema folders) | Formal shape and field contracts | A place to store records |
 | Validation and calculation code (`scripts/`) | Repeatable structural checks, relationship checks and deterministic calculations | A source of game facts |
 | Documentation (`docs/`, domain READMEs) | Navigation, explanations, definitions, architecture and maintenance instructions | A competing source of truth |
@@ -77,7 +77,7 @@ For each domain, prefer a small set of clearly differentiated records:
 - **Audit/history:** conflicts, changes and unresolved decisions; never silently overwrite canonical facts.
 - **Registry/index:** routing, ownership and dataset metadata only; not a duplicate of domain records.
 
-A dataset's file name, primary key, record role, authority status, schema and consumer contract must agree. If they do not, correct the catalogue and schema before adding more records.
+A dataset's file name, primary key, record role, authority status, schema and functional consumer-role contract must agree. The catalogue records use cases, not application-specific integration status. If the metadata do not agree, correct the catalogue and schema before adding more records.
 
 ## 6. Naming, identifiers and schema rules
 
