@@ -78,3 +78,12 @@ A species or form record is not complete until its source-native ID, parent rela
 ## Canonical structured data — 2026-12-03
 
 The 225-row source-defined multi-form subset has been normalized into [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json). It contains 225 unique parent/form keys across 74 species; 36 rows retain unknown elements because the source tables omit them. All rows remain secondary-source transcriptions pending official Wiki/current-client validation. See [structured-data README](../../../data/aniimo/README.md) and [form-record schema](../../../data/aniimo/schemas/form-record.schema.json).
+
+
+## Official index and source-census reconciliation checkpoint — 2026-12-03
+
+- The Official Aniimo Wiki index was transcribed as 130 rendered number/name rows, 120 unique display names and 91 distinct source numbers. Thirty-three source-number groups repeat and ten display names repeat. The extracted index exposes no explicit region/namespace column; do not treat 130 as 130 unique species or use number alone as a key.
+- AniimoPlay Aniidex reports a 265-entry headline (124 numbered + 141 alternate forms) while its visible tracker counter is 261. The four-entry gap is unresolved. Its page identifies game build 1.1.3846247 for some game-data-derived values.
+- AniimoVerse Aniilog reports 124 Aniimo and 277 forms. Its separate Additional Release Discoveries section displays four matching records, but the extracted page does not establish whether those are included in the 277 headline.
+- These counts represent different index, tracker, numbered-entry and form scopes. No subtraction-based reconciliation is accepted. The canonical source-row captures are [official-wiki-index-entries-2026-12-03.json](../../../data/aniimo/roster/official-wiki-index-entries-2026-12-03.json) and [source-census-reconciliation-2026-12-03.json](../../../data/aniimo/roster/source-census-reconciliation-2026-12-03.json), with [index-entry schema](../../../data/aniimo/schemas/official-wiki-index-entry.schema.json).
+- Next: map all 130 official index rows to source-native roster namespaces, identify the four AniimoPlay tracker omissions, identify the four AniimoVerse additional discoveries and their overlap, and row-join the 225 multi-form subset against the 141 alternate-form list.
