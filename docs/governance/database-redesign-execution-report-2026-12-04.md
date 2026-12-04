@@ -89,3 +89,10 @@ The existing GitHub Actions validation workflow checks JSON syntax and Python co
 The placement inventory records 320 GitHub files and 182 Dropbox files. Earlier 310/317 GitHub counts in the optimization plan were reconciled as stale inventory snapshots and corrected to the 320-file inventory. A later live repository tree may be larger as new records are committed.
 
 **Highest-priority DB-O1 blockers:** complete field-level provenance coverage; declare exact downstream consumers for the 45 unmapped datasets; add/assign missing schemas; implement schema-conformance and reference-integrity validation; and reconcile all record-count summaries from the canonical catalogue rather than hand-maintained prose.
+
+
+## 4. Floot integration baseline — inspected 2026-12-04
+
+The existing Aniimo Optimization Companion project is present in Floot. Its development knowledge notes include substantial extracted Dropbox and GitHub material, but those notes are not runtime database feeds. The current root page fetches only three JSON feeds: the RV staffing baseline, RV ability-demand crosswalk and Polisher recipe rates. Its 29-facility selection list is hardcoded in the page, and the recipe planner currently wires the Dance Pad Polisher only. The source panel links a limited set of Dropbox documents and the app labels the GitHub feed as connected.
+
+Therefore, Floot has broad development reference context but does **not yet consume the full canonical foundation at runtime**. The next integration step is to make the app read the dataset catalogue and domain registries, then add indexed, searchable access to all relevant foundation datasets and facility/recipe/resource records. Keep the existing local-only roster and active-facility preferences separate from canonical game data; do not upload them implicitly.
