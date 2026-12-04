@@ -113,6 +113,29 @@ def main() -> int:
 
     # The source-native resource formula IDs are deliberately distinct from
     # normalized production-graph formula IDs; only item/facility links are joined.
+    crosswalk = load("data/homeland/work-abilities/aniimo-form-identity-crosswalk.json")
+    crosswalk_rows = crosswalk["records"]
+    form_ids = {row["form_id"] for row in forms}
+    unique(crosswalk_rows, ["species", "form_as_reported"], "Work-ability Aniimo form crosswalk")
+    require(sum(row["assignment_rows"] for row in crosswalk_rows) == crosswalk["summary"]["assignment_rows"],
+            "Crosswalk assignment-row total does not match its summary.")
+    require(len(crosswalk_rows) == crosswalk["summary"]["unique_species_form_pairs"],
+            "Crosswalk unique-pair total does not match its summary.")
+    require(all(row["form_id"] in form_ids for row in crosswalk_rows if row["form_id"] is not None),
+            "Crosswalk contains a form_id that does not exist in the Aniimo form catalogue.")
+    require(all(row["form_id"] is None for row in crosswalk_rows if row["match_status"] in ("ambiguous", "no_catalogue_match")),
+            "Unmatched or ambiguous crosswalk records must not carry a selected form_id.")
+    require(all(row["form_id"] is not None for row in crosswalk_rows if row["match_status"] in ("exact_match", "suffix_normalized_match")),
+            "Matched crosswalk records must carry a form_id.")
+    for status, summary_key in [
+        ("exact_match", "exact_matches"),
+        ("suffix_normalized_match", "suffix_normalized_matches"),
+        ("ambiguous", "ambiguous"),
+        ("no_catalogue_match", "unmatched"),
+    ]:
+        require(sum(1 for row in crosswalk_rows if row["match_status"] == status) == crosswalk["summary"][summary_key],
+                f"Crosswalk status total does not match summary for {status}.")
+
     registry = load("data/homeland/dataset-registry.json")
     for item in registry["datasets"]:
         target = ROOT / item["path"]
