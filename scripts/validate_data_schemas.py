@@ -64,6 +64,13 @@ def main() -> int:
     if summary.get("formal_validation_claims") != formal_claims:
         failures.append("Catalogue formal_validation_claims does not match per-dataset validation statuses.")
 
+    provenance_granularity_counts = Counter(entry.get("provenance_granularity") for entry in datasets)
+    provenance_audit_status_counts = Counter(entry.get("provenance_audit_status") for entry in datasets)
+    if summary.get("provenance_granularity_counts") != dict(provenance_granularity_counts):
+        failures.append("Catalogue provenance-granularity summary does not match dataset entries.")
+    if summary.get("provenance_audit_status_counts") != dict(provenance_audit_status_counts):
+        failures.append("Catalogue provenance-audit summary does not match dataset entries.")
+
     mapped_count = 0
     validated_count = 0
     for entry in datasets:
