@@ -11,17 +11,17 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 233,
+    "canonical_items": 234,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 157,
-    "total_formulas": 171,
-    "total_input_edges": 312,
-    "total_output_edges": 171,
-    "normalized_downstream_formulas": 157,
+    "downstream_facility_formulas": 164,
+    "total_formulas": 178,
+    "total_input_edges": 321,
+    "total_output_edges": 178,
+    "normalized_downstream_formulas": 164,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 17,
     "bouncy_brew_keg_formulas": 20,
@@ -31,7 +31,8 @@
     "crafting_table_formulas": 32,
     "blazing_stove_formulas": 21,
     "chimney_kiln_formulas": 4,
-    "woodworking_bench_formulas": 4
+    "woodworking_bench_formulas": 4,
+    "joy_wheel_loom_formulas": 7
   },
   "sources": [
     {
@@ -1088,7 +1089,8 @@
       "canonical_name": "Cotton Fabric",
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
-        "Crafting Table"
+        "Crafting Table",
+        "Joy Wheel Loom"
       ],
       "aliases": [],
       "notes": []
@@ -1527,7 +1529,9 @@
       "item_id": "item-cotton-thread",
       "canonical_name": "Cotton Thread",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Joy Wheel Loom"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -1559,7 +1563,9 @@
       "item_id": "item-woolen-yarn",
       "canonical_name": "Woolen Yarn",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Joy Wheel Loom"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -1615,7 +1621,9 @@
       "item_id": "item-palm-rope",
       "canonical_name": "Palm Rope",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Joy Wheel Loom"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -1655,7 +1663,9 @@
       "item_id": "item-dye",
       "canonical_name": "Dye",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Crafting Table"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -1687,7 +1697,9 @@
       "item_id": "item-dyed-cotton-fabric",
       "canonical_name": "Dyed Cotton Fabric",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Joy Wheel Loom"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -1695,7 +1707,9 @@
       "item_id": "item-wool-fabric",
       "canonical_name": "Wool Fabric",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Joy Wheel Loom"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -1719,7 +1733,9 @@
       "item_id": "item-sisal-plush-mat",
       "canonical_name": "Sisal Plush Mat",
       "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [],
+      "known_acquisition_routes": [
+        "Joy Wheel Loom"
+      ],
       "aliases": [],
       "notes": []
     },
@@ -2246,6 +2262,16 @@
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale value listed in current source audit."
       ]
+    },
+    {
+      "item_id": "item-wool",
+      "canonical_name": "Wool",
+      "item_type": "resource",
+      "known_acquisition_routes": [
+        "Nimbus Bed"
+      ],
+      "aliases": [],
+      "notes": []
     }
   ],
   "resource_formula_links": [
@@ -5738,6 +5764,167 @@
       "source_path": "docs/homeland/facilities/woodworking-bench.md",
       "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
       "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+    },
+    {
+      "formula_id": "joy-wheel-loom-cotton-thread",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-cotton-thread",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Wind",
+      "required_ability_level": 2,
+      "facility_level": 1,
+      "rv_unlock": 7,
+      "facility_tier": "Lv1 / RV7",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "at_120_percent_seconds": 45,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 410,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "joy-wheel-loom-cotton-fabric",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-cotton-fabric",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Wind",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 10,
+      "facility_tier": "Lv2 / RV10",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "at_120_percent_seconds": 45,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 610,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "joy-wheel-loom-woolen-yarn",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-woolen-yarn",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Wind",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 10,
+      "facility_tier": "Lv2 / RV10",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "at_120_percent_seconds": 45,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 760,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "joy-wheel-loom-wool-fabric",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-wool-fabric",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 15,
+      "facility_tier": "Lv3 / RV15",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "at_120_percent_seconds": 45,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 1190,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "joy-wheel-loom-palm-rope",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-palm-rope",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 15,
+      "facility_tier": "Lv3 / RV15",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "at_120_percent_seconds": 45,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 1150,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "joy-wheel-loom-dyed-cotton-fabric",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-dyed-cotton-fabric",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "facility_level": 4,
+      "rv_unlock": 19,
+      "facility_tier": "Lv4 / RV19",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 162,
+        "at_120_percent_seconds": 135,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 6920,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "joy-wheel-loom-sisal-plush-mat",
+      "facility_id": "joy-wheel-loom",
+      "output_item_id": "item-sisal-plush-mat",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 21,
+      "facility_tier": "Lv5 / RV21",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 108,
+        "at_120_percent_seconds": 90,
+        "timer_status": "source-reported/modelled; fixed timer category"
+      },
+      "source_reported_sale_value": 4680,
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
     }
   ],
   "input_edges": [
@@ -7924,6 +8111,69 @@
       "quantity": 4,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/woodworking-bench.md"
+    },
+    {
+      "from_item_id": "item-cotton",
+      "to_formula_id": "joy-wheel-loom-cotton-thread",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-cotton-thread",
+      "to_formula_id": "joy-wheel-loom-cotton-fabric",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-wool",
+      "to_formula_id": "joy-wheel-loom-woolen-yarn",
+      "quantity": 4,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-woolen-yarn",
+      "to_formula_id": "joy-wheel-loom-wool-fabric",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-palm-bark",
+      "to_formula_id": "joy-wheel-loom-palm-rope",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-cotton-fabric",
+      "to_formula_id": "joy-wheel-loom-dyed-cotton-fabric",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-dye",
+      "to_formula_id": "joy-wheel-loom-dyed-cotton-fabric",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-agave-fiber",
+      "to_formula_id": "joy-wheel-loom-sisal-plush-mat",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-woolen-yarn",
+      "to_formula_id": "joy-wheel-loom-sisal-plush-mat",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
     }
   ],
   "output_edges": [
@@ -9123,6 +9373,55 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/woodworking-bench.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-cotton-thread",
+      "to_item_id": "item-cotton-thread",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-cotton-fabric",
+      "to_item_id": "item-cotton-fabric",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-woolen-yarn",
+      "to_item_id": "item-woolen-yarn",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-wool-fabric",
+      "to_item_id": "item-wool-fabric",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-palm-rope",
+      "to_item_id": "item-palm-rope",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-dyed-cotton-fabric",
+      "to_item_id": "item-dyed-cotton-fabric",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "joy-wheel-loom-sisal-plush-mat",
+      "to_item_id": "item-sisal-plush-mat",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
     }
   ],
   "byproduct_rules": [
@@ -9499,6 +9798,9 @@
     "Chimney Kiln: RV21/RV22 Microcrystalline Ore Plate demand has a four-source convergent scenario (460 and 1,320) and higher Aniiland/AniimoWiki outliers; preserve scenario alternatives until live RV panels confirm.",
     "Woodworking Bench: no Co-op Store sale prices are listed for the four wood outputs; treat them as RV progression materials unless current client data establishes sellability.",
     "Woodworking Bench: older recipe indexes list Artisanship Lv2 for all four formulas; later AniimoTools in-game check and Wikily specify Lv3 for Laminated Beams and Densified Timber Component.",
-    "Woodworking Bench: Woodland Wood Block yield, crop cycle, environmental modifiers and hauling constrain upstream supply; theoretical chain time is not an actual RV progression ETA."
+    "Woodworking Bench: Woodland Wood Block yield, crop cycle, environmental modifiers and hauling constrain upstream supply; theoretical chain time is not an actual RV progression ETA.",
+    "Joy Wheel Loom: sale values are source-reported Co-op Store buy-back snapshots; recalculate profitability if prices change.",
+    "Joy Wheel Loom: raw input acquisition times for Wool, Palm Bark, Dye and Agave Fiber are separate upstream facility stages; station-only E-mode throughput is not whole-chain throughput.",
+    "Joy Wheel Loom: footprint and Habitability are not listed in the current in-game-checked station record; do not infer."
   ]
 }
