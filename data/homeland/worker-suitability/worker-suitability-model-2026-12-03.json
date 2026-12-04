@@ -1,0 +1,882 @@
+{
+  "record_id": "HWA-WORKER-SUITABILITY-2026-12-03",
+  "title": "Worker suitability model: ability levels, personality, hauling priority and multi-ability trade-offs",
+  "sources": [
+    {
+      "name": "AniimoTools — Home production simulator (best Home at every RV)",
+      "url": "https://aniimotools.dev/systems/homeland/production-simulator/",
+      "page_date": "2026-11-28",
+      "in_game_checked": "2026-11-27"
+    },
+    {
+      "name": "AniimoTools — Aniimo at work",
+      "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+      "page_date": "2026-11-28"
+    },
+    {
+      "name": "AniimoTools — Shrubclaw record (personality is per-instance)",
+      "url": "https://aniimotools.dev/creatures/shrubclaw/",
+      "page_date": "2026-07-04"
+    },
+    {
+      "name": "AniimoVerse 13-category work-ability catalogue (585 rows)",
+      "url": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json"
+    }
+  ],
+  "evidence_class": "E3 source mechanics; E4 derived plan and totals",
+  "efficiency": {
+    "processing": {
+      "note": "Percent of work rate when the worker's ability level meets a step of the given level",
+      "columns": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ],
+      "rows": {
+        "worker_1": [
+          100,
+          75,
+          50,
+          25
+        ],
+        "worker_2": [
+          300,
+          100,
+          75,
+          50
+        ],
+        "worker_3": [
+          400,
+          300,
+          100,
+          75
+        ],
+        "worker_4": [
+          500,
+          400,
+          300,
+          100
+        ]
+      }
+    },
+    "field_leisure_items_generator": {
+      "columns": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ],
+      "rows": {
+        "worker_1": [
+          100,
+          60,
+          33,
+          14
+        ],
+        "worker_2": [
+          150,
+          100,
+          67,
+          43
+        ],
+        "worker_3": [
+          200,
+          140,
+          100,
+          71
+        ],
+        "worker_4": [
+          250,
+          180,
+          133,
+          100
+        ]
+      }
+    },
+    "personality_bonus_pct": 20,
+    "empty_food_bowl_multiplier": 0.2,
+    "e_mode_max_multiplier": 1.2
+  },
+  "personality_facilities": {
+    "Energetic": [
+      "Bouncy Brew Keg",
+      "Woodworking Bench"
+    ],
+    "Faithful": [
+      "Starfall Hammock",
+      "Well",
+      "Joy Wheel Loom"
+    ],
+    "Instinctive": [
+      "Dewy House",
+      "Phonolfactory Table"
+    ],
+    "Judicious": [
+      "Nimbus Bed",
+      "Tidewhisper Sandcastle",
+      "Crafting Table"
+    ],
+    "Nimble": [
+      "Floral Windmill",
+      "Jukebox Dryer",
+      "Blazing Stove"
+    ],
+    "Playful": [
+      "Mine",
+      "Pickling Jar"
+    ],
+    "Practical": [
+      "Claw Game Cooker",
+      "Chimney Kiln"
+    ],
+    "Tenacious": [
+      "Carousel Mill",
+      "Simmering Pot"
+    ]
+  },
+  "assignment_rules": [
+    "No Aniimo holds two posts at once; multi-ability forms are time-sliced between jobs, not concurrent.",
+    "Without a Storage Unit no Aniimo hauls; produced stock sits in the facility's 20-item buffer until collected.",
+    "A free Aniimo may take a facility even without the matching ability letter; a faster Aniimo can take over only if it has no other work. Assign in the facility Manage tab to lock a worker.",
+    "Personality is per-instance, not fixed per species; matching the facility letter adds 20%.",
+    "Empty food bowl applies x0.2 to every worker at Home, working or not.",
+    "A worker below the step level drops sharply (processing 25-50%; field/leisure 14-43% at one level below)."
+  ],
+  "hauling_finding": {
+    "hauling_assignment_rows": 108,
+    "forms_with_hauling": 108,
+    "forms_with_hauling_only": 0,
+    "share_with_second_ability_pct": 100,
+    "level4_haulers": 11,
+    "level4_haulers_all_dual_or_triple": true,
+    "level4_hauler_forms": [
+      "Glacy · Prismana",
+      "Glynsera · Prismana",
+      "Grizbo · Prismana",
+      "Infergon · Prismana",
+      "Inferlupa · Prismana",
+      "Jeburst · Prismana",
+      "Magmarex · Prismana",
+      "Pawney · Prismana",
+      "Scorchhowl · Prismana",
+      "Sugartini · Prismana",
+      "Waleetle · Prismana"
+    ],
+    "implication": "Every hauler is also a producer. Dedicating a Lv4 hauler to hauling always removes a top-tier producer from a station, and no form can do both at once."
+  },
+  "ability_rosters_by_level": {
+    "Artisanship": {
+      "1": [
+        "Besauce",
+        "Bolty",
+        "Bolty · Timberline Form",
+        "Budsquire",
+        "Budsquire · Towerwood Form",
+        "Bulbly",
+        "Eko",
+        "Pomegg",
+        "Pomegg · Flowerfield",
+        "Pomegg · Highland Form",
+        "Pomegg · Snowfield",
+        "Squarrel",
+        "Wisptis",
+        "Wisptis · Forest",
+        "Wisptis · Highland Form"
+      ],
+      "2": [
+        "Hexxin",
+        "Hexxin · Mountain",
+        "Squashel",
+        "Veilfloat"
+      ],
+      "3": [
+        "Blazen",
+        "Blazen · Timberline Form",
+        "Dazmand",
+        "Eklue",
+        "Ekrim",
+        "Fulmintis",
+        "Gachapus",
+        "Hoptail",
+        "Ignitis",
+        "Ignitis · Forest",
+        "Ignitis · Highland Form",
+        "Jabster",
+        "Jabster · Rainfall Form",
+        "Luminelle",
+        "Luminelle · Rainfall Form",
+        "Melloblum",
+        "Pomawk",
+        "Pomawk · Flowerfield",
+        "Pomawk · Highland Form",
+        "Pomawk · Snowfield",
+        "Popapus",
+        "Prawnch",
+        "Thornblade",
+        "Thornblade · Thunderstorm",
+        "Thornblade · Towerwood Form"
+      ],
+      "4": [
+        "Blazen · Prismana",
+        "Ekrim · Prismana",
+        "Fenmane · Prismana",
+        "Fulmintis · Prismana",
+        "Gachapus · Prismana",
+        "Hexxin · Prismana",
+        "Ignitis · Prismana",
+        "Jabster · Prismana",
+        "Luminelle · Prismana",
+        "Melloblum · Prismana",
+        "Royalby · Prismana",
+        "Thornblade · Prismana"
+      ]
+    },
+    "Dark": {
+      "1": [
+        "Bonesky · Nighttime",
+        "Celestis",
+        "Coinwisp",
+        "Dewy",
+        "Fenrier · Nighttime",
+        "Flutternym · Nighttime",
+        "Helmut",
+        "Helmut · Snowfield",
+        "Helmut · Timberline Form",
+        "Wisptis",
+        "Wisptis · Forest",
+        "Wisptis · Highland Form"
+      ],
+      "2": [
+        "Glynsera · Nighttime",
+        "Gracewing · Nighttime",
+        "Hexxin",
+        "Hexxin · Mountain",
+        "Jabster",
+        "Piopiota · Nighttime"
+      ],
+      "3": [
+        "Blazen · Prismana",
+        "Dreaple",
+        "Ekrim",
+        "Fragrancier",
+        "Gachapus · Prismana",
+        "Glameep · Prismana",
+        "Grizbo · Prismana",
+        "Ignitis",
+        "Ignitis · Forest",
+        "Ignitis · Highland Form",
+        "Inferlupa",
+        "Jeburst · Prismana",
+        "Magmarex · Prismana",
+        "Pawney",
+        "Pawney · Snowfield",
+        "Pawney · Timberline Form",
+        "Pouchwisp",
+        "Rookey",
+        "Rookey · Snowfield",
+        "Rookey · Timberline Form",
+        "Stellarys",
+        "Stellarys · Rainfall Form",
+        "Turbo · Prismana",
+        "Waleetle · Prismana",
+        "Whirlbite · Prismana"
+      ],
+      "4": [
+        "Ekrim · Prismana",
+        "Hexxin · Prismana",
+        "Ignitis · Prismana",
+        "Inferlupa · Prismana",
+        "Pawney · Prismana",
+        "Pouchwisp · Prismana",
+        "Stellarys · Prismana"
+      ]
+    },
+    "Earth": {
+      "1": [
+        "Baleetle",
+        "Baleetle · Snowfield",
+        "Budclaw",
+        "Budclaw · Bay Form",
+        "Budclaw · Beach Form",
+        "Budclaw · Mudflat Form",
+        "Cozite",
+        "Cubbo",
+        "Emberpup · Highland Form",
+        "Flameruff · Highland Form",
+        "Flutternym · Timberline Form",
+        "Lavazar",
+        "Pebbling",
+        "Reefish",
+        "Reefish · Rainfall Form"
+      ],
+      "2": [
+        "Geodeback",
+        "Gracewing · Timberline Form",
+        "Magmarex",
+        "Scorchhowl · Highland Form",
+        "Tuckin · Mountain"
+      ],
+      "3": [
+        "Bailite",
+        "Bouldus",
+        "Bouldus · Snowfield",
+        "Coraliz",
+        "Coraliz · Rainfall Form",
+        "Grizbo",
+        "Minespine",
+        "Shrubclaw",
+        "Shrubclaw · Bay Form",
+        "Shrubclaw · Beach Form",
+        "Shrubclaw · Mudflat Form",
+        "Waleetle",
+        "Waleetle · Snowfield"
+      ],
+      "4": [
+        "Grizbo · Prismana",
+        "Waleetle · Prismana"
+      ]
+    },
+    "Fire": {
+      "1": [
+        "Emberpup",
+        "Emberpup · Highland Form",
+        "Emberpup · Timberline Form",
+        "Squarrel",
+        "Wisptis · Highland Form"
+      ],
+      "2": [
+        "Flameruff",
+        "Flameruff · Highland Form",
+        "Flameruff · Timberline Form",
+        "Ignitis · Highland Form",
+        "Inferlupa",
+        "Lavazar",
+        "Sparki",
+        "Sparki · Flowerfield",
+        "Sparki · Forest",
+        "Sparki · Highland Form",
+        "Squashel"
+      ],
+      "3": [
+        "Ekrim · Prismana",
+        "Flamerion",
+        "Flamerion · Flowerfield",
+        "Flamerion · Forest",
+        "Flamerion · Highland Form",
+        "Ignitis · Prismana",
+        "Infergon",
+        "Inferlupa · Prismana",
+        "Magmarex",
+        "Scorchhowl",
+        "Scorchhowl · Highland Form",
+        "Scorchhowl · Thunderstorm",
+        "Scorchhowl · Timberline Form",
+        "Sparkelf"
+      ],
+      "4": [
+        "Infergon · Prismana",
+        "Magmarex · Prismana",
+        "Scorchhowl · Prismana",
+        "Sparkelf · Prismana"
+      ]
+    },
+    "Grass": {
+      "1": [
+        "Bubbeep",
+        "Budclaw",
+        "Budsquire",
+        "Budsquire · Towerwood Form",
+        "Chirpi · Highland Form",
+        "Flutternym · Flowerfield",
+        "Hexxin",
+        "Hexxin · Mountain",
+        "Hummin",
+        "Hummin · Mountain",
+        "Iris",
+        "Iris · Forest",
+        "Iris · Grassland Form",
+        "Iris · Highland Form",
+        "Iris · Plateau Form",
+        "Iris · Prismana",
+        "Iris · Timberline Form",
+        "Pomegg",
+        "Pomegg · Flowerfield",
+        "Pomegg · Highland Form",
+        "Pomegg · Snowfield",
+        "Salabask",
+        "Wisptis · Forest"
+      ],
+      "2": [
+        "Cornet · Highland Form",
+        "Gracewing · Flowerfield",
+        "Ignitis · Forest",
+        "Shrubclaw",
+        "Tromber · Highland Form",
+        "Tubster · Highland Form"
+      ],
+      "3": [
+        "Crocobask",
+        "Glameep",
+        "Glameep · Tempest Form",
+        "Hexxin · Prismana",
+        "Irisal",
+        "Irisal · Forest",
+        "Irisal · Grassland Form",
+        "Irisal · Highland Form",
+        "Irisal · Plateau Form",
+        "Irisal · Timberline Form",
+        "Leafy",
+        "Melloblum",
+        "Pomawk",
+        "Pomawk · Flowerfield",
+        "Pomawk · Highland Form",
+        "Pomawk · Snowfield",
+        "Thornblade",
+        "Thornblade · Thunderstorm",
+        "Thornblade · Towerwood Form",
+        "Tuckin",
+        "Tuckin · Mountain"
+      ],
+      "4": [
+        "Glameep · Prismana",
+        "Irisal · Prismana",
+        "Irisalis · Prismana",
+        "Melloblum · Prismana",
+        "Somniwing · Prismana",
+        "Thornblade · Prismana"
+      ]
+    },
+    "Hauling": {
+      "1": [
+        "Baleetle",
+        "Baleetle · Snowfield",
+        "Bonesky",
+        "Bonesky · Nighttime",
+        "Budclaw",
+        "Budclaw · Bay Form",
+        "Budclaw · Beach Form",
+        "Budclaw · Mudflat Form",
+        "Cozite",
+        "Cubbo",
+        "Emberpup",
+        "Emberpup · Highland Form",
+        "Emberpup · Timberline Form",
+        "Fentuft",
+        "Helmut",
+        "Helmut · Snowfield",
+        "Helmut · Timberline Form",
+        "Hypnowl",
+        "Jawling",
+        "Jawling · Mountain",
+        "Jeglid",
+        "Jeglid · Tempest Form",
+        "Pebbling",
+        "Salabask",
+        "Saws",
+        "Skippy",
+        "Skippy · Flowerfield",
+        "Skippy · Snowfield",
+        "Sugarfish"
+      ],
+      "2": [
+        "Fenrier",
+        "Fenrier · Nighttime",
+        "Flameruff",
+        "Flameruff · Highland Form",
+        "Flameruff · Timberline Form",
+        "Geodeback",
+        "Helmwhelp",
+        "Helmwhelp · Mountain",
+        "Lavazar",
+        "Pranky",
+        "Pranky · Flowerfield",
+        "Pranky · Snowfield"
+      ],
+      "3": [
+        "Bailite",
+        "Bouldus",
+        "Bouldus · Snowfield",
+        "Coraliz",
+        "Coraliz · Rainfall Form",
+        "Crocobask",
+        "Dewlop",
+        "Dewlop · Waterfall Form",
+        "Dewple",
+        "Dewple · Waterfall Form",
+        "Fenmane",
+        "Fenmane · Prismana",
+        "Fennelun",
+        "Geoclaw",
+        "Glacy",
+        "Glacy · Flowerfield",
+        "Glacy · Snowfield",
+        "Glynsera",
+        "Glynsera · Nighttime",
+        "Grizbo",
+        "Helgon",
+        "Helgon · Mountain",
+        "Helion",
+        "Hypnyto",
+        "Infergon",
+        "Inferlupa",
+        "Jaguaraun",
+        "Jeburst",
+        "Jeburst · Tempest Form",
+        "Leafy",
+        "Lunara",
+        "Magmarex",
+        "Mesmerowl",
+        "Minespine",
+        "Pawney",
+        "Pawney · Snowfield",
+        "Pawney · Timberline Form",
+        "Rookey",
+        "Rookey · Snowfield",
+        "Rookey · Timberline Form",
+        "Scorchhowl",
+        "Scorchhowl · Highland Form",
+        "Scorchhowl · Thunderstorm",
+        "Scorchhowl · Timberline Form",
+        "Shrubclaw",
+        "Shrubclaw · Bay Form",
+        "Shrubclaw · Beach Form",
+        "Shrubclaw · Mudflat Form",
+        "Soleon",
+        "Sugarslime",
+        "Sugartini",
+        "Tuckin",
+        "Tuckin · Mountain",
+        "Waleetle",
+        "Waleetle · Snowfield",
+        "Whirlbite"
+      ],
+      "4": [
+        "Glacy · Prismana",
+        "Glynsera · Prismana",
+        "Grizbo · Prismana",
+        "Infergon · Prismana",
+        "Inferlupa · Prismana",
+        "Jeburst · Prismana",
+        "Magmarex · Prismana",
+        "Pawney · Prismana",
+        "Scorchhowl · Prismana",
+        "Sugartini · Prismana",
+        "Waleetle · Prismana"
+      ]
+    },
+    "Ice": {
+      "1": [
+        "Baleetle · Snowfield",
+        "Bonesky",
+        "Bonesky · Nighttime",
+        "Helmut · Snowfield",
+        "Nimbi · Plateau Form",
+        "Pomegg · Snowfield",
+        "Pranky · Snowfield",
+        "Skippy · Snowfield",
+        "Sugarfish"
+      ],
+      "2": [
+        "Bouldus · Snowfield",
+        "Fenrier",
+        "Fenrier · Nighttime",
+        "Glacy",
+        "Glacy · Flowerfield",
+        "Glacy · Snowfield",
+        "Pawney · Snowfield",
+        "Pomawk · Snowfield",
+        "Rookey · Snowfield",
+        "Turbo · Plateau Form",
+        "Waleetle · Snowfield"
+      ],
+      "3": [
+        "Geoclaw",
+        "Glynsera",
+        "Glynsera · Nighttime",
+        "Jabster",
+        "Jabster · Rainfall Form",
+        "Prawnch",
+        "Stellarys · Prismana",
+        "Sugarslime",
+        "Sugartini"
+      ],
+      "4": [
+        "Glynsera · Prismana",
+        "Jabster · Prismana",
+        "Sugartini · Prismana"
+      ]
+    },
+    "Leisure": {
+      "1": [
+        "Celestis",
+        "Coinwisp",
+        "Dewy",
+        "Flutternym",
+        "Flutternym · Flowerfield",
+        "Flutternym · Nighttime",
+        "Flutternym · Timberline Form",
+        "Iris",
+        "Iris · Forest",
+        "Iris · Grassland Form",
+        "Iris · Highland Form",
+        "Iris · Plateau Form",
+        "Iris · Prismana",
+        "Iris · Timberline Form",
+        "Nimbi",
+        "Nimbi · Cloudmist Form",
+        "Nimbi · Plateau Form",
+        "Nimbi · Rainfall Form",
+        "Shelly",
+        "Sugarfish",
+        "Susuta",
+        "Susuta · Nighttime"
+      ],
+      "2": [
+        "Popota",
+        "Popota · Nighttime",
+        "Sheldon"
+      ],
+      "3": [
+        "Dreaple",
+        "Fragrancier",
+        "Gracewing",
+        "Gracewing · Flowerfield",
+        "Gracewing · Nighttime",
+        "Gracewing · Timberline Form",
+        "Irisal",
+        "Irisal · Forest",
+        "Irisal · Grassland Form",
+        "Irisal · Highland Form",
+        "Irisal · Plateau Form",
+        "Irisal · Timberline Form",
+        "Panpanta",
+        "Panpanta · Nighttime",
+        "Piopiota",
+        "Piopiota · Nighttime",
+        "Pouchwisp",
+        "Sherro",
+        "Sherro · Thunderstorm",
+        "Stellarys",
+        "Stellarys · Rainfall Form",
+        "Sugarslime",
+        "Sugartini",
+        "Turbo",
+        "Turbo · Cloudmist Form",
+        "Turbo · Plateau Form",
+        "Turbo · Rainfall Form"
+      ],
+      "4": [
+        "Irisal · Prismana",
+        "Irisalis · Prismana",
+        "Panpanta · Prismana",
+        "Pouchwisp · Prismana",
+        "Sherro · Prismana",
+        "Somniwing · Prismana",
+        "Stellarys · Prismana",
+        "Sugartini · Prismana",
+        "Turbo · Prismana"
+      ]
+    },
+    "Light": {
+      "3": [
+        "Fenmane · Prismana",
+        "Fennelun",
+        "Fulmintis · Prismana",
+        "Glacy · Prismana",
+        "Glynsera · Prismana",
+        "Helion",
+        "Hypnyto · Prismana",
+        "Luminelle · Prismana",
+        "Lunara",
+        "Melloblum · Prismana",
+        "Royalby · Prismana",
+        "Sherro · Prismana",
+        "Soleon"
+      ]
+    },
+    "Lightning": {
+      "1": [
+        "Bolty",
+        "Bolty · Timberline Form",
+        "Bulbly",
+        "Fentuft",
+        "Nimbi · Rainfall Form"
+      ],
+      "2": [
+        "Hoptail",
+        "Scorchhowl · Thunderstorm",
+        "Sherro · Thunderstorm",
+        "Thornblade · Thunderstorm",
+        "Turbo · Rainfall Form",
+        "Veilfloat"
+      ],
+      "3": [
+        "Besauce",
+        "Blazen",
+        "Blazen · Timberline Form",
+        "Cornet · Prismana",
+        "Dazmand",
+        "Fenmane",
+        "Fulmintis",
+        "Jabster · Prismana",
+        "Jaguaraun",
+        "Luminelle",
+        "Luminelle · Rainfall Form"
+      ],
+      "4": [
+        "Blazen · Prismana",
+        "Fenmane · Prismana",
+        "Fulmintis · Prismana",
+        "Luminelle · Prismana"
+      ]
+    },
+    "Perfumery": {
+      "1": [
+        "Dewy"
+      ],
+      "3": [
+        "Fragrancier"
+      ]
+    },
+    "Water": {
+      "1": [
+        "Bubbeep",
+        "Chirpi · Beach Form",
+        "Fahloo",
+        "Jeglid",
+        "Jeglid · Tempest Form",
+        "Lilipole",
+        "Reefish",
+        "Salabask",
+        "Saws",
+        "Shelly",
+        "Skippy",
+        "Skippy · Flowerfield",
+        "Skippy · Snowfield",
+        "Susuta",
+        "Susuta · Nighttime"
+      ],
+      "2": [
+        "Coraliz",
+        "Cornet · Beach Form",
+        "Crocobask",
+        "Glameep",
+        "Jabster · Rainfall Form",
+        "Leafy",
+        "Luminelle · Rainfall Form",
+        "Popota",
+        "Popota · Nighttime",
+        "Pranky",
+        "Pranky · Flowerfield",
+        "Pranky · Snowfield",
+        "Sheldon",
+        "Stellarys · Rainfall Form",
+        "Tromber · Beach Form",
+        "Tubster · Beach Form"
+      ],
+      "3": [
+        "Dewlop",
+        "Dewlop · Waterfall Form",
+        "Dewple",
+        "Dewple · Waterfall Form",
+        "Erlath",
+        "Gachapus",
+        "Glacy",
+        "Glacy · Flowerfield",
+        "Glacy · Snowfield",
+        "Jeburst",
+        "Jeburst · Tempest Form",
+        "Panpanta",
+        "Panpanta · Nighttime",
+        "Piopiota",
+        "Piopiota · Nighttime",
+        "Popapus",
+        "Scrubbit",
+        "Scrubbit · Rainfall Form",
+        "Sherro",
+        "Sherro · Thunderstorm",
+        "Sugartini · Prismana",
+        "Thornblade · Prismana",
+        "Whirlbite"
+      ],
+      "4": [
+        "Gachapus · Prismana",
+        "Glacy · Prismana",
+        "Jeburst · Prismana",
+        "Panpanta · Prismana",
+        "Sherro · Prismana",
+        "Whirlbite · Prismana"
+      ]
+    },
+    "Wind": {
+      "1": [
+        "Chirpi",
+        "Chirpi · Beach Form",
+        "Chirpi · Highland Form",
+        "Eko",
+        "Flutternym",
+        "Flutternym · Flowerfield",
+        "Flutternym · Nighttime",
+        "Flutternym · Timberline Form",
+        "Hypnowl",
+        "Jawling",
+        "Jawling · Mountain",
+        "Jeglid · Tempest Form",
+        "Nimbi",
+        "Nimbi · Cloudmist Form",
+        "Nimbi · Plateau Form",
+        "Nimbi · Rainfall Form",
+        "Puffby"
+      ],
+      "2": [
+        "Glameep · Tempest Form",
+        "Helmwhelp",
+        "Helmwhelp · Mountain",
+        "Jeburst · Tempest Form"
+      ],
+      "3": [
+        "Buffby",
+        "Cornet",
+        "Cornet · Beach Form",
+        "Cornet · Highland Form",
+        "Eklue",
+        "Gracewing",
+        "Gracewing · Flowerfield",
+        "Gracewing · Nighttime",
+        "Gracewing · Timberline Form",
+        "Helgon",
+        "Helgon · Mountain",
+        "Hoptail",
+        "Hypnyto",
+        "Infergon · Prismana",
+        "Mesmerowl",
+        "Royalby",
+        "Somniwing · Prismana",
+        "Tromber",
+        "Tromber · Beach Form",
+        "Tromber · Highland Form",
+        "Tubster",
+        "Tubster · Beach Form",
+        "Tubster · Highland Form",
+        "Turbo",
+        "Turbo · Cloudmist Form",
+        "Turbo · Plateau Form",
+        "Turbo · Rainfall Form"
+      ],
+      "4": [
+        "Cornet · Prismana",
+        "Hypnyto · Prismana",
+        "Royalby · Prismana",
+        "Turbo · Prismana"
+      ]
+    }
+  },
+  "multi_ability": {
+    "forms_total": 261,
+    "forms_with_multiple_abilities": 236,
+    "max_abilities_on_one_form": 4,
+    "level4_forms": 36,
+    "level4_forms_with_multiple_abilities": 31
+  }
+}

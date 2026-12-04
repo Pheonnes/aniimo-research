@@ -1,0 +1,2672 @@
+{
+  "record_id": "HWA-RV-STAFFING-PLAN-2026-12-03",
+  "title": "Per-RV production staffing plan and slot budget",
+  "evidence_class": "E4 derived from E3 facility caps and RV capacity data",
+  "method": "Production slots are the sum of worker slots of all workshop facilities available at that RV, if every station were staffed. Field facilities consume additional Aniimo but are not included in the slot figure. Hauling target is a heuristic (about one hauler per five staffed stations, minimum two) calibrated to the simulator's RV12 plan of 37 positions and 7 asked hauling positions.",
+  "field_note": "Farmland, Woodland and Mine counts are placement caps, not worker counts; crews share across plots.",
+  "levels": [
+    {
+      "rv": 2,
+      "aniimo_capacity": 8,
+      "field_facilities": {
+        "farmland": 6,
+        "woodland": 3,
+        "mines": 0
+      },
+      "staffed_production_slots_if_all_staffed": 2,
+      "hauling_target": 2,
+      "core_priority": [
+        "Hauling",
+        "Crafting Table"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 3,
+      "aniimo_capacity": 11,
+      "field_facilities": {
+        "farmland": 8,
+        "woodland": 4,
+        "mines": 2
+      },
+      "staffed_production_slots_if_all_staffed": 4,
+      "hauling_target": 2,
+      "core_priority": [
+        "Hauling",
+        "Crafting Table"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 4,
+      "aniimo_capacity": 14,
+      "field_facilities": {
+        "farmland": 10,
+        "woodland": 5,
+        "mines": 2
+      },
+      "staffed_production_slots_if_all_staffed": 6,
+      "hauling_target": 2,
+      "core_priority": [
+        "Hauling",
+        "Crafting Table"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 5,
+      "aniimo_capacity": 17,
+      "field_facilities": {
+        "farmland": 12,
+        "woodland": 6,
+        "mines": 3
+      },
+      "staffed_production_slots_if_all_staffed": 8,
+      "hauling_target": 2,
+      "core_priority": [
+        "Hauling",
+        "Crafting Table"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 6,
+      "aniimo_capacity": 20,
+      "field_facilities": {
+        "farmland": 14,
+        "woodland": 7,
+        "mines": 3
+      },
+      "staffed_production_slots_if_all_staffed": 13,
+      "hauling_target": 2,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 7,
+      "aniimo_capacity": 22,
+      "field_facilities": {
+        "farmland": 16,
+        "woodland": 8,
+        "mines": 4
+      },
+      "staffed_production_slots_if_all_staffed": 14,
+      "hauling_target": 3,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 8,
+      "aniimo_capacity": 24,
+      "field_facilities": {
+        "farmland": 18,
+        "woodland": 9,
+        "mines": 4
+      },
+      "staffed_production_slots_if_all_staffed": 16,
+      "hauling_target": 3,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 9,
+      "aniimo_capacity": 26,
+      "field_facilities": {
+        "farmland": 20,
+        "woodland": 10,
+        "mines": 5
+      },
+      "staffed_production_slots_if_all_staffed": 16,
+      "hauling_target": 3,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 10,
+      "aniimo_capacity": 28,
+      "field_facilities": {
+        "farmland": 22,
+        "woodland": 11,
+        "mines": 5
+      },
+      "staffed_production_slots_if_all_staffed": 20,
+      "hauling_target": 4,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Practical",
+          "worker_slots": 1
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 11,
+      "aniimo_capacity": 30,
+      "field_facilities": {
+        "farmland": 24,
+        "woodland": 12,
+        "mines": 6
+      },
+      "staffed_production_slots_if_all_staffed": 22,
+      "hauling_target": 4,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 12,
+      "aniimo_capacity": 32,
+      "field_facilities": {
+        "farmland": 26,
+        "woodland": 13,
+        "mines": 6
+      },
+      "staffed_production_slots_if_all_staffed": 25,
+      "hauling_target": 5,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 1,
+          "personality": "Energetic",
+          "worker_slots": 1
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 13,
+      "aniimo_capacity": 34,
+      "field_facilities": {
+        "farmland": 28,
+        "woodland": 14,
+        "mines": 7
+      },
+      "staffed_production_slots_if_all_staffed": 27,
+      "hauling_target": 5,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 14,
+      "aniimo_capacity": 36,
+      "field_facilities": {
+        "farmland": 30,
+        "woodland": 15,
+        "mines": 7
+      },
+      "staffed_production_slots_if_all_staffed": 31,
+      "hauling_target": 6,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 3,
+          "personality": "Practical",
+          "worker_slots": 3
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 1,
+          "personality": "Playful",
+          "worker_slots": 1
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 3,
+          "personality": "Energetic",
+          "worker_slots": 3
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 15,
+      "aniimo_capacity": 38,
+      "field_facilities": {
+        "farmland": 32,
+        "woodland": 16,
+        "mines": 8
+      },
+      "staffed_production_slots_if_all_staffed": 34,
+      "hauling_target": 6,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 2,
+          "personality": null,
+          "worker_slots": 2
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 3,
+          "personality": "Practical",
+          "worker_slots": 3
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 3,
+          "personality": "Energetic",
+          "worker_slots": 3
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Judicious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 16,
+      "aniimo_capacity": 40,
+      "field_facilities": {
+        "farmland": 34,
+        "woodland": 17,
+        "mines": 8
+      },
+      "staffed_production_slots_if_all_staffed": 35,
+      "hauling_target": 7,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 2,
+          "personality": null,
+          "worker_slots": 2
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 3,
+          "personality": "Practical",
+          "worker_slots": 3
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 3,
+          "personality": "Energetic",
+          "worker_slots": 3
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Instinctive",
+          "worker_slots": 1
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 17,
+      "aniimo_capacity": 42,
+      "field_facilities": {
+        "farmland": 36,
+        "woodland": 18,
+        "mines": 9
+      },
+      "staffed_production_slots_if_all_staffed": 36,
+      "hauling_target": 7,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 2,
+          "personality": null,
+          "worker_slots": 2
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 3,
+          "personality": "Practical",
+          "worker_slots": 3
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 3,
+          "personality": "Energetic",
+          "worker_slots": 3
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Faithful",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 18,
+      "aniimo_capacity": 43,
+      "field_facilities": {
+        "farmland": 38,
+        "woodland": 19,
+        "mines": 9
+      },
+      "staffed_production_slots_if_all_staffed": 41,
+      "hauling_target": 8,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 3,
+          "personality": null,
+          "worker_slots": 3
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 4,
+          "personality": "Practical",
+          "worker_slots": 4
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 4,
+          "personality": "Energetic",
+          "worker_slots": 4
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Floral Windmill",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 19,
+      "aniimo_capacity": 44,
+      "field_facilities": {
+        "farmland": 40,
+        "woodland": 20,
+        "mines": 10
+      },
+      "staffed_production_slots_if_all_staffed": 41,
+      "hauling_target": 8,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 3,
+          "personality": null,
+          "worker_slots": 3
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 4,
+          "personality": "Practical",
+          "worker_slots": 4
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 4,
+          "personality": "Energetic",
+          "worker_slots": 4
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Floral Windmill",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 20,
+      "aniimo_capacity": 45,
+      "field_facilities": {
+        "farmland": 40,
+        "woodland": 20,
+        "mines": 10
+      },
+      "staffed_production_slots_if_all_staffed": 41,
+      "hauling_target": 8,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 3,
+          "personality": null,
+          "worker_slots": 3
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 4,
+          "personality": "Practical",
+          "worker_slots": 4
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 4,
+          "personality": "Energetic",
+          "worker_slots": 4
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Floral Windmill",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 21,
+      "aniimo_capacity": 46,
+      "field_facilities": {
+        "farmland": 40,
+        "woodland": 20,
+        "mines": 10
+      },
+      "staffed_production_slots_if_all_staffed": 41,
+      "hauling_target": 8,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 3,
+          "personality": null,
+          "worker_slots": 3
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 4,
+          "personality": "Practical",
+          "worker_slots": 4
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 4,
+          "personality": "Energetic",
+          "worker_slots": 4
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Floral Windmill",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        }
+      ]
+    },
+    {
+      "rv": 22,
+      "aniimo_capacity": 47,
+      "field_facilities": {
+        "farmland": 40,
+        "woodland": 21,
+        "mines": 10
+      },
+      "staffed_production_slots_if_all_staffed": 41,
+      "hauling_target": 8,
+      "core_priority": [
+        "Hauling",
+        "Woodworking Bench",
+        "Chimney Kiln"
+      ],
+      "stations": [
+        {
+          "station": "Crackle Generator",
+          "ability": "Lightning",
+          "count": 3,
+          "personality": null,
+          "worker_slots": 3
+        },
+        {
+          "station": "Dance Pad Polisher",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Aniipod Maker",
+          "ability": "Lightning",
+          "count": 1,
+          "personality": null,
+          "worker_slots": 1
+        },
+        {
+          "station": "Crafting Table",
+          "ability": "Artisanship",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Claw Game Cooker",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Practical",
+          "worker_slots": 2
+        },
+        {
+          "station": "Simmering Pot",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Tenacious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Chimney Kiln",
+          "ability": "Fire",
+          "count": 4,
+          "personality": "Practical",
+          "worker_slots": 4
+        },
+        {
+          "station": "Blazing Stove",
+          "ability": "Fire",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Jukebox Dryer",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Nimble",
+          "worker_slots": 2
+        },
+        {
+          "station": "Pickling Jar",
+          "ability": "Dark",
+          "count": 2,
+          "personality": "Playful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Carousel Mill",
+          "ability": "Wind",
+          "count": 1,
+          "personality": "Tenacious",
+          "worker_slots": 1
+        },
+        {
+          "station": "Joy Wheel Loom",
+          "ability": "Wind",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Woodworking Bench",
+          "ability": "Artisanship",
+          "count": 4,
+          "personality": "Energetic",
+          "worker_slots": 4
+        },
+        {
+          "station": "Phonolfactory Table",
+          "ability": "Perfumery",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Bouncy Brew Keg",
+          "ability": "Water",
+          "count": 2,
+          "personality": "Energetic",
+          "worker_slots": 2
+        },
+        {
+          "station": "Tidewhisper Sandcastle",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Dewy House",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Instinctive",
+          "worker_slots": 2
+        },
+        {
+          "station": "Nimbus Bed",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Judicious",
+          "worker_slots": 2
+        },
+        {
+          "station": "Starfall Hammock",
+          "ability": "Leisure",
+          "count": 2,
+          "personality": "Faithful",
+          "worker_slots": 2
+        },
+        {
+          "station": "Floral Windmill",
+          "ability": "Leisure",
+          "count": 1,
+          "personality": "Nimble",
+          "worker_slots": 1
+        }
+      ]
+    }
+  ]
+}

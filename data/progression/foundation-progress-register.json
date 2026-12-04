@@ -140,15 +140,20 @@
         "category_crosswalks_complete": 4,
         "category_crosswalks_open": 9,
         "facility_audits_complete": 29,
-        "rv_levels_structured": 22
+        "rv_levels_structured": 22,
+        "worker_suitability_models": 2,
+        "staffing_plan_rv_levels": 21,
+        "hauling_forms_with_second_ability_pct": 100,
+        "level4_haulers": 11
       },
       "known_gaps": [
         "Nine row-level work-ability crosswalks; AniimoTools publishes only partial rosters for them, so an exact-form source is still required",
         "Full formula ingestion and canonical recipe denominator",
         "RV 21/22 Microcrystalline Ore Plate cost conflict and RV 15 reward composition conflict",
-        "Resource, worker, unlock, timing, economics, logistics and client validation"
+        "Resource, worker, unlock, timing, economics, logistics and client validation",
+        "No client-verified staffing measurement (busy shares, slot utilisation) for any RV level; hauling target is an E4 heuristic"
       ],
-      "next": "Complete row-level work-ability crosswalks where an exact-form source exists, then formula/recipe ingestion.",
+      "next": "Convert the per-RV staffing plan to client-verified measurements at one mid-game layout, then resume row-level work-ability crosswalks and formula ingestion.",
       "resolved": [
         {
           "item": "222-vs-261 work-ability profile metadata mismatch",
@@ -161,6 +166,12 @@
           "resolved": "2026-12-03",
           "record": "data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json",
           "result": "22 levels with costs, materials, timers, gates and rewards; totals reconcile to 161,042,140 Home Coins."
+        },
+        {
+          "item": "Worker suitability and per-RV production staffing catalogue",
+          "resolved": "2026-12-03",
+          "record": "docs/homeland/work-abilities/worker-suitability-and-production-staffing-2026-12-03.md",
+          "result": "Efficiency and personality model, hauling-first priority rule, per-station best picks for 20 workshop facilities, per-RV slot budget for RV 2-22. Key finding: 108/108 Hauling profiles also carry a second ability, so all 11 Lv4 haulers are producers removed from a station when hauling."
         }
       ]
     },

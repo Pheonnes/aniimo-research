@@ -60,6 +60,14 @@ All 13 AniimoVerse category pages have been transcribed into structured JSON. Th
 - [Fire verification report](fire-worker-roster-2026-12-03.md)
 - [Dark work-ability crosswalk](dark-worker-crosswalk-2026-12-03.md)
 
+## Worker suitability and staffing
+
+The ability rosters below are the input to staffing decisions, not the answer by themselves. Level, personality and slot scarcity interact, and every Hauling form in the catalogue also carries a production ability.
+
+- [Worker suitability and production staffing by RV — 2 to 22](worker-suitability-and-production-staffing-2026-12-03.md) — hauling-first priority, efficiency and personality math, per-station best pick, per-RV slot budget and phase plan.
+- [Worker suitability model — JSON](../../../data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json) — efficiency matrices, personality map, assignment rules, ability rosters by level, hauling overlap counts.
+- [Per-RV production staffing plan — JSON](../../../data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json) — 21 RV rows with capacity, production slots, field plot caps, hauling target and station lists.
+
 ## Fire evidence provenance
 
 - AniimoVerse category: https://www.aniimoverse.com/homeland/work-abilities/fire-1000
