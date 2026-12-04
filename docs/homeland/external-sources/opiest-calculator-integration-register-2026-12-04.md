@@ -149,4 +149,13 @@ This register is a navigational and comparison artifact. Canonical item, formula
 
 ## Latest benchmark reconstruction
 
-- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled; Carousel Mill graph output quantities need normalization and RV20 placement-cap evidence remains incomplete.
+- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled. The canonical graph already records Cocoa Powder and Milled Rice output quantities as 1 each, source-transcribed from the Carousel Mill recipe ledger. Farmland RV20 and Woodland placement-cap evidence remains incomplete.
+
+
+## Land-utilization reconciliation (2026-12-04)
+- [OPIEST RV20 land-utilization reconciliation](opiest-rv20-land-utilization-reconciliation-2026-12-04.md)
+- Canonical raw-resource demand for 12 Cranberry Chocolate: Cranberry 84; Premium Wheat 180; Rice 24; Cocoa 72.
+- Source-native batch yields: Cranberry 7; Premium Wheat 15; Rice 18 standard / 79 Quick; Cocoa 6.
+- OPIEST's reported 10.53 Farmland and 8 Woodland figures imply yields/allocation rules not represented in the source-native catalogue. Quick Rice can reduce the Rice batch-equivalent, but no Quick Cranberry, Quick Premium Wheat or Quick Cocoa formula is recorded.
+- The 26-November automatic-rain change makes the old "watered twice" Farmland source snapshot unsafe to use as a current multiplier. No current post-patch yield or crop-by-crop timing multiplier has been added.
+- No canonical yield, formula or placement-cap values were changed. OPIEST land estimates remain a benchmark target, not promoted facts.
