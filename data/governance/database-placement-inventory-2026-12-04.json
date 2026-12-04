@@ -52,7 +52,7 @@
     "homeland-production": 18
   },
   "dropbox_summary_by_owner": {
-    "historical-evidence": 78,
+    "historical-evidence": 77,
     "homeland-facilities": 41,
     "aniimo-encyclopedia": 27,
     "source-reconciliation": 3,
@@ -60,8 +60,8 @@
     "worker-eligibility": 2,
     "items-economy": 4,
     "events-collectibles": 2,
-    "research-governance": 10,
-    "01 - Game Mechanics": 3,
+    "research-governance": 11,
+    "game-mechanics": 3,
     "homeland-recipes": 10
   },
   "github_records": [
@@ -4202,32 +4202,32 @@
     {
       "path": "01 - Game Mechanics/Aniimo Player Efficiency Guide - 2026-12-03.md",
       "file_id": "id:RwkG1Um8GBIAAAAAAAACnA",
-      "owner": "01 - Game Mechanics",
-      "type": "source-evidence",
+      "owner": "game-mechanics",
+      "type": "gameplay-mechanics-source-reference",
       "current_path": "01 - Game Mechanics/Aniimo Player Efficiency Guide - 2026-12-03.md",
       "recommended_path": "01 - Game Mechanics/Aniimo Player Efficiency Guide - 2026-12-03.md",
       "disposition": "KEEP",
-      "reason": "Current domain folder is appropriate."
+      "reason": "Cross-domain game mechanics and player efficiency reference."
     },
     {
       "path": "01 - Game Mechanics/Aniimo Weather System & Weather-Linked Forms — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAACjg",
-      "owner": "01 - Game Mechanics",
-      "type": "source-evidence",
+      "owner": "game-mechanics",
+      "type": "gameplay-mechanics-source-reference",
       "current_path": "01 - Game Mechanics/Aniimo Weather System & Weather-Linked Forms — 2026-12-03.paper",
       "recommended_path": "01 - Game Mechanics/Aniimo Weather System & Weather-Linked Forms — 2026-12-03.paper",
       "disposition": "KEEP",
-      "reason": "Current domain folder is appropriate."
+      "reason": "Cross-domain game mechanics and player efficiency reference."
     },
     {
       "path": "01 - Game Mechanics/Aniimo Elemental Matchup Matrix — 2026-12-02.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAAAJA",
-      "owner": "01 - Game Mechanics",
-      "type": "source-evidence",
+      "owner": "game-mechanics",
+      "type": "gameplay-mechanics-source-reference",
       "current_path": "01 - Game Mechanics/Aniimo Elemental Matchup Matrix — 2026-12-02.paper",
       "recommended_path": "01 - Game Mechanics/Aniimo Elemental Matchup Matrix — 2026-12-02.paper",
       "disposition": "KEEP",
-      "reason": "Current domain folder is appropriate."
+      "reason": "Cross-domain game mechanics and player efficiency reference."
     },
     {
       "path": "08 - Version History and Audits/Aniimo Research — Elite Training Dependency Matrix and Whisperwake Extension — 2026-12-03.paper",
@@ -4522,12 +4522,12 @@
     {
       "path": "08 - Version History and Audits/Aniimo Research — Current Dropbox Sync Index — 2026-12-02.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAAALg",
-      "owner": "historical-evidence",
-      "type": "version-history-migration-or-recovery",
+      "owner": "research-governance",
+      "type": "current-platform-authority-and-sync-index",
       "current_path": "08 - Version History and Audits/Aniimo Research — Current Dropbox Sync Index — 2026-12-02.paper",
-      "recommended_path": "08 - Version History and Audits/Aniimo Research — Current Dropbox Sync Index — 2026-12-02.paper",
-      "disposition": "KEEP",
-      "reason": "Version history, Notion migration records, snapshots and recovery material."
+      "recommended_path": "00 - Project Governance/Aniimo Research — Current Dropbox Sync Index — 2026-12-02.paper",
+      "disposition": "REVIEW_RELOCATE",
+      "reason": "This is an active platform-authority and sync index, not historical change evidence; it belongs with current governance entry points."
     },
     {
       "path": "08 - Version History and Audits/Notion Additional Discovery Source Snapshots — Batch 35 — 2026-12-03.paper",
