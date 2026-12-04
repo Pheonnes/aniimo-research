@@ -5,6 +5,8 @@
 
 Facility index only. Each facility gets an overview plus focused records for independently changing data domains.
 
+- [Canonical facility registry — stable IDs and coverage scope](registry.md)
+
 ## Resource lifecycle and delivery
 - [Homeland resource completion, collection & RV storage master register](../foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md) — all 23 producers, crop/Mine output baselines, stock caps, production stages, hauling and validation gates.
 - [Woodworking Bench & RV material-chain errata](../foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md) — corrected Woodland supply calculation and cross-source RV ore-material discrepancy.
