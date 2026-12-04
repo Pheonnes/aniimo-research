@@ -32,6 +32,7 @@
 - [Chimney Kiln — complete 4-formula ore conversion catalogue](resources/chimney-kiln-full-catalogue-2026-12-04.md)
 - [Woodworking Bench — complete 4-formula timber conversion catalogue](resources/woodworking-bench-full-catalogue-2026-12-04.md)
 - [Joy Wheel Loom — complete 7-formula textile catalogue](resources/joy-wheel-loom-full-catalogue-2026-12-04.md)
+- [Aniipod Maker — complete 3-formula capture-device catalogue](resources/aniipod-maker-full-catalogue-2026-12-04.md)
 
 - [Crafting Table — complete 32-recipe catalogue](resources/crafting-table-full-catalogue-2026-12-04.md)
 
