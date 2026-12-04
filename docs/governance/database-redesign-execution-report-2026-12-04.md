@@ -194,3 +194,12 @@ Extended the Homeland work-ability identity crosswalk with Official Wiki roster-
 This is a species-level index join, not a form-level match. It does not convert an ambiguous source number into a unique species identity or create form IDs where the 225-form catalogue has no record.
 
 **Verified result:** GitHub Actions run 47335171350 passed all 57 schema validations and 691 integrity checks. The expanded integrity runner confirms every selected/candidate roster entry ID resolves, unique/ambiguous/missing counts match the crosswalk summary, and all prior form, skill, trait, facility and production graph references remain valid.
+
+
+## 13. DB-O1 core provenance metadata audit — 2026-12-04
+
+Added `scripts/validate_provenance_coverage.py` to GitHub Actions. The audit checks required record-level source metadata for 225 Aniimo form records, 355 skill records, 72 trait records, 23 weather spawn assignments and 18 Prismana assignments. It checks file-level source/capture metadata for the 585-row work-ability catalogue, 22 RV cost levels, 23 quest rewards and 21 RV staffing baseline rows. It also checks source paths and per-field status labels across 29 facility specifications, plus source paths on production formulas and dependency edges.
+
+**Verified result:** GitHub Actions run 47335972455 passed 57/57 schema validations, 691 integrity checks and 22 core provenance-presence checks. JSON parsing and Python syntax checks also passed.
+
+This is deliberately a metadata-presence audit, not a source-accuracy audit or full field-by-field lineage proof. The catalogue records 44 of 57 datasets as not yet audited for provenance. Specific remaining gaps include row-level lineage for work abilities, RV costs and quest rewards; field-specific source attribution in facility specifications; and item-level source lineage for the 240 production-graph item identities.
