@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 324,
-      "tree_entries": 380,
+      "blob_files": 355,
+      "tree_entries": 411,
       "directories": 56
     },
     "dropbox": {
@@ -18,17 +18,19 @@
   "github_summary_by_owner": {
     "repository-operations": 5,
     "application": 11,
-    "aniimo-encyclopedia": 68,
-    "schema-governance": 9,
+    "aniimo-encyclopedia": 69,
+    "schema-governance": 35,
+    "Database governance": 5,
     "data-governance": 4,
     "homeland": 4,
+    "Homeland facilities": 2,
     "progression": 2,
-    "worker-eligibility": 15,
+    "worker-eligibility": 16,
     "staffing-calculations": 7,
     "research-governance": 17,
     "player-progression": 10,
     "data-navigation": 1,
-    "research-operations": 4,
+    "research-operations": 7,
     "systems-data": 1,
     "game-systems": 3,
     "version-history": 8,
@@ -44,9 +46,7 @@
     "homeland-production": 21,
     "homeland-progression": 4,
     "homeland-staffing": 11,
-    "project-navigation": 1,
-    "Database governance": 5,
-    "Homeland facilities": 2
+    "project-navigation": 1
   },
   "github_review_relocation_counts": {
     "aniimo-encyclopedia": 15,
@@ -251,6 +251,15 @@
       "reason": "Audit result is reconciliation, not a canonical form record."
     },
     {
+      "path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
+      "owner": "aniimo-encyclopedia",
+      "type": "derived-identity-crosswalk-data",
+      "current_path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
+      "recommended_path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
+      "disposition": "KEEP",
+      "reason": "Derived Aniimo form-to-skill/trait ID relationships belong with the Aniimo entity domain."
+    },
+    {
       "path": "data/aniimo/forms/multi-form-catalogue-225.json",
       "owner": "aniimo-encyclopedia",
       "type": "canonical-form-catalogue",
@@ -422,6 +431,15 @@
       "reason": "Structured skill/trait definitions."
     },
     {
+      "path": "data/dataset-catalogue.json",
+      "owner": "Database governance",
+      "type": "cross_domain_dataset_registry",
+      "disposition": "KEEP",
+      "reason": "Per-file structured-data ownership, collection, key, schema, provenance and consumer catalogue.",
+      "current_path": "data/dataset-catalogue.json",
+      "recommended_path": "data/dataset-catalogue.json"
+    },
+    {
       "path": "data/governance/database-placement-inventory-2026-12-04.json",
       "owner": "data-governance",
       "type": "machine-readable-placement-inventory",
@@ -467,6 +485,15 @@
       "reason": "Facility identity/navigation or documentation coverage, not numeric facility mechanics."
     },
     {
+      "path": "data/homeland/facilities/facility-specifications.json",
+      "owner": "Homeland facilities",
+      "type": "canonical_facility_specifications",
+      "reason": "Normalized source-backed facility mechanics for 29 registered facilities.",
+      "current_path": "data/homeland/facilities/facility-specifications.json",
+      "recommended_path": "data/homeland/facilities/facility-specifications.json",
+      "disposition": "KEEP"
+    },
+    {
       "path": "data/homeland/README.md",
       "owner": "data-governance",
       "type": "directory-guide",
@@ -510,6 +537,15 @@
       "recommended_path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
       "disposition": "KEEP",
       "reason": "Source-native Aniimo ability assignments."
+    },
+    {
+      "path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
+      "owner": "worker-eligibility",
+      "type": "derived-identity-crosswalk-data",
+      "current_path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
+      "recommended_path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
+      "disposition": "KEEP",
+      "reason": "Derived work-ability to Aniimo form/species identity joins belong with worker eligibility data."
     },
     {
       "path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json",
@@ -1457,6 +1493,15 @@
       "reason": "Project-wide standards, progress, source inventory and filing."
     },
     {
+      "path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
+      "owner": "Database governance",
+      "type": "dataset_catalogue_guide",
+      "disposition": "KEEP",
+      "reason": "Explains record-layer boundaries, catalogue coverage and maintenance rules.",
+      "current_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
+      "recommended_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md"
+    },
+    {
       "path": "docs/governance/cross-platform-foundation-inventory-2026-12-04.md",
       "owner": "research-governance",
       "type": "governance-or-audit",
@@ -1482,6 +1527,15 @@
       "recommended_path": "docs/governance/database-placement-audit-2026-12-04.md",
       "disposition": "KEEP",
       "reason": "Human-readable interpretation of the machine-readable placement inventory."
+    },
+    {
+      "path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "owner": "Database governance",
+      "type": "execution_report",
+      "current_path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "recommended_path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Dated record of database foundation redesign work and outcomes."
     },
     {
       "path": "docs/governance/gov-001-completion-record-2026-12-02.md",
@@ -1932,6 +1986,15 @@
       "recommended_path": "docs/homeland/facilities/simmering-pot.md",
       "disposition": "KEEP",
       "reason": "Facility overview, subpage, registry or documentation-readiness reference."
+    },
+    {
+      "path": "docs/homeland/facilities/specifications.md",
+      "owner": "Homeland facilities",
+      "type": "facility_specification_reference",
+      "reason": "Question-first guide to facility specification ownership and field boundaries.",
+      "current_path": "docs/homeland/facilities/specifications.md",
+      "recommended_path": "docs/homeland/facilities/specifications.md",
+      "disposition": "KEEP"
     },
     {
       "path": "docs/homeland/facilities/starfall-hammock.md",
@@ -2897,49 +2960,49 @@
       "reason": "Top-level route into the project."
     },
     {
-      "path": "schemas/homeland-production-graph.schema.json",
+      "path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "owner": "schema-governance",
-      "type": "json-schema",
-      "current_path": "schemas/homeland-production-graph.schema.json",
-      "recommended_path": "schemas/homeland-production-graph.schema.json",
+      "type": "json-schema-definition",
+      "current_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
+      "recommended_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "disposition": "KEEP",
-      "reason": "Formal data contracts."
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
-      "path": "schemas/README.md",
+      "path": "schemas/aniimo-cross-source-audit-summary.schema.json",
       "owner": "schema-governance",
-      "type": "schema-catalogue",
-      "current_path": "schemas/README.md",
-      "recommended_path": "schemas/README.md",
+      "type": "json-schema-definition",
+      "current_path": "schemas/aniimo-cross-source-audit-summary.schema.json",
+      "recommended_path": "schemas/aniimo-cross-source-audit-summary.schema.json",
       "disposition": "KEEP",
-      "reason": "Lists schema locations, validation boundaries and pending controlled Aniimo schema consolidation."
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
-      "path": "scripts/research_monitor.py",
-      "owner": "research-operations",
-      "type": "automation-script",
-      "current_path": "scripts/research_monitor.py",
-      "recommended_path": "scripts/research_monitor.py",
+      "path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
+      "recommended_path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
       "disposition": "KEEP",
-      "reason": "Research monitoring automation."
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
-      "path": "data/dataset-catalogue.json",
-      "owner": "Database governance",
-      "type": "cross_domain_dataset_registry",
+      "path": "schemas/aniimo-roster-census-reconciliation.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/aniimo-roster-census-reconciliation.schema.json",
+      "recommended_path": "schemas/aniimo-roster-census-reconciliation.schema.json",
       "disposition": "KEEP",
-      "reason": "Per-file structured-data ownership, collection, key, schema, provenance and consumer catalogue.",
-      "current_path": "data/dataset-catalogue.json",
-      "recommended_path": "data/dataset-catalogue.json"
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
-      "path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
-      "owner": "Database governance",
-      "type": "dataset_catalogue_guide",
+      "path": "schemas/database-placement-inventory.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/database-placement-inventory.schema.json",
+      "recommended_path": "schemas/database-placement-inventory.schema.json",
       "disposition": "KEEP",
-      "reason": "Explains record-layer boundaries, catalogue coverage and maintenance rules.",
-      "current_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
-      "recommended_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md"
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
       "path": "schemas/dataset-catalogue.schema.json",
@@ -2951,15 +3014,6 @@
       "reason": "Formal metadata contract for the cross-domain structured dataset catalogue."
     },
     {
-      "path": "data/homeland/facilities/facility-specifications.json",
-      "owner": "Homeland facilities",
-      "type": "canonical_facility_specifications",
-      "reason": "Normalized source-backed facility mechanics for 29 registered facilities.",
-      "current_path": "data/homeland/facilities/facility-specifications.json",
-      "recommended_path": "data/homeland/facilities/facility-specifications.json",
-      "disposition": "KEEP"
-    },
-    {
       "path": "schemas/facility-specifications.schema.json",
       "owner": "Database governance",
       "type": "json_schema",
@@ -2969,22 +3023,247 @@
       "disposition": "KEEP"
     },
     {
-      "path": "docs/homeland/facilities/specifications.md",
-      "owner": "Homeland facilities",
-      "type": "facility_specification_reference",
-      "reason": "Question-first guide to facility specification ownership and field boundaries.",
-      "current_path": "docs/homeland/facilities/specifications.md",
-      "recommended_path": "docs/homeland/facilities/specifications.md",
-      "disposition": "KEEP"
+      "path": "schemas/homeland-controlled-test-contract.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-controlled-test-contract.schema.json",
+      "recommended_path": "schemas/homeland-controlled-test-contract.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
-      "path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
-      "owner": "Database governance",
-      "type": "execution_report",
-      "current_path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
-      "recommended_path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "path": "schemas/homeland-controlled-test-register.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-controlled-test-register.schema.json",
+      "recommended_path": "schemas/homeland-controlled-test-register.schema.json",
       "disposition": "KEEP",
-      "reason": "Dated record of database foundation redesign work and outcomes."
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-dataset-registry.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-dataset-registry.schema.json",
+      "recommended_path": "schemas/homeland-dataset-registry.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-facility-documentation-profiles.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-facility-documentation-profiles.schema.json",
+      "recommended_path": "schemas/homeland-facility-documentation-profiles.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-facility-navigation.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-facility-navigation.schema.json",
+      "recommended_path": "schemas/homeland-facility-navigation.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-production-graph.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema",
+      "current_path": "schemas/homeland-production-graph.schema.json",
+      "recommended_path": "schemas/homeland-production-graph.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal data contracts."
+    },
+    {
+      "path": "schemas/homeland-raw-trial-template.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-raw-trial-template.schema.json",
+      "recommended_path": "schemas/homeland-raw-trial-template.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-resource-source-catalogue.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-resource-source-catalogue.schema.json",
+      "recommended_path": "schemas/homeland-resource-source-catalogue.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-rv-ability-demand-crosswalk.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-rv-ability-demand-crosswalk.schema.json",
+      "recommended_path": "schemas/homeland-rv-ability-demand-crosswalk.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-rv-production-staffing-plan.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-rv-production-staffing-plan.schema.json",
+      "recommended_path": "schemas/homeland-rv-production-staffing-plan.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-rv-staffing-baseline.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-rv-staffing-baseline.schema.json",
+      "recommended_path": "schemas/homeland-rv-staffing-baseline.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-work-abilities.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-work-abilities.schema.json",
+      "recommended_path": "schemas/homeland-work-abilities.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
+      "recommended_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-work-ability-category-census.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-work-ability-category-census.schema.json",
+      "recommended_path": "schemas/homeland-work-ability-category-census.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-worker-suitability-model.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/homeland-worker-suitability-model.schema.json",
+      "recommended_path": "schemas/homeland-worker-suitability-model.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/main-story-quest-rewards.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/main-story-quest-rewards.schema.json",
+      "recommended_path": "schemas/main-story-quest-rewards.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/project-foundation-progress.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/project-foundation-progress.schema.json",
+      "recommended_path": "schemas/project-foundation-progress.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/README.md",
+      "owner": "schema-governance",
+      "type": "schema-catalogue",
+      "current_path": "schemas/README.md",
+      "recommended_path": "schemas/README.md",
+      "disposition": "KEEP",
+      "reason": "Lists schema locations, validation boundaries and pending controlled Aniimo schema consolidation."
+    },
+    {
+      "path": "schemas/research-monitor-sources.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/research-monitor-sources.schema.json",
+      "recommended_path": "schemas/research-monitor-sources.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/research-monitor-state.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/research-monitor-state.schema.json",
+      "recommended_path": "schemas/research-monitor-state.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/rv-upgrade-costs.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/rv-upgrade-costs.schema.json",
+      "recommended_path": "schemas/rv-upgrade-costs.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/season-closure-impact-audit.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/season-closure-impact-audit.schema.json",
+      "recommended_path": "schemas/season-closure-impact-audit.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/weather-spawn-assignments.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema-definition",
+      "current_path": "schemas/weather-spawn-assignments.schema.json",
+      "recommended_path": "schemas/weather-spawn-assignments.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "scripts/research_monitor.py",
+      "owner": "research-operations",
+      "type": "automation-script",
+      "current_path": "scripts/research_monitor.py",
+      "recommended_path": "scripts/research_monitor.py",
+      "disposition": "KEEP",
+      "reason": "Research monitoring automation."
+    },
+    {
+      "path": "scripts/validate_data_integrity.py",
+      "owner": "research-operations",
+      "type": "data-validation-script",
+      "current_path": "scripts/validate_data_integrity.py",
+      "recommended_path": "scripts/validate_data_integrity.py",
+      "disposition": "KEEP",
+      "reason": "Automated schema, cross-dataset integrity or provenance validation; operational code, not game data."
+    },
+    {
+      "path": "scripts/validate_data_schemas.py",
+      "owner": "research-operations",
+      "type": "data-validation-script",
+      "current_path": "scripts/validate_data_schemas.py",
+      "recommended_path": "scripts/validate_data_schemas.py",
+      "disposition": "KEEP",
+      "reason": "Automated schema, cross-dataset integrity or provenance validation; operational code, not game data."
+    },
+    {
+      "path": "scripts/validate_provenance_coverage.py",
+      "owner": "research-operations",
+      "type": "data-validation-script",
+      "current_path": "scripts/validate_provenance_coverage.py",
+      "recommended_path": "scripts/validate_provenance_coverage.py",
+      "disposition": "KEEP",
+      "reason": "Automated schema, cross-dataset integrity or provenance validation; operational code, not game data."
     }
   ],
   "dropbox_records": [
