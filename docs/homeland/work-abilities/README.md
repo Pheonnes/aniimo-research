@@ -36,13 +36,27 @@ The 13 AniimoVerse category pages contain **585 exact species-form rows** in tot
 - [Leisure structured roster — JSON](../../../data/homeland/work-abilities/leisure-1102-2026-12-03.json)
 - [Perfumery structured roster — JSON](../../../data/homeland/work-abilities/perfumery-1103-2026-12-03.json)
 
-## Canonical records
+## Canonical exact-form rosters
 
-- [13-category census and source reconciliation — 2026-12-03](category-census-and-source-reconciliation-2026-12-03.md)
-- [13-category structured census — JSON](../../../data/homeland/work-abilities/category-census-2026-12-03.json)
+All 13 AniimoVerse category pages have been transcribed into structured JSON. The 585 records reconcile to the 13 page totals and aggregate level badges.
 
-- [Fire exact-form roster — 2026-12-03](fire-worker-roster-2026-12-03.md)
-- [Fire structured data — JSON](../../../data/homeland/work-abilities/fire-1000-2026-12-03.json)
+- [Artisanship roster — JSON](../../../data/homeland/work-abilities/artisanship-1101-2026-12-03.json)
+- [Dark roster — JSON](../../../data/homeland/work-abilities/dark-1007-2026-12-03.json)
+- [Earth roster — JSON](../../../data/homeland/work-abilities/earth-1003-2026-12-03.json)
+- [Fire roster — JSON](../../../data/homeland/work-abilities/fire-1000-2026-12-03.json)
+- [Grass roster — JSON](../../../data/homeland/work-abilities/grass-1001-2026-12-03.json)
+- [Hauling roster — JSON](../../../data/homeland/work-abilities/hauling-1100-2026-12-03.json)
+- [Ice roster — JSON](../../../data/homeland/work-abilities/ice-1005-2026-12-03.json)
+- [Leisure roster — JSON](../../../data/homeland/work-abilities/leisure-1102-2026-12-03.json)
+- [Light roster — JSON](../../../data/homeland/work-abilities/light-1008-2026-12-03.json)
+- [Lightning roster — JSON](../../../data/homeland/work-abilities/lightning-1004-2026-12-03.json)
+- [Perfumery roster — JSON](../../../data/homeland/work-abilities/perfumery-1103-2026-12-03.json)
+- [Water roster — JSON](../../../data/homeland/work-abilities/water-1002-2026-12-03.json)
+- [Wind roster — JSON](../../../data/homeland/work-abilities/wind-1006-2026-12-03.json)
+
+- [13-category census — JSON](../../../data/homeland/work-abilities/category-census-2026-12-03.json)
+- [13-category source reconciliation report](category-census-and-source-reconciliation-2026-12-03.md)
+- [Fire verification report](fire-worker-roster-2026-12-03.md)
 
 ## Fire evidence provenance
 
