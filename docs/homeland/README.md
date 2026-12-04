@@ -13,6 +13,7 @@ A question-first entry point for the Homeland knowledge base. This page is delib
 | How do resource production, growth and gathering work? | [Primary resource catalogue](resources/resource-production-catalogue.md) |
 | What are the RV unlocks and upgrade material costs? | [RV progression](rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md) |
 | Which Aniimo forms can staff a facility? | [Exact-form work-ability catalogue](work-abilities/README.md) |
+| How do Homeland work-ability forms join to the Aniimo form catalogue? | [Aniimo form identity crosswalk](../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json) |
 | How should staffing be calculated? | [RV staffing baseline](work-abilities/calculated-rv-staffing-baseline-2026-12-04.md) |
 | How do production chains, storage and hauling interact? | [System foundations](foundations/system-foundations.md) and [economy/logistics](foundations/economy-logistics.md) |
 | Which values are disputed or incomplete? | [Research audit index](foundations/README.md) |
