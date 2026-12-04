@@ -14,6 +14,7 @@ Facility index only. Each facility gets an overview plus focused records for ind
 - [Documentation readiness and extraction order](documentation-readiness.md) — profile of all 29 overview pages; distinguishes indexes, reconciliation hubs and detailed audits.
 
 ## Resource lifecycle and delivery
+- [Cross-facility operating constraints](../../../data/homeland/facilities/facility-operating-constraints.json) — E-mode eligibility, power-grid rules, climate/light gates, Leisure family restrictions and Resource Detector variants.
 - [Structured resource production operating models](../../../data/homeland/facilities/resource-production-operating-models.json) — stage-separated Farmland, Mine, Well and Woodland timing, staffing, storage, upgrades, environment and unresolved constraints.
 - [Homeland resource completion, collection & RV storage master register](../foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md) — all 23 producers, crop/Mine output baselines, stock caps, production stages, hauling and validation gates.
 - [Woodworking Bench & RV material-chain errata](../foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md) — corrected Woodland supply calculation and cross-source RV ore-material discrepancy.
