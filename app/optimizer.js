@@ -1,3 +1,5 @@
+import polisherRateModel from "./polisher-rates.json" with { type: "json" };
+
 /**
  * Aniimo roster eligibility engine.
  *
@@ -113,11 +115,7 @@ export function findDistinctAssignments(roster, requirements, options = {}) {
 }
 
 
-const POLISHER_RECIPES = {
-  growth_bud: { label: "Growth Bud", workload: 1200, requiredLevel: 1, input: "Potato ×23", output: "Growth Bud ×3", exp: 3000, rates: [60, 90, 120, 150], electricSeconds: 1200 },
-  growth_flower: { label: "Growth Flower", workload: 3000, requiredLevel: 2, input: "Soybean ×16", output: "Growth Flower ×2", exp: 10000, rates: [45, 75, 105, 135], electricSeconds: 2400 },
-  growth_fruit: { label: "Growth Fruit", workload: 5400, requiredLevel: 3, input: "Rose ×8", output: "Growth Fruit ×1", exp: 25000, rates: [30, 60, 90, 120], electricSeconds: 3600 }
-};
+const POLISHER_RECIPES = Object.fromEntries(Object.entries(polisherRateModel.recipes).map(([id, recipe]) => [id, { label: recipe.label, workload: recipe.workload, requiredLevel: recipe.required_ability_level, input: recipe.input, output: recipe.output, exp: recipe.exp_per_batch, rates: recipe.work_per_minute_by_lightning_level, electricSeconds: recipe.electric_seconds_at_100 }]));
 
 export function calculatePolisherRecipe(recipeId, roster, options = {}) {
   const recipe = POLISHER_RECIPES[recipeId];
