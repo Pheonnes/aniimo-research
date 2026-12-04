@@ -395,3 +395,13 @@ A live browser audit observed the page headline of 265 entries, the 0/261 tracke
 - Paired AniimoVerse comparison: all ten identities, roles and traits agree; 8/10 element sets agree; 9/10 base ATK values agree. Source conflicts: Rock vs Earth for Budclaw/Shrubclaw; Hexxin ATK 100 vs Base Magic Attack 88; Verdant Beam Power 67 vs Might 80 for Budclaw/Shrubclaw. All 45 named skill descriptions match after punctuation/whitespace normalization.
 - Structured records: [Official Wiki details 021–030](../../../data/aniimo/forms/official-wiki-form-details-021-030.json); [cross-source audit 021–030](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json).
 - Source conflicts remain open. Somniwing secondary page is species-level and not a form-specific Prismana page. No live-client verification claimed.
+
+
+## Official Wiki direct base-form capture — entries 031–040 — 2026-12-03
+
+- Captured Official Wiki Basic Form pages 031–040: Eko, Eklue, Budsquire, Thornblade, Melloblum, Pomegg, Pomawk, Dewy, Fragrancier and Wisptis. Ten records include six-stat blocks, totals, elements, roles, raw habitats/Home Abilities, traits, skill rows and visible Resonance Training.
+- Ten records contain 36 named-skill rows, 10 traits and 20 visible Resonance Training rows. All ten six-stat sums recompute exactly to displayed Attributes totals.
+- Six records link to exact Basic Form IDs in the 225-row multi-form subset. Eko, Eklue, Dewy and Fragrancier are outside that subset, which is not a complete roster.
+- Paired AniimoVerse comparison: 10/10 identity, element, role, base ATK and trait agreement; all 36 named skill rows found. 34 descriptions match after normalization. Eko and Eklue Arc Strike differ: Official Wiki describes a stun; AniimoVerse adds Ice damage and Frozen. Power 20 and EP cost 10 match. This remains an open source conflict.
+- Structured data: [Official Wiki details 031–040](../../../data/aniimo/forms/official-wiki-base-form-details-031-040.json); [cross-source audit 031–040](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json).
+- No live-client verification claimed.
