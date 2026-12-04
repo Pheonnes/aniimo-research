@@ -22,4 +22,4 @@ Use [dataset-registry.json](dataset-registry.json) before opening individual dat
 - Never treat a derived planner output as a source fact.
 - Full catalogues and a user's active facility configuration are separate layers.
 
-For record semantics and app integration, see [Homeland Data Model](../../docs/homeland/data-model.md).
+For record semantics and relationship contracts, see [Homeland Data Model](../../docs/homeland/data-model.md).
