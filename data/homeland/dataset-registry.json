@@ -245,6 +245,78 @@
         "Floot cross-domain search (planned)"
       ],
       "update_rule": "Regenerate only from the declared source catalogues; retain exact, suffix-normalized and unmatched statuses separately. Never silently promote suffix-normalized candidates to independently verified matches."
+    },
+    {
+      "id": "opiest-external-item-facility-crosswalk",
+      "path": "data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json",
+      "role": "external_source_identity_crosswalk",
+      "status": "sample_only_26_exact_item_matches_9_facility_matches",
+      "contains": [
+        "27 named item examples",
+        "26 exact canonical item-ID matches",
+        "nine facility identity mappings and placement-cap comparisons",
+        "explicit unmatched item names and source caveats"
+      ],
+      "does_not_contain": [
+        "full external item catalogue",
+        "independent verification of external source claims",
+        "replacement canonical item or facility facts"
+      ],
+      "consumers": [
+        "external-source reconciliation",
+        "item/facility identity navigation"
+      ],
+      "update_rule": "Use exact canonical ID matches only; keep unmatched names null and preserve external-source claims as supporting evidence."
+    },
+    {
+      "id": "facility-operating-constraints",
+      "path": "data/homeland/facilities/facility-operating-constraints.json",
+      "role": "cross_facility_operating_constraints",
+      "status": "source_linked_operating_constraints",
+      "contains": [
+        "Electric-mode support and exclusions",
+        "power-grid and supply rules",
+        "environment and climate constraints",
+        "formula environment gates",
+        "Leisure family constraints",
+        "resource detector variants",
+        "non-recipe workflows"
+      ],
+      "does_not_contain": [
+        "canonical formula identities and yields",
+        "facility identity and placement specifications",
+        "player-selected operating configuration"
+      ],
+      "consumers": [
+        "facility eligibility lookup",
+        "formula availability constraints",
+        "staffing and infrastructure calculations"
+      ],
+      "update_rule": "Join by stable facility_id and formula_id; preserve unknowns and source records, and do not copy formula yields."
+    },
+    {
+      "id": "resource-production-operating-models",
+      "path": "data/homeland/facilities/resource-production-operating-models.json",
+      "role": "resource_facility_operating_lifecycle",
+      "status": "four_facility_operating_models",
+      "contains": [
+        "Farmland, Mine, Well and Woodland operating stages",
+        "facility upgrade and storage parameters",
+        "timing modes and source-record links",
+        "environment and patch-sensitive rules",
+        "explicit unresolved lifecycle fields"
+      ],
+      "does_not_contain": [
+        "source-native formula identities and yields",
+        "canonical item identities and downstream dependencies",
+        "complete player facility configuration"
+      ],
+      "consumers": [
+        "resource lifecycle lookup",
+        "timing and capacity calculations",
+        "facility operations reference"
+      ],
+      "updateRule": "Join facilities by facility_id and source-native formulas through resource_formula_links; do not duplicate formula output quantities."
     }
   ],
   "cross_dataset_contracts": [
@@ -257,6 +329,10 @@
     "Facility unlock RV, facility level, placement cap, power draw and upgrade cost must not be conflated.",
     "Every derived value must identify its input records and calculation rule.",
     "facility_specifications.facility_id must resolve to facility_navigation_registry.facility_id; formulas and worker rosters remain separate linked datasets.",
-    "work-ability form crosswalk form_id values must resolve to multi-form-catalogue-225.form_id; unmatched/ambiguous records retain null form_id."
+    "work-ability form crosswalk form_id values must resolve to multi-form-catalogue-225.form_id; unmatched/ambiguous records retain null form_id.",
+    "OPIEST crosswalk item_id values must resolve to canonical production graph item_id values; unmatched names retain null item_id.",
+    "OPIEST canonical_id values must resolve to facility_navigation_registry.facility_id.",
+    "Facility operating constraint formula references must resolve to canonical graph formula_id values or resource_formula_links.formula_id values.",
+    "Resource production operating model facility_id values must resolve to facility_navigation_registry.facility_id; source-native formula references must resolve through resource_formula_links.source_record_id."
   ]
 }
