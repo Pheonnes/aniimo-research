@@ -25,6 +25,9 @@ A version-scoped, source-aware reference system for the currently playable game.
 - [Work-ability catalogue](docs/homeland/work-abilities/README.md)
 - [RV1–22 upgrade-cost ladder](docs/homeland/rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md)
 - [Calculated RV staffing baseline](docs/homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md)
+- [Homeland data model and lookup guide](docs/homeland/data-model.md)
+- [Homeland structured dataset registry](data/homeland/dataset-registry.json)
+- [Homeland production graph schema](schemas/homeland-production-graph.schema.json)
 
 ## Platform roles
 - **GitHub** is canonical for structured datasets, schemas, validation, calculation code and technical indexes.
