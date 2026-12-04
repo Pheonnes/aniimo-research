@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Canonical item catalogue and first dependency edges — resource systems + Carousel Mill](resources/canonical-items-and-dependency-edges.md)
+
 - [Normalized source-native resource production catalogue — 59 rows across Farmland, Mine, Well and Woodland](resources/resource-production-catalogue.md)
 
 - [Source-native manifests](foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
