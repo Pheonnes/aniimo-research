@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/facility-specifications.schema.json",
+  "title": "Aniimo Homeland Facility Specifications",
+  "description": "Normalized source-backed facility mechanics for the 29 registered Homeland facility families.",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "authority_rules",
+    "facility_count",
+    "facilities"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-facility-specifications"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "authority_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "facility_count": {
+      "type": "integer",
+      "const": 29
+    },
+    "facilities": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "facility_name",
+          "facility_class",
+          "specification",
+          "source_paths",
+          "unresolved_or_qualification"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "facility_name": {
+            "type": "string"
+          },
+          "facility_class": {
+            "type": "string"
+          },
+          "specification": {
+            "type": "object",
+            "required": [
+              "rv_unlock",
+              "level_count",
+              "level_rv_unlocks",
+              "work_abilities",
+              "personality_bonus",
+              "worker_slots",
+              "storage_capacity",
+              "electric_mode_unlock_rv",
+              "electric_power_draw_by_level",
+              "power_output_by_level",
+              "coverage",
+              "footprint",
+              "habitability",
+              "placement_cap_schedule"
+            ],
+            "additionalProperties": true
+          },
+          "source_paths": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^docs/"
+            }
+          },
+          "unresolved_or_qualification": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}
