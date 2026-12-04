@@ -41,15 +41,15 @@
         },
         "work_abilities": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "unknown_or_formula_specific"
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "unknown_or_not_documented"
         },
         "worker_slots": {
           "value": null,
-          "status": "unknown"
+          "status": "not_stated"
         },
         "storage_capacity": {
           "value": {
@@ -69,11 +69,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -263,15 +263,15 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "not_stated"
         }
       },
       "source_paths": [
@@ -358,15 +358,15 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "not_stated"
         }
       },
       "source_paths": [
@@ -417,11 +417,11 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "unknown_or_not_documented"
         },
         "worker_slots": {
           "value": null,
-          "status": "unknown"
+          "status": "not_stated"
         },
         "storage_capacity": {
           "value": {
@@ -439,11 +439,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -455,15 +455,15 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "not_stated"
         }
       },
       "source_paths": [
@@ -1061,7 +1061,7 @@
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "source_conflict"
         }
       },
       "source_paths": [
@@ -1227,7 +1227,7 @@
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "unknown_not_transcribed"
         },
         "power_output_by_level": {
           "value": null,
@@ -1247,7 +1247,7 @@
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "not_stated"
         }
       },
       "source_paths": [
@@ -1310,7 +1310,7 @@
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "unknown_not_transcribed"
         },
         "power_output_by_level": {
           "value": null,
@@ -1330,7 +1330,7 @@
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "not_stated"
         }
       },
       "source_paths": [
@@ -1394,7 +1394,7 @@
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "unknown_not_transcribed"
         },
         "power_output_by_level": {
           "value": null,
@@ -1406,15 +1406,15 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": null,
-          "status": "unknown_or_conflicted"
+          "status": "not_stated"
         }
       },
       "source_paths": [
@@ -1656,7 +1656,7 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "none_listed_in_source"
         },
         "worker_slots": {
           "value": 1,
@@ -1744,7 +1744,7 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "none_listed_in_source"
         },
         "worker_slots": {
           "value": 1,
@@ -1834,7 +1834,7 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "none_listed_in_source"
         },
         "worker_slots": {
           "value": 1,
@@ -1849,11 +1849,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": [
@@ -1925,11 +1925,11 @@
         },
         "work_abilities": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "not_applicable"
         },
         "worker_slots": {
           "value": 0,
@@ -1944,11 +1944,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -1964,11 +1964,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2031,7 +2031,7 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "none_listed_in_source"
         },
         "worker_slots": {
           "value": 1,
@@ -2046,11 +2046,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2076,11 +2076,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2135,7 +2135,7 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "none_listed_in_source"
         },
         "worker_slots": {
           "value": 1,
@@ -2150,11 +2150,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2180,11 +2180,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2239,7 +2239,7 @@
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "none_listed_in_source"
         },
         "worker_slots": {
           "value": 1,
@@ -2254,11 +2254,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2275,11 +2275,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2362,11 +2362,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2378,11 +2378,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2457,11 +2457,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2473,11 +2473,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2550,11 +2550,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2566,11 +2566,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2643,11 +2643,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2659,11 +2659,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2732,11 +2732,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
@@ -2748,11 +2748,11 @@
         },
         "footprint": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "habitability": {
           "value": null,
-          "status": "unknown_or_not_stated"
+          "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
           "value": [
@@ -2790,11 +2790,11 @@
         },
         "work_abilities": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "personality_bonus": {
           "value": null,
-          "status": "none_listed"
+          "status": "not_applicable"
         },
         "worker_slots": {
           "value": 0,
@@ -2809,11 +2809,11 @@
         },
         "electric_mode_unlock_rv": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "electric_power_draw_by_level": {
           "value": null,
-          "status": "not_transcribed_or_not_applicable"
+          "status": "not_applicable"
         },
         "power_output_by_level": {
           "value": null,
