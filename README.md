@@ -49,8 +49,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 ## Foundation navigation
 
 - [01. Game & World](docs/foundations/01-game-world.md) — mapped; catalogues and records remain to be populated.
-- [02. Aniimo Encyclopedia](docs/foundations/02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; ANI-001 active. Detailed multi-form subset transcription: 225/225 rows across 74/74 species; full identity/ability catalogue remains open.
-- [03. Combat](docs/foundations/03-combat.md) — elemental matrix and team optimization assigned; formula and skill coverage open.
+- [02. Aniimo Encyclopedia](docs/foundations/02-aniimo-encyclopedia.md) — existing roster and held-item records assigned; ANI-001 active. Detailed multi-form subset transcription: 225/225 rows across 74/74 species; full identity/ability catalogue remains open. Existing skill and trait list catalogues: [355 skill definitions](data/aniimo/skills/skill-definitions-355.json) and [72 trait definitions](data/aniimo/traits/trait-definitions-72.json); full detail and Aniimo/form association joins remain open.
+- [03. Combat](docs/foundations/03-combat.md) — elemental matrix and team optimization assigned; skill detail coverage and skill-to-Aniimo association joins remain open. [Fresh AniimoVerse Skills/Traits/Aniilog counter checkpoint](docs/catalogues/aniimoverse-skills-traits-aniilog-catalogue-baseline-2026-12-03.md).
 - [04. Player Progression](docs/foundations/04-player-progression.md) — progression route, Pathfinder and currency records assigned; threshold and quest graph work open.
 - [05. Capture & Collection](docs/foundations/05-capture-collection.md) — foundation mapped; canonical catalogues not yet populated.
 - [06. Homeland](docs/foundations/06-homeland.md) — existing HPF, facility, recipe, resource, RV and logistics records assigned; source ingestion and client validation remain open.
@@ -118,7 +118,7 @@ Use one subject per file. Use index pages for navigation only; avoid copying lar
 
 ## Research synchronization
 
-- [Hourly Aniimo source monitor](data/research-monitor/README.md) — checks official announcements hourly, rotates through secondary sources, and records unreviewed change events without promoting them to verified facts.
+- [15-minute Aniimo source monitor](data/research-monitor/README.md) — checks official announcements on each scheduled run, rotates through secondary sources, and records unreviewed change events without promoting them to verified facts.
 - [Current Dropbox Sync Index — 2026-12-02](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp/Aniimo-Research-Current-Dropbox-Sync-Index-2026-12-02.paper?rlkey=ksihc78y592rz8j5x900jrscp&dl=0)
 ## Platform authority
 
