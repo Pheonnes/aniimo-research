@@ -53,7 +53,7 @@ Formula counts below refer to normalized downstream formulas in `canonical-items
 | Floral Windmill | Specialized production / Leisure | 2 | Single-level Leisure audit; Scales outputs, family restrictions, Nimble staffing and Light gate. |
 | Hatchinator | Aniimo facility | 0 | Incubation/care workflow, Home vs Outpost behavior, placement progression and egg capacity; not an ordinary recipe facility. |
 
-**Totals:** 29 facility families; 59 resource rows; 198 downstream formulas across 19 recipe facilities; 10 facilities with no ordinary recipe rows in the current graph (infrastructure and Hatchinator).
+**Totals:** 29 facility families; 4 resource producers; 12 materials-processing facilities; 2 item-production facilities; 5 auxiliary facilities; 5 specialized producers; 1 Aniimo facility. The 198 downstream formulas comprise 178 formulas across the 12 materials-processing facilities, 6 across the 2 item-production facilities, and 14 across the 5 specialized producers. The 59 source-native resource rows are stored separately. Ten facilities (the 5 auxiliary facilities plus Hatchinator and four? see scope note) have no ordinary downstream recipe formulas in the current graph.
 
 ## 3. Facility classes and dependencies
 
@@ -64,7 +64,7 @@ Farmland, Mine, Well and Woodland feed the rest of the network. Their clocks and
 - Mine Mineral Sand and Woodland Wood Block are co-outputs of primary harvests, not separate timed jobs.
 
 ### Processing and crafting
-The 15 materials-processing facilities are not interchangeable. Recipe eligibility, worker ability level, matching personality, facility level, Recipe Notes, seasonal gates, module unlocks, E-mode and output storage all need to be joined per formula. A generic "facility speed" field is insufficient.
+The 12 materials-processing facilities are not interchangeable. Recipe eligibility, worker ability level, matching personality, facility level, Recipe Notes, seasonal gates, module unlocks, E-mode and output storage all need to be joined per formula. A generic "facility speed" field is insufficient.
 
 ### Infrastructure and special production
 Crackle Generator and Crackle Power Pole determine the power network; Heat Furnace, Cooling Unit and Sunlamp alter local environment/lighting; Leisure producers have family restrictions and sometimes climate or Light requirements; Hatchinator has incubation capacity and care workflow rather than a recipe queue.
