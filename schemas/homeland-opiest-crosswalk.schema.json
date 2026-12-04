@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/homeland-opiest-crosswalk.schema.json",
+  "title": "Homeland OPIEST External Identity Crosswalk",
+  "type": "object",
+  "required": [
+    "snapshot_date",
+    "source",
+    "method",
+    "named_item_examples",
+    "facility_crosswalk",
+    "counts",
+    "caveats"
+  ],
+  "properties": {
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "named_item_examples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "opiest_name",
+          "match_status",
+          "item_id",
+          "item_type",
+          "notes"
+        ],
+        "properties": {
+          "opiest_name": {
+            "type": "string"
+          },
+          "match_status": {
+            "type": "string"
+          },
+          "item_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "item_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "facility_crosswalk": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "opiest_facility",
+          "canonical_id",
+          "rv_unlock",
+          "cap_status"
+        ],
+        "properties": {
+          "opiest_facility": {
+            "type": "string"
+          },
+          "canonical_id": {
+            "type": "string"
+          },
+          "rv_unlock": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "ability": {
+            "type": [
+              "array",
+              "null"
+            ]
+          },
+          "trait": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "cap_schedule": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "rv",
+                "total_cap"
+              ],
+              "properties": {
+                "rv": {
+                  "type": "integer"
+                },
+                "total_cap": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "cap_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "named_item_examples",
+        "exact_item_matches",
+        "named_facilities",
+        "canonical_facility_matches",
+        "facility_caps_in_canonical"
+      ],
+      "properties": {
+        "named_item_examples": {
+          "type": "integer"
+        },
+        "exact_item_matches": {
+          "type": "integer"
+        },
+        "named_facilities": {
+          "type": "integer"
+        },
+        "canonical_facility_matches": {
+          "type": "integer"
+        },
+        "facility_caps_in_canonical": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true
+    },
+    "caveats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
