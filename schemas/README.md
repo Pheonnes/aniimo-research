@@ -1,0 +1,34 @@
+# Schema Catalogue
+
+Schemas define the shape and validation contract for structured records. They are not game-data records and should not be stored beside canonical data unless a legacy reference requires it.
+
+## Shared schema location
+
+- [Homeland production graph schema](homeland-production-graph.schema.json) — canonical item, formula, input/output edge, resource link, byproduct and downstream-consumer graph.
+
+## Legacy Aniimo schemas
+
+The current Aniimo schemas remain under `data/aniimo/schemas/`:
+- `form-record.schema.json`
+- `official-wiki-base-form-detail.schema.json`
+- `official-wiki-detail-record.schema.json`
+- `official-wiki-form-detail.schema.json`
+- `official-wiki-index-entry.schema.json`
+- `skill-definition-source-record.schema.json`
+- `trait-definition-source-record.schema.json`
+
+These are identified for controlled consolidation under `schemas/aniimo/`. Do not move them until all dataset references, documentation links and validation workflows are updated and checked.
+
+## Validation status
+
+- A schema file being present does not prove that every associated dataset has been validated against it.
+- The Homeland graph schema has been parsed as JSON; formal JSON Schema conformance validation remains to be run.
+- Dataset-to-schema mapping must be explicit in the dataset registry. Do not infer validation coverage from filenames.
+
+## Rules
+
+- Use JSON Schema Draft 2020-12 for new schemas unless a documented compatibility constraint requires otherwise.
+- Keep schema version and dataset version separate.
+- Make required fields, controlled values, nullability and relationship constraints explicit.
+- Prefer shared definitions for provenance and evidence metadata; domain schemas may extend them.
+- Record schema validation results in automation and report failures by file and record.
