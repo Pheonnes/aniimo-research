@@ -2,6 +2,8 @@
 
 This catalogue records exact Aniimo species-form rows by Homeland work-ability level. Preserve each species-form pair as a distinct row; do not collapse counts to unique species.
 
+- [RV ability demand and catalogue supply crosswalk — 2026-12-04](rv-ability-demand-crosswalk-2026-12-04.md)
+
 ## Catalogue protocol
 
 - Capture the full category page and record its exact URL and capture date.
