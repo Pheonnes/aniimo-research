@@ -2,6 +2,11 @@
 
 This directory contains machine-readable project records. It is not the place for long-form research narratives, application code or unprocessed source archives.
 
+## Cross-domain dataset register
+
+- [Dataset catalogue](dataset-catalogue.json) — file-by-file owner, record role, collection, key, schema mapping, provenance status and consumers.
+- [Dataset catalogue guide](../docs/governance/cross-domain-dataset-catalogue-2026-12-04.md) — how to interpret and maintain the register.
+
 ## Choose a domain
 
 | If you need… | Open… | Canonical structured layer |
