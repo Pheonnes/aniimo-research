@@ -19,3 +19,7 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 4. Build separate species/family, numbered-entry, skill-definition, learner-association and trait catalogues.
 
 - [Official Wiki detail samples](forms/official-wiki-detail-samples-2026-12-03.json) — five form-context page records with six-stat blocks, skills, traits, mobility/Home abilities and Resonance Training. Four match records in the 225-row subset; Somniwing is outside that subset. See also the official detail schema.
+
+- [355 skill definitions](skills/skill-definitions-355.json) — five source-list pages, unique skill names and reported learner counts; 273 descriptions are truncated excerpts.
+- [72 trait definitions](traits/trait-definitions-72.json) — all listed trait names and reported user counts; 56 descriptions are truncated excerpts; 44 shared / 28 exclusive remains a source-level aggregate.
+- [Skill source-record schema](schemas/skill-definition-source-record.schema.json) and [trait source-record schema](schemas/trait-definition-source-record.schema.json).
