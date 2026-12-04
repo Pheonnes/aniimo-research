@@ -1,0 +1,2878 @@
+{
+  "dataset_id": "homeland-facility-specifications",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Source-backed normalized facility mechanics and identity for all 29 registered Homeland facilities. Navigation identity remains in facility-navigation-registry.json; recipes, work-ability rosters and upgrade cost ledgers remain separate linked datasets.",
+  "authority_rules": [
+    "This is a normalized specification layer, not a new source of game facts.",
+    "Every populated value points to an existing GitHub source page in source_paths; values are source-reported unless explicitly qualified.",
+    "Null values mean not stated, not transcribed or not applicable as indicated by the field status; never treat null as zero.",
+    "Conflicting values are retained in unresolved_or_qualification and must not be silently selected.",
+    "Recipe-specific ability levels, family restrictions, ingredients and methods remain in the canonical production graph or facility recipe ledger.",
+    "Upgrade costs remain in facility upgrade source pages until a dedicated normalized upgrade-level dataset is created."
+  ],
+  "facility_count": 29,
+  "facilities": [
+    {
+      "facility_id": "farmland",
+      "facility_name": "Farmland",
+      "facility_class": "Resource Production",
+      "specification": {
+        "rv_unlock": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 8,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            1,
+            2,
+            5,
+            7,
+            9,
+            12,
+            16,
+            21
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": null,
+          "status": "unknown"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              5,
+              10,
+              15,
+              20,
+              25,
+              30,
+              35,
+              40
+            ],
+            "unit": "plot storage items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "2×2",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 1,
+              "total_cap": 4
+            },
+            {
+              "rv": 2,
+              "total_cap": 6
+            },
+            {
+              "rv": 3,
+              "total_cap": 8
+            },
+            {
+              "rv": 4,
+              "total_cap": 10
+            },
+            {
+              "rv": 5,
+              "total_cap": 12
+            },
+            {
+              "rv": 6,
+              "total_cap": 14
+            },
+            {
+              "rv": 7,
+              "total_cap": 16
+            },
+            {
+              "rv": 8,
+              "total_cap": 18
+            },
+            {
+              "rv": 9,
+              "total_cap": 20
+            },
+            {
+              "rv": 10,
+              "total_cap": 22
+            },
+            {
+              "rv": 11,
+              "total_cap": 24
+            },
+            {
+              "rv": 12,
+              "total_cap": 26
+            },
+            {
+              "rv": 13,
+              "total_cap": 28
+            },
+            {
+              "rv": 14,
+              "total_cap": 30
+            },
+            {
+              "rv": 15,
+              "total_cap": 32
+            },
+            {
+              "rv": 16,
+              "total_cap": 34
+            },
+            {
+              "rv": 17,
+              "total_cap": 36
+            },
+            {
+              "rv": 18,
+              "total_cap": 38
+            },
+            {
+              "rv": 19,
+              "total_cap": 40
+            },
+            {
+              "rv": 22,
+              "total_cap": 42
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/farmland.md",
+        "docs/homeland/facilities/farmland/upgrades.md",
+        "docs/homeland/facilities/farmland/recipes.md",
+        "docs/homeland/facilities/farmland/watering-timing.md"
+      ],
+      "unresolved_or_qualification": "Crop plot system; Watering and weather rules are patch-sensitive. RV20/RV21 placement caps are not supplied."
+    },
+    {
+      "facility_id": "mine",
+      "facility_name": "Mine",
+      "facility_class": "Resource Production",
+      "specification": {
+        "rv_unlock": {
+          "value": 3,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": null,
+          "status": "unknown"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Earth",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Playful",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              120,
+              200,
+              200,
+              200,
+              200,
+              200,
+              200
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            30,
+            60,
+            90,
+            120,
+            150,
+            180,
+            210
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/mine.md",
+        "docs/homeland/facilities/mine/upgrades.md",
+        "docs/homeland/facilities/mine/outputs.md",
+        "docs/homeland/facilities/mine/timing-staffing.md"
+      ],
+      "unresolved_or_qualification": "Maximum Level 7 at RV21; level-by-level RV gates and placement cap are not captured in the current overview/upgrades page."
+    },
+    {
+      "facility_id": "well",
+      "facility_name": "Well",
+      "facility_class": "Resource Production",
+      "specification": {
+        "rv_unlock": {
+          "value": 4,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": null,
+          "status": "unknown"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Water",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Faithful",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              300,
+              300,
+              340,
+              340,
+              340,
+              340
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            30,
+            60,
+            90,
+            120,
+            150,
+            180
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/well.md",
+        "docs/homeland/facilities/well/upgrades.md",
+        "docs/homeland/facilities/well/outputs.md",
+        "docs/homeland/facilities/well/timing-staffing.md"
+      ],
+      "unresolved_or_qualification": "Maximum Level 6 at RV21; level-by-level RV gates and placement cap not supplied in the focused upgrade record."
+    },
+    {
+      "facility_id": "woodland",
+      "facility_name": "Woodland",
+      "facility_class": "Resource Production",
+      "specification": {
+        "rv_unlock": {
+          "value": 2,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": null,
+          "status": "unknown"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Grass",
+              "minimum_level": null
+            },
+            {
+              "ability": "Water",
+              "minimum_level": null
+            },
+            {
+              "ability": "Earth",
+              "minimum_level": null
+            },
+            {
+              "ability": "Dark",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": null,
+          "status": "unknown"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              8,
+              12,
+              16,
+              20,
+              24,
+              28
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/woodland.md",
+        "docs/homeland/facilities/woodland/upgrades.md",
+        "docs/homeland/facilities/woodland/outputs.md",
+        "docs/homeland/facilities/woodland/timing-environment.md",
+        "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md"
+      ],
+      "unresolved_or_qualification": "Maximum Level 6 at RV18; exact ability distribution is formula-specific. Work-slot count and E-mode are not stated in this focused record."
+    },
+    {
+      "facility_id": "carousel-mill",
+      "facility_name": "Carousel Mill",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 2,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            2,
+            5,
+            9,
+            13,
+            16,
+            18,
+            21
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Wind",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Tenacious",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "5.5×5.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 2,
+              "total_cap": 1
+            },
+            {
+              "rv": 9,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/carousel-mill.md",
+        "docs/homeland/facilities/carousel-mill/upgrades.md",
+        "docs/homeland/facilities/carousel-mill/recipes.md",
+        "docs/homeland/facilities/carousel-mill/timing-emode.md"
+      ],
+      "unresolved_or_qualification": "Placement schedule: one from RV2, two from RV9. Direct-buy price and sequential upgrade arithmetic conflict at Level 7."
+    },
+    {
+      "facility_id": "crafting-table",
+      "facility_name": "Crafting Table",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 3,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 9,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            3,
+            5,
+            7,
+            9,
+            12,
+            15,
+            18,
+            20,
+            22
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Artisanship",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Judicious",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105,
+            120,
+            135
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "4×4",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 3,
+              "total_cap": 1
+            },
+            {
+              "rv": 10,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/crafting-table.md",
+        "docs/homeland/facilities/crafting-table/upgrades.md",
+        "docs/homeland/facilities/crafting-table/recipes.md",
+        "docs/homeland/facilities/crafting-table/timing-emode.md"
+      ],
+      "unresolved_or_qualification": "Placement schedule: one from RV3, two from RV10. Direct-buy price and sum of sequential upgrade costs differ substantially; preserve as separate values."
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "facility_name": "Jukebox Dryer",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 4,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 8,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": null,
+          "status": "unknown"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Dark",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Nimble",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105,
+            120
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "2.5×2.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 4,
+              "total_cap": 1
+            },
+            {
+              "rv": 11,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/jukebox-dryer.md"
+      ],
+      "unresolved_or_qualification": "Maximum Level 8 at RV21. Placement: one RV4, two RV11. Level 8 cumulative purchase figure conflicts with upgrade arithmetic."
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "facility_name": "Claw Game Cooker",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 4,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": null,
+          "status": "unknown"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Fire",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Practical",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "3.5×3.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 4,
+              "total_cap": 1
+            },
+            {
+              "rv": 11,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/claw-game-cooker.md"
+      ],
+      "unresolved_or_qualification": "Maximum Level 7 at RV19. Placement: one RV4, two RV11."
+    },
+    {
+      "facility_id": "simmering-pot",
+      "facility_name": "Simmering Pot",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": null,
+          "status": "unknown"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Fire",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Tenacious",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "1.5×1.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 5,
+              "total_cap": 1
+            },
+            {
+              "rv": 12,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/simmering-pot.md"
+      ],
+      "unresolved_or_qualification": "Maximum Level 7 at RV21. Placement: one RV5, two RV12."
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "facility_name": "Bouncy Brew Keg",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            6,
+            9,
+            13,
+            17,
+            19,
+            22
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Water",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Energetic",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "3×3",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/bouncy-brew-keg.md"
+      ],
+      "unresolved_or_qualification": "Placement extraction ambiguous: source shows an RV1 widget value despite RV6 unlock and a second placement at RV13; do not encode a definitive cap schedule."
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "facility_name": "Phonolfactory Table",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            6,
+            7,
+            10,
+            14,
+            17,
+            19,
+            22
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Perfumery",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Instinctive",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "3.5×3.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 6,
+              "total_cap": 1
+            },
+            {
+              "rv": 13,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/phonolfactory-table.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV6, two RV13. Individual recipes require Perfumery Lv2–3."
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "facility_name": "Woodworking Bench",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 4,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            6,
+            10,
+            14,
+            18
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Artisanship",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Energetic",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "2×1.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/woodworking-bench.md"
+      ],
+      "unresolved_or_qualification": "Four levels at RV6/10/14/18; E-mode from RV12. Power draws and placement cap are not stated in the facility identity summary."
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "facility_name": "Chimney Kiln",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 4,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            6,
+            10,
+            14,
+            18
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Fire",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Practical",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "5.5×5.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/chimney-kiln.md"
+      ],
+      "unresolved_or_qualification": "Four levels at RV6/10/14/18; E-mode from RV12. Power draws and placement cap not stated in facility identity summary."
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "facility_name": "Joy Wheel Loom",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            7,
+            10,
+            15,
+            19,
+            21
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Wind",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Faithful",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": null,
+          "status": "unknown_or_conflicted"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/joy-wheel-loom.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV7, two RV14. Footprint, Habitability and per-level power draw not listed in current source record."
+    },
+    {
+      "facility_id": "blazing-stove",
+      "facility_name": "Blazing Stove",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 8,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            8,
+            10,
+            13,
+            16,
+            18,
+            22
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Fire",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Nimble",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "2.5×1.75",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 8,
+              "total_cap": 1
+            },
+            {
+              "rv": 15,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/blazing-stove.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV8, two RV15. Current source reports 21 formulas; two Harvest Moon entries archived."
+    },
+    {
+      "facility_id": "pickling-jar",
+      "facility_name": "Pickling Jar",
+      "facility_class": "Materials Processing",
+      "specification": {
+        "rv_unlock": {
+          "value": 8,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            8,
+            10,
+            13,
+            16,
+            19,
+            21
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Dark",
+              "minimum_level": null
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Playful",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "2.5×2",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 8,
+              "total_cap": 1
+            },
+            {
+              "rv": 15,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/pickling-jar.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV8, two RV15. Candied Lanternfruit tier conflict retained; provisional Level 2/RV10."
+    },
+    {
+      "facility_id": "aniipod-maker",
+      "facility_name": "Aniipod Maker",
+      "facility_class": "Item Production",
+      "specification": {
+        "rv_unlock": {
+          "value": 3,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 3,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            3,
+            6,
+            9
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Lightning",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            30,
+            60,
+            90
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "4.5×4.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 3,
+              "total_cap": 1
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/aniipod-maker.md"
+      ],
+      "unresolved_or_qualification": "One placement from RV3. No matching personality bonus listed. Products are capture items, not sale-chain outputs."
+    },
+    {
+      "facility_id": "dance-pad-polisher",
+      "facility_name": "Dance Pad Polisher",
+      "facility_class": "Item Production",
+      "specification": {
+        "rv_unlock": {
+          "value": 2,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 3,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            2,
+            5,
+            7
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Lightning",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 20,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "electric_power_draw_by_level": {
+          "value": [
+            30,
+            60,
+            90
+          ],
+          "status": "source_reported"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "4.5×4.5",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 2,
+              "total_cap": 1
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/dance-pad-polisher.md"
+      ],
+      "unresolved_or_qualification": "One placement from RV2. Footprint and Habitability are older data-file values; later in-game-checked table omits them."
+    },
+    {
+      "facility_id": "crackle-generator",
+      "facility_name": "Crackle Generator",
+      "facility_class": "Auxiliary Facilities",
+      "specification": {
+        "rv_unlock": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            12,
+            14,
+            16,
+            18,
+            20
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Lightning",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": null,
+            "unit": "grid power; no product buffer"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": [
+            600,
+            800,
+            1000,
+            1200,
+            1500
+          ],
+          "status": "source_reported"
+        },
+        "coverage": {
+          "value": {
+            "width": 11,
+            "height": 11,
+            "unit": "grid cells"
+          },
+          "status": "source_reported"
+        },
+        "footprint": {
+          "value": "1×1",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 12,
+              "total_cap": 1
+            },
+            {
+              "rv": 15,
+              "total_cap": 2
+            },
+            {
+              "rv": 18,
+              "total_cap": 3
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/crackle-generator.md"
+      ],
+      "unresolved_or_qualification": "Power Module Lv1 unlocks at RV12. One generator at RV12, two RV15, three RV18. Footprint/Habitability are older furniture data, not current in-game-checked values. Full output requires Lightning Lv1, Lv2, then Lv3 for levels 3–5."
+    },
+    {
+      "facility_id": "crackle-power-pole",
+      "facility_name": "Crackle Power Pole",
+      "facility_class": "Auxiliary Facilities",
+      "specification": {
+        "rv_unlock": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            12
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 0,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": null,
+            "unit": "none"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": {
+            "width": 7,
+            "height": 7,
+            "unit": "grid cells"
+          },
+          "status": "source_reported"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 12,
+              "total_cap": 6
+            },
+            {
+              "rv": 14,
+              "total_cap": 12
+            },
+            {
+              "rv": 16,
+              "total_cap": 18
+            },
+            {
+              "rv": 18,
+              "total_cap": 24
+            },
+            {
+              "rv": 20,
+              "total_cap": 30
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/crackle-power-pole.md"
+      ],
+      "unresolved_or_qualification": "Power Module Lv1 at RV12; cap 6 at RV12, rising by six per Power Module level to 30 at RV20. Extends shared grid; no worker."
+    },
+    {
+      "facility_id": "heat-furnace",
+      "facility_name": "Heat Furnace",
+      "facility_class": "Auxiliary Facilities",
+      "specification": {
+        "rv_unlock": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            7
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Fire",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": null,
+            "unit": "none"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": {
+            "width": 9,
+            "height": 9,
+            "unit": "grid cells",
+            "settings": [
+              {
+                "ability_level": 1,
+                "temperature": "+1"
+              },
+              {
+                "ability_level": 2,
+                "temperature": "+2"
+              }
+            ]
+          },
+          "status": "source_reported"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 7,
+              "total_cap": 1
+            },
+            {
+              "rv": 12,
+              "total_cap": 2
+            },
+            {
+              "rv": 17,
+              "total_cap": 3
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/heat-furnace.md"
+      ],
+      "unresolved_or_qualification": "One placement RV7, two RV12, three RV17. Fire Lv1 gives Warm +1; Fire Lv2 gives Scorching +2."
+    },
+    {
+      "facility_id": "cooling-unit",
+      "facility_name": "Cooling Unit",
+      "facility_class": "Auxiliary Facilities",
+      "specification": {
+        "rv_unlock": {
+          "value": 7,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            7
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Ice",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": null,
+            "unit": "none"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": {
+            "width": 9,
+            "height": 9,
+            "unit": "grid cells",
+            "settings": [
+              {
+                "ability_level": 1,
+                "temperature": "-1"
+              },
+              {
+                "ability_level": 2,
+                "temperature": "-2"
+              }
+            ]
+          },
+          "status": "source_reported"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 7,
+              "total_cap": 1
+            },
+            {
+              "rv": 13,
+              "total_cap": 2
+            },
+            {
+              "rv": 17,
+              "total_cap": 3
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/cooling-unit.md"
+      ],
+      "unresolved_or_qualification": "One placement RV7, two RV13, three RV17. Ice Lv1 gives Cool -1; Ice Lv2 gives Freeze -2."
+    },
+    {
+      "facility_id": "sunlamp",
+      "facility_name": "Sunlamp",
+      "facility_class": "Auxiliary Facilities",
+      "specification": {
+        "rv_unlock": {
+          "value": 9,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            9
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Light",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": null,
+            "unit": "none"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": {
+            "width": 9,
+            "height": 9,
+            "unit": "grid cells",
+            "climate": "Light"
+          },
+          "status": "source_reported"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 9,
+              "total_cap": 1
+            },
+            {
+              "rv": 13,
+              "total_cap": 2
+            },
+            {
+              "rv": 19,
+              "total_cap": 3
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/sunlamp.md"
+      ],
+      "unresolved_or_qualification": "One placement RV9, two RV13, three RV19. No power draw; Light effect exists only while a Light Aniimo works the lamp."
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "facility_name": "Tidewhisper Sandcastle",
+      "facility_class": "Materials Production / Leisure",
+      "specification": {
+        "rv_unlock": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            5,
+            8,
+            13,
+            20,
+            22
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Leisure",
+              "minimum_level": 1
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Judicious",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              200,
+              460,
+              460,
+              460,
+              460
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 5,
+              "total_cap": 1
+            },
+            {
+              "rv": 14,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/tidewhisper-sandcastle.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV5, two RV14. Family restrictions are recipe-specific; Pearl needs Warm and Sweet Cone needs Freeze."
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "facility_name": "Nimbus Bed",
+      "facility_class": "Materials Production / Leisure",
+      "specification": {
+        "rv_unlock": {
+          "value": 10,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 3,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            10,
+            13,
+            16
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Leisure",
+              "minimum_level": 2
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Judicious",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              80,
+              120,
+              120
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 10,
+              "total_cap": 1
+            },
+            {
+              "rv": 16,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/nimbus-bed.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV10, two RV16. Family restrictions are recipe-specific."
+    },
+    {
+      "facility_id": "dewy-house",
+      "facility_name": "Dewy House",
+      "facility_class": "Materials Production / Leisure",
+      "specification": {
+        "rv_unlock": {
+          "value": 6,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 2,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            6,
+            11
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Leisure",
+              "minimum_level": 2
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Instinctive",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              80,
+              240
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 6,
+              "total_cap": 1
+            },
+            {
+              "rv": 17,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/dewy-house.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV6, two RV17. Family restrictions are recipe-specific."
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "facility_name": "Starfall Hammock",
+      "facility_class": "Materials Production / Leisure",
+      "specification": {
+        "rv_unlock": {
+          "value": 12,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 2,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            12,
+            21
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Leisure",
+              "minimum_level": 3
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Faithful",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "by_level": [
+              40,
+              40
+            ],
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 12,
+              "total_cap": 1
+            },
+            {
+              "rv": 18,
+              "total_cap": 2
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/starfall-hammock.md"
+      ],
+      "unresolved_or_qualification": "Placement: one RV12, two RV18. Family and climate gates apply per output."
+    },
+    {
+      "facility_id": "floral-windmill",
+      "facility_name": "Floral Windmill",
+      "facility_class": "Materials Production / Leisure",
+      "specification": {
+        "rv_unlock": {
+          "value": 18,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            18
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": [
+            {
+              "ability": "Leisure",
+              "minimum_level": 3
+            }
+          ],
+          "status": "source_reported"
+        },
+        "personality_bonus": {
+          "value": {
+            "name": "Nimble",
+            "multiplier": 1.2
+          },
+          "status": "source_reported"
+        },
+        "worker_slots": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 240,
+            "unit": "items"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "habitability": {
+          "value": null,
+          "status": "unknown_or_not_stated"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 18,
+              "total_cap": 1
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/floral-windmill.md"
+      ],
+      "unresolved_or_qualification": "One placement from RV18. Family restriction and Light climate gate apply; no E-mode."
+    },
+    {
+      "facility_id": "hatchinator",
+      "facility_name": "Hatchinator",
+      "facility_class": "Aniimo Facilities",
+      "specification": {
+        "rv_unlock": {
+          "value": 2,
+          "status": "source_reported"
+        },
+        "level_count": {
+          "value": 1,
+          "status": "source_reported"
+        },
+        "level_rv_unlocks": {
+          "value": [
+            2
+          ],
+          "status": "source_reported"
+        },
+        "work_abilities": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "personality_bonus": {
+          "value": null,
+          "status": "none_listed"
+        },
+        "worker_slots": {
+          "value": 0,
+          "status": "source_reported"
+        },
+        "storage_capacity": {
+          "value": {
+            "fixed": 1,
+            "unit": "egg slots per Home Hatchinator"
+          },
+          "status": "source_reported"
+        },
+        "electric_mode_unlock_rv": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "electric_power_draw_by_level": {
+          "value": null,
+          "status": "not_transcribed_or_not_applicable"
+        },
+        "power_output_by_level": {
+          "value": null,
+          "status": "not_applicable"
+        },
+        "coverage": {
+          "value": null,
+          "status": "not_applicable_or_unknown"
+        },
+        "footprint": {
+          "value": "2×2",
+          "status": "source_reported"
+        },
+        "habitability": {
+          "value": 5,
+          "status": "source_reported"
+        },
+        "placement_cap_schedule": {
+          "value": [
+            {
+              "rv": 2,
+              "total_cap": 1
+            },
+            {
+              "rv": 3,
+              "total_cap": 4
+            },
+            {
+              "rv": 4,
+              "total_cap": 5
+            },
+            {
+              "rv": 5,
+              "total_cap": 6
+            },
+            {
+              "rv": 6,
+              "total_cap": 7
+            },
+            {
+              "rv": 7,
+              "total_cap": 8
+            },
+            {
+              "rv": 8,
+              "total_cap": 9
+            },
+            {
+              "rv": 9,
+              "total_cap": 10
+            }
+          ],
+          "status": "source_reported"
+        }
+      },
+      "source_paths": [
+        "docs/homeland/facilities/hatchinator.md"
+      ],
+      "unresolved_or_qualification": "No worker, work ability, recipe or power. Home capacity one egg per device; Outpost Hatchinator has a separate three-slot configuration. Placement cap 1 at RV2, 4 at RV3, then +1 per RV through RV9 (10 total)."
+    }
+  ]
+}
