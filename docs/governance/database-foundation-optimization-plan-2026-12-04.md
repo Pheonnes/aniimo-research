@@ -13,9 +13,9 @@ The architecture and placement rules are defined in the [Database Foundation Arc
 
 ## 2. Current baseline
 
-The current structured-data catalogue contains **60 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest successful automated run passed **706 cross-dataset integrity checks** and **307 provenance/source-lineage checks**. These are structural and metadata/link checks, not proof that every game fact is accurate or fully attributed.
+The current structured-data catalogue contains **60 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest successful automated run passed **1,880 cross-dataset integrity checks** and **308 provenance/source-lineage checks**. These are structural and metadata/link checks, not proof that every game fact is accurate or fully attributed.
 
-The current repository inventory records **373 tracked GitHub files across 58 directories** and **182 Dropbox Research Library files**. These are dated inventory counts, not measures of database completeness.
+The current repository inventory records **374 tracked GitHub files across 58 directories** and **182 Dropbox Research Library files**. These are dated inventory counts, not measures of database completeness.
 
 The foundation already has:
 - A cross-domain dataset catalogue and domain-level registries.
@@ -127,10 +127,10 @@ Tasks:
 |---|---|---|
 | Dataset inventory | 60 registered datasets; all schema-mapped and validated | Keep catalogue and navigation synchronized |
 | Structural validation | 60 schema validations and 706 integrity checks in latest successful run | Expand relationship and uniqueness coverage |
-| Provenance | 307 provenance/source-lineage checks; 47/60 datasets not yet audited | Prioritize work-ability, RV-cost, quest-reward and facility field lineage |
+| Provenance | 308 provenance/source-lineage checks; 47/60 datasets not yet audited | Prioritize RV-cost, quest-reward and facility field lineage |
 | Production graph | 240 item identities now carry 281 source_refs, all checked by CI | Continue reviewing source field attribution; do not confuse linkage with accuracy |
 | Resource formulas | 59 source-native rows linked to canonical items and formulas | Continue field-level source review where needed |
-| Work abilities | 585 assignment rows; cross-domain identity crosswalk exists | Add row-level source lineage and resolve candidate/unmatched identities deliberately |
+| Work abilities | 585 deterministic assignment IDs and 585 exact source-row links across 13 category captures | Continue resolving candidate/unmatched Aniimo form identities without promoting fuzzy matches |
 | Facilities | 29 facility families with source paths and field status labels | Add field-specific source attribution where source differs |
 | Placement | 373 GitHub files inventoried; one known project-progress register is under player progression | Complete reference scan before moving it |
 | Navigation | Domain guides and catalogues exist but are uneven | Reconcile all domain guides against the current catalogue |
@@ -140,9 +140,9 @@ Tasks:
 Work in this order to reduce rework:
 
 1. **Architecture and navigation:** establish one consistent placement and authority standard.
-2. **Work-ability lineage:** attach source row identity to the 585 assignments and preserve crosswalk uncertainty.
-3. **RV and quest lineage:** attach row-level source references to cost and reward records.
-4. **Facility field lineage:** make every important specification traceable at field level.
+2. **RV and quest lineage:** attach row-level source references to cost and reward records.
+3. **Facility field lineage:** make every important specification traceable at field level.
+4. **Aniimo identity relationships:** continue exact stable-ID joins and preserve candidate/unmatched states.
 5. **Aniimo identity relationships:** continue exact stable-ID joins across forms, roster, skills, traits and work abilities.
 6. **Safe domain migrations:** move only after exhaustive reference scanning and same-change path updates.
 7. **Calculation contracts:** formalize inputs, units, conditions and missing-data behavior.
