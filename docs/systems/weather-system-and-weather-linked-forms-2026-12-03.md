@@ -48,7 +48,7 @@ AniimoGuide's build 1.1.3846247 catalogue (updated 2 November 2026) reports 11 r
 
 ## Snowy roster
 
-AniimoGuide's 2 November catalogue lists these five region/form entries:
+AniimoGuide's 2 November catalogue lists five distinct Snowfield forms across six region-form assignments:
 - Russet Highlands: Helmut Snowfield Form, Rookey Snowfield Form, Baleetle Snowfield Form, Waleetle Snowfield Form.
 - Driftwise Meadow: Pomegg Snowfield Form.
 - Rosetower Woods: Pomegg Snowfield Form.
@@ -92,7 +92,7 @@ A fixed global weather rotation is not established. AniimoGuide says the schedul
 - [ ] Capture current in-game map/weather card showing the exact Whisperwake condition label: Wind, Storm, or another label.
 - [ ] Capture current map/weather card for Wildwater Gorge and confirm the Rainy wording and four-hour schedule.
 - [ ] Verify Jabster Rainfall Form's exact habitat marker and whether its spawn is guaranteed, chance-raised, or both; preserve the source's exact mechanic wording.
-- [ ] Reconcile Snowfield roster discrepancy: AniimoVerse's seven spawn records versus AniimoGuide's five entries.
+- [ ] Reconcile Snowfield roster discrepancy: AniimoVerse's seven region-form assignments / six distinct forms versus AniimoGuide's six region-form assignments / five distinct forms.
 - [ ] Extract all 18 Prismana region/form entries into a separate catalogue; do not count them as natural weather forms.
 - [ ] Verify whether weather is per-player/per-world, per-region, or session-scoped in the live client; current third-party sources indicate per-player and region-local.
 - [ ] Check whether weather conditions alter combat/environmental effects, or only spawn availability. Do not repeat unsourced claims such as rain weakening Fire abilities.
