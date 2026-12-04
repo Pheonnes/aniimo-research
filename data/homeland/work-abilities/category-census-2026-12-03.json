@@ -433,6 +433,11 @@
     },
     "crosschecks": {
       "AniimoToolsFire": "c4cdb9cd-0fba-4ecc-a393-df1abc768e9e"
+    },
+    "follow_up_checks": {
+      "ArtisanshipUnavailableFilter": "ad924cec-6d35-4726-928f-6e2fad591344",
+      "IceUnavailableFilter": "2860cf00-3053-484b-bde8-166b17108a07",
+      "ArtisanshipJabsterLabel": "729b1035-21cb-4e39-971c-bb72f666150b"
     }
   },
   "species_coverage_crosscheck": {
