@@ -1,0 +1,233 @@
+{
+  "record_id": "HWA-RV-CALC-2026-12-04",
+  "title": "Calculated RV staffing baseline",
+  "updated": "2026-12-04",
+  "evidence_class": "E3 source facts; E4 derived capacity arithmetic and staffing implications",
+  "status": "CALCULATED_PROVISIONAL_NOT_CLIENT_VERIFIED",
+  "method": {
+    "production_slots_if_all_staffed": "Sum of unlocked workshop worker slots; capacity ceiling comparison, not recommendation.",
+    "hauling": "No fixed target. Incremental trial compares 0,1,2... haulers using delivered resources, output-buffer blockage and net production throughput.",
+    "worker_selection": "Match recipe ability step; use station-class efficiency table; apply personality only where supported; count multi-ability worker once.",
+    "post_patch_farmland": "Use source recipe yields, but do not assume old Ability Distribution remains current after 2026-11-26 rain-watering patch."
+  },
+  "rv_capacity": [
+    {
+      "rv": 2,
+      "aniimo_capacity": 8,
+      "production_slots_if_all_staffed": 2,
+      "capacity_after_all_production_slots": 6,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 3,
+      "aniimo_capacity": 11,
+      "production_slots_if_all_staffed": 4,
+      "capacity_after_all_production_slots": 7,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 4,
+      "aniimo_capacity": 14,
+      "production_slots_if_all_staffed": 6,
+      "capacity_after_all_production_slots": 8,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 5,
+      "aniimo_capacity": 17,
+      "production_slots_if_all_staffed": 8,
+      "capacity_after_all_production_slots": 9,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 6,
+      "aniimo_capacity": 20,
+      "production_slots_if_all_staffed": 13,
+      "capacity_after_all_production_slots": 7,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 7,
+      "aniimo_capacity": 22,
+      "production_slots_if_all_staffed": 14,
+      "capacity_after_all_production_slots": 8,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 8,
+      "aniimo_capacity": 24,
+      "production_slots_if_all_staffed": 16,
+      "capacity_after_all_production_slots": 8,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 9,
+      "aniimo_capacity": 26,
+      "production_slots_if_all_staffed": 16,
+      "capacity_after_all_production_slots": 10,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 10,
+      "aniimo_capacity": 28,
+      "production_slots_if_all_staffed": 20,
+      "capacity_after_all_production_slots": 8,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 11,
+      "aniimo_capacity": 30,
+      "production_slots_if_all_staffed": 22,
+      "capacity_after_all_production_slots": 8,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 12,
+      "aniimo_capacity": 32,
+      "production_slots_if_all_staffed": 25,
+      "capacity_after_all_production_slots": 7,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 13,
+      "aniimo_capacity": 34,
+      "production_slots_if_all_staffed": 27,
+      "capacity_after_all_production_slots": 7,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 14,
+      "aniimo_capacity": 36,
+      "production_slots_if_all_staffed": 31,
+      "capacity_after_all_production_slots": 5,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 15,
+      "aniimo_capacity": 38,
+      "production_slots_if_all_staffed": 34,
+      "capacity_after_all_production_slots": 4,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 16,
+      "aniimo_capacity": 40,
+      "production_slots_if_all_staffed": 35,
+      "capacity_after_all_production_slots": 5,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 17,
+      "aniimo_capacity": 42,
+      "production_slots_if_all_staffed": 36,
+      "capacity_after_all_production_slots": 6,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 18,
+      "aniimo_capacity": 43,
+      "production_slots_if_all_staffed": 41,
+      "capacity_after_all_production_slots": 2,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 19,
+      "aniimo_capacity": 44,
+      "production_slots_if_all_staffed": 41,
+      "capacity_after_all_production_slots": 3,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 20,
+      "aniimo_capacity": 45,
+      "production_slots_if_all_staffed": 41,
+      "capacity_after_all_production_slots": 4,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 21,
+      "aniimo_capacity": 46,
+      "production_slots_if_all_staffed": 41,
+      "capacity_after_all_production_slots": 5,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    },
+    {
+      "rv": 22,
+      "aniimo_capacity": 47,
+      "production_slots_if_all_staffed": 41,
+      "capacity_after_all_production_slots": 6,
+      "interpretation": "Residual before field crews, hauling, Well work, leisure, utilities and other duties; not spare capacity."
+    }
+  ],
+  "worked_examples": {
+    "wheatmeal": {
+      "rv": 2,
+      "inputs": {
+        "wheat": 50
+      },
+      "output": {
+        "wheatmeal": 1
+      },
+      "workload": 54,
+      "required_ability": "Wind Lv1",
+      "wheat_yield": 5,
+      "growth_minutes_per_yield": 4,
+      "harvests_required": 10,
+      "growth_only_minutes_single_plot": 40,
+      "growth_only_rate_per_hour": 75,
+      "confidence": "E4 from E3 recipe/yield snapshot",
+      "timing_conflict": "Source table also says 54s batch duration and 1,333 gross coins/hour at 70 coins/batch; these do not reconcile."
+    },
+    "growth_bud": {
+      "rv": 2,
+      "inputs": {
+        "potato": 23
+      },
+      "output": {
+        "growth_bud": 3,
+        "aniimo_exp": 3000
+      },
+      "workload": 1200,
+      "required_ability": "Lightning Lv1",
+      "potato_standard_yield": 2,
+      "potato_growth_minutes": 10.6666667,
+      "harvests_required": 12,
+      "growth_only_minutes_single_plot": 128,
+      "staffed_minutes_by_lightning_level": {
+        "1": 20,
+        "2": 13.3333333,
+        "3": 10,
+        "4": 8
+      },
+      "quick_potato": {
+        "unlock_rv": 8,
+        "farmland_level": 4,
+        "ecological_module_level": 3,
+        "yield": 46,
+        "growth_minutes": 40,
+        "batches_growth_bud_per_harvest": 2
+      },
+      "confidence": "E4 from E3 source rates and recipes"
+    }
+  },
+  "validation": {
+    "controlled_tests": "RV2, RV6, RV12, RV17, RV18 and RV22 checkpoints remain pre-registered; no trial records populated.",
+    "open_items": [
+      "Current in-client Farmland Ability Distribution after rain-watering patch",
+      "Actual current-client Wheatmeal timer and resolution of source timing/gross-hour conflict",
+      "Hauling marginal throughput curve",
+      "Player-specific exact form and personality availability",
+      "Power allocation under E-mode"
+    ]
+  },
+  "sources": [
+    "docs/homeland/work-abilities/worker-suitability-and-production-staffing-2026-12-03.md",
+    "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
+    "data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json",
+    "docs/homeland/facilities/farmland/recipes.md",
+    "docs/homeland/facilities/farmland/watering-timing.md",
+    "docs/homeland/facilities/carousel-mill/recipes.md",
+    "docs/homeland/facilities/dance-pad-polisher.md",
+    "docs/homeland/foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md"
+  ]
+}
