@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Facility Documentation Profiles",
+  "type": "object",
+  "required": [
+    "profiles",
+    "summary"
+  ],
+  "properties": {
+    "profiles": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "normalization_status",
+          "recommended_next_action"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "normalization_status": {
+            "type": "string"
+          },
+          "recommended_next_action": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "summary": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}
