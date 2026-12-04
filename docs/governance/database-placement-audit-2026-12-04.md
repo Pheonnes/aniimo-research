@@ -251,3 +251,10 @@ A second live-tree comparison found 18 tracked files added since the previous 35
 **Current repository tree:** 373 blob files, 58 directories and 431 total tree entries. The machine-readable placement inventory now includes all 373 GitHub paths and retains the 182-file Dropbox Research Library count. All 18 new paths are classified KEEP in their current locations with an explicit owner, file type and reason. No source records were moved or deleted.
 
 The three newly registered structured datasets bring the cross-domain catalogue to 60 datasets. Their schema mappings are in place; the latest schema-validation run is being followed by integrity and provenance validation. This inventory refresh is about path ownership and file coverage, not a claim that all records are complete or fully source-attributed.
+
+
+## 2026-12-04 work-ability lineage refresh
+
+The consolidated work-ability assignment catalogue now has 585 deterministic assignment IDs and 585 exact source-row references to the 13 category capture files. The dedicated assignment schema was added and the placement inventory was refreshed to include it.
+
+**Current repository tree:** 374 blob files, 58 directories and 432 total tree entries. All tracked paths are inventoried. No source captures were moved or deleted.
