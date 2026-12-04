@@ -7,7 +7,7 @@ Use [dataset-registry.json](dataset-registry.json) before opening individual dat
 - [Resources](resources/) — canonical item/formula dependency graph and source-native Farmland, Mine, Well and Woodland production catalogue.
 - [Facilities](facilities/) — [29-facility specification dataset](facilities/facility-specifications.json), navigation registry and documentation coverage profiles.
 - [RV progression](rv-progression/) — RV1–22 upgrade costs and material requirements.
-- [Work abilities](work-abilities/) — exact-form ability assignments, grouped by category.
+- [Work abilities](work-abilities/) — exact-form ability assignments, grouped by category, plus the Aniimo form identity crosswalk.
 - [Worker suitability](worker-suitability/) — efficiency mechanics, RV staffing crosswalks, calculated baselines and optional empirical test records.
 
 ## Rules
