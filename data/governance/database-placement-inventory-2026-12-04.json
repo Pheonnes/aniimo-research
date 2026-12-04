@@ -5,9 +5,9 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 308,
-      "tree_entries": 363,
-      "directories": 55
+      "blob_files": 310,
+      "tree_entries": 366,
+      "directories": 56
     },
     "dropbox": {
       "root": "/Aniimo Research/Research Library",
@@ -17,16 +17,15 @@
   },
   "github_summary_by_owner": {
     "repository-operations": 5,
-    "project-navigation": 1,
     "application": 11,
     "aniimo-encyclopedia": 68,
     "schema-governance": 8,
-    "data-governance": 3,
+    "data-governance": 4,
     "homeland": 4,
     "progression": 2,
     "worker-eligibility": 15,
     "staffing-calculations": 7,
-    "research-governance": 16,
+    "research-governance": 17,
     "research-operations": 4,
     "game-systems": 3,
     "version-history": 6,
@@ -35,13 +34,14 @@
     "foundation-navigation": 13,
     "homeland-navigation": 3,
     "homeland-facilities": 52,
-    "homeland-systems": 14,
     "homeland-evidence-audits": 18,
+    "homeland-systems": 14,
     "homeland-recipes": 2,
     "homeland-production": 21,
     "homeland-progression": 4,
     "homeland-staffing": 11,
-    "player-progression": 9
+    "player-progression": 9,
+    "project-navigation": 1
   },
   "github_review_relocation_counts": {
     "aniimo-encyclopedia": 15,
@@ -424,6 +424,15 @@
       "recommended_path": "data/governance/database-placement-inventory-2026-12-04.json",
       "disposition": "KEEP",
       "reason": "Path-by-path repository and Dropbox ownership inventory; governance metadata, not game data."
+    },
+    {
+      "path": "data/governance/README.md",
+      "owner": "data-governance",
+      "type": "directory-guide",
+      "current_path": "data/governance/README.md",
+      "recommended_path": "data/governance/README.md",
+      "disposition": "KEEP",
+      "reason": "Explains the purpose and boundaries of machine-readable governance records."
     },
     {
       "path": "data/homeland/dataset-registry.json",
@@ -1477,6 +1486,15 @@
       "recommended_path": "docs/governance/priority-research-sweep-2026-12-03.md",
       "disposition": "KEEP",
       "reason": "Project-wide standards, progress, source inventory and filing."
+    },
+    {
+      "path": "docs/governance/README.md",
+      "owner": "research-governance",
+      "type": "governance-navigation-index",
+      "current_path": "docs/governance/README.md",
+      "recommended_path": "docs/governance/README.md",
+      "disposition": "KEEP",
+      "reason": "Navigation for project-wide filing rules, governance audits and research status."
     },
     {
       "path": "docs/governance/repository-status-and-navigation-snapshot-2026-12-04.md",
@@ -4666,6 +4684,7 @@
     "Derived calculations are stored separately from source facts and retain input references.",
     "Retired Notion exports remain historical evidence only.",
     "No file is moved, overwritten or deleted by this inventory.",
-    "The inventory includes its own JSON record and its companion Markdown audit; its GitHub count is 308 files at publication."
+    "The inventory includes its own JSON record and its companion Markdown audit; its GitHub count is 308 files at publication.",
+    "Inventory was refreshed to include the governance navigation indexes; current GitHub count is 310 tracked files."
   ]
 }
