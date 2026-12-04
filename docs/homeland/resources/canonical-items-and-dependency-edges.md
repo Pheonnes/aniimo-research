@@ -1,51 +1,68 @@
-# Canonical Items and First Dependency Edges
+# Canonical Items and Production Dependency Graph
 
-**Structured record:** [`canonical-items-and-dependency-edges.json`](../../../data/homeland/resources/canonical-items-and-dependency-edges.json)  
-**Snapshot:** 2026-12-04  
-**Scope:** four primary resource systems plus the Carousel Mill production cluster.
+**Structured dataset:** [canonical-items-and-dependency-edges.json](../../../data/homeland/resources/canonical-items-and-dependency-edges.json)  
+**Contract:** [Homeland production graph schema](../../../schemas/homeland-production-graph.schema.json)  
+**Dataset registry:** [Homeland dataset registry](../../../data/homeland/dataset-registry.json)  
+**Snapshot:** 2026-12-04
 
-## What this adds
+## Coverage at this snapshot
 
-- Stable project-local item IDs for resource outputs and Mill inputs/outputs
-- Explicit Quick formula-to-base-item identity links
-- Distinct Premium item identities where source output names differ
-- Mineral Sand and Wood Block represented as co-output items, not independent timed recipes
-- Fourteen Carousel Mill formula records with source-reported inputs, workloads, Wind requirements and sale values
-- Input and output edges for every Mill formula
-- Named downstream consumer edges for Mill processed outputs
+| Layer | Count | Count semantics |
+|---|---:|---|
+| Canonical item identities | 240 | `items[]` |
+| Source-native resource formula links | 59 | `resource_formula_links[]`; detailed source rows live in the separate resource catalogue |
+| Normalized formula records | 198 | `formulas[]`: 14 Carousel Mill + 184 downstream facility formulas |
+| Consumed-input edges | 327 | `input_edges[]` |
+| Primary-output edges | 198 | `output_edges[]` |
+| Named downstream consumer links | 40 | Crosswalk; normalized links include formula IDs |
+| Co-output rules | 2 | Mine Mineral Sand and Woodland Wood Block |
 
-## Coverage
+**Important count distinction:** the 59 primary resource formulas are represented as links to the source-native resource catalogue. They are not members of `formulas[]`, so `summary.total_formulas = 198` does not include them. The full source-native resource rows retain their own formula IDs and source record IDs.
 
-| Record type | Count |
-| --- | ---: |
-| Canonical item identities | 63 |
-| Primary resource formula links | 59 |
-| Carousel Mill formulas | 14 |
-| Mill input edges | 16 |
-| Mill output edges | 14 |
-| Named downstream consumer links | 40 |
+## What the graph is for
 
-## Identity rules
+- Resolve item identity once, across all facilities.
+- Calculate per-batch ingredient demand from consumed-input edges.
+- Trace a product backward to its known inputs and forward to known consumers.
+- Distinguish a recipe's output from byproducts and gathering co-outputs.
+- Give Floot and future calculators stable IDs to join on rather than display names.
 
-A Quick formula is a different formula but produces the same canonical item as its normal counterpart. For example, Quick Wheat points to the Wheat item, not a separate “Quick Wheat” item. Premium Wheat remains a separate item because it is a separately named output and a separate Mill input. This prevents false item duplication while preserving formula variants.
+## Identity and relationship rules
 
-Mineral Sand and Wood Block are secondary outputs attached to their Mine/Woodland harvest. They do not receive separate timers or separate production batches.
+1. **Canonical item IDs** are stable project-local IDs, not game-provided IDs.
+2. **Quick formulas** are separate formula records that point to the same canonical output item as the standard formula.
+3. **Premium outputs** remain separate item identities when the source names a distinct product.
+4. **Consumed inputs** belong in `input_edges[]`; each edge points from an item to a formula and carries a per-batch quantity where known.
+5. **Primary outputs** belong in `output_edges[]`; each edge points from a formula to an item.
+6. **Byproducts** are modeled as co-output rules, not separate timed formulas.
+7. **Unlocks and environmental requirements** are formula/facility gates, not ingredient edges.
+8. **Electric mode** is execution metadata; it does not create another item identity or duplicate formula unless the source defines a separate recipe.
+9. **Null quantity** means the source does not provide a quantity. It must not be interpreted as zero.
 
-## Carousel Mill dependency cluster
+## Source-native resource layer
 
-The fourteen formulas are Wheatmeal, Milled Rice, Tofu, Lavender Powder, Ginseng Powder, Rice Drink, Coconut Oil, Refined Flour, Cocoa Powder, Coconut Milk, Pearl Powder, Bright Silver Powder, Gold Dust and Sorghum Flour.
+The 59 resource formula links point to detailed records in [resource-production-source-catalogue.json](../../../data/homeland/resources/resource-production-source-catalogue.json), which contains 25 Farmland formulas, 7 Mine outputs, 10 Well formulas and 17 Woodland formulas.
 
-The graph captures their known raw inputs. It also records named downstream consumers from the crosswalk. Those consumer links are explicitly marked as not yet normalized to formula IDs; they are navigation edges, not complete downstream recipe records.
+This separation preserves source-native fields and timing/environment notes while allowing the graph to resolve the canonical output item. It avoids copying large resource ledgers into the dependency graph.
 
-## Data quality boundaries
+## Current limitations
 
-- Output quantity is null where the source crosswalk does not state it.
-- Workload remains distinct from elapsed time.
-- Electric timers are source-reported/modelled execution metadata.
-- Source-reported sale values are not net profit.
-- Raw origins such as Pearl and Gold-Speck Cap are retained as named facility routes, but their upstream facility formulas are not yet structured here.
-- No missing recipe formula or item quantity has been inferred.
+- The graph is not yet a complete model of all 29 facility families or all 23 production facilities.
+- Some source-native resource formulas are links only; not all are represented as fully normalized formula records with ingredient edges.
+- Some downstream recipe inputs, output quantities, sale values, source disagreements and upstream acquisition routes remain unresolved.
+- The 40 named downstream consumer links are a crosswalk; a consumer is fully normalized only when it resolves to a formula ID.
+- Facility upgrade costs, power network, staffing roster, environmental infrastructure, storage, hauling and RV progression are maintained in their dedicated sources.
+- The graph does not encode a player's selected active facilities or current inventory.
 
-## Next extraction
+## Update procedure
 
-Normalize the Mill's downstream consumer formulas, then extend the same item/formula/edge structure across the next high-dependency facility cluster. Keep all source-native row manifests and conflict records intact.
+1. Check the [dataset registry](../../../data/homeland/dataset-registry.json) for ownership and scope.
+2. Add or reconcile canonical item identities before adding edges.
+3. Add a formula only when source evidence identifies a production/gathering job.
+4. Add consumed-input and primary-output edges separately.
+5. Preserve source paths and evidence status.
+6. Keep unresolved fields null and conflicts explicit.
+7. Validate unique IDs and all item/formula references.
+8. Update the dataset summary and this coverage page together.
+
+For the full question-first route, see the [Homeland start page](../README.md) and [data model](../data-model.md).
