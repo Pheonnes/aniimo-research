@@ -1,0 +1,950 @@
+{
+  "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-011-020",
+  "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 011–020",
+  "source_url": "https://wiki.aniimo.com/",
+  "retrieved_date": "2026-12-03",
+  "scope": "Direct capture of Official Wiki Basic Form pages with source numbers 011 through 020. This is a ten-entry slice, not a complete roster.",
+  "counts": {
+    "records": 10,
+    "matched_to_225": 8,
+    "outside_225": 2,
+    "skill_rows": 48,
+    "named_skill_rows": 38,
+    "traits": 10,
+    "training_rows": 20,
+    "cross_identity": 10,
+    "cross_elements": 10,
+    "cross_roles": 10,
+    "cross_base_attack": 10,
+    "cross_stat_sums": 10,
+    "cross_traits": 10,
+    "skills_found": 38,
+    "skill_desc_exact": 38,
+    "skill_desc_mismatch": 0,
+    "power_matches": 35,
+    "power_mismatches": 0,
+    "power_non_comparable": 3,
+    "cost_matches": 33,
+    "cost_non_comparable": 5
+  },
+  "field_notes": [
+    "Stats and totals transcribed as displayed; all ten six-stat sums independently recompute to the displayed Attributes total.",
+    "Habitat and Home Ability strings are preserved verbatim where Markdown concatenates labels.",
+    "ATK is stored as a basic-attack row separate from named skills.",
+    "Only visible LV6 and LV7 Resonance Training rows are captured.",
+    "No live-client verification is claimed."
+  ],
+  "records": [
+    {
+      "record_id": "ANI-WIKI-DETAIL-011-iris-basic",
+      "source_number": "011",
+      "aniimo": "Iris",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/011/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "DPS",
+      "overview": "Iris possesses an extremely lightweight body, often lifted by the wind. It then either slowly spirals downward using the resistance from its petal skirt, or simply allows itself to be carried away by the wind.",
+      "displayed_total_attributes": 397,
+      "displayed_stats": {
+        "HP": 69,
+        "BREAK": 50,
+        "ATK": 101,
+        "M_DEF": 53,
+        "P_DEF": 53,
+        "REGEN": 71
+      },
+      "habitats_raw": "Sea of Flowers",
+      "home_abilities_raw": "11",
+      "mobility": {
+        "name": "Blooming",
+        "description": "Flowers bloom wherever it dances."
+      },
+      "traits": [
+        {
+          "name": "Disco Aniimo",
+          "description": "While on Turf, Damage Amp increases by 30%. After entering battle, each skill hit grants 1 [Dance Power]. Hitting multiple targets does not grant extra [Dance Power]. At 24, the next skill costs no EP."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Floral Storm",
+          "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
+          "type": "Magic",
+          "cost": 13,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Vortex of Petals",
+          "description": "Generates a large vortex of petals at the feet of the target to attack it.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of grass to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-iris-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-012-irisal-basic",
+      "source_number": "012",
+      "aniimo": "Irisal",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/012/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "DPS",
+      "overview": "Devoted to the art of dance, they constantly hone their craft, hoping to share the pure joy and energy of movement.",
+      "displayed_total_attributes": 504,
+      "displayed_stats": {
+        "HP": 100,
+        "BREAK": 52,
+        "ATK": 118,
+        "M_DEF": 70,
+        "P_DEF": 70,
+        "REGEN": 94
+      },
+      "habitats_raw": "Sea of Flowers",
+      "home_abilities_raw": "33",
+      "mobility": {
+        "name": "Blooming",
+        "description": "Flowers bloom wherever it dances."
+      },
+      "traits": [
+        {
+          "name": "Disco Aniimo",
+          "description": "While on Turf, Damage Amp increases by 30%. After entering battle, each skill hit grants 1 [Dance Power]. Hitting multiple targets does not grant extra [Dance Power]. At 24, the next skill costs no EP."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Focused Beam",
+          "description": "Fires an energy beam at targets ahead. After gaining 24 points of [Dance Power], the next skill cast has a larger range.",
+          "type": "Magic",
+          "cost": 50,
+          "power": 120,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Floral Storm",
+          "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
+          "type": "Magic",
+          "cost": 13,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Vortex of Petals",
+          "description": "Generates a large vortex of petals at the feet of the target to attack it.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Dancing Petals",
+          "description": "Spins and releases a storm of petals to attack a target.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 187,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of grass to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-irisal-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-013-skippy-basic",
+      "source_number": "013",
+      "aniimo": "Skippy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/013/basic-form",
+      "elements": [
+        "Water"
+      ],
+      "combat_role": "Heal",
+      "overview": "They like to hide underwater and observe their surroundings using a lotus leaf as a strikingly ineffective disguise.",
+      "displayed_total_attributes": 402,
+      "displayed_stats": {
+        "HP": 80,
+        "BREAK": 50,
+        "ATK": 70,
+        "M_DEF": 76,
+        "P_DEF": 66,
+        "REGEN": 60
+      },
+      "habitats_raw": "Nimbus FieldsThe MistwoodsForest of Falling Stars",
+      "home_abilities_raw": "11\n\nPathfinding\n\nSwim Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Water Spirit",
+          "description": "While in water terrain, reduces the EP cost of all skills by 16%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Healing Water",
+          "description": "Restores all allies’ HP by an amount equal to 8% of the caster’s max HP, and restores HP to the caster equal to 10% of their max HP over 5s.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Orb",
+          "description": "Shoots Water Orbs to attack a target. Press and hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Ice Orb",
+          "description": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of water to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-skippy-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-014-pranky-basic",
+      "source_number": "014",
+      "aniimo": "Pranky",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/014/basic-form",
+      "elements": [
+        "Water"
+      ],
+      "combat_role": "Heal",
+      "overview": "They like to stay cool and moist. That’s what the layer of film over their bodies is for.",
+      "displayed_total_attributes": 482,
+      "displayed_stats": {
+        "HP": 109,
+        "BREAK": 50,
+        "ATK": 85,
+        "M_DEF": 98,
+        "P_DEF": 66,
+        "REGEN": 74
+      },
+      "habitats_raw": "Nimbus FieldsThe MistwoodsForest of Falling Stars",
+      "home_abilities_raw": "22\n\nPathfinding\n\nSwim Lv.2",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Water Spirit",
+          "description": "While in water terrain, reduces the EP cost of all skills by 16%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Healing Water",
+          "description": "Restores all allies’ HP by an amount equal to 8% of the caster’s max HP, and restores HP to the caster equal to 10% of their max HP over 5s.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Orb",
+          "description": "Shoots Water Orbs to attack a target. Press and hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Ice Orb",
+          "description": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of water to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-pranky-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-015-glacy-basic",
+      "source_number": "015",
+      "aniimo": "Glacy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/015/basic-form",
+      "elements": [
+        "Water",
+        "Ice"
+      ],
+      "combat_role": "Heal",
+      "overview": "They are elegant and kind Aniimo that always take care of weaker ones, and freeze anyone who crosses them in ice.",
+      "displayed_total_attributes": 535,
+      "displayed_stats": {
+        "HP": 120,
+        "BREAK": 50,
+        "ATK": 95,
+        "M_DEF": 110,
+        "P_DEF": 72,
+        "REGEN": 88
+      },
+      "habitats_raw": "",
+      "home_abilities_raw": "233\n\nPathfinding\n\nSwim Lv.2",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Water Spirit",
+          "description": "While in water terrain, reduces the EP cost of all skills by 16%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Healing Water",
+          "description": "Restores all allies’ HP by an amount equal to 8% of the caster’s max HP, and restores HP to the caster equal to 10% of their max HP over 5s.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Ice Orb",
+          "description": "Fires an Ice Orb at the target, putting the target into a [Frozen] state for 2.5s. Hold the skill key to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Glimmer Shot",
+          "description": "Shoots a Light Orb to attack the target. On hit, increases the whole team’s damage by 15% for 20s. Press and hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Bubble Rush",
+          "description": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 32,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Orb",
+          "description": "Shoots Water Orbs to attack a target. Press and hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of water to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Spring of Life",
+          "description": "Creates a circular water zone at a fixed location. While within the area, allies are healed for 36% of the caster’s Max HP over 6s.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-glacy-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-016-leafy-basic",
+      "source_number": "016",
+      "aniimo": "Leafy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/016/basic-form",
+      "elements": [
+        "Grass",
+        "Water"
+      ],
+      "combat_role": "REGEN",
+      "overview": "They live among lotus flowers and use their lotus leaf tails to conceal their face and show off their elegant nature.",
+      "displayed_total_attributes": 535,
+      "displayed_stats": {
+        "HP": 120,
+        "BREAK": 50,
+        "ATK": 95,
+        "M_DEF": 82,
+        "P_DEF": 82,
+        "REGEN": 106
+      },
+      "habitats_raw": "The Mistwoods",
+      "home_abilities_raw": "233\n\nPathfinding\n\nSwim Lv.2",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Power of Nature",
+          "description": "While off field, creates a patch of Turf under a teammate after they cast 3 skills."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Vitality Blooms",
+          "description": "Creates a circular magic field underfoot, restoring 2.4 EP every second to Grass-type teammates within range for 12s. The field also upgrades nearby Turf into Vitality Blooms, restoring 1% HP every second to Grass-type teammates within range.",
+          "type": "Support",
+          "cost": 10,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Cyclone of Leaves",
+          "description": "Swipes its tail and releases a forward-moving cyclone of leaves to attack targets. Turf is formed around the Aniimo and along the cyclone's path for 20s.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 33,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Vine Entanglement",
+          "description": "Launches a circular magic attack around the target. If affected targets are on grass, they are bound by vines and enter a [Stunned] state for 3s.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 16,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Lotus Bloom",
+          "description": "Quickly forms a lotus cocoon that bursts open, instantly healing the whole team for 15% of the caster’s max HP, and grants the entire team 15% Grass Elemental Boost for 30s.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of grass to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "cross_source_element_match": null,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-017-nimbi-basic",
+      "source_number": "017",
+      "aniimo": "Nimbi",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/017/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "Support",
+      "overview": "Don’t be surprised to see them floating in the clouds in small groups above the grasslands.",
+      "displayed_total_attributes": 451,
+      "displayed_stats": {
+        "HP": 80,
+        "BREAK": 43,
+        "ATK": 84,
+        "M_DEF": 82,
+        "P_DEF": 69,
+        "REGEN": 93
+      },
+      "habitats_raw": "Crescent BayNimbus FieldsThe Argent Strait",
+      "home_abilities_raw": "11\n\nPathfinding\n\nFly Lv.1",
+      "mobility": {
+        "name": "Puff Up",
+        "description": "Puffs up, allowing it to jump higher and perform one dash while airborne."
+      },
+      "traits": [
+        {
+          "name": "Shrouded in Mist",
+          "description": "Gains 1 stack after being off the field for 5s or casting a basic attack. At 4 stacks, enters [Shrouded in Mist] state. Casting a skill consumes this state to enhance the skill’s effects."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Cloud Orb",
+          "description": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Thunder Bolt",
+          "description": "Tosses projectiles formed from thunderclouds to attack the targets. When in the [Shrouded in Mist] state, the projectiles will explode after hitting targets, dealing damage equal to 120% Might and inflicting [Paralysis] on the targets for 5s.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Cloud Shield",
+          "description": "Creates a cloud shield to protect itself, absorbing damage up to 15% max HP and reducing stamina consumption by 15% for 20s. While affected by [Shrouded in Mist], the shield absorbs damage up to 18% max HP instead, and stamina consumption is reduced by 18% for 30s.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-nimbi-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-018-turbo-basic",
+      "source_number": "018",
+      "aniimo": "Turbo",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/018/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "Support",
+      "overview": "They like to sleep hidden in the clouds, because with the presence of wind pressure and static electricity, the fluffy wool easily attracts things carried by the winds.",
+      "displayed_total_attributes": 518,
+      "displayed_stats": {
+        "HP": 95,
+        "BREAK": 50,
+        "ATK": 110,
+        "M_DEF": 96,
+        "P_DEF": 80,
+        "REGEN": 87
+      },
+      "habitats_raw": "Nimbus Fields",
+      "home_abilities_raw": "33\n\nPathfinding\n\nFly Lv.1",
+      "mobility": {
+        "name": "Cloud Float",
+        "description": "Float freely among the clouds."
+      },
+      "traits": [
+        {
+          "name": "Shrouded in Mist",
+          "description": "Gains 1 stack after being off the field for 5s or casting a basic attack. At 4 stacks, enters [Shrouded in Mist] state. Casting a skill consumes this state to enhance the skill’s effects."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Nimbi Burst",
+          "description": "Inhales to trigger an explosion that deals AoE damage. Increases the entire team’s damage and BREAK efficiency by 15% for 20s. If the user is [Shrouded in Mist], the damage and BREAK efficiency boost also applies to all nearby allies, with the boost increased to 30%.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Nebula Burst",
+          "description": "Inhales, then slams the ground, triggering an explosion that deals AoE damage in a circular area around itself. Increases party members’ Dark damage by 15% for 20s. If the user is [Shrouded in Mist], the Dark damage boost also applies to all nearby allies, with the boost increased to 30%.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Cloud Orb",
+          "description": "Throws a missile condensed from clouds at the target. If the user is [Shrouded in Mist], the missile creates a larger explosion on hit, dealing damage equal to 180% Might.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Thunder Bolt",
+          "description": "Tosses projectiles formed from thunderclouds to attack the targets. When in the [Shrouded in Mist] state, the projectiles will explode after hitting targets, dealing damage equal to 120% Might and inflicting [Paralysis] on the targets for 5s.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Cloud Shield",
+          "description": "Creates a cloud shield to protect itself, absorbing damage up to 15% max HP and reducing stamina consumption by 15% for 20s. While affected by [Shrouded in Mist], the shield absorbs damage up to 18% max HP instead, and stamina consumption is reduced by 18% for 30s.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Collectible Drop",
+          "description": "Turbo sneezes, shaking 7 collectibles out of its wool. Picking up a collectible restores 6% HP.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-turbo-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-019-dreaple-basic",
+      "source_number": "019",
+      "aniimo": "Dreaple",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/019/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "Support",
+      "overview": "Their fur that has absorbed dream energy presents a mesmerizing illusion of colors. When the fur is used as a pillow, Pathfinders sink into sweet dreams.",
+      "displayed_total_attributes": 520,
+      "displayed_stats": {
+        "HP": 100,
+        "BREAK": 50,
+        "ATK": 110,
+        "M_DEF": 103,
+        "P_DEF": 77,
+        "REGEN": 80
+      },
+      "habitats_raw": "",
+      "home_abilities_raw": "33\n\nPathfinding\n\nFly Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Counting Sheep",
+          "description": "Every 10s, the next skill applies 1 stack of [Drowsiness] to the target. At 3 stacks, the target enters [Nightmare] for 20s. Targets in [Nightmare] have their Dark Resistance reduced by 27% and cannot move or cast skills for 3s. Taking damage removes the control effect."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Nimbi Attack",
+          "description": "Summons a Nimbi that follows the caster, damaging targets in its path and applying 1 stack of [Drowsiness]. When hitting the caster, the Nimbi charges back toward the target.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Nightmare Devourer",
+          "description": "Restores 5% HP to this Aniimo and nearby allies, then absorbs [Nightmare] from nearby targets. Each absorbed [Nightmare] status increases healing by 2%, up to 3 stacks.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Hypnotic Cloud Shot",
+          "description": "Fires a Hypnotic Cloud Shot at the target. After it explodes, it deals damage to targets in the area and applies 1 stack of Drowsiness.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Dream Blast",
+          "description": "Deals damage to targets in range and applies 2 stacks of [Drowsiness]. Increases the whole team’s Dark damage by 20% for 30s.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 84,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "cross_source_element_match": null,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-020-hummin-basic",
+      "source_number": "020",
+      "aniimo": "Hummin",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/020/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "BREAK",
+      "overview": "They live on the grassland in groups, they like burrowing for nutrients, and they love singing off-key together!",
+      "displayed_total_attributes": 467,
+      "displayed_stats": {
+        "HP": 94,
+        "BREAK": 80,
+        "ATK": 68,
+        "M_DEF": 94,
+        "P_DEF": 71,
+        "REGEN": 60
+      },
+      "habitats_raw": "Nimbus FieldsThe MistwoodsThe Argent StraitForest of Falling StarsBlitzwood",
+      "home_abilities_raw": "1",
+      "mobility": {
+        "name": "Dig In",
+        "description": "Roots firmly into the ground."
+      },
+      "traits": [
+        {
+          "name": "Energized",
+          "description": "For every 1,000 max HP, increases BREAK damage by 2%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Gravel Tackle",
+          "description": "Rams into the target with its body, dealing Earth damage.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Euphoric Sonic Blast",
+          "description": "Lets out a special scream, dealing damage to enemies in a frontal cone and restoring 10 energy.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Plant Charge",
+          "description": "Rams into the target with the body.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of grass to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-hummin-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": null,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    }
+  ]
+}
