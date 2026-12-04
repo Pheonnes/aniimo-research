@@ -40,7 +40,7 @@ The alignment update was committed to `main` in commit `c1197d3737106eb6ae64fab0
 - Push-triggered runs 1, 2, 3, 5, 6 and 10 completed successfully.
 - An earlier push-triggered run 4 failed from a non-fast-forward state push; the rebase-before-push safeguard was added and later tested successfully.
 - Run 11 is the confirmed scheduled execution and completed successfully.
-- Run 12 was queued by the workflow-alignment commit at the time of this report update; its final result is not assumed here.
+- [Run 12](https://github.com/Pheonnes/aniimo-research/actions/runs/47267292908) was triggered by the workflow-alignment push and completed successfully at 2026-12-04 04:32:18 UTC. It is a push event, not a scheduled run.
 
 ## Source coverage baseline
 
