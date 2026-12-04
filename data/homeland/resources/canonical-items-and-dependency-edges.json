@@ -11,17 +11,17 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 234,
+    "canonical_items": 237,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 164,
-    "total_formulas": 178,
-    "total_input_edges": 321,
-    "total_output_edges": 178,
-    "normalized_downstream_formulas": 164,
+    "downstream_facility_formulas": 167,
+    "total_formulas": 181,
+    "total_input_edges": 324,
+    "total_output_edges": 181,
+    "normalized_downstream_formulas": 167,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 17,
     "bouncy_brew_keg_formulas": 20,
@@ -32,7 +32,8 @@
     "blazing_stove_formulas": 21,
     "chimney_kiln_formulas": 4,
     "woodworking_bench_formulas": 4,
-    "joy_wheel_loom_formulas": 7
+    "joy_wheel_loom_formulas": 7,
+    "aniipod_maker_formulas": 3
   },
   "sources": [
     {
@@ -2272,6 +2273,42 @@
       ],
       "aliases": [],
       "notes": []
+    },
+    {
+      "item_id": "item-aniipod",
+      "canonical_name": "Aniipod",
+      "item_type": "capture_device",
+      "known_acquisition_routes": [
+        "Aniipod Maker"
+      ],
+      "aliases": [],
+      "notes": [
+        "Capture utility item; no Co-op Store sale value listed."
+      ]
+    },
+    {
+      "item_id": "item-aniipod-pro",
+      "canonical_name": "Aniipod Pro",
+      "item_type": "capture_device",
+      "known_acquisition_routes": [
+        "Aniipod Maker"
+      ],
+      "aliases": [],
+      "notes": [
+        "Capture utility item; no Co-op Store sale value listed."
+      ]
+    },
+    {
+      "item_id": "item-aniipod-mega",
+      "canonical_name": "Aniipod Mega",
+      "item_type": "capture_device",
+      "known_acquisition_routes": [
+        "Aniipod Maker"
+      ],
+      "aliases": [],
+      "notes": [
+        "Capture utility item; no Co-op Store sale value listed."
+      ]
     }
   ],
   "resource_formula_links": [
@@ -5925,6 +5962,75 @@
       "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
       "source_section": "Complete recipe catalogue",
       "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+    },
+    {
+      "formula_id": "aniipod-maker-aniipod",
+      "facility_id": "aniipod-maker",
+      "output_item_id": "item-aniipod",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 1800,
+      "required_ability": "Lightning",
+      "required_ability_level": 1,
+      "facility_level": 1,
+      "rv_unlock": 3,
+      "facility_tier": "Lv1 / RV3",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 1800,
+        "at_120_percent_seconds": 1500,
+        "timer_status": "source-reported/modelled; fixed across all three recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/aniipod-maker.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+    },
+    {
+      "formula_id": "aniipod-maker-aniipod-pro",
+      "facility_id": "aniipod-maker",
+      "output_item_id": "item-aniipod-pro",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 2250,
+      "required_ability": "Lightning",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 6,
+      "facility_tier": "Lv2 / RV6",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 1800,
+        "at_120_percent_seconds": 1500,
+        "timer_status": "source-reported/modelled; fixed across all three recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/aniipod-maker.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+    },
+    {
+      "formula_id": "aniipod-maker-aniipod-mega",
+      "facility_id": "aniipod-maker",
+      "output_item_id": "item-aniipod-mega",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 2700,
+      "required_ability": "Lightning",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 9,
+      "facility_tier": "Lv3 / RV9",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 1800,
+        "at_120_percent_seconds": 1500,
+        "timer_status": "source-reported/modelled; fixed across all three recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/aniipod-maker.md",
+      "source_section": "Complete recipe catalogue",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
     }
   ],
   "input_edges": [
@@ -8174,6 +8280,27 @@
       "quantity": 1,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_item_id": "item-rock",
+      "to_formula_id": "aniipod-maker-aniipod",
+      "quantity": 12,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/aniipod-maker.md"
+    },
+    {
+      "from_item_id": "item-clay",
+      "to_formula_id": "aniipod-maker-aniipod-pro",
+      "quantity": 10,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/aniipod-maker.md"
+    },
+    {
+      "from_item_id": "item-shell",
+      "to_formula_id": "aniipod-maker-aniipod-mega",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/aniipod-maker.md"
     }
   ],
   "output_edges": [
@@ -9422,6 +9549,27 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/joy-wheel-loom.md"
+    },
+    {
+      "from_formula_id": "aniipod-maker-aniipod",
+      "to_item_id": "item-aniipod",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/aniipod-maker.md"
+    },
+    {
+      "from_formula_id": "aniipod-maker-aniipod-pro",
+      "to_item_id": "item-aniipod-pro",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/aniipod-maker.md"
+    },
+    {
+      "from_formula_id": "aniipod-maker-aniipod-mega",
+      "to_item_id": "item-aniipod-mega",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/aniipod-maker.md"
     }
   ],
   "byproduct_rules": [
@@ -9801,6 +9949,9 @@
     "Woodworking Bench: Woodland Wood Block yield, crop cycle, environmental modifiers and hauling constrain upstream supply; theoretical chain time is not an actual RV progression ETA.",
     "Joy Wheel Loom: sale values are source-reported Co-op Store buy-back snapshots; recalculate profitability if prices change.",
     "Joy Wheel Loom: raw input acquisition times for Wool, Palm Bark, Dye and Agave Fiber are separate upstream facility stages; station-only E-mode throughput is not whole-chain throughput.",
-    "Joy Wheel Loom: footprint and Habitability are not listed in the current in-game-checked station record; do not infer."
+    "Joy Wheel Loom: footprint and Habitability are not listed in the current in-game-checked station record; do not infer.",
+    "Aniipod Maker: no Co-op Store sale values are listed; capture devices are utility outputs, not ordinary Home Coin products.",
+    "Aniipod Maker: catch-rate multipliers (base, Pro 1.5×, Mega 2×) are community-guide values, not controlled in-client tests.",
+    "Aniipod Maker: Mine supply and hauling must be modeled as separate upstream stages; Aniipod requires two Rock Mine batches for one Maker batch."
   ]
 }
