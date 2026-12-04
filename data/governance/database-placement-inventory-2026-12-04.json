@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 306,
-      "tree_entries": 361,
+      "blob_files": 308,
+      "tree_entries": 363,
       "directories": 55
     },
     "dropbox": {
@@ -21,12 +21,12 @@
     "application": 11,
     "aniimo-encyclopedia": 68,
     "schema-governance": 8,
-    "data-governance": 2,
+    "data-governance": 3,
     "homeland": 4,
     "progression": 2,
     "worker-eligibility": 15,
     "staffing-calculations": 7,
-    "research-governance": 15,
+    "research-governance": 16,
     "research-operations": 4,
     "game-systems": 3,
     "version-history": 6,
@@ -111,24 +111,6 @@
       "reason": "Repository automation/configuration, not game data."
     },
     {
-      "path": "README.md",
-      "owner": "project-navigation",
-      "type": "repository-entrypoint",
-      "current_path": "README.md",
-      "recommended_path": "README.md",
-      "disposition": "KEEP",
-      "reason": "Top-level route into the project."
-    },
-    {
-      "path": "app/README.md",
-      "owner": "application",
-      "type": "application-ui-or-docs",
-      "current_path": "app/README.md",
-      "recommended_path": "app/README.md",
-      "disposition": "KEEP",
-      "reason": "Application implementation; canonical facts should be imported from data/."
-    },
-    {
       "path": "app/index.html",
       "owner": "application",
       "type": "application-ui-or-docs",
@@ -174,6 +156,15 @@
       "reason": "Application implementation; canonical facts should be imported from data/."
     },
     {
+      "path": "app/README.md",
+      "owner": "application",
+      "type": "application-ui-or-docs",
+      "current_path": "app/README.md",
+      "recommended_path": "app/README.md",
+      "disposition": "KEEP",
+      "reason": "Application implementation; canonical facts should be imported from data/."
+    },
+    {
       "path": "app/recipe-planner.html",
       "owner": "application",
       "type": "application-ui-or-docs",
@@ -190,15 +181,6 @@
       "recommended_path": "app/roster.html",
       "disposition": "KEEP",
       "reason": "Application implementation; canonical facts should be imported from data/."
-    },
-    {
-      "path": "data/aniimo/README.md",
-      "owner": "aniimo-encyclopedia",
-      "type": "directory-guide",
-      "current_path": "data/aniimo/README.md",
-      "recommended_path": "data/aniimo/README.md",
-      "disposition": "KEEP",
-      "reason": "Data navigation."
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-001-010.json",
@@ -327,6 +309,15 @@
       "reason": "Source captures should be separate from normalized canonical form catalogue."
     },
     {
+      "path": "data/aniimo/README.md",
+      "owner": "aniimo-encyclopedia",
+      "type": "directory-guide",
+      "current_path": "data/aniimo/README.md",
+      "recommended_path": "data/aniimo/README.md",
+      "disposition": "KEEP",
+      "reason": "Data navigation."
+    },
+    {
       "path": "data/aniimo/roster/official-wiki-index-entries-2026-12-03.json",
       "owner": "aniimo-encyclopedia",
       "type": "source-index-or-census",
@@ -426,13 +417,13 @@
       "reason": "Structured skill/trait definitions."
     },
     {
-      "path": "data/homeland/README.md",
+      "path": "data/governance/database-placement-inventory-2026-12-04.json",
       "owner": "data-governance",
-      "type": "directory-guide",
-      "current_path": "data/homeland/README.md",
-      "recommended_path": "data/homeland/README.md",
+      "type": "machine-readable-placement-inventory",
+      "current_path": "data/governance/database-placement-inventory-2026-12-04.json",
+      "recommended_path": "data/governance/database-placement-inventory-2026-12-04.json",
       "disposition": "KEEP",
-      "reason": "Structured-data navigation."
+      "reason": "Path-by-path repository and Dropbox ownership inventory; governance metadata, not game data."
     },
     {
       "path": "data/homeland/dataset-registry.json",
@@ -460,6 +451,15 @@
       "recommended_path": "data/homeland/facilities/facility-navigation-registry.json",
       "disposition": "KEEP",
       "reason": "Facility identity/navigation or documentation coverage, not numeric facility mechanics."
+    },
+    {
+      "path": "data/homeland/README.md",
+      "owner": "data-governance",
+      "type": "directory-guide",
+      "current_path": "data/homeland/README.md",
+      "recommended_path": "data/homeland/README.md",
+      "disposition": "KEEP",
+      "reason": "Structured-data navigation."
     },
     {
       "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
@@ -750,15 +750,6 @@
       "reason": "Patch/season impact facts."
     },
     {
-      "path": "docs/aniimo/README.md",
-      "owner": "aniimo-encyclopedia",
-      "type": "domain-document",
-      "current_path": "docs/aniimo/README.md",
-      "recommended_path": "docs/aniimo/README.md",
-      "disposition": "KEEP",
-      "reason": ""
-    },
-    {
       "path": "docs/aniimo/abilities-traits/README.md",
       "owner": "aniimo-encyclopedia",
       "type": "skill-trait-reference",
@@ -804,15 +795,6 @@
       "reason": ""
     },
     {
-      "path": "docs/aniimo/evolution-growth/README.md",
-      "owner": "aniimo-encyclopedia",
-      "type": "evolution-route-reference",
-      "current_path": "docs/aniimo/evolution-growth/README.md",
-      "recommended_path": "docs/aniimo/evolution-growth/README.md",
-      "disposition": "KEEP",
-      "reason": "Evolution and form-change requirements."
-    },
-    {
       "path": "docs/aniimo/evolution-growth/base-form-evolution-requirements-register.md",
       "owner": "aniimo-encyclopedia",
       "type": "evolution-route-reference",
@@ -836,6 +818,15 @@
       "type": "evolution-route-reference",
       "current_path": "docs/aniimo/evolution-growth/prismana-form-change-system.md",
       "recommended_path": "docs/aniimo/evolution-growth/prismana-form-change-system.md",
+      "disposition": "KEEP",
+      "reason": "Evolution and form-change requirements."
+    },
+    {
+      "path": "docs/aniimo/evolution-growth/README.md",
+      "owner": "aniimo-encyclopedia",
+      "type": "evolution-route-reference",
+      "current_path": "docs/aniimo/evolution-growth/README.md",
+      "recommended_path": "docs/aniimo/evolution-growth/README.md",
       "disposition": "KEEP",
       "reason": "Evolution and form-change requirements."
     },
@@ -867,6 +858,15 @@
       "reason": "Legacy pointers intentionally route to canonical held-item catalogue."
     },
     {
+      "path": "docs/aniimo/README.md",
+      "owner": "aniimo-encyclopedia",
+      "type": "domain-document",
+      "current_path": "docs/aniimo/README.md",
+      "recommended_path": "docs/aniimo/README.md",
+      "disposition": "KEEP",
+      "reason": ""
+    },
+    {
       "path": "docs/aniimo/reconciliation/2026-12-02-roster-and-skill-count-conflicts.md",
       "owner": "aniimo-encyclopedia",
       "type": "reconciliation-audit",
@@ -883,15 +883,6 @@
       "recommended_path": "docs/aniimo/roster-census.md",
       "disposition": "KEEP",
       "reason": ""
-    },
-    {
-      "path": "docs/aniimo/species-forms/README.md",
-      "owner": "aniimo-encyclopedia",
-      "type": "form-identity-or-census-reference",
-      "current_path": "docs/aniimo/species-forms/README.md",
-      "recommended_path": "docs/aniimo/species-forms/README.md",
-      "disposition": "KEEP",
-      "reason": "Species/form identity and census reference."
     },
     {
       "path": "docs/aniimo/species-forms/aniimoplay-aniidex-live-browser-audit-2026-12-03.md",
@@ -1191,6 +1182,15 @@
       "reason": "Species/form identity and census reference."
     },
     {
+      "path": "docs/aniimo/species-forms/README.md",
+      "owner": "aniimo-encyclopedia",
+      "type": "form-identity-or-census-reference",
+      "current_path": "docs/aniimo/species-forms/README.md",
+      "recommended_path": "docs/aniimo/species-forms/README.md",
+      "disposition": "KEEP",
+      "reason": "Species/form identity and census reference."
+    },
+    {
       "path": "docs/aniimo/species-forms/source-native-form-identity-crosswalk.md",
       "owner": "aniimo-encyclopedia",
       "type": "form-identity-or-census-reference",
@@ -1416,6 +1416,15 @@
       "reason": "Project-wide standards, progress, source inventory and filing."
     },
     {
+      "path": "docs/governance/database-placement-audit-2026-12-04.md",
+      "owner": "research-governance",
+      "type": "placement-audit-and-target-filing-map",
+      "current_path": "docs/governance/database-placement-audit-2026-12-04.md",
+      "recommended_path": "docs/governance/database-placement-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Human-readable interpretation of the machine-readable placement inventory."
+    },
+    {
       "path": "docs/governance/gov-001-completion-record-2026-12-02.md",
       "owner": "research-governance",
       "type": "governance-or-audit",
@@ -1488,15 +1497,6 @@
       "reason": "Project-wide standards, progress, source inventory and filing."
     },
     {
-      "path": "docs/homeland/README.md",
-      "owner": "homeland-navigation",
-      "type": "domain-navigation",
-      "current_path": "docs/homeland/README.md",
-      "recommended_path": "docs/homeland/README.md",
-      "disposition": "KEEP",
-      "reason": "Homeland navigation."
-    },
-    {
       "path": "docs/homeland/catalogue-index.md",
       "owner": "homeland-navigation",
       "type": "domain-navigation",
@@ -1513,15 +1513,6 @@
       "recommended_path": "docs/homeland/data-model.md",
       "disposition": "KEEP",
       "reason": "Homeland navigation."
-    },
-    {
-      "path": "docs/homeland/facilities/README.md",
-      "owner": "homeland-facilities",
-      "type": "facility-reference-or-index",
-      "current_path": "docs/homeland/facilities/README.md",
-      "recommended_path": "docs/homeland/facilities/README.md",
-      "disposition": "KEEP",
-      "reason": "Facility overview, subpage, registry or documentation-readiness reference."
     },
     {
       "path": "docs/homeland/facilities/aniipod-maker.md",
@@ -1848,6 +1839,15 @@
       "reason": "Facility overview, subpage, registry or documentation-readiness reference."
     },
     {
+      "path": "docs/homeland/facilities/README.md",
+      "owner": "homeland-facilities",
+      "type": "facility-reference-or-index",
+      "current_path": "docs/homeland/facilities/README.md",
+      "recommended_path": "docs/homeland/facilities/README.md",
+      "disposition": "KEEP",
+      "reason": "Facility overview, subpage, registry or documentation-readiness reference."
+    },
+    {
       "path": "docs/homeland/facilities/registry.md",
       "owner": "homeland-facilities",
       "type": "facility-reference-or-index",
@@ -1981,15 +1981,6 @@
       "recommended_path": "docs/homeland/facilities/woodworking-bench.md",
       "disposition": "KEEP",
       "reason": "Facility overview, subpage, registry or documentation-readiness reference."
-    },
-    {
-      "path": "docs/homeland/foundations/README.md",
-      "owner": "homeland-systems",
-      "type": "system-reference-or-audit",
-      "current_path": "docs/homeland/foundations/README.md",
-      "recommended_path": "docs/homeland/systems/README.md",
-      "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
     },
     {
       "path": "docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md",
@@ -2172,6 +2163,15 @@
       "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
     },
     {
+      "path": "docs/homeland/foundations/README.md",
+      "owner": "homeland-systems",
+      "type": "system-reference-or-audit",
+      "current_path": "docs/homeland/foundations/README.md",
+      "recommended_path": "docs/homeland/systems/README.md",
+      "disposition": "REVIEW_RELOCATE",
+      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+    },
+    {
       "path": "docs/homeland/foundations/recipe-scope-production-economics-integration.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
@@ -2269,6 +2269,15 @@
       "recommended_path": "docs/homeland/systems/work-ability-timing.md",
       "disposition": "REVIEW_RELOCATE",
       "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+    },
+    {
+      "path": "docs/homeland/README.md",
+      "owner": "homeland-navigation",
+      "type": "domain-navigation",
+      "current_path": "docs/homeland/README.md",
+      "recommended_path": "docs/homeland/README.md",
+      "disposition": "KEEP",
+      "reason": "Homeland navigation."
     },
     {
       "path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
@@ -2514,15 +2523,6 @@
       "reason": "RV costs, upgrade gates and explicitly disputed scenarios."
     },
     {
-      "path": "docs/homeland/work-abilities/README.md",
-      "owner": "homeland-staffing",
-      "type": "worker-roster-or-staffing-analysis",
-      "current_path": "docs/homeland/work-abilities/README.md",
-      "recommended_path": "docs/homeland/work-abilities/README.md",
-      "disposition": "KEEP",
-      "reason": "Exact-form eligibility, staffing models and calculation outputs."
-    },
-    {
       "path": "docs/homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md",
       "owner": "homeland-staffing",
       "type": "worker-roster-or-staffing-analysis",
@@ -2577,6 +2577,15 @@
       "reason": "Exact-form eligibility, staffing models and calculation outputs."
     },
     {
+      "path": "docs/homeland/work-abilities/README.md",
+      "owner": "homeland-staffing",
+      "type": "worker-roster-or-staffing-analysis",
+      "current_path": "docs/homeland/work-abilities/README.md",
+      "recommended_path": "docs/homeland/work-abilities/README.md",
+      "disposition": "KEEP",
+      "reason": "Exact-form eligibility, staffing models and calculation outputs."
+    },
+    {
       "path": "docs/homeland/work-abilities/rv-ability-demand-crosswalk-2026-12-04.md",
       "owner": "homeland-staffing",
       "type": "worker-roster-or-staffing-analysis",
@@ -2622,15 +2631,6 @@
       "reason": "Currency, held-item and acquisition economics."
     },
     {
-      "path": "docs/items-economy/held-items/README.md",
-      "owner": "items-economy",
-      "type": "item-economy-reference",
-      "current_path": "docs/items-economy/held-items/README.md",
-      "recommended_path": "docs/items-economy/held-items/README.md",
-      "disposition": "KEEP",
-      "reason": "Currency, held-item and acquisition economics."
-    },
-    {
       "path": "docs/items-economy/held-items/catalogue.md",
       "owner": "items-economy",
       "type": "item-economy-reference",
@@ -2649,13 +2649,13 @@
       "reason": "Currency, held-item and acquisition economics."
     },
     {
-      "path": "docs/progression/README.md",
-      "owner": "player-progression",
-      "type": "progression-reference-or-audit",
-      "current_path": "docs/progression/README.md",
-      "recommended_path": "docs/progression/README.md",
+      "path": "docs/items-economy/held-items/README.md",
+      "owner": "items-economy",
+      "type": "item-economy-reference",
+      "current_path": "docs/items-economy/held-items/README.md",
+      "recommended_path": "docs/items-economy/held-items/README.md",
       "disposition": "KEEP",
-      "reason": "Player progression, quests, challenges and rewards."
+      "reason": "Currency, held-item and acquisition economics."
     },
     {
       "path": "docs/progression/crescent-bay-legendary-badge-requirements-audit-2026-12-03.md",
@@ -2717,6 +2717,15 @@
       "type": "progression-reference-or-audit",
       "current_path": "docs/progression/pathfinder-challenges.md",
       "recommended_path": "docs/progression/pathfinder-challenges.md",
+      "disposition": "KEEP",
+      "reason": "Player progression, quests, challenges and rewards."
+    },
+    {
+      "path": "docs/progression/README.md",
+      "owner": "player-progression",
+      "type": "progression-reference-or-audit",
+      "current_path": "docs/progression/README.md",
+      "recommended_path": "docs/progression/README.md",
       "disposition": "KEEP",
       "reason": "Player progression, quests, challenges and rewards."
     },
@@ -2800,6 +2809,15 @@
       "recommended_path": "docs/version-history/season-1-closure-official-notice-impact-audit-2026-12-03.md",
       "disposition": "KEEP",
       "reason": "Versioned patch and seasonal changes."
+    },
+    {
+      "path": "README.md",
+      "owner": "project-navigation",
+      "type": "repository-entrypoint",
+      "current_path": "README.md",
+      "recommended_path": "README.md",
+      "disposition": "KEEP",
+      "reason": "Top-level route into the project."
     },
     {
       "path": "schemas/homeland-production-graph.schema.json",
@@ -4647,6 +4665,7 @@
     "Source captures and reconciliation evidence remain distinct from normalized canonical records.",
     "Derived calculations are stored separately from source facts and retain input references.",
     "Retired Notion exports remain historical evidence only.",
-    "No file is moved, overwritten or deleted by this inventory."
+    "No file is moved, overwritten or deleted by this inventory.",
+    "The inventory includes its own JSON record and its companion Markdown audit; its GitHub count is 308 files at publication."
   ]
 }
