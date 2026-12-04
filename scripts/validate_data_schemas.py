@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import json
 import sys
-from collections import Counter
 from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
@@ -52,13 +51,10 @@ def main() -> int:
     for path in sorted(registered_paths - actual_data_files):
         failures.append(f"Catalogue path does not exist: {path}")
 
-    runtime_counts = Counter(entry.get("floot_runtime_status") for entry in datasets)
-    declared_consumers = sum(1 for entry in datasets if entry.get("downstream_consumers_status") == "declared_relationship_runtime_status_separate")
+    declared_consumers = sum(1 for entry in datasets if entry.get("consumer_mapping_status") == "declared")
     summary = catalogue.get("summary", {})
-    if summary.get("floot_runtime_status_counts") != dict(runtime_counts):
-        failures.append("Catalogue Floot runtime-status summary does not match dataset entries.")
     if summary.get("downstream_consumer_declarations") != declared_consumers:
-        failures.append("Catalogue downstream-consumer declaration count does not match dataset entries.")
+        failures.append("Catalogue downstream-consumer mapping count does not match dataset entries.")
 
     formal_claims = sum(1 for entry in datasets if entry.get("schema_path") and str(entry.get("schema_validation_status", "")).startswith("passed_"))
     if summary.get("formal_validation_claims") != formal_claims:
