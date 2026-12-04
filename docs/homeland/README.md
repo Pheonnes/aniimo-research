@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Jukebox Dryer — full 14-recipe catalogue](resources/jukebox-dryer-full-catalogue-2026-12-04.md)
+
 - [Pickling Jar — full 12-recipe catalogue](resources/pickling-jar-full-catalogue-2026-12-04.md)
 
 - [Phonolfactory Table — full 16-recipe catalogue](resources/phonolfactory-full-catalogue-2026-12-04.md)
