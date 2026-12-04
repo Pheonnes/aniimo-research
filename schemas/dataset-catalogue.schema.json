@@ -282,7 +282,13 @@
               "not_audited",
               "field_level_provenance_encoded_audit_pending",
               "source_lineage_declared_audit_pending",
-              "metadata_scope_only"
+              "metadata_scope_only",
+              "record_level_required_fields_verified",
+              "file_level_source_metadata_verified_row_level_lineage_pending",
+              "facility_source_paths_and_field_status_verified_field_specific_paths_pending",
+              "formula_and_edge_source_paths_verified_item_identity_lineage_pending",
+              "record_level_source_fields_verified",
+              "derived_inputs_and_method_declared_source_lineage_audit_pending"
             ]
           }
         },
