@@ -32,6 +32,8 @@ This catalogue records exact Aniimo species-form rows by Homeland work-ability l
 
 The 13 AniimoVerse category pages contain **585 species-form ability assignments**, representing **261 unique species-form profiles** across **122 distinct species names**. The deduplicated 261-profile count exactly matches the AniimoVerse staffing guide's 261-profile headline. Aggregate level counts are Lv4 68, Lv3 265 and Lv2 84 and Lv1 168. The older AniimoGuide list has 96: 92 names are shared, 30 occur only in AniimoVerse, and four occur only in AniimoGuide (Cheekie, Malangel, Malevsera, Wavwal). These four remain absent after the unavailable-entry filter was tested on their relevant Ice, Artisanship and Hauling pages. Treat this as an unresolved source-coverage difference, not proof of new or deleted species.
 
+The previously reported 222-pair metadata in the consolidated JSON was a stale partial-batch count. A full recount on 2026-12-03 confirms **261 unique species-form pairs**, matching the 261-profile census and the staffing-guide headline; the field is retired and the row data is unchanged. See [profile metadata reconciliation — 222 vs 261](profile-metadata-reconciliation-2026-12-03.md).
+
 Artisanship and Ice were tested with the unavailable-entry checkbox both off and on; no additional rows appeared. Hauling was captured with the checkbox enabled (108 rows), but a before/after toggle comparison is pending. The remaining ten categories still need this filter test.
 
 ## Canonical exact-form rosters

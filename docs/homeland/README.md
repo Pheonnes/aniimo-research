@@ -16,6 +16,7 @@
 - [Growables and raw materials](foundations/growables-raw-materials.md)
 - [Work ability and timing model](foundations/work-ability-timing.md)
 - [Exact-form work-abilities catalogue](work-abilities/README.md)
+- [Work-ability profile metadata reconciliation — 222 vs 261](work-abilities/profile-metadata-reconciliation-2026-12-03.md)
 - [Economy and logistics model](foundations/economy-logistics.md)
 - [HPF-1 — Production intelligence milestone](foundations/hpf-1-production-intelligence-milestone.md)
 - [HPF-1A — Canonical recipe catalogue and dependency graph](foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
@@ -49,6 +50,7 @@
 - [RV2–22 phased resource-supply upgrade-gate model](foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md)
 - [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — **DISPUTED**
 - [RV 15 upgrade cost report — materials, labor and component pricing](rv-progression/rv15-upgrade-cost-report-2026-12-03.md)
+- [RV upgrade cost ladder RV 1–22 — structured catalogue](rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md)
 
 ## Version changes and source audits
 

@@ -10,7 +10,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 - [Main Story and progression gate reconciliation](docs/progression/main-story-and-progression-gate-reconciliation-2026-12-03.md) establishes the current official November 26 gates (Rainbow of the Ground at Lv.45/Wayfarer II; Whisperwake access after A New Journey at Lv.50/Wayfarer III), flags stale guide thresholds and records the Homeland unlock conflict without guessing.
 
-- [Priority research sweep — 2026-12-03](docs/governance/priority-research-sweep-2026-12-03.md) records the current evidence boundary for post-November-26 Pathfinder levels, Safari requirements/compensation, Crescent Bay Legendary quest mapping, the 265-entry Aniidex count discrepancy, and the nine open Homeland crosswalks. It also flags a mismatch between the consolidated 585-row Homeland JSON's 222-pair metadata and the 261-profile census; the unique-profile metadata must be audited before downstream use.
+- [Priority research sweep — 2026-12-03](docs/governance/priority-research-sweep-2026-12-03.md) records the current evidence boundary for post-November-26 Pathfinder levels, Safari requirements/compensation, Crescent Bay Legendary quest mapping, the 265-entry Aniidex count discrepancy, and the nine open Homeland crosswalks. The consolidated 585-row Homeland JSON's 222-pair metadata has since been audited and corrected: it was a stale partial-batch count, and the full recount confirms 261 unique profiles ([audit record](docs/homeland/work-abilities/profile-metadata-reconciliation-2026-12-03.md)).
 
 ## Weather-system research checkpoint — 2026-12-03
 
@@ -30,6 +30,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Consolidated assignment data: [585-row catalogue](data/homeland/work-abilities/all-assignments-585-2026-12-03.json). Catalogue index: [Homeland work-abilities](docs/homeland/work-abilities/README.md). [13-category census and source reconciliation](docs/homeland/work-abilities/category-census-and-source-reconciliation-2026-12-03.md).
 
 
+- **RV progression ladder structured — 2026-12-03.** All 22 RV levels now have a machine-readable record of Home Coin cost, wood and ore materials, timer, Habitability and title gates, placement/quest prerequisites and rewards: [RV upgrade cost ladder](docs/homeland/rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md) and [JSON](data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json). Derived totals reconcile: 161,042,140 Home Coins, 7,437,738 raw Wood Block and 5,549,550 raw Mineral Sand for RV 2–22. RV 21/22 plate counts remain disputed; RV 15 rewards conflict between the two databases.
 - Overall Aniimo foundation completion: **not yet calibrated**. The former 85% figure is retained as a historical project checkpoint only; it is not a defensible whole-game completion percentage until the foundation inventory and exit criteria are defined. Homeland facility coverage and HPF milestone gates remain separate branch-level measures.
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).

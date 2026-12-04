@@ -1,0 +1,791 @@
+{
+  "record_id": "HWA-RV-UPGRADE-COSTS-1-22-2026-12-03",
+  "title": "RV upgrade cost ladder, RV 1–22",
+  "source": "AniimoTools RV levels, page dated 2026-11-28",
+  "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+  "cross_check_source": {
+    "name": "Aniimo Database RV level records (aniimo.th.gl)",
+    "url": "https://aniimo.th.gl/db/rv_levels/rv_level_15",
+    "agreement": "RV 15 cost, materials, timer, habitability and title match exactly; reward composition differs"
+  },
+  "captured_at": "2026-12-03",
+  "evidence_class": "E3 secondary database; not client-verified",
+  "counting_unit": "one RV upgrade level",
+  "levels_included": 22,
+  "derived_totals": {
+    "home_coins_rv2_to_22": 161042140,
+    "wood_material_units_by_item": {
+      "Wood Block": 1978,
+      "Mineral Sand": 1070,
+      "Rough Lumber": 4910,
+      "Coarse-Sifted Ore": 4200,
+      "Standard Planks": 4050,
+      "Sintered Ore Brick": 2650,
+      "Laminated Beams": 2300,
+      "Refined Ore": 1360,
+      "Densified Timber Component": 2910,
+      "Microcrystalline Ore Plate": 2270
+    },
+    "raw_wood_block_equivalent": 7437738,
+    "raw_mineral_sand_equivalent": 5549550,
+    "note": "E4 derived sums. Material totals count only RV upgrade costs, not facility upgrades. Disputed RV21/RV22 ore plate counts use the four-source 460/1,320 working scenario."
+  },
+  "material_tiers": {
+    "wood": [
+      "Wood Block (RV2–6)",
+      "Rough Lumber (RV7–10)",
+      "Standard Planks (RV11–14)",
+      "Laminated Beams (RV15–18)",
+      "Densified Timber Component (RV19–22)"
+    ],
+    "ore": [
+      "Mineral Sand (RV4–6)",
+      "Coarse-Sifted Ore (RV7–10)",
+      "Sintered Ore Brick (RV11–14)",
+      "Refined Ore (RV15–18)",
+      "Microcrystalline Ore Plate (RV19–22)"
+    ],
+    "recipe_ratio": "8 lower-tier units to 1 next tier, except the top wood and ore tier, which takes 4",
+    "raw_multiplier_by_tier": {
+      "1": 1,
+      "2": 8,
+      "3": 64,
+      "4": 512,
+      "5": 2048
+    }
+  },
+  "disputes": [
+    {
+      "rv": 21,
+      "item": "Microcrystalline Ore Plate",
+      "working_value": 460,
+      "alternates": [
+        3720
+      ],
+      "sources": "Aniiland, AniimoWiki",
+      "record": "docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md"
+    },
+    {
+      "rv": 22,
+      "item": "Microcrystalline Ore Plate",
+      "working_value": 1320,
+      "alternates": [
+        10500,
+        10580
+      ],
+      "sources": "Aniiland, AniimoWiki",
+      "record": "docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md"
+    }
+  ],
+  "gaps": [
+    "Rewards are single-source except RV15, which is two-source and conflicting",
+    "Unlock lists per level are not carried here; see docs/homeland/foundations/rv-progression-modules.md",
+    "No live-client verification of any level",
+    "RV1 is gifted and has no cost or timer"
+  ],
+  "levels": [
+    {
+      "rv": 1,
+      "home_coin_cost": null,
+      "build_time_seconds": null,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": null,
+      "quest_prerequisite": null,
+      "wood": {
+        "item": null,
+        "quantity": 0,
+        "raw_equivalent": null
+      },
+      "ore": {
+        "item": null,
+        "quantity": 0,
+        "raw_equivalent": null
+      },
+      "rewards": {
+        "items": [
+          "Sparkling Crystal ×30",
+          "Aniipod Mega ×10",
+          "Plant Growth Tonic ×10"
+        ],
+        "credits": 100000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": [
+        "RV gifted by Fannie; no cost or timer listed"
+      ]
+    },
+    {
+      "rv": 2,
+      "home_coin_cost": 140,
+      "build_time_seconds": 30,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "4 Farmland",
+      "quest_prerequisite": "The Wondrous RV",
+      "wood": {
+        "item": "Wood Block",
+        "quantity": 3,
+        "raw_equivalent": 3
+      },
+      "ore": {
+        "item": null,
+        "quantity": 0,
+        "raw_equivalent": null
+      },
+      "rewards": {
+        "items": [
+          "Leisurely Everyday ×1",
+          "Aniipod Mega ×10",
+          "Plant Growth Tonic ×10"
+        ],
+        "credits": 100000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 3,
+      "home_coin_cost": 800,
+      "build_time_seconds": 300,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "6 Farmland, 3 Woodland",
+      "quest_prerequisite": "Together with Aniimo",
+      "wood": {
+        "item": "Wood Block",
+        "quantity": 25,
+        "raw_equivalent": 25
+      },
+      "ore": {
+        "item": null,
+        "quantity": 0,
+        "raw_equivalent": null
+      },
+      "rewards": {
+        "items": [
+          "Sparkling Crystal ×40",
+          "Modification Toolkit ×1",
+          "Aniipod Mega ×10",
+          "Plant Growth Tonic ×20",
+          "Energizing Work Meal ×10"
+        ],
+        "credits": 100000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 4,
+      "home_coin_cost": 2900,
+      "build_time_seconds": 900,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "8 Farmland, 4 Woodland, 2 Mines",
+      "quest_prerequisite": "Richer Yields",
+      "wood": {
+        "item": "Wood Block",
+        "quantity": 100,
+        "raw_equivalent": 100
+      },
+      "ore": {
+        "item": "Mineral Sand",
+        "quantity": 120,
+        "raw_equivalent": 120
+      },
+      "rewards": {
+        "items": [
+          "Leisurely Moment ×1",
+          "Modification Toolkit ×1",
+          "Aniipod Mega ×15",
+          "Plant Growth Tonic ×20",
+          "Energizing Work Meal ×10"
+        ],
+        "credits": 100000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 5,
+      "home_coin_cost": 7300,
+      "build_time_seconds": 2700,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "10 Farmland, 5 Woodland, 1 Well",
+      "quest_prerequisite": "New Recipes",
+      "wood": {
+        "item": "Wood Block",
+        "quantity": 550,
+        "raw_equivalent": 550
+      },
+      "ore": {
+        "item": "Mineral Sand",
+        "quantity": 250,
+        "raw_equivalent": 250
+      },
+      "rewards": {
+        "items": [
+          "Sparkling Crystal ×50",
+          "Modification Toolkit ×1",
+          "Aniipod Mega ×15",
+          "Plant Growth Tonic ×20",
+          "Energizing Work Meal ×10"
+        ],
+        "credits": 100000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 6,
+      "home_coin_cost": 32000,
+      "build_time_seconds": 5400,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "12 Farmland, 6 Woodland, 3 Mines",
+      "quest_prerequisite": "Time to Explore: Part 1",
+      "wood": {
+        "item": "Wood Block",
+        "quantity": 1300,
+        "raw_equivalent": 1300
+      },
+      "ore": {
+        "item": "Mineral Sand",
+        "quantity": 700,
+        "raw_equivalent": 700
+      },
+      "rewards": {
+        "items": [
+          "Leisurely Finds ×1",
+          "Modification Toolkit ×1",
+          "Aniipod Mega ×20",
+          "Plant Growth Tonic ×30",
+          "Energizing Work Meal ×15"
+        ],
+        "credits": 200000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 7,
+      "home_coin_cost": 69000,
+      "build_time_seconds": 7200,
+      "habitability_required": null,
+      "title_gate": "Student III",
+      "placement_prerequisites": "14 Farmland, 7 Woodland",
+      "quest_prerequisite": "Environmental Control System: Part 1",
+      "wood": {
+        "item": "Rough Lumber",
+        "quantity": 290,
+        "raw_equivalent": 2320
+      },
+      "ore": {
+        "item": "Coarse-Sifted Ore",
+        "quantity": 360,
+        "raw_equivalent": 2880
+      },
+      "rewards": {
+        "items": [
+          "Sparkling Crystal ×60",
+          "Modification Toolkit ×1",
+          "Aniipod Mega ×20",
+          "Plant Growth Tonic ×30",
+          "Energizing Work Meal ×15"
+        ],
+        "credits": 200000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 8,
+      "home_coin_cost": 180000,
+      "build_time_seconds": 9000,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "16 Farmland, 8 Woodland, 4 Mines",
+      "quest_prerequisite": "Dream Cottage: Part 1",
+      "wood": {
+        "item": "Rough Lumber",
+        "quantity": 1100,
+        "raw_equivalent": 8800
+      },
+      "ore": {
+        "item": "Coarse-Sifted Ore",
+        "quantity": 640,
+        "raw_equivalent": 5120
+      },
+      "rewards": {
+        "items": [
+          "Easy Tempo ×1",
+          "Dream Spark ×1",
+          "Wishstar ×200",
+          "Plant Growth Tonic ×30",
+          "Energizing Work Meal ×15"
+        ],
+        "credits": 200000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 9,
+      "home_coin_cost": 260000,
+      "build_time_seconds": 10800,
+      "habitability_required": null,
+      "title_gate": null,
+      "placement_prerequisites": "18 Farmland, 9 Woodland, 2 Wells",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Rough Lumber",
+        "quantity": 1520,
+        "raw_equivalent": 12160
+      },
+      "ore": {
+        "item": "Coarse-Sifted Ore",
+        "quantity": 800,
+        "raw_equivalent": 6400
+      },
+      "rewards": {
+        "items": [
+          "Sparkling Crystal ×60",
+          "Modification Toolkit ×2",
+          "Wishstar ×200",
+          "Plant Growth Tonic ×30",
+          "Energizing Work Meal ×15"
+        ],
+        "credits": 200000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 10,
+      "home_coin_cost": 510000,
+      "build_time_seconds": 12600,
+      "habitability_required": 13000,
+      "title_gate": null,
+      "placement_prerequisites": "20 Farmland, 10 Woodland, 5 Mines",
+      "quest_prerequisite": "Dream Cottage: Part 2",
+      "wood": {
+        "item": "Rough Lumber",
+        "quantity": 2000,
+        "raw_equivalent": 16000
+      },
+      "ore": {
+        "item": "Coarse-Sifted Ore",
+        "quantity": 2400,
+        "raw_equivalent": 19200
+      },
+      "rewards": {
+        "items": [
+          "Prismana Fenmane Egg ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×200",
+          "Plant Growth Tonic ×30",
+          "Energizing Work Meal ×15"
+        ],
+        "credits": 200000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 11,
+      "home_coin_cost": 680000,
+      "build_time_seconds": 14400,
+      "habitability_required": 13500,
+      "title_gate": "Wayfarer I",
+      "placement_prerequisites": "22 Farmland, 11 Woodland",
+      "quest_prerequisite": "Festival of Astra",
+      "wood": {
+        "item": "Standard Planks",
+        "quantity": 320,
+        "raw_equivalent": 20480
+      },
+      "ore": {
+        "item": "Sintered Ore Brick",
+        "quantity": 350,
+        "raw_equivalent": 22400
+      },
+      "rewards": {
+        "items": [
+          "Leisurely Rhythm ×1",
+          "Dream Spark ×1",
+          "Wishstar ×500",
+          "Plant Growth Tonic ×40",
+          "Energizing Work Meal ×20"
+        ],
+        "credits": 300000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 12,
+      "home_coin_cost": 1060000,
+      "build_time_seconds": 16200,
+      "habitability_required": 14000,
+      "title_gate": null,
+      "placement_prerequisites": "24 Farmland, 12 Woodland, 6 Mines",
+      "quest_prerequisite": "Facilities, Orders, and Life: Part 1",
+      "wood": {
+        "item": "Standard Planks",
+        "quantity": 910,
+        "raw_equivalent": 58240
+      },
+      "ore": {
+        "item": "Sintered Ore Brick",
+        "quantity": 480,
+        "raw_equivalent": 30720
+      },
+      "rewards": {
+        "items": [
+          "Sparkling Crystal ×60",
+          "Modification Toolkit ×2",
+          "Wishstar ×500",
+          "Plant Growth Tonic ×40",
+          "Energizing Work Meal ×20"
+        ],
+        "credits": 300000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 13,
+      "home_coin_cost": 1930000,
+      "build_time_seconds": 18000,
+      "habitability_required": 14500,
+      "title_gate": null,
+      "placement_prerequisites": "26 Farmland, 13 Woodland",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Standard Planks",
+        "quantity": 1230,
+        "raw_equivalent": 78720
+      },
+      "ore": {
+        "item": "Sintered Ore Brick",
+        "quantity": 760,
+        "raw_equivalent": 48640
+      },
+      "rewards": {
+        "items": [
+          "Leisurely Tale ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×500",
+          "Plant Growth Tonic ×40",
+          "Energizing Work Meal ×20"
+        ],
+        "credits": 300000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 14,
+      "home_coin_cost": 2620000,
+      "build_time_seconds": 21600,
+      "habitability_required": 15000,
+      "title_gate": null,
+      "placement_prerequisites": "28 Farmland, 14 Woodland, 7 Mines",
+      "quest_prerequisite": "Facilities, Orders, and Life: Part 2",
+      "wood": {
+        "item": "Standard Planks",
+        "quantity": 1590,
+        "raw_equivalent": 101760
+      },
+      "ore": {
+        "item": "Sintered Ore Brick",
+        "quantity": 1060,
+        "raw_equivalent": 67840
+      },
+      "rewards": {
+        "items": [
+          "Laid-Back Keepsakes ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×500",
+          "Plant Growth Tonic ×40",
+          "Energizing Work Meal ×20"
+        ],
+        "credits": 300000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 15,
+      "home_coin_cost": 3760000,
+      "build_time_seconds": 25200,
+      "habitability_required": 15500,
+      "title_gate": "Wayfarer II",
+      "placement_prerequisites": "30 Farmland, 15 Woodland",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Laminated Beams",
+        "quantity": 390,
+        "raw_equivalent": 199680
+      },
+      "ore": {
+        "item": "Refined Ore",
+        "quantity": 150,
+        "raw_equivalent": 76800
+      },
+      "rewards": {
+        "items": [
+          "Prismana Egg ×1",
+          "Startrail Sparkle ×1",
+          "Dream Spark ×1",
+          "Wishstar ×500",
+          "Plant Growth Tonic ×40",
+          "Energizing Work Meal ×20"
+        ],
+        "credits": 300000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": [
+        "Reward composition conflicts with Aniimo Database: see reward_source_conflict"
+      ],
+      "reward_source_conflict": {
+        "aniimo_database_th_gl": {
+          "items": [
+            "Prismana Egg",
+            "Startrail Sparkle",
+            "Dream Spark ×500",
+            "Bud Ticket ×40",
+            "Plant Growth Tonic ×20",
+            "Energizing Work Meal"
+          ],
+          "credits": 300000,
+          "url": "https://aniimo.th.gl/db/rv_levels/rv_level_15"
+        },
+        "status": "CONFLICT — composition differs; AniimoTools lists Wishstar ×500 and Dream Spark ×1, Aniimo Database lists Dream Spark ×500 and Bud Ticket ×40. Neither is client-verified."
+      }
+    },
+    {
+      "rv": 16,
+      "home_coin_cost": 4900000,
+      "build_time_seconds": 28800,
+      "habitability_required": 16000,
+      "title_gate": null,
+      "placement_prerequisites": "32 Farmland, 16 Woodland, 8 Mines",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Laminated Beams",
+        "quantity": 480,
+        "raw_equivalent": 245760
+      },
+      "ore": {
+        "item": "Refined Ore",
+        "quantity": 310,
+        "raw_equivalent": 158720
+      },
+      "rewards": {
+        "items": [
+          "Homebuilding Hours ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 17,
+      "home_coin_cost": 8630000,
+      "build_time_seconds": 32400,
+      "habitability_required": 17000,
+      "title_gate": null,
+      "placement_prerequisites": "34 Farmland, 17 Woodland",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Laminated Beams",
+        "quantity": 630,
+        "raw_equivalent": 322560
+      },
+      "ore": {
+        "item": "Refined Ore",
+        "quantity": 380,
+        "raw_equivalent": 194560
+      },
+      "rewards": {
+        "items": [
+          "Star Stream ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 18,
+      "home_coin_cost": 11600000,
+      "build_time_seconds": 36000,
+      "habitability_required": 18000,
+      "title_gate": null,
+      "placement_prerequisites": "36 Farmland, 18 Woodland, 9 Mines",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Laminated Beams",
+        "quantity": 800,
+        "raw_equivalent": 409600
+      },
+      "ore": {
+        "item": "Refined Ore",
+        "quantity": 520,
+        "raw_equivalent": 266240
+      },
+      "rewards": {
+        "items": [
+          "Prismana Egg ×1",
+          "Ultimate ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 19,
+      "home_coin_cost": 17100000,
+      "build_time_seconds": 39600,
+      "habitability_required": 19000,
+      "title_gate": "Wayfarer III",
+      "placement_prerequisites": "38 Farmland, 19 Woodland",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Densified Timber Component",
+        "quantity": 400,
+        "raw_equivalent": 819200
+      },
+      "ore": {
+        "item": "Microcrystalline Ore Plate",
+        "quantity": 220,
+        "raw_equivalent": 450560
+      },
+      "rewards": {
+        "items": [
+          "Farming Expert ×1",
+          "Dream Spark ×1",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 20,
+      "home_coin_cost": 20800000,
+      "build_time_seconds": 43200,
+      "habitability_required": 20000,
+      "title_gate": null,
+      "placement_prerequisites": "40 Farmland, 20 Woodland, 10 Mines",
+      "quest_prerequisite": "Lucky Gift",
+      "wood": {
+        "item": "Densified Timber Component",
+        "quantity": 490,
+        "raw_equivalent": 1003520
+      },
+      "ore": {
+        "item": "Microcrystalline Ore Plate",
+        "quantity": 270,
+        "raw_equivalent": 552960
+      },
+      "rewards": {
+        "items": [
+          "Glow Scooter ×1",
+          "Modification Toolkit ×3",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": []
+    },
+    {
+      "rv": 21,
+      "home_coin_cost": 34300000,
+      "build_time_seconds": 46800,
+      "habitability_required": 22000,
+      "title_gate": "Trailblazer I",
+      "placement_prerequisites": "Placement counts not stated beyond title and quest",
+      "quest_prerequisite": "RV to the Future",
+      "wood": {
+        "item": "Densified Timber Component",
+        "quantity": 830,
+        "raw_equivalent": 1699840
+      },
+      "ore": {
+        "item": "Microcrystalline Ore Plate",
+        "quantity": 460,
+        "raw_equivalent": 942080
+      },
+      "rewards": {
+        "items": [
+          "Farming King ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": [
+        "Microcrystalline Ore Plate quantity disputed: 3,720 in Aniiland/AniimoWiki cluster"
+      ]
+    },
+    {
+      "rv": 22,
+      "home_coin_cost": 52600000,
+      "build_time_seconds": 50400,
+      "habitability_required": 24000,
+      "title_gate": null,
+      "placement_prerequisites": "40 Lv.8 Farmland, 4 Wells",
+      "quest_prerequisite": null,
+      "wood": {
+        "item": "Densified Timber Component",
+        "quantity": 1190,
+        "raw_equivalent": 2437120
+      },
+      "ore": {
+        "item": "Microcrystalline Ore Plate",
+        "quantity": 1320,
+        "raw_equivalent": 2703360
+      },
+      "rewards": {
+        "items": [
+          "Prismana Egg ×1",
+          "Modification Toolkit ×2",
+          "Wishstar ×1,000",
+          "Plant Growth Tonic ×50",
+          "Energizing Work Meal ×25"
+        ],
+        "credits": 400000,
+        "source": "AniimoTools RV levels, 28 Nov 2026"
+      },
+      "flags": [
+        "Microcrystalline Ore Plate quantity disputed: 10,500 (Aniiland) / 10,580 (AniimoWiki)"
+      ]
+    }
+  ]
+}

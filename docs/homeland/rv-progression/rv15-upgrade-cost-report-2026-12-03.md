@@ -35,7 +35,7 @@ Two sources agree on every headline number for this level. The project's open RV
 - Higher functional-facility placement allowance and a higher order limit.
 - New Home Shop and Furniture Procurement stock, including more advanced production facilities.
 
-**One-time rewards** (single source, E3): Prismana Egg ×1, Startrail Sparkle, Dream Spark ×500, Bud Ticket ×40, Plant Growth Tonic ×20, Energizing Work Meal, and **300,000 Credits**. Credits are a separate currency from Home Coins and are not netted against the upgrade fee here.
+**One-time rewards** (two sources, composition conflicts — see §7): Prismana Egg ×1, Startrail Sparkle ×1, Wishstar ×500, Dream Spark ×1, Plant Growth Tonic ×40, Energizing Work Meal ×20, and **300,000 Credits** per AniimoTools. Aniimo Database instead lists Dream Spark ×500, Bud Ticket ×40 and Plant Growth Tonic ×20 with no Wishstar. Credits are a separate currency from Home Coins and are not netted against the upgrade fee here.
 
 ## 3. Material requirements
 
@@ -95,7 +95,7 @@ If both facilities are charged entirely to this upgrade, total Home Coin outlay 
 
 ### 4.3 Value of the reward package
 
-The 300,000 Credits, 500 Dream Sparks, 40 Bud Tickets, 20 Plant Growth Tonics, one Energizing Work Meal, one Prismana Egg and one Startrail Sparkle are not convertible to Home Coins at a verified rate, so no net-cost figure is claimed. The 300,000 Credits are the only directly quantified item and they belong to a different currency ([Aniimo Database RV 15](https://aniimo.th.gl/db/rv_levels/rv_level_15)).
+The reward package is not convertible to Home Coins at a verified rate, so no net-cost figure is claimed. The two databases also disagree on composition: AniimoTools lists Wishstar ×500, Dream Spark ×1 and Plant Growth Tonic ×40, while Aniimo Database lists Dream Spark ×500, Bud Ticket ×40 and Plant Growth Tonic ×20 ([AniimoTools RV levels](https://aniimotools.dev/systems/homeland/rv-levels/); [Aniimo Database RV 15](https://aniimo.th.gl/db/rv_levels/rv_level_15)). The 300,000 Credits, which both agree on and which belong to a different currency, are the only directly quantified item. AniimoTools' Wishstar and Credits columns are consistent across every level, which suggests the Aniimo Database row shifted Wishstar into the Dream Spark field, but that is a hypothesis rather than a resolution.
 
 ## 5. Labor estimates
 
@@ -167,7 +167,7 @@ These are floors under continuous operation, all conditions met, no hauling or s
 - **Two-source agreement, not client verification.** Aniimo Database and AniimoTools agree on 3,760,000 / 390 / 150 / 7 h / 15,500 / Wayfarer II. Neither is official developer documentation; a live RV 15 upgrade panel has not been captured.
 - **Unlock list differs by source.** The project's existing [RV progression and modules](../foundations/rv-progression-modules.md) table records only Plant Research Lv.4 for RV 15, while Aniimo Database also lists Resource Detector Lv.6 and the order-limit and placement increases. The repo table treats RV 11–22 unlock rows as incomplete rather than wrong.
 - **Placement prerequisites are single-source.** The requirement for 30 Farmland and 15 Woodland at RV 15 comes from the AniimoVerse-derived phased model, not from the two RV cost databases, which list only Habitability and title.
-- **Reward package is single-source.** Credits, Dream Sparks, Bud Tickets, tonics and the egg come from one database record.
+- **Reward package conflicts.** AniimoTools and Aniimo Database agree on the 300,000 Credits and the Prismana Egg but differ on Wishstar, Dream Spark, Bud Ticket and Plant Growth Tonic quantities. Neither is client-verified; the structured ladder carries both versions.
 - **Labor figures are derived.** Batch counts, machine-hours and supply hours are E4 calculations from recipe and facility data; they assume no starting stock, no purchases and no downtime.
 - **Out of scope here:** RV 21/RV 22 Microcrystalline Ore Plate conflict (see [dispute record](unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md)). RV 15 uses Refined Ore and is unaffected.
 

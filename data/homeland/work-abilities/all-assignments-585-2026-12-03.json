@@ -4,7 +4,26 @@
   "captured_at": "2026-12-03",
   "counting_unit": "one exact species-form-work-ability-level assignment per row",
   "assignment_count": 585,
-  "unique_species_form_pairs_in_partial_batch": 222,
+  "unique_species_form_pairs": 261,
+  "unique_species_form_pairs_partial_batch_historical": 222,
+  "partial_batch_metadata_status": {
+    "state": "RETIRED",
+    "reason": "222 was an interim count recorded while the 13-category capture was incomplete. The full 585-row recount yields 261 unique species-form pairs, exactly matching the 261-profile census and the AniimoVerse staffing-guide headline.",
+    "audited_at": "2026-12-03",
+    "verification_record": "docs/homeland/work-abilities/profile-metadata-reconciliation-2026-12-03.md",
+    "arithmetic": {
+      "rows": 585,
+      "unique_pairs": 261,
+      "unique_species": 122,
+      "levels": {
+        "1": 168,
+        "2": 84,
+        "3": 265,
+        "4": 68
+      },
+      "level_sum": 585
+    }
+  },
   "expected_total_categories": 13,
   "included_categories": [
     "Artisanship",
