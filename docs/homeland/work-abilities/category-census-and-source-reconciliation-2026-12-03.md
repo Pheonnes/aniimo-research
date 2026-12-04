@@ -64,8 +64,7 @@ Most AniimoVerse category captures observed the "Include unavailable entries" ch
 ## Next gates
 
 1. Preserve the verified aggregate level totals (Lv4 68, Lv3 265, Lv2 84, Lv1 168) in downstream summaries.
-2. Complete exact species-form-level joins for Artisanship, Dark, Earth, Grass, Hauling, Ice, Leisure, Light, Lightning, Water and Wind.
+2. Complete exact species-form-level joins for Dark, Earth, Grass, Hauling, Ice, Light, Lightning, Water and Wind.
 3. Test "Include unavailable entries" on every category and record whether totals change.
-4. Store each category's exact rows as structured JSON and preserve source-native values alongside normalized keys.
-5. Verify disputed or variant labels and work levels against current client data.
+4. Verify disputed or variant labels and work levels against current client data.
 
