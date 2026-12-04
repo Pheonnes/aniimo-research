@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cross-Platform Database Placement Inventory",
+  "type": "object",
+  "required": [
+    "snapshot_date",
+    "source_systems",
+    "github_records",
+    "dropbox_records",
+    "global_rules"
+  ],
+  "properties": {
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "source_systems": {
+      "type": "array"
+    },
+    "github_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "owner",
+          "type",
+          "current_path",
+          "recommended_path",
+          "disposition",
+          "reason"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "current_path": {
+            "type": "string"
+          },
+          "recommended_path": {
+            "type": "string"
+          },
+          "disposition": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "dropbox_records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "file_id",
+          "owner",
+          "type",
+          "current_path",
+          "recommended_path",
+          "disposition",
+          "reason"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "file_id": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "current_path": {
+            "type": "string"
+          },
+          "recommended_path": {
+            "type": "string"
+          },
+          "disposition": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "global_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
