@@ -110,6 +110,71 @@ def main() -> int:
             for row in graph["formulas"]),
         "Production formula contains an unknown facility or output item ID.",
     )
+    # Supporting Homeland operating datasets join to the canonical facility,
+    # item and formula identities; they do not own duplicate identities.
+    opiest = load("data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json")
+    opiest_items = opiest.get("named_item_examples", [])
+    opiest_facilities = opiest.get("facility_crosswalk", [])
+    require(len(opiest_items) == opiest.get("counts", {}).get("named_item_examples"),
+            "OPIEST named-item example count does not match summary.")
+    require(sum(1 for row in opiest_items if row.get("match_status") == "exact_canonical_name_match")
+            == opiest.get("counts", {}).get("exact_item_matches"),
+            "OPIEST exact item-match count does not match summary.")
+    require(all(row.get("item_id") in item_ids for row in opiest_items
+                if row.get("match_status") == "exact_canonical_name_match"),
+            "OPIEST exact item match contains an unknown canonical item ID.")
+    require(all(row.get("item_id") is None for row in opiest_items
+                if row.get("match_status") != "exact_canonical_name_match"),
+            "Unmatched OPIEST item names must retain null item_id.")
+    require(all(row.get("canonical_id") in nav_ids for row in opiest_facilities),
+            "OPIEST facility crosswalk contains an unknown canonical facility ID.")
+    require(len(opiest_facilities) == opiest.get("counts", {}).get("canonical_facility_matches"),
+            "OPIEST canonical facility-match count does not match summary.")
+
+    constraints = load("data/homeland/facilities/facility-operating-constraints.json")
+    supported = set(constraints["electric_mode"].get("supported_facility_ids", []))
+    unsupported = set(constraints["electric_mode"].get("unsupported_facility_ids", []))
+    require(supported | unsupported == nav_ids and not (supported & unsupported),
+            "Facility operating constraints Electric-mode facility sets do not match the facility registry.")
+    formula_ref_ids = formula_ids | {row["formula_id"] for row in graph["resource_formula_links"]}
+    constraint_formula_ids = {
+        formula_id
+        for row in constraints.get("formula_environment_gates", [])
+        for formula_id in row.get("formula_ids", [])
+    }
+    require(constraint_formula_ids <= formula_ref_ids,
+            "Facility operating constraints contain formula IDs that do not resolve to canonical formulas/resource links.")
+
+    resource_models = load("data/homeland/facilities/resource-production-operating-models.json")
+    model_facilities = resource_models.get("facilities", [])
+    require(len(model_facilities) == 4 and all(row.get("facility_id") in nav_ids for row in model_facilities),
+            "Resource production operating models must cover four registered facilities.")
+    source_catalogue = load("data/homeland/resources/resource-production-source-catalogue.json")
+    source_formula_ids = {
+        row.get("formula_id") or row.get("output_id")
+        for group in source_catalogue.get("catalogue", {}).values()
+        for row in group.get("records", [])
+    }
+    valid_formula_refs = formula_ref_ids | source_formula_ids
+
+    def collect_formula_refs(value, key=None):
+        found = set()
+        if isinstance(value, dict):
+            for child_key, child in value.items():
+                if child_key == "formula_id" and isinstance(child, str):
+                    found.add(child)
+                elif child_key in ("formula_ids", "source_record_ids") and isinstance(child, list):
+                    found.update(item for item in child if isinstance(item, str))
+                found.update(collect_formula_refs(child, child_key))
+        elif isinstance(value, list):
+            for child in value:
+                found.update(collect_formula_refs(child, key))
+        return found
+
+    model_formula_refs = collect_formula_refs(resource_models)
+    require(model_formula_refs <= valid_formula_refs,
+            "Resource operating models contain formula/source-record IDs that do not resolve to source or normalized formula records.")
+
 
     # The source-native resource formula IDs are deliberately distinct from
     # normalized production-graph formula IDs; only item/facility links are joined.
