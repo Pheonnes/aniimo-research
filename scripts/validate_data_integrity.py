@@ -176,7 +176,53 @@ def main() -> int:
             "Resource operating models contain formula/source-record IDs that do not resolve to source or normalized formula records.")
 
 
-    # The source-native resource formula IDs are deliberately distinct from
+    # The consolidated 585-row assignment catalogue must join one-to-one to
+    # the exact source row in one of the 13 category captures.
+    ability_sources = {}
+    source_row_total = 0
+    for entry in catalogue["datasets"]:
+        if entry.get("record_role") not in ("ability_source_capture", "ability_cross_source_capture"):
+            continue
+        source_doc = load(entry["path"])
+        ability = source_doc.get("ability") or source_doc.get("scope", {}).get("ability")
+        source_meta = source_doc.get("source") or (source_doc.get("sources") or [{}])[0]
+        for row_index, source_row in enumerate(source_doc.get("rows", [])):
+            key = (source_row["species"], source_row["form"], ability, source_row["level"])
+            require(key not in ability_sources,
+                    f"Duplicate source work-ability row identity: {key}.")
+            ability_sources[key] = {
+                "path": entry["path"],
+                "record_id": source_doc["record_id"],
+                "row_index": row_index,
+                "source_url": source_meta.get("url"),
+                "source_site": source_meta.get("site"),
+                "captured_at": source_meta.get("captured_at"),
+            }
+            source_row_total += 1
+    assignments = load("data/homeland/work-abilities/all-assignments-585-2026-12-03.json")
+    assignment_rows = assignments.get("rows", [])
+    unique(assignment_rows, ["assignment_id"], "Consolidated work-ability assignments")
+    require(len(assignment_rows) == 585 and source_row_total == 585,
+            "Consolidated assignments and 13 source captures must both contain 585 rows.")
+    require(len(assignment_rows) == len(ability_sources),
+            "Consolidated assignment count does not equal unique source-row identity count.")
+    for assignment in assignment_rows:
+        key = (assignment["species"], assignment["form"], assignment["ability"], assignment["level"])
+        source = ability_sources.get(key)
+        ref = assignment.get("source_ref", {})
+        require(bool(source and ref
+                     and ref.get("source_dataset_path") == source["path"]
+                     and ref.get("source_record_id") == source["record_id"]
+                     and ref.get("source_collection") == "rows"
+                     and ref.get("source_row_index") == source["row_index"]
+                     and ref.get("source_url") == source["source_url"]
+                     and ref.get("source_site") == source["source_site"]
+                     and ref.get("source_captured_at") == source["captured_at"]
+                     and ref.get("source_identity_scope") == "exact_species_form_ability_level_row_match"),
+                f"Assignment source-row reference does not resolve exactly: {assignment.get('assignment_id')}.")
+    require(assignments.get("assignment_count") == len(assignment_rows),
+            "Consolidated work-ability assignment_count does not match rows.");
+        # The source-native resource formula IDs are deliberately distinct from
     # normalized production-graph formula IDs; only item/facility links are joined.
     crosswalk = load("data/homeland/work-abilities/aniimo-form-identity-crosswalk.json")
     crosswalk_rows = crosswalk["records"]
