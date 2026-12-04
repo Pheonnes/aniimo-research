@@ -1,5 +1,7 @@
 # Homeland Facilities
 
+- [Full production and facility coverage audit](full-production-and-facility-coverage-audit-2026-12-04.md) — all 29 families, source locations, normalized formula coverage and cross-cutting gaps.
+
 - [Canonical facility specifications](specifications.md) — source-backed mechanics for all 29 facility families.
 - [Structured specification data](../../../data/homeland/facilities/facility-specifications.json) · [Schema](../../../schemas/facility-specifications.schema.json)
 
