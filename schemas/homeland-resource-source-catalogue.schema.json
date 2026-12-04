@@ -45,9 +45,7 @@
             "minItems": 1,
             "items": {
               "type": "object",
-              "required": [
-                "formula_id"
-              ],
+              "required": [],
               "properties": {
                 "formula_id": {
                   "type": "string"
@@ -71,9 +69,24 @@
                     "null"
                   ],
                   "minimum": 0
+                },
+                "output_id": {
+                  "type": "string"
                 }
               },
-              "additionalProperties": true
+              "additionalProperties": true,
+              "anyOf": [
+                {
+                  "required": [
+                    "formula_id"
+                  ]
+                },
+                {
+                  "required": [
+                    "output_id"
+                  ]
+                }
+              ]
             }
           }
         },
