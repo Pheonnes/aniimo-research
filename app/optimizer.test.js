@@ -41,3 +41,37 @@ test("returns no complete assignment when one role has no owned candidate", () =
   ]);
   assert.equal(result.status, "NO_COMPLETE_ASSIGNMENT");
 });
+
+
+import { calculatePolisherRecipe } from "./optimizer.js";
+
+test("Polisher ranks eligible Lightning workers using recipe-specific rates", () => {
+  const result = calculatePolisherRecipe("growth_bud", [
+    { id: "l1", form: "L1", owned: true, food: "fed", abilities: { Lightning: 1 } },
+    { id: "l4", form: "L4", owned: true, food: "fed", abilities: { Lightning: 4 } },
+    { id: "unowned", form: "Unowned", owned: false, food: "fed", abilities: { Lightning: 4 } }
+  ]);
+  assert.equal(result.status, "PROVISIONAL_CALCULATED");
+  assert.deepEqual(result.candidates.map(x => x.workerId), ["l4", "l1"]);
+  assert.equal(result.candidates[0].fedSeconds, 480);
+  assert.equal(result.candidates[1].fedSeconds, 1200);
+});
+
+test("Polisher excludes below-requirement workers and exposes empty-bowl penalty", () => {
+  const result = calculatePolisherRecipe("growth_flower", [
+    { id: "low", form: "Low", owned: true, food: "fed", abilities: { Lightning: 1 } },
+    { id: "empty", form: "Empty", owned: true, food: "empty", abilities: { Lightning: 2 } },
+    { id: "unknown", form: "Unknown", owned: true, food: "unknown", abilities: { Lightning: 3 } }
+  ]);
+  assert.deepEqual(result.candidates.map(x => x.workerId), ["unknown", "empty"]);
+  assert.equal(result.candidates[1].fedSeconds, 2400);
+  assert.equal(result.candidates[1].estimatedSeconds, 12000);
+  assert.equal(result.candidates[0].estimatedSeconds, null);
+});
+
+test("Polisher Electric comparison uses 100 and 120 percent timers", () => {
+  const result = calculatePolisherRecipe("growth_fruit", []);
+  assert.equal(result.electric.secondsAt100, 3600);
+  assert.equal(result.electric.secondsAt120, 3000);
+  assert.equal(result.status, "NO_ELIGIBLE_OWNED_WORKER");
+});
