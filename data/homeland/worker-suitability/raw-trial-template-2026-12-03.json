@@ -1,0 +1,91 @@
+{
+  "record_id": "HWA-RAW-TRIAL-TEMPLATE-2026-12-03",
+  "template_version": "1.0.0",
+  "usage": "Copy this object into a new immutable run record for each observed trial. Replace nulls and placeholders with measured values. Do not enter inferred values as observations.",
+  "evidence_class": "E1",
+  "checkpoint": {
+    "checkpoint_id": null,
+    "game_build": null,
+    "rv": null,
+    "home_capacity": null,
+    "facility": null,
+    "facility_level": null,
+    "recipe_id": null,
+    "recipe_name": null,
+    "recipe_step_or_ability_distribution": null,
+    "operating_mode": null
+  },
+  "configuration": {
+    "configuration_id": null,
+    "description": null,
+    "workers": [
+      {
+        "worker_id": null,
+        "species": null,
+        "form": null,
+        "work_ability": null,
+        "work_level": null,
+        "personality": null,
+        "personality_match": null,
+        "food_state": null,
+        "intended_post": null,
+        "competing_eligible_tasks": []
+      }
+    ],
+    "hauling_workers": [],
+    "other_home_assignments": []
+  },
+  "trial": {
+    "trial_id": null,
+    "started_at_local": null,
+    "duration_seconds": null,
+    "validity": "VALID",
+    "exclusion_reason": null,
+    "input_start": {},
+    "input_end": {},
+    "storage_free_start": null,
+    "storage_free_end": null,
+    "batches_completed": null,
+    "items_completed": {},
+    "delivered_resources": {},
+    "hauling_trips": null,
+    "task_switches": null,
+    "station_active_seconds": null,
+    "station_idle_seconds": null,
+    "station_input_blocked_seconds": null,
+    "station_output_blocked_seconds": null,
+    "worker_time_by_state_seconds": {},
+    "power_available": null,
+    "power_consumed": null,
+    "power_consumption_unit": null,
+    "output_buffer_observations": [],
+    "task_observations": [
+      {
+        "elapsed_seconds": null,
+        "worker_id": null,
+        "observed_state": null,
+        "observed_task": null,
+        "note": null
+      }
+    ],
+    "notes": [],
+    "evidence_refs": [],
+    "evidence_class": "E1"
+  },
+  "derived_metrics": {
+    "batches_per_hour": null,
+    "items_per_hour": {},
+    "blockage_fraction": null,
+    "target_task_fraction": null,
+    "switches_per_worker_hour": null,
+    "net_output_and_opportunity_cost_note": null
+  },
+  "data_quality": {
+    "all_fields_checked": false,
+    "same_build_as_comparison_group": null,
+    "same_recipe_step_as_comparison_group": null,
+    "equivalent_supply_and_storage_conditions": null,
+    "valid_repeat_number": null,
+    "reviewer_notes": null
+  }
+}
