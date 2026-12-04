@@ -2351,72 +2351,82 @@
     {
       "from_item_id": "item-wheatmeal",
       "downstream_recipe_name": "Apple Tart",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-apple-tart"
     },
     {
       "from_item_id": "item-wheatmeal",
       "downstream_recipe_name": "Bread",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-bread"
     },
     {
       "from_item_id": "item-wheatmeal",
       "downstream_recipe_name": "Premium Bread",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-premium-bread"
     },
     {
       "from_item_id": "item-wheatmeal",
       "downstream_recipe_name": "Lavender Cookies",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-lavender-cookies"
     },
     {
       "from_item_id": "item-wheatmeal",
       "downstream_recipe_name": "Rose Shortbread",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-rose-shortbread"
     },
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Rice Drink",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "carousel-mill",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "carousel-mill-rice-drink"
     },
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Soy Sauce Fried Rice",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-soy-sauce-fried-rice"
     },
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Toasted Rice Green Tea",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "bouncy-brew-keg",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "bouncy-brew-keg-toasted-rice-green-tea"
     },
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Ginseng Porridge",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "simmering-pot",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "simmering-pot-ginseng-porridge"
     },
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Plain Rice Porridge",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "simmering-pot",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "simmering-pot-plain-rice-porridge"
     },
     {
       "from_item_id": "item-milled-rice",
@@ -2435,16 +2445,18 @@
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Magic Pumpkin Cake",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-magic-pumpkin-cake"
     },
     {
       "from_item_id": "item-milled-rice",
       "downstream_recipe_name": "Cherry Blossom Rice Ball",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-cherry-blossom-rice-ball"
     },
     {
       "from_item_id": "item-tofu",
@@ -2456,16 +2468,18 @@
     {
       "from_item_id": "item-tofu",
       "downstream_recipe_name": "Soy Sauce Tofu",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-soy-sauce-tofu"
     },
     {
       "from_item_id": "item-lavender-powder",
       "downstream_recipe_name": "Lavender Cookies",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-lavender-cookies"
     },
     {
       "from_item_id": "item-lavender-powder",
@@ -2533,9 +2547,10 @@
     {
       "from_item_id": "item-coconut-oil",
       "downstream_recipe_name": "Strawberry Cream Puff",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-strawberry-cream-puff"
     },
     {
       "from_item_id": "item-refined-flour",
@@ -2554,9 +2569,10 @@
     {
       "from_item_id": "item-refined-flour",
       "downstream_recipe_name": "Strawberry Cream Puff",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-strawberry-cream-puff"
     },
     {
       "from_item_id": "item-cocoa-powder",
@@ -2631,7 +2647,6 @@
   ],
   "unresolved": [
     "Carousel Mill output quantities are not stated in cited crosswalk section; remain null.",
-    "Downstream recipe names are captured, but their own canonical formula IDs and full input sets are not normalized here.",
     "Seed item identities and seed costs are not fully represented in this item layer.",
     "Complete 23-station dependency graph remains incomplete.",
     "Pearl and Gold-Speck Cap upstream routes are source-attributed but upstream formula records are not structured here.",
