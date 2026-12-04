@@ -40,10 +40,14 @@ The difference column is a discovery aid only. It does not prove that every addi
 
 ### Current row-level crosswalk status
 
+The following four category joins are now complete:
+
+- **Artisanship:** 38/38 AniimoTools visible assignments match AniimoVerse; AniimoVerse lists 18 additional exact forms (10 Lv3, 1 Lv2, 7 Lv1). The current AniimoTools split is 12/15/3/8 (Lv4→Lv1). Retire the earlier expected split 6/24/13/13; it is not supported by the dated guide.
 - **Fire:** 21/21 AniimoTools species-level/explicit-form assignments match AniimoVerse at the same ability level. AniimoVerse enumerates 13 additional exact regional-form rows. See [Fire roster audit](fire-worker-roster-2026-12-03.md).
-- **Perfumery:** both sources show two entries, Lv3 Fragrancier and Lv1 Dewy. Total and level split match; full join should be retained in the category record.
+- **Leisure:** 32/32 AniimoTools visible assignments match AniimoVerse; AniimoVerse lists 29 additional exact forms (15 Lv3, 1 Lv2, 13 Lv1).
+- **Perfumery:** both sources show two exact rows, Fragrancier Basic Lv3 and Dewy Basic Lv1; 2/2 species/form/level rows match.
 - **AniimoGuide historical Fire check:** its 23 November 2026 species-level roster lists eight base Fire species; all 8/8 shared base species match the newer AniimoTools levels. Four base species present in AniimoTools (Sparkelf, Squashel, Lavazar, Squarrel) are absent from that older snapshot. Treat these as dated coverage differences, not current-client conflicts.
-- **Other 11 categories:** count comparison captured; exact row-level crosswalk remains open.
+- **Other nine categories:** count comparison captured; exact row-level crosswalk remains open.
 - **Hauling:** AniimoTools shows 65 visible level rows and notes two more not yet in the Aniilog; header is 56 Aniimo · 11 forms. Keep the two unlisted entries unresolved.
 
 ## Unavailable-entry filter boundary
