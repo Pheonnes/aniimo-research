@@ -221,6 +221,29 @@
         "staffing eligibility joins"
       ],
       "update_rule": "Extend by facility_id; retain field-level unknown/conflict statuses and source paths. Do not copy recipe rows or silently infer upgrade costs."
+    },
+    {
+      "id": "work-ability-form-identity-crosswalk",
+      "path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
+      "role": "derived_cross_domain_identity_join",
+      "status": "261_profiles_207_catalogue_matches_54_unmatched",
+      "contains": [
+        "unique species-form pairs from the 585-row work-ability assignment catalogue",
+        "exact form ID matches and explicitly flagged suffix-normalized candidates",
+        "unmatched profiles retained for later source reconciliation",
+        "assignment-row counts and ability/level coverage per profile"
+      ],
+      "does_not_contain": [
+        "new source evidence or independent verification of identity",
+        "fuzzy name matches",
+        "a fabricated form ID for unmatched profiles"
+      ],
+      "consumers": [
+        "worker eligibility lookup",
+        "Aniimo encyclopedia identity joins",
+        "Floot cross-domain search (planned)"
+      ],
+      "update_rule": "Regenerate only from the declared source catalogues; retain exact, suffix-normalized and unmatched statuses separately. Never silently promote suffix-normalized candidates to independently verified matches."
     }
   ],
   "cross_dataset_contracts": [
@@ -232,6 +255,7 @@
     "Ability, required ability level, eligible family/form, personality bonus and environmental infrastructure are separate eligibility/modifier dimensions.",
     "Facility unlock RV, facility level, placement cap, power draw and upgrade cost must not be conflated.",
     "Every derived value must identify its input records and calculation rule.",
-    "facility_specifications.facility_id must resolve to facility_navigation_registry.facility_id; formulas and worker rosters remain separate linked datasets."
+    "facility_specifications.facility_id must resolve to facility_navigation_registry.facility_id; formulas and worker rosters remain separate linked datasets.",
+    "work-ability form crosswalk form_id values must resolve to multi-form-catalogue-225.form_id; unmatched/ambiguous records retain null form_id."
   ]
 }
