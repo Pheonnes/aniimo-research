@@ -4,7 +4,7 @@ This directory contains machine-readable project records. It is not the place fo
 
 ## Cross-domain dataset register
 
-- [Dataset catalogue](dataset-catalogue.json) — file-by-file owner, record role, collection, key, schema mapping, provenance status and consumers. Current snapshot: 56 datasets; 56 schema mappings; 56 passed automated schema validation; 154 automated integrity checks passed; 56 consumer/runtime classifications declared.
+- [Dataset catalogue](dataset-catalogue.json) — file-by-file owner, record role, collection, key, schema mapping, provenance status and consumers. Current snapshot: 57 datasets; 57 schema mappings; 57 passed automated schema validation; 166 automated integrity checks passed; 57 consumer/runtime classifications declared.
 - [Dataset catalogue guide](../docs/governance/cross-domain-dataset-catalogue-2026-12-04.md) — how to interpret and maintain the register.
 
 ## Choose a domain
