@@ -4,22 +4,25 @@
 A discovery and classification inventory for the existing foundation. It does not replace subject records or delete source material. GitHub is canonical for structured data and technical indexes; Dropbox is the narrative/evidence archive.
 
 ## Inventory snapshot
-- GitHub tracked files: 271
+- GitHub tracked files: 308 (55 directories; 361 total tree entries)
 - Dropbox files in Research Library: 182
 - Dropbox top-level folders: 11
+- Current path-by-path placement map: [Database Placement Audit](database-placement-audit-2026-12-04.md) and [machine-readable inventory](../../data/governance/database-placement-inventory-2026-12-04.json)
 
-### GitHub counts by top-level area
+### GitHub counts by path area
 - `.github/workflows`: 4
-- `app/README.md`: 1
+- `.gitignore`: 1
 - `app/index.html`: 1
 - `app/optimizer.js`: 1
 - `app/optimizer.test.js`: 1
 - `app/package.json`: 1
 - `app/polisher-rates.json`: 1
+- `app/README.md`: 1
 - `app/recipe-planner.html`: 1
 - `app/roster.html`: 1
 - `data/aniimo`: 26
-- `data/homeland`: 23
+- `data/governance`: 1
+- `data/homeland`: 29
 - `data/progression`: 2
 - `data/research-monitor`: 3
 - `data/systems`: 1
@@ -29,13 +32,14 @@ A discovery and classification inventory for the existing foundation. It does no
 - `docs/catalogues`: 1
 - `docs/combat`: 2
 - `docs/foundations`: 13
-- `docs/governance`: 10
-- `docs/homeland`: 100
+- `docs/governance`: 14
+- `docs/homeland`: 125
 - `docs/items-economy`: 4
 - `docs/progression`: 10
 - `docs/systems`: 2
 - `docs/version-history`: 5
-- `root`: 2
+- `README.md`: 1
+- `schemas/homeland-production-graph.schema.json`: 1
 - `scripts/research_monitor.py`: 1
 
 ### GitHub role classification (path/filename heuristics)
@@ -73,6 +77,8 @@ A discovery and classification inventory for the existing foundation. It does no
 - **Placeholder:** intentionally incomplete or title-only record; never use as a source of facts.
 
 ## Review findings — candidates, not deletion instructions
+
+**Current placement review:** 306 GitHub blobs and 182 Dropbox files are now individually assigned an owner, record type, current path, proposed destination and disposition in the machine-readable placement inventory. 74 GitHub path candidates are marked for review before relocation; these are not automatic moves. The Dropbox inventory separately identifies retired Notion exports for historical segregation. The older 271-file count below is superseded by the current placement audit.
 - Dropbox files matching migration/snapshot terms: 86. Keep as historical evidence, outside the normal subject lookup path.
 - Dropbox files matching placeholder/previous-version/recovery-copy terms: 8. Label status and link to the current canonical record where one exists.
 - Dropbox duplicate-name candidates after conservative normalization: 7 groups. Similar titles do not prove duplicate content; compare bodies and provenance before merging.
