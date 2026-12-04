@@ -60,8 +60,8 @@ All nine named OPIEST facility families have canonical facility identities in th
 
 | OPIEST facility | Canonical ID | Canonical RV unlock | Canonical matching trait | Canonical placement cap schedule |
 |---|---|---:|---|---|
-| Farmland | farmland | 1 | Unknown / not specified | 20 entries |
-| Woodland | woodland | 2 | Unknown / not specified | Not captured |
+| Farmland | farmland | 1 | Unknown / not specified | 22 entries (RV1–RV22) |
+| Woodland | woodland | 2 | Unknown / not specified | 21 entries (RV2–RV22) |
 | Well | well | 4 | Faithful | Not captured |
 | Mine | mine | 3 | Playful | Not captured |
 | Tidewhisper Sandcastle | tidewhisper-sandcastle | 5 | Judicious | 2 entries |
@@ -72,11 +72,11 @@ All nine named OPIEST facility families have canonical facility identities in th
 
 ### Facility-level observations
 
-- Farmland canonical placement-cap schedule explicitly records RV1–19 and RV22, including 40 at RV19 and 42 at RV22; RV20/RV21 are flagged as not supplied in the canonical specification. OPIEST's page states 40 at RV20 and 42 at RV22. The RV20 number is therefore not directly contradicted by the current schedule, but the schedule's RV20/RV21 gap needs resolution.
-- Woodland's canonical specification has no placement-cap schedule. OPIEST reports 20 at RV20 and 21 at RV22; both require reconciliation.
+- Farmland placement caps are now reconciled through RV22: RV19 = 40, RV20 = 40, RV21 = 40 and RV22 = 42. RV20/RV21 values are supported by the Aniiland RV1–RV22 progression table and cross-checked against the RV20 database page.
+- Woodland placement caps are now reconciled: RV19 = 20, RV20 = 20, RV21 = 20 and RV22 = 21. The full RV2–RV22 schedule is in the canonical facility specification, supported by the Aniiland progression table and cross-checked against the RV20 database page.
 - Mine's canonical specification has Earth Lv.1 eligibility and Playful ×1.2; OPIEST reports Playful and a 10-Mine cap at RV19+. The trait aligns at the named level; the cap is not present in the canonical spec.
 - Well's canonical specification has Water Lv.1 eligibility and Faithful ×1.2; OPIEST reports Faithful and a fourth Well at RV19. Trait aligns; cap schedule is not present in the canonical spec.
-- Tidewhisper Sandcastle, Dewy House, Nimbus Bed, Starfall Hammock and Floral Windmill exist as canonical facility IDs. Their cap schedules are not captured in the current specification record. OPIEST reports two slots for the first four (with its listed RV gates) and one Floral Windmill at RV18+; these remain external claims pending source-level mapping.
+- Tidewhisper Sandcastle, Dewy House, Nimbus Bed, Starfall Hammock and Floral Windmill exist as canonical facility IDs and already have populated cap schedules (2, 2, 2, 2 and 1 transition rows respectively). These schedules align with the OPIEST-reported cap gates in the current crosswalk.
 - OPIEST describes Farmland/Woodland as fixed climate/yield-based and gathering stations as workload-speed-based. Preserve this distinction when comparing resource formula timers with work-ability workload calculations.
 
 ## 3. RV20 Cranberry Chocolate benchmark — status
@@ -89,13 +89,17 @@ The canonical graph contains an exact `item-cranberry-chocolate` identity. This 
 
 - Exact named item examples: 26/27 exact matches.
 - Named OPIEST facilities: 9/9 canonical facility identities.
-- Canonical facility cap schedules: 6/9 populated for these nine families.
+- Canonical facility cap schedules: 7/9 populated for these nine families (Farmland, Woodland, Tidewhisper Sandcastle, Dewy House, Nimbus Bed, Starfall Hammock and Floral Windmill). Well and Mine remain unstated.
 - This does not establish full catalogue coverage; it only establishes that the public examples largely refer to identities already present in the structured database.
 
 ## 5. Next actions
 
 1. Inspect the canonical formula path for Cranberry Chocolate and calculate its full 40-minute resource demand.
 2. Retrieve source-native Farmland/Woodland yields and Quick Formula unlock rows; compare the OPIEST climate/timer statements.
-3. Map the facility cap statements to existing RV/facility documentation and fill only supported missing canonical fields.
+3. Facility caps for Farmland and Woodland are now mapped and populated; continue searching for source-backed Well and Mine cap schedules.
 4. Extend the OPIEST item crosswalk only when additional exact public item names are visible in its written guide or browser-rendered UI.
 5. Keep unresolved labels and formula controls out of the item catalogue until their identity class is established.
+
+
+## Facility-cap reconciliation update (2026-12-04)
+The RV20/RV21 gaps for Farmland and Woodland have been resolved. Canonical schedules now include Farmland RV20 = 40, RV21 = 40, RV22 = 42 and Woodland RV20 = 20, RV21 = 20, RV22 = 21. Sources: https://aniiland.wintira.win/field-library/facility-unlocks and https://aniimo.th.gl/db/rv_levels/rv_level_20. Well and Mine remain the only two of these nine named OPIEST facilities without canonical placement-cap schedules.
