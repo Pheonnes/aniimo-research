@@ -470,8 +470,155 @@
         "Source gross/hour is a community model and may rely on pre-patch watering assumptions.",
         "Official 2026-11-26 update says rain waters Home crops automatically; current formula-level Water requirements and post-update timings are unresolved.",
         "Moondew Radish and Waxing Moon Pepper ability distribution conflict: source game-file note lists Dark 1 and Grass 1; displayed table's Earth/Grass/Dark combination remains unresolved.",
-        "Seasonal note acquisition differs; quest reward notes must not be treated as Dream Spark purchases without source support."
-      ]
+        "Seasonal note acquisition differs; quest reward notes must not be treated as Dream Spark purchases without source support.",
+        "Farmland placement-cap source lists RV1–RV19 and RV22; RV20/RV21 are absent and intentionally null, not interpolated."
+      ],
+      "facility": {
+        "unlock_rv": 1,
+        "max_level": 8,
+        "footprint": "2x2",
+        "habitability": 1,
+        "storage_by_level": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40
+        ],
+        "upgrade_costs_by_target_level": [
+          {
+            "target_level": 2,
+            "cost": 60
+          },
+          {
+            "target_level": 3,
+            "cost": 700
+          },
+          {
+            "target_level": 4,
+            "cost": 6200
+          },
+          {
+            "target_level": 5,
+            "cost": 23500
+          },
+          {
+            "target_level": 6,
+            "cost": 107000
+          },
+          {
+            "target_level": 7,
+            "cost": 480000
+          },
+          {
+            "target_level": 8,
+            "cost": 2180000
+          }
+        ],
+        "cumulative_bought_at_level": [
+          10,
+          70,
+          770,
+          6970,
+          30470,
+          137470,
+          617470,
+          2797370
+        ],
+        "placement_cap_by_rv": [
+          {
+            "rv": 1,
+            "facility_count_cap": 4
+          },
+          {
+            "rv": 2,
+            "facility_count_cap": 6
+          },
+          {
+            "rv": 3,
+            "facility_count_cap": 8
+          },
+          {
+            "rv": 4,
+            "facility_count_cap": 10
+          },
+          {
+            "rv": 5,
+            "facility_count_cap": 12
+          },
+          {
+            "rv": 6,
+            "facility_count_cap": 14
+          },
+          {
+            "rv": 7,
+            "facility_count_cap": 16
+          },
+          {
+            "rv": 8,
+            "facility_count_cap": 18
+          },
+          {
+            "rv": 9,
+            "facility_count_cap": 20
+          },
+          {
+            "rv": 10,
+            "facility_count_cap": 22
+          },
+          {
+            "rv": 11,
+            "facility_count_cap": 24
+          },
+          {
+            "rv": 12,
+            "facility_count_cap": 26
+          },
+          {
+            "rv": 13,
+            "facility_count_cap": 28
+          },
+          {
+            "rv": 14,
+            "facility_count_cap": 30
+          },
+          {
+            "rv": 15,
+            "facility_count_cap": 32
+          },
+          {
+            "rv": 16,
+            "facility_count_cap": 34
+          },
+          {
+            "rv": 17,
+            "facility_count_cap": 36
+          },
+          {
+            "rv": 18,
+            "facility_count_cap": 38
+          },
+          {
+            "rv": 19,
+            "facility_count_cap": 40
+          },
+          {
+            "rv": 20,
+            "facility_count_cap": null
+          },
+          {
+            "rv": 21,
+            "facility_count_cap": null
+          },
+          {
+            "rv": 22,
+            "facility_count_cap": 42
+          }
+        ]
+      }
     },
     "mine": {
       "output_count": 7,
@@ -559,6 +706,32 @@
           150,
           180,
           210
+        ],
+        "upgrade_costs_by_target_level": [
+          {
+            "target_level": 2,
+            "cost": 4200
+          },
+          {
+            "target_level": 3,
+            "cost": 31000
+          },
+          {
+            "target_level": 4,
+            "cost": 143000
+          },
+          {
+            "target_level": 5,
+            "cost": 340000
+          },
+          {
+            "target_level": 6,
+            "cost": 910000
+          },
+          {
+            "target_level": 7,
+            "cost": 2550000
+          }
         ]
       },
       "timing_model": [
@@ -751,7 +924,8 @@
           "growth_time": "10m40s",
           "primary_output_unit_sale_price": 3,
           "seed_unit_price": 1,
-          "environment_or_unlock": null
+          "environment_or_unlock": null,
+          "rv_unlock": "RV2"
         },
         {
           "formula_id": "bamboo",
@@ -764,7 +938,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 13,
           "seed_unit_price": 8,
-          "environment_or_unlock": null
+          "environment_or_unlock": null,
+          "rv_unlock": "RV4"
         },
         {
           "formula_id": "lemon",
@@ -777,7 +952,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 16,
           "seed_unit_price": 8,
-          "environment_or_unlock": null
+          "environment_or_unlock": null,
+          "rv_unlock": "RV4"
         },
         {
           "formula_id": "apple",
@@ -790,7 +966,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 39,
           "seed_unit_price": 21,
-          "environment_or_unlock": "Cool -1; Cooling Unit; 80% speed without"
+          "environment_or_unlock": "Cool -1; Cooling Unit; 80% speed without",
+          "rv_unlock": "RV7"
         },
         {
           "formula_id": "cherry-blossom",
@@ -803,7 +980,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 44,
           "seed_unit_price": 21,
-          "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without"
+          "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without",
+          "rv_unlock": "RV7"
         },
         {
           "formula_id": "maple-syrup",
@@ -816,7 +994,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 35,
           "seed_unit_price": 21,
-          "environment_or_unlock": "Freeze -2; Cooling Unit; 50% speed without"
+          "environment_or_unlock": "Freeze -2; Cooling Unit; 50% speed without",
+          "rv_unlock": "RV7"
         },
         {
           "formula_id": "quick-bamboo",
@@ -829,7 +1008,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 13,
           "seed_unit_price": 8,
-          "environment_or_unlock": "Ecological Module Lv2"
+          "environment_or_unlock": "Ecological Module Lv2",
+          "rv_unlock": "RV7 + Ecological Module Lv2"
         },
         {
           "formula_id": "chestnut",
@@ -842,7 +1022,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 100,
           "seed_unit_price": 47,
-          "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without"
+          "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without",
+          "rv_unlock": "RV11"
         },
         {
           "formula_id": "palm-bark",
@@ -855,7 +1036,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 120,
           "seed_unit_price": 47,
-          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
+          "rv_unlock": "RV11"
         },
         {
           "formula_id": "quick-lemon",
@@ -868,7 +1050,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 16,
           "seed_unit_price": 8,
-          "environment_or_unlock": "Ecological Module Lv4"
+          "environment_or_unlock": "Ecological Module Lv4",
+          "rv_unlock": "RV11 + Ecological Module Lv4"
         },
         {
           "formula_id": "walnut",
@@ -881,7 +1064,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 120,
           "seed_unit_price": 47,
-          "environment_or_unlock": "Sunlamp required; no work without"
+          "environment_or_unlock": "Sunlamp required; no work without",
+          "rv_unlock": "RV11"
         },
         {
           "formula_id": "coconut",
@@ -894,7 +1078,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 220,
           "seed_unit_price": 75,
-          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
+          "rv_unlock": "RV14"
         },
         {
           "formula_id": "natural-rubber",
@@ -907,7 +1092,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 370,
           "seed_unit_price": 75,
-          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
+          "rv_unlock": "RV14"
         },
         {
           "formula_id": "quick-maple-syrup",
@@ -920,7 +1106,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 35,
           "seed_unit_price": 21,
-          "environment_or_unlock": "Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without"
+          "environment_or_unlock": "Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without",
+          "rv_unlock": "RV14 + Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without"
         },
         {
           "formula_id": "cocoa",
@@ -933,7 +1120,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 310,
           "seed_unit_price": 122,
-          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
+          "rv_unlock": "RV18"
         },
         {
           "formula_id": "orange-flower",
@@ -946,7 +1134,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 230,
           "seed_unit_price": 122,
-          "environment_or_unlock": "Sunlamp required; no work without"
+          "environment_or_unlock": "Sunlamp required; no work without",
+          "rv_unlock": "RV18"
         },
         {
           "formula_id": "quick-coconut",
@@ -959,7 +1148,8 @@
           "growth_time": "40m",
           "primary_output_unit_sale_price": 220,
           "seed_unit_price": 75,
-          "environment_or_unlock": "Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without"
+          "environment_or_unlock": "Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without",
+          "rv_unlock": "RV18 + Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without"
         }
       ],
       "facility": {
