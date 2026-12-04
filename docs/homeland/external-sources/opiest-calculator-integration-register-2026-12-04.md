@@ -174,3 +174,19 @@ This register is a navigational and comparison artifact. Canonical item, formula
 - Mine: 2 at RV3, then +1 every two RV levels through 10 at RV19; cap remains 10 through RV22.
 - Sources: https://aniimotools.dev/systems/homeland/stations/well/ and https://aniimotools.dev/systems/homeland/stations/mine/ (in-game snapshots checked 27 Nov 2026); RV19/RV20 database pages cross-check the terminal caps.
 - Result: all 9 named OPIEST facility cap schedules are populated in `facility-specifications.json`. This resolves the cap coverage gap for this nine-facility comparison set.
+
+
+## Embedded browser calculator inspection (2026-12-04)
+The public itch.io iframe was opened directly at its HTML5 embed URL: https://html-classic.itch.zone/html/21017410/index.html?v=1796194634. The browser-rendered page exposes the default Cranberry Chocolate state and several useful labels:
+- Default selected item: Cranberry Chocolate; Blazing Stove Lv5; RV18–22; 13,480 Coins/ea.
+- Static benchmark header: RV20; 40 Farmland, 20 Woodland, 4 Wells, 10 Mines.
+- Prismana Well speed: 18m45s per cycle for Prismana Lv4 + Faithful (+20%).
+- Chart 1 description confirms Cocoa Spread (Cocoa Powder + Malt Sugar from Premium Wheat, Milled Rice and Deep Rock Spring Water) combined with Dried Cranberries.
+- Chart 2 has Quick: ON and reports 12× per 40-minute cycle in the visible benchmark description.
+- The page FAQ explicitly defines decimal plot/station counts (e.g. 5.47 plots or 3.75 Wells) as calculated utilization across the 40-minute window; practical physical placements must round up, while Multi Mode can use fractional remaining capacity.
+
+This clarifies that OPIEST's 10.53 Farmland and 8 Woodland figures are utilization-equivalents, not literal fractional facilities. It does not reveal the exact yield inputs or solver formula. The rendered embed exposes UI text but not the contents of the separate `data.js` calculation/data module; no source-code or complete database extraction is claimed. The itch.io description says the interface and calculation logic were separated into `index.html` and `data.js`, but the public text view does not expose the script contents.
+
+Sources:
+- https://html-classic.itch.zone/html/21017410/index.html?v=1796194634
+- https://opiest.itch.io/aniimo-homeland-plot-calculator
