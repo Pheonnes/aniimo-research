@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Cocoa and coconut dessert dependency chain](resources/cocoa-coconut-dessert-chain-2026-12-04.md)
+
 - [Phonolfactory Table dependency expansion — personal care and fragrance](resources/phonolfactory-dependency-expansion-2026-12-04.md)
 
 - [Downstream recipe expansion — shared Mill intermediates](resources/downstream-recipe-expansion-2026-12-04.md)
