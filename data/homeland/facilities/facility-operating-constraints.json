@@ -1,0 +1,573 @@
+{
+  "dataset_id": "homeland_facility_operating_constraints",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Cross-facility constraints that affect whether a production formula can run and how it is staffed. Formula identities and recipe quantities remain in the canonical production graph and resource catalogue.",
+  "join_rules": {
+    "facility_key": "facility_id",
+    "formula_key": "formula_id from data/homeland/resources/canonical-items-and-dependency-edges.json",
+    "unknown_values": "Unknown or not stated is not zero; do not infer missing facility mechanics."
+  },
+  "electric_mode": {
+    "unlock_rv": 12,
+    "supported_facility_ids": [
+      "mine",
+      "well",
+      "carousel-mill",
+      "crafting-table",
+      "jukebox-dryer",
+      "claw-game-cooker",
+      "joy-wheel-loom",
+      "phonolfactory-table",
+      "bouncy-brew-keg",
+      "simmering-pot",
+      "blazing-stove",
+      "woodworking-bench",
+      "chimney-kiln",
+      "pickling-jar",
+      "aniipod-maker",
+      "dance-pad-polisher"
+    ],
+    "unsupported_facility_ids": [
+      "farmland",
+      "woodland",
+      "tidewhisper-sandcastle",
+      "nimbus-bed",
+      "dewy-house",
+      "starfall-hammock",
+      "floral-windmill",
+      "hatchinator",
+      "heat-furnace",
+      "cooling-unit",
+      "sunlamp",
+      "crackle-generator",
+      "crackle-power-pole"
+    ],
+    "operating_rules": [
+      "E-mode replaces the assigned production worker with powered timed batches.",
+      "Only a facility switched on with a recipe selected and operating in E-mode draws power.",
+      "Normal staffed operation draws zero grid power.",
+      "E-mode does not remove ingredient supply, output buffer, hauling, environmental, recipe-note or seasonal constraints.",
+      "Facility-specific timer and power draw must be read from that facility's operating record; no universal timer conversion is valid."
+    ],
+    "source": "docs/homeland/facilities/crackle-generator.md"
+  },
+  "power_grid": {
+    "generator": {
+      "facility_id": "crackle-generator",
+      "coverage": "11x11",
+      "worker_slots": 1,
+      "ability": "Lightning",
+      "matching_personality": null,
+      "output_watts_by_level": [
+        600,
+        800,
+        1000,
+        1200,
+        1500
+      ],
+      "required_lightning_level_by_generator_level": [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "power_module_unlock_rv_by_level": [
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "placement_cap_by_rv": [
+        {
+          "rv": 12,
+          "cap": 1
+        },
+        {
+          "rv": 15,
+          "cap": 2
+        },
+        {
+          "rv": 18,
+          "cap": 3
+        }
+      ],
+      "post_patch_change_date": "2026-11-12",
+      "source_note": "Generator Levels 3-5 require Lightning Lv3 for full output after the 12-Nov change; old Lv4 requirement is superseded."
+    },
+    "pole": {
+      "facility_id": "crackle-power-pole",
+      "coverage": "7x7",
+      "worker_slots": 0,
+      "power_generation_watts": 0,
+      "cost_each": 3600,
+      "placement_cap_by_power_module_level": [
+        6,
+        12,
+        18,
+        24,
+        30
+      ],
+      "power_module_rv_by_level": [
+        12,
+        14,
+        16,
+        18,
+        20
+      ],
+      "connection_rule": "A Pole joins a powered network when its coverage overlaps a Generator or already-connected Pole; verify exact tile-edge geometry in client."
+    },
+    "supply_efficiency": {
+      "target_percent": 120,
+      "maximum_total_draw_formula": "total_generator_output_watts / 1.2",
+      "example": {
+        "generator_output_watts": 4500,
+        "maximum_draw_watts": 3750
+      }
+    },
+    "unknowns": [
+      "Exact grid tile edge/corner geometry is community-measured and not formal game map specification.",
+      "RV21/RV22 generator and pole caps are not explicitly established in the current source snapshot."
+    ]
+  },
+  "environment": {
+    "heat_furnace": {
+      "facility_id": "heat-furnace",
+      "coverage": "9x9",
+      "worker_slots": 1,
+      "ability": "Fire",
+      "temperature_by_ability_level": [
+        {
+          "level": 1,
+          "state": "Warm",
+          "offset": 1
+        },
+        {
+          "level": 2,
+          "state": "Scorching",
+          "offset": 2
+        }
+      ],
+      "placement_cap_by_rv": [
+        {
+          "rv": 7,
+          "cap": 1
+        },
+        {
+          "rv": 12,
+          "cap": 2
+        },
+        {
+          "rv": 17,
+          "cap": 3
+        }
+      ],
+      "electric_mode": false,
+      "grid_power": false,
+      "matching_personality": null
+    },
+    "cooling_unit": {
+      "facility_id": "cooling-unit",
+      "coverage": "9x9",
+      "worker_slots": 1,
+      "ability": "Ice",
+      "temperature_by_ability_level": [
+        {
+          "level": 1,
+          "state": "Cool",
+          "offset": -1
+        },
+        {
+          "level": 2,
+          "state": "Freeze",
+          "offset": -2
+        }
+      ],
+      "placement_cap_by_rv": [
+        {
+          "rv": 7,
+          "cap": 1
+        },
+        {
+          "rv": 13,
+          "cap": 2
+        },
+        {
+          "rv": 17,
+          "cap": 3
+        }
+      ],
+      "electric_mode": false,
+      "grid_power": false,
+      "matching_personality": null
+    },
+    "sunlamp": {
+      "facility_id": "sunlamp",
+      "coverage": "9x9",
+      "worker_slots": 1,
+      "ability": "Light",
+      "minimum_ability_level": 1,
+      "light_state": "Light",
+      "placement_cap_by_rv": [
+        {
+          "rv": 9,
+          "cap": 1
+        },
+        {
+          "rv": 13,
+          "cap": 2
+        },
+        {
+          "rv": 19,
+          "cap": 3
+        }
+      ],
+      "electric_mode": false,
+      "grid_power": false,
+      "matching_personality": null,
+      "without_light_gate": "no work / 0%"
+    },
+    "climate_rules": [
+      "Temperature zones combine by signed temperature offsets; e.g. Warm +1 overlapping Freeze -2 produces Cool -1.",
+      "A temperature one step away from the required state is source-reported at 80% efficiency; two steps away at 50%, where documented by the facility.",
+      "Light is independent of temperature. A formula can require both Light and a temperature state.",
+      "Environmental appliances occupy their assigned worker slot while actively providing the environment.",
+      "Do not assume identical climate appliance stacking; stacking remains unresolved."
+    ]
+  },
+  "formula_environment_gates": [
+    {
+      "formula_ids": [
+        "farmland-rose",
+        "farmland-strawberry",
+        "farmland-ginseng"
+      ],
+      "condition": "Cool",
+      "provider": "cooling-unit",
+      "minimum_ice_level": 1
+    },
+    {
+      "formula_ids": [
+        "farmland-sugarcane",
+        "farmland-agave",
+        "farmland-quick-agave"
+      ],
+      "condition": "Scorching",
+      "provider": "heat-furnace",
+      "minimum_fire_level": 2
+    },
+    {
+      "formula_ids": [
+        "farmland-cranberry"
+      ],
+      "condition": "Freeze",
+      "provider": "cooling-unit",
+      "minimum_ice_level": 2
+    },
+    {
+      "formula_ids": [
+        "farmland-lavender",
+        "farmland-grapes",
+        "farmland-sorghum",
+        "farmland-magic-pumpkin",
+        "farmland-memory-lanternfruit"
+      ],
+      "condition": "Light",
+      "provider": "sunlamp",
+      "minimum_light_level": 1
+    },
+    {
+      "formula_ids": [
+        "woodland-cherry-blossom",
+        "woodland-chestnut"
+      ],
+      "condition": "Warm",
+      "provider": "heat-furnace",
+      "minimum_fire_level": 1,
+      "without_condition_speed": "80%"
+    },
+    {
+      "formula_ids": [
+        "woodland-palm-bark",
+        "woodland-natural-rubber",
+        "woodland-coconut",
+        "woodland-cocoa",
+        "woodland-quick-coconut"
+      ],
+      "condition": "Warm",
+      "provider": "heat-furnace",
+      "minimum_fire_level": 2,
+      "without_condition_speed": "50%"
+    },
+    {
+      "formula_ids": [
+        "woodland-apple"
+      ],
+      "condition": "Cool",
+      "provider": "cooling-unit",
+      "minimum_ice_level": 1,
+      "without_condition_speed": "80%"
+    },
+    {
+      "formula_ids": [
+        "woodland-maple-syrup",
+        "woodland-quick-maple-syrup"
+      ],
+      "condition": "Freeze",
+      "provider": "cooling-unit",
+      "minimum_ice_level": 2,
+      "without_condition_speed": "50%"
+    },
+    {
+      "formula_ids": [
+        "woodland-walnut",
+        "woodland-orange-flower"
+      ],
+      "condition": "Light",
+      "provider": "sunlamp",
+      "minimum_light_level": 1,
+      "without_condition": "no work"
+    },
+    {
+      "formula_ids": [
+        "tidewhisper-sandcastle-pearl",
+        "tidewhisper-sandcastle-pearl-quick"
+      ],
+      "condition": "Warm",
+      "provider": "heat-furnace",
+      "minimum_fire_level": 1,
+      "without_condition_speed": "80%"
+    },
+    {
+      "formula_ids": [
+        "tidewhisper-sandcastle-sweet-cone"
+      ],
+      "condition": "Freeze",
+      "provider": "cooling-unit",
+      "minimum_ice_level": 2,
+      "without_condition_speed": "50%"
+    },
+    {
+      "formula_ids": [
+        "starfall-hammock-star"
+      ],
+      "condition": "Cool",
+      "provider": "cooling-unit",
+      "minimum_ice_level": 1,
+      "without_condition_speed": "80%"
+    },
+    {
+      "formula_ids": [
+        "starfall-hammock-gold-speck-cap"
+      ],
+      "condition": "Warm",
+      "provider": "heat-furnace",
+      "minimum_fire_level": 1,
+      "without_condition_speed": "80%"
+    },
+    {
+      "formula_ids": [
+        "floral-windmill-scales",
+        "floral-windmill-scales-quick"
+      ],
+      "condition": "Light",
+      "provider": "sunlamp",
+      "minimum_light_level": 1,
+      "without_condition": "no work"
+    }
+  ],
+  "leisure_family_constraints": [
+    {
+      "formula_ids": [
+        "tidewhisper-sandcastle-sea-salt",
+        "tidewhisper-sandcastle-sea-salt-quick"
+      ],
+      "eligible_families": [
+        "Panpanta",
+        "Piopiota",
+        "Popota",
+        "Susuta"
+      ],
+      "required_ability": "Leisure",
+      "required_level_by_formula": {
+        "tidewhisper-sandcastle-sea-salt": 1,
+        "tidewhisper-sandcastle-sea-salt-quick": 2
+      },
+      "matching_personality": "Judicious"
+    },
+    {
+      "formula_ids": [
+        "tidewhisper-sandcastle-pearl",
+        "tidewhisper-sandcastle-pearl-quick"
+      ],
+      "eligible_families": [
+        "Sherro",
+        "Sheldon",
+        "Shelly"
+      ],
+      "required_ability": "Leisure",
+      "required_level": 3,
+      "matching_personality": "Judicious"
+    },
+    {
+      "formula_ids": [
+        "tidewhisper-sandcastle-sweet-cone"
+      ],
+      "eligible_families": [
+        "Sugartini",
+        "Sugarslime",
+        "Sugarfish"
+      ],
+      "required_ability": "Leisure",
+      "required_level": 3,
+      "matching_personality": "Judicious"
+    },
+    {
+      "formula_ids": [
+        "nimbus-bed-wool",
+        "nimbus-bed-wool-quick"
+      ],
+      "eligible_families": [
+        "Turbo",
+        "Dreaple",
+        "Nimbi"
+      ],
+      "required_ability": "Leisure",
+      "required_level_by_formula": {
+        "nimbus-bed-wool": 2,
+        "nimbus-bed-wool-quick": 3
+      },
+      "matching_personality": "Judicious"
+    },
+    {
+      "formula_ids": [
+        "nimbus-bed-petals"
+      ],
+      "eligible_families": [
+        "Irisal",
+        "Irisalis",
+        "Iris"
+      ],
+      "required_ability": "Leisure",
+      "required_level": 3,
+      "matching_personality": "Judicious"
+    },
+    {
+      "formula_ids": [
+        "dewy-house-aromathyst",
+        "dewy-house-aromathyst-quick"
+      ],
+      "eligible_families": [
+        "Fragrancier",
+        "Dewy"
+      ],
+      "required_ability": "Leisure",
+      "required_level_by_formula": {
+        "dewy-house-aromathyst": 2,
+        "dewy-house-aromathyst-quick": 3
+      },
+      "matching_personality": "Instinctive"
+    },
+    {
+      "formula_ids": [
+        "starfall-hammock-star"
+      ],
+      "eligible_families": [
+        "Celestis",
+        "Stellarys"
+      ],
+      "required_ability": "Leisure",
+      "required_level": 3,
+      "matching_personality": "Faithful"
+    },
+    {
+      "formula_ids": [
+        "starfall-hammock-gold-speck-cap"
+      ],
+      "eligible_families": [
+        "Pouchwisp",
+        "Coinwisp"
+      ],
+      "required_ability": "Leisure",
+      "required_level": 3,
+      "matching_personality": "Faithful"
+    },
+    {
+      "formula_ids": [
+        "floral-windmill-scales",
+        "floral-windmill-scales-quick"
+      ],
+      "eligible_families": [
+        "Somniwing",
+        "Gracewing",
+        "Flutternym"
+      ],
+      "required_ability": "Leisure",
+      "required_level": 3,
+      "matching_personality": "Nimble"
+    }
+  ],
+  "resource_detector_variants": [
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "formula_id": "tidewhisper-sandcastle-sea-salt-quick",
+      "unlock": "Resource Detector Lv2"
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "formula_id": "tidewhisper-sandcastle-pearl-quick",
+      "unlock": "Resource Detector Lv9"
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "formula_id": "nimbus-bed-wool-quick",
+      "unlock": "Resource Detector Lv5"
+    },
+    {
+      "facility_id": "dewy-house",
+      "formula_id": "dewy-house-aromathyst-quick",
+      "unlock": "Resource Detector Lv3"
+    },
+    {
+      "facility_id": "floral-windmill",
+      "formula_id": "floral-windmill-scales-quick",
+      "unlock": "Resource Detector Lv8"
+    }
+  ],
+  "non_recipe_workflows": [
+    {
+      "facility_id": "hatchinator",
+      "workflow": "egg_incubation",
+      "capacity": "1 active egg per Home Hatchinator",
+      "timer": "real-world timer determined by Egg item/variant",
+      "worker_required": false,
+      "power_required": false,
+      "player_claim_required": true,
+      "claim_rule": "Slot remains occupied after timer completion until reveal and Claim are completed.",
+      "outpost_distinction": "Separate Outpost Hatchinator has three slots and different compatibility rules."
+    }
+  ],
+  "source_records": [
+    "docs/homeland/facilities/crackle-generator.md",
+    "docs/homeland/facilities/crackle-power-pole.md",
+    "docs/homeland/facilities/heat-furnace.md",
+    "docs/homeland/facilities/cooling-unit.md",
+    "docs/homeland/facilities/sunlamp.md",
+    "docs/homeland/facilities/hatchinator.md",
+    "docs/homeland/facilities/tidewhisper-sandcastle.md",
+    "docs/homeland/facilities/nimbus-bed.md",
+    "docs/homeland/facilities/dewy-house.md",
+    "docs/homeland/facilities/starfall-hammock.md",
+    "docs/homeland/facilities/floral-windmill.md",
+    "docs/homeland/facilities/aniipod-maker.md",
+    "docs/homeland/facilities/dance-pad-polisher.md"
+  ],
+  "limitations": [
+    "Formula constraints are source-reported, not newly live-client tested.",
+    "Some environment gate coverage is source-specific and may change after patches; preserve snapshot provenance in facility records.",
+    "Formula IDs are expected to exist in the canonical dependency graph; validate joins before runtime use.",
+    "Climate stacking, grid edge geometry, worker state persistence and exact hauling throughput remain unresolved."
+  ]
+}
