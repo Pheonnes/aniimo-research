@@ -1,0 +1,327 @@
+{
+  "record_id": "HWA-GRASS-2026-12-03",
+  "ability": "Grass",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/grass-1001",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "bd36d1a9-6220-447d-adca-772e4f9df9f7",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 56,
+  "unique_species_count": 27,
+  "level_counts": {
+    "1": 23,
+    "2": 6,
+    "3": 21,
+    "4": 6
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Glameep",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Irisal",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Irisalis",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Melloblum",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Somniwing",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Thornblade",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Crocobask",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glameep",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glameep",
+      "form": "Tempest Form",
+      "level": 3
+    },
+    {
+      "species": "Hexxin",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Highland Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Forest",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Grassland Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Plateau Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Leafy",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Melloblum",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Highland Form",
+      "level": 3
+    },
+    {
+      "species": "Pomawk",
+      "form": "Flowerfield",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Thunderstorm",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Towerwood Form",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Mountain",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Gracewing",
+      "form": "Flowerfield",
+      "level": 2
+    },
+    {
+      "species": "Ignitis",
+      "form": "Forest",
+      "level": 2
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Tromber",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Tubster",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Bubbeep",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Budsquire",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Budsquire",
+      "form": "Towerwood Form",
+      "level": 1
+    },
+    {
+      "species": "Chirpi",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Flowerfield",
+      "level": 1
+    },
+    {
+      "species": "Hexxin",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Hexxin",
+      "form": "Mountain",
+      "level": 1
+    },
+    {
+      "species": "Hummin",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Hummin",
+      "form": "Mountain",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Forest",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Grassland Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Prismana",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Plateau Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Flowerfield",
+      "level": 1
+    },
+    {
+      "species": "Salabask",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Forest",
+      "level": 1
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 32,
+    "level_counts": {
+      "1": 11,
+      "2": 6,
+      "3": 9,
+      "4": 6
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 24
+  },
+  "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
+  "verification": {
+    "extracted_rows": 56,
+    "expected_page_rows": 56,
+    "level_badges_sum": 56,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
