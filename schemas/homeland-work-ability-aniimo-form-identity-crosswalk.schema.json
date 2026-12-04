@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
+  "title": "Homeland Work Ability to Aniimo Form Identity Crosswalk",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "identity_rules",
+    "summary",
+    "sources",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-work-ability-aniimo-form-identity-crosswalk"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "identity_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "assignment_rows",
+        "unique_species_form_pairs",
+        "exact_matches",
+        "suffix_normalized_matches",
+        "ambiguous",
+        "unmatched"
+      ],
+      "properties": {
+        "assignment_rows": {
+          "type": "integer"
+        },
+        "unique_species_form_pairs": {
+          "type": "integer"
+        },
+        "exact_matches": {
+          "type": "integer"
+        },
+        "suffix_normalized_matches": {
+          "type": "integer"
+        },
+        "ambiguous": {
+          "type": "integer"
+        },
+        "unmatched": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "species",
+          "form_as_reported",
+          "assignment_rows",
+          "abilities",
+          "levels",
+          "match_status",
+          "form_id",
+          "candidate_form_ids",
+          "match_rule"
+        ],
+        "properties": {
+          "species": {
+            "type": "string"
+          },
+          "form_as_reported": {
+            "type": "string"
+          },
+          "assignment_rows": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "levels": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "match_status": {
+            "enum": [
+              "exact_match",
+              "suffix_normalized_match",
+              "ambiguous",
+              "no_catalogue_match"
+            ]
+          },
+          "form_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "candidate_form_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "match_rule": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
