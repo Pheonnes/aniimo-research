@@ -120,13 +120,13 @@ Move one bounded domain batch at a time. Update all inbound references in the sa
 
 ## 9. Current structural priorities
 
-1. Correct ownership/navigation for known misfiled project records without breaking references.
-2. Make the production graph's item, formula, edge and source-row identities consistently traceable.
-3. Standardize row-level provenance for source captures and record-level lineage for derived datasets.
-4. Expand stable-ID relationships across Aniimo forms, roster entries, skills, traits and work abilities.
-5. Reconcile the 11 foundation landing pages and domain READMEs with the actual dataset catalogue.
-6. Reduce redundant indexes and snapshots only after canonical authority and inbound references are proven.
-7. Rebuild the placement inventory and run all automated validation after each migration batch.
+1. Complete the safe ownership migration for the misfiled project-progress register after exhaustive inbound-reference scanning.
+2. Extend provenance audits for RV costs, quest rewards and field-level facility specifications; 47 of 60 datasets remain unaudited.
+3. Reconcile Aniimo form and roster identities, keeping the 150 suffix-normalized candidates and 54 unmatched profiles explicit.
+4. Expand stable-ID relationship checks across the remaining domains; production items and work-ability assignment rows now have record-level links.
+5. Reconcile all foundation landing pages and domain READMEs against the 60-dataset catalogue; the Aniimo data entry page has been simplified.
+6. Define calculation-ready contracts for units, inputs, timing modes, dependencies and missing-data behavior.
+7. Reduce redundant indexes and snapshots only after canonical authority and inbound references are proven; validate after each bounded migration batch.
 
 ## 10. Completion standard
 
