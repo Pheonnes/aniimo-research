@@ -27,3 +27,5 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 - [Official Wiki index rows](roster/official-wiki-index-entries-2026-12-03.json) — 130 rendered number/name rows with duplicate-number/name flags.
 - [Source census reconciliation](roster/source-census-reconciliation-2026-12-03.json) — preserves the 130/120/91 Official Wiki index counts, AniimoPlay 265 vs 261 discrepancy, and AniimoVerse 124/277 plus four additional discovery matches.
 - [Official Wiki index entry schema](schemas/official-wiki-index-entry.schema.json).
+
+- [AniimoPlay live Aniidex browser audit](../docs/aniimo/species-forms/aniimoplay-aniidex-live-browser-audit-2026-12-03.md) — 265 headline vs 261 tracker; only 126 grid rows rendered; four-entry hypothesis remains unresolved.
