@@ -352,5 +352,13 @@
     "Perfumery has a matching total and level split across sources; a full row-level join is still to be documented.",
     "Hauling page reports two more entries not yet in the Aniilog on the AniimoTools guide; its visible level rows total 65 while header reports 56 Aniimo plus 11 forms.",
     "Most AniimoVerse category pages showed Include unavailable entries unchecked. Hauling was checked and no additional rows appeared. Complete unavailable-entry coverage remains open."
-  ]
+  ],
+  "aggregate_level_counts": {
+    "1": 168,
+    "2": 84,
+    "3": 265,
+    "4": 68
+  },
+  "aggregate_level_sum": 585,
+  "aggregate_level_arithmetic_verified": true
 }
