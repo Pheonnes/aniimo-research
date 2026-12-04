@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 373,
-      "tree_entries": 431,
+      "blob_files": 374,
+      "tree_entries": 432,
       "directories": 58
     },
     "dropbox": {
@@ -19,7 +19,7 @@
     "repository-operations": 5,
     "application": 11,
     "aniimo-encyclopedia": 69,
-    "schema-governance": 38,
+    "schema-governance": 39,
     "Database governance": 5,
     "data-governance": 4,
     "homeland": 4,
@@ -3302,6 +3302,15 @@
       "recommended_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
       "disposition": "KEEP",
       "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-work-ability-assignment-catalogue.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema",
+      "current_path": "schemas/homeland-work-ability-assignment-catalogue.schema.json",
+      "recommended_path": "schemas/homeland-work-ability-assignment-catalogue.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal contract for stable work-ability assignment IDs and exact source-row references."
     },
     {
       "path": "schemas/homeland-work-ability-category-census.schema.json",
