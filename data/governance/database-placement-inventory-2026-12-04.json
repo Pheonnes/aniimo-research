@@ -52,9 +52,8 @@
     "homeland-production": 18
   },
   "dropbox_summary_by_owner": {
-    "03 - Homeland Infrastructure": 19,
+    "historical-evidence": 78,
     "homeland-facilities": 41,
-    "02 - Aniimo Encyclopedia": 26,
     "aniimo-encyclopedia": 27,
     "source-reconciliation": 3,
     "currentness-review": 2,
@@ -63,8 +62,6 @@
     "events-collectibles": 2,
     "research-governance": 10,
     "01 - Game Mechanics": 3,
-    "historical-evidence": 32,
-    "04 - Recipes and Production": 1,
     "homeland-recipes": 10
   },
   "github_records": [
@@ -2827,22 +2824,22 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 21 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABPQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 21 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 21 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 17 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABNQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 17 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 17 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Pickling Jar — Complete Facility Audit — 2026-12-02.paper",
@@ -2857,22 +2854,22 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 16 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABMw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 16 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 16 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 20 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABOw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 20 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 20 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Sunlamp — Complete Facility Audit — 2026-12-02.paper",
@@ -2887,12 +2884,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 23 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABQQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 23 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 23 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Claw Game Cooker — Complete Facility Audit — 2026-12-02.paper",
@@ -2907,12 +2904,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 12 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABKw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 12 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Subpage Snapshots — Batch 12 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Source Snapshot — Homeland Facilities Catalog — 2026-12-03.paper",
@@ -2937,12 +2934,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 22 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABPw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 22 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 22 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Woodworking Bench — Complete Facility Audit — 2026-12-02.paper",
@@ -2977,32 +2974,32 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 13 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABLQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 13 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Subpage Snapshots — Batch 13 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 24 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABQw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 24 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 24 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 15 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABMQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 15 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Subpage Snapshots — Batch 15 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Farmland — Consolidated Facility Audit — 2026-12-02 (1).paper",
@@ -3067,12 +3064,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 25 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABRQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 25 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 25 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Jukebox Dryer — Complete Facility Audit — 2026-12-02.paper",
@@ -3097,12 +3094,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 14 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABLw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Subpage Snapshots — Batch 14 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Subpage Snapshots — Batch 14 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Source Snapshot — Homeland Master Database — 2026-12-03.paper",
@@ -3117,12 +3114,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 26 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABRw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 26 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 26 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Cooling Unit — Complete Facility Audit — 2026-12-02.paper",
@@ -3137,12 +3134,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 27 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABSQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 27 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 27 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Source Snapshot — Homeland Complete Facility Index — 2026-12-03.paper",
@@ -3297,12 +3294,12 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 28 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABSw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 28 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 28 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Simmering Pot — Complete Facility Audit — 2026-12-02.paper",
@@ -3337,22 +3334,22 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Additional Discovery Source Snapshots — Batch 33 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAACeQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Additional Discovery Source Snapshots — Batch 33 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Additional Discovery Source Snapshots — Batch 33 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 19 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABOQ",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 19 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 19 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Crafting Table — Consolidated Facility Audit — 2026-12-02.paper",
@@ -3387,22 +3384,22 @@
     {
       "path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 18 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABNw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Homeland Facility Record Source Snapshots — Batch 18 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Homeland Facility Record Source Snapshots — Batch 18 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Notion Additional Discovery Source Snapshots — Batch 32 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAACdw",
-      "owner": "03 - Homeland Infrastructure",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "03 - Homeland Infrastructure/Notion Additional Discovery Source Snapshots — Batch 32 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Additional Discovery Source Snapshots — Batch 32 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "03 - Homeland Infrastructure/Mine — Consolidated Facility Audit — 2026-12-02 (1).paper",
@@ -3427,52 +3424,52 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 02 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABDw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 02 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 02 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 18 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABWw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 18 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 18 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 03 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABEQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 03 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 03 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 19 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABXQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 19 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 19 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 14 — 2026-12-03 (1).paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABUw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 14 — 2026-12-03 (1).paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 14 — 2026-12-03 (1).paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Source Snapshot — Complete Aniimo Encyclopedia — 2026-12-03.paper",
@@ -3487,12 +3484,12 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 01 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABDQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 01 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 01 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Source Snapshot — Aniimo Individual Records Index — 2026-12-03.paper",
@@ -3507,22 +3504,22 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 07 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABHw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 07 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 07 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 06 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABFw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 06 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 06 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Held Item Catalogue — 28 Equipable Types — 2026-12-02.paper",
@@ -3537,22 +3534,22 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 05 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABFQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 05 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 05 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 04 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABEw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 04 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 04 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Species & Forms/Source Reconciliation/Aniimo Form Source Snapshot & Count Matrix — 2026-12-02.paper",
@@ -3757,102 +3754,102 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 09 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABIw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 09 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 09 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 13 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABTw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 13 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 13 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 25 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABaQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 25 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 25 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 08 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABIQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 08 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 08 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 24 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABZw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 24 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 24 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 12 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABTQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 12 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 12 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 11 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABJw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 11 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 11 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 10 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABJQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 10 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 10 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 16 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABVw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 16 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 16 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 20 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABXw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 20 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 20 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Migration Register — 2026-12-03.paper",
@@ -3867,12 +3864,12 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 21 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABYQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 21 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 21 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Evolution & Form Systems/Aniimo Evolutionary Lineage & Requirements Catalogue — 2026-12-02.paper",
@@ -3907,52 +3904,52 @@
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 17 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABWQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 17 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 17 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 22 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABYw",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 22 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 22 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 14 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABUQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 14 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 14 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 15 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABVQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 15 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 15 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 23 — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAABZQ",
-      "owner": "02 - Aniimo Encyclopedia",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "02 - Aniimo Encyclopedia/Notion Individual Aniimo Source Snapshots — Batch 23 — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Individual Aniimo Source Snapshots — Batch 23 — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "09 - Sources and Evidence/Source Reconciliation/Chimney Kiln & RV Ore-Chain Source Reconciliation — 2026-12-02 (1).paper",
@@ -4537,12 +4534,12 @@
     {
       "path": "04 - Recipes and Production/Notion Source Snapshot — Homeland Recipes & Products — 2026-12-03.paper",
       "file_id": "id:RwkG1Um8GBIAAAAAAAAA6w",
-      "owner": "04 - Recipes and Production",
+      "owner": "historical-evidence",
       "type": "retired-notion-export",
       "current_path": "04 - Recipes and Production/Notion Source Snapshot — Homeland Recipes & Products — 2026-12-03.paper",
       "recommended_path": "08 - Version History and Audits/Notion Historical Exports/Notion Source Snapshot — Homeland Recipes & Products — 2026-12-03.paper",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Notion is retired; preserve snapshots as historical migration evidence in the archive, not among active subject materials."
+      "reason": "Notion is retired; preserve this export as historical migration evidence in the version-history archive, not among active subject materials."
     },
     {
       "path": "04 - Recipes and Production/Formula Audits & Production Chains/Aniimo Homeland Recipe Method Normalization & Dependency Crosswalk — 2026-12-02.paper",
