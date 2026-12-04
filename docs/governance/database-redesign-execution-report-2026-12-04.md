@@ -12,8 +12,8 @@ Current baseline:
 - **60 structured JSON datasets** registered under `data/`.
 - **60/60 schema validations** passed.
 - **706 cross-dataset integrity checks** passed.
-- **307 provenance/source-lineage checks** passed.
-- **373 tracked GitHub files across 58 directories** in the latest placement inventory.
+- **308 provenance/source-lineage checks** passed.
+- **374 tracked GitHub files across 58 directories** in the latest placement inventory.
 - **182 Dropbox Research Library files** remain in the evidence and narrative archive.
 
 These checks validate structure, references and declared metadata. They do not certify source accuracy or complete field-level provenance.
@@ -45,7 +45,7 @@ GitHub is the canonical home for structured records, schemas and validation code
 - Registered the external-source crosswalk, facility operating constraints and resource-production operating models.
 - Added formal JSON Schemas for all three.
 - Updated the cross-domain catalogue, Homeland registry, schema index and placement inventory.
-- The live repository inventory now records 373 files and 58 directories; all 18 files added since the previous 355-file inventory were assigned an owner, type, destination and KEEP disposition.
+- The live repository inventory now records 374 files and 58 directories; all 18 files added since the previous 355-file inventory were assigned an owner, type, destination and KEEP disposition.
 - No source data was moved or deleted.
 
 ### 3. Production graph item lineage
@@ -66,16 +66,22 @@ The graph schema now requires at least one source reference per item. CI verifie
 - The facility operating-constraints dataset contains cross-facility power, environment, formula-gate and workflow constraints. Its formula references resolve through the normalized production graph or resource formula links.
 - The resource-production operating models cover Farmland, Mine, Well and Woodland. Their facility IDs and formula/source-record references resolve to their owning datasets.
 
-### 5. Automated validation
+### 5. Work-ability assignment lineage
 
-Latest successful run: [GitHub Actions 47438016830](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
+The consolidated assignment catalogue now contains 585 deterministic assignment IDs. Every row points to its exact source category capture, source record ID and zero-based row index. All 585 rows matched one-to-one against the 13 category source files, with no missing or duplicate source-row joins. The category files remain source captures; the consolidated catalogue is the normalized lookup layer.
+
+A dedicated schema requires the stable ID and source reference. CI validates each join and the catalogue remains linked to the existing 261-profile cross-domain identity crosswalk.
+
+### 6. Automated validation
+
+Latest successful run: [GitHub Actions 47438799948](https://github.com/Pheonnes/aniimo-research/actions/runs/47438799948).
 
 | Validation | Result |
 |---|---:|
 | Registered JSON datasets | 60 |
 | Schema mappings passed | 60/60 |
-| Cross-dataset integrity checks | 706 |
-| Provenance/source-lineage checks | 307 |
+| Cross-dataset integrity checks | 1,880 |
+| Provenance/source-lineage checks | 308 |
 | JSON parsing | Passed |
 | Python syntax | Passed |
 
@@ -96,8 +102,8 @@ The provenance checks confirm required fields and declared links. They do not es
 
 ### DB-O3 — Provenance and authority
 - **47 of 60 datasets remain not yet audited for provenance.**
-- Add row-level source lineage to the 585 work-ability assignments.
 - Add row-level source lineage to RV cost and quest reward records.
+- Work-ability assignment lineage is complete at the row-link level: 585/585 records resolve to the 13 source category captures.
 - Add field-specific source attribution to the 29 facility specifications.
 - Review field-level provenance across the remaining datasets.
 
