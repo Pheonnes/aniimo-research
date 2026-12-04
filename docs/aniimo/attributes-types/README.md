@@ -32,3 +32,14 @@ Five form-context pages now provide directly observed official-Wiki six-stat blo
 - Exact habitat and Home Ability text is retained raw because the Markdown extraction concatenates adjacent names and labels; no speculative splitting has been performed.
 - Data: [Official Wiki base-form details 001–010](../../../data/aniimo/forms/official-wiki-base-form-details-001-010.json); schema: [base-form detail schema](../../../data/aniimo/schemas/official-wiki-base-form-detail.schema.json).
 - Evidence class is OBSERVED_OFFICIAL_WIKI; verification status is DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED. This ten-entry capture does not establish current client truth or complete the full 124/265/277 roster.
+
+
+## Cross-source verification — Official Wiki vs AniimoVerse, entries 001–010 — 2026-12-03
+
+- Completed direct TinyFish capture of ten AniimoVerse Aniilog pages and joined them to ten Official Wiki Basic Form records.
+- Agreement: 10/10 identities, element sets, combat roles, trait names and base Magic Attack values. Official Wiki ATK equals AniimoVerse Base Magic Attack on all ten entries. All ten Official Wiki six-stat sums recompute exactly to the displayed Attributes total.
+- Mobility: six directly comparable labels match; four records are not scored because the Official Wiki page exposes Pathfinding/Home ability information rather than a separate Mobility label.
+- Skills: all 49 named skill rows found in AniimoVerse; 46 descriptions match exactly after normalization. Three Tornado rows disagree: Official Wiki = air vortex / Power 59; AniimoVerse = leaf vortex / Might 45 for Chirpi, Tromber and Tubster. Both sources list EP cost 20. This remains an OPEN SOURCE CONFLICT, not a resolved fact.
+- Power: 40 direct matches, three Tornado mismatches, six segmented/multi-stage values not directly comparable. Preserve the latter as such.
+- Structured record: [cross-source audit JSON](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-001-010.json); narrative report: [Cross-Source Audit](cross-source-audit-official-wiki-vs-aniimoverse-001-010.md).
+- Neither source is a live-client capture. Current in-game Tornado behaviour/power remains unverified.
