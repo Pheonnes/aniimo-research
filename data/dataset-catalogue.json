@@ -85,7 +85,7 @@
       "Homeland external sources": 1
     },
     "formal_schema_mappings": 60,
-    "formal_validation_claims": 59,
+    "formal_validation_claims": 60,
     "floot_runtime_status_counts": {
       "reference_only": 35,
       "planned_runtime_feed": 15,
@@ -824,7 +824,7 @@
       "primary_key": "species + form_as_reported",
       "schema_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "derived from two declared source datasets; field-level provenance inherits source records and match_rule",
       "downstream_consumers": [
         "Worker eligibility lookup",
@@ -833,7 +833,7 @@
       ],
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "floot_runtime_status": "planned_runtime_feed",
-      "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified.",
+      "notes": "Maps 261 unique species/form profiles to the 225-form Aniimo catalogue and to all 585 consolidated work-ability assignment IDs: 57 exact form matches, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Candidate form matches remain unverified.",
       "provenance_granularity": "derived_relationships_with_source_lineage",
       "provenance_audit_status": "source_lineage_declared_audit_pending"
     },
