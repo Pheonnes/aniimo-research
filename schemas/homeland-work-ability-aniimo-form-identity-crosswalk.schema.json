@@ -115,7 +115,8 @@
           "official_wiki_entry_id",
           "official_wiki_entry_ids",
           "official_wiki_source_numbers",
-          "roster_identity_status"
+          "roster_identity_status",
+          "assignment_ids"
         ],
         "properties": {
           "species": {
@@ -187,6 +188,15 @@
               "ambiguous_duplicate_name",
               "not_in_official_wiki_index"
             ]
+          },
+          "assignment_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^hwa-[a-z0-9-]+-lv[1-4]$"
+            }
           }
         },
         "additionalProperties": false
