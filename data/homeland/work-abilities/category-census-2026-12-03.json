@@ -359,12 +359,15 @@
   ],
   "validation_notes": [
     "All 13 AniimoVerse category pages were inspected with TinyFish. Their displayed level badges were independently summed to the displayed category total.",
-    "The 585-row total is the sum of the 13 category-page counts and is a sum of category-specific species-form records, not a unique Aniimo count.",
-    "AniimoTools counts/grouping differ from AniimoVerse exact-form rows; count deltas must not be interpreted as missing or extra Aniimo species without row-level joins.",
-    "Fire has a completed row-level comparison: all 21 AniimoTools entries match species/level assignments in AniimoVerse; AniimoVerse lists 13 additional regional-form rows.",
-    "Perfumery has a matching total and level split across sources; a full row-level join is still to be documented.",
-    "Hauling page reports two more entries not yet in the Aniilog on the AniimoTools guide; its visible level rows total 65 while header reports 56 Aniimo plus 11 forms.",
-    "Most AniimoVerse category pages showed Include unavailable entries unchecked. Hauling was checked and no additional rows appeared. Complete unavailable-entry coverage remains open."
+    "The 585-row total is the sum of the 13 category-page counts and is a sum of category-specific exact species-form records, not a unique Aniimo count.",
+    "AniimoTools groups base Aniimo entries and explicitly named forms; its visible assignment counts are not directly interchangeable with AniimoVerse exact-form row totals.",
+    "Artisanship: 38/38 AniimoTools visible assignments match; AniimoVerse has 18 additional exact-form rows. The current AniimoTools split is 12/15/3/8; retire the earlier unsupported expected split 6/24/13/13.",
+    "Fire: 21/21 AniimoTools species-level/explicit-form assignments match; AniimoVerse has 13 additional exact regional-form rows. AniimoGuide's older snapshot matches all eight shared base Fire species.",
+    "Leisure: 32/32 AniimoTools visible assignments match; AniimoVerse has 29 additional exact-form rows.",
+    "Perfumery: 2/2 exact species/form/level rows match between AniimoTools and AniimoVerse.",
+    "The other nine categories have page-level arithmetic verified and exact-form JSON rosters stored; their row-level AniimoTools joins remain pending.",
+    "Artisanship, Ice and Hauling were tested with Include unavailable entries unchecked and checked; no additional rows appeared in any of the three categories. The other ten categories have not yet had this filter test.",
+    "AniimoVerse rosters contain 122 distinct species names versus 96 in the 23 November AniimoGuide list: 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. Treat this as an unresolved source-coverage difference, not proof of new or deleted species."
   ],
   "aggregate_level_counts": {
     "1": 168,
@@ -476,6 +479,77 @@
     ],
     "aniimoguide_source_updated": "2026-11-23",
     "aniimoverse_category_scope": "13 category-page exact-form rosters, 585 rows",
-    "interpretation": "Coverage difference between the current AniimoVerse category roster and the older AniimoGuide species-level roster. Do not label AniimoVerse-only names as new species or AniimoGuide-only names as deleted without build/client evidence."
+    "interpretation": "Coverage difference between the current AniimoVerse category roster and the older AniimoGuide species-level roster. Do not label AniimoVerse-only names as new species or AniimoGuide-only names as deleted without build/client evidence.",
+    "aniimoguide_only_assignments": {
+      "Cheekie": [
+        {
+          "ability": "Ice",
+          "level": 1
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ],
+      "Malangel": [
+        {
+          "ability": "Ice",
+          "level": 1
+        },
+        {
+          "ability": "Artisanship",
+          "level": 1
+        }
+      ],
+      "Malevsera": [
+        {
+          "ability": "Ice",
+          "level": 3
+        },
+        {
+          "ability": "Artisanship",
+          "level": 3
+        }
+      ],
+      "Wavwal": [
+        {
+          "ability": "Ice",
+          "level": 3
+        },
+        {
+          "ability": "Hauling",
+          "level": 1
+        }
+      ]
+    },
+    "filter_tests": {
+      "Artisanship": {
+        "checked": false,
+        "unchecked": true,
+        "rowsBefore": 56,
+        "rowsAfter": 56,
+        "added": 0
+      },
+      "Ice": {
+        "checked": false,
+        "unchecked": true,
+        "rowsBefore": 32,
+        "rowsAfter": 32,
+        "added": 0
+      },
+      "Hauling": {
+        "checked": true,
+        "rowsBefore": 108,
+        "rowsAfter": 108,
+        "added": 0
+      }
+    }
+  },
+  "artisanship_label_discrepancy": {
+    "species": "Jabster",
+    "level": 3,
+    "visible_category_form_label": "Rainfall Form",
+    "linked_detail_path": "/aniilog/jabster/rainstorm-form",
+    "status": "VISIBLE_LABEL_AND_LINK_SLUG_DIFFER; preserve visible label, investigate slug"
   }
 }
