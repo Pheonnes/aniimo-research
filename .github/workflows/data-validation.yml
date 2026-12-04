@@ -33,6 +33,9 @@ jobs:
       - name: Validate cross-dataset integrity
         run: python scripts/validate_data_integrity.py
 
+      - name: Audit core provenance metadata
+        run: python scripts/validate_provenance_coverage.py
+
       - name: Validate JSON files
         run: |
           python - <<'PY'
