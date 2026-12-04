@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
+  "title": "Aniimo Form Skill Trait Identity Crosswalk",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "identity_rules",
+    "summary",
+    "sources",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "aniimo-form-skill-trait-identity-crosswalk"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identity_rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "form_detail_records",
+        "linked_form_ids",
+        "outside_225_subset",
+        "skill_links",
+        "trait_links",
+        "unmatched_skill_links",
+        "unmatched_trait_links"
+      ],
+      "properties": {
+        "form_detail_records": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "linked_form_ids": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outside_225_subset": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "skill_links": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "trait_links": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unmatched_skill_links": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unmatched_trait_links": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "detail_record_id",
+          "source_number",
+          "aniimo",
+          "form_context",
+          "source_url",
+          "related_form_id",
+          "cross_source_identity_status",
+          "skill_links",
+          "trait_links"
+        ],
+        "properties": {
+          "detail_record_id": {
+            "type": "string"
+          },
+          "source_number": {
+            "type": "string"
+          },
+          "aniimo": {
+            "type": "string"
+          },
+          "form_context": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "related_form_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cross_source_identity_status": {
+            "type": "string"
+          },
+          "skill_links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "skill_name",
+                "skill_id",
+                "detail_skill_type",
+                "cost",
+                "power",
+                "is_basic_attack"
+              ],
+              "properties": {
+                "skill_name": {
+                  "type": "string"
+                },
+                "skill_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "detail_skill_type": {
+                  "type": "string"
+                },
+                "cost": {
+                  "type": "integer"
+                },
+                "power": {
+                  "type": "integer"
+                },
+                "is_basic_attack": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "trait_links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "trait_name",
+                "trait_id"
+              ],
+              "properties": {
+                "trait_name": {
+                  "type": "string"
+                },
+                "trait_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
