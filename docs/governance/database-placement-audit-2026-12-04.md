@@ -4,7 +4,7 @@
 
 ## Inventory scope
 
-- GitHub: **310 tracked files**, 55 directories (366 tree entries total), including this audit and its machine-readable inventory.
+- GitHub: **317 tracked files**, 56 directories (373 tree entries total), including this audit and its machine-readable inventory.
 - Dropbox Research Library: **182 files**, 208 total file/folder objects.
 - Notion: retired; preserved exports are historical evidence only.
 - No source records were moved or deleted during this audit.
