@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/dataset-catalogue.schema.json",
+  "title": "Aniimo Cross-Domain Dataset Catalogue",
+  "description": "Metadata contract for every structured JSON data file under data/ in the Aniimo research repository.",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "inventory_scope",
+    "authority_rules",
+    "record_role_definitions",
+    "summary",
+    "datasets"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "cross-domain-structured-data-catalogue"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inventory_scope": {
+      "type": "object",
+      "required": [
+        "data_json_file_count",
+        "includes",
+        "excludes"
+      ],
+      "properties": {
+        "data_json_file_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "includes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excludes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "authority_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "record_role_definitions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "total_files",
+        "domains",
+        "formal_schema_mappings",
+        "formal_validation_claims"
+      ],
+      "properties": {
+        "total_files": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "domains": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "formal_schema_mappings": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "formal_validation_claims": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "domain",
+          "record_role",
+          "authority_status",
+          "primary_collection",
+          "record_count",
+          "primary_key",
+          "schema_path",
+          "schema_validation_status",
+          "provenance_status",
+          "downstream_consumers",
+          "downstream_consumers_status",
+          "notes"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "^data/.+\\.json$"
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authority_status": {
+            "type": "string"
+          },
+          "primary_collection": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record_count": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "primary_key": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "schema_path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "schema_validation_status": {
+            "type": "string"
+          },
+          "provenance_status": {
+            "type": "string"
+          },
+          "downstream_consumers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "downstream_consumers_status": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}
