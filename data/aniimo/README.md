@@ -37,3 +37,7 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 
 - [Official Wiki base-form details 011–020](forms/official-wiki-base-form-details-011-020.json) — direct captures for Iris through Hummin.
 - [Cross-source audit 011–020](forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json) — paired Official Wiki/AniimoVerse verification.
+
+- [Official Wiki form details 021–030](forms/official-wiki-form-details-021-030.json) — entries 021–029 Basic Form and Somniwing 030 Prismana Form.
+- [Cross-source audit 021–030](forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json) — preserves Rock/Earth, Hexxin ATK and Verdant Beam conflicts.
+- [Generalized Official Wiki form detail schema](schemas/official-wiki-form-detail.schema.json).
