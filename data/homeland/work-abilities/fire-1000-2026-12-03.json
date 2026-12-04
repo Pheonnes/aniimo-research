@@ -1,0 +1,234 @@
+{
+  "record_id": "HWA-FIRE-2026-12-03",
+  "title": "Fire Homeland Work-Ability Exact-Form Roster",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/fire-1000",
+    "evidence_class": "OBSERVED_SECONDARY_WEB_PAGE",
+    "capture_method": "TinyFish live browser extraction; row-by-row transcription and independent subtotal arithmetic",
+    "captured_at": "2026-12-03",
+    "page_build_or_update_date": null,
+    "page_global_context": {
+      "production_formulas": 783,
+      "rv_levels": 22,
+      "work_abilities": 13
+    }
+  },
+  "scope": {
+    "ability": "Fire",
+    "counting_unit": "exact species-form rows",
+    "total_rows": 34,
+    "unique_species_count": 13,
+    "pagination": "single page; no pagination controls observed",
+    "level_counts": {
+      "1": 5,
+      "2": 11,
+      "3": 14,
+      "4": 4
+    },
+    "arithmetic_check": "5 + 11 + 14 + 4 = 34",
+    "arithmetic_verified": true
+  },
+  "rows": [
+    {
+      "species": "Infergon",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Magmarex",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Sparkelf",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Ekrim",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Highland Form",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Forest",
+      "level": 3
+    },
+    {
+      "species": "Flamerion",
+      "form": "Flowerfield",
+      "level": 3
+    },
+    {
+      "species": "Ignitis",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Infergon",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Magmarex",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Highland Form",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Thunderstorm",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Sparkelf",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Flameruff",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Timberline Form",
+      "level": 2
+    },
+    {
+      "species": "Ignitis",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Lavazar",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Forest",
+      "level": 2
+    },
+    {
+      "species": "Sparki",
+      "form": "Flowerfield",
+      "level": 2
+    },
+    {
+      "species": "Squashel",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Emberpup",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Squarrel",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Wisptis",
+      "form": "Highland Form",
+      "level": 1
+    }
+  ],
+  "normalization_notes": [
+    "Species and form labels are preserved as displayed in the category roster.",
+    "The page's link labels reportedly include 'Mountain Woods Form' in places; the roster label captured in the category rows is 'Timberline Form'. This is retained as a source-label discrepancy/alias candidate, not silently normalized.",
+    "AniimoVerse's 783-formula, 22-RV-level, and 13-work-ability figures are global Homeland page context, not Fire-specific totals."
+  ],
+  "cross_source_assessment": {
+    "aniimotools": {
+      "result": "NO_EQUIVALENT_GUIDE_FOUND",
+      "searched": "AniimoTools guides, tools, data sources, and site search",
+      "comparable_roster": false
+    },
+    "status": "SOURCE_INTERNAL_VERIFICATION_ONLY",
+    "limitation": "No independent second-source Fire staffing roster was found. The AniimoTools site did not provide an equivalent Homeland work-ability guide, so its absence is not corroboration of the 34-row roster.",
+    "client_verified": false
+  },
+  "verification": {
+    "tinyfish_full_page_capture": true,
+    "independent_row_count": 34,
+    "independent_level_counts": {
+      "1": 5,
+      "2": 11,
+      "3": 14,
+      "4": 4
+    },
+    "matches_reported_total": true,
+    "matches_level_subtotals": true,
+    "source_cross_validation": false,
+    "live_client_validation": false,
+    "status": "VERIFIED_PAGE_TRANSCRIPTION; NOT_CROSS_SOURCE_VERIFIED; NOT_CLIENT_VERIFIED"
+  }
+}
