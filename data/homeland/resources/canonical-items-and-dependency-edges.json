@@ -2921,7 +2921,7 @@
       "formula_id": "carousel-mill-milled-rice",
       "facility_id": "carousel-mill",
       "output_item_id": "item-milled-rice",
-      "output_quantity": null,
+      "output_quantity": 1,
       "formula_variant": "standard",
       "workload": 54,
       "required_ability": "Wind",
@@ -2933,7 +2933,8 @@
         "timer_status": "source-reported/modelled"
       },
       "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
-      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+      "evidence_status": "source-transcribed from Carousel Mill recipe ledger; no new live-client test"
     },
     {
       "formula_id": "carousel-mill-tofu",
@@ -3047,7 +3048,7 @@
       "formula_id": "carousel-mill-cocoa-powder",
       "facility_id": "carousel-mill",
       "output_item_id": "item-cocoa-powder",
-      "output_quantity": null,
+      "output_quantity": 1,
       "formula_variant": "standard",
       "workload": 81,
       "required_ability": "Wind",
@@ -3059,7 +3060,8 @@
         "timer_status": "source-reported/modelled"
       },
       "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
-      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+      "evidence_status": "source-transcribed from Carousel Mill recipe ledger; no new live-client test"
     },
     {
       "formula_id": "carousel-mill-coconut-milk",
