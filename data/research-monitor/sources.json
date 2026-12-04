@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "monitor_only": true,
+    "never_promote_findings_automatically": true,
+    "max_sources_per_run": 2,
+    "request_timeout_seconds": 20,
+    "user_agent": "AniimoResearchMonitor/1.0 (+https://github.com/Pheonnes/aniimo-research)"
+  },
+  "sources": [
+    {
+      "id": "official_news",
+      "name": "Aniimo official website — news and announcements",
+      "url": "https://www.aniimo.com/en/main",
+      "tier": "primary",
+      "priority": 1,
+      "purpose": "Detect official announcements, patch notices, known issues and season updates."
+    },
+    {
+      "id": "aniimoverse_aniilog",
+      "name": "AniimoVerse Aniilog",
+      "url": "https://www.aniimoverse.com/aniilog",
+      "tier": "secondary",
+      "priority": 2,
+      "purpose": "Detect changes to the Aniimo and form index; reconcile source-specific counters rather than assuming a universal total."
+    },
+    {
+      "id": "aniimoplay_aniidex",
+      "name": "AniimoPlay Aniidex",
+      "url": "https://aniimoplay.com/aniidex",
+      "tier": "secondary",
+      "priority": 2,
+      "purpose": "Detect changes to numbered-entry and alternate-form catalogue coverage."
+    },
+    {
+      "id": "aniimoguide_aniidex",
+      "name": "AniimoGuide Aniidex",
+      "url": "https://aniimoguide.com/aniidex",
+      "tier": "secondary",
+      "priority": 3,
+      "purpose": "Detect changes to roster, form and acquisition reference pages."
+    },
+    {
+      "id": "aniimoverse_skills",
+      "name": "AniimoVerse Skills",
+      "url": "https://www.aniimoverse.com/skills",
+      "tier": "secondary",
+      "priority": 2,
+      "purpose": "Detect changes to skill definitions and source-list coverage."
+    },
+    {
+      "id": "aniimoverse_traits",
+      "name": "AniimoVerse Traits",
+      "url": "https://www.aniimoverse.com/traits",
+      "tier": "secondary",
+      "priority": 3,
+      "purpose": "Detect changes to trait definitions and source-list coverage."
+    },
+    {
+      "id": "aniimotools_homeland",
+      "name": "AniimoTools — Aniimo at Work",
+      "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+      "tier": "secondary",
+      "priority": 2,
+      "purpose": "Detect changes to Homeland work-ability assignments and source scope."
+    }
+  ]
+}
