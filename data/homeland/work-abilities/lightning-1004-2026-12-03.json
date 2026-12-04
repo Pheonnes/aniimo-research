@@ -1,0 +1,177 @@
+{
+  "record_id": "HWA-LIGHTNING-2026-12-03",
+  "ability": "Lightning",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/lightning-1004",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "f1d0ae4c-8af3-411c-a476-74de85758bcf",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 26,
+  "unique_species_count": 19,
+  "level_counts": {
+    "1": 5,
+    "2": 6,
+    "3": 11,
+    "4": 4
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Blazen",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Luminelle",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Besauce",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Blazen",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Blazen",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Dazmand",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Fenmane",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Jaguaraun",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Hoptail",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Thunderstorm",
+      "level": 2
+    },
+    {
+      "species": "Sherro",
+      "form": "Thunderstorm",
+      "level": 2
+    },
+    {
+      "species": "Thornblade",
+      "form": "Thunderstorm",
+      "level": 2
+    },
+    {
+      "species": "Turbo",
+      "form": "Rainfall Form",
+      "level": 2
+    },
+    {
+      "species": "Veilfloat",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Bolty",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Bolty",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Bulbly",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Fentuft",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Rainfall Form",
+      "level": 1
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 23,
+    "level_counts": {
+      "1": 4,
+      "2": 6,
+      "3": 9,
+      "4": 4
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 3
+  },
+  "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
+  "verification": {
+    "extracted_rows": 26,
+    "expected_page_rows": 26,
+    "level_badges_sum": 26,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
