@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 55,
+    "data_json_file_count": 56,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -60,7 +60,7 @@
     "change_impact_audit": "Historical interpretation of a version/season transition."
   },
   "summary": {
-    "total_files": 55,
+    "total_files": 56,
     "domains": {
       "Aniimo forms": 14,
       "Aniimo roster": 2,
@@ -72,7 +72,7 @@
       "Homeland production": 1,
       "Homeland resources": 1,
       "Homeland RV progression": 1,
-      "Homeland work abilities": 15,
+      "Homeland work abilities": 16,
       "Homeland staffing": 7,
       "Project governance": 1,
       "Player progression": 1,
@@ -80,16 +80,16 @@
       "World systems": 1,
       "Version history": 1
     },
-    "formal_schema_mappings": 55,
+    "formal_schema_mappings": 56,
     "formal_validation_claims": 55,
     "floot_runtime_status_counts": {
       "reference_only": 32,
-      "planned_runtime_feed": 13,
+      "planned_runtime_feed": 14,
       "project_operations_only": 5,
       "live_runtime_feed": 2,
       "test_capture_only": 3
     },
-    "downstream_consumer_declarations": 55
+    "downstream_consumer_declarations": 56
   },
   "datasets": [
     {
@@ -1149,6 +1149,27 @@
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
       "floot_runtime_status": "project_operations_only"
+    },
+    {
+      "path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
+      "domain": "Homeland work abilities",
+      "record_role": "cross_domain_identity_crosswalk",
+      "authority_status": "derived_join_aid_not_source_evidence",
+      "primary_collection": "records",
+      "record_count": 261,
+      "primary_key": "species + form_as_reported",
+      "schema_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "automated_validation_pending",
+      "provenance_status": "derived from two declared source datasets; field-level provenance inherits source records and match_rule",
+      "downstream_consumers": [
+        "Worker eligibility lookup",
+        "Aniimo encyclopedia identity joins",
+        "Floot cross-domain search (planned)"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "floot_runtime_status": "planned_runtime_feed",
+      "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified."
     }
   ]
 }
