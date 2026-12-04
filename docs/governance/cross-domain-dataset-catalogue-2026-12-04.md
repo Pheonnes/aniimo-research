@@ -50,10 +50,10 @@ A source capture is not automatically canonical. An audit does not replace the r
 
 ## Current structural validation
 
-The latest successful GitHub Actions run is [47438799948](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
+The latest successful GitHub Actions run is [47439152072](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
 
 - **60/60** registered datasets passed their declared JSON Schema validation.
-- **1,880** cross-dataset integrity checks passed.
+- **2,729** cross-dataset integrity checks passed.
 - **308** provenance and source-lineage checks passed.
 - JSON parsing and Python syntax checks passed.
 - The 60-dataset catalogue and 16-entry Homeland registry counts match their stored collections.
@@ -108,7 +108,7 @@ Specific remaining lineage work includes:
 - Field-level provenance review across the remaining 47 unaudited datasets.
 - Review of unresolved source identities and conflicting records.
 
-The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. The 585 work-ability assignments also have exact row-level links to the 13 source category captures. These are lineage-link milestones, not source-accuracy verification.
+The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. The 585 work-ability assignments also have exact row-level links to the 13 source category captures, and all 261 species-form profiles link back to those assignment IDs exactly once. These are lineage-link milestones, not source-accuracy verification.
 
 ## Maintenance rules
 
