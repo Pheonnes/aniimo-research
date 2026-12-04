@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Roster Source Census Reconciliation",
+  "type": "object",
+  "required": [
+    "observations",
+    "next_actions"
+  ],
+  "properties": {
+    "observations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "url",
+          "evidence_class"
+        ],
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "evidence_class": {
+            "type": "string"
+          },
+          "rendered_index_rows": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unique_display_names": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
