@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Phonolfactory Table dependency expansion — personal care and fragrance](resources/phonolfactory-dependency-expansion-2026-12-04.md)
+
 - [Downstream recipe expansion — shared Mill intermediates](resources/downstream-recipe-expansion-2026-12-04.md)
 
 - [Canonical item catalogue and first dependency edges — resource systems + Carousel Mill](resources/canonical-items-and-dependency-edges.md)
