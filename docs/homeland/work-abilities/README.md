@@ -40,7 +40,7 @@ Artisanship and Ice were tested with the unavailable-entry checkbox both off and
 
 ## Canonical exact-form rosters
 
-All 13 AniimoVerse category pages have been transcribed into structured JSON. The 585 records reconcile to the 13 page totals and aggregate level badges.
+All 13 AniimoVerse category pages have been transcribed into structured JSON. The 585 consolidated assignment records reconcile one-to-one with the 585 rows in the 13 source captures. Every consolidated row now has a deterministic `assignment_id` and a `source_ref` to its exact category file, source record ID and zero-based row index. The consolidated file is the lookup layer; the 13 category files remain the source captures.
 
 - [Artisanship roster — JSON](../../../data/homeland/work-abilities/artisanship-1101-2026-12-03.json)
 - [Dark roster — JSON](../../../data/homeland/work-abilities/dark-1007-2026-12-03.json)
