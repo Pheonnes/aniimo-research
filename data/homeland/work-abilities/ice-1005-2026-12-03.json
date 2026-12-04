@@ -7,7 +7,8 @@
     "captured_at": "2026-12-03",
     "tinyfish_run_id": "433c9b33-344c-4ca6-a21e-0e5ccd7b8787",
     "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
-    "page_update_date": null
+    "page_update_date": null,
+    "follow_up_tinyfish_run_id": "2860cf00-3053-484b-bde8-166b17108a07"
   },
   "counting_unit": "exact species-form rows",
   "total_rows": 32,
@@ -203,5 +204,13 @@
     "cross_source_row_join": false,
     "live_client_verified": false,
     "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  },
+  "unavailable_filter_test": {
+    "checkbox_present": true,
+    "default_checked": false,
+    "enabled_checked": true,
+    "total_before": 32,
+    "total_after": 32,
+    "additional_rows": 0
   }
 }
