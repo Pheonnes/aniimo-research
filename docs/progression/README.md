@@ -1,5 +1,9 @@
 # Progression Research
 
+## Foundation completion control
+
+The project-wide completion target and progress controls are defined in the [Aniimo Foundation Completion Roadmap](../governance/aniimo-foundation-completion-roadmap.md) and [machine-readable progress register](../../data/progression/foundation-progress-register.json). Player progression research (levels, Wayfarer ranks, quests and rewards) is one of eleven foundations; it is not the same as the overall research-project completion programme.
+
 Stage-based player guidance, first-clear optimization, currency priorities and endgame EXP research.
 
 - [Player progression — stage-based route and min-max](stage-based-progression.md)
