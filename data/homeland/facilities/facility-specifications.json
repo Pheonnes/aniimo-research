@@ -278,8 +278,89 @@
           "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
-          "value": null,
-          "status": "not_stated"
+          "value": [
+            {
+              "rv": 3,
+              "total_cap": 2
+            },
+            {
+              "rv": 4,
+              "total_cap": 2
+            },
+            {
+              "rv": 5,
+              "total_cap": 3
+            },
+            {
+              "rv": 6,
+              "total_cap": 3
+            },
+            {
+              "rv": 7,
+              "total_cap": 4
+            },
+            {
+              "rv": 8,
+              "total_cap": 4
+            },
+            {
+              "rv": 9,
+              "total_cap": 5
+            },
+            {
+              "rv": 10,
+              "total_cap": 5
+            },
+            {
+              "rv": 11,
+              "total_cap": 6
+            },
+            {
+              "rv": 12,
+              "total_cap": 6
+            },
+            {
+              "rv": 13,
+              "total_cap": 7
+            },
+            {
+              "rv": 14,
+              "total_cap": 7
+            },
+            {
+              "rv": 15,
+              "total_cap": 8
+            },
+            {
+              "rv": 16,
+              "total_cap": 8
+            },
+            {
+              "rv": 17,
+              "total_cap": 9
+            },
+            {
+              "rv": 18,
+              "total_cap": 9
+            },
+            {
+              "rv": 19,
+              "total_cap": 10
+            },
+            {
+              "rv": 20,
+              "total_cap": 10
+            },
+            {
+              "rv": 21,
+              "total_cap": 10
+            },
+            {
+              "rv": 22,
+              "total_cap": 10
+            }
+          ],
+          "status": "source_reported"
         }
       },
       "source_paths": [
@@ -288,7 +369,7 @@
         "docs/homeland/facilities/mine/outputs.md",
         "docs/homeland/facilities/mine/timing-staffing.md"
       ],
-      "unresolved_or_qualification": "Maximum Level 7 at RV21; level-by-level RV gates and placement cap are not captured in the current overview/upgrades page."
+      "unresolved_or_qualification": "Placement caps RV3–RV22 now source-reconciled. Maximum Level 7 at RV21; one Earth worker and Playful +20% are source-reported."
     },
     {
       "facility_id": "well",
@@ -373,8 +454,85 @@
           "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
-          "value": null,
-          "status": "not_stated"
+          "value": [
+            {
+              "rv": 4,
+              "total_cap": 1
+            },
+            {
+              "rv": 5,
+              "total_cap": 1
+            },
+            {
+              "rv": 6,
+              "total_cap": 1
+            },
+            {
+              "rv": 7,
+              "total_cap": 1
+            },
+            {
+              "rv": 8,
+              "total_cap": 2
+            },
+            {
+              "rv": 9,
+              "total_cap": 2
+            },
+            {
+              "rv": 10,
+              "total_cap": 2
+            },
+            {
+              "rv": 11,
+              "total_cap": 2
+            },
+            {
+              "rv": 12,
+              "total_cap": 2
+            },
+            {
+              "rv": 13,
+              "total_cap": 2
+            },
+            {
+              "rv": 14,
+              "total_cap": 3
+            },
+            {
+              "rv": 15,
+              "total_cap": 3
+            },
+            {
+              "rv": 16,
+              "total_cap": 3
+            },
+            {
+              "rv": 17,
+              "total_cap": 3
+            },
+            {
+              "rv": 18,
+              "total_cap": 3
+            },
+            {
+              "rv": 19,
+              "total_cap": 4
+            },
+            {
+              "rv": 20,
+              "total_cap": 4
+            },
+            {
+              "rv": 21,
+              "total_cap": 4
+            },
+            {
+              "rv": 22,
+              "total_cap": 4
+            }
+          ],
+          "status": "source_reported"
         }
       },
       "source_paths": [
@@ -383,7 +541,7 @@
         "docs/homeland/facilities/well/outputs.md",
         "docs/homeland/facilities/well/timing-staffing.md"
       ],
-      "unresolved_or_qualification": "Maximum Level 6 at RV21; level-by-level RV gates and placement cap not supplied in the focused upgrade record."
+      "unresolved_or_qualification": "Placement caps RV4–RV22 now source-reconciled. Maximum Level 6 at RV21; one Water worker and Faithful +20% are source-reported."
     },
     {
       "facility_id": "woodland",
