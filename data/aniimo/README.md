@@ -46,3 +46,6 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 - [Cross-source audit 031–040](forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json) — paired source check; preserves Arc Strike description conflict.
 
 - [Paired source audit summary 001–040](forms/cross-source-audit-summary-001-040.json) — aggregate coverage, agreement rates and five unresolved source-conflict groups.
+
+- [Official Wiki base-form details 041–050](forms/official-wiki-base-form-details-041-050.json) — direct records for Ignitis through Popota.
+- [Cross-source audit 041–050](forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json) — paired verification; preserves Blazen base-attack discrepancy.
