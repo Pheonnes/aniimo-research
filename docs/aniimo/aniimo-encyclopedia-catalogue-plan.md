@@ -410,3 +410,12 @@ A live browser audit observed the page headline of 265 entries, the 0/261 tracke
 ## Paired source audit summary — Official Wiki and AniimoVerse entries 001–040 — 2026-12-03
 
 Forty Official Wiki page records are now captured and paired with AniimoVerse pages (39 Basic Form pages plus Somniwing Prismana Form 030). Aggregate structured coverage: 168 named-skill rows, 208 skill rows including ATK basic attacks, 40 traits, 80 visible Resonance Training rows; 31 exact links to the 225-row multi-form subset and nine records outside that subset. Cross-source agreement: 40/40 identities, 38/40 element sets, 40/40 roles, 39/40 base ATK values, 40/40 stat-sum calculations and 40/40 trait names. 163/168 skill descriptions match after normalization. Five open conflict groups are preserved: Tornado, Verdant Beam, Arc Strike, Rock/Earth element terminology, and Hexxin ATK. See [aggregate audit JSON](../../../data/aniimo/forms/cross-source-audit-summary-001-040.json) and [aggregate report](../species-forms/cross-source-audit-summary-001-040.md).
+
+
+## Official Wiki direct base-form capture — entries 041–050 — 2026-12-03
+
+- Captured Official Wiki Basic Form pages 041–050: Ignitis, Bonesky, Fenrier, Glynsera, Bolty, Blazen, Squarrel, Squashel, Susuta and Popota. Ten records contain 35 named-skill rows, 10 traits and 20 visible Resonance Training rows. All ten six-stat sums recompute exactly to displayed Attributes totals.
+- Eight records link to exact Basic Form IDs in the 225-row multi-form subset; Squarrel and Squashel are outside that multi-form subset.
+- Paired AniimoVerse comparison: 10/10 identity, element, role and trait agreement; 9/10 base ATK agreement. Blazen differs: Official Wiki ATK 90 vs AniimoVerse Base Magic Attack 100. All 35 named skill descriptions match after normalization. 31 direct power and 31 directly comparable EP-cost values match; four each are not directly comparable.
+- Structured data: [Official Wiki details 041–050](../../../data/aniimo/forms/official-wiki-base-form-details-041-050.json); [cross-source audit 041–050](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json).
+- The Blazen discrepancy remains unresolved. No live-client verification claimed.
