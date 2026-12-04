@@ -30,6 +30,7 @@
 - [Claw Game Cooker — complete 17-record recipe catalogue](resources/claw-game-cooker-full-catalogue-2026-12-04.md)
 - [Blazing Stove — complete 21-current-recipe catalogue](resources/blazing-stove-full-catalogue-2026-12-04.md)
 - [Chimney Kiln — complete 4-formula ore conversion catalogue](resources/chimney-kiln-full-catalogue-2026-12-04.md)
+- [Woodworking Bench — complete 4-formula timber conversion catalogue](resources/woodworking-bench-full-catalogue-2026-12-04.md)
 
 - [Crafting Table — complete 32-recipe catalogue](resources/crafting-table-full-catalogue-2026-12-04.md)
 
