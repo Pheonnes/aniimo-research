@@ -52,7 +52,7 @@ The following four category joins are now complete:
 
 ## Unavailable-entry filter boundary
 
-Artisanship, Ice and Hauling were explicitly inspected with the "Include unavailable entries" checkbox both unchecked and checked; none gained additional rows (56, 32 and 108 remained unchanged respectively). The other ten category pages were captured in their default visible state; unavailable-entry coverage remains untested for those categories.
+Artisanship and Ice were explicitly inspected with the "Include unavailable entries" checkbox both unchecked and checked; neither gained additional rows (56 and 32 remained unchanged). Hauling was captured with the checkbox enabled and 108 rows visible, but a before/after toggle comparison was not performed. The other ten category pages were captured in their default visible state; unavailable-entry coverage remains untested for those categories.
 
 ## Species coverage comparison: AniimoVerse vs AniimoGuide
 
