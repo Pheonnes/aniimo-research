@@ -25,12 +25,15 @@ This catalogue records exact Aniimo species-form rows by Homeland work-ability l
 | Ice | 32 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
 | Leisure | 61 | TinyFish exact-form capture exists; canonical ingestion pending |
 | Light | 13 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
-| Lightning | Pending | TinyFish run queued |
+| Lightning | 26 | TinyFish capture and arithmetic check complete; row-level crosswalk pending |
 | Perfumery | 2 | TinyFish exact-form capture exists; canonical ingestion pending |
-| Water | Pending | TinyFish run queued |
+| Water | 60 | TinyFish capture and arithmetic check complete; row-level crosswalk pending |
 | Wind | 52 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
 
 ## Canonical records
+
+- [13-category census and source reconciliation — 2026-12-03](category-census-and-source-reconciliation-2026-12-03.md)
+- [13-category structured census — JSON](../../../data/homeland/work-abilities/category-census-2026-12-03.json)
 
 - [Fire exact-form roster — 2026-12-03](fire-worker-roster-2026-12-03.md)
 - [Fire structured data — JSON](../../../data/homeland/work-abilities/fire-1000-2026-12-03.json)
