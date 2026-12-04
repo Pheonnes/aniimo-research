@@ -19,7 +19,7 @@
 |---|---|---|---|
 | F01 | Game & World | [Foundation guide](01-game-world.md) | Regions, maps, locations, world rules, weather |
 | F02 | Aniimo Encyclopedia | [Aniimo index](../aniimo/README.md) | Species, forms, identity, stats, skills, traits, evolution |
-| F03 | Combat | [Combat guide](../combat/combat-foundations-team-optimization.md) | Combat rules, elements, skills, teams |
+| F03 | Combat | [Combat index](../combat/README.md) | Combat rules, elements, skills, teams |
 | F04 | Player Progression | [Progression index](../progression/README.md) | Player levels, Wayfarer ranks, quests, unlocks, rewards |
 | F05 | Capture & Collection | [Foundation guide](05-capture-collection.md) | Capture, eggs, habitats, acquisition, collection |
 | F06 | Homeland | [Homeland index](../homeland/README.md) | RV, facilities, recipes, crops, resources, workers, logistics |
@@ -27,7 +27,13 @@
 | F08 | Multiplayer & Social | [Foundation guide](08-multiplayer-social.md) | Parties, co-op, visits, social systems |
 | F09 | Activities & Endgame | [Pathfinder index](../progression/pathfinder-challenges.md) | Challenges, events, badges, repeatable activities |
 | F10 | Narrative & Quests | [Quest/progression reconciliation](../progression/main-story-and-progression-gate-reconciliation-2026-12-03.md) | Main story, side quests, NPCs, prerequisites |
-| F11 | Live Operations & Version History | [Version history](../version-history/2026-12-02-season-transition-and-hotfix.md) | Patches, hotfixes, seasons, known issues, change impact |
+| F11 | Live Operations & Version History | [Version history index](../version-history/README.md) | Patches, hotfixes, seasons, known issues, change impact |
+
+## Structured data and schemas
+
+- [Structured data directory](../../data/README.md) — domain ownership and canonical data entry points.
+- [Schema catalogue](../../schemas/README.md) — current schema locations and validation boundaries.
+- [Database placement audit](../governance/database-placement-audit-2026-12-04.md) — file-by-file ownership and migration candidates.
 
 ## Homeland quick navigation
 
@@ -38,7 +44,6 @@
 - [Homeland question-first lookup and data model](../homeland/data-model.md) — record types, relationships and unknown-value rules.
 - [Homeland dataset registry](../../data/homeland/dataset-registry.json) — canonical data ownership, coverage and application consumers.
 - [Homeland catalogue index](../homeland/catalogue-index.md) — categorized production and facility references.
-- [Current database placement audit](../governance/database-placement-audit-2026-12-04.md) — path-by-path ownership and what belongs in each layer.
 - [Work-ability catalogue](../homeland/work-abilities/README.md) — category rosters and staffing crosswalks.
 - [RV progression](../homeland/rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md) — RV1–22 upgrade ladder and disputed values.
 - [Calculated staffing baseline](../homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md) — derived staffing scenarios, not raw source facts.
