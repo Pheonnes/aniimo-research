@@ -4,6 +4,9 @@
 **Registry scope:** navigation and documented facility-family coverage only.  
 **Snapshot:** 2026-12-04
 
+- [Canonical facility specifications](specifications.md) — source-backed mechanics for the 29 stable facility IDs.
+- [Structured facility specification data](../../../data/homeland/facilities/facility-specifications.json) · [Schema](../../../schemas/facility-specifications.schema.json)
+
 This registry gives every facility family one stable project-local key and one canonical overview path. The keys are repository identifiers, not game IDs.
 
 ## Coverage interpretation
