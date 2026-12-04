@@ -141,3 +141,18 @@ Potential distinction: initial RV/Homeland access, tutorial/prologue quest avail
 
 **Last checked:** 2026-12-03.  
 **Verification boundary:** Officially confirmed gate reductions are separated from secondary-source progression details. No live-client screenshot was available for this audit.
+
+
+## 7. Superseding Elite Training structure update — 2026-12-03
+
+The promotion-ladder section above is a baseline summary and is incomplete for the current post-Part-2 build. See the new [Elite Training dependency matrix and Whisperwake extension](elite-training-dependency-matrix-and-whisperwake-extension-2026-12-03.md) for the corrected structure.
+
+Key corrections:
+- Breezy Chapters 1–6 form the original promotion path through Trailblazer I.
+- Breezy Chapter 7 (Windwild Finale) is not the Trailblazer II promotion chapter; it is a non-title badge/point progression stage.
+- The later Chapter of Whisperwake has two stages: **Land of Tides: The Call of Crescent Bay** feeds Trailblazer II, and **All Out: The Torrents of Skytear Rift** feeds Trailblazer III.
+- Each chapter's promotion gate is reported as four of five required Core Course objectives; the two challenge objectives are separate.
+- The official Part 2 notice says Chapter of Whisperwake requires Trailblazer I and advanced Whisperwake story progression, and gives a return-to-Breezy-Chapter-6 instruction for players whose title-promotion flow is not yet complete.
+- Trailblazer II raises the Aniimo cap from 60 to 65; Trailblazer III raises character and Aniimo caps from 65 to 70.
+
+Do not use the older shorthand ladder in Section 3 as a complete description of current Elite Training chapter flow. It remains a useful title-band reference only.
