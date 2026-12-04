@@ -1,0 +1,207 @@
+{
+  "record_id": "HWA-ICE-2026-12-03",
+  "ability": "Ice",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/ice-1005",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "433c9b33-344c-4ca6-a21e-0e5ccd7b8787",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 32,
+  "unique_species_count": 23,
+  "level_counts": {
+    "1": 9,
+    "2": 11,
+    "3": 9,
+    "4": 3
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Glynsera",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Jabster",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Geoclaw",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Prawnch",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Sugarslime",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Fenrier",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Fenrier",
+      "form": "Nighttime",
+      "level": 2
+    },
+    {
+      "species": "Glacy",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Glacy",
+      "form": "Flowerfield",
+      "level": 2
+    },
+    {
+      "species": "Glacy",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Pawney",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Pomawk",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Rookey",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Turbo",
+      "form": "Plateau Form",
+      "level": 2
+    },
+    {
+      "species": "Waleetle",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Baleetle",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Nighttime",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Plateau Form",
+      "level": 1
+    },
+    {
+      "species": "Pomegg",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Pranky",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Sugarfish",
+      "form": "Basic",
+      "level": 1
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 26,
+    "level_counts": {
+      "1": 8,
+      "2": 8,
+      "3": 7,
+      "4": 3
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 6
+  },
+  "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
+  "verification": {
+    "extracted_rows": 32,
+    "expected_page_rows": 32,
+    "level_badges_sum": 32,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
