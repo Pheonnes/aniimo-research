@@ -17,7 +17,7 @@ This catalogue records exact Aniimo species-form rows by Homeland work-ability l
 | Work ability | Captured page rows | Current status |
 | --- | ---: | --- |
 | Artisanship | 56 | 38/38 AniimoTools assignments match; 18 additional forms; unavailable filter tested with no additions; Jabster label/URL mismatch documented |
-| Dark | 50 | Page capture verified; AniimoTools has 38 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
+| Dark | 50 | **38/38 AniimoTools assignments match** at exact species/form/level; 12 additional exact forms; unavailable-entry scope pending |
 | Earth | 35 | Page capture verified; AniimoTools has 24 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
 | Fire | 34 | 34 rows reconciled against AniimoTools; 21 shared assignments match and 13 extra regional forms are AniimoVerse-only at current source granularity |
 | Grass | 56 | Page capture verified; AniimoTools has 32 visible level assignments; exact row crosswalk pending |
@@ -56,6 +56,7 @@ All 13 AniimoVerse category pages have been transcribed into structured JSON. Th
 - [13-category census — JSON](../../../data/homeland/work-abilities/category-census-2026-12-03.json)
 - [13-category source reconciliation report](category-census-and-source-reconciliation-2026-12-03.md)
 - [Fire verification report](fire-worker-roster-2026-12-03.md)
+- [Dark work-ability crosswalk](dark-worker-crosswalk-2026-12-03.md)
 
 ## Fire evidence provenance
 
