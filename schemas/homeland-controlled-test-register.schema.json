@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Controlled Test Register",
+  "type": "object",
+  "required": [
+    "checkpoints",
+    "intermediate_rv_queue",
+    "recommendations"
+  ],
+  "properties": {
+    "checkpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "checkpoint_id",
+          "rv",
+          "status",
+          "recipe_tests"
+        ],
+        "properties": {
+          "checkpoint_id": {
+            "type": "string"
+          },
+          "rv": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 22
+          },
+          "status": {
+            "type": "string"
+          },
+          "recipe_tests": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "test_id",
+                "facility",
+                "recipe",
+                "trial_records",
+                "recommendation_status"
+              ],
+              "properties": {
+                "test_id": {
+                  "type": "string"
+                },
+                "facility": {
+                  "type": "string"
+                },
+                "recipe": {
+                  "type": "string"
+                },
+                "trial_records": {
+                  "type": "array"
+                },
+                "recommendation_status": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "intermediate_rv_queue": {
+      "type": "array"
+    },
+    "recommendations": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}
