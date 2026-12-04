@@ -28,6 +28,7 @@
 - [Bouncy Brew Keg — complete 20-recipe catalogue](resources/bouncy-brew-keg-full-catalogue-2026-12-04.md)
 - [Simmering Pot — complete 17-current-recipe catalogue](resources/simmering-pot-full-catalogue-2026-12-04.md)
 - [Claw Game Cooker — complete 17-record recipe catalogue](resources/claw-game-cooker-full-catalogue-2026-12-04.md)
+- [Blazing Stove — complete 21-current-recipe catalogue](resources/blazing-stove-full-catalogue-2026-12-04.md)
 
 - [Crafting Table — complete 32-recipe catalogue](resources/crafting-table-full-catalogue-2026-12-04.md)
 
