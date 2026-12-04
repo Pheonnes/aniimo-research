@@ -4,11 +4,27 @@
   "snapshot_date": "2026-12-03",
   "scope": "Latest playable Aniimo content at the baseline snapshot; future/unreleased content excluded.",
   "baseline": {
+    "playable_season": "Season 1 — Departure with the Wind",
+    "playable_version": "Version 1.1 Part 2",
     "official_update": "2026-11-26",
-    "hotfix": "2026-12-01 (announced 2026-12-02)",
-    "season": "Season 1 active at snapshot",
-    "season_2": "Announced for 2026-12-10; excluded until playable",
-    "build": "4047363 community-attributed reference; live-client build not independently confirmed"
+    "latest_hotfix": "2026-12-01 changes published 2026-12-02",
+    "latest_season_notice": "2026-12-03 Season 1 wrap-up",
+    "season_1_end": {
+      "Europe": "2026-12-09T23:00:00Z",
+      "Americas": "2026-12-09T19:00:00-04:00",
+      "APAC": "2026-12-10T07:00:00+08:00"
+    },
+    "season_2": {
+      "name": "Echoes of the Singing Sea",
+      "announced_start": "2026-12-10 after update maintenance",
+      "status": "announced_future_content_excluded_until_playable"
+    },
+    "build": "4047363 community-attributed reference; deployed live-client build not independently confirmed",
+    "official_sources": [
+      "https://www.aniimo.com/newslist/detail/100275",
+      "https://www.aniimo.com/newslist/detail/100359",
+      "https://www.aniimo.com/newslist/detail/100372"
+    ]
   },
   "overall_completion": {
     "status": "not_calibrated",
@@ -169,12 +185,13 @@
       "name": "Live Operations & Version History",
       "status": "research_in_progress",
       "known_gaps": [
-        "Official build-to-source map",
-        "Cross-foundation patch impact traceability",
-        "Post-update client validation",
-        "Complete current playable version boundary"
+        "Record-level impact mapping for December 1 hotfix changes",
+        "Season 1 wrap-up: audit affected event, item, reward, shop, production, quest and activity records before regional closure",
+        "Season 1 to Season 2 carryover, conversion, reset, temporary closure and removal mapping",
+        "Deployed live-client build and region-specific rollout verification",
+        "Cross-foundation patch impact traceability"
       ],
-      "next": "Freeze and verify current playable snapshot; route each patch/hotfix to affected records."
+      "next": "Complete the Season 1 closure impact checklist before the December 9/10 regional end times; verify Season 2 only after it becomes playable."
     }
   ],
   "phases": [
@@ -219,68 +236,68 @@
   "active_priority_queue": [
     {
       "rank": 1,
-      "id": "F11-P0",
-      "task": "Complete version-boundary and currentness audit against official update/hotfix records, then map existing GitHub/Dropbox material into F01–F11 without duplicating research.",
-      "status": "in_progress"
+      "id": "F11-S1-CLOSURE",
+      "task": "Map the December 3 Season 1 wrap-up notice to all affected event, item, reward, shop, production, quest and activity records before regional closure.",
+      "status": "open",
+      "deadline": "2026-12-09T23:00:00Z (Europe; other regions have local end times)"
     },
     {
       "rank": 2,
-      "id": "F02-IDENTITY",
-      "task": "Reconcile Aniimo roster identities/counts using existing source-native manifests and archival evidence; establish stable canonical IDs.",
-      "status": "open",
-      "dependency": "F11-P0"
+      "id": "F02-ANI-001",
+      "task": "Continue the existing Aniimo Encyclopedia canonical catalogue consolidation: reconcile source-native identities/counts and stable IDs before detailed field expansion.",
+      "status": "active",
+      "dependency": "P0 inventory/currentness controls"
     },
     {
       "rank": 3,
-      "id": "F04-F10-GRAPH",
-      "task": "Complete progression and quest inventories and prerequisite graph.",
-      "status": "open",
-      "dependency": "F11-P0"
+      "id": "F11-HOTFIX",
+      "task": "Map December 1 hotfix changes to affected canonical records and preserve pre-hotfix values.",
+      "status": "open"
     },
     {
       "rank": 4,
-      "id": "F09-ACTIVITY",
-      "task": "Complete current activity/Pathfinder census, badge and reward mapping.",
-      "status": "open",
-      "dependency": "F11-P0"
+      "id": "F04-F10-GRAPH",
+      "task": "Complete progression and quest inventories and prerequisite graph, prioritizing post-patch gates.",
+      "status": "open"
     },
     {
       "rank": 5,
-      "id": "F01-F05-CROSSWALK",
-      "task": "Complete regions, weather, habitats, spawns and acquisition crosswalk.",
-      "status": "open",
-      "dependency": "F02-IDENTITY"
+      "id": "F09-ACTIVITY",
+      "task": "Complete current activity/Pathfinder census, badge and reward mapping.",
+      "status": "open"
     },
     {
       "rank": 6,
-      "id": "F03-SKILLS",
-      "task": "Complete skill definitions, learner associations and combat mechanics.",
-      "status": "open",
-      "dependency": "F02-IDENTITY"
+      "id": "F01-F05-CROSSWALK",
+      "task": "Complete regions, weather, habitats, spawns and acquisition crosswalk.",
+      "status": "open"
     },
     {
       "rank": 7,
-      "id": "F06-HOMELAND",
-      "task": "Complete Homeland crosswalks, recipe/resource ingestion and integration.",
-      "status": "open",
-      "dependency": "F02-IDENTITY"
+      "id": "F03-SKILLS",
+      "task": "Complete skill definitions, learner associations and combat mechanics.",
+      "status": "open"
     },
     {
       "rank": 8,
-      "id": "F07-ECONOMY",
-      "task": "Unify item, vendor, currency and economy catalogues.",
-      "status": "open",
-      "dependency": "F02-IDENTITY"
+      "id": "F06-HOMELAND",
+      "task": "Complete Homeland crosswalks, recipe/resource ingestion and integration.",
+      "status": "open"
     },
     {
       "rank": 9,
-      "id": "F08-SOCIAL",
-      "task": "Complete multiplayer/social feature census.",
-      "status": "open",
-      "dependency": "F11-P0"
+      "id": "F07-ECONOMY",
+      "task": "Unify item, vendor, currency and economy catalogues.",
+      "status": "open"
     },
     {
       "rank": 10,
+      "id": "F08-SOCIAL",
+      "task": "Complete multiplayer/social feature census.",
+      "status": "open"
+    },
+    {
+      "rank": 11,
       "id": "ALL-AUDIT",
       "task": "Run cross-foundation integration and final release audit.",
       "status": "open",
@@ -334,5 +351,12 @@
     "roadmap_path": "/Aniimo Research/Research Library/00 - Project Governance/Aniimo Foundation Completion Roadmap — Version 1.paper",
     "roadmap_url": "https://www.dropbox.com/scl/fi/hp3ljn2drx8cqfldmq86d/Aniimo-Foundation-Completion-Roadmap-Version-1.paper?rlkey=upjstrv2oft5wmxt3losqgcau&dl=0",
     "readback_verified": true
-  }
+  },
+  "active_research_objective": {
+    "id": "ANI-001",
+    "name": "Aniimo Encyclopedia canonical catalogue consolidation",
+    "status": "active_existing_project_objective",
+    "note": "Preserve the existing master research register objective. Complete P0 inventory/currentness control and the time-sensitive Season 1 impact audit as supporting governance tasks; do not silently replace ANI-001."
+  },
+  "version_history_record": "docs/version-history/2026-12-01-hotfix-and-2026-12-03-season-wrap-up.md"
 }
