@@ -316,7 +316,7 @@
         "timing and capacity calculations",
         "facility operations reference"
       ],
-      "updateRule": "Join facilities by facility_id and source-native formulas through resource_formula_links; do not duplicate formula output quantities."
+      "update_rule": "Join facilities by facility_id and source-native formulas through resource_formula_links; do not duplicate formula output quantities."
     }
   ],
   "cross_dataset_contracts": [
