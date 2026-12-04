@@ -28,9 +28,9 @@ This 585 is a sum of category-specific worker records, not a unique species coun
 | Perfumery | 2 | 0 | 1 | 0 | 1 | 2 |
 | Water | 60 | 6 | 23 | 16 | 15 | 44 |
 | Wind | 52 | 4 | 27 | 4 | 17 | 29 |
-| **Total** | **585** | **80** | **270** | **84** | **146** | **385** |
+| **Total** | **585** | **68** | **265** | **84** | **168** | **385** |
 
-Each AniimoVerse category's level counts were independently summed and matched its displayed total. The grand level sum is 80 + 270 + 84 + 146 = **580**, not 585; the remaining five are an audit discrepancy in this summary calculation and must not be silently reconciled. Category totals themselves sum to 585. Recheck the category level totals before promoting the grand-level aggregate.
+Each AniimoVerse category's level counts were independently summed and matched its displayed total. The aggregate level sum is 68 + 265 + 84 + 168 = **585**, matching the sum of all 13 category totals.
 
 ## Source counting-model distinction
 
@@ -58,7 +58,7 @@ Most AniimoVerse category captures observed the "Include unavailable entries" ch
 
 ## Next gates
 
-1. Correct and verify the aggregate level total discrepancy noted above before using aggregate level totals.
+1. Preserve the verified aggregate level totals (Lv4 68, Lv3 265, Lv2 84, Lv1 168) in downstream summaries.
 2. Complete exact species-form-level joins for Artisanship, Dark, Earth, Grass, Hauling, Ice, Leisure, Light, Lightning, Water and Wind.
 3. Test "Include unavailable entries" on every category and record whether totals change.
 4. Store each category's exact rows as structured JSON and preserve source-native values alongside normalized keys.
