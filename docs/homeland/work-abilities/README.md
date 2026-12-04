@@ -44,6 +44,7 @@ The 13 AniimoVerse category pages contain **585 exact species-form rows** in tot
 
 - AniimoVerse category: https://www.aniimoverse.com/homeland/work-abilities/fire-1000
 - AniimoTools dated staffing guide: https://aniimotools.dev/systems/homeland/aniimo-at-work/ (updated 2026-11-28)
+- AniimoGuide historical worker roster: https://aniimoguide.com/homeland/workers (updated 2026-11-23; eight shared Fire base species match; four base species in the newer AniimoTools roster are absent from this older snapshot)
 - TinyFish AniimoVerse Fire capture run: `5d217d66-c0e1-476d-a6dd-45e1e1cac968`
 - TinyFish AniimoTools Fire comparison run: `c4cdb9cd-0fba-4ecc-a393-df1abc768e9e`
 - The AniimoTools guide's 21 level-specific Fire assignments match the corresponding AniimoVerse species/level records; 13 additional regional-form rows are enumerated only by AniimoVerse.
