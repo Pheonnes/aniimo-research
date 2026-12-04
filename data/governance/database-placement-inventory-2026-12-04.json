@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 317,
-      "tree_entries": 373,
+      "blob_files": 319,
+      "tree_entries": 375,
       "directories": 56
     },
     "dropbox": {
@@ -44,7 +44,8 @@
     "homeland-production": 21,
     "homeland-progression": 4,
     "homeland-staffing": 11,
-    "project-navigation": 1
+    "project-navigation": 1,
+    "Database governance": 2
   },
   "github_review_relocation_counts": {
     "aniimo-encyclopedia": 15,
@@ -2920,6 +2921,24 @@
       "recommended_path": "scripts/research_monitor.py",
       "disposition": "KEEP",
       "reason": "Research monitoring automation."
+    },
+    {
+      "path": "data/dataset-catalogue.json",
+      "owner": "Database governance",
+      "type": "cross_domain_dataset_registry",
+      "disposition": "KEEP",
+      "reason": "Per-file structured-data ownership, collection, key, schema, provenance and consumer catalogue.",
+      "current_path": "data/dataset-catalogue.json",
+      "recommended_path": "data/dataset-catalogue.json"
+    },
+    {
+      "path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
+      "owner": "Database governance",
+      "type": "dataset_catalogue_guide",
+      "disposition": "KEEP",
+      "reason": "Explains record-layer boundaries, catalogue coverage and maintenance rules.",
+      "current_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
+      "recommended_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md"
     }
   ],
   "dropbox_records": [
