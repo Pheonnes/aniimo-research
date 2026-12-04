@@ -75,7 +75,8 @@
       "type": "array"
     },
     "maintenance_rules": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     }
   },
   "additionalProperties": true
