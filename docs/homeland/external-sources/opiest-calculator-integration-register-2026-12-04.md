@@ -145,3 +145,8 @@ This register is a navigational and comparison artifact. Canonical item, formula
 - All 9 named OPIEST facility families resolve to canonical facility IDs.
 - Only 6 of the 9 have a populated placement-cap schedule in the current canonical facility specification; several OPIEST caps therefore remain comparison gaps.
 - The sample is not a full 220+ item reconciliation.
+
+
+## Latest benchmark reconstruction
+
+- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): partial recipe-chain reconstruction and exact data gaps. The benchmark is not marked reproduced; missing Carousel Mill output quantities, Deep Rock Spring Water production data, worker throughput equations and RV20 cap evidence prevent a reliable end-to-end calculation.
