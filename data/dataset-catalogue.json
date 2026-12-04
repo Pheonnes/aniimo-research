@@ -1,6 +1,6 @@
 {
   "dataset_id": "cross-domain-structured-data-catalogue",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
@@ -95,10 +95,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source conflict review; supporting evidence only, not a direct runtime feed"
+      ],
       "notes": "audit metadata and skill comparisons retained; not canonical form records",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json",
@@ -111,10 +114,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source conflict review; supporting evidence only, not a direct runtime feed"
+      ],
       "notes": "same audit batch structure",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json",
@@ -127,10 +133,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source conflict review; supporting evidence only, not a direct runtime feed"
+      ],
       "notes": "same audit batch structure",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json",
@@ -143,10 +152,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source conflict review; supporting evidence only, not a direct runtime feed"
+      ],
       "notes": "same audit batch structure",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json",
@@ -159,10 +171,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source conflict review; supporting evidence only, not a direct runtime feed"
+      ],
       "notes": "same audit batch structure",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-summary-001-040.json",
@@ -175,10 +190,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-summary.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source audit summaries and unresolved-conflict tracking"
+      ],
       "notes": "summary and conflicts for first four batches",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-summary-001-050.json",
@@ -191,10 +209,13 @@
       "schema_path": "schemas/aniimo-cross-source-audit-summary.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source audit summaries and unresolved-conflict tracking"
+      ],
       "notes": "superseding broader summary; preserve 001-040 as historical snapshot",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/multi-form-catalogue-225.json",
@@ -207,10 +228,13 @@
       "schema_path": "data/aniimo/schemas/form-record.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo form identity search and future Floot encyclopedia"
+      ],
       "notes": "225 form records with source-row and evidence metadata; distinguish from the separate 130-row source index",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-001-010.json",
@@ -223,10 +247,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-base-form-detail.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Normalized Aniimo form-detail reconciliation; source capture retained for evidence and traceability"
+      ],
       "notes": "official wiki base-form detail batch",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-011-020.json",
@@ -239,10 +266,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-base-form-detail.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Normalized Aniimo form-detail reconciliation; source capture retained for evidence and traceability"
+      ],
       "notes": "official wiki base-form detail batch",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-031-040.json",
@@ -255,10 +285,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-base-form-detail.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Normalized Aniimo form-detail reconciliation; source capture retained for evidence and traceability"
+      ],
       "notes": "official wiki base-form detail batch; 021-030 has a separate filename/schema",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-041-050.json",
@@ -271,10 +304,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-base-form-detail.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Normalized Aniimo form-detail reconciliation; source capture retained for evidence and traceability"
+      ],
       "notes": "official wiki base-form detail batch",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/official-wiki-detail-samples-2026-12-03.json",
@@ -287,10 +323,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-detail-record.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Schema and sample-record reference only; not a complete catalogue"
+      ],
       "notes": "five-record sample; not a complete catalogue",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/forms/official-wiki-form-details-021-030.json",
@@ -303,10 +342,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-form-detail.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Normalized Aniimo form-detail reconciliation; source capture retained for evidence and traceability"
+      ],
       "notes": "official wiki form-detail batch",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/roster/official-wiki-index-entries-2026-12-03.json",
@@ -319,10 +361,13 @@
       "schema_path": "data/aniimo/schemas/official-wiki-index-entry.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo roster identity reconciliation and source-order/duplicate review"
+      ],
       "notes": "source order and duplicate source-number/name flags are significant",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/roster/source-census-reconciliation-2026-12-03.json",
@@ -335,10 +380,13 @@
       "schema_path": "schemas/aniimo-roster-census-reconciliation.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo cross-source conflict review; supporting evidence only, not a direct runtime feed"
+      ],
       "notes": "cross-source census interpretation, not the roster itself",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/aniimo/skills/skill-definitions-355.json",
@@ -356,8 +404,9 @@
         "combat reference and team analysis"
       ],
       "notes": "source-reported skill definitions; description status and evidence class remain attached",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/aniimo/traits/trait-definitions-72.json",
@@ -375,8 +424,9 @@
         "combat reference and team analysis"
       ],
       "notes": "source-reported trait definitions; description status and evidence class remain attached",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "records"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "records",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/dataset-catalogue.json",
@@ -393,9 +443,10 @@
         "data/README.md",
         "repository data governance and ingestion checks"
       ],
-      "downstream_consumers_status": "known navigation and governance consumer",
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "notes": "Self-entry for the cross-domain register; record_count includes this catalogue entry. Update whenever a structured JSON data file is added or removed.",
-      "schema_validation_mode": "document"
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/governance/database-placement-inventory-2026-12-04.json",
@@ -408,10 +459,13 @@
       "schema_path": "schemas/database-placement-inventory.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Database placement review, ownership and migration planning"
+      ],
       "notes": "file-placement register; 317 GitHub and 182 Dropbox records",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "project_operations_only"
     },
     {
       "path": "data/homeland/dataset-registry.json",
@@ -424,10 +478,13 @@
       "schema_path": "schemas/homeland-dataset-registry.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Homeland dataset discovery, ownership and ingestion routing"
+      ],
       "notes": "domain registry; not the cross-domain per-file register",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/facilities/facility-documentation-profiles.json",
@@ -440,10 +497,13 @@
       "schema_path": "schemas/homeland-facility-documentation-profiles.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Documentation completeness monitoring and research prioritization"
+      ],
       "notes": "documentation readiness metadata; not facility game mechanics",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/facilities/facility-navigation-registry.json",
@@ -462,8 +522,9 @@
         "Floot navigation"
       ],
       "notes": "stable facility identity and paths only; no numeric specifications",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/facilities/facility-specifications.json",
@@ -483,9 +544,10 @@
         "RV unlock and infrastructure planner",
         "staffing eligibility joins"
       ],
-      "downstream_consumers_status": "known intended consumers; application wiring not yet confirmed",
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "notes": "One normalized record per facility family. Recipe data, work-ability rosters, RV cost ledgers and calculated staffing remain separate linked datasets.",
-      "schema_validation_mode": "document"
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
@@ -504,8 +566,9 @@
         "Floot production planner"
       ],
       "notes": "counts comprise 240 items, 59 resource formula links, 198 formulas, 327 inputs, 198 outputs, 2 byproduct rules and 40 downstream links; 33 unresolved notes",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/resources/resource-production-source-catalogue.json",
@@ -518,10 +581,13 @@
       "schema_path": "schemas/homeland-resource-source-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Canonical production-graph ingestion; crop/resource calculator; RV supply planner"
+      ],
       "notes": "59 nested source-native formula rows across 4 facility groups: Farmland, Mine, Well and Woodland.",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json",
@@ -539,8 +605,9 @@
         "resource demand graph"
       ],
       "notes": "source-reported upgrade costs with alternates, disputes and gaps",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
@@ -558,8 +625,9 @@
         "RV staffing calculations"
       ],
       "notes": "consolidated row set across 13 ability categories",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json",
@@ -572,10 +640,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "source-native Artisanship rows; preserve cross-source notes",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/category-census-2026-12-03.json",
@@ -588,10 +659,13 @@
       "schema_path": "schemas/homeland-work-ability-category-census.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Work-ability category coverage and source-count reconciliation"
+      ],
       "notes": "reconciliation of AniimoVerse and AniimoTools category coverage",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/dark-1007-2026-12-03.json",
@@ -604,10 +678,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Dark assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/earth-1003-2026-12-03.json",
@@ -620,10 +697,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Earth assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/fire-1000-2026-12-03.json",
@@ -636,10 +716,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Work-ability source comparison and discrepancy review"
+      ],
       "notes": "Fire rows include source provenance and cross-source comparison",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/grass-1001-2026-12-03.json",
@@ -652,10 +735,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Grass assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
@@ -668,10 +754,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Hauling assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/ice-1005-2026-12-03.json",
@@ -684,10 +773,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Ice assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/leisure-1102-2026-12-03.json",
@@ -700,10 +792,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Leisure assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/light-1008-2026-12-03.json",
@@ -716,10 +811,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Light assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/lightning-1004-2026-12-03.json",
@@ -732,10 +830,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Lightning assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/perfumery-1103-2026-12-03.json",
@@ -748,10 +849,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Perfumery assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/water-1002-2026-12-03.json",
@@ -764,10 +868,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Water assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/work-abilities/wind-1006-2026-12-03.json",
@@ -780,10 +887,13 @@
       "schema_path": "schemas/homeland-work-abilities.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Consolidated work-ability catalogue evidence and category-level reconciliation"
+      ],
       "notes": "Wind assignment rows",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "reference_only"
     },
     {
       "path": "data/homeland/worker-suitability/calculated-rv-staffing-baseline-2026-12-04.json",
@@ -796,10 +906,13 @@
       "schema_path": "schemas/homeland-rv-staffing-baseline.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo Optimization Companion RV overview; live runtime feed"
+      ],
       "notes": "derived Aniimo capacity baseline; not a recipe-specific recommendation",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "live_runtime_feed"
     },
     {
       "path": "data/homeland/worker-suitability/controlled-test-register-2026-12-03.json",
@@ -812,10 +925,13 @@
       "schema_path": "schemas/homeland-controlled-test-register.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Controlled trial scheduling and future evidence-quality review"
+      ],
       "notes": "planned controlled checkpoints; not a populated test-result dataset",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "test_capture_only"
     },
     {
       "path": "data/homeland/worker-suitability/controlled-test-schema-2026-12-03.json",
@@ -828,10 +944,13 @@
       "schema_path": "schemas/homeland-controlled-test-contract.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Controlled trial capture structure and validation rules"
+      ],
       "notes": "project-specific field contract; not a formal JSON Schema file",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "test_capture_only"
     },
     {
       "path": "data/homeland/worker-suitability/raw-trial-template-2026-12-03.json",
@@ -844,10 +963,13 @@
       "schema_path": "schemas/homeland-raw-trial-template.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Controlled trial data entry only; not completed results"
+      ],
       "notes": "blank input template; no record collection",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "test_capture_only"
     },
     {
       "path": "data/homeland/worker-suitability/rv-ability-demand-crosswalk-2026-12-04.json",
@@ -860,10 +982,13 @@
       "schema_path": "schemas/homeland-rv-ability-demand-crosswalk.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Aniimo Optimization Companion RV ability-demand panel; live runtime feed"
+      ],
       "notes": "calculated ability demand by RV; joins capacity and staffing model",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "live_runtime_feed"
     },
     {
       "path": "data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json",
@@ -878,8 +1003,9 @@
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "facility slot plan; not recipe-specific staffing assignment",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "no_downstream_consumer_applicable",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
@@ -894,8 +1020,9 @@
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "efficiency, personality, assignment and multi-ability rules; embedded roster reference",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "no_downstream_consumer_applicable",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/progression/foundation-progress-register.json",
@@ -908,10 +1035,13 @@
       "schema_path": "schemas/project-foundation-progress.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Project foundation progress tracking; migration to governance pending link-safe move"
+      ],
       "notes": "tracks project research completion, not player progression; canonical owner should be data/governance after link-safe migration",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "project_operations_only"
     },
     {
       "path": "data/progression/main-story-quest-rewards-23-2026-12-03.json",
@@ -928,8 +1058,9 @@
         "player progression reward reference"
       ],
       "notes": "quest reward ledger with units and aggregate totals",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/research-monitor/sources.json",
@@ -942,10 +1073,13 @@
       "schema_path": "schemas/research-monitor-sources.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Research-monitor automation source configuration only"
+      ],
       "notes": "operational monitor source configuration",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "project_operations_only"
     },
     {
       "path": "data/research-monitor/state.json",
@@ -958,10 +1092,13 @@
       "schema_path": "schemas/research-monitor-state.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Research-monitor mutable runtime state only; never gameplay evidence"
+      ],
       "notes": "mutable operational state; do not treat as research evidence",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "project_operations_only"
     },
     {
       "path": "data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json",
@@ -978,8 +1115,9 @@
         "world-system spawn and collection reference"
       ],
       "notes": "weather labels, 23 spawn assignments and 18 Prismana assignments; 5 unresolved notes",
-      "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "planned_runtime_feed"
     },
     {
       "path": "data/version-history/season-1-closure-impact-2026-12-03.json",
@@ -992,10 +1130,13 @@
       "schema_path": "schemas/season-closure-impact-audit.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Version-history and seasonal patch impact review"
+      ],
       "notes": "historical Season 1 closure interpretation; not a current general gameplay ruleset",
-      "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "document"
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "schema_validation_mode": "document",
+      "floot_runtime_status": "project_operations_only"
     }
   ]
 }
