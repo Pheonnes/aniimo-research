@@ -80,7 +80,7 @@
       "World systems": 1,
       "Version history": 1
     },
-    "formal_schema_mappings": 11,
+    "formal_schema_mappings": 12,
     "formal_validation_claims": 0
   },
   "datasets": [
@@ -368,8 +368,8 @@
       "primary_collection": "datasets",
       "record_count": 54,
       "primary_key": "path",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/dataset-catalogue.schema.json",
+      "schema_validation_status": "mapped_validation_pending",
       "provenance_status": "describes file metadata and source provenance coverage; does not establish factual game-data provenance itself",
       "downstream_consumers": [
         "data/README.md",
