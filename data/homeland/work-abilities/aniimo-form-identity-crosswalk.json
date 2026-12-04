@@ -1,0 +1,4764 @@
+{
+  "dataset_id": "homeland-work-ability-aniimo-form-identity-crosswalk",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Derived identity crosswalk between exact-form Homeland work-ability assignments and the 225-record Aniimo form catalogue. This is a join aid, not new source evidence.",
+  "identity_rules": [
+    "Group work-ability rows by the exact source-native species and form labels after whitespace/case/punctuation normalization only.",
+    "Match exact species to parent_aniimo and exact form label to form_name first.",
+    "If no exact form label exists, append the literal suffix ' Form' to the source form label and record suffix_normalized_match; do not silently treat this as an independently verified identity.",
+    "Do not use fuzzy species-name matching or infer missing forms.",
+    "Unmatched and ambiguous rows retain null form_id and candidate IDs; they are not discarded."
+  ],
+  "summary": {
+    "assignment_rows": 585,
+    "unique_species_form_pairs": 261,
+    "exact_matches": 57,
+    "suffix_normalized_matches": 150,
+    "ambiguous": 0,
+    "unmatched": 54
+  },
+  "sources": [
+    {
+      "path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
+      "role": "assignment_source"
+    },
+    {
+      "path": "data/aniimo/forms/multi-form-catalogue-225.json",
+      "role": "form_identity_target"
+    }
+  ],
+  "records": [
+    {
+      "species": "Blazen",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Lightning"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-blazen-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-blazen-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Ekrim",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Fire"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-ekrim-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-ekrim-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Fenmane",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 4,
+      "abilities": [
+        "Artisanship",
+        "Hauling",
+        "Light",
+        "Lightning"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-fenmane-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-fenmane-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Fulmintis",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Light",
+        "Lightning"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-fulmintis-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-fulmintis-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Gachapus",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-gachapus-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-gachapus-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Hexxin",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Grass"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hexxin-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hexxin-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Ignitis",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Fire"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-ignitis-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-ignitis-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jabster",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Ice",
+        "Lightning"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jabster-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jabster-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Luminelle",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Light",
+        "Lightning"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-luminelle-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-luminelle-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Melloblum",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Grass",
+        "Light"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-melloblum-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-melloblum-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Royalby",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Light",
+        "Wind"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-royalby-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-royalby-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Thornblade",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Grass",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-thornblade-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-thornblade-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Blazen",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-blazen-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-blazen-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Blazen",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-blazen-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-blazen-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Dazmand",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Eklue",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Ekrim",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Dark"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-ekrim-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-ekrim-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Fulmintis",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-fulmintis-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-fulmintis-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Gachapus",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-gachapus-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-gachapus-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Hoptail",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Lightning",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Ignitis",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Dark"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-ignitis-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-ignitis-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Ignitis",
+      "form_as_reported": "Forest",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Grass"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-ignitis-forest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-ignitis-forest-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Ignitis",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Fire"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-ignitis-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-ignitis-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Jabster",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jabster-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jabster-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jabster",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Ice",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-jabster-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jabster-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Luminelle",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-luminelle-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-luminelle-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Luminelle",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Lightning",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-luminelle-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-luminelle-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Melloblum",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-melloblum-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-melloblum-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pomawk",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pomawk-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomawk-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pomawk",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Grass",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pomawk-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomawk-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pomawk",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-pomawk-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomawk-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Pomawk",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pomawk-flowerfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomawk-flowerfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Popapus",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Prawnch",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Ice"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Thornblade",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-thornblade-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-thornblade-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Thornblade",
+      "form_as_reported": "Thunderstorm",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Grass",
+        "Lightning"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-thornblade-thunderstorm-form",
+      "candidate_form_ids": [
+        "ANI-FORM-thornblade-thunderstorm-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Thornblade",
+      "form_as_reported": "Towerwood Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-thornblade-towerwood-form",
+      "candidate_form_ids": [
+        "ANI-FORM-thornblade-towerwood-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Hexxin",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Grass"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hexxin-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hexxin-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Hexxin",
+      "form_as_reported": "Mountain",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Grass"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hexxin-mountain-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hexxin-mountain-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Squashel",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Fire"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Veilfloat",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Besauce",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        1,
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Bolty",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-bolty-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-bolty-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Bolty",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-bolty-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-bolty-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Budsquire",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-budsquire-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-budsquire-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Budsquire",
+      "form_as_reported": "Towerwood Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-budsquire-towerwood-form",
+      "candidate_form_ids": [
+        "ANI-FORM-budsquire-towerwood-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Bulbly",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Lightning"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Eko",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Pomegg",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pomegg-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomegg-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pomegg",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Grass",
+        "Ice"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pomegg-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomegg-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pomegg",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-pomegg-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pomegg-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Pomegg",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Squarrel",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Fire"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Wisptis",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Artisanship",
+        "Dark"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-wisptis-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-wisptis-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Wisptis",
+      "form_as_reported": "Forest",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-wisptis-forest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-wisptis-forest-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Wisptis",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Artisanship",
+        "Dark",
+        "Fire"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-wisptis-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-wisptis-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Inferlupa",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-inferlupa-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-inferlupa-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pawney",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pawney-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pawney-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pouchwisp",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Leisure"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pouchwisp-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pouchwisp-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Stellarys",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Ice",
+        "Leisure"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-stellarys-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-stellarys-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Dreaple",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Fragrancier",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Perfumery"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Glameep",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Grass"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glameep-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glameep-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Grizbo",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-grizbo-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-grizbo-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Inferlupa",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-inferlupa-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-inferlupa-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jeburst",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jeburst-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jeburst-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Magmarex",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-magmarex-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-magmarex-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pawney",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pawney-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pawney-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pawney",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pawney-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pawney-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pawney",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-pawney-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pawney-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Pouchwisp",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pouchwisp-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pouchwisp-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Rookey",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-rookey-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-rookey-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Rookey",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-rookey-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-rookey-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Rookey",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-rookey-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-rookey-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Stellarys",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-stellarys-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-stellarys-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Stellarys",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-stellarys-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-stellarys-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Turbo",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-turbo-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-turbo-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Waleetle",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-waleetle-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-waleetle-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Whirlbite",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-whirlbite-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-whirlbite-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Glynsera",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glynsera-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glynsera-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Gracewing",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-gracewing-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-gracewing-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Piopiota",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-piopiota-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-piopiota-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Bonesky",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-bonesky-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-bonesky-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Celestis",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Coinwisp",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Dewy",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Perfumery"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Fenrier",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-fenrier-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-fenrier-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Flutternym",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flutternym-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flutternym-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helmut",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-helmut-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helmut-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helmut",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Dark",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-helmut-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helmut-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helmut",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Dark",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-helmut-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helmut-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Bailite",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Bouldus",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-bouldus-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-bouldus-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Bouldus",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-bouldus-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-bouldus-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Coraliz",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-coraliz-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-coraliz-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Coraliz",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-coraliz-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-coraliz-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Grizbo",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-grizbo-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-grizbo-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Minespine",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Shrubclaw",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Grass",
+        "Hauling"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-shrubclaw-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-shrubclaw-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Shrubclaw",
+      "form_as_reported": "Mudflat Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-shrubclaw-mudflat-form",
+      "candidate_form_ids": [
+        "ANI-FORM-shrubclaw-mudflat-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Shrubclaw",
+      "form_as_reported": "Beach Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-shrubclaw-beach-form",
+      "candidate_form_ids": [
+        "ANI-FORM-shrubclaw-beach-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Shrubclaw",
+      "form_as_reported": "Bay Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-shrubclaw-bay-form",
+      "candidate_form_ids": [
+        "ANI-FORM-shrubclaw-bay-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Waleetle",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-waleetle-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-waleetle-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Waleetle",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-waleetle-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-waleetle-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Geodeback",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Gracewing",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-gracewing-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-gracewing-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Magmarex",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-magmarex-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-magmarex-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Scorchhowl",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-scorchhowl-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scorchhowl-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Tuckin",
+      "form_as_reported": "Mountain",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Grass",
+        "Hauling"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-tuckin-mountain-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tuckin-mountain-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Baleetle",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-baleetle-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-baleetle-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Baleetle",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-baleetle-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-baleetle-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Budclaw",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Grass",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-budclaw-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-budclaw-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Budclaw",
+      "form_as_reported": "Mudflat Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-budclaw-mudflat-form",
+      "candidate_form_ids": [
+        "ANI-FORM-budclaw-mudflat-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Budclaw",
+      "form_as_reported": "Beach Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-budclaw-beach-form",
+      "candidate_form_ids": [
+        "ANI-FORM-budclaw-beach-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Budclaw",
+      "form_as_reported": "Bay Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-budclaw-bay-form",
+      "candidate_form_ids": [
+        "ANI-FORM-budclaw-bay-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Cozite",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Cubbo",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Emberpup",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-emberpup-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-emberpup-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Flameruff",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-flameruff-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flameruff-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Flutternym",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-flutternym-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flutternym-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Lavazar",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Earth",
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Pebbling",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Reefish",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Earth",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-reefish-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-reefish-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Reefish",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 1,
+      "abilities": [
+        "Earth"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Infergon",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Fire",
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-infergon-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-infergon-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Scorchhowl",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-scorchhowl-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scorchhowl-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sparkelf",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sparkelf-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sparkelf-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Flamerion",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flamerion-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flamerion-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Flamerion",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-flamerion-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flamerion-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Flamerion",
+      "form_as_reported": "Forest",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flamerion-forest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flamerion-forest-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Flamerion",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flamerion-flowerfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flamerion-flowerfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Infergon",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-infergon-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-infergon-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Scorchhowl",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-scorchhowl-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scorchhowl-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Scorchhowl",
+      "form_as_reported": "Thunderstorm",
+      "assignment_rows": 3,
+      "abilities": [
+        "Fire",
+        "Hauling",
+        "Lightning"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-scorchhowl-thunderstorm-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scorchhowl-thunderstorm-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Scorchhowl",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-scorchhowl-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scorchhowl-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Sparkelf",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sparkelf-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sparkelf-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Flameruff",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flameruff-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flameruff-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Flameruff",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-flameruff-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flameruff-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Sparki",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sparki-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sparki-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sparki",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-sparki-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sparki-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Sparki",
+      "form_as_reported": "Forest",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sparki-forest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sparki-forest-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sparki",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 1,
+      "abilities": [
+        "Fire"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Emberpup",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-emberpup-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-emberpup-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Emberpup",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Fire",
+        "Hauling"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-emberpup-timberline-form",
+      "candidate_form_ids": [
+        "ANI-FORM-emberpup-timberline-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-irisal-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-irisal-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Irisalis",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Somniwing",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Grass",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Crocobask",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Grass",
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Glameep",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glameep-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glameep-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Glameep",
+      "form_as_reported": "Tempest Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-glameep-tempest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glameep-tempest-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-irisal-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-irisal-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-irisal-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-irisal-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Forest",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-irisal-forest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-irisal-forest-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Grassland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-irisal-grassland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-irisal-grassland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Plateau Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-irisal-plateau-form",
+      "candidate_form_ids": [
+        "ANI-FORM-irisal-plateau-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Irisal",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Leafy",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Grass",
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Tuckin",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Hauling"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-tuckin-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tuckin-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Cornet",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-cornet-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-cornet-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Gracewing",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Grass",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-gracewing-flowerfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-gracewing-flowerfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Tromber",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-tromber-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tromber-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Tubster",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-tubster-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tubster-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Bubbeep",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Chirpi",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-chirpi-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-chirpi-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Flutternym",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Grass",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flutternym-flowerfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flutternym-flowerfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Hummin",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hummin-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hummin-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Hummin",
+      "form_as_reported": "Mountain",
+      "assignment_rows": 1,
+      "abilities": [
+        "Grass"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hummin-mountain-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hummin-mountain-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-iris-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-iris-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Highland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-iris-highland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-iris-highland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Forest",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-iris-forest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-iris-forest-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Grassland Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-iris-grassland-form",
+      "candidate_form_ids": [
+        "ANI-FORM-iris-grassland-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-iris-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-iris-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Plateau Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-iris-plateau-form",
+      "candidate_form_ids": [
+        "ANI-FORM-iris-plateau-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Iris",
+      "form_as_reported": "Timberline Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Grass",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Salabask",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Grass",
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Glacy",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Light",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glacy-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glacy-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Glynsera",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Light"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glynsera-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glynsera-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sugartini",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 4,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sugartini-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sugartini-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Dewlop",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-dewlop-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-dewlop-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Dewlop",
+      "form_as_reported": "Waterfall Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-dewlop-waterfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-dewlop-waterfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Dewple",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-dewple-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-dewple-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Dewple",
+      "form_as_reported": "Waterfall Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-dewple-waterfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-dewple-waterfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Fenmane",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-fenmane-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-fenmane-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Fennelun",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Light"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Geoclaw",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Glacy",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glacy-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glacy-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Glacy",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glacy-flowerfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glacy-flowerfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Glacy",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glacy-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glacy-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Glynsera",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-glynsera-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-glynsera-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helgon",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-helgon-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helgon-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helgon",
+      "form_as_reported": "Mountain",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-helgon-mountain-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helgon-mountain-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helion",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Light"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Hypnyto",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hypnyto-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hypnyto-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jaguaraun",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Lightning"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Jeburst",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jeburst-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jeburst-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jeburst",
+      "form_as_reported": "Tempest Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Water",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-jeburst-tempest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jeburst-tempest-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Lunara",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Light"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Mesmerowl",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Soleon",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Light"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Sugarslime",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Sugartini",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Leisure"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sugartini-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sugartini-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Whirlbite",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-whirlbite-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-whirlbite-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Fenrier",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-fenrier-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-fenrier-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helmwhelp",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-helmwhelp-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helmwhelp-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Helmwhelp",
+      "form_as_reported": "Mountain",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-helmwhelp-mountain-form",
+      "candidate_form_ids": [
+        "ANI-FORM-helmwhelp-mountain-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pranky",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pranky-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pranky-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Pranky",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Pranky",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Water"
+      ],
+      "levels": [
+        1,
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-pranky-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-pranky-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Bonesky",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Ice"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-bonesky-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-bonesky-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Fentuft",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Lightning"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Hypnowl",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Jawling",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jawling-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jawling-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jawling",
+      "form_as_reported": "Mountain",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jawling-mountain-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jawling-mountain-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jeglid",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-jeglid-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jeglid-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Jeglid",
+      "form_as_reported": "Tempest Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Water",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-jeglid-tempest-form",
+      "candidate_form_ids": [
+        "ANI-FORM-jeglid-tempest-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Saws",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Skippy",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-skippy-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-skippy-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Skippy",
+      "form_as_reported": "Flowerfield",
+      "assignment_rows": 2,
+      "abilities": [
+        "Hauling",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-skippy-flowerfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-skippy-flowerfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Skippy",
+      "form_as_reported": "Snowfield",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-skippy-snowfield-form",
+      "candidate_form_ids": [
+        "ANI-FORM-skippy-snowfield-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sugarfish",
+      "form_as_reported": "Basic",
+      "assignment_rows": 3,
+      "abilities": [
+        "Hauling",
+        "Ice",
+        "Leisure"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Turbo",
+      "form_as_reported": "Plateau Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Ice",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-turbo-plateau-form",
+      "candidate_form_ids": [
+        "ANI-FORM-turbo-plateau-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Nimbi",
+      "form_as_reported": "Plateau Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Ice",
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-nimbi-plateau-form",
+      "candidate_form_ids": [
+        "ANI-FORM-nimbi-plateau-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Panpanta",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-panpanta-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-panpanta-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sherro",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 3,
+      "abilities": [
+        "Leisure",
+        "Light",
+        "Water"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sherro-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sherro-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Gracewing",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-gracewing-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-gracewing-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Panpanta",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-panpanta-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-panpanta-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Panpanta",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-panpanta-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-panpanta-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Piopiota",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-piopiota-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-piopiota-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sherro",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sherro-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sherro-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sherro",
+      "form_as_reported": "Thunderstorm",
+      "assignment_rows": 3,
+      "abilities": [
+        "Leisure",
+        "Lightning",
+        "Water"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-sherro-thunderstorm-form",
+      "candidate_form_ids": [
+        "ANI-FORM-sherro-thunderstorm-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Turbo",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-turbo-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-turbo-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Turbo",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Leisure",
+        "Lightning",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-turbo-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-turbo-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Turbo",
+      "form_as_reported": "Cloudmist Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-turbo-cloudmist-form",
+      "candidate_form_ids": [
+        "ANI-FORM-turbo-cloudmist-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Popota",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-popota-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-popota-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Popota",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-popota-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-popota-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Sheldon",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        2
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Flutternym",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-flutternym-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-flutternym-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Nimbi",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-nimbi-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-nimbi-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Nimbi",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 3,
+      "abilities": [
+        "Leisure",
+        "Lightning",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-nimbi-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-nimbi-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Nimbi",
+      "form_as_reported": "Cloudmist Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-nimbi-cloudmist-form",
+      "candidate_form_ids": [
+        "ANI-FORM-nimbi-cloudmist-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Shelly",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Susuta",
+      "form_as_reported": "Basic",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-susuta-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-susuta-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Susuta",
+      "form_as_reported": "Nighttime",
+      "assignment_rows": 2,
+      "abilities": [
+        "Leisure",
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-susuta-nighttime-form",
+      "candidate_form_ids": [
+        "ANI-FORM-susuta-nighttime-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Hypnyto",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Light",
+        "Wind"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-hypnyto-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-hypnyto-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Cornet",
+      "form_as_reported": "Prismana",
+      "assignment_rows": 2,
+      "abilities": [
+        "Lightning",
+        "Wind"
+      ],
+      "levels": [
+        3,
+        4
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-cornet-prismana-form",
+      "candidate_form_ids": [
+        "ANI-FORM-cornet-prismana-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Erlath",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Scrubbit",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-scrubbit-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scrubbit-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Scrubbit",
+      "form_as_reported": "Rainfall Form",
+      "assignment_rows": 1,
+      "abilities": [
+        "Water"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-scrubbit-rainfall-form",
+      "candidate_form_ids": [
+        "ANI-FORM-scrubbit-rainfall-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Cornet",
+      "form_as_reported": "Beach Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Water",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-cornet-beach-form",
+      "candidate_form_ids": [
+        "ANI-FORM-cornet-beach-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Tromber",
+      "form_as_reported": "Beach Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Water",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-tromber-beach-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tromber-beach-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Tubster",
+      "form_as_reported": "Beach Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Water",
+        "Wind"
+      ],
+      "levels": [
+        2,
+        3
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-tubster-beach-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tubster-beach-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Chirpi",
+      "form_as_reported": "Beach Form",
+      "assignment_rows": 2,
+      "abilities": [
+        "Water",
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "exact_match",
+      "form_id": "ANI-FORM-chirpi-beach-form",
+      "candidate_form_ids": [
+        "ANI-FORM-chirpi-beach-form"
+      ],
+      "match_rule": "species_and_form_exact"
+    },
+    {
+      "species": "Fahloo",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Lilipole",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Water"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Buffby",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    },
+    {
+      "species": "Cornet",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-cornet-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-cornet-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Royalby",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-royalby-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-royalby-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Tromber",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-tromber-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tromber-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Tubster",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        3
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-tubster-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-tubster-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Chirpi",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "suffix_normalized_match",
+      "form_id": "ANI-FORM-chirpi-basic-form",
+      "candidate_form_ids": [
+        "ANI-FORM-chirpi-basic-form"
+      ],
+      "match_rule": "append_form_suffix_to_source_label"
+    },
+    {
+      "species": "Puffby",
+      "form_as_reported": "Basic",
+      "assignment_rows": 1,
+      "abilities": [
+        "Wind"
+      ],
+      "levels": [
+        1
+      ],
+      "match_status": "no_catalogue_match",
+      "form_id": null,
+      "candidate_form_ids": [],
+      "match_rule": "no_identity_match"
+    }
+  ]
+}
