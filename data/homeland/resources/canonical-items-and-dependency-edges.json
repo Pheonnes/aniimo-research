@@ -11,7 +11,7 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 97,
+    "canonical_items": 96,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
@@ -340,7 +340,7 @@
     },
     {
       "item_id": "item-natural-mineral-spring",
-      "canonical_name": "natural mineral spring",
+      "canonical_name": "Natural Mineral Spring",
       "item_type": "water",
       "known_acquisition_routes": [
         "Well"
@@ -980,16 +980,6 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [
         "bouncy-brew-keg"
-      ],
-      "aliases": [],
-      "notes": []
-    },
-    {
-      "item_id": "item-natural-mineral-spring",
-      "canonical_name": "Natural Mineral Spring",
-      "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [
-        "Well"
       ],
       "aliases": [],
       "notes": []
