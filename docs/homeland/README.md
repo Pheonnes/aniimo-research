@@ -25,6 +25,10 @@
 
 ## Primary resource systems
 
+- [Completion of all 40 named downstream consumer links](resources/downstream-consumer-coverage-complete-2026-12-04.md)
+
+- [Rice, drying, perfumery and crafting dependency expansion](resources/rice-drying-perfumery-crafting-expansion-2026-12-04.md)
+
 - [Cocoa and coconut dessert dependency chain](resources/cocoa-coconut-dessert-chain-2026-12-04.md)
 
 - [Phonolfactory Table dependency expansion — personal care and fragrance](resources/phonolfactory-dependency-expansion-2026-12-04.md)
