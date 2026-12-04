@@ -48,7 +48,13 @@ GitHub is the canonical home for structured records, schemas and validation code
 - The live repository inventory now records 374 files and 58 directories; all 18 files added since the previous 355-file inventory were assigned an owner, type, destination and KEEP disposition.
 - No source data was moved or deleted.
 
-### 3. Production graph item lineage
+### 3. Platform-neutral consumer metadata
+
+Removed application-specific runtime classifications from the canonical dataset catalogue. Dataset entries now describe functional downstream use cases only, with a generic declaration status. The catalogue schema and validator no longer require or count application runtime states, and the Homeland registry uses functional consumer roles rather than application names.
+
+This keeps application integration state outside the canonical data model and prevents the database foundation from becoming coupled to one interface.
+
+### 4. Production graph item lineage
 
 The canonical production graph contains 240 item identities. Previously, item records had no direct source-reference field even though formulas and edges had source paths.
 
@@ -60,21 +66,21 @@ Added `source_refs` to every item:
 
 The graph schema now requires at least one source reference per item. CI verifies that formula IDs, source-row IDs, facility IDs, source paths and byproduct fields resolve. This is a lineage-link check, not an accuracy review.
 
-### 4. Additional Homeland relationships
+### 5. Additional Homeland relationships
 
 - The OPIEST external crosswalk has 27 named item examples, 26 exact canonical item matches and nine facility mappings. All exact item IDs and facility IDs resolve; unmatched names remain null.
 - The facility operating-constraints dataset contains cross-facility power, environment, formula-gate and workflow constraints. Its formula references resolve through the normalized production graph or resource formula links.
 - The resource-production operating models cover Farmland, Mine, Well and Woodland. Their facility IDs and formula/source-record references resolve to their owning datasets.
 
-### 5. Work-ability assignment lineage
+### 6. Work-ability assignment lineage
 
 The consolidated assignment catalogue now contains 585 deterministic assignment IDs. Every row points to its exact source category capture, source record ID and zero-based row index. All 585 rows matched one-to-one against the 13 category source files, with no missing or duplicate source-row joins. The category files remain source captures; the consolidated catalogue is the normalized lookup layer.
 
 A dedicated schema requires the stable ID and source reference. CI validates each join. The 261-profile form identity crosswalk now stores `assignment_ids` for every profile; all 585 assignment IDs are linked exactly once and every link resolves to the matching species-form pair.
 
-### 6. Automated validation
+### 7. Automated validation
 
-Latest successful run: [GitHub Actions 47439152072](https://github.com/Pheonnes/aniimo-research/actions/runs/47439152072).
+Latest successful run: [GitHub Actions 47439561320](https://github.com/Pheonnes/aniimo-research/actions/runs/47439561320).
 
 | Validation | Result |
 |---|---:|
