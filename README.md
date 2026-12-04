@@ -113,6 +113,7 @@ Use one subject per file. Use index pages for navigation only; avoid copying lar
 
 ## Research synchronization
 
+- [Hourly Aniimo source monitor](data/research-monitor/README.md) — checks official announcements hourly, rotates through secondary sources, and records unreviewed change events without promoting them to verified facts.
 - [Current Dropbox Sync Index — 2026-12-02](https://www.dropbox.com/scl/fi/rbkzqg3jjmwq3g9yat3fp/Aniimo-Research-Current-Dropbox-Sync-Index-2026-12-02.paper?rlkey=ksihc78y592rz8j5x900jrscp&dl=0)
 ## Platform authority
 
