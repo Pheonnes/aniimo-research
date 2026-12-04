@@ -96,3 +96,14 @@ The placement inventory records 320 GitHub files and 182 Dropbox files. Earlier 
 The existing Aniimo Optimization Companion project is present in Floot. Its development knowledge notes include substantial extracted Dropbox and GitHub material, but those notes are not runtime database feeds. The current root page fetches only three JSON feeds: the RV staffing baseline, RV ability-demand crosswalk and Polisher recipe rates. Its 29-facility selection list is hardcoded in the page, and the recipe planner currently wires the Dance Pad Polisher only. The source panel links a limited set of Dropbox documents and the app labels the GitHub feed as connected.
 
 Therefore, Floot has broad development reference context but does **not yet consume the full canonical foundation at runtime**. The next integration step is to make the app read the dataset catalogue and domain registries, then add indexed, searchable access to all relevant foundation datasets and facility/recipe/resource records. Keep the existing local-only roster and active-facility preferences separate from canonical game data; do not upload them implicitly.
+
+
+## 5. DB-O1 schema validation milestone — 2026-12-04
+
+A JSON Schema validation runner is now committed at `scripts/validate_data_schemas.py` and wired into `.github/workflows/data-validation.yml`. It validates the catalogue itself, checks registered data-file inventory and schema paths, and validates each mapped dataset using an explicit `schema_validation_mode` (`document` or `records`).
+
+Four additional schema contracts were added for Homeland work-ability assignments, RV upgrade costs, main-story quest rewards and weather-linked spawn assignments. The shared work-ability schema covers the consolidated 585-row catalogue and 13 category capture datasets.
+
+**Verified result:** GitHub Actions run 47331731495 completed the schema-validation, JSON-parse and Python syntax steps successfully. All 30 schema-mapped datasets passed. The catalogue now records 30 mappings and 30 formal validation claims. Twenty-five of the 55 registered datasets remain without a formal schema mapping.
+
+A failed intermediate run exposed two contract mismatches in the quest reward metadata; the schema was corrected to reflect the actual source object/string variants, and the subsequent validation step passed. This is a schema/data alignment fix, not a change to the underlying game data.
