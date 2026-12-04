@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/data/aniimo/schemas/official-wiki-detail-record.schema.json",
+  "title": "Aniimo Official Wiki Detail Sample",
+  "type": "object",
+  "required": [
+    "record_id",
+    "source_number",
+    "aniimo",
+    "form_context",
+    "source_url",
+    "elements",
+    "combat_role",
+    "displayed_stats",
+    "traits",
+    "skills",
+    "resonance_training"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "source_number": {
+      "type": "string"
+    },
+    "aniimo": {
+      "type": "string"
+    },
+    "form_context": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "combat_role": {
+      "type": "string"
+    },
+    "displayed_total_attributes": {
+      "type": "integer"
+    },
+    "displayed_stats": {
+      "type": "object",
+      "required": [
+        "HP",
+        "BREAK",
+        "ATK",
+        "M_DEF",
+        "P_DEF",
+        "REGEN"
+      ],
+      "properties": {
+        "HP": {
+          "type": "integer"
+        },
+        "BREAK": {
+          "type": "integer"
+        },
+        "ATK": {
+          "type": "integer"
+        },
+        "M_DEF": {
+          "type": "integer"
+        },
+        "P_DEF": {
+          "type": "integer"
+        },
+        "REGEN": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": false
+    },
+    "habitats": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "home_abilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string"
+          },
+          "ability": {
+            "type": "string"
+          },
+          "level": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "category",
+          "ability"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "mobility": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "traits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "type",
+          "cost",
+          "power",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "cost": {
+            "type": "number"
+          },
+          "power": {
+            "type": "number"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "resonance_training": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "level",
+          "requirement",
+          "material",
+          "quantity"
+        ],
+        "properties": {
+          "level": {
+            "type": "integer"
+          },
+          "requirement": {
+            "type": "string"
+          },
+          "material": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "related_form_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cross_source_identity_status": {
+      "enum": [
+        "CORROBORATED",
+        "OUTSIDE_225_SUBSET"
+      ]
+    },
+    "cross_source_note": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
