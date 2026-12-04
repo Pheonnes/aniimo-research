@@ -8,6 +8,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-03
 
+- [Main Story and progression gate reconciliation](docs/progression/main-story-and-progression-gate-reconciliation-2026-12-03.md) establishes the current official November 26 gates (Rainbow of the Ground at Lv.45/Wayfarer II; Whisperwake access after A New Journey at Lv.50/Wayfarer III), flags stale guide thresholds and records the Homeland unlock conflict without guessing.
+
 - [Priority research sweep — 2026-12-03](docs/governance/priority-research-sweep-2026-12-03.md) records the current evidence boundary for post-November-26 Pathfinder levels, Safari requirements/compensation, Crescent Bay Legendary quest mapping, the 265-entry Aniidex count discrepancy, and the nine open Homeland crosswalks. It also flags a mismatch between the consolidated 585-row Homeland JSON's 222-pair metadata and the 261-profile census; the unique-profile metadata must be audited before downstream use.
 
 ## Weather-system research checkpoint — 2026-12-03
