@@ -1,0 +1,488 @@
+{
+  "dataset_id": "homeland_facility_documentation_profiles",
+  "schema_version": "1.0.0",
+  "generated_from": {
+    "repository": "Pheonnes/aniimo-research",
+    "source_path": "docs/homeland/facilities/README.md",
+    "inspection_date": "2026-12-04",
+    "inspection_method": "Fetched all 29 canonical overview Markdown pages and profiled headings, word counts and Markdown table lines."
+  },
+  "purpose": "Documentation-structure inventory to guide normalization. Counts are document-shape indicators only, not data completeness scores.",
+  "limitations": [
+    "Word and table-line counts do not establish correctness or complete field coverage.",
+    "Detailed facility pages are narrative evidence, not normalized machine-readable facility specifications.",
+    "First four resource-producer overview pages are short indexes; their linked subpages and source-native manifests must be ingested separately.",
+    "No game values were inferred from these profiles."
+  ],
+  "summary": {
+    "facility_families": 29,
+    "index_only_overviews": 4,
+    "source_reconciliation_hubs": 2,
+    "detailed_facility_audits": 23,
+    "overview_word_count_total": 52222
+  },
+  "profiles": [
+    {
+      "facility_id": "farmland",
+      "overview_role": "index_only",
+      "overview_word_count": 97,
+      "markdown_table_lines": 0,
+      "observed_sections": [
+        "Focused records"
+      ],
+      "linked_detail_subpages_present": true,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract linked facility subpages and source-native manifests into field-level records with provenance."
+    },
+    {
+      "facility_id": "mine",
+      "overview_role": "index_only",
+      "overview_word_count": 56,
+      "markdown_table_lines": 0,
+      "observed_sections": [
+        "Focused records"
+      ],
+      "linked_detail_subpages_present": true,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract linked facility subpages and source-native manifests into field-level records with provenance."
+    },
+    {
+      "facility_id": "well",
+      "overview_role": "index_only",
+      "overview_word_count": 61,
+      "markdown_table_lines": 0,
+      "observed_sections": [
+        "Focused records"
+      ],
+      "linked_detail_subpages_present": true,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract linked facility subpages and source-native manifests into field-level records with provenance."
+    },
+    {
+      "facility_id": "woodland",
+      "overview_role": "index_only",
+      "overview_word_count": 65,
+      "markdown_table_lines": 0,
+      "observed_sections": [
+        "Focused records"
+      ],
+      "linked_detail_subpages_present": true,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract linked facility subpages and source-native manifests into field-level records with provenance."
+    },
+    {
+      "facility_id": "carousel-mill",
+      "overview_role": "source_reconciliation_hub",
+      "overview_word_count": 342,
+      "markdown_table_lines": 5,
+      "observed_sections": [
+        "station-level source-native row reconciliation",
+        "Four current formulas absent from captured AniimoCamp section"
+      ],
+      "linked_detail_subpages_present": true,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Join station-specific recipe reconciliation evidence to canonical formula/method rows."
+    },
+    {
+      "facility_id": "crafting-table",
+      "overview_role": "source_reconciliation_hub",
+      "overview_word_count": 420,
+      "markdown_table_lines": 5,
+      "observed_sections": [
+        "station-level source-native row reconciliation",
+        "Nine current formulas absent from captured AniimoCamp section"
+      ],
+      "linked_detail_subpages_present": true,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Join station-specific recipe reconciliation evidence to canonical formula/method rows."
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1908,
+      "markdown_table_lines": 50,
+      "observed_sections": [
+        "Facility identity and function",
+        "Upgrade and power table",
+        "Complete recipe ledger",
+        "Worker timing model",
+        "E-mode model",
+        "Source and unresolved verification register"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2002,
+      "markdown_table_lines": 33,
+      "observed_sections": [
+        "Facility identity",
+        "Upgrade and power table",
+        "Recipe count and source reconciliation",
+        "Complete recipe ledger",
+        "Worker timing model",
+        "E-mode",
+        "Source and unresolved verification register"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "simmering-pot",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1792,
+      "markdown_table_lines": 34,
+      "observed_sections": [
+        "Facility identity",
+        "Upgrade and power table",
+        "Recipe count reconciliation",
+        "Complete recipe ledger",
+        "Worker timing model",
+        "E-mode",
+        "Source and unresolved verification register"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "overview_role": "facility_audit",
+      "overview_word_count": 3152,
+      "markdown_table_lines": 70,
+      "observed_sections": [
+        "Level and upgrade ladder",
+        "Complete recipe ledger",
+        "Worker roster and speed model",
+        "E-mode and power",
+        "Production chains and raw-material dependencies",
+        "Validation status and open questions"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "overview_role": "facility_audit",
+      "overview_word_count": 3062,
+      "markdown_table_lines": 57,
+      "observed_sections": [
+        "Levels, unlocks and upgrade economics",
+        "Complete 16-recipe catalogue",
+        "Perfumery workers and timing",
+        "E-mode and grid efficiency",
+        "Upstream production chains and unique bottlenecks",
+        "Validation and open questions"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2851,
+      "markdown_table_lines": 26,
+      "observed_sections": [
+        "Levels, unlocks, costs and placements",
+        "Complete recipe catalogue",
+        "Artisanship worker roster",
+        "Worker timing and active-play assistance",
+        "E-mode and grid efficiency",
+        "RV progression dependency"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "overview_role": "facility_audit",
+      "overview_word_count": 3330,
+      "markdown_table_lines": 53,
+      "observed_sections": [
+        "Levels, unlocks, costs and placements",
+        "Complete recipe catalogue",
+        "Fire worker roster",
+        "E-mode and grid efficiency",
+        "RV progression dependency",
+        "Mineral Sand supply"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "overview_role": "facility_audit",
+      "overview_word_count": 3334,
+      "markdown_table_lines": 35,
+      "observed_sections": [
+        "Levels, unlocks, costs and placements",
+        "Complete recipe catalogue",
+        "Wind worker roster",
+        "E-mode and power efficiency",
+        "Upstream materials and complete production chains"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "blazing-stove",
+      "overview_role": "facility_audit",
+      "overview_word_count": 3456,
+      "markdown_table_lines": 63,
+      "observed_sections": [
+        "Complete current recipe catalogue",
+        "Archived Harvest Moon recipes",
+        "Fire worker roster",
+        "E-mode and grid efficiency",
+        "Recipe unlock gates and seasonal separation",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "pickling-jar",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2823,
+      "markdown_table_lines": 46,
+      "observed_sections": [
+        "Complete current recipe catalogue",
+        "Archived Harvest Moon recipe",
+        "Dark worker roster",
+        "E-mode and power efficiency",
+        "Recipe unlock gates and seasonal separation",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "aniipod-maker",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2010,
+      "markdown_table_lines": 25,
+      "observed_sections": [
+        "Levels, unlocks, costs and placements",
+        "Complete recipe catalogue",
+        "Lightning worker roster",
+        "Worker timing and active-play assistance",
+        "E-mode and grid efficiency",
+        "Upstream Mine dependency"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "dance-pad-polisher",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2309,
+      "markdown_table_lines": 25,
+      "observed_sections": [
+        "Levels, unlocks, costs and placements",
+        "Complete recipe catalogue and EXP output",
+        "Lightning worker roster",
+        "Worker timing and player assistance",
+        "E-mode and grid efficiency",
+        "Farmland input supply and production bottlenecks"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "crackle-generator",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2290,
+      "markdown_table_lines": 31,
+      "observed_sections": [
+        "Power Module unlocks and costs",
+        "Generator levels, output and costs",
+        "Lightning worker roster",
+        "E-mode power demand and 120% efficiency",
+        "Facility power draw",
+        "Crackle Power Pole and grid layout"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "crackle-power-pole",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1534,
+      "markdown_table_lines": 12,
+      "observed_sections": [
+        "Unlock, cost and placement progression",
+        "Network range and connection rules",
+        "Power-budget examples",
+        "Placement and layout optimization",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "heat-furnace",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1681,
+      "markdown_table_lines": 19,
+      "observed_sections": [
+        "Unlock, cost and placement progression",
+        "Fire Aniimo roster and temperature selection",
+        "Coverage and climate mechanics",
+        "Complete current recipes requiring Heat Furnace",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "cooling-unit",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1598,
+      "markdown_table_lines": 17,
+      "observed_sections": [
+        "Unlock, cost and placement progression",
+        "Ice Aniimo roster and temperature selection",
+        "Coverage and climate mechanics",
+        "Complete current recipes requiring Cooling Unit",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "sunlamp",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1700,
+      "markdown_table_lines": 16,
+      "observed_sections": [
+        "Unlock, cost and placement progression",
+        "Light Aniimo roster",
+        "Coverage and light mechanics",
+        "Complete current recipes requiring Sunlamp",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "overview_role": "facility_audit",
+      "overview_word_count": 2032,
+      "markdown_table_lines": 31,
+      "observed_sections": [
+        "Levels, unlocks and capacity",
+        "Complete recipe catalogue",
+        "Leisure worker roster and family restrictions",
+        "Worker rates, personality and derived batch times",
+        "Output efficiency and min-max",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1625,
+      "markdown_table_lines": 23,
+      "observed_sections": [
+        "Levels, unlocks, costs and capacity",
+        "Complete recipe catalogue",
+        "Leisure worker roster and family restrictions",
+        "Worker rates, personality and derived batch times",
+        "Output efficiency and min-max",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "dewy-house",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1545,
+      "markdown_table_lines": 16,
+      "observed_sections": [
+        "Levels, unlocks, costs and capacity",
+        "Complete recipe catalogue",
+        "Leisure worker roster and family restriction",
+        "Worker rates, personality and derived batch times",
+        "Output efficiency and min-max",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1728,
+      "markdown_table_lines": 15,
+      "observed_sections": [
+        "Levels, unlocks, costs and capacity",
+        "Complete recipe catalogue",
+        "Leisure worker roster and family restrictions",
+        "Worker rates, Faithful bonus and derived batch times",
+        "Climate requirements and layout",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "floral-windmill",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1577,
+      "markdown_table_lines": 15,
+      "observed_sections": [
+        "Unlock, cost and capacity",
+        "Complete recipe catalogue",
+        "Leisure worker roster and family restriction",
+        "Worker rates, Nimble bonus and derived batch times",
+        "Light requirement and environmental support",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    },
+    {
+      "facility_id": "hatchinator",
+      "overview_role": "facility_audit",
+      "overview_word_count": 1842,
+      "markdown_table_lines": 24,
+      "observed_sections": [
+        "Unlock, cost, placement and comfort",
+        "Home Hatchinator vs Outpost Hatchinator",
+        "Incubation workflow",
+        "Egg incubation times",
+        "Caress and incubation speed-ups",
+        "Source conflicts and validation status"
+      ],
+      "linked_detail_subpages_present": false,
+      "normalization_status": "narrative_to_structured_ingestion_not_yet_audited",
+      "recommended_next_action": "Extract facility identity, RV unlocks, upgrades, slots, power/environment, recipe links, staffing and unresolved claims into a typed specification."
+    }
+  ]
+}
