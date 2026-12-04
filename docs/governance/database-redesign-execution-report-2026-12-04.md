@@ -139,3 +139,14 @@ The first full-inventory CI pass exposed five contract mismatches. The schemas w
 **Verified result:** GitHub Actions run 47332602887 completed successfully. It reports **55 schema-mapped datasets, 55 passing datasets, and 55 registered datasets**. The workflow also completed JSON parsing and Python syntax checks successfully.
 
 The catalogue now records 55 schema mappings and 55 passing validation claims for the 2026-12-04 CI run. This closes the structural schema-mapping portion of DB-O1. It does **not** close semantic integrity: stable cross-file foreign keys, duplicate natural-key checks, source-field provenance completeness and consumer/runtime mappings remain separate work.
+
+
+## 8. DB-O1 integrity milestone — 2026-12-04
+
+Added `scripts/validate_data_integrity.py` to check catalogue record counts where the primary collection is unambiguous, applicable primary-key uniqueness, facility registry/specification parity, and production graph references across items, formulas, facilities, inputs, outputs, resource links, byproducts and downstream-consumer edges.
+
+The first run exposed two stale metadata counts: the cross-domain dataset catalogue listed 54 records instead of 55, and the Homeland dataset registry listed 11 instead of 12. Both catalogue counts were corrected; the source datasets were not modified.
+
+**Verified result:** GitHub Actions run 47333103339 passed schema validation for 55/55 datasets and all 141 cross-dataset integrity checks. JSON parsing and Python syntax checks also passed.
+
+The current pipeline now checks structural schemas and a defined subset of semantic relationships. Remaining DB-O1 work includes field-level provenance coverage, explicit current-versus-planned consumer mappings, broader natural-key uniqueness and relationship coverage for the remaining domains.
