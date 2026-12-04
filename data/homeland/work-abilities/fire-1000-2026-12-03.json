@@ -13,7 +13,8 @@
         "production_formulas": 783,
         "rv_levels": 22,
         "work_abilities": 13
-      }
+      },
+      "tinyfish_run_id": "5d217d66-c0e1-476d-a6dd-45e1e1cac968"
     },
     {
       "site": "AniimoTools",
@@ -32,7 +33,8 @@
       "base_aniimo_count": 12,
       "explicitly_named_alternate_forms": 9,
       "distinct_species_across_rows": 15,
-      "source_basis_note": "Guide states that job levels are sourced from game data files; the specific build identifier is not stated alongside the Fire section."
+      "source_basis_note": "Guide states that job levels are sourced from game data files; the specific build identifier is not stated alongside the Fire section.",
+      "tinyfish_run_id": "c4cdb9cd-0fba-4ecc-a393-df1abc768e9e"
     },
     {
       "site": "AniimoGuide",
@@ -50,7 +52,8 @@
         "Scorchhowl": 3,
         "Sparki": 2
       },
-      "page_scope": "96 workers; page says levels are from game data files"
+      "page_scope": "96 workers; page says levels are from game data files",
+      "web_reference": "https://aniimoguide.com/homeland/workers"
     }
   ],
   "scope": {
