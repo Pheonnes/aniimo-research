@@ -16,6 +16,10 @@
 | How fast is a worker, and which assignment is best? | Mechanics model + derived staffing output | `data/homeland/worker-suitability/` |
 | What evidence supports a value or why is it disputed? | Source/audit record | Linked source path, Dropbox evidence archive and unresolved register |
 
+## Facility specification layer
+
+The [facility specification dataset](../../data/homeland/facilities/facility-specifications.json) stores facility-level mechanics and joins to the [29-ID navigation registry](../../data/homeland/facilities/facility-navigation-registry.json). It does not duplicate recipe formulas, exact-form work-ability rosters, RV material costs or calculated staffing outputs. Those remain separate datasets joined by stable facility and record IDs. Null and field-status values preserve unknowns and source conflicts.
+
 ## Canonical production graph
 
 File: [canonical-items-and-dependency-edges.json](../../data/homeland/resources/canonical-items-and-dependency-edges.json)  
