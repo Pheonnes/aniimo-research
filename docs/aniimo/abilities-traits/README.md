@@ -29,3 +29,7 @@ Stable source ID, exact name, exact effect, trigger, scope, stacking, affected s
 
 ## Acceptance gate
 Do not treat a learner association as a new skill definition. Do not add skill definitions, per-form associations, passive traits and skill variants into one total.
+
+
+## Official Wiki detail samples — 2026-12-03
+Five form-context pages were transcribed for skill definitions/learner-context review, traits, mobility/Home abilities and visible Resonance Training rows. The sample contains 29 listed skill rows across five pages (including ATK entries), five traits, and form-page mobility/Home-ability observations. This is a sample, not the 355-definition or 72-trait catalogue. See [official Wiki detail samples](../../../data/aniimo/forms/official-wiki-detail-samples-2026-12-03.json).
