@@ -1,0 +1,587 @@
+{
+  "record_id": "HWA-HAULING-2026-12-03",
+  "ability": "Hauling",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 108,
+  "unique_species_count": 56,
+  "level_counts": {
+    "1": 29,
+    "2": 12,
+    "3": 56,
+    "4": 11
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Glacy",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Glynsera",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Grizbo",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Infergon",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Jeburst",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Magmarex",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Pawney",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Waleetle",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Bailite",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Crocobask",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Dewlop",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Dewlop",
+      "form": "Waterfall Form",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Waterfall Form",
+      "level": 3
+    },
+    {
+      "species": "Fenmane",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Fennelun",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Geoclaw",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Flowerfield",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Grizbo",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Helgon",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Helgon",
+      "form": "Mountain",
+      "level": 3
+    },
+    {
+      "species": "Helion",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Hypnyto",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Infergon",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Inferlupa",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Jaguaraun",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Tempest Form",
+      "level": 3
+    },
+    {
+      "species": "Leafy",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Lunara",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Magmarex",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Mesmerowl",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Minespine",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Pawney",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Rookey",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Highland Form",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Thunderstorm",
+      "level": 3
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Mudflat Form",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Beach Form",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Bay Form",
+      "level": 3
+    },
+    {
+      "species": "Soleon",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sugarslime",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Tuckin",
+      "form": "Mountain",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Fenrier",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Fenrier",
+      "form": "Nighttime",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Flameruff",
+      "form": "Timberline Form",
+      "level": 2
+    },
+    {
+      "species": "Geodeback",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Helmwhelp",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Helmwhelp",
+      "form": "Mountain",
+      "level": 2
+    },
+    {
+      "species": "Lavazar",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Flowerfield",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Baleetle",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Baleetle",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Bonesky",
+      "form": "Nighttime",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Mudflat Form",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Beach Form",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Bay Form",
+      "level": 1
+    },
+    {
+      "species": "Cozite",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Cubbo",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Fentuft",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Helmut",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Hypnowl",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Jawling",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Jawling",
+      "form": "Mountain",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Tempest Form",
+      "level": 1
+    },
+    {
+      "species": "Pebbling",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Salabask",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Saws",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Flowerfield",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Sugarfish",
+      "form": "Basic",
+      "level": 1
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 65,
+    "level_counts": {
+      "1": 16,
+      "2": 6,
+      "3": 32,
+      "4": 11
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 43
+  },
+  "filter_scope_note": "Include unavailable entries checkbox was enabled; no additional rows appeared.",
+  "verification": {
+    "extracted_rows": 108,
+    "expected_page_rows": 108,
+    "level_badges_sum": 108,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
