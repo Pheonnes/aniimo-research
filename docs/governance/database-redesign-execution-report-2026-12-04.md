@@ -70,17 +70,17 @@ The graph schema now requires at least one source reference per item. CI verifie
 
 The consolidated assignment catalogue now contains 585 deterministic assignment IDs. Every row points to its exact source category capture, source record ID and zero-based row index. All 585 rows matched one-to-one against the 13 category source files, with no missing or duplicate source-row joins. The category files remain source captures; the consolidated catalogue is the normalized lookup layer.
 
-A dedicated schema requires the stable ID and source reference. CI validates each join and the catalogue remains linked to the existing 261-profile cross-domain identity crosswalk.
+A dedicated schema requires the stable ID and source reference. CI validates each join. The 261-profile form identity crosswalk now stores `assignment_ids` for every profile; all 585 assignment IDs are linked exactly once and every link resolves to the matching species-form pair.
 
 ### 6. Automated validation
 
-Latest successful run: [GitHub Actions 47438799948](https://github.com/Pheonnes/aniimo-research/actions/runs/47438799948).
+Latest successful run: [GitHub Actions 47439152072](https://github.com/Pheonnes/aniimo-research/actions/runs/47439152072).
 
 | Validation | Result |
 |---|---:|
 | Registered JSON datasets | 60 |
 | Schema mappings passed | 60/60 |
-| Cross-dataset integrity checks | 1,880 |
+| Cross-dataset integrity checks | 2,729 |
 | Provenance/source-lineage checks | 308 |
 | JSON parsing | Passed |
 | Python syntax | Passed |
