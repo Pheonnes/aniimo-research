@@ -84,7 +84,7 @@
     "formal_validation_claims": 56,
     "floot_runtime_status_counts": {
       "reference_only": 32,
-      "planned_runtime_feed": 16,
+      "planned_runtime_feed": 15,
       "project_operations_only": 5,
       "live_runtime_feed": 2,
       "test_capture_only": 3
