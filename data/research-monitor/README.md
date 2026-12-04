@@ -52,3 +52,16 @@ Scheduled GitHub Actions runs can be delayed or dropped during periods of high p
 ## Security
 
 The workflow requests only `contents: write` so it can commit monitor state and change events. No external secrets are required. The workflow does not execute content retrieved from monitored websites.
+
+## Initial deployment verification
+
+The first automated run completed successfully: [workflow run 47252843292](https://github.com/Pheonnes/aniimo-research/actions/runs/47252843292).
+
+- Trigger: configuration push.
+- Result: success.
+- Source checks: 2/2 succeeded.
+- Initial baselines stored: official Aniimo news page and AniimoGuide Aniidex.
+- Content changes detected: 0. This was the initial baseline, not a claim that the sources had no recent changes.
+- Remaining secondary sources will be baselined through the hourly rotation.
+
+The workflow is enabled on the repository's default branch. The hourly cron is set for minute 17 UTC; scheduled execution reliability remains subject to GitHub's queueing and service availability.
