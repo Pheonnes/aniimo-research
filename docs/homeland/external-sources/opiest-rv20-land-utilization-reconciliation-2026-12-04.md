@@ -84,3 +84,7 @@ No production yields, crop multipliers, facility caps, or Quick formulas were ch
 - Woodland outputs: `docs/homeland/facilities/woodland/outputs.md`.
 - Woodland timing/environment: `docs/homeland/facilities/woodland/timing-environment.md`.
 - Woodland full lifecycle: `docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md`.
+
+
+## Browser-rendered calculator evidence
+The embedded public calculator page was opened directly. It displays Cranberry Chocolate as the selected benchmark, RV20 caps of 40 Farmland / 20 Woodland / 4 Wells / 10 Mines, Prismana Lv4 + Faithful Well timing of 18m45s, Quick: ON, and a 12-unit / 40-minute benchmark description. Its FAQ defines decimal plot/station figures as utilization across the 40-minute window, not literal fractional buildings. This resolves the meaning of the decimal values but not the discrepancy between OPIEST's implied raw yields and the canonical source-native yield rows. Source: https://html-classic.itch.zone/html/21017410/index.html?v=1796194634.
