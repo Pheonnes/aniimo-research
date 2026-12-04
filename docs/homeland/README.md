@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Pickling Jar — full 12-recipe catalogue](resources/pickling-jar-full-catalogue-2026-12-04.md)
+
 - [Phonolfactory Table — full 16-recipe catalogue](resources/phonolfactory-full-catalogue-2026-12-04.md)
 
 - [Completion of all 40 named downstream consumer links](resources/downstream-consumer-coverage-complete-2026-12-04.md)
