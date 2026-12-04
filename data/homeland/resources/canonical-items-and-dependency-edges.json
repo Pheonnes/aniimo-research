@@ -11,18 +11,18 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 113,
+    "canonical_items": 123,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 38,
-    "total_formulas": 52,
-    "total_input_edges": 99,
-    "total_output_edges": 52,
-    "normalized_downstream_formulas": 38,
-    "phonolfactory_formulas": 7,
+    "downstream_facility_formulas": 47,
+    "total_formulas": 61,
+    "total_input_edges": 117,
+    "total_output_edges": 61,
+    "normalized_downstream_formulas": 47,
+    "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 2,
     "bouncy_brew_keg_formulas": 2,
     "claw_game_cooker_formulas": 2,
@@ -1175,6 +1175,106 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "claw-game-cooker"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-bamboo-joss-stick",
+      "canonical_name": "Bamboo Joss Stick",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rose-incense",
+      "canonical_name": "Rose Incense",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cherry-incense",
+      "canonical_name": "Cherry Incense",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dried-cherry-blossom",
+      "canonical_name": "Dried Cherry Blossom",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-lavender-incense",
+      "canonical_name": "Lavender Incense",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-lemon-incense",
+      "canonical_name": "Lemon Incense",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-advanced-lemon-incense",
+      "canonical_name": "Advanced Lemon Incense",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-mixed-perfume",
+      "canonical_name": "Mixed Perfume",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-orange-flower-incense",
+      "canonical_name": "Orange Flower Incense",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-mixed-perfume",
+      "canonical_name": "Premium Mixed Perfume",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Phonolfactory Table"
       ],
       "aliases": [],
       "notes": []
@@ -2591,6 +2691,152 @@
       "source_reported_sale_value": 4610,
       "source_path": "docs/homeland/facilities/claw-game-cooker.md",
       "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-bamboo-joss-stick",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-bamboo-joss-stick",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 1,
+      "rv_unlock": 6,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 470,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-rose-incense",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-rose-incense",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 7,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 790,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-cherry-incense",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-cherry-incense",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 7,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 840,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-lavender-incense",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-lavender-incense",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 10,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1270,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-lemon-incense",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-lemon-incense",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 10,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 700,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-advanced-lemon-incense",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-advanced-lemon-incense",
+      "output_quantity": 1,
+      "formula_variant": "advanced",
+      "workload": 135,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 10,
+      "unlock_condition": "Crafting Module Level 3",
+      "unlock_note": "Crafting Module gate is separate from facility tier.",
+      "source_reported_sale_value": 900,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-mixed-perfume",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-mixed-perfume",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Perfumery",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 4850,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-orange-flower-incense",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-orange-flower-incense",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Perfumery",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3640,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "phonolfactory-table-premium-mixed-perfume",
+      "facility_id": "phonolfactory-table",
+      "output_item_id": "item-premium-mixed-perfume",
+      "output_quantity": 1,
+      "formula_variant": "premium",
+      "workload": 162,
+      "required_ability": "Perfumery",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 19,
+      "unlock_condition": "Crafting Module Level 7",
+      "unlock_note": "Crafting Module gate is separate from facility tier.",
+      "source_reported_sale_value": 5520,
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
     }
   ],
   "input_edges": [
@@ -3286,6 +3532,132 @@
       "quantity": 1,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-bamboo",
+      "to_formula_id": "phonolfactory-table-bamboo-joss-stick",
+      "quantity": 15,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-bamboo-joss-stick",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-rose",
+      "to_formula_id": "phonolfactory-table-rose-incense",
+      "quantity": 12,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-rose-incense",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-dried-cherry-blossom",
+      "to_formula_id": "phonolfactory-table-cherry-incense",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-cherry-incense",
+      "quantity": 4,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-lavender",
+      "to_formula_id": "phonolfactory-table-lavender-incense",
+      "quantity": 11,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-lavender-incense",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-lemon",
+      "to_formula_id": "phonolfactory-table-lemon-incense",
+      "quantity": 12,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-lemon-incense",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-lemon",
+      "to_formula_id": "phonolfactory-table-advanced-lemon-incense",
+      "quantity": 12,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-advanced-lemon-incense",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-dried-flowers",
+      "to_formula_id": "phonolfactory-table-mixed-perfume",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-natural-mineral-spring",
+      "to_formula_id": "phonolfactory-table-mixed-perfume",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-orange-flower",
+      "to_formula_id": "phonolfactory-table-orange-flower-incense",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-aromathyst",
+      "to_formula_id": "phonolfactory-table-orange-flower-incense",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-dried-flowers",
+      "to_formula_id": "phonolfactory-table-premium-mixed-perfume",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-natural-mineral-spring",
+      "to_formula_id": "phonolfactory-table-premium-mixed-perfume",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
     }
   ],
   "output_edges": [
@@ -3652,6 +4024,69 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-bamboo-joss-stick",
+      "to_item_id": "item-bamboo-joss-stick",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-rose-incense",
+      "to_item_id": "item-rose-incense",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-cherry-incense",
+      "to_item_id": "item-cherry-incense",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-lavender-incense",
+      "to_item_id": "item-lavender-incense",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-lemon-incense",
+      "to_item_id": "item-lemon-incense",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-advanced-lemon-incense",
+      "to_item_id": "item-advanced-lemon-incense",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-mixed-perfume",
+      "to_item_id": "item-mixed-perfume",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-orange-flower-incense",
+      "to_item_id": "item-orange-flower-incense",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "phonolfactory-table-premium-mixed-perfume",
+      "to_item_id": "item-premium-mixed-perfume",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/phonolfactory-table.md"
     }
   ],
   "byproduct_rules": [
