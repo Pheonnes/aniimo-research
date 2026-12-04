@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "record_id": "ANI-F11-S1-CLOSE-AUDIT-2026-12-03",
+  "version_scope": "Season 1 / Version 1.1 Part 2 pre-transition",
+  "source": {
+    "name": "Official Season 1 \"Departure with the Wind\" Wrap-Up",
+    "url": "https://www.aniimo.com/newslist/detail/100359",
+    "published": "2026-12-03",
+    "evidence_class": "E1_OFFICIAL_PRIMARY"
+  },
+  "region_times": {
+    "europe": {
+      "season_end": "2026-12-09T23:00:00Z",
+      "egg_heist_settlement": "2026-12-09T22:30:00Z"
+    },
+    "americas": {
+      "season_end_local": "2026-12-09T19:00:00-04:00",
+      "egg_heist_settlement_local": "2026-12-09T18:30:00-04:00"
+    },
+    "apac": {
+      "season_end_local": "2026-12-10T07:00:00+08:00",
+      "egg_heist_settlement_local": "2026-12-10T06:30:00+08:00"
+    },
+    "season_2_start": "2026-12-10 after update maintenance"
+  },
+  "evidence_boundary": "Officially announced transition rules; no live-client post-transition verification.",
+  "rank_mapping": [
+    {
+      "season_1": [
+        "Pro Egg Snatcher I-IV",
+        "Rising Egg Scout I-III",
+        "Rookie Egg Hunter I-III"
+      ],
+      "season_2": "Rookie Egg Hunter III"
+    },
+    {
+      "season_1": [
+        "Expert Egg Raider I-V",
+        "Elite Egg Seeker I-IV"
+      ],
+      "season_2": "Rising Egg Scout III"
+    },
+    {
+      "season_1": [
+        "Egg Emperor",
+        "Egg Heist Master I-V"
+      ],
+      "season_2": "Pro Egg Snatcher IV"
+    }
+  ],
+  "resolved_rules": [
+    {
+      "id": "S1-01",
+      "rule": "Season Achievement closes; completed but unclaimed objective rewards are mailed.",
+      "unknowns": [
+        "Incomplete objective compensation is not stated."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-02",
+      "rule": "Unused Windchaser Stamps convert to Credits at 1:2000 and are mailed.",
+      "unknowns": [
+        "Rounding and exact delivery timing."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-03",
+      "rule": "Wisptis Scythe removed from Stamp Shop; shop stock and purchase limits reset after S2 update.",
+      "unknowns": [
+        "Return timing for exclusive accessories."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-04",
+      "rule": "Prismana Ekrim Egg temporarily unavailable after S1.",
+      "unknowns": [
+        "Return date and acquisition route."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-05",
+      "rule": "Season-exclusive Prismana and Companion Handbook-exclusive Aniimo unavailable in S2; return in stages after S3.",
+      "unknowns": [
+        "Exact Aniimo/form IDs and return schedule."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-06",
+      "rule": "S1-exclusive collectibles stop dropping in regular gameplay; return in limited-time events; permanent route planned for S3.",
+      "unknowns": [
+        "Exact pool IDs and event timing."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-07",
+      "rule": "Prismana Shell Shards carry over and can buy Mysterious Prismana Eggs in S2.",
+      "unknowns": [],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-08",
+      "rule": "S1 collectibles, Ancient Relics, Eggshell Coin, equipment/chips/keys/tickets and specified unopened boxes/eggs carry over; carried eggs/boxes exclude season exclusives.",
+      "unknowns": [
+        "Exact pool membership and item IDs."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-09",
+      "rule": "Some S1 mail expires at season end; claim attached rewards before closure.",
+      "unknowns": [
+        "Affected mail categories and exact expiry times."
+      ],
+      "status": "OPEN_DETAILS"
+    },
+    {
+      "id": "S1-10",
+      "rule": "Walking with Irisalis and Gift of Blessings close; Vow of Reunion begins in S2; Irisalis Petals carry over and remain usable for Irisalis-related exchanges/crafting/capture.",
+      "unknowns": [
+        "Exact item/event IDs and detailed post-launch behavior."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-11",
+      "rule": "Magical Wonder Night ends; Wonder Sugar Crystals convert to items for next-season mutated-crop exchange; Magic Pumpkin Seeds, Memory Lanternfruit Seeds and Weird Jelly Beans convert to Home Coin; existing crops/mutated crops carry over.",
+      "unknowns": [
+        "Exact conversion rates, quantities and item IDs."
+      ],
+      "status": "OPEN_DETAILS"
+    },
+    {
+      "id": "S1-12",
+      "rule": "Season-exclusive products already growing/processing may finish current cycle; production then stops.",
+      "unknowns": [
+        "Affected product/facility IDs and cutoff semantics."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-13",
+      "rule": "Unsubmitted seasonal orders removed; Nighttime Gathering Contribution and unclaimed event rewards mailed.",
+      "unknowns": [
+        "Exact affected order IDs and mail timing."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-14",
+      "rule": "Obtained Night of Wonders Set and Batshadow Pumpkin retained; related exchange options close.",
+      "unknowns": [
+        "Exact final redemption time and exchange IDs."
+      ],
+      "status": "OPEN_DETAILS"
+    },
+    {
+      "id": "S1-15",
+      "rule": "Sparkelf collaboration ends; Flame Cookie Formula holders can still buy/turn in Flame Cookies for Basic Sparkelf; Sparkelf Prismana may be obtained through RV dispatches; named collaboration cosmetics/rewards have no current plan to return.",
+      "unknowns": [
+        "Item IDs, dispatch chance and complete reward-ID join."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-16",
+      "rule": "Egg Heist S1 rank settlement occurs 30 minutes before regional season end; rank resets and maps to published S2 starting ranks.",
+      "unknowns": [
+        "Individual player's final rank and reward claim status."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-17",
+      "rule": "Egg Heist Team Mode adds new maps, collectibles and guards; existing maps remain and drop S2 content.",
+      "unknowns": [
+        "S2 content itself remains future until playable."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-18",
+      "rule": "Egg Heist PvP test closes for redesign.",
+      "unknowns": [
+        "Relaunch date and final mode rules."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-19",
+      "rule": "S1 display case remains; S2 adds a new display case and collectibles; duplicate exchange is planned for a later update.",
+      "unknowns": [
+        "Later-update release date and exchange mechanics."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-20",
+      "rule": "Holo-Battle Interlink screen closes and reopens in S2; unclaimed previous-period rewards are mailed.",
+      "unknowns": [
+        "Exact screen closure/reopening time."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-21",
+      "rule": "Holo-Battle Sim screen closes and reopens in S2; unclaimed rewards are no longer available.",
+      "unknowns": [
+        "Exact reward-period IDs and closure time."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-22",
+      "rule": "S1 talents reset; S2 introduces a new Ability Tree; Eggshell Coin remains usable; S1 Blue/Purple/Gold Essence and Honeyglow Starine are retained and sellable.",
+      "unknowns": [
+        "New Ability Tree and new upgrade items until S2 playable."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-23",
+      "rule": "S1 Part 2 Season Challenge ends and is removed; S2 Part 1 becomes available at S2 start.",
+      "unknowns": [
+        "Exact S2 challenge tasks until playable."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-24",
+      "rule": "Prismatic Energy, spawned uncaught Prismana, Breezy/Whisperwake Elite Training progress and unlocked Journey Journal entries carry over.",
+      "unknowns": [
+        "Post-launch client confirmation."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    },
+    {
+      "id": "S1-25",
+      "rule": "Companion Handbook closes; qualifying unclaimed progress rewards mailed; unactivated purchased/gifted editions remain in inventory and usable.",
+      "unknowns": [
+        "Exact qualifying reward IDs and mail timing."
+      ],
+      "status": "OFFICIAL_RULE_CAPTURED"
+    }
+  ],
+  "remaining_open": [
+    "S1-09",
+    "S1-11",
+    "S1-14"
+  ],
+  "checklist_status": "OPEN_ALL_25_CANONICAL_JOIN_AND_CLIENT_VERIFICATION_PENDING",
+  "last_checked": "2026-12-03"
+}
