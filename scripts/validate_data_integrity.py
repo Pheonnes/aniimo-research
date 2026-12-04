@@ -53,7 +53,7 @@ def main() -> int:
         # A primary key is checked only when every named key component is an
         # actual field on every row; descriptive pseudo-fields are not guessed.
         if isinstance(records, list):
-            fields = [part.strip() for part in entry.get("primary_key", "").split("+")]
+            fields = [part.strip() for part in (entry.get("primary_key") or "").split("+")]
             if fields and all(fields) and all(
                 isinstance(row, dict) and all(field in row for field in fields)
                 for row in records
