@@ -89,7 +89,34 @@
       "live_runtime_feed": 2,
       "test_capture_only": 3
     },
-    "downstream_consumer_declarations": 57
+    "downstream_consumer_declarations": 57,
+    "provenance_granularity_counts": {
+      "file_and_record_source_evidence": 6,
+      "file_level_source_reconciliation": 2,
+      "record_level_source_provenance": 9,
+      "file_level_source_provenance": 15,
+      "project_registry_metadata": 3,
+      "generated_documentation_metadata": 1,
+      "documentation_navigation_metadata": 1,
+      "field_level_source_provenance": 1,
+      "record_and_edge_level_source_provenance": 1,
+      "file_and_record_source_provenance": 5,
+      "derived_inputs_and_method": 3,
+      "methodology_only": 2,
+      "no_observation_template": 1,
+      "mixed_source_and_derived": 1,
+      "project_metadata": 1,
+      "operational_configuration": 1,
+      "operational_state": 1,
+      "source_linked_audit": 1,
+      "derived_relationships_with_source_lineage": 2
+    },
+    "provenance_audit_status_counts": {
+      "not_audited": 53,
+      "metadata_scope_only": 1,
+      "field_level_provenance_encoded_audit_pending": 1,
+      "source_lineage_declared_audit_pending": 2
+    }
   },
   "datasets": [
     {
@@ -109,7 +136,9 @@
       "notes": "audit metadata and skill comparisons retained; not canonical form records",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_evidence",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json",
@@ -128,7 +157,9 @@
       "notes": "same audit batch structure",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_evidence",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json",
@@ -147,7 +178,9 @@
       "notes": "same audit batch structure",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_evidence",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json",
@@ -166,7 +199,9 @@
       "notes": "same audit batch structure",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_evidence",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json",
@@ -185,7 +220,9 @@
       "notes": "same audit batch structure",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_evidence",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-summary-001-040.json",
@@ -204,7 +241,9 @@
       "notes": "summary and conflicts for first four batches",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_reconciliation",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-summary-001-050.json",
@@ -223,7 +262,9 @@
       "notes": "superseding broader summary; preserve 001-040 as historical snapshot",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_reconciliation",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/multi-form-catalogue-225.json",
@@ -242,7 +283,9 @@
       "notes": "225 form records with source-row and evidence metadata; distinguish from the separate 130-row source index",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-001-010.json",
@@ -261,7 +304,9 @@
       "notes": "official wiki base-form detail batch",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-011-020.json",
@@ -280,7 +325,9 @@
       "notes": "official wiki base-form detail batch",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-031-040.json",
@@ -299,7 +346,9 @@
       "notes": "official wiki base-form detail batch; 021-030 has a separate filename/schema",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-041-050.json",
@@ -318,7 +367,9 @@
       "notes": "official wiki base-form detail batch",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/official-wiki-detail-samples-2026-12-03.json",
@@ -337,7 +388,9 @@
       "notes": "five-record sample; not a complete catalogue",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/forms/official-wiki-form-details-021-030.json",
@@ -356,7 +409,9 @@
       "notes": "official wiki form-detail batch",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/roster/official-wiki-index-entries-2026-12-03.json",
@@ -375,7 +430,9 @@
       "notes": "source order and duplicate source-number/name flags are significant",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/roster/source-census-reconciliation-2026-12-03.json",
@@ -394,7 +451,9 @@
       "notes": "cross-source census interpretation, not the roster itself",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_evidence",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/skills/skill-definitions-355.json",
@@ -414,7 +473,9 @@
       "notes": "source-reported skill definitions; description status and evidence class remain attached",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/aniimo/traits/trait-definitions-72.json",
@@ -434,7 +495,9 @@
       "notes": "source-reported trait definitions; description status and evidence class remain attached",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "records",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "record_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/dataset-catalogue.json",
@@ -454,7 +517,9 @@
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "notes": "Self-entry for the cross-domain register; record_count includes this catalogue entry. Update whenever a structured JSON data file is added or removed.",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "project_registry_metadata",
+      "provenance_audit_status": "metadata_scope_only"
     },
     {
       "path": "data/governance/database-placement-inventory-2026-12-04.json",
@@ -473,7 +538,9 @@
       "notes": "file-placement register; 317 GitHub and 182 Dropbox records",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "project_operations_only"
+      "floot_runtime_status": "project_operations_only",
+      "provenance_granularity": "project_registry_metadata",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/dataset-registry.json",
@@ -492,7 +559,9 @@
       "notes": "domain registry; not the cross-domain per-file register",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "project_registry_metadata",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/facilities/facility-documentation-profiles.json",
@@ -511,7 +580,9 @@
       "notes": "documentation readiness metadata; not facility game mechanics",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "generated_documentation_metadata",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/facilities/facility-navigation-registry.json",
@@ -532,7 +603,9 @@
       "notes": "stable facility identity and paths only; no numeric specifications",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "documentation_navigation_metadata",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/facilities/facility-specifications.json",
@@ -555,7 +628,9 @@
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "notes": "One normalized record per facility family. Recipe data, work-ability rosters, RV cost ledgers and calculated staffing remain separate linked datasets.",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "field_level_source_provenance",
+      "provenance_audit_status": "field_level_provenance_encoded_audit_pending"
     },
     {
       "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
@@ -576,7 +651,9 @@
       "notes": "counts comprise 240 items, 59 resource formula links, 198 formulas, 327 inputs, 198 outputs, 2 byproduct rules and 40 downstream links; 33 unresolved notes",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "record_and_edge_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/resources/resource-production-source-catalogue.json",
@@ -595,7 +672,9 @@
       "notes": "59 nested source-native formula rows across 4 facility groups: Farmland, Mine, Well and Woodland.",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "file_and_record_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json",
@@ -615,7 +694,9 @@
       "notes": "source-reported upgrade costs with alternates, disputes and gaps",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "file_and_record_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
@@ -635,7 +716,9 @@
       "notes": "consolidated row set across 13 ability categories",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json",
@@ -654,7 +737,9 @@
       "notes": "source-native Artisanship rows; preserve cross-source notes",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/category-census-2026-12-03.json",
@@ -673,7 +758,9 @@
       "notes": "reconciliation of AniimoVerse and AniimoTools category coverage",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/dark-1007-2026-12-03.json",
@@ -692,7 +779,9 @@
       "notes": "Dark assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/earth-1003-2026-12-03.json",
@@ -711,7 +800,9 @@
       "notes": "Earth assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/fire-1000-2026-12-03.json",
@@ -730,7 +821,9 @@
       "notes": "Fire rows include source provenance and cross-source comparison",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_and_record_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/grass-1001-2026-12-03.json",
@@ -749,7 +842,9 @@
       "notes": "Grass assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
@@ -768,7 +863,9 @@
       "notes": "Hauling assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/ice-1005-2026-12-03.json",
@@ -787,7 +884,9 @@
       "notes": "Ice assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/leisure-1102-2026-12-03.json",
@@ -806,7 +905,9 @@
       "notes": "Leisure assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/light-1008-2026-12-03.json",
@@ -825,7 +926,9 @@
       "notes": "Light assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/lightning-1004-2026-12-03.json",
@@ -844,7 +947,9 @@
       "notes": "Lightning assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/perfumery-1103-2026-12-03.json",
@@ -863,7 +968,9 @@
       "notes": "Perfumery assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/water-1002-2026-12-03.json",
@@ -882,7 +989,9 @@
       "notes": "Water assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/wind-1006-2026-12-03.json",
@@ -901,7 +1010,9 @@
       "notes": "Wind assignment rows",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "reference_only"
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/calculated-rv-staffing-baseline-2026-12-04.json",
@@ -920,7 +1031,9 @@
       "notes": "derived Aniimo capacity baseline; not a recipe-specific recommendation",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "live_runtime_feed"
+      "floot_runtime_status": "live_runtime_feed",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/controlled-test-register-2026-12-03.json",
@@ -939,7 +1052,9 @@
       "notes": "planned controlled checkpoints; not a populated test-result dataset",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "test_capture_only"
+      "floot_runtime_status": "test_capture_only",
+      "provenance_granularity": "methodology_only",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/controlled-test-schema-2026-12-03.json",
@@ -958,7 +1073,9 @@
       "notes": "project-specific field contract; not a formal JSON Schema file",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "test_capture_only"
+      "floot_runtime_status": "test_capture_only",
+      "provenance_granularity": "methodology_only",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/raw-trial-template-2026-12-03.json",
@@ -977,7 +1094,9 @@
       "notes": "blank input template; no record collection",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "test_capture_only"
+      "floot_runtime_status": "test_capture_only",
+      "provenance_granularity": "no_observation_template",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/rv-ability-demand-crosswalk-2026-12-04.json",
@@ -996,7 +1115,9 @@
       "notes": "calculated ability demand by RV; joins capacity and staffing model",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "live_runtime_feed"
+      "floot_runtime_status": "live_runtime_feed",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json",
@@ -1015,7 +1136,9 @@
       "notes": "facility slot plan; not recipe-specific staffing assignment",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
@@ -1034,7 +1157,9 @@
       "notes": "efficiency, personality, assignment and multi-ability rules; embedded roster reference",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "mixed_source_and_derived",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/progression/foundation-progress-register.json",
@@ -1053,7 +1178,9 @@
       "notes": "tracks project research completion, not player progression; canonical owner should be data/governance after link-safe migration",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "project_operations_only"
+      "floot_runtime_status": "project_operations_only",
+      "provenance_granularity": "project_metadata",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/progression/main-story-quest-rewards-23-2026-12-03.json",
@@ -1072,7 +1199,9 @@
       "notes": "quest reward ledger with units and aggregate totals",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/research-monitor/sources.json",
@@ -1091,7 +1220,9 @@
       "notes": "operational monitor source configuration",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "project_operations_only"
+      "floot_runtime_status": "project_operations_only",
+      "provenance_granularity": "operational_configuration",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/research-monitor/state.json",
@@ -1110,7 +1241,9 @@
       "notes": "mutable operational state; do not treat as research evidence",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "project_operations_only"
+      "floot_runtime_status": "project_operations_only",
+      "provenance_granularity": "operational_state",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json",
@@ -1129,7 +1262,9 @@
       "notes": "weather labels, 23 spawn assignments and 18 Prismana assignments; 5 unresolved notes",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "planned_runtime_feed"
+      "floot_runtime_status": "planned_runtime_feed",
+      "provenance_granularity": "file_and_record_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/version-history/season-1-closure-impact-2026-12-03.json",
@@ -1148,7 +1283,9 @@
       "notes": "historical Season 1 closure interpretation; not a current general gameplay ruleset",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
-      "floot_runtime_status": "project_operations_only"
+      "floot_runtime_status": "project_operations_only",
+      "provenance_granularity": "source_linked_audit",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
@@ -1169,7 +1306,9 @@
       ],
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "floot_runtime_status": "planned_runtime_feed",
-      "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified."
+      "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified.",
+      "provenance_granularity": "derived_relationships_with_source_lineage",
+      "provenance_audit_status": "source_lineage_declared_audit_pending"
     },
     {
       "path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
@@ -1190,7 +1329,9 @@
       ],
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "floot_runtime_status": "planned_runtime_feed",
-      "notes": "Links 50 detail records, 253 skill references and 50 trait references; 39 form IDs resolve, 11 remain outside the 225-form subset, and all skill/trait names matched exact canonical IDs."
+      "notes": "Links 50 detail records, 253 skill references and 50 trait references; 39 form IDs resolve, 11 remain outside the 225-form subset, and all skill/trait names matched exact canonical IDs.",
+      "provenance_granularity": "derived_relationships_with_source_lineage",
+      "provenance_audit_status": "source_lineage_declared_audit_pending"
     }
   ]
 }
