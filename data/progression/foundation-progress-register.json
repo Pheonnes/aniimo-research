@@ -377,6 +377,9 @@
       "priority_C_modes_progression_carryover": 10
     },
     "deadline_europe": "2026-12-09T23:00:00Z",
-    "note": "Officially announced transitions are recorded; each affected canonical item/event/mode record still needs mapping and verification. Do not mark as completed based on notice capture alone."
+    "note": "Officially announced transitions are recorded; each affected canonical item/event/mode record still needs mapping and verification. Do not mark as completed based on notice capture alone.",
+    "audit_record": "docs/version-history/season-1-closure-official-notice-impact-audit-2026-12-03.md",
+    "structured_data": "data/version-history/season-1-closure-impact-2026-12-03.json",
+    "notice_audit_status": "official_notice_rules_mapped; canonical_joins_and_live_client_verification_open"
   }
 }
