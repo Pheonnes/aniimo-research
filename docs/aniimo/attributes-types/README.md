@@ -18,3 +18,7 @@ AniimoVerse's type chart reports 81 attacker/defender pairs, ×1.6 super-effecti
 
 ## Acceptance gate
 Do not assign a base species' typing or stats to every alternate form by inheritance. Preserve per-form values and identify missing fields explicitly.
+
+
+## Official Wiki detail samples — 2026-12-03
+Five form-context pages now provide directly observed official-Wiki six-stat blocks and element/role labels: Somniwing Prismana, Blazen Prismana, Grizbo Prismana, Pawney Basic and Fenmane Prismana. These are page-context observations, not a completed full-roster stat catalogue. Preserve the exact source page and form context; do not assume stats inherit across forms. See [structured detail samples](../../../data/aniimo/forms/official-wiki-detail-samples-2026-12-03.json).
