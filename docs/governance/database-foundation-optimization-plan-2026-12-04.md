@@ -8,7 +8,7 @@
 
 The repository already has eleven game foundations, domain-specific JSON datasets, several Aniimo schemas, Homeland navigation registries, a progress register, a static application and calculation code. Dropbox is the narrative/evidence archive; GitHub is canonical for structured data, schemas, validation and calculations; Floot is the application layer; Notion is retired.
 
-The 2026-12-04 cross-platform inventory reports 271 tracked GitHub files and 182 Dropbox Research Library files. These are inventory counts, not measures of factual completeness.
+The 2026-12-04 placement audit classifies 310 tracked GitHub files and 182 Dropbox Research Library files. The structured-data directory now has a domain ownership index and the schema directory has a schema catalogue. These are inventory counts, not measures of factual completeness.
 
 The foundation should be optimized in place. Do not create a second master database, flatten everything into one spreadsheet, or duplicate canonical facts in navigation pages.
 
