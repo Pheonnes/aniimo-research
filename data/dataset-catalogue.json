@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 57,
+    "data_json_file_count": 60,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -57,10 +57,13 @@
     "monitor_source_registry": "Operational configuration for monitored sources.",
     "monitor_runtime_state": "Mutable last-seen/check state, not evidence.",
     "source_system_catalogue": "Source-backed cross-domain game-system assignments.",
-    "change_impact_audit": "Historical interpretation of a version/season transition."
+    "change_impact_audit": "Historical interpretation of a version/season transition.",
+    "external_source_crosswalk": "External source names/claims linked to canonical identities without replacing canonical records.",
+    "facility_operating_constraints": "Cross-facility operational gates and modifiers; formula identity and facility specifications remain in their owning datasets.",
+    "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 57,
+    "total_files": 60,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -68,9 +71,9 @@
       "Aniimo traits": 1,
       "Database governance": 2,
       "Homeland": 1,
-      "Homeland facilities": 3,
+      "Homeland facilities": 4,
       "Homeland production": 1,
-      "Homeland resources": 1,
+      "Homeland resources": 2,
       "Homeland RV progression": 1,
       "Homeland work abilities": 16,
       "Homeland staffing": 7,
@@ -78,23 +81,24 @@
       "Player progression": 1,
       "Research operations": 2,
       "World systems": 1,
-      "Version history": 1
+      "Version history": 1,
+      "Homeland external sources": 1
     },
-    "formal_schema_mappings": 57,
+    "formal_schema_mappings": 60,
     "formal_validation_claims": 56,
     "floot_runtime_status_counts": {
-      "reference_only": 32,
+      "reference_only": 35,
       "planned_runtime_feed": 15,
       "project_operations_only": 5,
       "live_runtime_feed": 2,
       "test_capture_only": 3
     },
-    "downstream_consumer_declarations": 57,
+    "downstream_consumer_declarations": 60,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
-      "file_level_source_reconciliation": 2,
+      "file_level_source_reconciliation": 3,
       "record_level_source_provenance": 9,
-      "file_level_source_provenance": 15,
+      "file_level_source_provenance": 17,
       "project_registry_metadata": 3,
       "generated_documentation_metadata": 1,
       "documentation_navigation_metadata": 1,
@@ -112,7 +116,7 @@
       "derived_relationships_with_source_lineage": 2
     },
     "provenance_audit_status_counts": {
-      "not_audited": 44,
+      "not_audited": 47,
       "record_level_required_fields_verified": 3,
       "metadata_scope_only": 1,
       "facility_source_paths_and_field_status_verified_field_specific_paths_pending": 1,
@@ -269,6 +273,29 @@
       "floot_runtime_status": "reference_only",
       "provenance_granularity": "file_level_source_reconciliation",
       "provenance_audit_status": "not_audited"
+    },
+    {
+      "path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
+      "domain": "Aniimo forms",
+      "record_role": "cross_domain_identity_crosswalk",
+      "authority_status": "derived_join_aid_not_source_evidence",
+      "primary_collection": "records",
+      "record_count": 50,
+      "primary_key": "detail_record_id",
+      "schema_path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
+      "provenance_status": "derived from five official-wiki detail captures and three canonical catalogues; source URLs and record IDs retained",
+      "downstream_consumers": [
+        "Aniimo encyclopedia form detail",
+        "Combat skill and trait lookup",
+        "Floot Aniimo search (planned)"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "floot_runtime_status": "planned_runtime_feed",
+      "notes": "Links 50 detail records, 253 skill references and 50 trait references; 39 form IDs resolve, 11 remain outside the 225-form subset, and all skill/trait names matched exact canonical IDs.",
+      "provenance_granularity": "derived_relationships_with_source_lineage",
+      "provenance_audit_status": "source_lineage_declared_audit_pending"
     },
     {
       "path": "data/aniimo/forms/multi-form-catalogue-225.json",
@@ -568,6 +595,27 @@
       "provenance_audit_status": "not_audited"
     },
     {
+      "path": "data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json",
+      "domain": "Homeland external sources",
+      "record_role": "external_source_crosswalk",
+      "authority_status": "supporting_not_primary",
+      "primary_collection": "named_item_examples + facility_crosswalk",
+      "record_count": 36,
+      "primary_key": "opiest_name / opiest_facility",
+      "schema_path": "schemas/homeland-opiest-crosswalk.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "provenance_status": "File-level source and matching method are declared; individual external claims are not independently verified.",
+      "downstream_consumers": [
+        "External-source reconciliation; exact item and facility identity joins; unresolved external-name review"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "notes": "27 named item examples (26 exact canonical item matches) and nine facility mappings; sample only, not a full external catalogue.",
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_reconciliation",
+      "provenance_audit_status": "not_audited"
+    },
+    {
       "path": "data/homeland/facilities/facility-documentation-profiles.json",
       "domain": "Homeland facilities",
       "record_role": "derived_documentation_profile",
@@ -612,6 +660,27 @@
       "provenance_audit_status": "not_audited"
     },
     {
+      "path": "data/homeland/facilities/facility-operating-constraints.json",
+      "domain": "Homeland facilities",
+      "record_role": "facility_operating_constraints",
+      "authority_status": "source_backed_or_canonical_candidate",
+      "primary_collection": null,
+      "record_count": null,
+      "primary_key": null,
+      "schema_path": "schemas/homeland-facility-operating-constraints.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "provenance_status": "File-level source records are declared; per-rule and field-level source attribution has not been audited.",
+      "downstream_consumers": [
+        "Facility operating eligibility; formula environment gates; staffing and power constraints; non-recipe workflows"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "notes": "Cross-facility operating constraints and modifier rules; formula identities remain owned by the production graph and resource catalogue.",
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
+    },
+    {
       "path": "data/homeland/facilities/facility-specifications.json",
       "domain": "Homeland facilities",
       "record_role": "canonical_facility_specifications",
@@ -635,6 +704,27 @@
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "field_level_source_provenance",
       "provenance_audit_status": "facility_source_paths_and_field_status_verified_field_specific_paths_pending"
+    },
+    {
+      "path": "data/homeland/facilities/resource-production-operating-models.json",
+      "domain": "Homeland resources",
+      "record_role": "resource_production_operating_model",
+      "authority_status": "source_backed_or_canonical_candidate",
+      "primary_collection": "facilities",
+      "record_count": 4,
+      "primary_key": "facility_id",
+      "schema_path": "schemas/homeland-resource-production-operating-models.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "provenance_status": "Facility-level source paths and operating-stage references are declared; per-field attribution has not been audited.",
+      "downstream_consumers": [
+        "Resource lifecycle lookup; production timing and capacity calculations; facility operating model"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "notes": "Operating-stage and facility constraints for Farmland, Mine, Well and Woodland; formula identities/yields remain in the source-native resource catalogue.",
+      "floot_runtime_status": "reference_only",
+      "provenance_granularity": "file_level_source_provenance",
+      "provenance_audit_status": "not_audited"
     },
     {
       "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
@@ -723,6 +813,29 @@
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "file_level_source_provenance",
       "provenance_audit_status": "file_level_source_metadata_verified_row_level_lineage_pending"
+    },
+    {
+      "path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
+      "domain": "Homeland work abilities",
+      "record_role": "cross_domain_identity_crosswalk",
+      "authority_status": "derived_join_aid_not_source_evidence",
+      "primary_collection": "records",
+      "record_count": 261,
+      "primary_key": "species + form_as_reported",
+      "schema_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
+      "provenance_status": "derived from two declared source datasets; field-level provenance inherits source records and match_rule",
+      "downstream_consumers": [
+        "Worker eligibility lookup",
+        "Aniimo encyclopedia identity joins",
+        "Floot cross-domain search (planned)"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "floot_runtime_status": "planned_runtime_feed",
+      "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified.",
+      "provenance_granularity": "derived_relationships_with_source_lineage",
+      "provenance_audit_status": "source_lineage_declared_audit_pending"
     },
     {
       "path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json",
@@ -1290,52 +1403,6 @@
       "floot_runtime_status": "project_operations_only",
       "provenance_granularity": "source_linked_audit",
       "provenance_audit_status": "not_audited"
-    },
-    {
-      "path": "data/homeland/work-abilities/aniimo-form-identity-crosswalk.json",
-      "domain": "Homeland work abilities",
-      "record_role": "cross_domain_identity_crosswalk",
-      "authority_status": "derived_join_aid_not_source_evidence",
-      "primary_collection": "records",
-      "record_count": 261,
-      "primary_key": "species + form_as_reported",
-      "schema_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
-      "schema_validation_mode": "document",
-      "schema_validation_status": "passed_github_actions_2026-12-04",
-      "provenance_status": "derived from two declared source datasets; field-level provenance inherits source records and match_rule",
-      "downstream_consumers": [
-        "Worker eligibility lookup",
-        "Aniimo encyclopedia identity joins",
-        "Floot cross-domain search (planned)"
-      ],
-      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
-      "floot_runtime_status": "planned_runtime_feed",
-      "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified.",
-      "provenance_granularity": "derived_relationships_with_source_lineage",
-      "provenance_audit_status": "source_lineage_declared_audit_pending"
-    },
-    {
-      "path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
-      "domain": "Aniimo forms",
-      "record_role": "cross_domain_identity_crosswalk",
-      "authority_status": "derived_join_aid_not_source_evidence",
-      "primary_collection": "records",
-      "record_count": 50,
-      "primary_key": "detail_record_id",
-      "schema_path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
-      "schema_validation_mode": "document",
-      "schema_validation_status": "passed_github_actions_2026-12-04",
-      "provenance_status": "derived from five official-wiki detail captures and three canonical catalogues; source URLs and record IDs retained",
-      "downstream_consumers": [
-        "Aniimo encyclopedia form detail",
-        "Combat skill and trait lookup",
-        "Floot Aniimo search (planned)"
-      ],
-      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
-      "floot_runtime_status": "planned_runtime_feed",
-      "notes": "Links 50 detail records, 253 skill references and 50 trait references; 39 form IDs resolve, 11 remain outside the 225-form subset, and all skill/trait names matched exact canonical IDs.",
-      "provenance_granularity": "derived_relationships_with_source_lineage",
-      "provenance_audit_status": "source_lineage_declared_audit_pending"
     }
   ]
 }
