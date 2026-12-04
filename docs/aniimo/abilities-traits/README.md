@@ -103,3 +103,14 @@ Five form-context pages were transcribed for skill definitions/learner-context r
 - Paired AniimoVerse comparison: 10/10 identity, element, role and trait agreement; 9/10 base ATK agreement. Blazen differs: Official Wiki ATK 90 vs AniimoVerse Base Magic Attack 100. All 35 named skill descriptions match after normalization. 31 direct power and 31 directly comparable EP-cost values match; four each are not directly comparable.
 - Structured data: [Official Wiki details 041–050](../../../data/aniimo/forms/official-wiki-base-form-details-041-050.json); [cross-source audit 041–050](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json).
 - The Blazen discrepancy remains unresolved. No live-client verification claimed.
+
+
+## Form-to-skill and trait identity links
+
+The [form–skill–trait identity crosswalk](../../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json) links 50 Official Wiki form-detail records to canonical IDs:
+- 39 detail records have a `related_form_id` in the 225-form catalogue.
+- 11 are explicitly marked OUTSIDE_225_SUBSET and retain null form IDs.
+- 253 skill references resolve to the 355-record skill catalogue.
+- 50 trait references resolve to the 72-record trait catalogue.
+
+The crosswalk stores IDs and relationship context; the source detail captures remain the evidence for the observed form-page associations. Skill and trait definitions are not duplicated into each form record.
