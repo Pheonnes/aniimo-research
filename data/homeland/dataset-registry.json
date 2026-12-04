@@ -23,7 +23,8 @@
         "consumed-input edges",
         "primary-output edges",
         "byproduct rules",
-        "named downstream consumer crosswalk"
+        "named downstream consumer crosswalk",
+        "item-level source_refs to source-native resource rows, normalized formula outputs and byproduct fields"
       ],
       "does_not_contain": [
         "all 23 facility families fully modeled",
@@ -36,7 +37,7 @@
         "recipe dependency explorer",
         "input demand calculator"
       ],
-      "update_rule": "Extend the existing IDs and graph in place; preserve source paths and unresolved records."
+      "update_rule": "Extend existing IDs and graph in place; preserve item-level source_refs, source paths and unresolved records."
     },
     {
       "id": "resource-production-source-catalogue",
