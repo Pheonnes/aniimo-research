@@ -30,7 +30,7 @@
 | Version history | `data/version-history/`, `docs/version-history/` | Patch/season changes, effective dates and impact audits | Current unversioned canonical values without provenance |
 | Research operations | `data/research-monitor/`, `scripts/`, `.github/workflows/` | Source watch, automation state, workflow configuration | Canonical game facts |
 | Application | `app/`, `docs/app/` | UI, calculation implementation, app-specific configuration and integration docs | Competing copies of canonical reference data |
-| Source/evidence archive | Dropbox `09 - Sources and Evidence/`, domain folders, `08 - Version History and Audits/` | Source captures, long-form audits, historical snapshots and provenance | A second active canonical structured database |
+| Permanent narrative foundation and evidence archive | Dropbox Research Library domain folders; `09 - Sources and Evidence/`; `08 - Version History and Audits/` | Current narrative foundation, detailed source captures, long-form audits, provenance and historical snapshots | A second competing structured-data store or unreviewed Notion export as current truth |
 
 ## 2. Current repository placement findings
 
@@ -126,7 +126,7 @@
 
 ## 3. Dropbox placement findings
 
-Dropbox's ten subject folders are broadly coherent and should remain the evidence archive. The main cleanup is to segregate retired Notion exports from current source audits and canonical evidence.
+Dropbox's eleven numbered subject folders are broadly coherent and should remain the permanent narrative foundation and evidence archive. GitHub remains the version-controlled home for structured data, schemas and code; Floot consumes those structured records. Notion is retired. The main cleanup is to segregate retired Notion exports from current source audits and canonical evidence.
 
 | Dropbox area | Intended contents | Placement assessment |
 |---|---|---|
@@ -145,6 +145,7 @@ Dropbox's ten subject folders are broadly coherent and should remain the evidenc
 ### Dropbox-specific candidates
 
 - Notion source snapshots/batches still stored in active Aniimo, Homeland, Recipes, Economy or Events folders should be grouped under `08 - Version History and Audits/Notion Historical Exports/` after confirming the exact files and links. Preserve originals; do not delete.
+- `08 - Version History and Audits/Aniimo Research — Current Dropbox Sync Index — 2026-12-02.paper` is an active platform-authority and sync index, not historical change evidence. Its proposed home is `00 - Project Governance/`.
 - Keep actual source-native form batches and complete facility audits in their subject folders; they are evidence, not obsolete Notion pages merely because their names contain a date.
 - The `(1)` duplicate-looking Aniimo individual snapshot batch needs content/hash comparison before deciding whether it is a duplicate. Do not remove based on filename.
 - Files already under `Previous Snapshots`, `Recovery Copies` and `Superseded Placeholders` are correctly segregated; retain them as historical evidence.
