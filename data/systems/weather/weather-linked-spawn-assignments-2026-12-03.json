@@ -402,6 +402,13 @@
       "url": "https://www.aniimoverse.com/guides/weather",
       "updated": "2026-09-19",
       "scope": "core weather mechanics, older spawn snapshot"
+    },
+    {
+      "name": "AniimoGuide Weather",
+      "url": "https://aniimoguide.com/weather",
+      "updated": "2026-11-02",
+      "build": "1.1.3846247",
+      "scope": "18 Prismana Flow region/form entries"
     }
   ],
   "dataset_scope": {
@@ -409,6 +416,208 @@
     "guide_snapshot_assignments": 22,
     "older_source_only_disputed_assignments": 1,
     "excluded": "All 18 Prismana Flow form entries are not yet expanded into this file. This is a partial weather-linked spawn catalogue, not the complete 39-form weather/Prismana catalogue.",
-    "counting_note": "Rainy and Thunderstorm buckets overlap; a single region/form assignment may list both conditions."
-  }
+    "counting_note": "Rainy and Thunderstorm buckets overlap; a single region/form assignment may list both conditions.",
+    "prismana_assignments": 18,
+    "note": "Prismana Flow is catalogued separately from ordinary weather-linked spawns. Guide location notes marked likely/possibly are hypotheses, not confirmed exact coordinates."
+  },
+  "prismana_assignments": [
+    {
+      "region": "Nimbus Fields",
+      "species": "Turbo",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Grassland near the Bloom",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "The Mistwoods",
+      "species": "Hexxin",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": false,
+      "location_note": null,
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "The Argent Strait",
+      "species": "Cornet",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "White beach of Argent Strait (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Blitzwood",
+      "species": "Blazen",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Under the lightning storm in Blitzwood (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Sea of Flowers",
+      "species": "Thornblade",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Collapsed ruins of Sea of Flowers (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Tideblossom Coast",
+      "species": "Luminelle",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "West side of Tideblossom Coast",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Russet Highlands",
+      "species": "Pawney",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "South side of Rainbow Woods (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Berylline Vale",
+      "species": "Ignitis",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Edge of Berylline Vale forest (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Echoback Landing",
+      "species": "Panpanta",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Distant island of Echoback Landing (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Beast Fang Ridge",
+      "species": "Scorchhowl",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Under the giant tree at the westernmost side of Beast Fang Ridge (guide says likely)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Forest of Falling Stars",
+      "species": "Stellarys",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Under the star tree in Forest of Falling Stars",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Driftwise Meadow",
+      "species": "Glacy",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Northwest of frozen lake in Driftwise Meadow",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Zephyrus Landbridge",
+      "species": "Magmarex",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Scorched Rock of the Mysterious Island (guide says possibly)",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Rosetower Woods",
+      "species": "Grizbo",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Snow mountains of Rosetower Woods",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Crescent Bay",
+      "species": "Gachapus",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Mountain top of hidden tidal land in Crescent Bay",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Rosy Mirelands",
+      "species": "Sugartini",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Flat-top mesa at Rosy Mirelands",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Wildwater Gorge",
+      "species": "Jabster",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": true,
+      "location_note": "Secret cave at Wildwater Gorge",
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    },
+    {
+      "region": "Cloudreach Falls",
+      "species": "Jeburst",
+      "form": "Prismana Form",
+      "phenomenon": "Prismana Flow",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247",
+      "one_at_a_time_no_respawn": false,
+      "location_note": null,
+      "verification_status": "secondary_source_catalogued_live_client_pending"
+    }
+  ]
 }
