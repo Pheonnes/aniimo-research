@@ -1,0 +1,207 @@
+{
+  "dataset_id": "aniimo-homeland-data-registry",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Single navigation and contract registry for Homeland structured data. It identifies canonical datasets, their roles, coverage and intended consumers; it does not duplicate their records.",
+  "authority_rules": [
+    "GitHub data files are canonical structured records; Markdown pages explain and navigate them.",
+    "Dropbox stores source evidence and long-form audit material; it is not a second structured database.",
+    "Floot consumes canonical GitHub data and must not silently maintain competing copies.",
+    "A dataset marked partial or source-reconciled must not be presented as complete live-client truth.",
+    "Null means unknown or not supplied; it never means zero.",
+    "A player's active facility selection is a planner configuration, not a filter that deletes the complete catalogue."
+  ],
+  "datasets": [
+    {
+      "id": "canonical-production-graph",
+      "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
+      "role": "canonical_item_recipe_dependency_graph",
+      "status": "partial_but_expanded",
+      "contains": [
+        "canonical item identities",
+        "Carousel Mill and downstream formulas",
+        "consumed-input edges",
+        "primary-output edges",
+        "byproduct rules",
+        "named downstream consumer crosswalk"
+      ],
+      "does_not_contain": [
+        "all 23 facility families fully modeled",
+        "complete resource acquisition and hauling routes",
+        "complete seed identities and costs",
+        "full facility upgrade and power records"
+      ],
+      "consumers": [
+        "Floot production planner",
+        "recipe dependency explorer",
+        "input demand calculator"
+      ],
+      "update_rule": "Extend the existing IDs and graph in place; preserve source paths and unresolved records."
+    },
+    {
+      "id": "resource-production-source-catalogue",
+      "path": "data/homeland/resources/resource-production-source-catalogue.json",
+      "role": "source_native_resource_formula_ledger",
+      "status": "59_rows_source_reconciled",
+      "contains": [
+        "Farmland crop formulas",
+        "Mine outputs",
+        "Well outputs",
+        "Woodland tree formulas",
+        "source-native facility specs and timing notes"
+      ],
+      "consumers": [
+        "crop/resource calculator",
+        "canonical graph ingestion",
+        "RV supply planner"
+      ],
+      "update_rule": "Keep source-native row identity; link canonical item/formula IDs rather than copying source facts."
+    },
+    {
+      "id": "facility-navigation-registry",
+      "path": "data/homeland/facilities/facility-navigation-registry.json",
+      "role": "facility_identity_and_navigation",
+      "status": "29_facility_families_indexed",
+      "contains": [
+        "stable facility IDs",
+        "names",
+        "classes",
+        "canonical documentation paths"
+      ],
+      "does_not_contain": [
+        "recipe/unlock/staffing values"
+      ],
+      "consumers": [
+        "Floot facility selector",
+        "documentation navigation"
+      ],
+      "update_rule": "Navigation metadata only; numeric mechanics belong to dedicated datasets."
+    },
+    {
+      "id": "facility-documentation-profiles",
+      "path": "data/homeland/facilities/facility-documentation-profiles.json",
+      "role": "documentation_coverage_audit",
+      "status": "29_profiles",
+      "contains": [
+        "overview-page profile",
+        "document size/sections",
+        "recommended extraction priority"
+      ],
+      "consumers": [
+        "research maintenance"
+      ],
+      "update_rule": "Refresh when facility documentation changes; never treat it as game mechanics."
+    },
+    {
+      "id": "rv-upgrade-costs",
+      "path": "data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json",
+      "role": "rv_progression_cost_ledger",
+      "status": "rv1_to_22_source_reconciled_with_disputes",
+      "contains": [
+        "RV upgrade costs",
+        "material requirements",
+        "derived totals",
+        "source conflict notes"
+      ],
+      "consumers": [
+        "RV material demand planner",
+        "progression cost calculator"
+      ],
+      "update_rule": "Keep disputed scenarios separate; do not overwrite source values with selected calculations."
+    },
+    {
+      "id": "work-ability-rosters",
+      "path": "data/homeland/work-abilities/",
+      "role": "exact_form_work_ability_catalogue",
+      "status": "585_assignment_rows_across_13_categories",
+      "contains": [
+        "exact Aniimo forms",
+        "work ability categories and levels",
+        "category-specific rosters"
+      ],
+      "consumers": [
+        "worker eligibility lookup",
+        "staffing planner"
+      ],
+      "update_rule": "Preserve source roster rows and source date; do not collapse distinct forms."
+    },
+    {
+      "id": "worker-suitability-model",
+      "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
+      "role": "staffing_efficiency_and_tradeoff_model",
+      "status": "source_mechanics_plus_derived_model",
+      "contains": [
+        "work efficiency tables",
+        "personality and hauling rules",
+        "multi-ability trade-offs"
+      ],
+      "consumers": [
+        "staffing calculator",
+        "Floot recommendation engine"
+      ],
+      "update_rule": "Separate source mechanics from derived staffing recommendations."
+    },
+    {
+      "id": "rv-staffing-baseline",
+      "path": "data/homeland/worker-suitability/calculated-rv-staffing-baseline-2026-12-04.json",
+      "role": "calculated_rv_staffing_baseline",
+      "status": "derived",
+      "contains": [
+        "RV checkpoint staffing baselines"
+      ],
+      "consumers": [
+        "RV staffing comparison"
+      ],
+      "update_rule": "Recompute from canonical ability demand and worker model; do not hand-edit outputs."
+    },
+    {
+      "id": "rv-ability-demand-crosswalk",
+      "path": "data/homeland/worker-suitability/rv-ability-demand-crosswalk-2026-12-04.json",
+      "role": "rv_to_ability_demand_mapping",
+      "status": "derived_crosswalk",
+      "contains": [
+        "RV progression to required production abilities"
+      ],
+      "consumers": [
+        "staffing and unlock planner"
+      ],
+      "update_rule": "Maintain traceable source references to RV and facility records."
+    },
+    {
+      "id": "rv-production-staffing-plan",
+      "path": "data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json",
+      "role": "staffing_plan",
+      "status": "derived_recommendations",
+      "contains": [
+        "RV staffing assignments and constraints"
+      ],
+      "consumers": [
+        "Floot staffing planner"
+      ],
+      "update_rule": "Regenerate from source roster, facility demand and selected operating scope."
+    },
+    {
+      "id": "controlled-staffing-test-register",
+      "path": "data/homeland/worker-suitability/controlled-test-register-2026-12-03.json",
+      "role": "optional_empirical_test_registry",
+      "status": "methodology_and_registered_tests",
+      "contains": [
+        "test definitions and evidence register"
+      ],
+      "consumers": [
+        "future evidence quality review"
+      ],
+      "update_rule": "Only use for genuinely undocumented empirical mechanics; do not re-test source-known recipe facts."
+    }
+  ],
+  "cross_dataset_contracts": [
+    "facility_id must match a facility_navigation_registry.facility_id.",
+    "item_id references in formulas and edges must resolve to canonical item records.",
+    "formula_id references in edges must resolve to formula records or explicitly documented resource_formula_links.",
+    "Recipe ingredients are consumed_input edges; byproducts are separate co-output relations; unlock requirements are gates, not ingredients.",
+    "Workload, elapsed processing time, growth time, Electric timer, hauling time and storage transfer are distinct fields/stages.",
+    "Ability, required ability level, eligible family/form, personality bonus and environmental infrastructure are separate eligibility/modifier dimensions.",
+    "Facility unlock RV, facility level, placement cap, power draw and upgrade cost must not be conflated.",
+    "Every derived value must identify its input records and calculation rule."
+  ]
+}
