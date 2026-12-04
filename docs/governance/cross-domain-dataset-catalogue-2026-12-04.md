@@ -1,7 +1,7 @@
 # Cross-Domain Dataset Catalogue
 
 **Snapshot:** 2026-12-04  
-**Coverage:** all 54 JSON data files under `data/`  
+**Coverage:** all 55 JSON data files under `data/`  
 **Canonical machine-readable register:** [`data/dataset-catalogue.json`](../../data/dataset-catalogue.json)
 
 ## Purpose
@@ -25,7 +25,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 | Aniimo traits | 1 |
 | Database governance | 1 |
 | Homeland | 1 |
-| Homeland facilities | 2 |
+| Homeland facilities | 3 |
 | Homeland production | 1 |
 | Homeland resources | 1 |
 | Homeland RV progression | 1 |
@@ -56,7 +56,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 - The 225-row multi-form catalogue and the 130-row official-wiki index capture are different datasets with different row identities and purposes.
 - The five cross-source audit batches and two aggregate audit summaries are reconciliation records, not Aniimo form records.
 - The 585-row consolidated work-ability assignment file is a combined lookup catalogue; the 13 category files remain source-specific evidence.
-- The facility navigation registry and documentation profiles describe identity and documentation readiness only. They do not provide the numeric facility mechanics needed by the planner.
+- The facility navigation registry and documentation profiles describe identity and documentation readiness only. The new 29-record [facility specifications dataset](../../data/homeland/facilities/facility-specifications.json) adds source-backed mechanics where available, while retaining missing fields and conflicts.
 - The canonical production graph has separate item, formula, input, output, resource-link, byproduct and downstream-consumer collections. Its heterogeneous record counts must not be added and presented as unique game entities.
 - The RV staffing baseline, demand crosswalk and staffing plan are derived planning layers, not source evidence or recipe-specific worker recommendations.
 - `data/progression/foundation-progress-register.json` is a project research-progress record misfiled in player progression; retain its current path until a link-safe migration is prepared.
@@ -64,7 +64,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 
 ## Schema and validation status
 
-The register maps **12 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. The catalogue currently records **zero formal validation claims**. Its own metadata contract is now defined in [dataset-catalogue.schema.json](../../schemas/dataset-catalogue.schema.json); validation must still be run. Validation must be run against the exact schema version and reported per dataset.
+The register maps **13 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. The catalogue currently records **zero formal validation claims**. Its own metadata contract is now defined in [dataset-catalogue.schema.json](../../schemas/dataset-catalogue.schema.json); validation must still be run. Validation must be run against the exact schema version and reported per dataset.
 
 ## Remaining work
 
