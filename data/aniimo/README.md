@@ -34,3 +34,6 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 - [Official Wiki base-form detail schema](schemas/official-wiki-base-form-detail.schema.json).
 
 - [Official Wiki vs AniimoVerse cross-source audit 001–010](forms/cross-source-audit-official-wiki-vs-aniimoverse-001-010.json) — ten-entry identity/stat/skill/trait cross-check; preserves the three Tornado source conflicts.
+
+- [Official Wiki base-form details 011–020](forms/official-wiki-base-form-details-011-020.json) — direct captures for Iris through Hummin.
+- [Cross-source audit 011–020](forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json) — paired Official Wiki/AniimoVerse verification.
