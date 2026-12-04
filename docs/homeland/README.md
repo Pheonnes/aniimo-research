@@ -48,6 +48,7 @@
 - [RV6–22 dual-chain production model](foundations/rv6-22-dual-chain-production-model-2026-12-02.md)
 - [RV2–22 phased resource-supply upgrade-gate model](foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md)
 - [RV20→21 / RV21→22 Microcrystalline Ore Plate cost conflict](rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md) — **DISPUTED**
+- [RV 15 upgrade cost report — materials, labor and component pricing](rv-progression/rv15-upgrade-cost-report-2026-12-03.md)
 
 ## Version changes and source audits
 
