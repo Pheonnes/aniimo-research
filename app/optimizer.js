@@ -111,3 +111,47 @@ export function findDistinctAssignments(roster, requirements, options = {}) {
     reason: "Distinct-worker feasibility only. No assignment is a verified or speed-optimized recommendation."
   };
 }
+
+
+const POLISHER_RECIPES = {
+  growth_bud: { label: "Growth Bud", workload: 1200, requiredLevel: 1, input: "Potato ×23", output: "Growth Bud ×3", exp: 3000, rates: [60, 90, 120, 150], electricSeconds: 1200 },
+  growth_flower: { label: "Growth Flower", workload: 3000, requiredLevel: 2, input: "Soybean ×16", output: "Growth Flower ×2", exp: 10000, rates: [45, 75, 105, 135], electricSeconds: 2400 },
+  growth_fruit: { label: "Growth Fruit", workload: 5400, requiredLevel: 3, input: "Rose ×8", output: "Growth Fruit ×1", exp: 25000, rates: [30, 60, 90, 120], electricSeconds: 3600 }
+};
+
+export function calculatePolisherRecipe(recipeId, roster, options = {}) {
+  const recipe = POLISHER_RECIPES[recipeId];
+  if (!recipe) return { status: "BLOCKED_BY_DATA", reason: "Unknown Polisher recipe." };
+  const assigned = new Set(options.assignedIds ?? []);
+  const candidates = [];
+  for (const worker of Array.isArray(roster) ? roster : []) {
+    if (!worker?.id || worker.owned === false || assigned.has(worker.id)) continue;
+    const ability = Object.entries(worker.abilities ?? {}).find(([name]) => normalize(name) === "lightning");
+    if (!ability) continue;
+    const level = Number(ability[1]);
+    if (!Number.isInteger(level) || level < recipe.requiredLevel || level > 4) continue;
+    const workPerMinute = recipe.rates[level - 1];
+    const fedSeconds = recipe.workload / workPerMinute * 60;
+    const food = worker.food ?? "unknown";
+    candidates.push({
+      workerId: worker.id, form: worker.form, nickname: worker.nickname ?? "",
+      lightningLevel: level, food, workPerMinute, fedSeconds,
+      emptyBowlSeconds: fedSeconds / 0.2,
+      estimatedSeconds: food === "fed" ? fedSeconds : food === "empty" ? fedSeconds / 0.2 : null,
+      personalityBonus: false, evidence: "E3_SOURCE_RATE_E4_CALCULATION"
+    });
+  }
+  candidates.sort((a, b) => (a.estimatedSeconds ?? a.fedSeconds) - (b.estimatedSeconds ?? b.fedSeconds));
+  return {
+    status: candidates.length ? "PROVISIONAL_CALCULATED" : "NO_ELIGIBLE_OWNED_WORKER",
+    recipe: { ...recipe }, candidates,
+    electric: { secondsAt100: recipe.electricSeconds, secondsAt120: recipe.electricSeconds / 1.2, powerDrawByFacilityLevel: [30, 60, 90] },
+    caveats: [
+      "Published Polisher rates are applied to the exact recipe requirement; Aniimo level does not replace Lightning ability level.",
+      "No matching personality bonus is listed for this facility.",
+      "Unknown food state is not assumed fed or empty; both timing scenarios are shown.",
+      "Crop supply, output-buffer collection, power availability and queue downtime are excluded.",
+      "Player assistance is excluded because it requires active play."
+    ]
+  };
+}
