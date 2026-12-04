@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Crafting Table — complete 32-recipe catalogue](resources/crafting-table-full-catalogue-2026-12-04.md)
+
 - [Jukebox Dryer — full 14-recipe catalogue](resources/jukebox-dryer-full-catalogue-2026-12-04.md)
 
 - [Pickling Jar — full 12-recipe catalogue](resources/pickling-jar-full-catalogue-2026-12-04.md)
