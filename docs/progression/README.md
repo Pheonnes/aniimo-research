@@ -4,6 +4,7 @@ Stage-based player guidance, first-clear optimization, currency priorities and e
 
 - [Player progression — stage-based route and min-max](stage-based-progression.md)
 - [Pathfinder Challenges — encounter and reward optimization](pathfinder-challenges.md)
+- [Crescent Bay Legendary badge requirements audit — 2026-12-03](crescent-bay-legendary-badge-requirements-audit-2026-12-03.md)
 - [Currencies and resource economy](currency-economy.md)
 
 ## Current research baseline — 2026-12-01
@@ -28,6 +29,7 @@ Stage-based player guidance, first-clear optimization, currency priorities and e
 
 The December 1 audit reconciled the 9 badge-holding Elite count against an 11-name fixed-level/high-end Pathfinder list, added the official November 26 progression gates and limited-time Fantasy Resonance acquisition route, and added conditional Primegy arithmetic plus currency-token taxonomy rules. See the individual records for evidence and unresolved questions.
 
+The December 3 Crescent Bay badge audit corroborates the Crescent Glow I–III and Dreamfoam Ode requirements. It identifies three Crescent Bay `Legend:` quest records as the strongest candidates for the Legendary Crescent Glow challenge gate, while preserving the badge-to-quest mapping as unconfirmed.
 
 ## Notion migration reconciliation — 2026-12-03
 
