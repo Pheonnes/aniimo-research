@@ -15,6 +15,7 @@
 - [RV progression and modules](foundations/rv-progression-modules.md)
 - [Growables and raw materials](foundations/growables-raw-materials.md)
 - [Work ability and timing model](foundations/work-ability-timing.md)
+- [Exact-form work-abilities catalogue](work-abilities/README.md)
 - [Economy and logistics model](foundations/economy-logistics.md)
 - [HPF-1 — Production intelligence milestone](foundations/hpf-1-production-intelligence-milestone.md)
 - [HPF-1A — Canonical recipe catalogue and dependency graph](foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md)
