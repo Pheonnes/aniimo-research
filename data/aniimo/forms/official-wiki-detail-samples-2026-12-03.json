@@ -92,7 +92,10 @@
           "material": "Phenomena Crystal",
           "quantity": 2
         }
-      ]
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "cross_source_note": "Official Wiki page captured as an additional detail sample; no matching parent row was found in the 225-row source-defined subset."
     },
     {
       "record_id": "ANI-WIKI-046-PRISMANA",
@@ -191,7 +194,10 @@
           "material": "Phenomena Crystal",
           "quantity": 2
         }
-      ]
+      ],
+      "related_form_id": "ANI-FORM-blazen-prismana-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_note": "Official Wiki Prismana page matches the parent/form identity; element set matches the secondary transcription after order normalization (Lightning/Dark vs Dark/Lightning)."
     },
     {
       "record_id": "ANI-WIKI-069-PRISMANA",
@@ -284,7 +290,10 @@
           "material": "Phenomena Crystal",
           "quantity": 2
         }
-      ]
+      ],
+      "related_form_id": "ANI-FORM-grizbo-prismana-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_note": "Official Wiki Prismana page matches the parent/form identity and supplies Dark/Rock elements absent from the corresponding secondary-source table row."
     },
     {
       "record_id": "ANI-WIKI-062-BASIC",
@@ -374,7 +383,10 @@
           "material": "Phenomena Crystal",
           "quantity": 2
         }
-      ]
+      ],
+      "related_form_id": "ANI-FORM-pawney-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_note": "Official Wiki Basic page matches the parent/form identity and Dark element."
     },
     {
       "record_id": "ANI-WIKI-060-PRISMANA",
@@ -471,7 +483,11 @@
           "material": "Phenomena Crystal",
           "quantity": 2
         }
-      ]
+      ],
+      "related_form_id": "ANI-FORM-fenmane-prismana-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_note": "Official Wiki Prismana page matches the parent/form identity; element set matches the secondary transcription after order normalization (Lightning/Light vs Light/Lightning)."
     }
-  ]
+  ],
+  "identity_reconciliation_note": "Four samples link to exact parent/form records in the 225-row transcription. Somniwing is retained as an official page sample outside that subset. Element order is normalized only for set comparison; source display order is preserved in the page sample."
 }
