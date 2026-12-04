@@ -1,0 +1,48 @@
+{
+  "record_id": "HWA-PERFUMERY-2026-12-03",
+  "ability": "Perfumery",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/perfumery-1103",
+    "captured_at": "2026-12-03",
+    "capture_method": "TinyFish complete page extraction",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 2,
+  "level_counts": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 0
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Dewy",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Fragrancier",
+      "form": "Basic",
+      "level": 3
+    }
+  ],
+  "cross_source": {
+    "site": "AniimoTools",
+    "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "updated": "2026-11-28",
+    "level_counts": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0
+    },
+    "visible_assignments": 2,
+    "matched_assignments": 2,
+    "additional_aniimoverse_forms": 0,
+    "status": "2/2 exact species/level rows match"
+  },
+  "notes": []
+}
