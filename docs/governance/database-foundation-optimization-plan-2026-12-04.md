@@ -8,7 +8,7 @@
 
 The repository already has eleven game foundations, domain-specific JSON datasets, several Aniimo schemas, Homeland navigation registries, a progress register, a static application and calculation code. Dropbox is the narrative/evidence archive; GitHub is canonical for structured data, schemas, validation and calculations; Floot is the application layer; Notion is retired.
 
-The 2026-12-04 placement audit classifies 310 tracked GitHub files and 182 Dropbox Research Library files. The structured-data directory now has a domain ownership index and the schema directory has a schema catalogue. These are inventory counts, not measures of factual completeness.
+The 2026-12-04 placement audit classifies 320 tracked GitHub files and 182 Dropbox Research Library files. The structured-data directory now has a domain ownership index and the schema directory has a schema catalogue. These are inventory counts, not measures of factual completeness.
 
 The foundation should be optimized in place. Do not create a second master database, flatten everything into one spreadsheet, or duplicate canonical facts in navigation pages.
 
@@ -130,9 +130,9 @@ Run JSON/schema validation, ID uniqueness, foreign-key/reference integrity, dupl
 
 ### DB-O1 — Inventory and ownership
 
-**Status: first-pass file-level dataset catalogue completed for all 54 structured JSON files; DB-O1 remains in progress for field-level provenance, full downstream-consumer mapping and formal validation.** The current file-by-file placement inventory covers 317 GitHub files and 182 Dropbox files. The [structured-data directory guide](../../data/README.md) routes each data domain, and the [schema catalogue](../../schemas/README.md) identifies current and legacy schema locations. The Homeland-specific [dataset registry](../../data/homeland/dataset-registry.json) defines eleven domain datasets and their update contracts.
+**Status: first-pass file-level dataset catalogue completed for all 55 structured JSON files; DB-O1 remains in progress for field-level provenance, full downstream-consumer mapping and formal validation.** The current file-by-file placement inventory covers 320 GitHub files and 182 Dropbox files. The [structured-data directory guide](../../data/README.md) routes each data domain, and the [schema catalogue](../../schemas/README.md) identifies current and legacy schema locations. The Homeland-specific [dataset registry](../../data/homeland/dataset-registry.json) defines eleven domain datasets and their update contracts.
 
-The [cross-domain dataset catalogue](../../data/dataset-catalogue.json) now records all 54 structured JSON files, including owner, record role, primary collection/key, record count where meaningful, schema mapping, provenance status and notes. The [catalogue guide](cross-domain-dataset-catalogue-2026-12-04.md) explains the record layers. A formal [dataset catalogue schema](../../schemas/dataset-catalogue.schema.json) now defines its metadata contract; formal validation remains pending. Remaining DB-O1 work is to complete field-level provenance review, exact foreign-key/consumer mapping, and formal schema validation; empty consumer mappings and unmapped schemas remain explicit gaps. Do not mark a dataset schema-validated merely because a schema file exists.
+The [cross-domain dataset catalogue](../../data/dataset-catalogue.json) now records all 55 structured JSON files, including owner, record role, primary collection/key, record count where meaningful, schema mapping, provenance status and notes. The [catalogue guide](cross-domain-dataset-catalogue-2026-12-04.md) explains the record layers. A formal [dataset catalogue schema](../../schemas/dataset-catalogue.schema.json) now defines its metadata contract; formal validation remains pending. Remaining DB-O1 work is to complete field-level provenance review, exact foreign-key/consumer mapping, and formal schema validation; empty consumer mappings and unmapped schemas remain explicit gaps. Do not mark a dataset schema-validated merely because a schema file exists.
 
 ### Immediate next action — finish DB-O1 dataset metadata
 
@@ -141,3 +141,12 @@ Build the cross-domain dataset register from the existing structured files. For 
 After DB-O1 is complete, proceed to DB-O2 with the Homeland facility specification layer. Keep the 29-facility navigation registry lightweight and add a separate canonical specification dataset with field-level provenance. This creates the stable join point for recipes, RV unlocks, work abilities, staffing, utilities and logistics.
 
 **Acceptance:** every structured data file has a declared owner and role; dataset/schema coverage and validation status are explicit; all facility IDs join to source-backed specifications or localized unknowns; no source facts are duplicated or silently inferred.
+
+
+## 10. 2026-12-04 reconciliation update
+
+The current machine-readable dataset catalogue contains **55** entries and its summary records 13 schema mappings, zero formal validation claims, and explicit downstream consumers for 10 of 55 datasets (45 remain unmapped or not explicitly declared). The domain summary now totals 55; the human-readable catalogue guide was corrected to match.
+
+The placement audit and machine-readable inventory record 320 GitHub files and 182 Dropbox files. Earlier 310/317 GitHub counts in this plan are stale snapshot figures and are superseded by the 320-file placement inventory. The live repository tree may be larger because new governance artifacts are added after inventory snapshots; do not compare a later live tree count to an earlier inventory without a new dated inventory.
+
+The current GitHub Actions workflow validates that JSON files parse and Python scripts compile. It does **not** validate JSON files against JSON Schema. Therefore, the zero formal schema-validation claims remain correct. Add actual schema-conformance and reference-integrity checks before marking DB-O1 complete.
