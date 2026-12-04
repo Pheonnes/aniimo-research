@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/homeland-production-graph.schema.json",
+  "title": "Aniimo Homeland Canonical Production Graph",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "items",
+    "resource_formula_links",
+    "formulas",
+    "input_edges",
+    "output_edges"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "identity_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "integer",
+          "number",
+          "string",
+          "null"
+        ]
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "resource_formula_links": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/resourceFormulaLink"
+      }
+    },
+    "formulas": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/formula"
+      }
+    },
+    "input_edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/inputEdge"
+      }
+    },
+    "output_edges": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/outputEdge"
+      }
+    },
+    "byproduct_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "item_id",
+          "facility_id",
+          "relation"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "facility_id": {
+            "type": "string"
+          },
+          "quantity_by_facility_level": {
+            "type": "array",
+            "items": {
+              "type": [
+                "integer",
+                "number",
+                "null"
+              ]
+            }
+          },
+          "relation": {
+            "type": "string"
+          },
+          "separate_timer": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "downstream_consumer_edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from_item_id",
+          "downstream_recipe_name",
+          "downstream_facility_id",
+          "edge_status"
+        ],
+        "properties": {
+          "from_item_id": {
+            "type": "string"
+          },
+          "downstream_recipe_name": {
+            "type": "string"
+          },
+          "downstream_facility_id": {
+            "type": "string"
+          },
+          "edge_status": {
+            "type": "string"
+          },
+          "formula_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "required": [
+        "item_id",
+        "canonical_name"
+      ],
+      "properties": {
+        "item_id": {
+          "type": "string",
+          "pattern": "^item-[a-z0-9-]+$"
+        },
+        "canonical_name": {
+          "type": "string"
+        },
+        "item_type": {
+          "type": "string"
+        },
+        "known_acquisition_routes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "resourceFormulaLink": {
+      "type": "object",
+      "required": [
+        "formula_id",
+        "facility_id",
+        "output_item_id",
+        "formula_variant",
+        "source_path"
+      ],
+      "properties": {
+        "formula_id": {
+          "type": "string"
+        },
+        "facility_id": {
+          "type": "string"
+        },
+        "output_item_id": {
+          "type": "string"
+        },
+        "formula_variant": {
+          "type": "string"
+        },
+        "output_quantity": {
+          "type": [
+            "number",
+            "integer",
+            "null"
+          ]
+        },
+        "source_record_id": {
+          "type": "string"
+        },
+        "source_path": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "formula": {
+      "type": "object",
+      "required": [
+        "formula_id",
+        "facility_id",
+        "output_item_id"
+      ],
+      "properties": {
+        "formula_id": {
+          "type": "string"
+        },
+        "facility_id": {
+          "type": "string"
+        },
+        "output_item_id": {
+          "type": "string"
+        },
+        "output_quantity": {
+          "type": [
+            "number",
+            "integer",
+            "null"
+          ]
+        },
+        "formula_variant": {
+          "type": "string"
+        },
+        "workload": {
+          "type": [
+            "number",
+            "integer",
+            "null"
+          ]
+        },
+        "required_ability": {
+          "type": "string"
+        },
+        "required_ability_level": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "facility_level": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "rv_unlock": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "source_reported_sale_value": {
+          "type": [
+            "number",
+            "integer",
+            "null"
+          ]
+        },
+        "source_path": {
+          "type": "string"
+        },
+        "source_section": {
+          "type": "string"
+        },
+        "evidence_status": {
+          "type": "string"
+        },
+        "electric_method": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "unlock_condition": {
+          "type": "string"
+        },
+        "environment_requirement": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "inputEdge": {
+      "type": "object",
+      "required": [
+        "from_item_id",
+        "to_formula_id",
+        "edge_type",
+        "source_path"
+      ],
+      "properties": {
+        "from_item_id": {
+          "type": "string"
+        },
+        "to_formula_id": {
+          "type": "string"
+        },
+        "quantity": {
+          "type": [
+            "number",
+            "integer",
+            "null"
+          ]
+        },
+        "edge_type": {
+          "const": "consumed_input"
+        },
+        "source_path": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "outputEdge": {
+      "type": "object",
+      "required": [
+        "from_formula_id",
+        "to_item_id",
+        "edge_type",
+        "source_path"
+      ],
+      "properties": {
+        "from_formula_id": {
+          "type": "string"
+        },
+        "to_item_id": {
+          "type": "string"
+        },
+        "quantity": {
+          "type": [
+            "number",
+            "integer",
+            "null"
+          ]
+        },
+        "edge_type": {
+          "const": "primary_output"
+        },
+        "source_path": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}
