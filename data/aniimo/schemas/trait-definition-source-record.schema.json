@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Trait Definition Source-List Record",
+  "type": "object",
+  "required": [
+    "trait_id",
+    "name",
+    "user_count_reported",
+    "description_excerpt",
+    "description_status",
+    "source_page",
+    "evidence_class",
+    "verification_status"
+  ],
+  "properties": {
+    "trait_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "user_count_reported": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "description_excerpt": {
+      "type": "string"
+    },
+    "description_status": {
+      "enum": [
+        "TRUNCATED",
+        "AS_DISPLAYED"
+      ]
+    },
+    "source_page": {
+      "type": "string",
+      "format": "uri"
+    },
+    "evidence_class": {
+      "const": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION"
+    },
+    "verification_status": {
+      "const": "NOT_INDEPENDENTLY_VERIFIED"
+    }
+  },
+  "additionalProperties": false
+}
