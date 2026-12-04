@@ -1,0 +1,351 @@
+{
+  "catalogue_id": "ANI-PROG-MAIN-STORY-REWARDS-023",
+  "title": "Main Story Quest Reward Catalogue — 23 quests",
+  "retrieved_date": "2026-12-03",
+  "source": {
+    "url": "https://aniimoguide.com/quests",
+    "page_updated": "2026-12-01",
+    "stated_build": "1.1.3846247",
+    "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+    "verification_status": "NOT_INDEPENDENTLY_VERIFIED",
+    "note": "Quest rows and reward tiles transcribed from the current-build quest index. Not a live-client capture."
+  },
+  "scope": {
+    "quest_type": "Main Story",
+    "chapter_count": 8,
+    "quest_count": 23,
+    "order": "source page order"
+  },
+  "reward_units": "integer item counts; Credits, Safaris, Aniimo EXP and item quantities retain source labels",
+  "quests": [
+    {
+      "order": 1,
+      "quest_id": "main-001",
+      "name": "An Idyllic Trip",
+      "chapter": "Journey to Idyll",
+      "rewards": {
+        "growth_flower": 5,
+        "credits": 3000,
+        "aniimo_exp": 422,
+        "aniipod": 10
+      }
+    },
+    {
+      "order": 2,
+      "quest_id": "main-002",
+      "name": "Aniimo Catching Journey",
+      "chapter": "Journey to Idyll",
+      "rewards": {
+        "growth_flower": 5,
+        "credits": 5000,
+        "aniimo_exp": 1234,
+        "aniipod": 10
+      }
+    },
+    {
+      "order": 3,
+      "quest_id": "main-003",
+      "name": "The Mysterious Cavern",
+      "chapter": "Journey to Idyll",
+      "rewards": {
+        "growth_flower": 5,
+        "credits": 10000,
+        "aniimo_exp": 1771,
+        "aniipod": 10
+      }
+    },
+    {
+      "order": 4,
+      "quest_id": "main-004",
+      "name": "Institute Initiation",
+      "chapter": "Journey to Idyll",
+      "rewards": {
+        "safaris": 300,
+        "growth_flower": 5,
+        "credits": 10000,
+        "aniimo_exp": 1440,
+        "aniipod": 10
+      }
+    },
+    {
+      "order": 5,
+      "quest_id": "main-005",
+      "name": "Setting Out Again",
+      "chapter": "Setting Out Again",
+      "rewards": {
+        "safaris": 300,
+        "growth_flower": 5,
+        "credits": 10000,
+        "aniimo_exp": 1920,
+        "tumbler": 3
+      }
+    },
+    {
+      "order": 6,
+      "quest_id": "main-006",
+      "name": "Chasing the Clouds",
+      "chapter": "Setting Out Again",
+      "rewards": {
+        "safaris": 200,
+        "growth_flower": 5,
+        "credits": 20000,
+        "aniimo_exp": 2000,
+        "voxel_coin": 300
+      }
+    },
+    {
+      "order": 7,
+      "quest_id": "main-007",
+      "name": "Go to Bloomville",
+      "chapter": "Journey to Bloomville",
+      "rewards": {
+        "safaris": 1000,
+        "growth_fruit": 10,
+        "credits": 30000,
+        "aniimo_exp": 2000,
+        "aniipod_pro": 10
+      }
+    },
+    {
+      "order": 8,
+      "quest_id": "main-008",
+      "name": "Ceremony Preparations",
+      "chapter": "Journey to Bloomville",
+      "rewards": {
+        "safaris": 1000,
+        "irisalis_petal": 1,
+        "growth_fruit": 10,
+        "credits": 30000,
+        "aniimo_exp": 2000,
+        "aniipod_pro": 10
+      }
+    },
+    {
+      "order": 9,
+      "quest_id": "main-009",
+      "name": "The Unbegun Ceremony",
+      "chapter": "Journey to Bloomville",
+      "rewards": {
+        "safaris": 600,
+        "irisalis_petal": 1,
+        "growth_fruit": 10,
+        "credits": 30000,
+        "aniimo_exp": 2240,
+        "aniipod_pro": 10
+      }
+    },
+    {
+      "order": 10,
+      "quest_id": "main-010",
+      "name": "Fragrant Colors",
+      "chapter": "Flowers and Butterfly Shadows",
+      "rewards": {
+        "safaris": 1200,
+        "irisalis_petal": 1,
+        "growth_fruit": 10,
+        "credits": 40000,
+        "aniimo_exp": 4800,
+        "aniipod_pro": 20
+      }
+    },
+    {
+      "order": 11,
+      "quest_id": "main-011",
+      "name": "The Land of Dancing Illusions",
+      "chapter": "Flowers and Butterfly Shadows",
+      "rewards": {
+        "safaris": 1200,
+        "irisalis_petal": 1,
+        "growth_fruit": 10,
+        "credits": 40000,
+        "aniimo_exp": 5600,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 12,
+      "quest_id": "main-012",
+      "name": "The Land where Dreams Come True",
+      "chapter": "Flowers and Butterfly Shadows",
+      "rewards": {
+        "safaris": 1200,
+        "irisalis_petal": 2,
+        "growth_fruit": 10,
+        "credits": 40000,
+        "aniimo_exp": 8000,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 13,
+      "quest_id": "main-013",
+      "name": "Ancient Sacred Fragrance",
+      "chapter": "Rainbow of the Ground",
+      "rewards": {
+        "safaris": 1200,
+        "irisalis_petal": 2,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 7200,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 14,
+      "quest_id": "main-014",
+      "name": "Rainbow of the Ground",
+      "chapter": "Rainbow of the Ground",
+      "rewards": {
+        "safaris": 2000,
+        "irisalis_petal": 2,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 8000
+      }
+    },
+    {
+      "order": 15,
+      "quest_id": "main-015",
+      "name": "A New Journey",
+      "chapter": "Rainbow of the Ground",
+      "rewards": {
+        "safaris": 1600,
+        "irisalis_petal": 2,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 20,
+        "irisalis_armlet": 1
+      }
+    },
+    {
+      "order": 16,
+      "quest_id": "main-016",
+      "name": "A Song from the Sea",
+      "chapter": "A Tale of Tide and Song",
+      "rewards": {
+        "safaris": 2000,
+        "credits": 50000,
+        "aniimo_exp": 10400
+      }
+    },
+    {
+      "order": 17,
+      "quest_id": "main-017",
+      "name": "A Strange Island",
+      "chapter": "A Tale of Tide and Song",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 18,
+      "quest_id": "main-018",
+      "name": "On White Sands, Inside Bubbles",
+      "chapter": "Secluded Seas",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 19,
+      "quest_id": "main-019",
+      "name": "Visit Mirrorsea Village",
+      "chapter": "Secluded Seas",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 20,
+      "quest_id": "main-020",
+      "name": "Where All Waters Converge",
+      "chapter": "Secluded Seas",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 21,
+      "quest_id": "main-021",
+      "name": "A Sweet, Sticky Adventure!",
+      "chapter": "Challenge of the Roaring Rapids",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 22,
+      "quest_id": "main-022",
+      "name": "The Challenge of Fighting Upstream!",
+      "chapter": "Challenge of the Roaring Rapids",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    },
+    {
+      "order": 23,
+      "quest_id": "main-023",
+      "name": "Land of Raging Currents",
+      "chapter": "Challenge of the Roaring Rapids",
+      "rewards": {
+        "safaris": 2000,
+        "echoes_of_the_sea": 1,
+        "growth_fruit": 10,
+        "credits": 50000,
+        "aniimo_exp": 10400,
+        "aniipod_mega": 10
+      }
+    }
+  ],
+  "totals": {
+    "growth_flower": 30,
+    "credits": 818000,
+    "aniimo_exp": 142227,
+    "aniipod": 40,
+    "safaris": 27800,
+    "tumbler": 3,
+    "voxel_coin": 300,
+    "growth_fruit": 160,
+    "aniipod_pro": 50,
+    "irisalis_petal": 12,
+    "aniipod_mega": 120,
+    "irisalis_armlet": 1,
+    "echoes_of_the_sea": 7
+  },
+  "total_validation": {
+    "source_aggregate_crosscheck": "AniimoVerse main story walkthrough independently reports 818000 Credits, 27800 Safaris and 142227 Aniimo EXP; it also reports 12 Irisalis Petals and 7 Echoes of the Sea.",
+    "calculation": "Totals are the sum of the 23 individual quest reward rows in this file.",
+    "caution": "Do not apply these totals to Growth Story, Journey, Home Quest, or seasonal quest rewards."
+  }
+}
