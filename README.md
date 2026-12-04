@@ -8,6 +8,16 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-03
 
+## Homeland work-ability catalogue checkpoint — 2026-12-03
+
+- Captured all 13 AniimoVerse Homeland work-ability category pages and structured **585 exact species-form rows** into 13 category JSON files. Aggregate level totals reconcile: Lv4 68, Lv3 265, Lv2 84, Lv1 168.
+- Completed row-level AniimoTools crosswalks for Artisanship (38/38 shared assignments), Fire (21/21), Leisure (32/32) and Perfumery (2/2). AniimoVerse lists additional exact regional forms beyond the AniimoTools grouped roster in the first three categories.
+- Nine category row-level crosswalks remain open: Dark, Earth, Grass, Hauling, Ice, Light, Lightning, Water and Wind.
+- Species coverage audit: 122 distinct species across AniimoVerse categories versus 96 in the older AniimoGuide roster; 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. This is an unresolved source-scope difference, not proof of new/deleted species.
+- Availability filters were tested on Artisanship, Ice and Hauling; no additional rows appeared. Ten category filters remain untested. Jabster's Artisanship row visibly says “Rainfall Form” while its detail URL slug says “rainstorm-form”; the visible label is preserved.
+- Catalogue index: [Homeland work-abilities](docs/homeland/work-abilities/README.md). [13-category census and source reconciliation](docs/homeland/work-abilities/category-census-and-source-reconciliation-2026-12-03.md).
+
+
 - Overall Aniimo foundation completion: **not yet calibrated**. The former 85% figure is retained as a historical project checkpoint only; it is not a defensible whole-game completion percentage until the foundation inventory and exit criteria are defined. Homeland facility coverage and HPF milestone gates remain separate branch-level measures.
 - Homeland facility audits: **29 of 29** focused facility records complete; this measures facility-family coverage only.
 - Active milestone: [HPF-1 — Complete Homeland Production Intelligence Foundation](docs/homeland/foundations/hpf-1-production-intelligence-milestone.md).
@@ -16,7 +26,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Source-native manifests: [Farmland, Woodland, Mine and Well — 2026-12-02](docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md).
 - New source reconciliation: [HPF-1 Source Reconciliation & First Dependency Cluster](docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md). Current source scopes include AniimoTools 468/23 production stations, Aniimo Camp 385/23 stations, Aniimo.gg 615 shown, AniimoPlay 262 derived recipe rows, Metabot 263 facility + 39 hand-crafting, and AniimoVerse 783/640. The 83-row Tools/Camp net difference is now localized 83/83 by station and row identity; this is not the same as full row ingestion. The unique canonical formula denominator remains unknown.
 - Latest reconciliation checkpoint: [83/83 source-row difference localized — formal ingestion still 0/468 and 0/385](docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md).
-- Last updated: **2026-12-02**.
+- Last updated: **2026-12-03**.
 - Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
 ## Foundation navigation
