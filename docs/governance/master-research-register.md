@@ -1,4 +1,4 @@
-[object Object]
+# Master Research Register
 
 ## Official Wiki detail-sample checkpoint — 2026-12-03
 
