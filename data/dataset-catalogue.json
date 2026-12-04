@@ -80,7 +80,7 @@
       "World systems": 1,
       "Version history": 1
     },
-    "formal_schema_mappings": 13,
+    "formal_schema_mappings": 30,
     "formal_validation_claims": 0
   },
   "datasets": [
@@ -531,8 +531,8 @@
       "primary_collection": "levels",
       "record_count": 22,
       "primary_key": "rv + item",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/rv-upgrade-costs.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [
         "RV progression cost calculations",
@@ -540,7 +540,7 @@
       ],
       "notes": "source-reported upgrade costs with alternates, disputes and gaps",
       "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
@@ -550,8 +550,8 @@
       "primary_collection": "rows",
       "record_count": 585,
       "primary_key": "species + form + ability + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [
         "worker-suitability model",
@@ -559,7 +559,7 @@
       ],
       "notes": "consolidated row set across 13 ability categories",
       "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json",
@@ -569,13 +569,13 @@
       "primary_collection": "rows",
       "record_count": 56,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "source-native Artisanship rows; preserve cross-source notes",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/category-census-2026-12-03.json",
@@ -601,13 +601,13 @@
       "primary_collection": "rows",
       "record_count": 50,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Dark assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/earth-1003-2026-12-03.json",
@@ -617,13 +617,13 @@
       "primary_collection": "rows",
       "record_count": 35,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Earth assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/fire-1000-2026-12-03.json",
@@ -633,13 +633,13 @@
       "primary_collection": "rows",
       "record_count": 34,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Fire rows include source provenance and cross-source comparison",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/grass-1001-2026-12-03.json",
@@ -649,13 +649,13 @@
       "primary_collection": "rows",
       "record_count": 56,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Grass assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
@@ -665,13 +665,13 @@
       "primary_collection": "rows",
       "record_count": 108,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Hauling assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/ice-1005-2026-12-03.json",
@@ -681,13 +681,13 @@
       "primary_collection": "rows",
       "record_count": 32,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Ice assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/leisure-1102-2026-12-03.json",
@@ -697,13 +697,13 @@
       "primary_collection": "rows",
       "record_count": 61,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Leisure assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/light-1008-2026-12-03.json",
@@ -713,13 +713,13 @@
       "primary_collection": "rows",
       "record_count": 13,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Light assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/lightning-1004-2026-12-03.json",
@@ -729,13 +729,13 @@
       "primary_collection": "rows",
       "record_count": 26,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Lightning assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/perfumery-1103-2026-12-03.json",
@@ -745,13 +745,13 @@
       "primary_collection": "rows",
       "record_count": 2,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Perfumery assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/water-1002-2026-12-03.json",
@@ -761,13 +761,13 @@
       "primary_collection": "rows",
       "record_count": 60,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Water assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/work-abilities/wind-1006-2026-12-03.json",
@@ -777,13 +777,13 @@
       "primary_collection": "rows",
       "record_count": 52,
       "primary_key": "species + form + level",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-work-abilities.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "Wind assignment rows",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/worker-suitability/calculated-rv-staffing-baseline-2026-12-04.json",
@@ -921,15 +921,15 @@
       "primary_collection": "quests",
       "record_count": 23,
       "primary_key": "quest_id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/main-story-quest-rewards.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [
         "player progression reward reference"
       ],
       "notes": "quest reward ledger with units and aggregate totals",
       "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/research-monitor/sources.json",
@@ -971,15 +971,15 @@
       "primary_collection": "spawn_assignments + prismana_assignments",
       "record_count": 41,
       "primary_key": "assignment identity",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/weather-spawn-assignments.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [
         "world-system spawn and collection reference"
       ],
       "notes": "weather labels, 23 spawn assignments and 18 Prismana assignments; 5 unresolved notes",
       "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/version-history/season-1-closure-impact-2026-12-03.json",
