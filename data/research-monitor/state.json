@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "aniimoguide_aniidex": {
+      "etag": null,
+      "fingerprint": "4246365aa255719d40153162cbd4b099bb943e603e71585094df7a27c2f08cf5",
+      "last_content_change_or_baseline_at": "2026-12-04T02:36:09+00:00",
+      "last_modified": null,
+      "title": "Aniidex | Aniimo Database: 265 Entries, 53 New in 1.1 Part 2"
+    },
+    "official_news": {
+      "etag": null,
+      "fingerprint": "8d34f9f0b3231dcc281eb2a5c43ce5d7fb336b1115373360b198261c8a876663",
+      "last_content_change_or_baseline_at": "2026-12-04T02:36:09+00:00",
+      "last_modified": null,
+      "title": "Aniimo Official Website - Global Launch Announced! | aniimo"
+    }
+  }
+}
