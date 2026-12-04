@@ -7,7 +7,11 @@
     "captured_at": "2026-12-03",
     "capture_method": "TinyFish complete page extraction",
     "page_update_date": null,
-    "tinyfish_run_id": "0e7e205f-fcf9-43a2-b2cb-2b11a733ec8c"
+    "tinyfish_run_id": "0e7e205f-fcf9-43a2-b2cb-2b11a733ec8c",
+    "follow_up_tinyfish_runs": [
+      "ad924cec-6d35-4726-928f-6e2fad591344",
+      "729b1035-21cb-4e39-971c-bb72f666150b"
+    ]
   },
   "counting_unit": "exact species-form rows",
   "total_rows": 56,
@@ -322,7 +326,16 @@
     "status": "38/38 shared species-level/explicit-form assignments match; 18 additional AniimoVerse exact-form rows"
   },
   "notes": [
-    "The earlier expected split 6/24/13/13 is retired; it is not the current AniimoTools guide split. The current AniimoTools guide displays 12/15/3/8."
+    "The earlier expected split 6/24/13/13 is retired; it is not the current AniimoTools guide split. The current AniimoTools guide displays 12/15/3/8.",
+    "Jabster Level 3 category-row visible form label is exactly 'Rainfall Form'; linked detail URL slug is '/aniilog/jabster/rainstorm-form'. Preserve the visible label and record the URL slug mismatch separately."
   ],
-  "unique_species_count": 28
+  "unique_species_count": 28,
+  "unavailable_filter_test": {
+    "checkbox_present": true,
+    "default_checked": false,
+    "enabled_checked": true,
+    "total_before": 56,
+    "total_after": 56,
+    "additional_rows": 0
+  }
 }
