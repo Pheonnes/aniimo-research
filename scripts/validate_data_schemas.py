@@ -44,7 +44,7 @@ def main() -> int:
     actual_data_files = {
         path.relative_to(ROOT).as_posix()
         for path in (ROOT / "data").rglob("*.json")
-        if path.is_file()
+        if path.is_file() and "schemas" not in path.relative_to(ROOT).parts
     }
     registered_paths = {entry.get("path") for entry in datasets}
     for path in sorted(actual_data_files - registered_paths):
