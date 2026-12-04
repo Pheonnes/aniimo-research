@@ -6,6 +6,7 @@
 Facility index only. Each facility gets an overview plus focused records for independently changing data domains.
 
 - [Canonical facility registry — stable IDs and coverage scope](registry.md)
+- [Documentation readiness and extraction order](documentation-readiness.md) — profile of all 29 overview pages; distinguishes indexes, reconciliation hubs and detailed audits.
 
 ## Resource lifecycle and delivery
 - [Homeland resource completion, collection & RV storage master register](../foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md) — all 23 producers, crop/Mine output baselines, stock caps, production stages, hauling and validation gates.
