@@ -1107,7 +1107,7 @@
           "primary_output_unit_sale_price": 35,
           "seed_unit_price": 21,
           "environment_or_unlock": "Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without",
-          "rv_unlock": "RV14 + Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without"
+          "rv_unlock": "RV14 + Ecological Module Lv6"
         },
         {
           "formula_id": "cocoa",
@@ -1149,7 +1149,7 @@
           "primary_output_unit_sale_price": 220,
           "seed_unit_price": 75,
           "environment_or_unlock": "Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without",
-          "rv_unlock": "RV18 + Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without"
+          "rv_unlock": "RV18 + Ecological Module Lv8"
         }
       ],
       "facility": {
