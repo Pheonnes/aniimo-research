@@ -11,22 +11,22 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 123,
+    "canonical_items": 132,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 47,
-    "total_formulas": 61,
-    "total_input_edges": 117,
-    "total_output_edges": 61,
-    "normalized_downstream_formulas": 47,
+    "downstream_facility_formulas": 56,
+    "total_formulas": 70,
+    "total_input_edges": 134,
+    "total_output_edges": 70,
+    "normalized_downstream_formulas": 56,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 2,
     "bouncy_brew_keg_formulas": 2,
     "claw_game_cooker_formulas": 2,
-    "pickling_jar_formulas": 3,
+    "pickling_jar_formulas": 12,
     "jukebox_dryer_formulas": 1,
     "crafting_table_formulas": 3
   },
@@ -794,7 +794,8 @@
       "canonical_name": "Salted Cherry Blossom",
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
-        "Woodland / processing route unresolved"
+        "Woodland / processing route unresolved",
+        "Pickling Jar"
       ],
       "aliases": [],
       "notes": []
@@ -1275,6 +1276,94 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "Phonolfactory Table"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sea-salt",
+      "canonical_name": "Sea Salt",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-candied-lanternfruit",
+      "canonical_name": "Candied Lanternfruit",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cider-vinegar",
+      "canonical_name": "Cider Vinegar",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-salted-lemon",
+      "canonical_name": "Salted Lemon",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-salted-lemon",
+      "canonical_name": "Premium Salted Lemon",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-candied-strawberries",
+      "canonical_name": "Candied Strawberries",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-candied-orange-flower",
+      "canonical_name": "Candied Orange Flower",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-agave-syrup",
+      "canonical_name": "Agave Syrup",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Simmering Pot"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sorghum-fermented-mash",
+      "canonical_name": "Sorghum Fermented Mash",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Pickling Jar"
       ],
       "aliases": [],
       "notes": []
@@ -2837,6 +2926,152 @@
       "source_reported_sale_value": 5520,
       "source_path": "docs/homeland/facilities/phonolfactory-table.md",
       "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-salted-cherry-blossom",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-salted-cherry-blossom",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 1,
+      "rv_unlock": 8,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 780,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-soy-sauce",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-soy-sauce",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 1,
+      "rv_unlock": 8,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 650,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-candied-lanternfruit",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-candied-lanternfruit",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 203,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 10,
+      "unlock_condition": "Seasonal Formula Note; RV10/Lv2 provisional; AniimoTools lists Lv1",
+      "unlock_note": "Seasonal Formula Note; RV10/Lv2 provisional; AniimoTools lists Lv1",
+      "source_reported_sale_value": 2260,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-cider-vinegar",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-cider-vinegar",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Dark",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 10,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 510,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-salted-lemon",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-salted-lemon",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 13,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1110,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-premium-salted-lemon",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-premium-salted-lemon",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 13,
+      "unlock_condition": "Kitchen Module Level 5",
+      "unlock_note": "Kitchen Module Level 5",
+      "source_reported_sale_value": 1440,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-candied-strawberries",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-candied-strawberries",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 4,
+      "rv_unlock": 16,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2090,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-candied-orange-flower",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-candied-orange-flower",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 6950,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "pickling-jar-sorghum-fermented-mash",
+      "facility_id": "pickling-jar",
+      "output_item_id": "item-sorghum-fermented-mash",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Dark",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 21,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 6440,
+      "source_path": "docs/homeland/facilities/pickling-jar.md",
+      "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
     }
   ],
   "input_edges": [
@@ -3658,6 +3893,125 @@
       "quantity": 6,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-cherry-blossom",
+      "to_formula_id": "pickling-jar-salted-cherry-blossom",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "pickling-jar-salted-cherry-blossom",
+      "quantity": 13,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-soybean",
+      "to_formula_id": "pickling-jar-soy-sauce",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "pickling-jar-soy-sauce",
+      "quantity": 13,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-memory-lanternfruit",
+      "to_formula_id": "pickling-jar-candied-lanternfruit",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-rock-candy",
+      "to_formula_id": "pickling-jar-candied-lanternfruit",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-apple",
+      "to_formula_id": "pickling-jar-cider-vinegar",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-lemon",
+      "to_formula_id": "pickling-jar-salted-lemon",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "pickling-jar-salted-lemon",
+      "quantity": 13,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-lemon",
+      "to_formula_id": "pickling-jar-premium-salted-lemon",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-sea-salt",
+      "to_formula_id": "pickling-jar-premium-salted-lemon",
+      "quantity": 13,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-maple-syrup",
+      "to_formula_id": "pickling-jar-candied-strawberries",
+      "quantity": 18,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-strawberry",
+      "to_formula_id": "pickling-jar-candied-strawberries",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-agave-syrup",
+      "to_formula_id": "pickling-jar-candied-orange-flower",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-orange-flower",
+      "to_formula_id": "pickling-jar-candied-orange-flower",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-sorghum",
+      "to_formula_id": "pickling-jar-sorghum-fermented-mash",
+      "quantity": 10,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_item_id": "item-snowmelt-cold-spring",
+      "to_formula_id": "pickling-jar-sorghum-fermented-mash",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
     }
   ],
   "output_edges": [
@@ -4087,6 +4441,69 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-salted-cherry-blossom",
+      "to_item_id": "item-salted-cherry-blossom",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-soy-sauce",
+      "to_item_id": "item-soy-sauce",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-candied-lanternfruit",
+      "to_item_id": "item-candied-lanternfruit",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-cider-vinegar",
+      "to_item_id": "item-cider-vinegar",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-salted-lemon",
+      "to_item_id": "item-salted-lemon",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-premium-salted-lemon",
+      "to_item_id": "item-premium-salted-lemon",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-candied-strawberries",
+      "to_item_id": "item-candied-strawberries",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-candied-orange-flower",
+      "to_item_id": "item-candied-orange-flower",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
+    },
+    {
+      "from_formula_id": "pickling-jar-sorghum-fermented-mash",
+      "to_item_id": "item-sorghum-fermented-mash",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/pickling-jar.md"
     }
   ],
   "byproduct_rules": [
