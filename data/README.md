@@ -47,3 +47,6 @@ A file can contain more than one supporting collection, but its owner and primar
 - [Machine-readable placement inventory](governance/database-placement-inventory-2026-12-04.json)
 
 **Ownership boundary:** GitHub structured data is canonical for machine-readable records; Markdown explains and routes; Dropbox preserves the narrative foundation and evidence archive; Floot consumes the canonical records.
+
+
+**Current repository inventory:** 355 GitHub files across 56 directories; 57 registered data datasets; 57 schema mappings. See the [placement inventory](governance/database-placement-inventory-2026-12-04.json) for file-by-file ownership and disposition.
