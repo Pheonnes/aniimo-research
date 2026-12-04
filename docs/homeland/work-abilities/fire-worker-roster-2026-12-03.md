@@ -8,6 +8,7 @@
 
 - AniimoVerse category: https://www.aniimoverse.com/homeland/work-abilities/fire-1000
 - AniimoTools guide: https://aniimotools.dev/systems/homeland/aniimo-at-work/ (updated 28 November 2026)
+- AniimoGuide historical worker roster: https://aniimoguide.com/homeland/workers (updated 23 November 2026; 96 workers; species-level rather than exact-form presentation)
 - AniimoVerse was captured by TinyFish as a complete rendered category page. The page displays 34 matching forms.
 - Counting unit: exact species-form rows, not unique species.
 - Independent count: **34 rows across 15 distinct species**.
@@ -101,6 +102,12 @@ The AniimoTools guide is an independent, dated staffing reference. Its Fire sect
 
 **Cross-source result:** 21/21 shared species-level/explicit-form assignments match. No level or identity conflict was found in the comparable entries. AniimoVerse provides the finer exact-form roster.
 
+## Historical third-source check: AniimoGuide
+
+AniimoGuide's 23 November 2026 worker roster lists eight Fire base-species assignments: Emberpup Lv1, Flamerion Lv3, Flameruff Lv2, Infergon Lv3, Inferlupa Lv2, Magmarex Lv3, Scorchhowl Lv3 and Sparki Lv2. All **8/8 shared base species** match the newer AniimoTools guide's levels.
+
+AniimoTools additionally lists four base species not present in the older AniimoGuide Fire list: **Sparkelf, Squashel, Lavazar and Squarrel**. AniimoGuide does not list named regional forms or Fire Lv4 entries. Because it is an older, coarser species-level snapshot, these omissions are recorded as dated coverage differences, not as confirmed current-client conflicts.
+
 ## Label and counting cautions
 
 - Do not interpret the AniimoVerse pagination text "13 entries" as 13 species. Independent counting finds 15 distinct species.
@@ -111,7 +118,7 @@ The AniimoTools guide is an independent, dated staffing reference. Its Fire sect
 
 ## Verification boundary
 
-This is cross-source verification between two secondary research sources, one of which states its worker-level data is sourced from game data files. It is **not live-client verification**. The exact current in-game form labels, availability and work levels remain subject to client validation.
+This is cross-source verification across three secondary research sources with different dates and counting granularity. AniimoTools is dated 28 November; AniimoGuide is an older 23 November species-level snapshot. It is **not live-client verification**. The exact current in-game form labels, availability and work levels remain subject to client validation.
 
 ## Next verification gates
 
