@@ -2,7 +2,7 @@
 
 **Snapshot:** 2026-12-04  
 **Status:** IN PROGRESS — database architecture, catalogue coverage and core structural validation established; provenance expansion and safe migrations remain open.  
-**Active scope:** Reorganize, normalize, connect and polish the database foundation. Application integration is deferred.
+**Active scope:** Database foundation organization, normalization, traceability and maintenance.
 
 ## Executive assessment
 
