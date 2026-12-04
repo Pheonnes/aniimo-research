@@ -1,7 +1,7 @@
 # Cross-Domain Dataset Catalogue
 
 **Snapshot:** 2026-12-04  
-**Coverage:** all 56 JSON data files under `data/`  
+**Coverage:** all 57 JSON data files under `data/`  
 **Canonical machine-readable register:** [`data/dataset-catalogue.json`](../../data/dataset-catalogue.json)
 
 ## Purpose
@@ -36,7 +36,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 | Research operations | 2 |
 | World systems | 1 |
 | Version history | 1 |
-| **Total** | **56** |
+| **Total** | **57** |
 
 ## Record-layer model
 
@@ -91,16 +91,16 @@ These checks are now automated in GitHub Actions. They do not yet establish comp
 
 ## Floot runtime and consumer mapping — 2026-12-04
 
-Every one of the 56 datasets now has a declared downstream-consumer relationship or an explicit no-direct-consumer designation, plus a separate runtime classification. Current distribution:
+Every one of the 57 datasets now has a declared downstream-consumer relationship or an explicit no-direct-consumer designation, plus a separate runtime classification. Current distribution:
 
 | Runtime classification | Datasets | Meaning |
 |---|---:|---|
 | Live runtime feed | 2 | Currently fetched by the Aniimo Optimization Companion |
-| Planned runtime feed | 14 | Intended application/search/calculator inputs, not yet all wired |
+| Planned runtime feed | 15 | Intended application/search/calculator inputs, not yet all wired |
 | Reference only | 32 | Source captures, reconciliation, support and documentation reference |
 | Project operations only | 5 | Governance, research monitoring and version history |
 | Test capture only | 3 | Controlled trial register, capture contract and blank template |
-| **Total** | **56** | |
+| **Total** | **57** | |
 
 The two live feeds are the RV staffing baseline and RV ability-demand crosswalk. The other classifications do not imply that Floot currently loads those datasets. The runtime summary and consumer declaration count are machine-checked against the individual catalogue entries in CI.
 
@@ -114,3 +114,8 @@ A derived identity crosswalk is now registered at [aniimo-form-identity-crosswal
 - 0 ambiguous matches.
 
 Suffix-normalized candidates are not represented as independently verified identities. Unmatched records keep null form IDs. The crosswalk preserves the distinction between source-native work-ability labels and canonical Aniimo form IDs.
+
+
+## Aniimo form-to-skill/trait identity join
+
+A second derived relationship dataset, [form-skill-trait-identity-crosswalk.json](../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json), links 50 Official Wiki detail records to the canonical form, skill and trait catalogues. It contains 39 resolvable form IDs, 11 detail records outside the 225-form subset, 253 skill links and 50 trait links. All skill and trait names resolve to unique canonical IDs. Detail records remain the evidence; the crosswalk stores IDs and links rather than copying source descriptions.
