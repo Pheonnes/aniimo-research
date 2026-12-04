@@ -1,7 +1,7 @@
 # Cross-Domain Dataset Catalogue
 
 **Snapshot:** 2026-12-04  
-**Coverage:** all 55 JSON data files under `data/`  
+**Coverage:** all 56 JSON data files under `data/`  
 **Canonical machine-readable register:** [`data/dataset-catalogue.json`](../../data/dataset-catalogue.json)
 
 ## Purpose
@@ -36,7 +36,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 | Research operations | 2 |
 | World systems | 1 |
 | Version history | 1 |
-| **Total** | **55** |
+| **Total** | **56** |
 
 ## Record-layer model
 
@@ -64,7 +64,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 
 ## Schema and validation status
 
-The register maps **55 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. All 55 registered datasets passed GitHub Actions JSON Schema validation on 2026-12-04. The CI runner validates whole-document datasets and per-record collections according to each dataset's explicit `schema_validation_mode`. All 55 datasets are now mapped to formal schemas and passed the recorded CI validation run.
+The register maps **55 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. All 55 registered datasets passed GitHub Actions JSON Schema validation on 2026-12-04. The CI runner validates whole-document datasets and per-record collections according to each dataset's explicit `schema_validation_mode`. All 56 datasets are now mapped to formal schemas and passed the recorded CI validation run.
 
 ## Remaining work
 
@@ -91,15 +91,26 @@ These checks are now automated in GitHub Actions. They do not yet establish comp
 
 ## Floot runtime and consumer mapping — 2026-12-04
 
-Every one of the 55 datasets now has a declared downstream-consumer relationship or an explicit no-direct-consumer designation, plus a separate runtime classification. Current distribution:
+Every one of the 56 datasets now has a declared downstream-consumer relationship or an explicit no-direct-consumer designation, plus a separate runtime classification. Current distribution:
 
 | Runtime classification | Datasets | Meaning |
 |---|---:|---|
 | Live runtime feed | 2 | Currently fetched by the Aniimo Optimization Companion |
-| Planned runtime feed | 13 | Intended application/search/calculator inputs, not yet all wired |
+| Planned runtime feed | 14 | Intended application/search/calculator inputs, not yet all wired |
 | Reference only | 32 | Source captures, reconciliation, support and documentation reference |
 | Project operations only | 5 | Governance, research monitoring and version history |
 | Test capture only | 3 | Controlled trial register, capture contract and blank template |
-| **Total** | **55** | |
+| **Total** | **56** | |
 
 The two live feeds are the RV staffing baseline and RV ability-demand crosswalk. The other classifications do not imply that Floot currently loads those datasets. The runtime summary and consumer declaration count are machine-checked against the individual catalogue entries in CI.
+
+
+## Cross-domain identity join — work abilities to Aniimo forms
+
+A derived identity crosswalk is now registered at [aniimo-form-identity-crosswalk.json](../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json). It groups 585 Homeland assignment rows into 261 unique species-form pairs and compares them with the 225-record Aniimo form catalogue:
+- 57 exact label matches.
+- 150 suffix-normalized candidates where the source label gains the literal suffix " Form".
+- 54 profiles with no current catalogue match.
+- 0 ambiguous matches.
+
+Suffix-normalized candidates are not represented as independently verified identities. Unmatched records keep null form IDs. The crosswalk preserves the distinction between source-native work-ability labels and canonical Aniimo form IDs.
