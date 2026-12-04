@@ -1,24 +1,45 @@
 {
   "record_id": "HWA-FIRE-2026-12-03",
   "title": "Fire Homeland Work-Ability Exact-Form Roster",
-  "source": {
-    "site": "AniimoVerse",
-    "url": "https://www.aniimoverse.com/homeland/work-abilities/fire-1000",
-    "evidence_class": "OBSERVED_SECONDARY_WEB_PAGE",
-    "capture_method": "TinyFish live browser extraction; row-by-row transcription and independent subtotal arithmetic",
-    "captured_at": "2026-12-03",
-    "page_build_or_update_date": null,
-    "page_global_context": {
-      "production_formulas": 783,
-      "rv_levels": 22,
-      "work_abilities": 13
+  "sources": [
+    {
+      "site": "AniimoVerse",
+      "url": "https://www.aniimoverse.com/homeland/work-abilities/fire-1000",
+      "evidence_class": "OBSERVED_SECONDARY_WEB_PAGE",
+      "captured_by": "TinyFish live browser",
+      "captured_at": "2026-12-03",
+      "page_build_or_update_date": null,
+      "global_context": {
+        "production_formulas": 783,
+        "rv_levels": 22,
+        "work_abilities": 13
+      }
+    },
+    {
+      "site": "AniimoTools",
+      "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+      "evidence_class": "OBSERVED_SECONDARY_WEB_PAGE",
+      "page_updated": "2026-11-28",
+      "relevant_scope": "Element roles — Fire",
+      "header": "12 Aniimo · 9 forms",
+      "entries_by_level": {
+        "1": 3,
+        "2": 6,
+        "3": 8,
+        "4": 4
+      },
+      "total_species_level_assignments": 21,
+      "base_aniimo_count": 12,
+      "explicitly_named_alternate_forms": 9,
+      "distinct_species_across_rows": 15,
+      "source_basis_note": "Guide states that job levels are sourced from game data files; the specific build identifier is not stated alongside the Fire section."
     }
-  },
+  ],
   "scope": {
     "ability": "Fire",
     "counting_unit": "exact species-form rows",
     "total_rows": 34,
-    "unique_species_count": 13,
+    "unique_species_count": 15,
     "pagination": "single page; no pagination controls observed",
     "level_counts": {
       "1": 5,
@@ -26,7 +47,7 @@
       "3": 14,
       "4": 4
     },
-    "arithmetic_check": "5 + 11 + 14 + 4 = 34",
+    "arithmetic_check": "4 + 14 + 11 + 5 = 34",
     "arithmetic_verified": true
   },
   "rows": [
@@ -201,34 +222,70 @@
       "level": 1
     }
   ],
-  "normalization_notes": [
-    "Species and form labels are preserved as displayed in the category roster.",
-    "The page's link labels reportedly include 'Mountain Woods Form' in places; the roster label captured in the category rows is 'Timberline Form'. This is retained as a source-label discrepancy/alias candidate, not silently normalized.",
-    "AniimoVerse's 783-formula, 22-RV-level, and 13-work-ability figures are global Homeland page context, not Fire-specific totals."
-  ],
-  "cross_source_assessment": {
-    "aniimotools": {
-      "result": "NO_EQUIVALENT_GUIDE_FOUND",
-      "searched": "AniimoTools guides, tools, data sources, and site search",
-      "comparable_roster": false
+  "cross_source_comparison": {
+    "method": "Join on species + ability level; compare explicit alternate-form labels where supplied. AniimoTools base-species rows omit a literal 'Basic' label, so Basic is the matching base-form interpretation rather than a verbatim AniimoTools label.",
+    "aniimotools_level_counts": {
+      "1": 3,
+      "2": 6,
+      "3": 8,
+      "4": 4
     },
-    "status": "SOURCE_INTERNAL_VERIFICATION_ONLY",
-    "limitation": "No independent second-source Fire staffing roster was found. The AniimoTools site did not provide an equivalent Homeland work-ability guide, so its absence is not corroboration of the 34-row roster.",
-    "client_verified": false
+    "aniimoverse_level_counts": {
+      "1": 5,
+      "2": 11,
+      "3": 14,
+      "4": 4
+    },
+    "level_deltas_aniimoverse_minus_aniimotools": {
+      "1": 2,
+      "2": 5,
+      "3": 6,
+      "4": 0
+    },
+    "shared_species_level_assignments": 21,
+    "shared_species_level_assignments_match": 21,
+    "explicit_alternate_form_matches": 9,
+    "aniimotools_base_species_rows_mapped_to_aniimoverse_basic": 12,
+    "aniimoverse_additional_exact_form_rows": 13,
+    "additional_forms_by_level": {
+      "1": 2,
+      "2": 5,
+      "3": 6,
+      "4": 0
+    },
+    "aniimotools_header_interpretation": "12 base Aniimo entries + 9 explicitly named alternate-form entries = 21 level-specific assignments; 15 distinct species names occur across the combined level rows.",
+    "conflicts": [],
+    "notes": [
+      "AniimoTools uses a coarser roster: unqualified species rows plus explicitly named alternate forms. AniimoVerse lists all exact species-form rows.",
+      "All 21 AniimoTools species-level/explicit-form assignments are represented in the AniimoVerse roster at the same ability level.",
+      "The 13 additional AniimoVerse rows are regional forms not individually enumerated by AniimoTools; this is a granularity difference, not a demonstrated contradiction.",
+      "AniimoTools labels Prismana variants 'Prismana Form'; AniimoVerse category rows use 'Prismana'. These are treated as equivalent source labels for this comparison.",
+      "The AniimoVerse category's own displayed row count is 34. Its pagination text '13 entries' must not be interpreted as 13 unique species. Independent row counting gives 15 distinct species."
+    ]
   },
+  "normalization_notes": [
+    "Species and form labels are preserved as displayed in the AniimoVerse category roster.",
+    "Some AniimoVerse linked Aniimo labels reportedly use 'Mountain Woods Form' where the category rows show Timberline Form or Thunderstorm; preserve the category-row labels and keep link-label aliases unresolved.",
+    "The AniimoVerse page-wide 783-formula, 22-RV-level, and 13-work-ability figures are global context, not Fire-specific totals."
+  ],
   "verification": {
     "tinyfish_full_page_capture": true,
     "independent_row_count": 34,
+    "independent_unique_species_count": 15,
     "independent_level_counts": {
       "1": 5,
       "2": 11,
       "3": 14,
       "4": 4
     },
-    "matches_reported_total": true,
-    "matches_level_subtotals": true,
-    "source_cross_validation": false,
+    "source_cross_validation": {
+      "source": "AniimoTools guide updated 2026-11-28",
+      "shared_assignments_match": 21,
+      "shared_assignments_total": 21,
+      "extra_aniimoverse_form_rows": 13,
+      "unresolved_source_conflicts": 0
+    },
     "live_client_validation": false,
-    "status": "VERIFIED_PAGE_TRANSCRIPTION; NOT_CROSS_SOURCE_VERIFIED; NOT_CLIENT_VERIFIED"
+    "status": "PAGE_TRANSCRIPTION_AND_CROSS_SOURCE_COMPARISON_VERIFIED; NOT_CLIENT_VERIFIED"
   }
 }
