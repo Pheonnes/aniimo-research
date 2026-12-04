@@ -119,7 +119,8 @@
           "downstream_consumers",
           "downstream_consumers_status",
           "notes",
-          "schema_validation_mode"
+          "schema_validation_mode",
+          "floot_runtime_status"
         ],
         "properties": {
           "path": {
@@ -185,6 +186,15 @@
               "document",
               "records",
               "not_mapped"
+            ]
+          },
+          "floot_runtime_status": {
+            "enum": [
+              "live_runtime_feed",
+              "planned_runtime_feed",
+              "reference_only",
+              "project_operations_only",
+              "test_capture_only"
             ]
           }
         },
