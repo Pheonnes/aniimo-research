@@ -119,3 +119,6 @@ Suffix-normalized candidates are not represented as independently verified ident
 ## Aniimo form-to-skill/trait identity join
 
 A second derived relationship dataset, [form-skill-trait-identity-crosswalk.json](../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json), links 50 Official Wiki detail records to the canonical form, skill and trait catalogues. It contains 39 resolvable form IDs, 11 detail records outside the 225-form subset, 253 skill links and 50 trait links. All skill and trait names resolve to unique canonical IDs. Detail records remain the evidence; the crosswalk stores IDs and links rather than copying source descriptions.
+
+
+The work-ability identity crosswalk also joins the 261 species names to the Official Wiki's 130-row index: 235 unique-name matches, 24 ambiguous duplicate-name matches and 2 names absent from the current index. Ambiguous names retain candidate entry IDs and do not select one. This index join is species-level only and does not manufacture form IDs.
