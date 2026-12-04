@@ -75,3 +75,14 @@ test("Polisher Electric comparison uses 100 and 120 percent timers", () => {
   assert.equal(result.electric.secondsAt120, 3000);
   assert.equal(result.status, "NO_ELIGIBLE_OWNED_WORKER");
 });
+
+
+import polisherRateModel from "./polisher-rates.json" with { type: "json" };
+
+test("Polisher runtime model matches the documented facility rates", () => {
+  assert.deepEqual(polisherRateModel.recipes.growth_bud.work_per_minute_by_lightning_level, [60, 90, 120, 150]);
+  assert.deepEqual(polisherRateModel.recipes.growth_flower.work_per_minute_by_lightning_level, [45, 75, 105, 135]);
+  assert.deepEqual(polisherRateModel.recipes.growth_fruit.work_per_minute_by_lightning_level, [30, 60, 90, 120]);
+  assert.equal(polisherRateModel.empty_food_bowl_multiplier, 0.2);
+  assert.equal(polisherRateModel.electric_max_supply_multiplier, 1.2);
+});
