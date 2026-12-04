@@ -192,6 +192,35 @@
         "future evidence quality review"
       ],
       "update_rule": "Only use for genuinely undocumented empirical mechanics; do not re-test source-known recipe facts."
+    },
+    {
+      "id": "facility-specifications",
+      "path": "data/homeland/facilities/facility-specifications.json",
+      "role": "source_backed_facility_mechanics",
+      "status": "29_facility_families_normalized_partial_fields",
+      "contains": [
+        "facility class and identity links",
+        "RV unlock and facility level schedules where source records provide them",
+        "work ability and matching personality where documented",
+        "worker slots and output storage",
+        "Electric mode unlock and power draw where transcribed",
+        "power generation, grid range and environmental coverage",
+        "placement caps where documented",
+        "source paths and explicit unknowns/conflicts"
+      ],
+      "does_not_contain": [
+        "recipe ingredients and workload detail",
+        "full normalized upgrade-cost ledger",
+        "player-selected active facility configuration",
+        "recipe-specific family and ability gates already owned by formula records"
+      ],
+      "consumers": [
+        "Floot facility selector",
+        "production planner",
+        "RV unlock and infrastructure planner",
+        "staffing eligibility joins"
+      ],
+      "update_rule": "Extend by facility_id; retain field-level unknown/conflict statuses and source paths. Do not copy recipe rows or silently infer upgrade costs."
     }
   ],
   "cross_dataset_contracts": [
@@ -202,6 +231,7 @@
     "Workload, elapsed processing time, growth time, Electric timer, hauling time and storage transfer are distinct fields/stages.",
     "Ability, required ability level, eligible family/form, personality bonus and environmental infrastructure are separate eligibility/modifier dimensions.",
     "Facility unlock RV, facility level, placement cap, power draw and upgrade cost must not be conflated.",
-    "Every derived value must identify its input records and calculation rule."
+    "Every derived value must identify its input records and calculation rule.",
+    "facility_specifications.facility_id must resolve to facility_navigation_registry.facility_id; formulas and worker rosters remain separate linked datasets."
   ]
 }
