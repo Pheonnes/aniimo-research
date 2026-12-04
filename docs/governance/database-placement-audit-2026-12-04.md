@@ -201,6 +201,32 @@ app/                            # UI and calculation implementation only
 7. **Generate navigation from the registry:** avoid manually maintaining duplicate counts and lists.
 8. **Validate:** every moved path has a replacement, no broken relative links, all JSON references resolve, and all source/evidence links remain intact.
 
+## 5A. Standard facility record layout
+
+The facility catalogue should use one predictable pattern. Keep the existing flat overview pages as link-preserving entry points during migration; do not strand existing links.
+
+```text
+docs/homeland/facilities/<facility-id>/
+  README.md             # purpose, facility class, unlock/upgrade summary
+  recipes.md            # complete formula list, gates and inputs/outputs
+  upgrades.md           # RV unlocks, levels, placement caps, upgrade costs
+  timing.md             # workload, worker rates and Electric execution
+  staffing.md           # ability levels, family restrictions, personality
+  environment.md        # Light/Warm/Cool/Freeze and required infrastructure
+  storage-logistics.md  # buffers, hauling, collection and warehouse transfer
+```
+
+Only create subpages that have supported content. A facility with no documented Electric mode should not get invented timing values; mark the field unknown in its structured record.
+
+The structured facility mechanics should live separately from the navigation registry:
+- `data/homeland/facilities/facility-navigation-registry.json` remains identity and document routing only.
+- Proposed `data/homeland/facilities/facility-specifications.json` owns RV unlocks, facility levels, placement caps, slots, power, storage, environment and upgrade costs, with source references and field-level evidence.
+- Formula-specific requirements remain in the production graph; worker eligibility remains in work-ability rosters; calculated assignments remain in worker-suitability outputs. The facility specification links these records by stable IDs rather than copying them.
+
+## 5B. Content classification boundary
+
+The path inventory classifies all files, but it does not claim that every file body was read line-by-line. The classification used the current GitHub tree, Dropbox recursive listing, filenames/paths, and targeted reads of key governance, recipe, milestone, migration and sync-index documents. Every proposed move requires a full-content/provenance check and link update first. Mixed-content documents may need to be split into a canonical reference and a dated audit instead of moved wholesale.
+
 ## 6. Important distinction: placement versus completeness
 
 A file can be in the correct folder and still be incomplete. A catalogue can be complete for its stated scope while not being a full game database. Every record must retain its evidence class, source/version scope and field-level unknowns. This audit assigns ownership; it does not upgrade evidence or fill missing facts.
