@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Season Closure Impact Audit",
+  "type": "object",
+  "required": [
+    "resolved_rules",
+    "remaining_open",
+    "checklist_status"
+  ],
+  "properties": {
+    "resolved_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "rule",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rule": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "remaining_open": {
+      "type": "array"
+    },
+    "checklist_status": {
+      "type": "object"
+    },
+    "source": {
+      "type": [
+        "object",
+        "string"
+      ]
+    }
+  },
+  "additionalProperties": true
+}
