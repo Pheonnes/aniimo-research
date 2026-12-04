@@ -1,0 +1,132 @@
+{
+  "record_id": "HWA-STAFFING-CONTROLLED-TEST-SCHEMA-2026-12-03",
+  "version": "1.0.0",
+  "purpose": "Collect repeatable live-client data for recipe-specific staffing recommendations at each RV.",
+  "enums": {
+    "evidence_class": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "U"
+    ],
+    "status": [
+      "NOT_TESTED",
+      "IN_PROGRESS",
+      "PROVISIONAL",
+      "VERIFIED_FOR_BUILD",
+      "SUPERSEDED"
+    ],
+    "mode": [
+      "STAFFED",
+      "ELECTRIC",
+      "UNSTAFFED",
+      "MIXED"
+    ],
+    "worker_state": [
+      "ACTIVE_TARGET_TASK",
+      "ACTIVE_COMPETING_TASK",
+      "HAULING",
+      "IDLE",
+      "WAITING_INPUT",
+      "BLOCKED_OUTPUT",
+      "UNKNOWN"
+    ],
+    "run_validity": [
+      "VALID",
+      "EXCLUDED"
+    ]
+  },
+  "checkpoint_fields": {
+    "checkpoint_id": "Unique ID, e.g. RV12-CRACKLE-RECIPE-A",
+    "rv": "Integer 2..22",
+    "home_capacity": "Total current Home Aniimo capacity",
+    "game_build": "Exact client version/build",
+    "facility": "Exact in-game facility name",
+    "facility_level": "Integer facility level",
+    "recipe_id": "Stable ID if exposed; otherwise null",
+    "recipe_name": "Exact in-game recipe name",
+    "recipe_step": "Exact step / Ability Distribution selected in client",
+    "operating_mode": "One of enums.mode",
+    "trials": "Array of immutable raw run records"
+  },
+  "worker_fields": {
+    "worker_id": "Local test alias",
+    "species": "Species name",
+    "form": "Exact form/variant/region",
+    "work_ability": "Exact work ability",
+    "work_level": "Exact ability level",
+    "personality": "Exact personality or null",
+    "personality_match": "true/false/null",
+    "food_state": "Exact food/bowl condition",
+    "intended_post": "Intended facility/post",
+    "competing_eligible_tasks": "Array of other tasks this form can perform"
+  },
+  "trial_fields": {
+    "trial_id": "Unique immutable run ID",
+    "configuration_id": "Stable ID for worker/hauling/power configuration",
+    "started_at_local": "ISO 8601 local timestamp with offset",
+    "duration_seconds": "Observed duration",
+    "validity": "VALID or EXCLUDED",
+    "exclusion_reason": "Required when excluded",
+    "workers": "Array of worker records",
+    "hauling_workers": "Array of worker aliases and observed work ability/form",
+    "input_start": "Ingredient inventory at start, keyed by item",
+    "input_end": "Ingredient inventory at end, keyed by item",
+    "storage_free_start": "Free storage at start",
+    "storage_free_end": "Free storage at end",
+    "batches_completed": "Integer completed batches",
+    "items_completed": "Object of completed item counts",
+    "delivered_resources": "Object of resources delivered to Home storage",
+    "hauling_trips": "Integer observed trips",
+    "task_switches": "Integer observed switches",
+    "station_active_seconds": "Seconds doing intended recipe work",
+    "station_idle_seconds": "Seconds idle",
+    "station_input_blocked_seconds": "Seconds blocked by missing input",
+    "station_output_blocked_seconds": "Seconds blocked by full output/storage",
+    "worker_time_by_state_seconds": "Nested map worker alias -> state -> seconds",
+    "power_available": "Boolean or null",
+    "power_consumed": "Number or null, with unit documented",
+    "notes": "Contextual observations",
+    "evidence_refs": "Array of screenshot/video/log references",
+    "evidence_class": "Usually E1 for direct run observations"
+  },
+  "derived_fields": {
+    "batches_per_hour": "batches_completed / duration_seconds * 3600",
+    "items_per_hour": "items_completed / duration_seconds * 3600",
+    "blockage_fraction": "(station_input_blocked_seconds + station_output_blocked_seconds) / duration_seconds",
+    "target_task_fraction": "station_active_seconds / duration_seconds",
+    "switches_per_worker_hour": "task_switches / worker_count / duration_hours",
+    "net_output_note": "Explain how delivered inputs, hauling and capacity opportunity costs are accounted for."
+  },
+  "recommendation_fields": {
+    "key": [
+      "game_build",
+      "rv",
+      "facility",
+      "facility_level",
+      "recipe_id_or_name",
+      "recipe_step",
+      "operating_mode"
+    ],
+    "status": "One of enums.status",
+    "recommended_workers": "Exact tested worker records only",
+    "recommended_hauling": "Measured count/configuration; null until tested",
+    "expected_output_range": "Observed range across valid repeats with units and period",
+    "repeat_count": "Number of valid runs",
+    "alternatives_tested": "Configuration IDs and outcomes",
+    "capacity_cost": "Aniimo slots consumed",
+    "tradeoffs": "Switching, blockage, power, supply and opportunity cost",
+    "evidence_refs": "References to underlying raw trials",
+    "last_validated_build": "Exact build string"
+  },
+  "validation_rules": [
+    "Capability/suitability lists are not recommendations.",
+    "Do not mix builds, recipes, recipe steps, facility levels or operating modes in one comparison group.",
+    "Keep excluded runs and reasons; never silently delete them.",
+    "VERIFIED_FOR_BUILD requires at least three valid repeats and direct E1 evidence.",
+    "Hauling counts are measured per workload; there is no global fixed hauling target.",
+    "Record task switching as observed; do not label it random without a test establishing randomness.",
+    "Keep raw trials immutable; store averages and recommendations separately."
+  ]
+}
