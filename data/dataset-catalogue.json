@@ -80,7 +80,7 @@
       "World systems": 1,
       "Version history": 1
     },
-    "formal_schema_mappings": 38,
+    "formal_schema_mappings": 55,
     "formal_validation_claims": 38
   },
   "datasets": [
@@ -92,13 +92,13 @@
       "primary_collection": "record_comparisons",
       "record_count": 10,
       "primary_key": "source_number + form identity",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "audit metadata and skill comparisons retained; not canonical form records",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json",
@@ -108,13 +108,13 @@
       "primary_collection": "record_comparisons",
       "record_count": 10,
       "primary_key": "source_number + form identity",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "same audit batch structure",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json",
@@ -124,13 +124,13 @@
       "primary_collection": "record_comparisons",
       "record_count": 10,
       "primary_key": "source_number + form identity",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "same audit batch structure",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json",
@@ -140,13 +140,13 @@
       "primary_collection": "record_comparisons",
       "record_count": 10,
       "primary_key": "source_number + form identity",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "same audit batch structure",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json",
@@ -156,13 +156,13 @@
       "primary_collection": "record_comparisons",
       "record_count": 10,
       "primary_key": "source_number + form identity",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-batch.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "same audit batch structure",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-summary-001-040.json",
@@ -172,13 +172,13 @@
       "primary_collection": "batch_audits",
       "record_count": 4,
       "primary_key": "audit_id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-summary.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "summary and conflicts for first four batches",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/cross-source-audit-summary-001-050.json",
@@ -188,13 +188,13 @@
       "primary_collection": "batch_audits",
       "record_count": 5,
       "primary_key": "audit_id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/aniimo-cross-source-audit-summary.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "superseding broader summary; preserve 001-040 as historical snapshot",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/aniimo/forms/multi-form-catalogue-225.json",
@@ -405,13 +405,13 @@
       "primary_collection": "github_records + dropbox_records",
       "record_count": 499,
       "primary_key": "path (GitHub) / file_id (Dropbox)",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/database-placement-inventory.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "file-placement register; 317 GitHub and 182 Dropbox records",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/dataset-registry.json",
@@ -421,13 +421,13 @@
       "primary_collection": "datasets",
       "record_count": 11,
       "primary_key": "id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-dataset-registry.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "domain registry; not the cross-domain per-file register",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/facilities/facility-documentation-profiles.json",
@@ -437,13 +437,13 @@
       "primary_collection": "profiles",
       "record_count": 29,
       "primary_key": "facility_id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-facility-documentation-profiles.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "documentation readiness metadata; not facility game mechanics",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/facilities/facility-navigation-registry.json",
@@ -809,13 +809,13 @@
       "primary_collection": "checkpoints",
       "record_count": 6,
       "primary_key": "checkpoint_id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-controlled-test-register.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "planned controlled checkpoints; not a populated test-result dataset",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/worker-suitability/controlled-test-schema-2026-12-03.json",
@@ -825,13 +825,13 @@
       "primary_collection": "validation_rules",
       "record_count": 7,
       "primary_key": null,
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-controlled-test-contract.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "project-specific field contract; not a formal JSON Schema file",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/worker-suitability/raw-trial-template-2026-12-03.json",
@@ -841,13 +841,13 @@
       "primary_collection": null,
       "record_count": null,
       "primary_key": null,
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/homeland-raw-trial-template.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "blank input template; no record collection",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/homeland/worker-suitability/rv-ability-demand-crosswalk-2026-12-04.json",
@@ -905,13 +905,13 @@
       "primary_collection": "foundations",
       "record_count": 11,
       "primary_key": "foundation id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/project-foundation-progress.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "tracks project research completion, not player progression; canonical owner should be data/governance after link-safe migration",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/progression/main-story-quest-rewards-23-2026-12-03.json",
@@ -939,13 +939,13 @@
       "primary_collection": "sources",
       "record_count": 7,
       "primary_key": "id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/research-monitor-sources.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "operational monitor source configuration",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/research-monitor/state.json",
@@ -955,13 +955,13 @@
       "primary_collection": "sources",
       "record_count": null,
       "primary_key": "source id",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/research-monitor-state.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "mutable operational state; do not treat as research evidence",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     },
     {
       "path": "data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json",
@@ -989,13 +989,13 @@
       "primary_collection": "resolved_rules",
       "record_count": 25,
       "primary_key": "rule_id / season scope",
-      "schema_path": null,
-      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "schema_path": "schemas/season-closure-impact-audit.schema.json",
+      "schema_validation_status": "automated_validation_pending",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
       "downstream_consumers": [],
       "notes": "historical Season 1 closure interpretation; not a current general gameplay ruleset",
       "downstream_consumers_status": "not yet explicitly mapped",
-      "schema_validation_mode": "not_mapped"
+      "schema_validation_mode": "document"
     }
   ]
 }
