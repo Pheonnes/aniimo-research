@@ -42,3 +42,5 @@ These are identified for controlled consolidation under `schemas/aniimo/`. Do no
 - `homeland-opiest-crosswalk.schema.json` — supporting external item/facility identity crosswalk.
 - `homeland-facility-operating-constraints.schema.json` — cross-facility gates and operating modifiers.
 - `homeland-resource-production-operating-models.schema.json` — resource facility lifecycle and operating stages.
+
+- `homeland-work-ability-assignment-catalogue.schema.json` — consolidated 585-row assignment catalogue with stable IDs and exact source-row references.
