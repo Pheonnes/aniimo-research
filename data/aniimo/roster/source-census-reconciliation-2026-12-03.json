@@ -35,9 +35,69 @@
       "additional_release_discovery_matches": 4,
       "relationship_of_additional_matches_to_277": "UNKNOWN",
       "interpretation": "The page headline reports 124 Aniimo and 277 forms. A separate Additional Release Discoveries section displays four matching records and says additional research forms are being kept while complete species pages are assembled; their inclusion in the 277 headline is not established by this page extraction."
+    },
+    {
+      "source": "AniimoPlay Aniidex live browser audit",
+      "url": "https://aniimoplay.com/aniidex",
+      "evidence_class": "OBSERVED_BROWSER_AUTOMATION",
+      "retrieved_date": "2026-12-03",
+      "headline_entries": 265,
+      "visible_tracker_denominator": 261,
+      "visible_grid_counter_after_filters_reset": "126 of 126",
+      "visible_rows_reported": 126,
+      "rows_marked_in_261": 118,
+      "rows_marked_outside_261": 8,
+      "outside_261_entries_reported": [
+        {
+          "name": "Hoptail",
+          "source_number": "10004"
+        },
+        {
+          "name": "Hypnyto",
+          "source_number": "10006"
+        },
+        {
+          "name": "Jaguaraun",
+          "source_number": "10007"
+        },
+        {
+          "name": "Lunara",
+          "source_number": "9997"
+        },
+        {
+          "name": "Fennelun",
+          "source_number": "9997"
+        },
+        {
+          "name": "Helion",
+          "source_number": "9998"
+        },
+        {
+          "name": "Soleon",
+          "source_number": "9998"
+        },
+        {
+          "name": "Sparkelf",
+          "source_number": "11001"
+        }
+      ],
+      "four_entry_gap_candidates": [
+        "Lunara",
+        "Fennelun",
+        "Helion",
+        "Soleon"
+      ],
+      "candidate_status": "UNVERIFIED_HYPOTHESIS",
+      "interpretation": "The browser audit exposed only 126 grid cards, not all 261 or 265 claimed entries. The report marks eight displayed records outside the 261 tracker but separately hypothesizes four Light/Prismana records as the four-entry headline gap. These statements do not reconcile; the four exact omissions remain unknown.",
+      "caveats": [
+        "The 126-card rendered grid is not a complete 261/265-row export.",
+        "The browser report's 8 outside-tracker labels conflict with its separate four-entry hypothesis.",
+        "Do not treat the four named candidates as confirmed omissions.",
+        "No exact four-row difference was proven."
+      ]
     }
   ],
-  "cross_source_disposition": "These source totals describe different index, tracker, numbered-entry and form scopes. Do not reconcile by subtraction alone. Row-level identity mapping is required; preserve source-native identifiers and duplicate rows.",
+  "cross_source_disposition": "Counts remain source-specific. Official Wiki index, AniimoVerse Aniilog, AniimoPlay headline/tracker and the live AniimoPlay grid do not currently reconcile. Row-level matching is required; do not use arithmetic or the browser audit's candidate hypothesis as a confirmed answer.",
   "next_actions": [
     "Map the 130 official Wiki index rows to the 124 AniimoVerse numbered/source-entry rows while preserving repeated number namespaces.",
     "Inspect AniimoPlay's 265 headline versus 261 tracker count and identify the four unmatched entries by name/URL.",
