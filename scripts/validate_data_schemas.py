@@ -60,6 +60,10 @@ def main() -> int:
     if summary.get("downstream_consumer_declarations") != declared_consumers:
         failures.append("Catalogue downstream-consumer declaration count does not match dataset entries.")
 
+    formal_claims = sum(1 for entry in datasets if entry.get("schema_path") and str(entry.get("schema_validation_status", "")).startswith("passed_"))
+    if summary.get("formal_validation_claims") != formal_claims:
+        failures.append("Catalogue formal_validation_claims does not match per-dataset validation statuses.")
+
     mapped_count = 0
     validated_count = 0
     for entry in datasets:
