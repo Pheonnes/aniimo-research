@@ -159,7 +159,7 @@
         "4": 11
       },
       "aniimoverse_arithmetic_verified": true,
-      "include_unavailable_scope": "Tested with checkbox enabled; 108 rows, no additional rows.",
+      "include_unavailable_scope": "Captured with checkbox enabled; 108 rows visible. Before/after toggle comparison not performed.",
       "aniimotools_level_rows": 65,
       "aniimotools_level_counts": {
         "1": 16,
@@ -366,7 +366,7 @@
     "Leisure: 32/32 AniimoTools visible assignments match; AniimoVerse has 29 additional exact-form rows.",
     "Perfumery: 2/2 exact species/form/level rows match between AniimoTools and AniimoVerse.",
     "The other nine categories have page-level arithmetic verified and exact-form JSON rosters stored; their row-level AniimoTools joins remain pending.",
-    "Artisanship, Ice and Hauling were tested with Include unavailable entries unchecked and checked; no additional rows appeared in any of the three categories. The other ten categories have not yet had this filter test.",
+    "Artisanship and Ice were toggled unchecked/checked with no additional rows. Hauling was captured with the checkbox enabled and 108 rows visible, but no before/after toggle comparison was performed. The other ten categories have not yet had this filter test.",
     "AniimoVerse rosters contain 122 distinct species names versus 96 in the 23 November AniimoGuide list: 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. Treat this as an unresolved source-coverage difference, not proof of new or deleted species."
   ],
   "aggregate_level_counts": {
@@ -538,10 +538,10 @@
         "added": 0
       },
       "Hauling": {
-        "checked": true,
-        "rowsBefore": 108,
-        "rowsAfter": 108,
-        "added": 0
+        "checkbox_present": true,
+        "checked_state": true,
+        "visible_rows": 108,
+        "before_after_toggle_comparison": false
       }
     }
   },
