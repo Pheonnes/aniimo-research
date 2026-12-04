@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/aniimo-source-watch.yml"
+      - "scripts/research_monitor.py"
+      - "data/research-monitor/sources.json"
 
 permissions:
   contents: write
