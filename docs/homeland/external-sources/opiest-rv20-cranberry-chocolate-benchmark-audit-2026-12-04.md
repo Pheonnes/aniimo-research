@@ -66,7 +66,7 @@ This is ingredient demand, not proof that all those inputs can be produced insid
 1. The normalized dependency graph stores null output_quantity for Carousel Mill formulas, but the source-native Carousel Mill recipe ledger resolves both outputs to 1. This is a graph normalization gap, not a missing source fact.
 2. The Well output and timing source records reproduce OPIEST's 3.75-Well figure when using the Resource Detector Lv6 output (9) and Water Lv4 + Faithful ×1.2 timing (18m45s). This is a source-model calculation, not a stopwatch-confirmed in-game result.
 3. OPIEST's 10.53 Farmland / 8 Woodland utilization still cannot be reproduced from the captured source rows. Direct Cranberry demand is 84; the source row yields 7 per 40-minute plot cycle, implying 12 Cranberry plot-cycles. Direct Cocoa demand is 72; the source row yields 6 per 40-minute Woodland cycle, implying 12 Cocoa plot-cycles. The tool's lower reported land counts therefore require a different supported yield, plot accounting method, or calculation rule that is not yet documented in the canonical data.
-4. The canonical Farmland placement-cap schedule omits RV20 and RV21. OPIEST reports 40 plots at RV20; the missing canonical entries must remain unresolved until an authoritative source is mapped.
+4. The Farmland placement-cap schedule is now source-reconciled: RV20 = 40, RV21 = 40 and RV22 = 42. The values were added from later RV progression references; see the facility specification and cap reconciliation sources.
 5. The exact Prismana Lv4 form/assignment and the point at which the +20% personality modifier is applied should be preserved as explicit assumptions until the source formula or live countdown is independently confirmed.
 
 ## 5. Benchmark disposition
