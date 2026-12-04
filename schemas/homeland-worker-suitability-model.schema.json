@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Worker Suitability Reference Model",
+  "type": "object",
+  "required": [
+    "sources",
+    "efficiency",
+    "personality_facilities",
+    "assignment_rules",
+    "ability_rosters_by_level",
+    "multi_ability"
+  ],
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "efficiency": {
+      "type": "object",
+      "required": [
+        "processing",
+        "field_leisure_items_generator"
+      ],
+      "properties": {
+        "processing": {
+          "type": "object"
+        },
+        "field_leisure_items_generator": {
+          "type": "object"
+        },
+        "personality_bonus_pct": {
+          "type": "number"
+        },
+        "empty_food_bowl_multiplier": {
+          "type": "number"
+        },
+        "e_mode_max_multiplier": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": true
+    },
+    "personality_facilities": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "assignment_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ability_rosters_by_level": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "multi_ability": {
+      "type": "object",
+      "required": [
+        "forms_total",
+        "forms_with_multiple_abilities"
+      ],
+      "properties": {
+        "forms_total": {
+          "type": "integer"
+        },
+        "forms_with_multiple_abilities": {
+          "type": "integer"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
