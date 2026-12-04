@@ -1,0 +1,109 @@
+{
+  "record_id": "HWA-LIGHT-2026-12-03",
+  "ability": "Light",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/light-1008",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "4131c980-37df-403c-9203-b13bcc7b14f1",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 13,
+  "unique_species_count": 13,
+  "level_counts": {
+    "3": 13
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Fennelun",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Helion",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Hypnyto",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Lunara",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Melloblum",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Royalby",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Soleon",
+      "form": "Basic",
+      "level": 3
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 11,
+    "level_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 11,
+      "4": 0
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 2
+  },
+  "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
+  "verification": {
+    "extracted_rows": 13,
+    "expected_page_rows": 13,
+    "level_badges_sum": 13,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
