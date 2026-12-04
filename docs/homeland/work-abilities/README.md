@@ -90,7 +90,7 @@ Last updated: 2026-12-04.
 
 ## Cross-domain identity joins
 
-The [Aniimo form identity crosswalk](../../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json) groups the 585 assignment rows into 261 unique species-form pairs and links them to the 225-record Aniimo form catalogue where possible.
+The [Aniimo form identity crosswalk](../../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json) groups the 585 assignment rows into 261 unique species-form pairs, links every profile to its exact stable `assignment_ids`, and links to the 225-record Aniimo form catalogue where possible. The 261 profiles contain all 585 assignment IDs exactly once.
 
 | Match status | Profiles |
 |---|---:|
