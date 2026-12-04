@@ -78,3 +78,12 @@ The register maps **55 file-to-schema relationships** to the existing schemas. T
 ## Maintenance rule
 
 Update the machine-readable catalogue whenever a JSON data file is added, renamed, split, merged or changes its primary collection/key. A file without an entry is not ready for application ingestion.
+
+
+## Integrity validation — 2026-12-04
+
+The CI pipeline now runs `scripts/validate_data_integrity.py` after schema validation. The first run exposed stale catalogue counts for the dataset catalogue itself (54 recorded versus 55 actual) and the Homeland domain registry (11 versus 12 actual). Both metadata counts were corrected; no underlying game records were changed.
+
+The corrected run passed **141 integrity checks**, including applicable record-count comparisons, unique primary-key checks, exact facility-navigation/specification ID parity, and production-graph item/formula/facility references. Resource-native formula identifiers intentionally remain separate from normalized graph formula identifiers; only their item and facility joins are checked across those layers.
+
+These checks are now automated in GitHub Actions. They do not yet establish complete field-level provenance or consumer wiring.
