@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/homeland-resource-production-operating-models.schema.json",
+  "title": "Homeland Resource Production Operating Models",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_of_truth_relationship",
+    "facilities",
+    "global_rules",
+    "source_status"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_of_truth_relationship": {
+      "type": "object",
+      "required": [
+        "formula_identity_and_yield",
+        "item_identity_and_downstream_dependencies",
+        "facility_identity_and_placement",
+        "rule"
+      ],
+      "additionalProperties": true
+    },
+    "facilities": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "source_records",
+          "upgrade_levels"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "source_records": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "upgrade_levels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "unresolved": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "global_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_status": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
