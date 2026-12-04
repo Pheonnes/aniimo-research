@@ -203,3 +203,10 @@ Added `scripts/validate_provenance_coverage.py` to GitHub Actions. The audit che
 **Verified result:** GitHub Actions run 47335972455 passed 57/57 schema validations, 691 integrity checks and 22 core provenance-presence checks. JSON parsing and Python syntax checks also passed.
 
 This is deliberately a metadata-presence audit, not a source-accuracy audit or full field-by-field lineage proof. The catalogue records 44 of 57 datasets as not yet audited for provenance. Specific remaining gaps include row-level lineage for work abilities, RV costs and quest rewards; field-specific source attribution in facility specifications; and item-level source lineage for the 240 production-graph item identities.
+
+
+## 14. DB-O3 placement inventory refresh — 2026-12-04
+
+Refreshed `data/governance/database-placement-inventory-2026-12-04.json` against the live GitHub repository tree. The prior 324-file inventory was missing 31 redesign artifacts added during this work: two identity crosswalks, 26 shared schemas and three validation scripts. All 31 new paths were classified with an explicit owner, type, current path, recommended path and KEEP disposition.
+
+**Current inventory:** 355 GitHub files, 56 directories (411 tree entries), plus 182 Dropbox Research Library files. No source records were moved or deleted. Existing relocation candidates remain open until all inbound links, schema references, workflow consumers and app imports can be exhaustively checked. The refresh is inventory reconciliation, not completion of the migration phase.
