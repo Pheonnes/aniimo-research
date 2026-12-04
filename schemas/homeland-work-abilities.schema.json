@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/homeland-work-abilities.schema.json",
+  "title": "Homeland Work Ability Assignment Dataset",
+  "description": "Validates the shared row structure used by the consolidated work-ability catalogue and category-specific source captures.",
+  "type": "object",
+  "required": [
+    "rows"
+  ],
+  "properties": {
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "species",
+          "form",
+          "level"
+        ],
+        "properties": {
+          "species": {
+            "type": "string",
+            "minLength": 1
+          },
+          "form": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "record_id": {
+      "type": "string"
+    },
+    "ability": {
+      "type": "string"
+    },
+    "assignment_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "total_rows": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "captured_at": {
+      "type": "string"
+    },
+    "source": {
+      "type": [
+        "object",
+        "array",
+        "string"
+      ]
+    },
+    "sources": {
+      "type": "array"
+    },
+    "counting_unit": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
