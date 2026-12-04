@@ -4,7 +4,7 @@
 A discovery and classification inventory for the existing foundation. It does not replace subject records or delete source material. GitHub is canonical for structured data and technical indexes; Dropbox is the narrative/evidence archive.
 
 ## Inventory snapshot
-- GitHub tracked files: 319 (56 directories; 375 total tree entries)
+- GitHub tracked files: 320 (56 directories; 376 total tree entries)
 - Dropbox files in Research Library: 182
 - Dropbox top-level folders: 11
 - Current path-by-path placement map: [Database Placement Audit](database-placement-audit-2026-12-04.md) and [machine-readable inventory](../../data/governance/database-placement-inventory-2026-12-04.json)
@@ -78,7 +78,7 @@ A discovery and classification inventory for the existing foundation. It does no
 
 ## Review findings — candidates, not deletion instructions
 
-**Current placement review:** 319 GitHub blobs and 182 Dropbox files are now individually assigned an owner, record type, current path, proposed destination and disposition in the machine-readable placement inventory. 74 GitHub path candidates are marked for review before relocation; these are not automatic moves. The Dropbox inventory separately identifies retired Notion exports for historical segregation. The earlier 271-file count is superseded by this current 310-file inventory.
+**Current placement review:** 320 GitHub blobs and 182 Dropbox files are now individually assigned an owner, record type, current path, proposed destination and disposition in the machine-readable placement inventory. 74 GitHub path candidates are marked for review before relocation; these are not automatic moves. The Dropbox inventory separately identifies retired Notion exports for historical segregation. The earlier 271-file count is superseded by this current 310-file inventory.
 - Dropbox files matching migration/snapshot terms: 86. Keep as historical evidence, outside the normal subject lookup path.
 - Dropbox files matching placeholder/previous-version/recovery-copy terms: 8. Label status and link to the current canonical record where one exists.
 - Dropbox duplicate-name candidates after conservative normalization: 7 groups. Similar titles do not prove duplicate content; compare bodies and provenance before merging.
