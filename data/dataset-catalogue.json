@@ -81,7 +81,7 @@
       "Version history": 1
     },
     "formal_schema_mappings": 56,
-    "formal_validation_claims": 55,
+    "formal_validation_claims": 56,
     "floot_runtime_status_counts": {
       "reference_only": 32,
       "planned_runtime_feed": 14,
@@ -1160,7 +1160,7 @@
       "primary_key": "species + form_as_reported",
       "schema_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "automated_validation_pending",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "derived from two declared source datasets; field-level provenance inherits source records and match_rule",
       "downstream_consumers": [
         "Worker eligibility lookup",
