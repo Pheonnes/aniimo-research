@@ -41,7 +41,8 @@
       "aniimotools_header_form_count": 12,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 18,
-      "row_level_crosswalk_status": "38/38 shared assignments match; 18 additional exact AniimoVerse rows (10 Lv3, 1 Lv2, 7 Lv1); row-level crosswalk verified"
+      "row_level_crosswalk_status": "38/38 shared assignments match; 18 additional exact AniimoVerse rows (10 Lv3, 1 Lv2, 7 Lv1); row-level crosswalk verified",
+      "canonical_json_path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json"
     },
     {
       "category": "Dark",
@@ -66,7 +67,8 @@
       "aniimotools_header_form_count": 22,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 12,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/dark-1007-2026-12-03.json"
     },
     {
       "category": "Earth",
@@ -91,7 +93,8 @@
       "aniimotools_header_form_count": 8,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 11,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/earth-1003-2026-12-03.json"
     },
     {
       "category": "Fire",
@@ -116,7 +119,8 @@
       "aniimotools_header_form_count": 9,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 13,
-      "row_level_crosswalk_status": "21/21 shared assignments match; 13 additional exact AniimoVerse rows (6 Lv3, 5 Lv2, 2 Lv1); row-level crosswalk verified"
+      "row_level_crosswalk_status": "21/21 shared assignments match; 13 additional exact AniimoVerse rows (6 Lv3, 5 Lv2, 2 Lv1); row-level crosswalk verified",
+      "canonical_json_path": "data/homeland/work-abilities/fire-1000-2026-12-03.json"
     },
     {
       "category": "Grass",
@@ -141,7 +145,8 @@
       "aniimotools_header_form_count": 13,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 24,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/grass-1001-2026-12-03.json"
     },
     {
       "category": "Hauling",
@@ -166,7 +171,8 @@
       "aniimotools_header_form_count": 11,
       "aniimotools_additional_not_yet_in_aniilog": 2,
       "aniimoverse_minus_aniimotools_visible_rows": 43,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json"
     },
     {
       "category": "Ice",
@@ -191,7 +197,8 @@
       "aniimotools_header_form_count": 16,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 6,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/ice-1005-2026-12-03.json"
     },
     {
       "category": "Leisure",
@@ -216,7 +223,8 @@
       "aniimotools_header_form_count": 7,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 29,
-      "row_level_crosswalk_status": "32/32 shared assignments match; 29 additional exact AniimoVerse rows (15 Lv3, 1 Lv2, 13 Lv1); row-level crosswalk verified"
+      "row_level_crosswalk_status": "32/32 shared assignments match; 29 additional exact AniimoVerse rows (15 Lv3, 1 Lv2, 13 Lv1); row-level crosswalk verified",
+      "canonical_json_path": "data/homeland/work-abilities/leisure-1102-2026-12-03.json"
     },
     {
       "category": "Light",
@@ -241,7 +249,8 @@
       "aniimotools_header_form_count": 9,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 2,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/light-1008-2026-12-03.json"
     },
     {
       "category": "Lightning",
@@ -266,7 +275,8 @@
       "aniimotools_header_form_count": 11,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 3,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/lightning-1004-2026-12-03.json"
     },
     {
       "category": "Perfumery",
@@ -291,7 +301,8 @@
       "aniimotools_header_form_count": 0,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 0,
-      "row_level_crosswalk_status": "2/2 exact species/form/level rows match; row-level crosswalk verified"
+      "row_level_crosswalk_status": "2/2 exact species/form/level rows match; row-level crosswalk verified",
+      "canonical_json_path": "data/homeland/work-abilities/perfumery-1103-2026-12-03.json"
     },
     {
       "category": "Water",
@@ -316,7 +327,8 @@
       "aniimotools_header_form_count": 15,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 16,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/water-1002-2026-12-03.json"
     },
     {
       "category": "Wind",
@@ -341,7 +353,8 @@
       "aniimotools_header_form_count": 8,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 23,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending",
+      "canonical_json_path": "data/homeland/work-abilities/wind-1006-2026-12-03.json"
     }
   ],
   "validation_notes": [
