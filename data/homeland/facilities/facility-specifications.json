@@ -170,6 +170,14 @@
               "total_cap": 40
             },
             {
+              "rv": 20,
+              "total_cap": 40
+            },
+            {
+              "rv": 21,
+              "total_cap": 40
+            },
+            {
               "rv": 22,
               "total_cap": 42
             }
@@ -183,7 +191,7 @@
         "docs/homeland/facilities/farmland/recipes.md",
         "docs/homeland/facilities/farmland/watering-timing.md"
       ],
-      "unresolved_or_qualification": "Crop plot system; Watering and weather rules are patch-sensitive. RV20/RV21 placement caps are not supplied."
+      "unresolved_or_qualification": "Crop plot system; placement caps RV20 and RV21 now source-reconciled. Watering and weather rules remain patch-sensitive."
     },
     {
       "facility_id": "mine",
@@ -462,8 +470,93 @@
           "status": "not_stated_in_current_source"
         },
         "placement_cap_schedule": {
-          "value": null,
-          "status": "not_stated"
+          "value": [
+            {
+              "rv": 2,
+              "total_cap": 3
+            },
+            {
+              "rv": 3,
+              "total_cap": 4
+            },
+            {
+              "rv": 4,
+              "total_cap": 5
+            },
+            {
+              "rv": 5,
+              "total_cap": 6
+            },
+            {
+              "rv": 6,
+              "total_cap": 7
+            },
+            {
+              "rv": 7,
+              "total_cap": 8
+            },
+            {
+              "rv": 8,
+              "total_cap": 9
+            },
+            {
+              "rv": 9,
+              "total_cap": 10
+            },
+            {
+              "rv": 10,
+              "total_cap": 11
+            },
+            {
+              "rv": 11,
+              "total_cap": 12
+            },
+            {
+              "rv": 12,
+              "total_cap": 13
+            },
+            {
+              "rv": 13,
+              "total_cap": 14
+            },
+            {
+              "rv": 14,
+              "total_cap": 15
+            },
+            {
+              "rv": 15,
+              "total_cap": 16
+            },
+            {
+              "rv": 16,
+              "total_cap": 17
+            },
+            {
+              "rv": 17,
+              "total_cap": 18
+            },
+            {
+              "rv": 18,
+              "total_cap": 19
+            },
+            {
+              "rv": 19,
+              "total_cap": 20
+            },
+            {
+              "rv": 20,
+              "total_cap": 21
+            },
+            {
+              "rv": 21,
+              "total_cap": 22
+            },
+            {
+              "rv": 22,
+              "total_cap": 21
+            }
+          ],
+          "status": "source_reported"
         }
       },
       "source_paths": [
@@ -473,7 +566,7 @@
         "docs/homeland/facilities/woodland/timing-environment.md",
         "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md"
       ],
-      "unresolved_or_qualification": "Maximum Level 6 at RV18; exact ability distribution is formula-specific. Work-slot count and E-mode are not stated in this focused record."
+      "unresolved_or_qualification": "Placement caps RV2–RV22 now source-reconciled. Maximum Level 6 at RV18; exact ability distribution remains formula-specific. Work-slot count and E-mode are not stated in this focused record."
     },
     {
       "facility_id": "carousel-mill",
