@@ -41,6 +41,11 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Last updated: **2026-12-03**.
 - Remaining foundation work: full formula ingestion, canonical item catalogue, dependency graph, unlock/worker/environment crosswalk, complete-cycle timing, economics, hauling/storage, client validation, patch impact and cross-domain integration.
 
+## Foundation completion programme
+
+- [Version-locked foundation completion roadmap](docs/governance/aniimo-foundation-completion-roadmap.md) — defines the current-playable-version target, eleven foundation exit gates, lifecycle states, patch regression loop and six programme phases.
+- [Machine-readable foundation progress register](data/progression/foundation-progress-register.json) — active phase, per-foundation status, known gaps and dependency-ordered priority queue. Overall percentage remains uncalibrated until denominators are stable.
+
 ## Foundation navigation
 
 - [01. Game & World](docs/foundations/01-game-world.md) — mapped; catalogues and records remain to be populated.
