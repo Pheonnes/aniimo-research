@@ -11,17 +11,17 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 225,
+    "canonical_items": 229,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 149,
-    "total_formulas": 163,
-    "total_input_edges": 304,
-    "total_output_edges": 163,
-    "normalized_downstream_formulas": 149,
+    "downstream_facility_formulas": 153,
+    "total_formulas": 167,
+    "total_input_edges": 308,
+    "total_output_edges": 167,
+    "normalized_downstream_formulas": 153,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 17,
     "bouncy_brew_keg_formulas": 20,
@@ -29,7 +29,8 @@
     "pickling_jar_formulas": 12,
     "jukebox_dryer_formulas": 14,
     "crafting_table_formulas": 32,
-    "blazing_stove_formulas": 21
+    "blazing_stove_formulas": 21,
+    "chimney_kiln_formulas": 4
   },
   "sources": [
     {
@@ -2148,6 +2149,54 @@
       "known_acquisition_routes": [],
       "aliases": [],
       "notes": []
+    },
+    {
+      "item_id": "item-coarse-sifted-ore",
+      "canonical_name": "Coarse-Sifted Ore",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Chimney Kiln"
+      ],
+      "aliases": [],
+      "notes": [
+        "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ]
+    },
+    {
+      "item_id": "item-sintered-ore-brick",
+      "canonical_name": "Sintered Ore Brick",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Chimney Kiln"
+      ],
+      "aliases": [],
+      "notes": [
+        "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ]
+    },
+    {
+      "item_id": "item-refined-ore",
+      "canonical_name": "Refined Ore",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Chimney Kiln"
+      ],
+      "aliases": [],
+      "notes": [
+        "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ]
+    },
+    {
+      "item_id": "item-microcrystalline-ore-plate",
+      "canonical_name": "Microcrystalline Ore Plate",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Chimney Kiln"
+      ],
+      "aliases": [],
+      "notes": [
+        "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ]
     }
   ],
   "resource_formula_links": [
@@ -5456,6 +5505,98 @@
       "source_path": "docs/homeland/facilities/blazing-stove.md",
       "source_section": "Complete current recipe catalogue; source reconciliation",
       "evidence_status": "source-transcribed; not live-client verified"
+    },
+    {
+      "formula_id": "chimney-kiln-coarse-sifted-ore",
+      "facility_id": "chimney-kiln",
+      "output_item_id": "item-coarse-sifted-ore",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 34,
+      "required_ability": "Fire",
+      "required_ability_level": 2,
+      "facility_level": 1,
+      "rv_unlock": 6,
+      "facility_tier": "Lv1 / RV6",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 27,
+        "at_120_percent_seconds": 22.5,
+        "timer_status": "source-reported/modelled; fixed across all four recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/chimney-kiln.md",
+      "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+    },
+    {
+      "formula_id": "chimney-kiln-sintered-ore-brick",
+      "facility_id": "chimney-kiln",
+      "output_item_id": "item-sintered-ore-brick",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 34,
+      "required_ability": "Fire",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 10,
+      "facility_tier": "Lv2 / RV10",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 27,
+        "at_120_percent_seconds": 22.5,
+        "timer_status": "source-reported/modelled; fixed across all four recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/chimney-kiln.md",
+      "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+    },
+    {
+      "formula_id": "chimney-kiln-refined-ore",
+      "facility_id": "chimney-kiln",
+      "output_item_id": "item-refined-ore",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 41,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 14,
+      "facility_tier": "Lv3 / RV14",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 27,
+        "at_120_percent_seconds": 22.5,
+        "timer_status": "source-reported/modelled; fixed across all four recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/chimney-kiln.md",
+      "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+    },
+    {
+      "formula_id": "chimney-kiln-microcrystalline-ore-plate",
+      "facility_id": "chimney-kiln",
+      "output_item_id": "item-microcrystalline-ore-plate",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 41,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 4,
+      "rv_unlock": 18,
+      "facility_tier": "Lv4 / RV18",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 27,
+        "at_120_percent_seconds": 22.5,
+        "timer_status": "source-reported/modelled; fixed across all four recipes"
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/chimney-kiln.md",
+      "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
     }
   ],
   "input_edges": [
@@ -7586,6 +7727,34 @@
       "quantity": 1,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_item_id": "item-mineral-sand",
+      "to_formula_id": "chimney-kiln-coarse-sifted-ore",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
+    },
+    {
+      "from_item_id": "item-coarse-sifted-ore",
+      "to_formula_id": "chimney-kiln-sintered-ore-brick",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
+    },
+    {
+      "from_item_id": "item-sintered-ore-brick",
+      "to_formula_id": "chimney-kiln-refined-ore",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
+    },
+    {
+      "from_item_id": "item-refined-ore",
+      "to_formula_id": "chimney-kiln-microcrystalline-ore-plate",
+      "quantity": 4,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
     }
   ],
   "output_edges": [
@@ -8729,6 +8898,34 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_formula_id": "chimney-kiln-coarse-sifted-ore",
+      "to_item_id": "item-coarse-sifted-ore",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
+    },
+    {
+      "from_formula_id": "chimney-kiln-sintered-ore-brick",
+      "to_item_id": "item-sintered-ore-brick",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
+    },
+    {
+      "from_formula_id": "chimney-kiln-refined-ore",
+      "to_item_id": "item-refined-ore",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
+    },
+    {
+      "from_formula_id": "chimney-kiln-microcrystalline-ore-plate",
+      "to_item_id": "item-microcrystalline-ore-plate",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/chimney-kiln.md"
     }
   ],
   "byproduct_rules": [
@@ -9099,6 +9296,9 @@
     "Claw Game Cooker: Sea Salt and Star acquisition/opportunity cost should be connected to canonical acquisition records before profitability calculations.",
     "Blazing Stove: Honey-Glazed Pumpkin Cup and Magic Pumpkin Cake tier conflict; AniimoTools lists Level 1 while AniimoPlay and Aniiland list Level 2. Level 2 retained provisionally.",
     "Blazing Stove: Strawberry Cream Puff sale value 5,650 was added from the facility source ledger; earlier canonical row had no sale value.",
-    "Blazing Stove: two Harvest Moon formulas remain archived and are excluded from the 21 active formulas; two Magical Wonder Night formulas remain seasonal."
+    "Blazing Stove: two Harvest Moon formulas remain archived and are excluded from the 21 active formulas; two Magical Wonder Night formulas remain seasonal.",
+    "Chimney Kiln: no Co-op Store sale prices are listed for the four ore outputs; treat them as RV progression materials, not coin-farming goods.",
+    "Chimney Kiln: Mineral Sand byproduct yield and Mine timing are source-modelled; current in-client yield and hauling throughput remain open.",
+    "Chimney Kiln: RV21/RV22 Microcrystalline Ore Plate demand has a four-source convergent scenario (460 and 1,320) and higher Aniiland/AniimoWiki outliers; preserve scenario alternatives until live RV panels confirm."
   ]
 }
