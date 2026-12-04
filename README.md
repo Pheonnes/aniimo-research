@@ -12,7 +12,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 - Added a preliminary weather-system report and structured weather-linked spawn assignments. Secondary-source research supports region-local weather, 24-hour forecasts in four-hour blocks, Rainy / Thunderstorm / Snowy and a Whisperwake Tempest condition; exact Wind-versus-Storm terminology remains unresolved.
 - Jabster Rainfall Form is listed at Wildwater Gorge under Rainy conditions by AniimoGuide and AniimoPlay. This supports a rain-linked spawn requirement; the separate Homeland Artisanship row remains distinct.
-- Prismana Flow is modelled separately from ordinary weather. Snowfield roster count conflict (five vs seven records) and the complete Prismana roster remain open.
+- Prismana Flow is modelled separately from ordinary weather. Snowfield roster discrepancy (six vs seven region-form assignments; five vs six distinct forms) and the complete Prismana roster remain open.
 - No live-client verification is claimed. TinyFish browser automation is blocked until its negative wallet balance is replenished.
 - Research: [Weather-system report](docs/systems/weather-system-and-weather-linked-forms-2026-12-03.md) · [Structured weather-linked spawn data](data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json).
 
