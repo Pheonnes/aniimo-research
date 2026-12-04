@@ -1,0 +1,78 @@
+{
+  "record_id": "APP-POLISHER-RATES-2026-12-04",
+  "evidence_class": "E3 published facility audit rates; E4 derived elapsed times",
+  "facility": "Dance Pad Polisher",
+  "ability": "Lightning",
+  "personality_bonus_pct": 0,
+  "empty_food_bowl_multiplier": 0.2,
+  "recipes": {
+    "growth_bud": {
+      "label": "Growth Bud",
+      "workload": 1200,
+      "required_ability_level": 1,
+      "input": "Potato ×23",
+      "output": "Growth Bud ×3",
+      "exp_per_batch": 3000,
+      "work_per_minute_by_lightning_level": [
+        60,
+        90,
+        120,
+        150
+      ],
+      "electric_seconds_at_100": 1200
+    },
+    "growth_flower": {
+      "label": "Growth Flower",
+      "workload": 3000,
+      "required_ability_level": 2,
+      "input": "Soybean ×16",
+      "output": "Growth Flower ×2",
+      "exp_per_batch": 10000,
+      "work_per_minute_by_lightning_level": [
+        45,
+        75,
+        105,
+        135
+      ],
+      "electric_seconds_at_100": 2400
+    },
+    "growth_fruit": {
+      "label": "Growth Fruit",
+      "workload": 5400,
+      "required_ability_level": 3,
+      "input": "Rose ×8",
+      "output": "Growth Fruit ×1",
+      "exp_per_batch": 25000,
+      "work_per_minute_by_lightning_level": [
+        30,
+        60,
+        90,
+        120
+      ],
+      "electric_seconds_at_100": 3600
+    }
+  },
+  "electric_max_supply_multiplier": 1.2,
+  "power_draw_by_facility_level": [
+    30,
+    60,
+    90
+  ],
+  "derivation": "staffed_seconds = workload / work_per_minute * 60; empty bowl divides work rate by 5; electric_seconds_at_120 = electric_seconds_at_100 / 1.2",
+  "exclusions": [
+    "crop growth and harvest",
+    "reclaiming and sowing",
+    "environment and tonic modifiers",
+    "hauling and output buffer collection",
+    "power interruptions",
+    "player assistance"
+  ],
+  "sources": [
+    {
+      "path": "docs/homeland/facilities/dance-pad-polisher.md",
+      "checked": "2026-11-19",
+      "snapshot": "2026-11-25"
+    }
+  ],
+  "warning": "Not controlled-client verified in this build. Do not infer full-cycle throughput from station processing time."
+}
