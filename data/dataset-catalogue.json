@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 53,
+    "data_json_file_count": 55,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -60,7 +60,7 @@
     "change_impact_audit": "Historical interpretation of a version/season transition."
   },
   "summary": {
-    "total_files": 54,
+    "total_files": 55,
     "domains": {
       "Aniimo forms": 14,
       "Aniimo roster": 2,
@@ -68,7 +68,7 @@
       "Aniimo traits": 1,
       "Database governance": 2,
       "Homeland": 1,
-      "Homeland facilities": 2,
+      "Homeland facilities": 3,
       "Homeland production": 1,
       "Homeland resources": 1,
       "Homeland RV progression": 1,
@@ -80,7 +80,7 @@
       "World systems": 1,
       "Version history": 1
     },
-    "formal_schema_mappings": 12,
+    "formal_schema_mappings": 13,
     "formal_validation_claims": 0
   },
   "datasets": [
@@ -441,6 +441,27 @@
       ],
       "notes": "stable facility identity and paths only; no numeric specifications",
       "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately"
+    },
+    {
+      "path": "data/homeland/facilities/facility-specifications.json",
+      "domain": "Homeland facilities",
+      "record_role": "canonical_facility_specifications",
+      "authority_status": "source_backed_normalized_partial_fields",
+      "primary_collection": "facilities",
+      "record_count": 29,
+      "primary_key": "facility_id",
+      "schema_path": "schemas/facility-specifications.schema.json",
+      "schema_validation_status": "mapped_validation_pending",
+      "provenance_status": "facility-level source paths recorded; field-level provenance status encoded per specification field; full source-row audit pending",
+      "downstream_consumers": [
+        "facility navigation and documentation lookup",
+        "Floot facility selector",
+        "production planner",
+        "RV unlock and infrastructure planner",
+        "staffing eligibility joins"
+      ],
+      "downstream_consumers_status": "known intended consumers; application wiring not yet confirmed",
+      "notes": "One normalized record per facility family. Recipe data, work-ability rosters, RV cost ledgers and calculated staffing remain separate linked datasets."
     },
     {
       "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
