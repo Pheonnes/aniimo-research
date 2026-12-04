@@ -66,9 +66,67 @@ def main() -> int:
     for collection in ["formulas", "input_edges", "output_edges", "resource_formula_links", "downstream_consumer_edges"]:
         require(all(row.get("source_path") for row in graph.get(collection, [])),
                 f"Production graph {collection} has records without source_path.")
-    # Item identity rows currently rely on the graph's shared source scope and
-    # aliases; per-item lineage remains a documented follow-up, not a pass claim.
-    item_count = len(graph.get("items", []))
+    # Item-level lineage: each canonical item must link to its source-native row,
+    # normalized formula output, or source-native byproduct field.
+    source_catalogue = load("data/homeland/resources/resource-production-source-catalogue.json")
+    source_rows = {}
+    source_metadata = {}
+    for source in source_catalogue.get("sources", []):
+        facility_key = source["facility"].lower()
+        if source.get("path", "").endswith(("recipes.md", "outputs.md")) or "lifecycle" in source.get("path", ""):
+            source_metadata.setdefault(facility_key, source)
+    for facility, group in source_catalogue.get("catalogue", {}).items():
+        for row in group.get("records", []):
+            source_id = row.get("formula_id") or row.get("output_id")
+            source_rows[(facility, source_id)] = row
+    formula_by_id = {row["formula_id"]: row for row in graph.get("formulas", [])}
+    resource_links = {(row["facility_id"], row["source_record_id"], row["output_item_id"]): row
+                      for row in graph.get("resource_formula_links", [])}
+    item_rows = graph.get("items", [])
+    require(len(item_rows) == 240, "Production graph item count changed from 240.")
+    require(all(row.get("source_refs") for row in item_rows),
+            "One or more canonical production items have no item-level source_refs.")
+    for item in item_rows:
+        for ref in item.get("source_refs", []):
+            relation = ref.get("relationship")
+            if relation == "formula_output":
+                formula = formula_by_id.get(ref.get("source_record_id"))
+                require(bool(formula and formula.get("output_item_id") == item["item_id"]
+                             and formula.get("source_path") == ref.get("source_path")
+                             and formula.get("source_section") == ref.get("source_section")),
+                        f"Item lineage formula reference does not resolve for {item['item_id']}.")
+            elif relation == "resource_output":
+                key = (ref.get("source_facility_id"), ref.get("source_record_id"), item["item_id"])
+                link = resource_links.get(key)
+                row = source_rows.get((ref.get("source_facility_id"), ref.get("source_record_id")))
+                meta = source_metadata.get(ref.get("source_facility_id"))
+                require(bool(link and row and meta
+                             and ref.get("source_dataset_path") == "data/homeland/resources/resource-production-source-catalogue.json"
+                             and ref.get("source_path") == meta.get("path")
+                             and ref.get("source_url") == meta.get("source_url")
+                             and ref.get("source_snapshot") == meta.get("source_snapshot")
+                             and ref.get("source_field") in ("output", "output_id")),
+                        f"Item lineage resource-row reference does not resolve for {item['item_id']}.")
+            elif relation == "byproduct":
+                row = source_rows.get((ref.get("source_facility_id"), ref.get("source_record_id")))
+                meta = source_metadata.get(ref.get("source_facility_id"))
+                field = ref.get("source_field")
+                expected_item = {"mineral_sand_byproduct": "item-mineral-sand",
+                                 "wood_block_byproduct": "item-wood-block"}.get(field)
+                require(bool(row and meta and expected_item == item["item_id"]
+                             and row.get(field) not in (None, 0)
+                             and ref.get("source_path") == meta.get("path")
+                             and ref.get("source_url") == meta.get("source_url")
+                             and ref.get("source_snapshot") == meta.get("source_snapshot")),
+                        f"Item lineage byproduct reference does not resolve for {item['item_id']}.")
+            else:
+                require(False, f"Unknown item lineage relationship for {item['item_id']}: {relation!r}.")
+    item_count = len(item_rows)
+    item_ref_count = sum(len(row.get("source_refs", [])) for row in item_rows)
+    require(graph.get("summary", {}).get("items_with_source_lineage") == item_count,
+            "Production graph item lineage summary does not match item records.")
+    require(graph.get("summary", {}).get("item_source_reference_links") == item_ref_count,
+            "Production graph item source-reference count does not match item records.")
 
     rv = load("data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json")
     require(len(rv.get("levels", [])) == 22, "RV cost ledger should cover RV1-RV22.")
@@ -93,15 +151,15 @@ def main() -> int:
     print(f"Record-level provenance checked: {len(forms)} Aniimo forms, {len(skills)} skills, {len(traits)} traits, "
           f"{len(weather.get('spawn_assignments', []))} weather spawns and {len(weather.get('prismana_assignments', []))} Prismana assignments.")
     print(f"File-level source metadata checked: 585 work-ability assignments, 22 RV costs, 23 quest rewards and 21 RV baseline rows.")
-    print(f"Facility source paths/field statuses checked: {len(facilities)}. Production formula/edge source paths checked; "
-          f"{item_count} item identities still need item-level lineage review.")
+    print(f"Facility source paths/field statuses checked: {len(facilities)}. Production formula/edge paths checked; "
+          f"{item_count} item identities and {item_ref_count} item-source links checked.")
     if failures:
         print("\nPROVENANCE FAILURES:")
         for failure in failures:
             print(f"- {failure}")
         return 1
     print("Required provenance fields and declared source paths passed for the audited core datasets.")
-    print("This is a metadata-presence audit, not a source-accuracy or full field-attribution audit.")
+    print("This is a metadata-presence and declared-link audit, not a source-accuracy or full field-attribution audit.")
     return 0
 
 
