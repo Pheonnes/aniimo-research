@@ -37,6 +37,8 @@ GitHub is the canonical home for structured records, schemas and validation code
 - Added a database architecture and placement standard covering record authority, lifecycle, IDs, relationships, schema rules, domain ownership and migration safeguards.
 - Reworked the active optimization plan into six database workstreams with acceptance criteria.
 - Rebuilt the `data/` entry page and governance index around the architecture.
+- Simplified the Aniimo structured-data landing page so canonical catalogues are separated from detailed source-capture navigation.
+- Rewrote the Homeland data-model guide around lookup contracts, stable IDs, record boundaries and relationship paths.
 - Added an external-source crosswalk landing page and updated Homeland navigation.
 
 ### 2. Dataset inventory and schema coverage
