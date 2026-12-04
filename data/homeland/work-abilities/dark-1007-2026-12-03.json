@@ -281,8 +281,72 @@
       "3": 18,
       "4": 7
     },
-    "row_level_crosswalk_status": "PENDING",
-    "aniimoverse_minus_aniimotools_visible_rows": 12
+    "row_level_crosswalk_status": "COMPLETE_38_OF_38_MATCH",
+    "aniimoverse_minus_aniimotools_visible_rows": 12,
+    "exact_matches": 38,
+    "aniimoverse_only_rows": 12,
+    "aniimoverse_only_assignments": [
+      {
+        "species": "Ignitis",
+        "form": "Forest",
+        "level": 3
+      },
+      {
+        "species": "Ignitis",
+        "form": "Highland Form",
+        "level": 3
+      },
+      {
+        "species": "Pawney",
+        "form": "Snowfield",
+        "level": 3
+      },
+      {
+        "species": "Pawney",
+        "form": "Timberline Form",
+        "level": 3
+      },
+      {
+        "species": "Rookey",
+        "form": "Snowfield",
+        "level": 3
+      },
+      {
+        "species": "Rookey",
+        "form": "Timberline Form",
+        "level": 3
+      },
+      {
+        "species": "Stellarys",
+        "form": "Rainfall Form",
+        "level": 3
+      },
+      {
+        "species": "Hexxin",
+        "form": "Mountain",
+        "level": 2
+      },
+      {
+        "species": "Helmut",
+        "form": "Snowfield",
+        "level": 1
+      },
+      {
+        "species": "Helmut",
+        "form": "Timberline Form",
+        "level": 1
+      },
+      {
+        "species": "Wisptis",
+        "form": "Forest",
+        "level": 1
+      },
+      {
+        "species": "Wisptis",
+        "form": "Highland Form",
+        "level": 1
+      }
+    ]
   },
   "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
   "verification": {
@@ -290,8 +354,8 @@
     "expected_page_rows": 50,
     "level_badges_sum": 50,
     "page_arithmetic_verified": true,
-    "cross_source_row_join": false,
+    "cross_source_row_join": true,
     "live_client_verified": false,
-    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_JOIN_COMPLETE_38_OF_38_WITH_12_ADDITIONAL_EXACT_FORMS; NOT_CLIENT_VERIFIED"
   }
 }
