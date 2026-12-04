@@ -6,7 +6,8 @@
     "url": "https://www.aniimoverse.com/homeland/work-abilities/artisanship-1101",
     "captured_at": "2026-12-03",
     "capture_method": "TinyFish complete page extraction",
-    "page_update_date": null
+    "page_update_date": null,
+    "tinyfish_run_id": "0e7e205f-fcf9-43a2-b2cb-2b11a733ec8c"
   },
   "counting_unit": "exact species-form rows",
   "total_rows": 56,
