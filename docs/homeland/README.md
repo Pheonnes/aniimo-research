@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Normalized source-native resource production catalogue — 59 rows across Farmland, Mine, Well and Woodland](resources/resource-production-catalogue.md)
+
 - [Source-native manifests](foundations/primary-resource-systems-source-native-manifests-2026-12-02.md)
 - [AniimoPlay recipe-index crosswalk](foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md)
 - [Source-row gap localization and ingestion status](foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md)
