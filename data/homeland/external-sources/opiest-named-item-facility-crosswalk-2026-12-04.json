@@ -1,0 +1,502 @@
+{
+  "snapshot_date": "2026-12-04",
+  "source": "OPIEST public calculator page and companion guide",
+  "method": "Exact normalized display-name match only; no fuzzy matching; formula controls excluded from item identities.",
+  "named_item_examples": [
+    {
+      "opiest_name": "Cranberry Chocolate",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-cranberry-chocolate",
+      "item_type": "processed_good",
+      "notes": []
+    },
+    {
+      "opiest_name": "Berry Chocolate Coconut Pudding",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-berry-chocolate-coconut-pudding",
+      "item_type": "processed_good",
+      "notes": []
+    },
+    {
+      "opiest_name": "Cocoa Sweet Cone",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-cocoa-sweet-cone",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Pearl Face Cream",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-pearl-face-cream",
+      "item_type": "processed_good",
+      "notes": []
+    },
+    {
+      "opiest_name": "Cocoa Spread",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-cocoa-spread",
+      "item_type": "processed_good",
+      "notes": []
+    },
+    {
+      "opiest_name": "Malt Sugar",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-malt-sugar",
+      "item_type": "processed_good",
+      "notes": []
+    },
+    {
+      "opiest_name": "Flour",
+      "match_status": "no_exact_item_identity_match",
+      "item_id": null,
+      "item_type": null,
+      "notes": []
+    },
+    {
+      "opiest_name": "Sweet Cone",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-sweet-cone",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Maple Syrup",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-maple-syrup",
+      "item_type": "woodland_product",
+      "notes": []
+    },
+    {
+      "opiest_name": "Gold-Speck Cap",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-gold-speck-cap",
+      "item_type": "raw_material",
+      "notes": []
+    },
+    {
+      "opiest_name": "Natural Mineral Spring",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-natural-mineral-spring",
+      "item_type": "water",
+      "notes": []
+    },
+    {
+      "opiest_name": "Snowmelt Cold Spring",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-snowmelt-cold-spring",
+      "item_type": "water",
+      "notes": []
+    },
+    {
+      "opiest_name": "Deep Rock Spring Water",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-deep-rock-spring-water",
+      "item_type": "water",
+      "notes": []
+    },
+    {
+      "opiest_name": "Sea Salt",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-sea-salt",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Aromathyst",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-aromathyst",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Wool",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-wool",
+      "item_type": "resource",
+      "notes": []
+    },
+    {
+      "opiest_name": "Petals",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-petals",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Star",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-star",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Scales",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-scales",
+      "item_type": "raw_or_processed_input",
+      "notes": []
+    },
+    {
+      "opiest_name": "Wood Block",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-wood-block",
+      "item_type": "byproduct",
+      "notes": [
+        "Co-output of the primary harvest; not a separate timed production job."
+      ]
+    },
+    {
+      "opiest_name": "Mineral Sand",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-mineral-sand",
+      "item_type": "byproduct",
+      "notes": [
+        "Co-output of the primary harvest; not a separate timed production job."
+      ]
+    },
+    {
+      "opiest_name": "Growth Bud",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-growth-bud",
+      "item_type": "aniimo_exp_consumable",
+      "notes": [
+        "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ]
+    },
+    {
+      "opiest_name": "Growth Flower",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-growth-flower",
+      "item_type": "aniimo_exp_consumable",
+      "notes": [
+        "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ]
+    },
+    {
+      "opiest_name": "Growth Fruit",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-growth-fruit",
+      "item_type": "aniimo_exp_consumable",
+      "notes": [
+        "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ]
+    },
+    {
+      "opiest_name": "Aniipod",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-aniipod",
+      "item_type": "capture_device",
+      "notes": [
+        "Capture utility item; no Co-op Store sale value listed."
+      ]
+    },
+    {
+      "opiest_name": "Aniipod Pro",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-aniipod-pro",
+      "item_type": "capture_device",
+      "notes": [
+        "Capture utility item; no Co-op Store sale value listed."
+      ]
+    },
+    {
+      "opiest_name": "Aniipod Mega",
+      "match_status": "exact_canonical_name_match",
+      "item_id": "item-aniipod-mega",
+      "item_type": "capture_device",
+      "notes": [
+        "Capture utility item; no Co-op Store sale value listed."
+      ]
+    }
+  ],
+  "facility_crosswalk": [
+    {
+      "opiest_facility": "Farmland",
+      "canonical_id": "farmland",
+      "rv_unlock": 1,
+      "ability": null,
+      "trait": null,
+      "cap_schedule": [
+        {
+          "rv": 1,
+          "total_cap": 4
+        },
+        {
+          "rv": 2,
+          "total_cap": 6
+        },
+        {
+          "rv": 3,
+          "total_cap": 8
+        },
+        {
+          "rv": 4,
+          "total_cap": 10
+        },
+        {
+          "rv": 5,
+          "total_cap": 12
+        },
+        {
+          "rv": 6,
+          "total_cap": 14
+        },
+        {
+          "rv": 7,
+          "total_cap": 16
+        },
+        {
+          "rv": 8,
+          "total_cap": 18
+        },
+        {
+          "rv": 9,
+          "total_cap": 20
+        },
+        {
+          "rv": 10,
+          "total_cap": 22
+        },
+        {
+          "rv": 11,
+          "total_cap": 24
+        },
+        {
+          "rv": 12,
+          "total_cap": 26
+        },
+        {
+          "rv": 13,
+          "total_cap": 28
+        },
+        {
+          "rv": 14,
+          "total_cap": 30
+        },
+        {
+          "rv": 15,
+          "total_cap": 32
+        },
+        {
+          "rv": 16,
+          "total_cap": 34
+        },
+        {
+          "rv": 17,
+          "total_cap": 36
+        },
+        {
+          "rv": 18,
+          "total_cap": 38
+        },
+        {
+          "rv": 19,
+          "total_cap": 40
+        },
+        {
+          "rv": 22,
+          "total_cap": 42
+        }
+      ],
+      "cap_status": "source_reported"
+    },
+    {
+      "opiest_facility": "Woodland",
+      "canonical_id": "woodland",
+      "rv_unlock": 2,
+      "ability": [
+        {
+          "ability": "Grass",
+          "minimum_level": null
+        },
+        {
+          "ability": "Water",
+          "minimum_level": null
+        },
+        {
+          "ability": "Earth",
+          "minimum_level": null
+        },
+        {
+          "ability": "Dark",
+          "minimum_level": null
+        }
+      ],
+      "trait": null,
+      "cap_schedule": null,
+      "cap_status": "not_stated"
+    },
+    {
+      "opiest_facility": "Well",
+      "canonical_id": "well",
+      "rv_unlock": 4,
+      "ability": [
+        {
+          "ability": "Water",
+          "minimum_level": 1
+        }
+      ],
+      "trait": {
+        "name": "Faithful",
+        "multiplier": 1.2
+      },
+      "cap_schedule": null,
+      "cap_status": "not_stated"
+    },
+    {
+      "opiest_facility": "Mine",
+      "canonical_id": "mine",
+      "rv_unlock": 3,
+      "ability": [
+        {
+          "ability": "Earth",
+          "minimum_level": 1
+        }
+      ],
+      "trait": {
+        "name": "Playful",
+        "multiplier": 1.2
+      },
+      "cap_schedule": null,
+      "cap_status": "not_stated"
+    },
+    {
+      "opiest_facility": "Tidewhisper Sandcastle",
+      "canonical_id": "tidewhisper-sandcastle",
+      "rv_unlock": 5,
+      "ability": [
+        {
+          "ability": "Leisure",
+          "minimum_level": 1
+        }
+      ],
+      "trait": {
+        "name": "Judicious",
+        "multiplier": 1.2
+      },
+      "cap_schedule": [
+        {
+          "rv": 5,
+          "total_cap": 1
+        },
+        {
+          "rv": 14,
+          "total_cap": 2
+        }
+      ],
+      "cap_status": "source_reported"
+    },
+    {
+      "opiest_facility": "Dewy House",
+      "canonical_id": "dewy-house",
+      "rv_unlock": 6,
+      "ability": [
+        {
+          "ability": "Leisure",
+          "minimum_level": 2
+        }
+      ],
+      "trait": {
+        "name": "Instinctive",
+        "multiplier": 1.2
+      },
+      "cap_schedule": [
+        {
+          "rv": 6,
+          "total_cap": 1
+        },
+        {
+          "rv": 17,
+          "total_cap": 2
+        }
+      ],
+      "cap_status": "source_reported"
+    },
+    {
+      "opiest_facility": "Nimbus Bed",
+      "canonical_id": "nimbus-bed",
+      "rv_unlock": 10,
+      "ability": [
+        {
+          "ability": "Leisure",
+          "minimum_level": 2
+        }
+      ],
+      "trait": {
+        "name": "Judicious",
+        "multiplier": 1.2
+      },
+      "cap_schedule": [
+        {
+          "rv": 10,
+          "total_cap": 1
+        },
+        {
+          "rv": 16,
+          "total_cap": 2
+        }
+      ],
+      "cap_status": "source_reported"
+    },
+    {
+      "opiest_facility": "Starfall Hammock",
+      "canonical_id": "starfall-hammock",
+      "rv_unlock": 12,
+      "ability": [
+        {
+          "ability": "Leisure",
+          "minimum_level": 3
+        }
+      ],
+      "trait": {
+        "name": "Faithful",
+        "multiplier": 1.2
+      },
+      "cap_schedule": [
+        {
+          "rv": 12,
+          "total_cap": 1
+        },
+        {
+          "rv": 18,
+          "total_cap": 2
+        }
+      ],
+      "cap_status": "source_reported"
+    },
+    {
+      "opiest_facility": "Floral Windmill",
+      "canonical_id": "floral-windmill",
+      "rv_unlock": 18,
+      "ability": [
+        {
+          "ability": "Leisure",
+          "minimum_level": 3
+        }
+      ],
+      "trait": {
+        "name": "Nimble",
+        "multiplier": 1.2
+      },
+      "cap_schedule": [
+        {
+          "rv": 18,
+          "total_cap": 1
+        }
+      ],
+      "cap_status": "source_reported"
+    }
+  ],
+  "counts": {
+    "named_item_examples": 27,
+    "exact_item_matches": 26,
+    "named_facilities": 9,
+    "canonical_facility_matches": 9,
+    "facility_caps_in_canonical": 6
+  },
+  "caveats": [
+    "Sample only; not a full extraction of OPIEST's 220+ items.",
+    "Quick Formula labels are variants/unlocks, not item identities.",
+    "OPIEST values remain external claims until reconciled."
+  ]
+}
