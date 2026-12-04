@@ -49,3 +49,5 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 
 - [Official Wiki base-form details 041–050](forms/official-wiki-base-form-details-041-050.json) — direct records for Ignitis through Popota.
 - [Cross-source audit 041–050](forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json) — paired verification; preserves Blazen base-attack discrepancy.
+
+- [Paired source audit summary 001–050](forms/cross-source-audit-summary-001-050.json) — aggregate coverage, 50 paired pages and six unresolved conflict groups.
