@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/weather-spawn-assignments.schema.json",
+  "title": "Weather-Linked Spawn and Prismana Assignments",
+  "type": "object",
+  "required": [
+    "weather_labels",
+    "spawn_assignments",
+    "prismana_assignments",
+    "sources",
+    "unresolved"
+  ],
+  "properties": {
+    "weather_labels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "spawn_assignments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "region",
+          "species",
+          "form",
+          "weather_labels"
+        ],
+        "properties": {
+          "region": {
+            "type": "string"
+          },
+          "species": {
+            "type": "string"
+          },
+          "form": {
+            "type": "string"
+          },
+          "weather_labels": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "verification_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "prismana_assignments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "region",
+          "species",
+          "form",
+          "phenomenon"
+        ],
+        "properties": {
+          "region": {
+            "type": "string"
+          },
+          "species": {
+            "type": "string"
+          },
+          "form": {
+            "type": "string"
+          },
+          "phenomenon": {
+            "type": "string"
+          },
+          "verification_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "issue"
+        ],
+        "properties": {
+          "issue": {
+            "type": "string"
+          },
+          "details": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "game_data_build": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "type": "string"
+    },
+    "research_date": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}
