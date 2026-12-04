@@ -62,8 +62,8 @@ All nine named OPIEST facility families have canonical facility identities in th
 |---|---|---:|---|---|
 | Farmland | farmland | 1 | Unknown / not specified | 22 entries (RV1–RV22) |
 | Woodland | woodland | 2 | Unknown / not specified | 21 entries (RV2–RV22) |
-| Well | well | 4 | Faithful | Not captured |
-| Mine | mine | 3 | Playful | Not captured |
+| Well | well | 4 | Faithful | 19 entries (RV4–RV22) |
+| Mine | mine | 3 | Playful | 20 entries (RV3–RV22) |
 | Tidewhisper Sandcastle | tidewhisper-sandcastle | 5 | Judicious | 2 entries |
 | Dewy House | dewy-house | 6 | Instinctive | 2 entries |
 | Nimbus Bed | nimbus-bed | 10 | Judicious | 2 entries |
@@ -74,8 +74,8 @@ All nine named OPIEST facility families have canonical facility identities in th
 
 - Farmland placement caps are now reconciled through RV22: RV19 = 40, RV20 = 40, RV21 = 40 and RV22 = 42. RV20/RV21 values are supported by the Aniiland RV1–RV22 progression table and cross-checked against the RV20 database page.
 - Woodland placement caps are now reconciled: RV19 = 20, RV20 = 20, RV21 = 20 and RV22 = 21. The full RV2–RV22 schedule is in the canonical facility specification, supported by the Aniiland progression table and cross-checked against the RV20 database page.
-- Mine's canonical specification has Earth Lv.1 eligibility and Playful ×1.2; OPIEST reports Playful and a 10-Mine cap at RV19+. The trait aligns at the named level; the cap is not present in the canonical spec.
-- Well's canonical specification has Water Lv.1 eligibility and Faithful ×1.2; OPIEST reports Faithful and a fourth Well at RV19. Trait aligns; cap schedule is not present in the canonical spec.
+- Mine's canonical specification has Earth Lv.1 eligibility and Playful ×1.2; its cap schedule is now populated from the RV progression table: 2 at RV3, then +1 every two RV levels to 10 at RV19.
+- Well's canonical specification has Water Lv.1 eligibility and Faithful ×1.2; its cap schedule is now populated from the RV progression table: 1 at RV4, 2 at RV8, 3 at RV14 and 4 at RV19.
 - Tidewhisper Sandcastle, Dewy House, Nimbus Bed, Starfall Hammock and Floral Windmill exist as canonical facility IDs and already have populated cap schedules (2, 2, 2, 2 and 1 transition rows respectively). These schedules align with the OPIEST-reported cap gates in the current crosswalk.
 - OPIEST describes Farmland/Woodland as fixed climate/yield-based and gathering stations as workload-speed-based. Preserve this distinction when comparing resource formula timers with work-ability workload calculations.
 
@@ -89,7 +89,7 @@ The canonical graph contains an exact `item-cranberry-chocolate` identity. This 
 
 - Exact named item examples: 26/27 exact matches.
 - Named OPIEST facilities: 9/9 canonical facility identities.
-- Canonical facility cap schedules: 7/9 populated for these nine families (Farmland, Woodland, Tidewhisper Sandcastle, Dewy House, Nimbus Bed, Starfall Hammock and Floral Windmill). Well and Mine remain unstated.
+- Canonical facility cap schedules: 9/9 populated for these nine families.
 - This does not establish full catalogue coverage; it only establishes that the public examples largely refer to identities already present in the structured database.
 
 ## 5. Next actions
@@ -102,4 +102,7 @@ The canonical graph contains an exact `item-cranberry-chocolate` identity. This 
 
 
 ## Facility-cap reconciliation update (2026-12-04)
-The RV20/RV21 gaps for Farmland and Woodland have been resolved. Canonical schedules now include Farmland RV20 = 40, RV21 = 40, RV22 = 42 and Woodland RV20 = 20, RV21 = 20, RV22 = 21. Sources: https://aniiland.wintira.win/field-library/facility-unlocks and https://aniimo.th.gl/db/rv_levels/rv_level_20. Well and Mine remain the only two of these nine named OPIEST facilities without canonical placement-cap schedules.
+The RV20/RV21 gaps for Farmland and Woodland have been resolved. Canonical schedules now include Farmland RV20 = 40, RV21 = 40, RV22 = 42 and Woodland RV20 = 20, RV21 = 20, RV22 = 21. Sources: https://aniiland.wintira.win/field-library/facility-unlocks and https://aniimo.th.gl/db/rv_levels/rv_level_20. All nine named OPIEST facility families now have populated canonical placement-cap schedules.
+
+
+Additional cap evidence: AniimoTools' in-game snapshots (checked 27 Nov 2026) list the Well placement increases at RV4/8/14/19 and Mine increases at RV3/5/7/9/11/13/15/17/19. Sources: https://aniimotools.dev/systems/homeland/stations/well/ and https://aniimotools.dev/systems/homeland/stations/mine/. RV19 and RV20 database pages independently confirm the terminal caps of 4 Wells and 10 Mines.
