@@ -69,7 +69,7 @@ The register maps **55 file-to-schema relationships** to the existing schemas. T
 ## Remaining work
 
 1. Complete per-field provenance coverage and source authority mapping for each structured dataset.
-2. Declare exact downstream consumers and stable foreign-key joins, distinguishing existing use from intended future use.
+2. Maintain explicit consumer declarations and distinguish current runtime wiring from planned consumers. Expand stable foreign-key and semantic joins beyond the automated checks already in place.
 3. Keep all 55 schema mappings synchronized as records evolve; expand cross-record foreign-key and semantic validation beyond structural JSON Schema checks.
 4. Normalize facility specifications as a separate layer linked to the 29-facility navigation registry.
 5. Add automated checks for record IDs, duplicate keys, broken references, schema conformance and stale generated counts.
@@ -87,3 +87,19 @@ The CI pipeline now runs `scripts/validate_data_integrity.py` after schema valid
 The corrected run passed **141 integrity checks**, including applicable record-count comparisons, unique primary-key checks, exact facility-navigation/specification ID parity, and production-graph item/formula/facility references. Resource-native formula identifiers intentionally remain separate from normalized graph formula identifiers; only their item and facility joins are checked across those layers.
 
 These checks are now automated in GitHub Actions. They do not yet establish complete field-level provenance or consumer wiring.
+
+
+## Floot runtime and consumer mapping — 2026-12-04
+
+Every one of the 55 datasets now has a declared downstream-consumer relationship or an explicit no-direct-consumer designation, plus a separate runtime classification. Current distribution:
+
+| Runtime classification | Datasets | Meaning |
+|---|---:|---|
+| Live runtime feed | 2 | Currently fetched by the Aniimo Optimization Companion |
+| Planned runtime feed | 13 | Intended application/search/calculator inputs, not yet all wired |
+| Reference only | 32 | Source captures, reconciliation, support and documentation reference |
+| Project operations only | 5 | Governance, research monitoring and version history |
+| Test capture only | 3 | Controlled trial register, capture contract and blank template |
+| **Total** | **55** | |
+
+The two live feeds are the RV staffing baseline and RV ability-demand crosswalk. The other classifications do not imply that Floot currently loads those datasets. The runtime summary and consumer declaration count are machine-checked against the individual catalogue entries in CI.
