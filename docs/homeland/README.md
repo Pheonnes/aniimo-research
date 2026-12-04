@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Phonolfactory Table — full 16-recipe catalogue](resources/phonolfactory-full-catalogue-2026-12-04.md)
+
 - [Completion of all 40 named downstream consumer links](resources/downstream-consumer-coverage-complete-2026-12-04.md)
 
 - [Rice, drying, perfumery and crafting dependency expansion](resources/rice-drying-perfumery-crafting-expansion-2026-12-04.md)
