@@ -66,7 +66,8 @@
           "seed_cost": "Free",
           "sale_price_per_unit": 1,
           "source_model_gross_per_hour": 100,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "potato",
@@ -83,11 +84,12 @@
           "seed_cost": 1,
           "sale_price_per_unit": 8,
           "source_model_gross_per_hour": 113,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-wheat",
-          "output": "Quick Wheat",
+          "output": "Wheat",
           "facility_level": 2,
           "rv_unlock": 3,
           "growth_and_environment": "20m",
@@ -99,7 +101,8 @@
           "seed_cost": "Free",
           "sale_price_per_unit": 1,
           "source_model_gross_per_hour": 168,
-          "additional_gate_or_note": "Ecological Module Lv1"
+          "additional_gate_or_note": "Ecological Module Lv1",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "rice",
@@ -116,7 +119,8 @@
           "seed_cost": 12,
           "sale_price_per_unit": 10,
           "source_model_gross_per_hour": 336,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "soybean",
@@ -132,7 +136,8 @@
           "seed_cost": 12,
           "sale_price_per_unit": 11,
           "source_model_gross_per_hour": 328,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "cotton",
@@ -148,7 +153,8 @@
           "seed_cost": 21,
           "sale_price_per_unit": 44,
           "source_model_gross_per_hour": 574,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "rose",
@@ -164,11 +170,12 @@
           "seed_cost": 21,
           "sale_price_per_unit": 39,
           "source_model_gross_per_hour": 582,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-potato",
-          "output": "Quick Potato",
+          "output": "Potato",
           "facility_level": 4,
           "rv_unlock": 8,
           "growth_and_environment": "40m",
@@ -181,7 +188,8 @@
           "seed_cost": 1,
           "sale_price_per_unit": 8,
           "source_model_gross_per_hour": 734,
-          "additional_gate_or_note": "Ecological Module Lv3"
+          "additional_gate_or_note": "Ecological Module Lv3",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "lavender",
@@ -198,7 +206,8 @@
           "seed_cost": 32,
           "sale_price_per_unit": 69,
           "source_model_gross_per_hour": 902,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "strawberry",
@@ -214,7 +223,8 @@
           "seed_cost": 32,
           "sale_price_per_unit": 61,
           "source_model_gross_per_hour": 912,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "sugarcane",
@@ -231,7 +241,8 @@
           "seed_cost": 32,
           "sale_price_per_unit": 81,
           "source_model_gross_per_hour": 908,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "ginseng",
@@ -248,7 +259,8 @@
           "seed_cost": 56,
           "sale_price_per_unit": 280,
           "source_model_gross_per_hour": 1568,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "grapes",
@@ -264,7 +276,8 @@
           "seed_cost": 56,
           "sale_price_per_unit": 93,
           "source_model_gross_per_hour": 1562,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "premium-wheat",
@@ -281,11 +294,12 @@
           "seed_cost": "Free",
           "sale_price_per_unit": 52,
           "source_model_gross_per_hour": 1560,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "premium"
         },
         {
           "formula_id": "quick-rice",
-          "output": "Quick Rice",
+          "output": "Rice",
           "facility_level": 6,
           "rv_unlock": 12,
           "growth_and_environment": "40m",
@@ -298,7 +312,8 @@
           "seed_cost": 12,
           "sale_price_per_unit": 10,
           "source_model_gross_per_hour": 1556,
-          "additional_gate_or_note": "Ecological Module Lv5"
+          "additional_gate_or_note": "Ecological Module Lv5",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "agave",
@@ -314,7 +329,8 @@
           "seed_cost": 97,
           "sale_price_per_unit": 240,
           "source_model_gross_per_hour": 2686,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "cranberry",
@@ -330,11 +346,12 @@
           "seed_cost": 97,
           "sale_price_per_unit": 210,
           "source_model_gross_per_hour": 2746,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-strawberry",
-          "output": "Quick Strawberry",
+          "output": "Strawberry",
           "facility_level": 7,
           "rv_unlock": 17,
           "growth_and_environment": "40m; Cool",
@@ -346,7 +363,8 @@
           "seed_cost": 32,
           "sale_price_per_unit": 61,
           "source_model_gross_per_hour": 3108,
-          "additional_gate_or_note": "Ecological Module Lv7"
+          "additional_gate_or_note": "Ecological Module Lv7",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "premium-potato",
@@ -363,11 +381,12 @@
           "seed_cost": 1,
           "sale_price_per_unit": 386,
           "source_model_gross_per_hour": 6173,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "premium"
         },
         {
           "formula_id": "quick-agave",
-          "output": "Quick Agave",
+          "output": "Agave",
           "facility_level": 8,
           "rv_unlock": 21,
           "growth_and_environment": "30m; Scorching",
@@ -379,7 +398,8 @@
           "seed_cost": 97,
           "sale_price_per_unit": 240,
           "source_model_gross_per_hour": 6141,
-          "additional_gate_or_note": "Ecological Module Lv9"
+          "additional_gate_or_note": "Ecological Module Lv9",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "sorghum",
@@ -396,7 +416,8 @@
           "seed_cost": 165,
           "sale_price_per_unit": 248,
           "source_model_gross_per_hour": 6173,
-          "additional_gate_or_note": null
+          "additional_gate_or_note": null,
+          "formula_variant": "standard"
         },
         {
           "formula_id": "magic-pumpkin",
@@ -412,7 +433,8 @@
           "seed_cost": null,
           "sale_price_per_unit": 61,
           "source_model_gross_per_hour": 1301,
-          "additional_gate_or_note": "Seasonal formula; quest note"
+          "additional_gate_or_note": "Seasonal formula; quest note",
+          "formula_variant": "seasonal"
         },
         {
           "formula_id": "memory-lanternfruit",
@@ -428,7 +450,8 @@
           "seed_cost": null,
           "sale_price_per_unit": 61,
           "source_model_gross_per_hour": 1301,
-          "additional_gate_or_note": "Seasonal formula; quest note"
+          "additional_gate_or_note": "Seasonal formula; quest note",
+          "formula_variant": "seasonal"
         },
         {
           "formula_id": "moondew-radish",
@@ -445,7 +468,8 @@
           "seed_cost": null,
           "sale_price_per_unit": 74,
           "source_model_gross_per_hour": 1184,
-          "additional_gate_or_note": "Seasonal formula; quest note"
+          "additional_gate_or_note": "Seasonal formula; quest note",
+          "formula_variant": "seasonal"
         },
         {
           "formula_id": "waxing-moon-pepper",
@@ -462,7 +486,8 @@
           "seed_cost": null,
           "sale_price_per_unit": 74,
           "source_model_gross_per_hour": 1184,
-          "additional_gate_or_note": "Seasonal formula; quest note"
+          "additional_gate_or_note": "Seasonal formula; quest note",
+          "formula_variant": "seasonal"
         }
       ],
       "notes": [
@@ -630,7 +655,8 @@
           "mineral_sand_byproduct": 3,
           "workload": 900,
           "required_earth_level": 1,
-          "co_op_gross_sale": 42
+          "co_op_gross_sale": 42,
+          "formula_variant": "standard"
         },
         {
           "output_id": "clay",
@@ -639,7 +665,8 @@
           "mineral_sand_byproduct": 16,
           "workload": 2250,
           "required_earth_level": 2,
-          "co_op_gross_sale": 220
+          "co_op_gross_sale": 220,
+          "formula_variant": "standard"
         },
         {
           "output_id": "shell",
@@ -648,7 +675,8 @@
           "mineral_sand_byproduct": 32,
           "workload": 2250,
           "required_earth_level": 2,
-          "co_op_gross_sale": 456
+          "co_op_gross_sale": 456,
+          "formula_variant": "standard"
         },
         {
           "output_id": "copper-ore",
@@ -657,7 +685,8 @@
           "mineral_sand_byproduct": 56,
           "workload": 2700,
           "required_earth_level": 3,
-          "co_op_gross_sale": 800
+          "co_op_gross_sale": 800,
+          "formula_variant": "standard"
         },
         {
           "output_id": "quartz-ore",
@@ -666,7 +695,8 @@
           "mineral_sand_byproduct": 86,
           "workload": 2700,
           "required_earth_level": 3,
-          "co_op_gross_sale": 1200
+          "co_op_gross_sale": 1200,
+          "formula_variant": "standard"
         },
         {
           "output_id": "gem",
@@ -675,7 +705,8 @@
           "mineral_sand_byproduct": 122,
           "workload": 2700,
           "required_earth_level": 3,
-          "co_op_gross_sale": 1700
+          "co_op_gross_sale": 1700,
+          "formula_variant": "standard"
         },
         {
           "output_id": "silver-ore",
@@ -684,7 +715,8 @@
           "mineral_sand_byproduct": 165,
           "workload": 2700,
           "required_earth_level": 3,
-          "co_op_gross_sale": 2310
+          "co_op_gross_sale": 2310,
+          "formula_variant": "standard"
         }
       ],
       "facility": {
@@ -775,7 +807,8 @@
           "required_water_level": 1,
           "co_op_gross_sale": 120,
           "resource_detector_gate": null,
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "well-water-detector-1",
@@ -786,7 +819,8 @@
           "required_water_level": 1,
           "co_op_gross_sale": 180,
           "resource_detector_gate": "Resource Detector Lv1",
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "plain-fresh-water",
@@ -797,7 +831,8 @@
           "required_water_level": 2,
           "co_op_gross_sale": 368,
           "resource_detector_gate": null,
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "plain-fresh-water-detector-4",
@@ -808,7 +843,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 782,
           "resource_detector_gate": "Resource Detector Lv4",
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "deep-rock-spring-water",
@@ -819,7 +855,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 900,
           "resource_detector_gate": null,
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "deep-rock-spring-water-detector-6",
@@ -830,7 +867,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 1350,
           "resource_detector_gate": "Resource Detector Lv6",
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "natural-mineral-spring",
@@ -841,7 +879,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 1500,
           "resource_detector_gate": null,
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "natural-mineral-spring-detector-7",
@@ -852,7 +891,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 2250,
           "resource_detector_gate": "Resource Detector Lv7",
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "snowmelt-cold-spring",
@@ -863,7 +903,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 2310,
           "resource_detector_gate": null,
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         },
         {
           "formula_id": "snowmelt-cold-spring-detector-10",
@@ -874,7 +915,8 @@
           "required_water_level": 3,
           "co_op_gross_sale": 3465,
           "resource_detector_gate": "Resource Detector Lv10",
-          "material_inputs": []
+          "material_inputs": [],
+          "formula_variant": "standard"
         }
       ],
       "facility": {
@@ -925,7 +967,8 @@
           "primary_output_unit_sale_price": 3,
           "seed_unit_price": 1,
           "environment_or_unlock": null,
-          "rv_unlock": "RV2"
+          "rv_unlock": "RV2",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "bamboo",
@@ -939,7 +982,8 @@
           "primary_output_unit_sale_price": 13,
           "seed_unit_price": 8,
           "environment_or_unlock": null,
-          "rv_unlock": "RV4"
+          "rv_unlock": "RV4",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "lemon",
@@ -953,7 +997,8 @@
           "primary_output_unit_sale_price": 16,
           "seed_unit_price": 8,
           "environment_or_unlock": null,
-          "rv_unlock": "RV4"
+          "rv_unlock": "RV4",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "apple",
@@ -967,7 +1012,8 @@
           "primary_output_unit_sale_price": 39,
           "seed_unit_price": 21,
           "environment_or_unlock": "Cool -1; Cooling Unit; 80% speed without",
-          "rv_unlock": "RV7"
+          "rv_unlock": "RV7",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "cherry-blossom",
@@ -981,7 +1027,8 @@
           "primary_output_unit_sale_price": 44,
           "seed_unit_price": 21,
           "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without",
-          "rv_unlock": "RV7"
+          "rv_unlock": "RV7",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "maple-syrup",
@@ -995,7 +1042,8 @@
           "primary_output_unit_sale_price": 35,
           "seed_unit_price": 21,
           "environment_or_unlock": "Freeze -2; Cooling Unit; 50% speed without",
-          "rv_unlock": "RV7"
+          "rv_unlock": "RV7",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-bamboo",
@@ -1009,7 +1057,8 @@
           "primary_output_unit_sale_price": 13,
           "seed_unit_price": 8,
           "environment_or_unlock": "Ecological Module Lv2",
-          "rv_unlock": "RV7 + Ecological Module Lv2"
+          "rv_unlock": "RV7 + Ecological Module Lv2",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "chestnut",
@@ -1023,7 +1072,8 @@
           "primary_output_unit_sale_price": 100,
           "seed_unit_price": 47,
           "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without",
-          "rv_unlock": "RV11"
+          "rv_unlock": "RV11",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "palm-bark",
@@ -1037,7 +1087,8 @@
           "primary_output_unit_sale_price": 120,
           "seed_unit_price": 47,
           "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
-          "rv_unlock": "RV11"
+          "rv_unlock": "RV11",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-lemon",
@@ -1051,7 +1102,8 @@
           "primary_output_unit_sale_price": 16,
           "seed_unit_price": 8,
           "environment_or_unlock": "Ecological Module Lv4",
-          "rv_unlock": "RV11 + Ecological Module Lv4"
+          "rv_unlock": "RV11 + Ecological Module Lv4",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "walnut",
@@ -1065,7 +1117,8 @@
           "primary_output_unit_sale_price": 120,
           "seed_unit_price": 47,
           "environment_or_unlock": "Sunlamp required; no work without",
-          "rv_unlock": "RV11"
+          "rv_unlock": "RV11",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "coconut",
@@ -1079,7 +1132,8 @@
           "primary_output_unit_sale_price": 220,
           "seed_unit_price": 75,
           "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
-          "rv_unlock": "RV14"
+          "rv_unlock": "RV14",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "natural-rubber",
@@ -1093,7 +1147,8 @@
           "primary_output_unit_sale_price": 370,
           "seed_unit_price": 75,
           "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
-          "rv_unlock": "RV14"
+          "rv_unlock": "RV14",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-maple-syrup",
@@ -1107,7 +1162,8 @@
           "primary_output_unit_sale_price": 35,
           "seed_unit_price": 21,
           "environment_or_unlock": "Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without",
-          "rv_unlock": "RV14 + Ecological Module Lv6"
+          "rv_unlock": "RV14 + Ecological Module Lv6",
+          "formula_variant": "quick"
         },
         {
           "formula_id": "cocoa",
@@ -1121,7 +1177,8 @@
           "primary_output_unit_sale_price": 310,
           "seed_unit_price": 122,
           "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without",
-          "rv_unlock": "RV18"
+          "rv_unlock": "RV18",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "orange-flower",
@@ -1135,7 +1192,8 @@
           "primary_output_unit_sale_price": 230,
           "seed_unit_price": 122,
           "environment_or_unlock": "Sunlamp required; no work without",
-          "rv_unlock": "RV18"
+          "rv_unlock": "RV18",
+          "formula_variant": "standard"
         },
         {
           "formula_id": "quick-coconut",
@@ -1149,7 +1207,8 @@
           "primary_output_unit_sale_price": 220,
           "seed_unit_price": 75,
           "environment_or_unlock": "Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without",
-          "rv_unlock": "RV18 + Ecological Module Lv8"
+          "rv_unlock": "RV18 + Ecological Module Lv8",
+          "formula_variant": "quick"
         }
       ],
       "facility": {
