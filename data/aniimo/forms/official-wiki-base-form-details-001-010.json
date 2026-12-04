@@ -1,0 +1,1027 @@
+{
+  "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-001-010",
+  "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 001–010",
+  "source_url": "https://wiki.aniimo.com/",
+  "retrieved_date": "2026-12-03",
+  "scope": "Direct capture of the first ten numbered Official Aniimo Wiki Basic Form pages. Page-native source numbers and exact URLs are retained. This is a ten-entry sample, not a complete roster.",
+  "counts": {
+    "records": 10,
+    "matched_to_225_form_ids": 9,
+    "outside_225_subset": 1,
+    "skill_rows_including_basic_attack": 59,
+    "named_skill_rows": 49,
+    "unique_named_skill_names": 33,
+    "trait_rows": 10,
+    "resonance_training_rows": 20
+  },
+  "field_notes": [
+    "Displayed stat total and six-stat values are transcribed exactly from each page. No independent recomputation of the source total is asserted.",
+    "Habitats and Home Abilities are retained as exact raw page strings because the text extraction concatenates some adjacent labels and does not reliably delimit individual entries.",
+    "ATK is retained as a basic-attack row, separate from named skills.",
+    "Only Resonance Training rows visibly rendered on each page are included; current extraction shows LV6 and LV7 rows only.",
+    "These are Official Wiki page observations, not live-client verification. A page may reflect a game version or Wiki state that is not independently established."
+  ],
+  "records": [
+    {
+      "record_id": "ANI-WIKI-DETAIL-001-emberpup-basic",
+      "source_number": "001",
+      "aniimo": "Emberpup",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/001/basic-form",
+      "elements": [
+        "Fire"
+      ],
+      "combat_role": "DPS",
+      "overview": "Lively and energetic, the creatures like to follow Flameruffs around. Once their fluffy charcoal-like fur starts to burn, they grow.",
+      "displayed_total_attributes": 382,
+      "displayed_stats": {
+        "HP": 67,
+        "BREAK": 40,
+        "ATK": 90,
+        "M_DEF": 57,
+        "P_DEF": 60,
+        "REGEN": 68
+      },
+      "habitats_raw": "Nimbus FieldsThe MistwoodsThe Argent StraitEchoback LandingBeast Fang Ridge",
+      "home_abilities_raw": "11",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Scorching Flames",
+          "description": "Increases damage dealt to elementally countered targets by 25%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Fire Kick",
+          "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 72,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Pebble Kick",
+          "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Fire Bolt",
+          "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of fire to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-emberpup-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-002-flameruff-basic",
+      "source_number": "002",
+      "aniimo": "Flameruff",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/002/basic-form",
+      "elements": [
+        "Fire"
+      ],
+      "combat_role": "DPS",
+      "overview": "Pack creatures that prize loyalty and unity, these hunters have calm, focused eyes that conceal their fiery hearts.",
+      "displayed_total_attributes": 456,
+      "displayed_stats": {
+        "HP": 85,
+        "BREAK": 45,
+        "ATK": 111,
+        "M_DEF": 63,
+        "P_DEF": 72,
+        "REGEN": 80
+      },
+      "habitats_raw": "Nimbus FieldsThe Argent StraitEchoback LandingBeast Fang Ridge",
+      "home_abilities_raw": "22",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Scorching Flames",
+          "description": "Increases damage dealt to elementally countered targets by 25%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Fire Kick",
+          "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 72,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Pebble Kick",
+          "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Fire Bolt",
+          "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of fire to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-flameruff-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-003-scorchhowl-basic",
+      "source_number": "003",
+      "aniimo": "Scorchhowl",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/003/basic-form",
+      "elements": [
+        "Fire"
+      ],
+      "combat_role": "DPS",
+      "overview": "The scorch marks on their bodies are proof of victories in battle. They seek strong opponents to dominate.",
+      "displayed_total_attributes": 511,
+      "displayed_stats": {
+        "HP": 95,
+        "BREAK": 52,
+        "ATK": 119,
+        "M_DEF": 75,
+        "P_DEF": 80,
+        "REGEN": 90
+      },
+      "habitats_raw": "Beast Fang Ridge",
+      "home_abilities_raw": "33",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Scorching Flames",
+          "description": "Increases damage dealt to elementally countered targets by 25%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Fire Kick",
+          "description": "Jumps up to dodge an attack, allowing flames to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and increases damage by 20% for 20s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 72,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Pebble Kick",
+          "description": "Jumps up to dodge an attack, allowing broken stones to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts [Lockdown] on hit targets for 8s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Burn Breaker",
+          "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
+          "type": "Physical",
+          "cost": 30,
+          "power": 84,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Lightning Kick",
+          "description": "Jumps up to dodge an attack, allowing lightning to swirl around it before diving down and dealing damage to targets around the landing point. A successful dodge also deals 120% damage and inflicts Paralysis on hit targets for 5s.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Fire Bolt",
+          "description": "Launches a fireball at the target and applies 2 stacks of [Fire Debuff] for 5s. Hold the skill button to aim.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Falling Star",
+          "description": "Jumps up and slams down with a flame-encircled fist, dealing damage to a large area.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 170,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of fire to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-scorchhowl-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-004-inferlupa-basic",
+      "source_number": "004",
+      "aniimo": "Inferlupa",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/004/basic-form",
+      "elements": [
+        "Fire",
+        "Dark"
+      ],
+      "combat_role": "BREAK",
+      "overview": "A Flameruff who challenged the strong and lost. Having absorbed the souls of companions who fell with equal bitterness, it is driven by the desire for revenge.",
+      "displayed_total_attributes": 541,
+      "displayed_stats": {
+        "HP": 95,
+        "BREAK": 108,
+        "ATK": 89,
+        "M_DEF": 80,
+        "P_DEF": 70,
+        "REGEN": 99
+      },
+      "habitats_raw": "",
+      "home_abilities_raw": "323",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Full Energy",
+          "description": "After using 8 basic attacks in battle, Inferlupa enters Full Energy, enhancing its next skill. Damage dealt by that skill is treated as basic attack damage."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Blazing Wolf Assault",
+          "description": "Summons 2 clones to attack the selected location. Summons 1 extra clone that gains [Super Armor] for 10s while in the [Full Energy] state.",
+          "type": "Physical",
+          "cost": 15,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Hunting Pack",
+          "description": "Summons 2 clones to attack the selected location. Summons 1 extra clone while in the [Full Energy] state.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Crossfire",
+          "description": "Fires a flame ray that penetrates targets and deals up to 9 hits of damage. While [Full Energy] is active, Might increases by 45%.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Unbroken Flameruff Spirit",
+          "description": "Fires a Flameruff Spirit that ricochets between targets, increasing BREAK efficiency against them by 10% per stack, up to 3 stacks, for 20s. Ricochets 5 times by default. While in the [Full Energy] state, ricochets 7 times.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of darkness to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Wolfpack Onslaught",
+          "description": "Summons a soul clone to perform a forward Tackle. Upon hitting a target, it explodes, dealing damage.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 194,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-inferlupa-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": null,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-005-celestis-basic",
+      "source_number": "005",
+      "aniimo": "Celestis",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/005/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "DPS",
+      "overview": "They love food! When they search the forest for food, the glowing stars on their heads are often mistaken for comets. They like hoarding food, adorning their nest with it.",
+      "displayed_total_attributes": 429,
+      "displayed_stats": {
+        "HP": 81,
+        "BREAK": 46,
+        "ATK": 106,
+        "M_DEF": 58,
+        "P_DEF": 58,
+        "REGEN": 80
+      },
+      "habitats_raw": "Nimbus FieldsThe Argent StraitEchoback LandingForest of Falling Stars",
+      "home_abilities_raw": "11\n\nPathfinding\n\nClimb Lv.1\n\nFly Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Grand Sorcerer",
+          "description": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Shooting Stars",
+          "description": "Shoots stars to attack a target, dealing damage.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 61,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Star Glide",
+          "description": "Flies overhead, dropping stars that damage targets. Hitting the same target 3 times increases this Aniimo’s EP recovery rate by 10% for 10s.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "cross_source_element_match": null,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-006-stellarys-basic",
+      "source_number": "006",
+      "aniimo": "Stellarys",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/006/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "DPS",
+      "overview": "They prefer solitude and often move through the night. Their forms resemble mysterious mages draped in cloaks of stars, and they can teleport using psychic energy.",
+      "displayed_total_attributes": 505,
+      "displayed_stats": {
+        "HP": 95,
+        "BREAK": 54,
+        "ATK": 125,
+        "M_DEF": 69,
+        "P_DEF": 68,
+        "REGEN": 94
+      },
+      "habitats_raw": "Forest of Falling Stars",
+      "home_abilities_raw": "33\n\nPathfinding\n\nFly Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Grand Sorcerer",
+          "description": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Shadow Magic",
+          "description": "Immediately breaks free of control effects and retreats from the target, leaving a clone behind for 20s. The clone cannot be attacked and mimics the user’s basic attacks and skills, dealing damage equal to 20% of the user’s damage. Use the skill again to swap places with the clone. The clone is destroyed if it moves more than 20m away from the user.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Chill Glide",
+          "description": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Shooting Star Glide",
+          "description": "Flies while dropping stars to attack the target for damage. Hitting the same target 3 times increases the Aniimo’s Energy recovery speed by 10% for 10s. After maintaining the skill state for 4s, can attack while moving for 15s.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Shooting Stars",
+          "description": "Fires 3 homing stars. Each time a star damages a target, the user gains a 1% Damage Boost, stacking up to 15 times.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Aquatic Glide",
+          "description": "Flies while dropping Water element stars to attack the target for damage. Each hit reduces the target’s Energy by 3. After maintaining the skill state for 4s, can attack while moving for 15s.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Comet Aureus",
+          "description": "Summons a large number of comets from the sky to attack a target, dealing a huge amount of damage.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 166,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-stellarys-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-007-chirpi-basic",
+      "source_number": "007",
+      "aniimo": "Chirpi",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/007/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "Support",
+      "overview": "They often hover at low altitudes, paying attention to every movement on the beach and causing a ruckus.",
+      "displayed_total_attributes": 452,
+      "displayed_stats": {
+        "HP": 97,
+        "BREAK": 43,
+        "ATK": 83,
+        "M_DEF": 69,
+        "P_DEF": 67,
+        "REGEN": 93
+      },
+      "habitats_raw": "Nimbus FieldsThe Argent StraitBeast Fang RidgeBlitzwood",
+      "home_abilities_raw": "1\n\nPathfinding\n\nFly Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Band Member",
+          "description": "When switching Aniimo in battle, restores 20 EP to the next Chirpi family member switched in. Triggers once every 20s at most."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Leaf Tornado",
+          "description": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Tornado Wind Orb",
+          "description": "Launches a tornado wind orb that explodes on impact and generates a forward-propelling tornado.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 67,
+          "is_basic_attack": false
+        },
+        {
+          "name": "March",
+          "description": "Plays music and gains the movement-series buff: [March], restoring 0.8% max HP every second for 20s. With 3 movement-series buffs active, all effects from those buffs are increased by 30%.",
+          "type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Tornado",
+          "description": "Releases a water vortex at the target location, dealing damage and pulling enemies toward the center. Each hit deducts 4 Energy from the target.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Tornado",
+          "description": "Releases an air vortex at the target location, dealing damage and pulling enemies toward the center.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-chirpi-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-008-tromber-basic",
+      "source_number": "008",
+      "aniimo": "Tromber",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/008/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "Support",
+      "overview": "They like having fun and producing rhythmic music, so don’t be surprised to see a grand symphony.",
+      "displayed_total_attributes": 531,
+      "displayed_stats": {
+        "HP": 113,
+        "BREAK": 51,
+        "ATK": 119,
+        "M_DEF": 81,
+        "P_DEF": 79,
+        "REGEN": 88
+      },
+      "habitats_raw": "The Argent Strait",
+      "home_abilities_raw": "3\n\nPathfinding\n\nFly Lv.2",
+      "mobility": {
+        "name": "Take Off",
+        "description": "Enters the Flying state to evade attacks from ground enemies. Takes more DMG while airborne."
+      },
+      "traits": [
+        {
+          "name": "Band Member",
+          "description": "When switching Aniimo in battle, restores 20 EP to the next Chirpi family member switched in. Triggers once every 20s at most."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Leaf Tornado",
+          "description": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Tornado",
+          "description": "Releases an air vortex at the target location, dealing damage and pulling enemies toward the center.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Spiral Blade",
+          "description": "Fires a Wind Bomb at the target, dealing damage. After 1s, a second explosion erupts around the hit target, dealing additional AoE damage equal to 30% of the original Might. The second explosion reduces the Wind Resistance of hit targets by 3%, up to 5 stacks, for 20s.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 62,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Tornado",
+          "description": "Releases a water vortex at the target location, dealing damage and pulling enemies toward the center. Each hit deducts 4 Energy from the target.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Waltz",
+          "description": "Plays music and gains the movement-series buff: [Waltz], increasing Crit Damage by 27% for 20s. With 3 movement-series buffs active, all effects from those buffs are increased by 30%.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Zephyr’s Breath",
+          "description": "Deals Wind damage over a large area and increases all party members’ Wind damage by 25% for 30s.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 92,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-tromber-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-009-cornet-basic",
+      "source_number": "009",
+      "aniimo": "Cornet",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/009/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "DPS",
+      "overview": "They can produce loud, piercing noises that resonate throughout the entire beach just to draw attention.",
+      "displayed_total_attributes": 509,
+      "displayed_stats": {
+        "HP": 96,
+        "BREAK": 54,
+        "ATK": 121,
+        "M_DEF": 70,
+        "P_DEF": 74,
+        "REGEN": 94
+      },
+      "habitats_raw": "The Argent Strait",
+      "home_abilities_raw": "3\n\nPathfinding\n\nFly Lv.2",
+      "mobility": {
+        "name": "Take Off",
+        "description": "Enters the Flying state to evade attacks from ground enemies. Takes more DMG while airborne."
+      },
+      "traits": [
+        {
+          "name": "Air Superiority",
+          "description": "Increases Crit Rate by 20% while flying."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Lightning Splitter",
+          "description": "Fires multiple Electric Projectiles at nearby targets. If multiple projectiles hit the same unit, [paralyzes] the target for 5s. Hold the skill button to automatically enter the Fly state after the skill is cast.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Wind Bomb Rush",
+          "description": "Goes all out, rapidly firing a continuous barrage of Wind Bombs.",
+          "type": "Magic",
+          "cost": 45,
+          "power": 157,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Tornado",
+          "description": "Releases an air vortex at the target location, dealing damage and pulling enemies toward the center.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Scream Splitter",
+          "description": "Fires multiple Screech Rounds at nearby targets. If multiple projectiles hit the same unit, Cornet’s damage increases by 30% for 15s. Hold the Skill button to automatically enter the Fly state after the skill is cast.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Tornado",
+          "description": "Releases a water vortex at the target location, dealing damage and pulling enemies toward the center. Each hit deducts 4 Energy from the target.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Leaf Tornado",
+          "description": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Avian Harmony Ensemble",
+          "description": "Fires a powerful wind-type beam at the target. If you have all three Movements equipped, the attack’s area of effect expands.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 179,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-cornet-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-010-tubster-basic",
+      "source_number": "010",
+      "aniimo": "Tubster",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/010/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "BREAK",
+      "overview": "Creates deep, tuba-like sounds that match its steady, friendly character.",
+      "displayed_total_attributes": 550,
+      "displayed_stats": {
+        "HP": 108,
+        "BREAK": 107,
+        "ATK": 80,
+        "M_DEF": 109,
+        "P_DEF": 66,
+        "REGEN": 80
+      },
+      "habitats_raw": "The Argent Strait",
+      "home_abilities_raw": "3",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Victory Concerto",
+          "description": "While shielded, BREAK efficiency +40%.When triggering BREAK, plays [Concerto], reducing the whole team’s stamina cost by 30%.When you have 3 Movement-series buffs, increases all Movement effects by 30%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Leaf Tornado",
+          "description": "Releases a leaf vortex at the target location, dealing damage and pulling enemies toward the center. Continuously absorbs puddles nearby, dealing 100% extra damage upon successful absorption.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Resting Whirlwind",
+          "description": "Flaps its wings to fire 2 arcing whirlwinds, pulling targets along their paths. When the whirlwinds meet, they explode and deal AoE damage.",
+          "type": "Magic",
+          "cost": 15,
+          "power": 48,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Tornado",
+          "description": "Releases a water vortex at the target location, dealing damage and pulling enemies toward the center. Each hit deducts 4 Energy from the target.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Tornado",
+          "description": "Releases an air vortex at the target location, dealing damage and pulling enemies toward the center.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Gale Guard",
+          "description": "Assumes a defensive stance and gains 20% Damage Reduction. When the defensive stance ends, gains a shield equal to 10% max HP for 20s. press the skill again to end it early. While in the defensive stance, each hit taken increases the shield gained by 10%, up to 100%.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 54,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Truce",
+          "description": "Creates a field that continuously grants allies within range 35% damage reduction for 7s.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of wind to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-tubster-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "cross_source_element_match": true,
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    }
+  ]
+}
