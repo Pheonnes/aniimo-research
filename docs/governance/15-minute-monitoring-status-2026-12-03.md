@@ -1,4 +1,4 @@
-# Aniimo 15-Minute Monitoring Status — 2026-12-03
+# Aniimo 15-Minute Monitoring Status — checked 2026-12-04
 
 **Status:** Workflow deployed and active; 15-minute schedule configured; scheduled execution not yet independently confirmed by the Actions run history.  
 **Repository:** https://github.com/Pheonnes/aniimo-research  
@@ -22,11 +22,11 @@ The workflow was observed with six push-triggered runs:
 - Runs 1, 2, 3 and 6 completed successfully.
 - Runs 4 and 5 failed during the state-commit push because the remote `main` branch advanced before the monitor commit was pushed (non-fast-forward rejection).
 - The current workflow includes `git pull --rebase origin main` before pushing. Run 6 completed successfully with that step, confirming the race correction in a push-triggered execution.
-- A separate query for `event=schedule` returned zero scheduled runs at the time of this audit. Therefore the cron is configured and the workflow is active, but actual recurring schedule execution remains **PENDING VERIFICATION**. GitHub may delay scheduled jobs; this report does not claim that a 15-minute run has already occurred.
+- A fresh Actions API query on 2026-12-04 returned `total_count: 0` for `event=schedule`; the latest 20 repository runs were also filtered and showed only six runs for this monitor, all triggered by `push`. Therefore the cron is configured and the workflow is active, but actual recurring schedule execution remains **PENDING VERIFICATION**. GitHub may delay scheduled jobs; this report does not claim that a 15-minute run has already occurred.
 
 ## Source coverage baseline
 
-The current `state.json` contains four successful baselines:
+The current `state.json` still contains four successful baselines (last recorded baseline/content timestamps range from 2026-12-04 02:36 to 03:04 UTC):
 1. Official Aniimo news
 2. AniimoGuide Aniidex
 3. AniimoTools Homeland work abilities
@@ -55,5 +55,5 @@ No change-log file was present at the time of review, consistent with no page-te
 4. Review every `UNREVIEWED` change event against the source passage and independent evidence before updating canonical Aniimo data.
 5. Keep the ChatGPT recurring research automation separate: its automation service does not support 15-minute recurrence. Its currently listed daily research and weekly infrastructure tasks are paused, so they are not a substitute for this GitHub monitor.
 
-**Last checked:** 2026-12-03 (America/Phoenix local time).  
+**Last checked:** 2026-12-04.  
 **Verification classification:** Configuration and push-triggered operation verified; scheduled cadence pending verification.
