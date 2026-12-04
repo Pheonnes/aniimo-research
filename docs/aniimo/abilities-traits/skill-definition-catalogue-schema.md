@@ -70,3 +70,7 @@ AniimoVerse states its database is compiled from game data, the official index a
 5. Record all unresolved duplicates, aliases, variants and missing values.
 
 **Completion rule:** The 355-row source baseline is not a completed catalogue until every source row has been captured, normalized, assigned a stable project key, cross-linked to learner associations and audited for duplicates/conflicts.
+
+
+## Source-list transcription status — 2026-12-03
+The 355 skill-name/class/learner-count rows are now transcribed into the structured source-list catalogue. This does not complete the detailed skill-definition acceptance gate: 273 list descriptions are truncated, and element, power, cost, cooldown, scaling, full effects and learner identities remain to be captured from individual detail pages. Learner associations remain a separate dataset.
