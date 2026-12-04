@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/homeland-facility-operating-constraints.schema.json",
+  "title": "Homeland Facility Operating Constraints",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "join_rules",
+    "electric_mode",
+    "power_grid",
+    "environment",
+    "formula_environment_gates",
+    "leisure_family_constraints",
+    "resource_detector_variants",
+    "non_recipe_workflows",
+    "source_records",
+    "limitations"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "join_rules": {
+      "type": "object",
+      "required": [
+        "facility_key",
+        "formula_key",
+        "unknown_values"
+      ],
+      "additionalProperties": true
+    },
+    "electric_mode": {
+      "type": "object",
+      "required": [
+        "unlock_rv",
+        "supported_facility_ids",
+        "unsupported_facility_ids",
+        "operating_rules",
+        "source"
+      ],
+      "properties": {
+        "unlock_rv": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "supported_facility_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unsupported_facility_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "operating_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "power_grid": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "environment": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "formula_environment_gates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "leisure_family_constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "resource_detector_variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "non_recipe_workflows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "source_records": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
