@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 310,
-      "tree_entries": 366,
+      "blob_files": 317,
+      "tree_entries": 373,
       "directories": 56
     },
     "dropbox": {
@@ -19,18 +19,22 @@
     "repository-operations": 5,
     "application": 11,
     "aniimo-encyclopedia": 68,
-    "schema-governance": 8,
+    "schema-governance": 9,
     "data-governance": 4,
     "homeland": 4,
     "progression": 2,
     "worker-eligibility": 15,
     "staffing-calculations": 7,
     "research-governance": 17,
+    "player-progression": 10,
+    "data-navigation": 1,
     "research-operations": 4,
+    "systems-data": 1,
     "game-systems": 3,
-    "version-history": 6,
+    "version-history": 8,
     "items-economy": 6,
     "combat": 2,
+    "combat-foundation": 1,
     "foundation-navigation": 13,
     "homeland-navigation": 3,
     "homeland-facilities": 52,
@@ -40,7 +44,6 @@
     "homeland-production": 21,
     "homeland-progression": 4,
     "homeland-staffing": 11,
-    "player-progression": 9,
     "project-navigation": 1
   },
   "github_review_relocation_counts": {
@@ -714,6 +717,24 @@
       "reason": "Player progression and quest reward data."
     },
     {
+      "path": "data/progression/README.md",
+      "owner": "player-progression",
+      "type": "directory-guide",
+      "current_path": "data/progression/README.md",
+      "recommended_path": "data/progression/README.md",
+      "disposition": "KEEP",
+      "reason": "Explains player-progression data ownership and identifies the project-progress register as a misfiled governance record."
+    },
+    {
+      "path": "data/README.md",
+      "owner": "data-navigation",
+      "type": "directory-guide",
+      "current_path": "data/README.md",
+      "recommended_path": "data/README.md",
+      "disposition": "KEEP",
+      "reason": "Structured-data root entry point routing users to domain-owned datasets and record-layer rules."
+    },
+    {
       "path": "data/research-monitor/README.md",
       "owner": "research-operations",
       "type": "monitor-config-or-state",
@@ -741,6 +762,15 @@
       "reason": "Source-change detection configuration and state, not canonical game facts."
     },
     {
+      "path": "data/systems/README.md",
+      "owner": "systems-data",
+      "type": "directory-guide",
+      "current_path": "data/systems/README.md",
+      "recommended_path": "data/systems/README.md",
+      "disposition": "KEEP",
+      "reason": "Defines ownership for cross-domain structured game-system records."
+    },
+    {
       "path": "data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json",
       "owner": "game-systems",
       "type": "system-relationship-data",
@@ -748,6 +778,15 @@
       "recommended_path": "data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json",
       "disposition": "KEEP",
       "reason": "Weather-linked system assignments."
+    },
+    {
+      "path": "data/version-history/README.md",
+      "owner": "version-history",
+      "type": "directory-guide",
+      "current_path": "data/version-history/README.md",
+      "recommended_path": "data/version-history/README.md",
+      "disposition": "KEEP",
+      "reason": "Defines ownership and current-versus-historical boundaries for structured patch and season records."
     },
     {
       "path": "data/version-history/season-1-closure-impact-2026-12-03.json",
@@ -1261,6 +1300,15 @@
       "recommended_path": "docs/combat/elemental-matchup-matrix.md",
       "disposition": "KEEP",
       "reason": "Combat mechanics and team optimization."
+    },
+    {
+      "path": "docs/combat/README.md",
+      "owner": "combat-foundation",
+      "type": "domain-navigation-index",
+      "current_path": "docs/combat/README.md",
+      "recommended_path": "docs/combat/README.md",
+      "disposition": "KEEP",
+      "reason": "Routes combat reference material and clarifies links to Aniimo and progression facts."
     },
     {
       "path": "docs/foundations/00-start-here.md",
@@ -2811,6 +2859,15 @@
       "reason": "Versioned patch and seasonal changes."
     },
     {
+      "path": "docs/version-history/README.md",
+      "owner": "version-history",
+      "type": "domain-navigation-index",
+      "current_path": "docs/version-history/README.md",
+      "recommended_path": "docs/version-history/README.md",
+      "disposition": "KEEP",
+      "reason": "Routes historical change records and states historical/currentness rules."
+    },
+    {
       "path": "docs/version-history/season-1-closure-impact-checklist-2026-12-03.md",
       "owner": "version-history",
       "type": "patch-season-audit",
@@ -2845,6 +2902,15 @@
       "recommended_path": "schemas/homeland-production-graph.schema.json",
       "disposition": "KEEP",
       "reason": "Formal data contracts."
+    },
+    {
+      "path": "schemas/README.md",
+      "owner": "schema-governance",
+      "type": "schema-catalogue",
+      "current_path": "schemas/README.md",
+      "recommended_path": "schemas/README.md",
+      "disposition": "KEEP",
+      "reason": "Lists schema locations, validation boundaries and pending controlled Aniimo schema consolidation."
     },
     {
       "path": "scripts/research_monitor.py",
@@ -4685,7 +4751,8 @@
     "Retired Notion exports remain historical evidence only.",
     "No file is moved, overwritten or deleted by this inventory.",
     "The inventory includes its own JSON record and its companion Markdown audit; its GitHub count is 308 files at publication.",
-    "Inventory was refreshed to include the governance navigation indexes; current GitHub count is 310 tracked files."
+    "Inventory was refreshed to include the governance navigation indexes; current GitHub count is 310 tracked files.",
+    "Current placement inventory refreshed to 317 GitHub tracked files after adding data and schema navigation indexes."
   ],
   "classification_method": "Path- and filename-based classification for every file, supplemented by targeted content inspection of governance, data indexes, key Homeland milestones, recipe crosswalk and Dropbox sync/migration records. This is a placement baseline, not a full semantic review of every file body, duplicate-content audit or factual verification.",
   "review_limitations": [
