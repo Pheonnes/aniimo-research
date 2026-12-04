@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Low-cost Aniimo source change monitor; standard library only. Checks one rotating secondary source per 30-minute slot."""
+"""Low-cost Aniimo source change monitor; standard library only. Checks one rotating secondary source per 15-minute slot."""
 
 from __future__ import annotations
 
@@ -131,8 +131,8 @@ def main() -> int:
         print("Configuration requires at least one primary and one secondary source.", file=sys.stderr)
         return 2
 
-    half_hour_slot = int(time.time() // 1800)
-    selected_secondary = secondary[half_hour_slot % len(secondary)]
+    quarter_hour_slot = int(time.time() // 900)
+    selected_secondary = secondary[quarter_hour_slot % len(secondary)]
     selected = primary + [selected_secondary]
     detected_at = utc_now()
     changed_events: list[dict] = []
@@ -179,7 +179,7 @@ def main() -> int:
             print(f"NO TEXT CHANGE {source_id}: {new_fingerprint[:12]}")
 
         # State timestamps change only when the visible content baseline changes.
-        # This prevents an unnecessary commit on every successful hourly poll.
+        # This prevents an unnecessary commit on every successful scheduled poll.
         if old_fingerprint != new_fingerprint:
             source_state[source_id] = {
                 "fingerprint": new_fingerprint,
