@@ -234,7 +234,8 @@
         "unique species-form pairs from the 585-row work-ability assignment catalogue",
         "exact form ID matches and explicitly flagged suffix-normalized candidates",
         "unmatched profiles retained for later source reconciliation",
-        "assignment-row counts and ability/level coverage per profile"
+        "assignment-row counts and ability/level coverage per profile",
+        "stable assignment_ids linking each species-form profile to its exact consolidated work-ability rows"
       ],
       "does_not_contain": [
         "new source evidence or independent verification of identity",
@@ -246,7 +247,7 @@
         "Aniimo encyclopedia identity joins",
         "Floot cross-domain search (planned)"
       ],
-      "update_rule": "Regenerate only from the declared source catalogues; retain exact, suffix-normalized and unmatched statuses separately. Never silently promote suffix-normalized candidates to independently verified matches."
+      "update_rule": "Regenerate from the declared source catalogues and consolidated assignment IDs; retain exact, suffix-normalized and unmatched statuses separately. Never silently promote suffix-normalized candidates to independently verified matches."
     },
     {
       "id": "opiest-external-item-facility-crosswalk",
