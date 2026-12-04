@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Official Aniimo Wiki Index Entry",
+  "type": "object",
+  "required": [
+    "entry_id",
+    "source_order",
+    "source_number",
+    "name",
+    "number_occurrence",
+    "duplicate_source_number",
+    "duplicate_name"
+  ],
+  "properties": {
+    "entry_id": {
+      "type": "string"
+    },
+    "source_order": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source_number": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "number_occurrence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "duplicate_source_number": {
+      "type": "boolean"
+    },
+    "duplicate_name": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}
