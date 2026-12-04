@@ -1,0 +1,222 @@
+{
+  "record_id": "HWA-EARTH-2026-12-03",
+  "ability": "Earth",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/earth-1003",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "b3d9d72d-df01-4737-83bb-fed102988967",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 35,
+  "unique_species_count": 22,
+  "level_counts": {
+    "1": 15,
+    "2": 5,
+    "3": 13,
+    "4": 2
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Grizbo",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Waleetle",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Bailite",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Bouldus",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Grizbo",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Minespine",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Mudflat Form",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Beach Form",
+      "level": 3
+    },
+    {
+      "species": "Shrubclaw",
+      "form": "Bay Form",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Waleetle",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Geodeback",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Gracewing",
+      "form": "Timberline Form",
+      "level": 2
+    },
+    {
+      "species": "Magmarex",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Highland Form",
+      "level": 2
+    },
+    {
+      "species": "Tuckin",
+      "form": "Mountain",
+      "level": 2
+    },
+    {
+      "species": "Baleetle",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Baleetle",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Mudflat Form",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Beach Form",
+      "level": 1
+    },
+    {
+      "species": "Budclaw",
+      "form": "Bay Form",
+      "level": 1
+    },
+    {
+      "species": "Cozite",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Cubbo",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Emberpup",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Flameruff",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Lavazar",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Pebbling",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Reefish",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Reefish",
+      "form": "Rainfall Form",
+      "level": 1
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 24,
+    "level_counts": {
+      "1": 10,
+      "2": 5,
+      "3": 7,
+      "4": 2
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 11
+  },
+  "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
+  "verification": {
+    "extracted_rows": 35,
+    "expected_page_rows": 35,
+    "level_badges_sum": 35,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
