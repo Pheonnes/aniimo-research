@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Facility Navigation Registry",
+  "type": "object",
+  "required": [
+    "facilities",
+    "related_datasets"
+  ],
+  "properties": {
+    "facilities": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "facility_name",
+          "facility_class",
+          "canonical_overview_path"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "facility_name": {
+            "type": "string"
+          },
+          "facility_class": {
+            "type": "string"
+          },
+          "canonical_overview_path": {
+            "type": "string"
+          },
+          "detail_directory": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "documentation_status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "related_datasets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
