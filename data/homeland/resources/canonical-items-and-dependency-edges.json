@@ -11,18 +11,21 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 90,
+    "canonical_items": 97,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
     "downstream_facility_formulas": 13,
-    "total_formulas": 33,
-    "total_input_edges": 58,
-    "total_output_edges": 33,
-    "normalized_downstream_formulas": 19,
-    "phonolfactory_formulas": 6
+    "total_formulas": 39,
+    "total_input_edges": 73,
+    "total_output_edges": 39,
+    "normalized_downstream_formulas": 25,
+    "phonolfactory_formulas": 6,
+    "simmering_pot_formulas": 2,
+    "bouncy_brew_keg_formulas": 2,
+    "claw_game_cooker_formulas": 2
   },
   "sources": [
     {
@@ -937,6 +940,76 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-malt-sugar",
+      "canonical_name": "Malt Sugar",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "simmering-pot"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cocoa-spread",
+      "canonical_name": "Cocoa Spread",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "simmering-pot"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-coconut-cocoa",
+      "canonical_name": "Coconut Cocoa",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "bouncy-brew-keg"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-hot-cocoa",
+      "canonical_name": "Hot Cocoa",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "bouncy-brew-keg"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-natural-mineral-spring",
+      "canonical_name": "Natural Mineral Spring",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Well"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-berry-chocolate-coconut-pudding",
+      "canonical_name": "Berry Chocolate Coconut Pudding",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "claw-game-cooker"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-berry-chocolate-coconut-pudding",
+      "canonical_name": "Premium Berry Chocolate Coconut Pudding",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "claw-game-cooker"
       ],
       "aliases": [],
       "notes": []
@@ -2048,6 +2121,102 @@
       },
       "source_path": "docs/homeland/facilities/phonolfactory-table.md",
       "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+    },
+    {
+      "formula_id": "simmering-pot-malt-sugar",
+      "facility_id": "simmering-pot",
+      "output_item_id": "item-malt-sugar",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 15,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3440,
+      "source_path": "docs/homeland/facilities/simmering-pot.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+    },
+    {
+      "formula_id": "simmering-pot-cocoa-spread",
+      "facility_id": "simmering-pot",
+      "output_item_id": "item-cocoa-spread",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 324,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 8350,
+      "source_path": "docs/homeland/facilities/simmering-pot.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+    },
+    {
+      "formula_id": "bouncy-brew-keg-coconut-cocoa",
+      "facility_id": "bouncy-brew-keg",
+      "output_item_id": "item-coconut-cocoa",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Water",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 4930,
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+    },
+    {
+      "formula_id": "bouncy-brew-keg-hot-cocoa",
+      "facility_id": "bouncy-brew-keg",
+      "output_item_id": "item-hot-cocoa",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Water",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 5330,
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+    },
+    {
+      "formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-berry-chocolate-coconut-pudding",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 567,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 17890,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+    },
+    {
+      "formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-premium-berry-chocolate-coconut-pudding",
+      "output_quantity": 1,
+      "formula_variant": "premium",
+      "workload": 567,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 19,
+      "unlock_condition": "Kitchen Module Level 7",
+      "source_reported_sale_value": 20270,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
     }
   ],
   "input_edges": [
@@ -2456,6 +2625,111 @@
       "quantity": 6,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_item_id": "item-premium-wheat",
+      "to_formula_id": "simmering-pot-malt-sugar",
+      "quantity": 15,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "to_formula_id": "simmering-pot-malt-sugar",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_item_id": "item-deep-rock-spring-water",
+      "to_formula_id": "simmering-pot-malt-sugar",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_item_id": "item-cocoa-powder",
+      "to_formula_id": "simmering-pot-cocoa-spread",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_item_id": "item-malt-sugar",
+      "to_formula_id": "simmering-pot-cocoa-spread",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_item_id": "item-coconut",
+      "to_formula_id": "bouncy-brew-keg-coconut-cocoa",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md"
+    },
+    {
+      "from_item_id": "item-cocoa-powder",
+      "to_formula_id": "bouncy-brew-keg-coconut-cocoa",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md"
+    },
+    {
+      "from_item_id": "item-cocoa-powder",
+      "to_formula_id": "bouncy-brew-keg-hot-cocoa",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md"
+    },
+    {
+      "from_item_id": "item-natural-mineral-spring",
+      "to_formula_id": "bouncy-brew-keg-hot-cocoa",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md"
+    },
+    {
+      "from_item_id": "item-cocoa-spread",
+      "to_formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-strawberry",
+      "to_formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-coconut-milk",
+      "to_formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-cocoa-spread",
+      "to_formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-strawberry",
+      "to_formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-coconut-milk",
+      "to_formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
     }
   ],
   "output_edges": [
@@ -2689,6 +2963,48 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/phonolfactory-table.md"
+    },
+    {
+      "from_formula_id": "simmering-pot-malt-sugar",
+      "to_item_id": "item-malt-sugar",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_formula_id": "simmering-pot-cocoa-spread",
+      "to_item_id": "item-cocoa-spread",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/simmering-pot.md"
+    },
+    {
+      "from_formula_id": "bouncy-brew-keg-coconut-cocoa",
+      "to_item_id": "item-coconut-cocoa",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md"
+    },
+    {
+      "from_formula_id": "bouncy-brew-keg-hot-cocoa",
+      "to_item_id": "item-hot-cocoa",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/bouncy-brew-keg.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+      "to_item_id": "item-berry-chocolate-coconut-pudding",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+      "to_item_id": "item-premium-berry-chocolate-coconut-pudding",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
     }
   ],
   "byproduct_rules": [
@@ -2955,37 +3271,42 @@
     {
       "from_item_id": "item-cocoa-powder",
       "downstream_recipe_name": "Cocoa Spread",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "simmering-pot",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "simmering-pot-cocoa-spread"
     },
     {
       "from_item_id": "item-cocoa-powder",
       "downstream_recipe_name": "Coconut Cocoa",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "bouncy-brew-keg",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "bouncy-brew-keg-coconut-cocoa"
     },
     {
       "from_item_id": "item-cocoa-powder",
       "downstream_recipe_name": "Hot Cocoa",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "bouncy-brew-keg",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "bouncy-brew-keg-hot-cocoa"
     },
     {
       "from_item_id": "item-coconut-milk",
       "downstream_recipe_name": "Berry Chocolate Coconut Pudding",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding"
     },
     {
       "from_item_id": "item-coconut-milk",
       "downstream_recipe_name": "Premium Berry Chocolate Coconut Pudding",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding"
     },
     {
       "from_item_id": "item-coconut-milk",
