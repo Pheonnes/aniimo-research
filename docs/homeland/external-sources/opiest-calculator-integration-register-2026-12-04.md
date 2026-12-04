@@ -135,3 +135,13 @@ For each subject area:
 
 ---
 This register is a navigational and comparison artifact. Canonical item, formula, facility, progression and staffing facts remain in their designated datasets.
+
+
+## First-pass reconciliation results (2026-12-04)
+- [Item and facility reconciliation report](opiest-first-pass-reconciliation-2026-12-04.md)
+- [Machine-readable named-item/facility crosswalk](../../../data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json)
+- 27 named item examples checked: 26 exact canonical item-name matches. One unresolved guide label, "Flour", is not mapped to a canonical identity.
+- Four Quick Formula names are controls/variants, not separate item identities.
+- All 9 named OPIEST facility families resolve to canonical facility IDs.
+- Only 6 of the 9 have a populated placement-cap schedule in the current canonical facility specification; several OPIEST caps therefore remain comparison gaps.
+- The sample is not a full 220+ item reconciliation.
