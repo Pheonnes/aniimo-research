@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "ANI-FOUNDATION-PROGRESS-001",
+  "snapshot_date": "2026-12-03",
+  "scope": "Latest playable Aniimo content at the baseline snapshot; future/unreleased content excluded.",
+  "baseline": {
+    "official_update": "2026-11-26",
+    "hotfix": "2026-12-01 (announced 2026-12-02)",
+    "season": "Season 1 active at snapshot",
+    "season_2": "Announced for 2026-12-10; excluded until playable",
+    "build": "4047363 community-attributed reference; live-client build not independently confirmed"
+  },
+  "overall_completion": {
+    "status": "not_calibrated",
+    "percentage": null,
+    "reason": "Full inventory and comparable denominators are not yet established."
+  },
+  "lifecycle_states": [
+    "UNSCOPED",
+    "INVENTORIED",
+    "RESEARCHING",
+    "TRANSCRIBED",
+    "CROSS-CHECKED",
+    "CATALOGUED",
+    "AUDITED",
+    "COMPLETE",
+    "REGRESSION-REVIEW",
+    "SUPERSEDED",
+    "OUT-OF-SCOPE"
+  ],
+  "evidence_classes": {
+    "E1": "Official primary",
+    "E2": "Direct client/player evidence",
+    "E3": "Independent secondary",
+    "E4": "Derived/inferred; derivation required"
+  },
+  "foundations": [
+    {
+      "id": "F01",
+      "name": "Game & World",
+      "status": "mapped_in_progress",
+      "known_gaps": [
+        "Accessible region/area census",
+        "World interactions and traversal catalogue",
+        "Weather terminology and full spawn crosswalk"
+      ],
+      "next": "Complete region and world-system inventory."
+    },
+    {
+      "id": "F02",
+      "name": "Aniimo Encyclopedia",
+      "status": "cataloguing_in_progress",
+      "known_metrics": {
+        "multi_form_transcribed_records": 225,
+        "multi_form_species_covered": 74,
+        "skill_definitions": 355,
+        "trait_definitions": 72,
+        "official_wiki_index_rows": 130
+      },
+      "known_gaps": [
+        "Canonical source-entry/form denominator unresolved",
+        "225 multi-form transcriptions not independently verified",
+        "Full base/alternate form identity mapping",
+        "Stats, skills, traits, evolution, habitat, acquisition and mobility associations"
+      ],
+      "next": "Resolve source-native identity and roster counts before expanding field-level catalogue."
+    },
+    {
+      "id": "F03",
+      "name": "Combat",
+      "status": "mapped_in_progress",
+      "known_gaps": [
+        "Complete combat mechanic/formula coverage",
+        "Full skill definition and learner/form association reconciliation",
+        "Current client validation of patch-affected skills and traits"
+      ],
+      "next": "Complete skill/learner links, then mechanics and formula audit."
+    },
+    {
+      "id": "F04",
+      "name": "Player Progression",
+      "status": "research_in_progress",
+      "known_gaps": [
+        "Exact post-patch levels for 14 Whisperwake Pathfinders",
+        "Safari level 41–54 thresholds and compensation",
+        "Complete quest/unlock dependency graph",
+        "Reward and currency availability/season scoping",
+        "Live-client validation of published gates"
+      ],
+      "next": "Resolve post-patch progression values and complete dependency graph."
+    },
+    {
+      "id": "F05",
+      "name": "Capture & Collection",
+      "status": "mapped_in_progress",
+      "known_gaps": [
+        "Complete capture/acquisition method census",
+        "Habitat/spawn condition crosswalk",
+        "Collection count reconciliation",
+        "Prismana and mobility links"
+      ],
+      "next": "Reconcile roster identities with habitat and acquisition evidence."
+    },
+    {
+      "id": "F06",
+      "name": "Homeland",
+      "status": "cataloguing_in_progress",
+      "known_metrics": {
+        "work_ability_assignment_rows": 585,
+        "unique_species_form_profiles_reported": 261,
+        "category_crosswalks_complete": 4,
+        "category_crosswalks_open": 9,
+        "facility_audits_complete": 29
+      },
+      "known_gaps": [
+        "Nine row-level work-ability crosswalks",
+        "585-row catalogue metadata says 222 unique pairs while census says 261",
+        "Full formula ingestion and canonical recipe denominator",
+        "Resource, worker, unlock, timing, economics, logistics and client validation"
+      ],
+      "next": "Audit 222-vs-261 discrepancy, then complete category crosswalks and recipe ingestion."
+    },
+    {
+      "id": "F07",
+      "name": "Items & Economy",
+      "status": "mapped_in_progress",
+      "known_gaps": [
+        "Unified item/vendor/shop catalogue",
+        "Current acquisition/use/cost relationships",
+        "Seasonal conversions and availability crosswalk"
+      ],
+      "next": "Establish item and vendor inventory and stable IDs."
+    },
+    {
+      "id": "F08",
+      "name": "Multiplayer & Social",
+      "status": "mapped_not_populated",
+      "known_gaps": [
+        "Current playable social feature census",
+        "Requirements, limits and interaction rules"
+      ],
+      "next": "Inventory currently playable social features."
+    },
+    {
+      "id": "F09",
+      "name": "Activities & Endgame",
+      "status": "research_in_progress",
+      "known_gaps": [
+        "Complete current activity census",
+        "Pathfinder post-patch values",
+        "Crescent Bay Legendary badge/quest join",
+        "Season and reward availability"
+      ],
+      "next": "Complete activity census and resolve Pathfinder/badge records."
+    },
+    {
+      "id": "F10",
+      "name": "Narrative & Quests",
+      "status": "mapped_in_progress",
+      "known_gaps": [
+        "Complete current quest census",
+        "Prerequisite and branch graph",
+        "NPC, region, reward and lore cross-links"
+      ],
+      "next": "Reconcile current playable quest inventory and build prerequisite graph."
+    },
+    {
+      "id": "F11",
+      "name": "Live Operations & Version History",
+      "status": "research_in_progress",
+      "known_gaps": [
+        "Official build-to-source map",
+        "Cross-foundation patch impact traceability",
+        "Post-update client validation",
+        "Complete current playable version boundary"
+      ],
+      "next": "Freeze and verify current playable snapshot; route each patch/hotfix to affected records."
+    }
+  ],
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Baseline and inventory control",
+      "status": "active",
+      "exit": "Version boundary fixed; existing material mapped; denominators and queues established."
+    },
+    {
+      "id": "P1",
+      "name": "Close high-impact identity and structure gaps",
+      "status": "queued",
+      "exit": "Core entity inventories and stable relationships reconciled."
+    },
+    {
+      "id": "P2",
+      "name": "Populate field-level catalogues",
+      "status": "queued",
+      "exit": "Every in-scope record catalogued or has a specific evidence gap."
+    },
+    {
+      "id": "P3",
+      "name": "Mechanics and progression verification",
+      "status": "queued",
+      "exit": "Critical mechanics verified or explicitly unresolved with evidence requirements."
+    },
+    {
+      "id": "P4",
+      "name": "Cross-foundation integration",
+      "status": "queued",
+      "exit": "Cross-links, IDs, schemas and references audited."
+    },
+    {
+      "id": "P5",
+      "name": "Foundation audit and release",
+      "status": "queued",
+      "exit": "All eleven foundations pass exit gates for a named snapshot."
+    }
+  ],
+  "active_priority_queue": [
+    {
+      "rank": 1,
+      "id": "F11-P0",
+      "task": "Verify current playable version boundary and reconcile official notices, hotfixes and season state.",
+      "status": "open"
+    },
+    {
+      "rank": 2,
+      "id": "F02-IDENTITY",
+      "task": "Resolve roster identity/count discrepancies and stable IDs.",
+      "status": "open",
+      "dependency": "F11-P0"
+    },
+    {
+      "rank": 3,
+      "id": "F04-F10-GRAPH",
+      "task": "Complete progression and quest inventories and prerequisite graph.",
+      "status": "open",
+      "dependency": "F11-P0"
+    },
+    {
+      "rank": 4,
+      "id": "F09-ACTIVITY",
+      "task": "Complete current activity/Pathfinder census, badge and reward mapping.",
+      "status": "open",
+      "dependency": "F11-P0"
+    },
+    {
+      "rank": 5,
+      "id": "F01-F05-CROSSWALK",
+      "task": "Complete regions, weather, habitats, spawns and acquisition crosswalk.",
+      "status": "open",
+      "dependency": "F02-IDENTITY"
+    },
+    {
+      "rank": 6,
+      "id": "F03-SKILLS",
+      "task": "Complete skill definitions, learner associations and combat mechanics.",
+      "status": "open",
+      "dependency": "F02-IDENTITY"
+    },
+    {
+      "rank": 7,
+      "id": "F06-HOMELAND",
+      "task": "Complete Homeland crosswalks, recipe/resource ingestion and integration.",
+      "status": "open",
+      "dependency": "F02-IDENTITY"
+    },
+    {
+      "rank": 8,
+      "id": "F07-ECONOMY",
+      "task": "Unify item, vendor, currency and economy catalogues.",
+      "status": "open",
+      "dependency": "F02-IDENTITY"
+    },
+    {
+      "rank": 9,
+      "id": "F08-SOCIAL",
+      "task": "Complete multiplayer/social feature census.",
+      "status": "open",
+      "dependency": "F11-P0"
+    },
+    {
+      "rank": 10,
+      "id": "ALL-AUDIT",
+      "task": "Run cross-foundation integration and final release audit.",
+      "status": "open",
+      "dependency": "P1-P4"
+    }
+  ],
+  "maintenance_rules": {
+    "new_patch": "Create version event, parse impact, mark affected records REGRESSION-REVIEW, preserve superseded values, verify, update and audit.",
+    "source_monitor": "Alerts are unverified research leads only; never auto-promote to canonical facts.",
+    "future_content": "Keep separate in an incoming-content watchlist; exclude until playable.",
+    "denominators": "Never publish percentages without stable, comparable inventories."
+  }
+}
