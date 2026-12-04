@@ -346,5 +346,6 @@
     },
     "status": "32/32 shared species-level/explicit-form assignments match; 29 additional AniimoVerse exact-form rows"
   },
-  "notes": []
+  "notes": [],
+  "unique_species_count": 25
 }
