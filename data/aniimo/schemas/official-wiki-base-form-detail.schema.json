@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Official Aniimo Wiki Base Form Detail Record",
+  "type": "object",
+  "required": [
+    "record_id",
+    "source_number",
+    "aniimo",
+    "form_context",
+    "source_url",
+    "elements",
+    "combat_role",
+    "displayed_stats",
+    "habitats_raw",
+    "home_abilities_raw",
+    "traits",
+    "skills",
+    "resonance_training",
+    "evidence_class",
+    "verification_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "source_number": {
+      "type": "string"
+    },
+    "aniimo": {
+      "type": "string"
+    },
+    "form_context": {
+      "const": "Basic Form"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "elements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "combat_role": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "overview": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "displayed_total_attributes": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "displayed_stats": {
+      "type": "object",
+      "required": [
+        "HP",
+        "BREAK",
+        "ATK",
+        "M_DEF",
+        "P_DEF",
+        "REGEN"
+      ],
+      "properties": {
+        "HP": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "BREAK": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "ATK": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "M_DEF": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "P_DEF": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "REGEN": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "habitats_raw": {
+      "type": "string"
+    },
+    "home_abilities_raw": {
+      "type": "string"
+    },
+    "mobility": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "description"
+      ],
+      "additionalProperties": false
+    },
+    "traits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "description"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "description",
+          "type",
+          "cost",
+          "power",
+          "is_basic_attack"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "cost": {
+            "type": "integer"
+          },
+          "power": {
+            "type": "integer"
+          },
+          "is_basic_attack": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "resonance_training": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "level",
+          "requirement_level",
+          "material",
+          "quantity"
+        ],
+        "properties": {
+          "level": {
+            "type": "integer"
+          },
+          "requirement_level": {
+            "type": "integer"
+          },
+          "material": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "related_form_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cross_source_identity_status": {
+      "enum": [
+        "CORROBORATED",
+        "OUTSIDE_225_SUBSET"
+      ]
+    },
+    "cross_source_element_match": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "evidence_class": {
+      "const": "OBSERVED_OFFICIAL_WIKI"
+    },
+    "verification_status": {
+      "const": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    }
+  },
+  "additionalProperties": false
+}
