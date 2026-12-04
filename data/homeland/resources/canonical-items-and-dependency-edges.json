@@ -11,7 +11,7 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 92,
+    "canonical_items": 90,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
@@ -327,7 +327,7 @@
     },
     {
       "item_id": "item-deep-rock-spring-water",
-      "canonical_name": "deep rock spring water",
+      "canonical_name": "Deep Rock Spring Water",
       "item_type": "water",
       "known_acquisition_routes": [
         "Well"
@@ -347,7 +347,7 @@
     },
     {
       "item_id": "item-snowmelt-cold-spring",
-      "canonical_name": "snowmelt cold spring",
+      "canonical_name": "Snowmelt Cold Spring",
       "item_type": "water",
       "known_acquisition_routes": [
         "Well"
@@ -862,16 +862,6 @@
       "notes": []
     },
     {
-      "item_id": "item-deep-rock-spring-water",
-      "canonical_name": "Deep Rock Spring Water",
-      "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [
-        "Well"
-      ],
-      "aliases": [],
-      "notes": []
-    },
-    {
       "item_id": "item-premium-soap",
       "canonical_name": "Premium Soap",
       "item_type": "processed_good",
@@ -947,16 +937,6 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "Jukebox Dryer"
-      ],
-      "aliases": [],
-      "notes": []
-    },
-    {
-      "item_id": "item-snowmelt-cold-spring",
-      "canonical_name": "Snowmelt Cold Spring",
-      "item_type": "raw_or_processed_input",
-      "known_acquisition_routes": [
-        "Well"
       ],
       "aliases": [],
       "notes": []
