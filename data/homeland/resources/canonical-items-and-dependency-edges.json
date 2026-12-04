@@ -1,0 +1,1988 @@
+{
+  "dataset_id": "homeland-canonical-item-catalogue-and-dependency-edges",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "First canonical item identity layer for the four primary resource systems and the Carousel Mill dependency cluster. Partial graph, not full 23-station network.",
+  "identity_rules": [
+    "Canonical item IDs are project-local stable slugs, not game item IDs.",
+    "Quick formulas point to the same canonical output item as standard counterparts; Quick is a formula variant, not a separate item identity.",
+    "Premium outputs remain distinct when the source names a distinct output.",
+    "Mineral Sand and Wood Block are co-output items, not separate timed formulas.",
+    "Unknown output quantity remains null; do not infer it from sale value."
+  ],
+  "summary": {
+    "canonical_items": 63,
+    "resource_formula_rows": 59,
+    "carousel_mill_formulas": 14,
+    "carousel_mill_input_edges": 16,
+    "carousel_mill_output_edges": 14,
+    "named_downstream_consumer_edges": 40
+  },
+  "sources": [
+    {
+      "path": "data/homeland/resources/resource-production-source-catalogue.json",
+      "scope": "Farmland, Mine, Well and Woodland source-native production rows"
+    },
+    {
+      "path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "scope": "Carousel Mill formulas, input quantities, workload, Wind level, sale values, upstream origins and downstream consumer names"
+    }
+  ],
+  "items": [
+    {
+      "item_id": "item-wheat",
+      "canonical_name": "Wheat",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-potato",
+      "canonical_name": "Potato",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rice",
+      "canonical_name": "Rice",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-soybean",
+      "canonical_name": "Soybean",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cotton",
+      "canonical_name": "Cotton",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rose",
+      "canonical_name": "Rose",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-lavender",
+      "canonical_name": "Lavender",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-strawberry",
+      "canonical_name": "Strawberry",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sugarcane",
+      "canonical_name": "Sugarcane",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-ginseng",
+      "canonical_name": "Ginseng",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-grapes",
+      "canonical_name": "Grapes",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-wheat",
+      "canonical_name": "Premium Wheat",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-agave",
+      "canonical_name": "Agave",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cranberry",
+      "canonical_name": "Cranberry",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-potato",
+      "canonical_name": "Premium Potato",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sorghum",
+      "canonical_name": "Sorghum",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-magic-pumpkin",
+      "canonical_name": "Magic Pumpkin",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-memory-lanternfruit",
+      "canonical_name": "Memory Lanternfruit",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-moondew-radish",
+      "canonical_name": "Moondew Radish",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-waxing-moon-pepper",
+      "canonical_name": "Waxing Moon Pepper",
+      "item_type": "crop",
+      "known_acquisition_routes": [
+        "Farmland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rock",
+      "canonical_name": "Rock",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-clay",
+      "canonical_name": "Clay",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-shell",
+      "canonical_name": "Shell",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-copper-ore",
+      "canonical_name": "Copper Ore",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-quartz-ore",
+      "canonical_name": "Quartz Ore",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-gem",
+      "canonical_name": "Gem",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-silver-ore",
+      "canonical_name": "Silver Ore",
+      "item_type": "ore_or_mineral",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-well-water",
+      "canonical_name": "well water",
+      "item_type": "water",
+      "known_acquisition_routes": [
+        "Well"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-plain-fresh-water",
+      "canonical_name": "plain fresh water",
+      "item_type": "water",
+      "known_acquisition_routes": [
+        "Well"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-deep-rock-spring-water",
+      "canonical_name": "deep rock spring water",
+      "item_type": "water",
+      "known_acquisition_routes": [
+        "Well"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-natural-mineral-spring",
+      "canonical_name": "natural mineral spring",
+      "item_type": "water",
+      "known_acquisition_routes": [
+        "Well"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-snowmelt-cold-spring",
+      "canonical_name": "snowmelt cold spring",
+      "item_type": "water",
+      "known_acquisition_routes": [
+        "Well"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-willow-wood",
+      "canonical_name": "Willow Wood",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-bamboo",
+      "canonical_name": "Bamboo",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-lemon",
+      "canonical_name": "Lemon",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-apple",
+      "canonical_name": "Apple",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cherry-blossom",
+      "canonical_name": "Cherry Blossom",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-maple-syrup",
+      "canonical_name": "Maple Syrup",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-chestnut",
+      "canonical_name": "Chestnut",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-palm-bark",
+      "canonical_name": "Palm Bark",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-walnut",
+      "canonical_name": "Walnut",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-coconut",
+      "canonical_name": "Coconut",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-natural-rubber",
+      "canonical_name": "Natural Rubber",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cocoa",
+      "canonical_name": "Cocoa",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-orange-flower",
+      "canonical_name": "Orange Flower",
+      "item_type": "woodland_product",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-mineral-sand",
+      "canonical_name": "Mineral Sand",
+      "item_type": "byproduct",
+      "known_acquisition_routes": [
+        "Mine"
+      ],
+      "aliases": [],
+      "notes": [
+        "Co-output of the primary harvest; not a separate timed production job."
+      ]
+    },
+    {
+      "item_id": "item-wood-block",
+      "canonical_name": "Wood Block",
+      "item_type": "byproduct",
+      "known_acquisition_routes": [
+        "Woodland"
+      ],
+      "aliases": [],
+      "notes": [
+        "Co-output of the primary harvest; not a separate timed production job."
+      ]
+    },
+    {
+      "item_id": "item-wheatmeal",
+      "canonical_name": "Wheatmeal",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-milled-rice",
+      "canonical_name": "Milled Rice",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-tofu",
+      "canonical_name": "Tofu",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-lavender-powder",
+      "canonical_name": "Lavender Powder",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-ginseng-powder",
+      "canonical_name": "Ginseng Powder",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rice-drink",
+      "canonical_name": "Rice Drink",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-coconut-oil",
+      "canonical_name": "Coconut Oil",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-refined-flour",
+      "canonical_name": "Refined Flour",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cocoa-powder",
+      "canonical_name": "Cocoa Powder",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-coconut-milk",
+      "canonical_name": "Coconut Milk",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-pearl-powder",
+      "canonical_name": "Pearl Powder",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-pearl",
+      "canonical_name": "Pearl",
+      "item_type": "raw_material",
+      "known_acquisition_routes": [
+        "Tidewhisper Sandcastle"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-bright-silver-powder",
+      "canonical_name": "Bright Silver Powder",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-gold-dust",
+      "canonical_name": "Gold Dust",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-gold-speck-cap",
+      "canonical_name": "Gold-Speck Cap",
+      "item_type": "raw_material",
+      "known_acquisition_routes": [
+        "Starfall Hammock"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sorghum-flour",
+      "canonical_name": "Sorghum Flour",
+      "item_type": "processed_good",
+      "known_acquisition_routes": [
+        "Carousel Mill"
+      ],
+      "aliases": [],
+      "notes": []
+    }
+  ],
+  "resource_formula_links": [
+    {
+      "formula_id": "farmland-wheat",
+      "facility_id": "farmland",
+      "output_item_id": "item-wheat",
+      "formula_variant": "standard",
+      "source_record_id": "wheat",
+      "output_quantity": 5,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-potato",
+      "facility_id": "farmland",
+      "output_item_id": "item-potato",
+      "formula_variant": "standard",
+      "source_record_id": "potato",
+      "output_quantity": 2,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-quick-wheat",
+      "facility_id": "farmland",
+      "output_item_id": "item-wheat",
+      "formula_variant": "quick",
+      "source_record_id": "quick-wheat",
+      "output_quantity": 42,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-rice",
+      "facility_id": "farmland",
+      "output_item_id": "item-rice",
+      "formula_variant": "standard",
+      "source_record_id": "rice",
+      "output_quantity": 18,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-soybean",
+      "facility_id": "farmland",
+      "output_item_id": "item-soybean",
+      "formula_variant": "standard",
+      "source_record_id": "soybean",
+      "output_quantity": 16,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-cotton",
+      "facility_id": "farmland",
+      "output_item_id": "item-cotton",
+      "formula_variant": "standard",
+      "source_record_id": "cotton",
+      "output_quantity": 7,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-rose",
+      "facility_id": "farmland",
+      "output_item_id": "item-rose",
+      "formula_variant": "standard",
+      "source_record_id": "rose",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-quick-potato",
+      "facility_id": "farmland",
+      "output_item_id": "item-potato",
+      "formula_variant": "quick",
+      "source_record_id": "quick-potato",
+      "output_quantity": 46,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-lavender",
+      "facility_id": "farmland",
+      "output_item_id": "item-lavender",
+      "formula_variant": "standard",
+      "source_record_id": "lavender",
+      "output_quantity": 7,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-strawberry",
+      "facility_id": "farmland",
+      "output_item_id": "item-strawberry",
+      "formula_variant": "standard",
+      "source_record_id": "strawberry",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-sugarcane",
+      "facility_id": "farmland",
+      "output_item_id": "item-sugarcane",
+      "formula_variant": "standard",
+      "source_record_id": "sugarcane",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-ginseng",
+      "facility_id": "farmland",
+      "output_item_id": "item-ginseng",
+      "formula_variant": "standard",
+      "source_record_id": "ginseng",
+      "output_quantity": 3,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-grapes",
+      "facility_id": "farmland",
+      "output_item_id": "item-grapes",
+      "formula_variant": "standard",
+      "source_record_id": "grapes",
+      "output_quantity": 9,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-premium-wheat",
+      "facility_id": "farmland",
+      "output_item_id": "item-premium-wheat",
+      "formula_variant": "premium",
+      "source_record_id": "premium-wheat",
+      "output_quantity": 15,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-quick-rice",
+      "facility_id": "farmland",
+      "output_item_id": "item-rice",
+      "formula_variant": "quick",
+      "source_record_id": "quick-rice",
+      "output_quantity": 79,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-agave",
+      "facility_id": "farmland",
+      "output_item_id": "item-agave",
+      "formula_variant": "standard",
+      "source_record_id": "agave",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-cranberry",
+      "facility_id": "farmland",
+      "output_item_id": "item-cranberry",
+      "formula_variant": "standard",
+      "source_record_id": "cranberry",
+      "output_quantity": 7,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-quick-strawberry",
+      "facility_id": "farmland",
+      "output_item_id": "item-strawberry",
+      "formula_variant": "quick",
+      "source_record_id": "quick-strawberry",
+      "output_quantity": 26,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-premium-potato",
+      "facility_id": "farmland",
+      "output_item_id": "item-premium-potato",
+      "formula_variant": "premium",
+      "source_record_id": "premium-potato",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-quick-agave",
+      "facility_id": "farmland",
+      "output_item_id": "item-agave",
+      "formula_variant": "quick",
+      "source_record_id": "quick-agave",
+      "output_quantity": 10,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-sorghum",
+      "facility_id": "farmland",
+      "output_item_id": "item-sorghum",
+      "formula_variant": "standard",
+      "source_record_id": "sorghum",
+      "output_quantity": 10,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-magic-pumpkin",
+      "facility_id": "farmland",
+      "output_item_id": "item-magic-pumpkin",
+      "formula_variant": "seasonal",
+      "source_record_id": "magic-pumpkin",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-memory-lanternfruit",
+      "facility_id": "farmland",
+      "output_item_id": "item-memory-lanternfruit",
+      "formula_variant": "seasonal",
+      "source_record_id": "memory-lanternfruit",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-moondew-radish",
+      "facility_id": "farmland",
+      "output_item_id": "item-moondew-radish",
+      "formula_variant": "seasonal",
+      "source_record_id": "moondew-radish",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "farmland-waxing-moon-pepper",
+      "facility_id": "farmland",
+      "output_item_id": "item-waxing-moon-pepper",
+      "formula_variant": "seasonal",
+      "source_record_id": "waxing-moon-pepper",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-rock",
+      "facility_id": "mine",
+      "output_item_id": "item-rock",
+      "formula_variant": "standard",
+      "source_record_id": "rock",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-clay",
+      "facility_id": "mine",
+      "output_item_id": "item-clay",
+      "formula_variant": "standard",
+      "source_record_id": "clay",
+      "output_quantity": 10,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-shell",
+      "facility_id": "mine",
+      "output_item_id": "item-shell",
+      "formula_variant": "standard",
+      "source_record_id": "shell",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-copper-ore",
+      "facility_id": "mine",
+      "output_item_id": "item-copper-ore",
+      "formula_variant": "standard",
+      "source_record_id": "copper-ore",
+      "output_quantity": 5,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-quartz-ore",
+      "facility_id": "mine",
+      "output_item_id": "item-quartz-ore",
+      "formula_variant": "standard",
+      "source_record_id": "quartz-ore",
+      "output_quantity": 4,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-gem",
+      "facility_id": "mine",
+      "output_item_id": "item-gem",
+      "formula_variant": "standard",
+      "source_record_id": "gem",
+      "output_quantity": 2,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "mine-silver-ore",
+      "facility_id": "mine",
+      "output_item_id": "item-silver-ore",
+      "formula_variant": "standard",
+      "source_record_id": "silver-ore",
+      "output_quantity": 2,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-well-water",
+      "facility_id": "well",
+      "output_item_id": "item-well-water",
+      "formula_variant": "standard",
+      "source_record_id": "well-water",
+      "output_quantity": 10,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-well-water-detector-1",
+      "facility_id": "well",
+      "output_item_id": "item-well-water",
+      "formula_variant": "standard",
+      "source_record_id": "well-water-detector-1",
+      "output_quantity": 15,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-plain-fresh-water",
+      "facility_id": "well",
+      "output_item_id": "item-plain-fresh-water",
+      "formula_variant": "standard",
+      "source_record_id": "plain-fresh-water",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-plain-fresh-water-detector-4",
+      "facility_id": "well",
+      "output_item_id": "item-plain-fresh-water",
+      "formula_variant": "standard",
+      "source_record_id": "plain-fresh-water-detector-4",
+      "output_quantity": 17,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-deep-rock-spring-water",
+      "facility_id": "well",
+      "output_item_id": "item-deep-rock-spring-water",
+      "formula_variant": "standard",
+      "source_record_id": "deep-rock-spring-water",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-deep-rock-spring-water-detector-6",
+      "facility_id": "well",
+      "output_item_id": "item-deep-rock-spring-water",
+      "formula_variant": "standard",
+      "source_record_id": "deep-rock-spring-water-detector-6",
+      "output_quantity": 9,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-natural-mineral-spring",
+      "facility_id": "well",
+      "output_item_id": "item-natural-mineral-spring",
+      "formula_variant": "standard",
+      "source_record_id": "natural-mineral-spring",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-natural-mineral-spring-detector-7",
+      "facility_id": "well",
+      "output_item_id": "item-natural-mineral-spring",
+      "formula_variant": "standard",
+      "source_record_id": "natural-mineral-spring-detector-7",
+      "output_quantity": 9,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-snowmelt-cold-spring",
+      "facility_id": "well",
+      "output_item_id": "item-snowmelt-cold-spring",
+      "formula_variant": "standard",
+      "source_record_id": "snowmelt-cold-spring",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "well-snowmelt-cold-spring-detector-10",
+      "facility_id": "well",
+      "output_item_id": "item-snowmelt-cold-spring",
+      "formula_variant": "standard",
+      "source_record_id": "snowmelt-cold-spring-detector-10",
+      "output_quantity": 9,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-willow-wood",
+      "facility_id": "woodland",
+      "output_item_id": "item-willow-wood",
+      "formula_variant": "standard",
+      "source_record_id": "willow-wood",
+      "output_quantity": 5,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-bamboo",
+      "facility_id": "woodland",
+      "output_item_id": "item-bamboo",
+      "formula_variant": "standard",
+      "source_record_id": "bamboo",
+      "output_quantity": 10,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-lemon",
+      "facility_id": "woodland",
+      "output_item_id": "item-lemon",
+      "formula_variant": "standard",
+      "source_record_id": "lemon",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-apple",
+      "facility_id": "woodland",
+      "output_item_id": "item-apple",
+      "formula_variant": "standard",
+      "source_record_id": "apple",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-cherry-blossom",
+      "facility_id": "woodland",
+      "output_item_id": "item-cherry-blossom",
+      "formula_variant": "standard",
+      "source_record_id": "cherry-blossom",
+      "output_quantity": 7,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-maple-syrup",
+      "facility_id": "woodland",
+      "output_item_id": "item-maple-syrup",
+      "formula_variant": "standard",
+      "source_record_id": "maple-syrup",
+      "output_quantity": 9,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-quick-bamboo",
+      "facility_id": "woodland",
+      "output_item_id": "item-bamboo",
+      "formula_variant": "quick",
+      "source_record_id": "quick-bamboo",
+      "output_quantity": 23,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-chestnut",
+      "facility_id": "woodland",
+      "output_item_id": "item-chestnut",
+      "formula_variant": "standard",
+      "source_record_id": "chestnut",
+      "output_quantity": 7,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-palm-bark",
+      "facility_id": "woodland",
+      "output_item_id": "item-palm-bark",
+      "formula_variant": "standard",
+      "source_record_id": "palm-bark",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-quick-lemon",
+      "facility_id": "woodland",
+      "output_item_id": "item-lemon",
+      "formula_variant": "quick",
+      "source_record_id": "quick-lemon",
+      "output_quantity": 42,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-walnut",
+      "facility_id": "woodland",
+      "output_item_id": "item-walnut",
+      "formula_variant": "standard",
+      "source_record_id": "walnut",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-coconut",
+      "facility_id": "woodland",
+      "output_item_id": "item-coconut",
+      "formula_variant": "standard",
+      "source_record_id": "coconut",
+      "output_quantity": 5,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-natural-rubber",
+      "facility_id": "woodland",
+      "output_item_id": "item-natural-rubber",
+      "formula_variant": "standard",
+      "source_record_id": "natural-rubber",
+      "output_quantity": 3,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-quick-maple-syrup",
+      "facility_id": "woodland",
+      "output_item_id": "item-maple-syrup",
+      "formula_variant": "quick",
+      "source_record_id": "quick-maple-syrup",
+      "output_quantity": 30,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-cocoa",
+      "facility_id": "woodland",
+      "output_item_id": "item-cocoa",
+      "formula_variant": "standard",
+      "source_record_id": "cocoa",
+      "output_quantity": 6,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-orange-flower",
+      "facility_id": "woodland",
+      "output_item_id": "item-orange-flower",
+      "formula_variant": "standard",
+      "source_record_id": "orange-flower",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    },
+    {
+      "formula_id": "woodland-quick-coconut",
+      "facility_id": "woodland",
+      "output_item_id": "item-coconut",
+      "formula_variant": "quick",
+      "source_record_id": "quick-coconut",
+      "output_quantity": 8,
+      "source_path": "data/homeland/resources/resource-production-source-catalogue.json"
+    }
+  ],
+  "formulas": [
+    {
+      "formula_id": "carousel-mill-wheatmeal",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-wheatmeal",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Wind",
+      "required_ability_level": 1,
+      "source_reported_sale_value": 70,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-milled-rice",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-milled-rice",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Wind",
+      "required_ability_level": 1,
+      "source_reported_sale_value": 240,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-tofu",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-tofu",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Wind",
+      "required_ability_level": 1,
+      "source_reported_sale_value": 230,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-lavender-powder",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-lavender-powder",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 68,
+      "required_ability": "Wind",
+      "required_ability_level": 2,
+      "source_reported_sale_value": 650,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-ginseng-powder",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-ginseng-powder",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 1160,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-rice-drink",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-rice-drink",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 1860,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 108,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-coconut-oil",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-coconut-oil",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 1580,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-refined-flour",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-refined-flour",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 1260,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-cocoa-powder",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-cocoa-powder",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 2470,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-coconut-milk",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-coconut-milk",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 3820,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 108,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-pearl-powder",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-pearl-powder",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 1810,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-bright-silver-powder",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-bright-silver-powder",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 3140,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-gold-dust",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-gold-dust",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 3140,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    },
+    {
+      "formula_id": "carousel-mill-sorghum-flour",
+      "facility_id": "carousel-mill",
+      "output_item_id": "item-sorghum-flour",
+      "output_quantity": null,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Wind",
+      "required_ability_level": 3,
+      "source_reported_sale_value": 3310,
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 54,
+        "timer_status": "source-reported/modelled"
+      },
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
+    }
+  ],
+  "input_edges": [
+    {
+      "from_item_id": "item-wheat",
+      "to_formula_id": "carousel-mill-wheatmeal",
+      "quantity": 50,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-rice",
+      "to_formula_id": "carousel-mill-milled-rice",
+      "quantity": 18,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-soybean",
+      "to_formula_id": "carousel-mill-tofu",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-lavender",
+      "to_formula_id": "carousel-mill-lavender-powder",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-ginseng",
+      "to_formula_id": "carousel-mill-ginseng-powder",
+      "quantity": 3,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "to_formula_id": "carousel-mill-rice-drink",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-plain-fresh-water",
+      "to_formula_id": "carousel-mill-rice-drink",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut",
+      "to_formula_id": "carousel-mill-coconut-oil",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-premium-wheat",
+      "to_formula_id": "carousel-mill-refined-flour",
+      "quantity": 15,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-cocoa",
+      "to_formula_id": "carousel-mill-cocoa-powder",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut",
+      "to_formula_id": "carousel-mill-coconut-milk",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-natural-mineral-spring",
+      "to_formula_id": "carousel-mill-coconut-milk",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-pearl",
+      "to_formula_id": "carousel-mill-pearl-powder",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-silver-ore",
+      "to_formula_id": "carousel-mill-bright-silver-powder",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-gold-speck-cap",
+      "to_formula_id": "carousel-mill-gold-dust",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-sorghum",
+      "to_formula_id": "carousel-mill-sorghum-flour",
+      "quantity": 10,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    }
+  ],
+  "output_edges": [
+    {
+      "from_formula_id": "carousel-mill-wheatmeal",
+      "to_item_id": "item-wheatmeal",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-milled-rice",
+      "to_item_id": "item-milled-rice",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-tofu",
+      "to_item_id": "item-tofu",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-lavender-powder",
+      "to_item_id": "item-lavender-powder",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-ginseng-powder",
+      "to_item_id": "item-ginseng-powder",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-rice-drink",
+      "to_item_id": "item-rice-drink",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-coconut-oil",
+      "to_item_id": "item-coconut-oil",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-refined-flour",
+      "to_item_id": "item-refined-flour",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-cocoa-powder",
+      "to_item_id": "item-cocoa-powder",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-coconut-milk",
+      "to_item_id": "item-coconut-milk",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-pearl-powder",
+      "to_item_id": "item-pearl-powder",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-bright-silver-powder",
+      "to_item_id": "item-bright-silver-powder",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-gold-dust",
+      "to_item_id": "item-gold-dust",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_formula_id": "carousel-mill-sorghum-flour",
+      "to_item_id": "item-sorghum-flour",
+      "quantity": null,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    }
+  ],
+  "byproduct_rules": [
+    {
+      "item_id": "item-mineral-sand",
+      "facility_id": "mine",
+      "quantity_by_facility_level": [
+        3,
+        16,
+        32,
+        56,
+        86,
+        122,
+        165
+      ],
+      "relation": "co_output_of_each_primary_mine_batch",
+      "separate_timer": false
+    },
+    {
+      "item_id": "item-wood-block",
+      "facility_id": "woodland",
+      "quantity_by_facility_level": [
+        1,
+        8,
+        21,
+        47,
+        75,
+        122
+      ],
+      "relation": "co_output_of_each_primary_woodland_harvest",
+      "separate_timer": false
+    }
+  ],
+  "downstream_consumer_edges": [
+    {
+      "from_item_id": "item-wheatmeal",
+      "downstream_recipe_name": "Apple Tart",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-wheatmeal",
+      "downstream_recipe_name": "Bread",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-wheatmeal",
+      "downstream_recipe_name": "Premium Bread",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-wheatmeal",
+      "downstream_recipe_name": "Lavender Cookies",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-wheatmeal",
+      "downstream_recipe_name": "Rose Shortbread",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Rice Drink",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Soy Sauce Fried Rice",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Toasted Rice Green Tea",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Ginseng Porridge",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Plain Rice Porridge",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Premium Sweet Rice Wine",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Sweet Rice Drink",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Magic Pumpkin Cake",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-milled-rice",
+      "downstream_recipe_name": "Cherry Blossom Rice Ball",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-tofu",
+      "downstream_recipe_name": "Dried Bean Curd",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-tofu",
+      "downstream_recipe_name": "Soy Sauce Tofu",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-lavender-powder",
+      "downstream_recipe_name": "Lavender Cookies",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-lavender-powder",
+      "downstream_recipe_name": "Lavender Sachet",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-ginseng-powder",
+      "downstream_recipe_name": "Ginseng Chestnut Cake",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-ginseng-powder",
+      "downstream_recipe_name": "Herbal Ginseng Aroma",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-rice-drink",
+      "downstream_recipe_name": "Steamed Vermicelli Roll",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-rice-drink",
+      "downstream_recipe_name": "Walnut Cake",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-rice-drink",
+      "downstream_recipe_name": "Rice Vinegar",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-oil",
+      "downstream_recipe_name": "Soap",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-oil",
+      "downstream_recipe_name": "Premium Soap",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-oil",
+      "downstream_recipe_name": "Lotion",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-oil",
+      "downstream_recipe_name": "Strawberry Cream Puff",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-refined-flour",
+      "downstream_recipe_name": "Coconut Cookie",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-refined-flour",
+      "downstream_recipe_name": "Flower Bread",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-refined-flour",
+      "downstream_recipe_name": "Strawberry Cream Puff",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-cocoa-powder",
+      "downstream_recipe_name": "Cocoa Spread",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-cocoa-powder",
+      "downstream_recipe_name": "Coconut Cocoa",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-cocoa-powder",
+      "downstream_recipe_name": "Hot Cocoa",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-milk",
+      "downstream_recipe_name": "Berry Chocolate Coconut Pudding",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-milk",
+      "downstream_recipe_name": "Premium Berry Chocolate Coconut Pudding",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-coconut-milk",
+      "downstream_recipe_name": "Coconut Milk Lotion",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-pearl-powder",
+      "downstream_recipe_name": "Pearl Face Cream",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-bright-silver-powder",
+      "downstream_recipe_name": "Glitter Powder",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-gold-dust",
+      "downstream_recipe_name": "Glitter Powder",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    },
+    {
+      "from_item_id": "item-gold-dust",
+      "downstream_recipe_name": "Gold Dust Sachet",
+      "downstream_facility_id": null,
+      "edge_status": "consumer_named_formula_not_yet_normalized",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+    }
+  ],
+  "unresolved": [
+    "Carousel Mill output quantities are not stated in cited crosswalk section; remain null.",
+    "Downstream recipe names are captured, but their own canonical formula IDs and full input sets are not normalized here.",
+    "Seed item identities and seed costs are not fully represented in this item layer.",
+    "Complete 23-station dependency graph remains incomplete.",
+    "Pearl and Gold-Speck Cap upstream routes are source-attributed but upstream formula records are not structured here."
+  ]
+}
