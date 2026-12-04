@@ -1,0 +1,286 @@
+{
+  "dataset_id": "homeland_facility_navigation_registry",
+  "schema_version": "1.0.0",
+  "generated_from": {
+    "repository": "Pheonnes/aniimo-research",
+    "source_path": "docs/homeland/facilities/README.md",
+    "source_snapshot_date": "2026-12-04"
+  },
+  "purpose": "Navigation and coverage registry only. This is not a complete unlock, upgrade, slot, recipe, output, staffing, timing, power, or resource dataset.",
+  "coverage": {
+    "facility_families": 29,
+    "focused_audit_claim": "29/29 facility families marked complete in the source index dated 2026-12-02",
+    "claim_scope": "focused facility documentation coverage; not independent client validation and not recipe-row ingestion"
+  },
+  "fields": {
+    "facility_id": "Stable project-local slug; not a game-supplied ID.",
+    "facility_name": "Name as rendered in the repository index.",
+    "facility_class": "Navigation grouping assigned from the index's section placement.",
+    "canonical_overview_path": "Canonical facility overview page.",
+    "detail_directory": "Optional subpage directory when linked in the index.",
+    "documentation_status": "Status stated by the source index; does not imply every underlying value is client-verified."
+  },
+  "facilities": [
+    {
+      "facility_id": "farmland",
+      "facility_name": "Farmland",
+      "facility_class": "resource_production",
+      "canonical_overview_path": "docs/homeland/facilities/farmland.md",
+      "detail_directory": "docs/homeland/facilities/farmland/",
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "mine",
+      "facility_name": "Mine",
+      "facility_class": "resource_production",
+      "canonical_overview_path": "docs/homeland/facilities/mine.md",
+      "detail_directory": "docs/homeland/facilities/mine/",
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "well",
+      "facility_name": "Well",
+      "facility_class": "resource_production",
+      "canonical_overview_path": "docs/homeland/facilities/well.md",
+      "detail_directory": "docs/homeland/facilities/well/",
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "woodland",
+      "facility_name": "Woodland",
+      "facility_class": "resource_production",
+      "canonical_overview_path": "docs/homeland/facilities/woodland.md",
+      "detail_directory": "docs/homeland/facilities/woodland/",
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "carousel-mill",
+      "facility_name": "Carousel Mill",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/carousel-mill.md",
+      "detail_directory": "docs/homeland/facilities/carousel-mill/",
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "crafting-table",
+      "facility_name": "Crafting Table",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/crafting-table.md",
+      "detail_directory": "docs/homeland/facilities/crafting-table/",
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "facility_name": "Jukebox Dryer",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/jukebox-dryer.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "facility_name": "Claw Game Cooker",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "simmering-pot",
+      "facility_name": "Simmering Pot",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/simmering-pot.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "facility_name": "Bouncy Brew Keg",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "facility_name": "Phonolfactory Table",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/phonolfactory-table.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "facility_name": "Woodworking Bench",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/woodworking-bench.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "facility_name": "Chimney Kiln",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/chimney-kiln.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "facility_name": "Joy Wheel Loom",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "blazing-stove",
+      "facility_name": "Blazing Stove",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/blazing-stove.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "pickling-jar",
+      "facility_name": "Pickling Jar",
+      "facility_class": "materials_processing",
+      "canonical_overview_path": "docs/homeland/facilities/pickling-jar.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "aniipod-maker",
+      "facility_name": "Aniipod Maker",
+      "facility_class": "item_production",
+      "canonical_overview_path": "docs/homeland/facilities/aniipod-maker.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "dance-pad-polisher",
+      "facility_name": "Dance Pad Polisher",
+      "facility_class": "item_production",
+      "canonical_overview_path": "docs/homeland/facilities/dance-pad-polisher.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "crackle-generator",
+      "facility_name": "Crackle Generator",
+      "facility_class": "power_infrastructure",
+      "canonical_overview_path": "docs/homeland/facilities/crackle-generator.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "crackle-power-pole",
+      "facility_name": "Crackle Power Pole",
+      "facility_class": "power_infrastructure",
+      "canonical_overview_path": "docs/homeland/facilities/crackle-power-pole.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "heat-furnace",
+      "facility_name": "Heat Furnace",
+      "facility_class": "environment_infrastructure",
+      "canonical_overview_path": "docs/homeland/facilities/heat-furnace.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "cooling-unit",
+      "facility_name": "Cooling Unit",
+      "facility_class": "environment_infrastructure",
+      "canonical_overview_path": "docs/homeland/facilities/cooling-unit.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "sunlamp",
+      "facility_name": "Sunlamp",
+      "facility_class": "environment_infrastructure",
+      "canonical_overview_path": "docs/homeland/facilities/sunlamp.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "facility_name": "Tidewhisper Sandcastle",
+      "facility_class": "specialized_production",
+      "canonical_overview_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "facility_name": "Nimbus Bed",
+      "facility_class": "specialized_production",
+      "canonical_overview_path": "docs/homeland/facilities/nimbus-bed.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "dewy-house",
+      "facility_name": "Dewy House",
+      "facility_class": "specialized_production",
+      "canonical_overview_path": "docs/homeland/facilities/dewy-house.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "facility_name": "Starfall Hammock",
+      "facility_class": "specialized_production",
+      "canonical_overview_path": "docs/homeland/facilities/starfall-hammock.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "floral-windmill",
+      "facility_name": "Floral Windmill",
+      "facility_class": "specialized_production",
+      "canonical_overview_path": "docs/homeland/facilities/floral-windmill.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    },
+    {
+      "facility_id": "hatchinator",
+      "facility_name": "Hatchinator",
+      "facility_class": "aniimo_facility",
+      "canonical_overview_path": "docs/homeland/facilities/hatchinator.md",
+      "detail_directory": null,
+      "documentation_status": "focused_audit_complete_per_facilities_index",
+      "evidence_scope": "repository_documentation_index_claim"
+    }
+  ]
+}
