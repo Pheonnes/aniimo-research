@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""Check stable keys, declared record counts, and core cross-dataset references."""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+failures: list[str] = []
+checks = 0
+
+
+def load(rel: str):
+    return json.loads((ROOT / rel).read_text(encoding="utf-8"))
+
+
+def require(condition: bool, message: str) -> None:
+    global checks
+    checks += 1
+    if not condition:
+        failures.append(message)
+
+
+def unique(records, fields: list[str], label: str) -> None:
+    values = []
+    for row in records:
+        if not isinstance(row, dict) or not all(field in row for field in fields):
+            return
+        values.append(tuple(str(row[field]) for field in fields))
+    require(len(values) == len(set(values)), f"{label}: duplicate key {fields}.")
+
+
+def main() -> int:
+    catalogue = load("data/dataset-catalogue.json")
+    # Declared record counts are checked only where the catalogue names one
+    # unambiguous top-level array collection.
+    for entry in catalogue["datasets"]:
+        collection = entry.get("primary_collection")
+        expected = entry.get("record_count")
+        if not collection or expected is None or "+" in collection or "." in collection:
+            continue
+        document = load(entry["path"])
+        records = document.get(collection) if isinstance(document, dict) else None
+        if isinstance(records, list):
+            require(
+                len(records) == expected,
+                f"{entry['path']}: {collection} has {len(records)} rows; catalogue says {expected}.",
+            )
+
+        # A primary key is checked only when every named key component is an
+        # actual field on every row; descriptive pseudo-fields are not guessed.
+        if isinstance(records, list):
+            fields = [part.strip() for part in entry.get("primary_key", "").split("+")]
+            if fields and all(fields) and all(
+                isinstance(row, dict) and all(field in row for field in fields)
+                for row in records
+            ):
+                unique(records, fields, entry["path"])
+
+    forms = load("data/aniimo/forms/multi-form-catalogue-225.json")["records"]
+    skills = load("data/aniimo/skills/skill-definitions-355.json")["records"]
+    traits = load("data/aniimo/traits/trait-definitions-72.json")["records"]
+    unique(forms, ["form_id"], "Aniimo forms")
+    unique(skills, ["skill_id"], "Aniimo skills")
+    unique(traits, ["trait_id"], "Aniimo traits")
+
+    nav = load("data/homeland/facilities/facility-navigation-registry.json")
+    specs = load("data/homeland/facilities/facility-specifications.json")
+    nav_ids = {row["facility_id"] for row in nav["facilities"]}
+    spec_ids = {row["facility_id"] for row in specs["facilities"]}
+    unique(nav["facilities"], ["facility_id"], "Facility navigation registry")
+    unique(specs["facilities"], ["facility_id"], "Facility specifications")
+    require(nav_ids == spec_ids, "Facility navigation and specification facility IDs differ.")
+
+    graph = load("data/homeland/resources/canonical-items-and-dependency-edges.json")
+    item_ids = {row["item_id"] for row in graph["items"]}
+    formula_ids = {row["formula_id"] for row in graph["formulas"]}
+    unique(graph["items"], ["item_id"], "Production graph items")
+    unique(graph["formulas"], ["formula_id"], "Production graph formulas")
+    require(
+        all(row["from_item_id"] in item_ids and row["to_formula_id"] in formula_ids
+            for row in graph["input_edges"]),
+        "Production graph contains an input edge with an unknown item or formula ID.",
+    )
+    require(
+        all(row["from_formula_id"] in formula_ids and row["to_item_id"] in item_ids
+            for row in graph["output_edges"]),
+        "Production graph contains an output edge with an unknown formula or item ID.",
+    )
+    require(
+        all(row["facility_id"] in nav_ids and row["output_item_id"] in item_ids
+            for row in graph["resource_formula_links"]),
+        "Resource formula link contains an unknown facility or output item ID.",
+    )
+    require(
+        all(row["facility_id"] in nav_ids and row["item_id"] in item_ids
+            for row in graph["byproduct_rules"]),
+        "Byproduct rule contains an unknown facility or item ID.",
+    )
+    require(
+        all(row["from_item_id"] in item_ids and row["downstream_facility_id"] in nav_ids
+            for row in graph["downstream_consumer_edges"]),
+        "Downstream-consumer edge contains an unknown item or facility ID.",
+    )
+    require(
+        all(row["facility_id"] in nav_ids and row["output_item_id"] in item_ids
+            for row in graph["formulas"]),
+        "Production formula contains an unknown facility or output item ID.",
+    )
+
+    # The source-native resource formula IDs are deliberately distinct from
+    # normalized production-graph formula IDs; only item/facility links are joined.
+    registry = load("data/homeland/dataset-registry.json")
+    for item in registry["datasets"]:
+        target = ROOT / item["path"]
+        require(target.exists(), f"Homeland dataset registry path does not exist: {item['path']}")
+
+    for facility in nav["facilities"]:
+        overview = ROOT / facility["canonical_overview_path"]
+        require(overview.is_file(), f"Facility overview page missing: {facility['canonical_overview_path']}")
+
+    print(f"Integrity checks executed: {checks}.")
+    if failures:
+        print("\nINTEGRITY FAILURES:")
+        for failure in failures:
+            print(f"- {failure}")
+        return 1
+    print("Record counts, applicable primary keys, facility joins and production-graph references passed.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
