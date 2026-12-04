@@ -159,7 +159,7 @@ def main() -> int:
         elif old_fingerprint != new_fingerprint:
             event = {
                 "event_id": hashlib.sha256(
-                    f"{source_id}|{old_fingerprint}|{new_fingerprint}".encode("utf-8")
+                    f"{source_id}|{old_fingerprint}|{new_fingerprint}|{detected_at}".encode("utf-8")
                 ).hexdigest()[:20],
                 "detected_at": detected_at,
                 "status": "UNREVIEWED",
