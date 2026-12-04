@@ -15,17 +15,100 @@
       "checkpoint_id": "RV2-BASELINE",
       "rv": 2,
       "home_capacity": 8,
-      "status": "NOT_TESTED",
-      "priority": "P0",
-      "rationale": "First automated staffing; tight eight-slot roster and first hauling/workshop trade-offs.",
-      "recipe_tests": [],
-      "open_questions": [
-        "Which recipes are active and supplied in this RV?",
-        "What exact Ability Distribution/recipe step is selected in the client?",
-        "Which exact form and work level performs the target job most reliably?",
-        "Does a multi-suitability worker switch tasks, and under what conditions?",
-        "What is the marginal benefit and opportunity cost of each additional hauler?"
-      ]
+      "status": "PRE_REGISTERED",
+      "recipe_tests": [
+        {
+          "test_id": "RV2-MILL-WHEATMEAL",
+          "facility": "Carousel Mill",
+          "facility_level": 1,
+          "recipe": "Wheatmeal",
+          "inputs_per_batch": {
+            "Wheat": 50
+          },
+          "outputs_per_batch": {
+            "Wheatmeal": 1
+          },
+          "workload": 54,
+          "required_ability": "Wind",
+          "required_level": 1,
+          "recipe_source": "docs/homeland/facilities/carousel-mill/recipes.md",
+          "candidate_comparisons": [
+            "Wind Lv1 baseline",
+            "Wind Lv3 candidate",
+            "Tenacious vs non-Tenacious same-level instance where available"
+          ],
+          "hauling_comparison": [
+            "0",
+            "1",
+            "2 only if marginal improvement"
+          ],
+          "valid_repeats_minimum": 3,
+          "live_ability_distribution": "PENDING_CAPTURE",
+          "trial_records": [],
+          "recommendation_status": "NOT_TESTED"
+        },
+        {
+          "test_id": "RV2-POLISHER-GROWTH-BUD",
+          "facility": "Dance Pad Polisher",
+          "facility_level": 1,
+          "recipe": "Growth Bud",
+          "inputs_per_batch": {
+            "Potato": 23
+          },
+          "outputs_per_batch": {
+            "Growth Bud": 3
+          },
+          "workload": 1200,
+          "required_ability": "Lightning",
+          "required_level": 1,
+          "recipe_source": "docs/homeland/facilities/dance-pad-polisher.md",
+          "candidate_comparisons": [
+            "Lightning Lv1 baseline",
+            "Higher-level Lightning candidate"
+          ],
+          "hauling_comparison": [
+            "0",
+            "1",
+            "2 only if marginal improvement"
+          ],
+          "valid_repeats_minimum": 3,
+          "live_ability_distribution": "PENDING_CAPTURE",
+          "trial_records": [],
+          "recommendation_status": "NOT_TESTED"
+        },
+        {
+          "test_id": "RV2-FARMLAND-WHEAT",
+          "facility": "Farmland",
+          "facility_level": 1,
+          "recipe": "Wheat",
+          "growth_time_source_snapshot": "4m",
+          "reported_tending_abilities": [
+            "Grass Lv1",
+            "Dark Lv1"
+          ],
+          "ability_distribution_status": "PENDING_POST_UPDATE_CLIENT_CAPTURE",
+          "post_2026_11_26_rain_watering_validation": "REQUIRED",
+          "trial_records": [],
+          "recommendation_status": "NOT_TESTED"
+        },
+        {
+          "test_id": "RV2-FARMLAND-POTATO",
+          "facility": "Farmland",
+          "facility_level": 2,
+          "recipe": "Potato",
+          "growth_time_source_snapshot": "10m40s",
+          "reported_tending_abilities": [
+            "Earth Lv1",
+            "Grass Lv1",
+            "Dark Lv1"
+          ],
+          "ability_distribution_status": "PENDING_POST_UPDATE_CLIENT_CAPTURE",
+          "post_2026_11_26_rain_watering_validation": "REQUIRED",
+          "trial_records": [],
+          "recommendation_status": "NOT_TESTED"
+        }
+      ],
+      "status_note": "Pre-registered from existing source-reconciled repository data. No live-client trials or final staffing recommendations are claimed."
     },
     {
       "checkpoint_id": "RV6-BASELINE",
