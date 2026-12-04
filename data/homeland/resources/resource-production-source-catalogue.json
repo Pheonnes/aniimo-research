@@ -1,0 +1,1010 @@
+{
+  "dataset_id": "homeland_resource_production_source_native_catalogue",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Structured transcription of existing repository source tables for resource-producing facilities. These are source-reported baselines, not independently verified live-client values.",
+  "record_identity": "Project-local formula/output slugs; not game-provided IDs.",
+  "sources": [
+    {
+      "facility": "Farmland",
+      "path": "docs/homeland/facilities/farmland/recipes.md",
+      "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+      "source_url": "https://aniimoguide.com/homeland/recipes"
+    },
+    {
+      "facility": "Farmland",
+      "path": "docs/homeland/facilities/farmland/upgrades.md",
+      "source_snapshot": "AniimoGuide; checked 2026-11-23; build 1.1.3846247",
+      "source_url": "https://aniimoguide.com/homeland/facilities/farmland"
+    },
+    {
+      "facility": "Mine",
+      "path": "docs/homeland/facilities/mine/outputs.md",
+      "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+      "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/"
+    },
+    {
+      "facility": "Mine",
+      "path": "docs/homeland/facilities/mine/timing-staffing.md",
+      "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+      "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/"
+    },
+    {
+      "facility": "Well",
+      "path": "docs/homeland/facilities/well/outputs.md",
+      "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+      "source_url": "https://aniimotools.dev/systems/homeland/stations/well/"
+    },
+    {
+      "facility": "Well",
+      "path": "docs/homeland/facilities/well/timing-staffing.md",
+      "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+      "source_url": "https://aniimotools.dev/systems/homeland/stations/well/"
+    },
+    {
+      "facility": "Woodland",
+      "path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+      "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+      "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/"
+    }
+  ],
+  "catalogue": {
+    "farmland": {
+      "formula_count": 25,
+      "records": [
+        {
+          "formula_id": "wheat",
+          "output": "Wheat",
+          "facility_level": 1,
+          "rv_unlock": 1,
+          "growth_and_environment": "4m",
+          "source_reported_tending_abilities": [
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 5,
+          "seed_cost": "Free",
+          "sale_price_per_unit": 1,
+          "source_model_gross_per_hour": 100,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "potato",
+          "output": "Potato",
+          "facility_level": 2,
+          "rv_unlock": 2,
+          "growth_and_environment": "10m40s",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 2,
+          "seed_cost": 1,
+          "sale_price_per_unit": 8,
+          "source_model_gross_per_hour": 113,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "quick-wheat",
+          "output": "Quick Wheat",
+          "facility_level": 2,
+          "rv_unlock": 3,
+          "growth_and_environment": "20m",
+          "source_reported_tending_abilities": [
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 42,
+          "seed_cost": "Free",
+          "sale_price_per_unit": 1,
+          "source_model_gross_per_hour": 168,
+          "additional_gate_or_note": "Ecological Module Lv1"
+        },
+        {
+          "formula_id": "rice",
+          "output": "Rice",
+          "facility_level": 3,
+          "rv_unlock": 5,
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 18,
+          "seed_cost": 12,
+          "sale_price_per_unit": 10,
+          "source_model_gross_per_hour": 336,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "soybean",
+          "output": "Soybean",
+          "facility_level": 3,
+          "rv_unlock": 5,
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 16,
+          "seed_cost": 12,
+          "sale_price_per_unit": 11,
+          "source_model_gross_per_hour": 328,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "cotton",
+          "output": "Cotton",
+          "facility_level": 4,
+          "rv_unlock": 7,
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 7,
+          "seed_cost": 21,
+          "sale_price_per_unit": 44,
+          "source_model_gross_per_hour": 574,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "rose",
+          "output": "Rose",
+          "facility_level": 4,
+          "rv_unlock": 7,
+          "growth_and_environment": "40m; Cool",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 8,
+          "seed_cost": 21,
+          "sale_price_per_unit": 39,
+          "source_model_gross_per_hour": 582,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "quick-potato",
+          "output": "Quick Potato",
+          "facility_level": 4,
+          "rv_unlock": 8,
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 46,
+          "seed_cost": 1,
+          "sale_price_per_unit": 8,
+          "source_model_gross_per_hour": 734,
+          "additional_gate_or_note": "Ecological Module Lv3"
+        },
+        {
+          "formula_id": "lavender",
+          "output": "Lavender",
+          "facility_level": 5,
+          "rv_unlock": 9,
+          "growth_and_environment": "40m; Adequate light",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 7,
+          "seed_cost": 32,
+          "sale_price_per_unit": 69,
+          "source_model_gross_per_hour": 902,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "strawberry",
+          "output": "Strawberry",
+          "facility_level": 5,
+          "rv_unlock": 9,
+          "growth_and_environment": "40m; Cool",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 8,
+          "seed_cost": 32,
+          "sale_price_per_unit": 61,
+          "source_model_gross_per_hour": 912,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "sugarcane",
+          "output": "Sugarcane",
+          "facility_level": 5,
+          "rv_unlock": 9,
+          "growth_and_environment": "40m; Scorching",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 6,
+          "seed_cost": 32,
+          "sale_price_per_unit": 81,
+          "source_model_gross_per_hour": 908,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "ginseng",
+          "output": "Ginseng",
+          "facility_level": 6,
+          "rv_unlock": 12,
+          "growth_and_environment": "40m; Cool",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 3,
+          "seed_cost": 56,
+          "sale_price_per_unit": 280,
+          "source_model_gross_per_hour": 1568,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "grapes",
+          "output": "Grapes",
+          "facility_level": 6,
+          "rv_unlock": 12,
+          "growth_and_environment": "40m; Adequate light",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 9,
+          "seed_cost": 56,
+          "sale_price_per_unit": 93,
+          "source_model_gross_per_hour": 1562,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "premium-wheat",
+          "output": "Premium Wheat",
+          "facility_level": 6,
+          "rv_unlock": 12,
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 15,
+          "seed_cost": "Free",
+          "sale_price_per_unit": 52,
+          "source_model_gross_per_hour": 1560,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "quick-rice",
+          "output": "Quick Rice",
+          "facility_level": 6,
+          "rv_unlock": 12,
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 79,
+          "seed_cost": 12,
+          "sale_price_per_unit": 10,
+          "source_model_gross_per_hour": 1556,
+          "additional_gate_or_note": "Ecological Module Lv5"
+        },
+        {
+          "formula_id": "agave",
+          "output": "Agave",
+          "facility_level": 7,
+          "rv_unlock": 16,
+          "growth_and_environment": "40m; Scorching",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 6,
+          "seed_cost": 97,
+          "sale_price_per_unit": 240,
+          "source_model_gross_per_hour": 2686,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "cranberry",
+          "output": "Cranberry",
+          "facility_level": 7,
+          "rv_unlock": 16,
+          "growth_and_environment": "40m; Freeze",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 7,
+          "seed_cost": 97,
+          "sale_price_per_unit": 210,
+          "source_model_gross_per_hour": 2746,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "quick-strawberry",
+          "output": "Quick Strawberry",
+          "facility_level": 7,
+          "rv_unlock": 17,
+          "growth_and_environment": "40m; Cool",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 26,
+          "seed_cost": 32,
+          "sale_price_per_unit": 61,
+          "source_model_gross_per_hour": 3108,
+          "additional_gate_or_note": "Ecological Module Lv7"
+        },
+        {
+          "formula_id": "premium-potato",
+          "output": "Premium Potato",
+          "facility_level": 8,
+          "rv_unlock": 21,
+          "growth_and_environment": "30m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 6,
+          "seed_cost": 1,
+          "sale_price_per_unit": 386,
+          "source_model_gross_per_hour": 6173,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "quick-agave",
+          "output": "Quick Agave",
+          "facility_level": 8,
+          "rv_unlock": 21,
+          "growth_and_environment": "30m; Scorching",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 10,
+          "seed_cost": 97,
+          "sale_price_per_unit": 240,
+          "source_model_gross_per_hour": 6141,
+          "additional_gate_or_note": "Ecological Module Lv9"
+        },
+        {
+          "formula_id": "sorghum",
+          "output": "Sorghum",
+          "facility_level": 8,
+          "rv_unlock": 21,
+          "growth_and_environment": "30m; Adequate light",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1"
+          ],
+          "output_quantity": 10,
+          "seed_cost": 165,
+          "sale_price_per_unit": 248,
+          "source_model_gross_per_hour": 6173,
+          "additional_gate_or_note": null
+        },
+        {
+          "formula_id": "magic-pumpkin",
+          "output": "Magic Pumpkin",
+          "facility_level": 5,
+          "rv_unlock": "Season",
+          "growth_and_environment": "30m; Adequate light",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 8,
+          "seed_cost": null,
+          "sale_price_per_unit": 61,
+          "source_model_gross_per_hour": 1301,
+          "additional_gate_or_note": "Seasonal formula; quest note"
+        },
+        {
+          "formula_id": "memory-lanternfruit",
+          "output": "Memory Lanternfruit",
+          "facility_level": 5,
+          "rv_unlock": "Season",
+          "growth_and_environment": "30m; Adequate light",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1"
+          ],
+          "output_quantity": 8,
+          "seed_cost": null,
+          "sale_price_per_unit": 61,
+          "source_model_gross_per_hour": 1301,
+          "additional_gate_or_note": "Seasonal formula; quest note"
+        },
+        {
+          "formula_id": "moondew-radish",
+          "output": "Moondew Radish",
+          "facility_level": 1,
+          "rv_unlock": "Season",
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1*"
+          ],
+          "output_quantity": 8,
+          "seed_cost": null,
+          "sale_price_per_unit": 74,
+          "source_model_gross_per_hour": 1184,
+          "additional_gate_or_note": "Seasonal formula; quest note"
+        },
+        {
+          "formula_id": "waxing-moon-pepper",
+          "output": "Waxing Moon Pepper",
+          "facility_level": 1,
+          "rv_unlock": "Season",
+          "growth_and_environment": "40m",
+          "source_reported_tending_abilities": [
+            "Earth 1",
+            "Grass 1",
+            "Dark 1*"
+          ],
+          "output_quantity": 8,
+          "seed_cost": null,
+          "sale_price_per_unit": 74,
+          "source_model_gross_per_hour": 1184,
+          "additional_gate_or_note": "Seasonal formula; quest note"
+        }
+      ],
+      "notes": [
+        "The 25 rows include 21 non-seasonal growable formulas and four seasonal formulas; Quick formulas are alternate formulas, not new crop species.",
+        "Source gross/hour is a community model and may rely on pre-patch watering assumptions.",
+        "Official 2026-11-26 update says rain waters Home crops automatically; current formula-level Water requirements and post-update timings are unresolved.",
+        "Moondew Radish and Waxing Moon Pepper ability distribution conflict: source game-file note lists Dark 1 and Grass 1; displayed table's Earth/Grass/Dark combination remains unresolved.",
+        "Seasonal note acquisition differs; quest reward notes must not be treated as Dream Spark purchases without source support."
+      ]
+    },
+    "mine": {
+      "output_count": 7,
+      "records": [
+        {
+          "output_id": "rock",
+          "facility_level": 1,
+          "output_quantity": 6,
+          "mineral_sand_byproduct": 3,
+          "workload": 900,
+          "required_earth_level": 1,
+          "co_op_gross_sale": 42
+        },
+        {
+          "output_id": "clay",
+          "facility_level": 2,
+          "output_quantity": 10,
+          "mineral_sand_byproduct": 16,
+          "workload": 2250,
+          "required_earth_level": 2,
+          "co_op_gross_sale": 220
+        },
+        {
+          "output_id": "shell",
+          "facility_level": 3,
+          "output_quantity": 6,
+          "mineral_sand_byproduct": 32,
+          "workload": 2250,
+          "required_earth_level": 2,
+          "co_op_gross_sale": 456
+        },
+        {
+          "output_id": "copper-ore",
+          "facility_level": 4,
+          "output_quantity": 5,
+          "mineral_sand_byproduct": 56,
+          "workload": 2700,
+          "required_earth_level": 3,
+          "co_op_gross_sale": 800
+        },
+        {
+          "output_id": "quartz-ore",
+          "facility_level": 5,
+          "output_quantity": 4,
+          "mineral_sand_byproduct": 86,
+          "workload": 2700,
+          "required_earth_level": 3,
+          "co_op_gross_sale": 1200
+        },
+        {
+          "output_id": "gem",
+          "facility_level": 6,
+          "output_quantity": 2,
+          "mineral_sand_byproduct": 122,
+          "workload": 2700,
+          "required_earth_level": 3,
+          "co_op_gross_sale": 1700
+        },
+        {
+          "output_id": "silver-ore",
+          "facility_level": 7,
+          "output_quantity": 2,
+          "mineral_sand_byproduct": 165,
+          "workload": 2700,
+          "required_earth_level": 3,
+          "co_op_gross_sale": 2310
+        }
+      ],
+      "facility": {
+        "unlock_rv": 3,
+        "max_level": 7,
+        "max_level_rv": 21,
+        "worker_slots": 1,
+        "worker_ability": "Earth",
+        "personality_modifier": "Playful +20% efficiency (source-reported)",
+        "storage": {
+          "level_1": 120,
+          "levels_2_to_7": 200
+        },
+        "e_mode_power_draw_by_level": [
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210
+        ]
+      },
+      "timing_model": [
+        {
+          "output_group": "Rock",
+          "workload": 900,
+          "required_earth_level": 1,
+          "minutes_at_required_level": 15,
+          "minutes_at_earth_level_4": 6
+        },
+        {
+          "output_group": "Clay/Shell",
+          "workload": 2250,
+          "required_earth_level": 2,
+          "minutes_at_required_level": 30,
+          "minutes_at_earth_level_4": 16.6667
+        },
+        {
+          "output_group": "Copper/Quartz/Gem/Silver",
+          "workload": 2700,
+          "required_earth_level": 3,
+          "minutes_at_required_level": 30,
+          "minutes_at_earth_level_4": 22.5
+        }
+      ],
+      "notes": [
+        "Mineral Sand is a byproduct, not an input.",
+        "E-mode timings are modeled, not stopwatch-verified.",
+        "Keep mining workload, worker elapsed time, E-mode, stockpile and Hauling transfer separate."
+      ]
+    },
+    "well": {
+      "formula_count": 10,
+      "records": [
+        {
+          "formula_id": "well-water",
+          "facility_level": 1,
+          "output": "well water",
+          "output_quantity": 10,
+          "workload": 1800,
+          "required_water_level": 1,
+          "co_op_gross_sale": 120,
+          "resource_detector_gate": null,
+          "material_inputs": []
+        },
+        {
+          "formula_id": "well-water-detector-1",
+          "facility_level": 1,
+          "output": "well water",
+          "output_quantity": 15,
+          "workload": 1800,
+          "required_water_level": 1,
+          "co_op_gross_sale": 180,
+          "resource_detector_gate": "Resource Detector Lv1",
+          "material_inputs": []
+        },
+        {
+          "formula_id": "plain-fresh-water",
+          "facility_level": 2,
+          "output": "plain fresh water",
+          "output_quantity": 8,
+          "workload": 2250,
+          "required_water_level": 2,
+          "co_op_gross_sale": 368,
+          "resource_detector_gate": null,
+          "material_inputs": []
+        },
+        {
+          "formula_id": "plain-fresh-water-detector-4",
+          "facility_level": 3,
+          "output": "plain fresh water",
+          "output_quantity": 17,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 782,
+          "resource_detector_gate": "Resource Detector Lv4",
+          "material_inputs": []
+        },
+        {
+          "formula_id": "deep-rock-spring-water",
+          "facility_level": 4,
+          "output": "deep rock spring water",
+          "output_quantity": 6,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 900,
+          "resource_detector_gate": null,
+          "material_inputs": []
+        },
+        {
+          "formula_id": "deep-rock-spring-water-detector-6",
+          "facility_level": 4,
+          "output": "deep rock spring water",
+          "output_quantity": 9,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 1350,
+          "resource_detector_gate": "Resource Detector Lv6",
+          "material_inputs": []
+        },
+        {
+          "formula_id": "natural-mineral-spring",
+          "facility_level": 5,
+          "output": "natural mineral spring",
+          "output_quantity": 6,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 1500,
+          "resource_detector_gate": null,
+          "material_inputs": []
+        },
+        {
+          "formula_id": "natural-mineral-spring-detector-7",
+          "facility_level": 5,
+          "output": "natural mineral spring",
+          "output_quantity": 9,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 2250,
+          "resource_detector_gate": "Resource Detector Lv7",
+          "material_inputs": []
+        },
+        {
+          "formula_id": "snowmelt-cold-spring",
+          "facility_level": 6,
+          "output": "snowmelt cold spring",
+          "output_quantity": 6,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 2310,
+          "resource_detector_gate": null,
+          "material_inputs": []
+        },
+        {
+          "formula_id": "snowmelt-cold-spring-detector-10",
+          "facility_level": 6,
+          "output": "snowmelt cold spring",
+          "output_quantity": 9,
+          "workload": 2700,
+          "required_water_level": 3,
+          "co_op_gross_sale": 3465,
+          "resource_detector_gate": "Resource Detector Lv10",
+          "material_inputs": []
+        }
+      ],
+      "facility": {
+        "worker_ability": "Water",
+        "worker_slots": 1,
+        "material_inputs": []
+      },
+      "timing_model": [
+        {
+          "workload": 1800,
+          "required_water_level": 1,
+          "minutes_at_required_level": 30,
+          "minutes_at_water_level_4": 12
+        },
+        {
+          "workload": 2250,
+          "required_water_level": 2,
+          "minutes_at_required_level": 30,
+          "minutes_at_water_level_4": 16.6667
+        },
+        {
+          "workload": 2700,
+          "required_water_level": 3,
+          "minutes_at_required_level": 30,
+          "minutes_at_water_level_4": 22.5
+        }
+      ],
+      "notes": [
+        "All listed formulas have no material inputs.",
+        "Resource Detector variants are distinct higher-yield formulas.",
+        "E-mode timing is modeled at 30 min / 25 min for 100% / 120% supply; not stopwatch-verified.",
+        "Separate stockpile and Hauling transfer from work-stage timing."
+      ]
+    },
+    "woodland": {
+      "formula_count": 17,
+      "distinct_tree_species": 13,
+      "records": [
+        {
+          "formula_id": "willow-wood",
+          "facility_level": 1,
+          "output": "Willow Wood",
+          "seed": "Willow Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 5,
+          "wood_block_byproduct": 1,
+          "growth_time": "10m40s",
+          "primary_output_unit_sale_price": 3,
+          "seed_unit_price": 1,
+          "environment_or_unlock": null
+        },
+        {
+          "formula_id": "bamboo",
+          "facility_level": 2,
+          "output": "Bamboo",
+          "seed": "Emerald Bamboo Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 10,
+          "wood_block_byproduct": 8,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 13,
+          "seed_unit_price": 8,
+          "environment_or_unlock": null
+        },
+        {
+          "formula_id": "lemon",
+          "facility_level": 2,
+          "output": "Lemon",
+          "seed": "Lemon Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 8,
+          "wood_block_byproduct": 8,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 16,
+          "seed_unit_price": 8,
+          "environment_or_unlock": null
+        },
+        {
+          "formula_id": "apple",
+          "facility_level": 3,
+          "output": "Apple",
+          "seed": "Apple Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 8,
+          "wood_block_byproduct": 21,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 39,
+          "seed_unit_price": 21,
+          "environment_or_unlock": "Cool -1; Cooling Unit; 80% speed without"
+        },
+        {
+          "formula_id": "cherry-blossom",
+          "facility_level": 3,
+          "output": "Cherry Blossom",
+          "seed": "Cherry Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 7,
+          "wood_block_byproduct": 21,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 44,
+          "seed_unit_price": 21,
+          "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without"
+        },
+        {
+          "formula_id": "maple-syrup",
+          "facility_level": 3,
+          "output": "Maple Syrup",
+          "seed": "Maple Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 9,
+          "wood_block_byproduct": 21,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 35,
+          "seed_unit_price": 21,
+          "environment_or_unlock": "Freeze -2; Cooling Unit; 50% speed without"
+        },
+        {
+          "formula_id": "quick-bamboo",
+          "facility_level": 3,
+          "output": "Bamboo",
+          "seed": "Emerald Bamboo Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 23,
+          "wood_block_byproduct": 21,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 13,
+          "seed_unit_price": 8,
+          "environment_or_unlock": "Ecological Module Lv2"
+        },
+        {
+          "formula_id": "chestnut",
+          "facility_level": 4,
+          "output": "Chestnut",
+          "seed": "Chestnut Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 7,
+          "wood_block_byproduct": 47,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 100,
+          "seed_unit_price": 47,
+          "environment_or_unlock": "Warm +1; Heat Furnace; 80% speed without"
+        },
+        {
+          "formula_id": "palm-bark",
+          "facility_level": 4,
+          "output": "Palm Bark",
+          "seed": "Palm Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 6,
+          "wood_block_byproduct": 47,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 120,
+          "seed_unit_price": 47,
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+        },
+        {
+          "formula_id": "quick-lemon",
+          "facility_level": 4,
+          "output": "Lemon",
+          "seed": "Lemon Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 42,
+          "wood_block_byproduct": 47,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 16,
+          "seed_unit_price": 8,
+          "environment_or_unlock": "Ecological Module Lv4"
+        },
+        {
+          "formula_id": "walnut",
+          "facility_level": 4,
+          "output": "Walnut",
+          "seed": "Walnut Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 6,
+          "wood_block_byproduct": 47,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 120,
+          "seed_unit_price": 47,
+          "environment_or_unlock": "Sunlamp required; no work without"
+        },
+        {
+          "formula_id": "coconut",
+          "facility_level": 5,
+          "output": "Coconut",
+          "seed": "Coconut Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 5,
+          "wood_block_byproduct": 75,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 220,
+          "seed_unit_price": 75,
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+        },
+        {
+          "formula_id": "natural-rubber",
+          "facility_level": 5,
+          "output": "Natural Rubber",
+          "seed": "Rubber Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 3,
+          "wood_block_byproduct": 75,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 370,
+          "seed_unit_price": 75,
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+        },
+        {
+          "formula_id": "quick-maple-syrup",
+          "facility_level": 5,
+          "output": "Maple Syrup",
+          "seed": "Maple Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 30,
+          "wood_block_byproduct": 75,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 35,
+          "seed_unit_price": 21,
+          "environment_or_unlock": "Ecological Module Lv6; Freeze -2; Cooling Unit; 50% speed without"
+        },
+        {
+          "formula_id": "cocoa",
+          "facility_level": 6,
+          "output": "Cocoa",
+          "seed": "Cocoa Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 6,
+          "wood_block_byproduct": 122,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 310,
+          "seed_unit_price": 122,
+          "environment_or_unlock": "Warm +2; Heat Furnace; 50% speed without"
+        },
+        {
+          "formula_id": "orange-flower",
+          "facility_level": 6,
+          "output": "Orange Flower",
+          "seed": "Bitter Orange Tree Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 8,
+          "wood_block_byproduct": 122,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 230,
+          "seed_unit_price": 122,
+          "environment_or_unlock": "Sunlamp required; no work without"
+        },
+        {
+          "formula_id": "quick-coconut",
+          "facility_level": 6,
+          "output": "Coconut",
+          "seed": "Coconut Seed",
+          "seed_quantity": 1,
+          "primary_output_quantity": 8,
+          "wood_block_byproduct": 122,
+          "growth_time": "40m",
+          "primary_output_unit_sale_price": 220,
+          "seed_unit_price": 75,
+          "environment_or_unlock": "Ecological Module Lv8; Warm +2; Heat Furnace; 50% speed without"
+        }
+      ],
+      "facility": {
+        "unlock_rv": 2,
+        "max_level": 6,
+        "max_level_rv": 18,
+        "storage_limit_by_level": [
+          8,
+          12,
+          16,
+          20,
+          24,
+          28
+        ],
+        "wood_block_byproduct_by_level": [
+          1,
+          8,
+          21,
+          47,
+          75,
+          122
+        ],
+        "upgrade_costs_by_target_level": [
+          400,
+          8200,
+          49000,
+          199000,
+          910000
+        ]
+      },
+      "notes": [
+        "Each formula consumes one matching seed.",
+        "Wood Block is a level-based byproduct, not an input; it is generated with the primary output.",
+        "Growth is 10m40s for Willow Wood and 40m for the other listed formulas; growth is not total cycle time.",
+        "The output-limit unit semantics are unresolved and must not be conflated with Home Storage capacity.",
+        "Worker abilities vary by selected formula; source discrepancy exists around Water and Dark display. Follow each formula's live Ability Distribution when verified.",
+        "Hauling trip capacity, haul time, and final transfer quantity remain unknown; do not infer them from storage limits."
+      ]
+    }
+  },
+  "limitations": [
+    "Source tables have not been independently checked in the current live client.",
+    "Values preserve their source units and semantics; do not merge unlike workload/time fields.",
+    "Null means the source did not provide a value in this transcription; it does not assert zero.",
+    "Facility-specific full upgrade tables are not yet consolidated here for Farmland; its separate upgrade source remains authoritative.",
+    "No total end-to-end production times are calculated where stage timing or hauling inputs are unresolved."
+  ]
+}
