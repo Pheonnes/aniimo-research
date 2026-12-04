@@ -583,5 +583,13 @@
     "cross_source_row_join": false,
     "live_client_verified": false,
     "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  },
+  "unavailable_filter_test": {
+    "checkbox_present": true,
+    "default_checked": true,
+    "enabled_checked": true,
+    "total_before": 108,
+    "total_after": 108,
+    "additional_rows": 0
   }
 }
