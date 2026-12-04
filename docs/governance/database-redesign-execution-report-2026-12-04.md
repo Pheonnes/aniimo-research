@@ -174,3 +174,14 @@ The new dataset has a formal schema, is registered in the cross-domain catalogue
 **Verified result:** GitHub Actions run 47334273195 passed schema validation for all 56 datasets and 154 integrity checks, including crosswalk assignment totals, status counts and form-ID resolution. The CI run also passed JSON parsing and Python syntax checks.
 
 The crosswalk is an identity-join aid. Its 54 unmatched profiles are not automatically errors: the 225-record form catalogue and 585-row work-ability source have different coverage. These gaps are now visible and preserved for deliberate reconciliation rather than silently discarded.
+
+
+## 11. DB-O2 Aniimo skill/trait identity join — 2026-12-04
+
+Created `data/aniimo/forms/form-skill-trait-identity-crosswalk.json` to connect Official Wiki form-detail captures with the canonical Aniimo form, skill and trait catalogues.
+
+The crosswalk covers 50 detail records, 39 related form IDs in the 225-form subset, 11 records explicitly outside that subset, 253 skill links and 50 trait links. All 253 skill references resolve to unique skill IDs and all 50 trait references resolve to unique trait IDs. The source detail captures remain the evidence; the new dataset stores stable IDs and relationship context rather than duplicating descriptions.
+
+The crosswalk is schema-mapped, registered in the dataset catalogue and linked from the Aniimo data and encyclopedia navigation. Its integrity checks confirm form, skill and trait IDs resolve to the canonical catalogues.
+
+**Verified result:** GitHub Actions run 47334868968 passed schema validation for all 57 datasets and 166 integrity checks, including both cross-domain identity crosswalks. JSON parsing and Python syntax checks also passed.
