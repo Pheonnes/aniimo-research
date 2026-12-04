@@ -1,0 +1,23 @@
+# Homeland Structured Data
+
+Use [dataset-registry.json](dataset-registry.json) before opening individual data files. It defines canonical ownership, coverage, intended consumers and update rules.
+
+## Data groups
+
+- [Resources](resources/) — canonical item/formula dependency graph and source-native Farmland, Mine, Well and Woodland production catalogue.
+- [Facilities](facilities/) — facility identity/navigation registry and documentation coverage profiles.
+- [RV progression](rv-progression/) — RV1–22 upgrade costs and material requirements.
+- [Work abilities](work-abilities/) — exact-form ability assignments, grouped by category.
+- [Worker suitability](worker-suitability/) — efficiency mechanics, RV staffing crosswalks, calculated baselines and optional empirical test records.
+
+## Rules
+
+- IDs are project-local stable join keys unless a record explicitly identifies a game-provided ID.
+- Use IDs for joins; display names are labels, not keys.
+- Null is not zero.
+- Keep source facts, normalized identities and calculated recommendations distinct.
+- Preserve source paths, snapshot/build and evidence class.
+- Never treat a derived planner output as a source fact.
+- Full catalogues and a user's active facility configuration are separate layers.
+
+For record semantics and app integration, see [Homeland Data Model](../../docs/homeland/data-model.md).
