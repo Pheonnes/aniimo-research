@@ -85,7 +85,7 @@
       "Homeland external sources": 1
     },
     "formal_schema_mappings": 60,
-    "formal_validation_claims": 59,
+    "formal_validation_claims": 60,
     "floot_runtime_status_counts": {
       "reference_only": 35,
       "planned_runtime_feed": 15,
@@ -801,7 +801,7 @@
       "record_count": 585,
       "primary_key": "assignment_id",
       "schema_path": "schemas/homeland-work-ability-assignment-catalogue.schema.json",
-      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "All 585 assignment rows have stable assignment IDs and exact source-row references into the 13 category captures; automated link validation pending. This is not source-accuracy verification.",
       "downstream_consumers": [
         "worker-suitability model",
