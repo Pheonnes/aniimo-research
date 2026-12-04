@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland RV Ability Demand Crosswalk",
+  "type": "object",
+  "required": [
+    "rv_rows",
+    "source_records"
+  ],
+  "properties": {
+    "rv_rows": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "rv",
+          "capacity",
+          "all_staffed_slots",
+          "residual",
+          "ability_demand"
+        ],
+        "properties": {
+          "rv": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 22
+          },
+          "capacity": {
+            "type": "integer"
+          },
+          "all_staffed_slots": {
+            "type": "integer"
+          },
+          "residual": {
+            "type": "integer"
+          },
+          "ability_demand": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "required": [
+                "station_slots",
+                "forms_by_level"
+              ],
+              "properties": {
+                "station_slots": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "forms_by_level": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "source_records": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
