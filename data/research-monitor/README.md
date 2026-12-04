@@ -2,11 +2,11 @@
 
 ## Purpose
 
-This is a low-cost, hourly **change-detection** service for the Aniimo research project. It checks the official Aniimo news page every run and rotates through one secondary source per run. It does not claim that a changed page is a verified game fact.
+This is a low-cost, every-30-minute **change-detection** service for the Aniimo research project. It checks the official Aniimo news page every run and rotates through one secondary source per run. It does not claim that a changed page is a verified game fact.
 
 ## Schedule
 
-- Scheduled hourly at minute 17 UTC (rather than at the top of the hour, when GitHub reports higher scheduling load).
+- Scheduled every-30-minute at minute 17 UTC (rather than at the top of the hour, when GitHub reports higher scheduling load).
 - Every run checks the official news page plus one rotating secondary source.
 - Each secondary source is checked approximately once every six hours.
 - A manual run is available through GitHub Actions → Aniimo source watch → Run workflow.
@@ -18,7 +18,7 @@ This is a low-cost, hourly **change-detection** service for the Aniimo research 
 3. Normalizes visible page text and compares a SHA-256 fingerprint with the last stored baseline.
 4. Stores a first-seen baseline without creating a research finding.
 5. Appends a change event to `change-log.jsonl` when visible page text changes.
-6. Commits state only when a baseline or detected change actually changes; unchanged hourly checks do not create commits.
+6. Commits state only when a baseline or detected change actually changes; unchanged every-30-minute checks do not create commits.
 
 ## What it deliberately does not do
 
@@ -62,6 +62,6 @@ The first automated run completed successfully: [workflow run 47252843292](https
 - Source checks: 2/2 succeeded.
 - Initial baselines stored: official Aniimo news page and AniimoGuide Aniidex.
 - Content changes detected: 0. This was the initial baseline, not a claim that the sources had no recent changes.
-- Remaining secondary sources will be baselined through the hourly rotation.
+- Remaining secondary sources will be baselined through the every-30-minute rotation.
 
-The workflow is enabled on the repository's default branch. The hourly cron is set for minute 17 UTC; scheduled execution reliability remains subject to GitHub's queueing and service availability.
+The workflow is enabled on the repository's default branch. The every-30-minute cron is set for minute 17 UTC; scheduled execution reliability remains subject to GitHub's queueing and service availability.
