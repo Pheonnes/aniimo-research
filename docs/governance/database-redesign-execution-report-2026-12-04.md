@@ -79,3 +79,13 @@ Start with the highest-leverage safe implementation: finish the cross-domain dat
 
 ## Known limitations in this report
 This is an implementation assessment based on the current GitHub README, foundation navigation, placement audit, dataset catalogue guide, Aniimo/Homeland data guides and selected Dropbox governance/evidence documents. It is not a fresh verification of every one of the 502 inventoried files, and it does not claim that relocation, validation or Floot integration has been completed.
+
+## 3. Dataset contract snapshot — 2026-12-04
+
+A direct read of data/dataset-catalogue.json found 55 registered JSON datasets, 13 file-to-schema mappings, zero formal validation claims, and explicit downstream-consumer mappings on 10 datasets; 45 have no consumer mapping yet. The dataset catalogue guide's domain total was corrected from 53 to 55 and its Database governance count from 1 to 2.
+
+The existing GitHub Actions validation workflow checks JSON syntax and Python compilation only. It does not execute JSON Schema validation or foreign-key/reference checks. The presence of 13 schema mappings must therefore not be described as validation success.
+
+The placement inventory records 320 GitHub files and 182 Dropbox files. Earlier 310/317 GitHub counts in the optimization plan were reconciled as stale inventory snapshots and corrected to the 320-file inventory. A later live repository tree may be larger as new records are committed.
+
+**Highest-priority DB-O1 blockers:** complete field-level provenance coverage; declare exact downstream consumers for the 45 unmapped datasets; add/assign missing schemas; implement schema-conformance and reference-integrity validation; and reconcile all record-count summaries from the canonical catalogue rather than hand-maintained prose.
