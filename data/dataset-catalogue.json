@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 56,
+    "data_json_file_count": 57,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -60,9 +60,9 @@
     "change_impact_audit": "Historical interpretation of a version/season transition."
   },
   "summary": {
-    "total_files": 56,
+    "total_files": 57,
     "domains": {
-      "Aniimo forms": 14,
+      "Aniimo forms": 15,
       "Aniimo roster": 2,
       "Aniimo skills": 1,
       "Aniimo traits": 1,
@@ -80,16 +80,16 @@
       "World systems": 1,
       "Version history": 1
     },
-    "formal_schema_mappings": 56,
+    "formal_schema_mappings": 57,
     "formal_validation_claims": 56,
     "floot_runtime_status_counts": {
       "reference_only": 32,
-      "planned_runtime_feed": 14,
+      "planned_runtime_feed": 15,
       "project_operations_only": 5,
       "live_runtime_feed": 2,
       "test_capture_only": 3
     },
-    "downstream_consumer_declarations": 56
+    "downstream_consumer_declarations": 57
   },
   "datasets": [
     {
@@ -442,7 +442,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 56,
+      "record_count": 57,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1170,6 +1170,27 @@
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "floot_runtime_status": "planned_runtime_feed",
       "notes": "Maps 261 unique species/form pairs from 585 work-ability rows to the Aniimo form catalogue: 57 exact, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Suffix-normalized matches are explicitly not independently verified."
+    },
+    {
+      "path": "data/aniimo/forms/form-skill-trait-identity-crosswalk.json",
+      "domain": "Aniimo forms",
+      "record_role": "cross_domain_identity_crosswalk",
+      "authority_status": "derived_join_aid_not_source_evidence",
+      "primary_collection": "records",
+      "record_count": 50,
+      "primary_key": "detail_record_id",
+      "schema_path": "schemas/aniimo-form-skill-trait-identity-crosswalk.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "automated_validation_pending",
+      "provenance_status": "derived from five official-wiki detail captures and three canonical catalogues; source URLs and record IDs retained",
+      "downstream_consumers": [
+        "Aniimo encyclopedia form detail",
+        "Combat skill and trait lookup",
+        "Floot Aniimo search (planned)"
+      ],
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
+      "floot_runtime_status": "planned_runtime_feed",
+      "notes": "Links 50 detail records, 253 skill references and 50 trait references; 39 form IDs resolve, 11 remain outside the 225-form subset, and all skill/trait names matched exact canonical IDs."
     }
   ]
 }
