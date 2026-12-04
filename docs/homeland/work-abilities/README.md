@@ -30,11 +30,9 @@ This catalogue records exact Aniimo species-form rows by Homeland work-ability l
 | Water | 60 | Page capture verified; AniimoTools has 44 visible level assignments; exact row crosswalk pending |
 | Wind | 52 | Page capture verified; AniimoTools has 29 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
 
-The 13 AniimoVerse category pages contain **585 exact species-form rows** in total. Aggregate level counts are Lv4 68, Lv3 265, Lv2 84 and Lv1 168. Most category pages were captured with the unavailable-entry checkbox unchecked; see the census report for scope limits.
+The 13 AniimoVerse category pages contain **585 exact species-form rows** in total. Aggregate level counts are Lv4 68, Lv3 265, Lv2 84 and Lv1 168. Across the rosters there are **122 distinct species names**. The older AniimoGuide list has 96: 92 names are shared, 30 occur only in AniimoVerse, and four occur only in AniimoGuide (Cheekie, Malangel, Malevsera, Wavwal). These four remain absent after the unavailable-entry filter was tested on their relevant Ice, Artisanship and Hauling pages. Treat this as an unresolved source-coverage difference, not proof of new or deleted species.
 
-- [Artisanship structured roster — JSON](../../../data/homeland/work-abilities/artisanship-1101-2026-12-03.json)
-- [Leisure structured roster — JSON](../../../data/homeland/work-abilities/leisure-1102-2026-12-03.json)
-- [Perfumery structured roster — JSON](../../../data/homeland/work-abilities/perfumery-1103-2026-12-03.json)
+Artisanship, Ice and Hauling were tested with the unavailable-entry checkbox both off and on; no additional rows appeared. The remaining ten categories still need this filter test.
 
 ## Canonical exact-form rosters
 
