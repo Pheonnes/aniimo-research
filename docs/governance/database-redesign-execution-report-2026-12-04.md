@@ -107,3 +107,24 @@ Four additional schema contracts were added for Homeland work-ability assignment
 **Verified result:** GitHub Actions run 47331731495 completed the schema-validation, JSON-parse and Python syntax steps successfully. All 30 schema-mapped datasets passed. The catalogue now records 30 mappings and 30 formal validation claims. Twenty-five of the 55 registered datasets remain without a formal schema mapping.
 
 A failed intermediate run exposed two contract mismatches in the quest reward metadata; the schema was corrected to reflect the actual source object/string variants, and the subsequent validation step passed. This is a schema/data alignment fix, not a change to the underlying game data.
+
+
+## 6. DB-O1 schema coverage expansion — 2026-12-04
+
+The schema catalogue has expanded from 30 to 38 mapped datasets. New coverage includes:
+- 14 Homeland work-ability datasets using one shared row-shape contract (the 585-row consolidated assignment catalogue plus 13 ability-specific captures).
+- RV upgrade cost ledger.
+- Main-story quest rewards.
+- Weather-linked spawn and Prismana assignments.
+- Worker-suitability reference model.
+- RV staffing capacity baseline.
+- RV ability-demand crosswalk.
+- RV production staffing plan.
+- Facility navigation registry.
+- Resource-production source catalogue.
+- Work-ability category census.
+- Aniimo roster source-census reconciliation.
+
+The first validation pass surfaced real shape differences: the worker-suitability model stores ability-level rosters as arrays, the staffing baseline's method is structured, and the resource catalogue uses output IDs for Mine rows rather than formula IDs. The schemas were adjusted to preserve those source structures instead of forcing the data into an incorrect normalized shape.
+
+**Verified result:** GitHub Actions run 47332169568 completed the mapped-dataset validation step successfully for all 38 mapped datasets. The catalogue records 38 schema mappings and 38 passing validation claims. **17 of 55 datasets remain unmapped.**
