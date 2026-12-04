@@ -16,19 +16,21 @@ This catalogue records exact Aniimo species-form rows by Homeland work-ability l
 
 | Work ability | Captured page rows | Current status |
 | --- | ---: | --- |
-| Artisanship | 56 | TinyFish capture exists; level subtotals conflict with earlier expected split; canonical ingestion pending |
-| Dark | 50 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
-| Earth | 35 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
+| Artisanship | 56 | Page capture and arithmetic verified; AniimoTools has 38 visible level assignments; exact row crosswalk pending |
+| Dark | 50 | Page capture verified; AniimoTools has 38 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
+| Earth | 35 | Page capture verified; AniimoTools has 24 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
 | Fire | 34 | 34 rows reconciled against AniimoTools; 21 shared assignments match and 13 extra regional forms are AniimoVerse-only at current source granularity |
-| Grass | 56 | TinyFish capture and arithmetic check complete; canonical ingestion pending |
-| Hauling | 108 | TinyFish capture and arithmetic check complete; include-unavailable filter enabled with no added rows |
-| Ice | 32 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
-| Leisure | 61 | TinyFish exact-form capture exists; canonical ingestion pending |
-| Light | 13 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
-| Lightning | 26 | TinyFish capture and arithmetic check complete; row-level crosswalk pending |
-| Perfumery | 2 | TinyFish exact-form capture exists; canonical ingestion pending |
-| Water | 60 | TinyFish capture and arithmetic check complete; row-level crosswalk pending |
-| Wind | 52 | TinyFish capture and arithmetic check complete; unavailable-entry filter remains a scope question |
+| Grass | 56 | Page capture verified; AniimoTools has 32 visible level assignments; exact row crosswalk pending |
+| Hauling | 108 | Page capture verified; AniimoTools has 65 visible assignments plus 2 not yet in the Aniilog; exact row crosswalk pending |
+| Ice | 32 | Page capture verified; AniimoTools has 26 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
+| Leisure | 61 | Page capture verified; AniimoTools has 32 visible level assignments; exact row crosswalk pending |
+| Light | 13 | Page capture verified; AniimoTools has 11 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
+| Lightning | 26 | Page capture verified; AniimoTools has 23 visible level assignments; exact row crosswalk pending |
+| Perfumery | 2 | Page total and Lv3/Lv1 split match AniimoTools (Fragrancier/Dewy); exact row crosswalk and canonical ingestion pending |
+| Water | 60 | Page capture verified; AniimoTools has 44 visible level assignments; exact row crosswalk pending |
+| Wind | 52 | Page capture verified; AniimoTools has 29 visible level assignments; exact row crosswalk and unavailable-entry scope pending |
+
+The 13 AniimoVerse category pages contain **585 exact species-form rows** in total. Aggregate level counts are Lv4 68, Lv3 265, Lv2 84 and Lv1 168. Most category pages were captured with the unavailable-entry checkbox unchecked; see the census report for scope limits.
 
 ## Canonical records
 
