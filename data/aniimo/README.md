@@ -1,55 +1,48 @@
-# Aniimo structured data
+# Aniimo Structured Data
 
-This directory contains canonical structured records for ANI-001. GitHub is the version-controlled source of truth for structured data; Dropbox holds narrative research, source evidence, revision history and audit records.
+This directory contains the structured Aniimo identity and capability records. Use the [Aniimo Encyclopedia index](../../docs/aniimo/README.md) for research navigation, source comparisons and open questions. This page is the short route to canonical datasets.
 
-## Current catalogue
+## Canonical lookup datasets
 
-- [225-row multi-form source transcription](forms/multi-form-catalogue-225.json) — 225 unique parent/form records transcribed from the 18 GitHub detailed-form batches. Scope is 74 multi-form species only, not the complete 265/277 universe.
-- [Form record schema](schemas/form-record.schema.json) — common form-record shape.
+| Domain | Dataset | What it represents |
+|---|---|---|
+| Forms | [225-form catalogue](forms/multi-form-catalogue-225.json) | 225 source-defined form records across 74 multi-form species; not the complete Aniimo universe |
+| Roster | [Official Wiki index](roster/official-wiki-index-entries-2026-12-03.json) | 130 rendered number/name entries; source numbers and display names are not unique keys |
+| Skills | [355 skill definitions](skills/skill-definitions-355.json) | Source-listed skill definitions and reported learner counts |
+| Traits | [72 trait definitions](traits/trait-definitions-72.json) | Source-listed trait definitions and reported user counts |
+| Cross-domain identity | [Form–skill–trait crosswalk](forms/form-skill-trait-identity-crosswalk.json) | Links 50 Official Wiki form-detail records to form, skill and trait IDs |
+| Roster reconciliation | [Source census reconciliation](roster/source-census-reconciliation-2026-12-03.json) | Preserves source-specific index and catalogue scope differences |
 
-- [Form–skill–trait identity crosswalk](forms/form-skill-trait-identity-crosswalk.json) — links 50 Official Wiki detail records to 39 form IDs, 253 skill IDs and 50 trait IDs; 11 details remain outside the 225-form subset.
+## Source captures and audits
 
-## Evidence and status
+- `forms/` contains source-native form captures, the 18 detailed multi-form batches, Official Wiki detail records and cross-source audit batches.
+- `roster/` contains source-native roster/index captures and count reconciliations.
+- The [Species & Forms research page](../../docs/aniimo/species-forms/README.md) is the navigation point for detailed form batches, source comparisons and unresolved taxonomy.
+- The [Aniimo Encyclopedia index](../../docs/aniimo/README.md) routes to the wider identity, attributes, abilities, evolution and acquisition foundations.
 
-Every record retains its source URL, source batch, source blob SHA, raw Markdown row, evidence class and verification status. All 225 records are secondary-source transcriptions and remain NOT_INDEPENDENTLY_VERIFIED. The 36 rows whose source tables omit an element value keep `elements: null` and identify that gap; no value is inferred.
+Do not duplicate source narratives in this README. Preserve source captures in their owning folders and use the research pages for detailed interpretation.
 
-## Next ingestion gates
+## Record boundaries
 
-1. Reconcile all 225 forms against official Wiki IDs and the AniimoPlay 141 alternate-form list.
-2. Add remaining full-roster records only after source-native identity mapping.
-3. Populate form-level stats, skills, traits, habitat, acquisition and mobility as linked records; never inherit fields without evidence.
-4. Build separate species/family, numbered-entry, skill-definition, learner-association and trait catalogues.
+- Species/family, roster entry and form are different identities.
+- A display name or source number is not a stable internal key.
+- Skills and traits are separate catalogues linked to forms through explicit crosswalks.
+- Do not infer inherited stats, elements, skills, traits, habitats or Home Abilities.
+- Keep source-reported values, normalized values, candidate matches and unknowns distinct.
+- Secondary-source transcriptions remain source-backed transcriptions, not independently verified game facts.
 
-- [Official Wiki detail samples](forms/official-wiki-detail-samples-2026-12-03.json) — five form-context page records with six-stat blocks, skills, traits, mobility/Home abilities and Resonance Training. Four match records in the 225-row subset; Somniwing is outside that subset. See also the official detail schema.
+## Current coverage and known limits
 
-- [355 skill definitions](skills/skill-definitions-355.json) — five source-list pages, unique skill names and reported learner counts; 273 descriptions are truncated excerpts.
-- [72 trait definitions](traits/trait-definitions-72.json) — all listed trait names and reported user counts; 56 descriptions are truncated excerpts; 44 shared / 28 exclusive remains a source-level aggregate.
-- [Skill source-record schema](schemas/skill-definition-source-record.schema.json) and [trait source-record schema](schemas/trait-definition-source-record.schema.json).
+- The 225-form dataset covers a 74-species multi-form subset; 36 form rows retain unknown elements because the source tables omit them.
+- The Official Wiki index contains 130 rendered rows with duplicate display names and repeated source-number groups; number alone is not a key.
+- The skill and trait catalogues contain 355 and 72 definitions respectively; some source descriptions are truncated excerpts.
+- The 50-record form–skill–trait crosswalk links 39 form IDs; 11 detail records are outside the 225-form subset.
 
-- [Official Wiki index rows](roster/official-wiki-index-entries-2026-12-03.json) — 130 rendered number/name rows with duplicate-number/name flags.
-- [Source census reconciliation](roster/source-census-reconciliation-2026-12-03.json) — preserves the 130/120/91 Official Wiki index counts, AniimoPlay 265 vs 261 discrepancy, and AniimoVerse 124/277 plus four additional discovery matches.
-- [Official Wiki index entry schema](schemas/official-wiki-index-entry.schema.json).
+## Schemas and maintenance
 
-- [AniimoPlay live Aniidex browser audit](../../docs/aniimo/species-forms/aniimoplay-aniidex-live-browser-audit-2026-12-03.md) — 265 headline vs 261 tracker; only 126 grid rows rendered; four-entry hypothesis remains unresolved.
+- Form records: [form schema](schemas/form-record.schema.json).
+- Official Wiki index rows: [index-entry schema](schemas/official-wiki-index-entry.schema.json).
+- Skill records: [skill schema](schemas/skill-definition-source-record.schema.json).
+- Trait records: [trait schema](schemas/trait-definition-source-record.schema.json).
 
-- [Official Wiki base-form details 001–010](forms/official-wiki-base-form-details-001-010.json) — ten direct page captures with stats, elements, role, raw habitat/Home Ability text, mobility, traits, skills and visible Resonance Training.
-- [Official Wiki base-form detail schema](schemas/official-wiki-base-form-detail.schema.json).
-
-- [Official Wiki vs AniimoVerse cross-source audit 001–010](forms/cross-source-audit-official-wiki-vs-aniimoverse-001-010.json) — ten-entry identity/stat/skill/trait cross-check; preserves the three Tornado source conflicts.
-
-- [Official Wiki base-form details 011–020](forms/official-wiki-base-form-details-011-020.json) — direct captures for Iris through Hummin.
-- [Cross-source audit 011–020](forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json) — paired Official Wiki/AniimoVerse verification.
-
-- [Official Wiki form details 021–030](forms/official-wiki-form-details-021-030.json) — entries 021–029 Basic Form and Somniwing 030 Prismana Form.
-- [Cross-source audit 021–030](forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json) — preserves Rock/Earth, Hexxin ATK and Verdant Beam conflicts.
-- [Generalized Official Wiki form detail schema](schemas/official-wiki-form-detail.schema.json).
-
-- [Official Wiki base-form details 031–040](forms/official-wiki-base-form-details-031-040.json) — direct records for Eko through Wisptis.
-- [Cross-source audit 031–040](forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json) — paired source check; preserves Arc Strike description conflict.
-
-- [Paired source audit summary 001–040](forms/cross-source-audit-summary-001-040.json) — aggregate coverage, agreement rates and five unresolved source-conflict groups.
-
-- [Official Wiki base-form details 041–050](forms/official-wiki-base-form-details-041-050.json) — direct records for Ignitis through Popota.
-- [Cross-source audit 041–050](forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json) — paired verification; preserves Blazen base-attack discrepancy.
-
-- [Paired source audit summary 001–050](forms/cross-source-audit-summary-001-050.json) — aggregate coverage, 50 paired pages and six unresolved conflict groups.
+When adding or changing data, preserve source-native IDs, capture dates, evidence class and verification status; update the owning schema, dataset catalogue and relevant crosswalks together. Do not create a second canonical copy for navigation.
