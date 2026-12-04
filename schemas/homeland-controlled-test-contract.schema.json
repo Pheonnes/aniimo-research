@@ -12,19 +12,24 @@
   ],
   "properties": {
     "checkpoint_fields": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     },
     "worker_fields": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     },
     "trial_fields": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     },
     "derived_fields": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     },
     "recommendation_fields": {
-      "type": "array"
+      "type": "object",
+      "additionalProperties": true
     },
     "validation_rules": {
       "type": "array",
