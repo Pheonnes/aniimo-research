@@ -40,7 +40,7 @@ The November 2 MOANIIMO guide enumerates 14 named Pathfinders across four Whispe
 
 - MOANIIMO reports Round 2 first-clear rewards of 20 Sparkling Crystal for regular Pathfinders; Antara and Jieke are reported to give 50 Sparkling Crystal plus 2 Echoes of the Sea.
 - Kiko Round 2 has the effect **Lightning-Fast Combo**, reported as Aniimo ATK Speed +100%.
-- The detailed teams and other Round 2 effects are recorded on the source page but have not yet been transcribed into this register. Do not infer their values from the levels table.
+- Full Round 1 and Round 2 teams, all 14 Round 2 effects, and the complete first-clear reward matrix are now transcribed in the dated team/modifier catalogue below. Treat them as November 2 historical source values, not verified post-patch values.
 - The separate Astra Kyle and Lainey Lv.75 Elite Pathfinder Rematches each award one Phenomena Crystal on first clear; these are not Whisperwake Isles Pathfinders.
 
 ## Team and Round 2 modifier catalogue — November 2 snapshot
