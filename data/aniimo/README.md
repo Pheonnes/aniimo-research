@@ -32,3 +32,5 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 
 - [Official Wiki base-form details 001–010](forms/official-wiki-base-form-details-001-010.json) — ten direct page captures with stats, elements, role, raw habitat/Home Ability text, mobility, traits, skills and visible Resonance Training.
 - [Official Wiki base-form detail schema](schemas/official-wiki-base-form-detail.schema.json).
+
+- [Official Wiki vs AniimoVerse cross-source audit 001–010](forms/cross-source-audit-official-wiki-vs-aniimoverse-001-010.json) — ten-entry identity/stat/skill/trait cross-check; preserves the three Tornado source conflicts.
