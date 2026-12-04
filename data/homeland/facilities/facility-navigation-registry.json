@@ -6,7 +6,7 @@
     "source_path": "docs/homeland/facilities/README.md",
     "source_snapshot_date": "2026-12-04"
   },
-  "purpose": "Navigation and coverage registry only. This is not a complete unlock, upgrade, slot, recipe, output, staffing, timing, power, or resource dataset.",
+  "purpose": "Lightweight stable identity and documentation routing registry. Numeric facility mechanics are owned by facility-specifications.json; recipe and work-ability facts remain in their dedicated datasets.",
   "coverage": {
     "facility_families": 29,
     "focused_audit_claim": "29/29 facility families marked complete in the source index dated 2026-12-02",
@@ -282,5 +282,11 @@
       "documentation_status": "focused_audit_complete_per_facilities_index",
       "evidence_scope": "repository_documentation_index_claim"
     }
-  ]
+  ],
+  "related_datasets": {
+    "facility_specifications": "data/homeland/facilities/facility-specifications.json",
+    "documentation_profiles": "data/homeland/facilities/facility-documentation-profiles.json",
+    "production_graph": "data/homeland/resources/canonical-items-and-dependency-edges.json",
+    "work_ability_rosters": "data/homeland/work-abilities/"
+  }
 }
