@@ -2,7 +2,7 @@
   "record_id": "HWA-RV-STAFFING-PLAN-2026-12-03",
   "title": "Per-RV production staffing plan and slot budget",
   "evidence_class": "E4 derived from E3 facility caps and RV capacity data",
-  "method": "Production slots are the sum of worker slots of all workshop facilities available at that RV, if every station were staffed. Field facilities consume additional Aniimo but are not included in the slot figure. Hauling target is a heuristic (about one hauler per five staffed stations, minimum two) calibrated to the simulator's RV12 plan of 37 positions and 7 asked hauling positions.",
+  "method": "Production slots are the sum of worker slots of all workshop facilities available at that RV, if every station were staffed. Field facilities consume additional Aniimo but are not included in the slot figure. The historical hauling_target values are retained for compatibility and traceability only; they are an unverified E4 heuristic, not recommended staffing counts. Replace them only after controlled measurements of output-buffer blockage, hauling throughput and production opportunity cost.",
   "field_note": "Farmland, Woodland and Mine counts are placement caps, not worker counts; crews share across plots.",
   "levels": [
     {
@@ -2668,5 +2668,7 @@
         }
       ]
     }
-  ]
+  ],
+  "hauling_target_status": "legacy_unverified_heuristic_not_recommendation",
+  "hauling_target_note": "Do not use the per-RV hauling_target as a fixed staffing prescription. Start with minimum coverage, measure facility output-buffer blockage and delivered resources per hour, then add/remove one hauler at a time while comparing net production throughput. Multi-suitability is capability, not an efficiency bonus; workers cannot hold two posts simultaneously and may be shared across intermittent jobs."
 }
