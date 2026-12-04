@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Downstream recipe expansion — shared Mill intermediates](resources/downstream-recipe-expansion-2026-12-04.md)
+
 - [Canonical item catalogue and first dependency edges — resource systems + Carousel Mill](resources/canonical-items-and-dependency-edges.md)
 
 - [Normalized source-native resource production catalogue — 59 rows across Farmland, Mine, Well and Woodland](resources/resource-production-catalogue.md)
