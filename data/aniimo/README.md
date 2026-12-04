@@ -41,3 +41,6 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 - [Official Wiki form details 021–030](forms/official-wiki-form-details-021-030.json) — entries 021–029 Basic Form and Somniwing 030 Prismana Form.
 - [Cross-source audit 021–030](forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json) — preserves Rock/Earth, Hexxin ATK and Verdant Beam conflicts.
 - [Generalized Official Wiki form detail schema](schemas/official-wiki-form-detail.schema.json).
+
+- [Official Wiki base-form details 031–040](forms/official-wiki-base-form-details-031-040.json) — direct records for Eko through Wisptis.
+- [Cross-source audit 031–040](forms/cross-source-audit-official-wiki-vs-aniimoverse-031-040.json) — paired source check; preserves Arc Strike description conflict.
