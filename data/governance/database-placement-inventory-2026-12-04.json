@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 320,
-      "tree_entries": 376,
+      "blob_files": 324,
+      "tree_entries": 380,
       "directories": 56
     },
     "dropbox": {
@@ -45,7 +45,8 @@
     "homeland-progression": 4,
     "homeland-staffing": 11,
     "project-navigation": 1,
-    "Database governance": 3
+    "Database governance": 4,
+    "Homeland facilities": 2
   },
   "github_review_relocation_counts": {
     "aniimo-encyclopedia": 15,
@@ -2948,6 +2949,33 @@
       "recommended_path": "schemas/dataset-catalogue.schema.json",
       "disposition": "KEEP",
       "reason": "Formal metadata contract for the cross-domain structured dataset catalogue."
+    },
+    {
+      "path": "data/homeland/facilities/facility-specifications.json",
+      "owner": "Homeland facilities",
+      "type": "canonical_facility_specifications",
+      "reason": "Normalized source-backed facility mechanics for 29 registered facilities.",
+      "current_path": "data/homeland/facilities/facility-specifications.json",
+      "recommended_path": "data/homeland/facilities/facility-specifications.json",
+      "disposition": "KEEP"
+    },
+    {
+      "path": "schemas/facility-specifications.schema.json",
+      "owner": "Database governance",
+      "type": "json_schema",
+      "reason": "Validation contract for normalized Homeland facility specifications.",
+      "current_path": "schemas/facility-specifications.schema.json",
+      "recommended_path": "schemas/facility-specifications.schema.json",
+      "disposition": "KEEP"
+    },
+    {
+      "path": "docs/homeland/facilities/specifications.md",
+      "owner": "Homeland facilities",
+      "type": "facility_specification_reference",
+      "reason": "Question-first guide to facility specification ownership and field boundaries.",
+      "current_path": "docs/homeland/facilities/specifications.md",
+      "recommended_path": "docs/homeland/facilities/specifications.md",
+      "disposition": "KEEP"
     }
   ],
   "dropbox_records": [
