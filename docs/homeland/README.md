@@ -7,6 +7,7 @@ A question-first entry point for the Homeland knowledge base. This page is delib
 | I need to know… | Go to |
 |---|---|
 | Which facilities exist and where is their documentation? | [Facility catalogue](facilities/README.md) |
+| What are a facility's RV unlock, levels, slots, power, storage and placement cap? | [Facility specifications](facilities/specifications.md) |
 | What can a facility produce? | [Production catalogue index](catalogue-index.md) |
 | What does a recipe consume, produce or depend on? | [Canonical production graph](data-model.md#canonical-production-graph) |
 | How do resource production, growth and gathering work? | [Primary resource catalogue](resources/resource-production-catalogue.md) |
