@@ -35,3 +35,10 @@ These are identified for controlled consolidation under `schemas/aniimo/`. Do no
 - Make required fields, controlled values, nullability and relationship constraints explicit.
 - Prefer shared definitions for provenance and evidence metadata; domain schemas may extend them.
 - Record schema validation results in automation and report failures by file and record.
+
+
+## Recently added Homeland contracts
+
+- `homeland-opiest-crosswalk.schema.json` — supporting external item/facility identity crosswalk.
+- `homeland-facility-operating-constraints.schema.json` — cross-facility gates and operating modifiers.
+- `homeland-resource-production-operating-models.schema.json` — resource facility lifecycle and operating stages.
