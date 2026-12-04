@@ -7,7 +7,9 @@
 
 ## Purpose
 
-Use this guide to identify the owner, role, authority, primary collection, key, schema, provenance scope and relationships for each structured dataset. The machine-readable catalogue is the source for file-level metadata; this page explains how to interpret it.
+Use this guide to identify the owner, role, authority, primary collection, key, schema, provenance scope, functional consumer roles and relationships for each structured dataset. The machine-readable catalogue is the source for file-level metadata; this page explains how to interpret it.
+
+The `downstream_consumers` field describes functional use cases, not named applications. `consumer_mapping_status: declared` means those use cases are documented; it does not claim that an integration is active. Application-specific runtime state is deliberately excluded from the canonical dataset catalogue.
 
 ## Coverage by domain
 
