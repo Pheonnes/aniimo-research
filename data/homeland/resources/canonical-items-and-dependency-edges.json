@@ -2,7 +2,7 @@
   "dataset_id": "homeland-canonical-item-catalogue-and-dependency-edges",
   "schema_version": "1.0.0",
   "snapshot_date": "2026-12-04",
-  "purpose": "First canonical item identity layer for the four primary resource systems and the Carousel Mill dependency cluster. Partial graph, not full 23-station network.",
+  "purpose": "Expanded canonical Homeland item and production dependency graph. Contains 240 canonical items, 198 normalized formulas across Carousel Mill and downstream facilities, 327 consumed-input edges, 198 primary-output edges, 59 separately linked source-native resource formulas, two co-output rules and 40 named downstream consumer links. This is a substantial but still partial network model, not a complete 23-facility operational database.",
   "identity_rules": [
     "Canonical item IDs are project-local stable slugs, not game item IDs.",
     "Quick formulas point to the same canonical output item as standard counterparts; Quick is a formula variant, not a separate item identity.",
@@ -10566,5 +10566,14 @@
     "Leisure output facilities: family eligibility is a hard restriction and must be modeled separately from Leisure level and matching personality.",
     "Leisure output facilities: climate/Light gates are independent infrastructure dependencies; Pearl and Gold-Speck Cap require Warm, Sweet Cone requires Freeze, Star requires Cool, and Scales requires Light.",
     "Leisure output facilities: no input ingredients are consumed; these are gathering formulas with output edges only. Storage and hauling remain separate."
+  ],
+  "scope_notes": [
+    "items[] is the canonical item identity table.",
+    "formulas[] contains the 14 Carousel Mill formulas and 184 downstream facility formulas; summary.total_formulas counts only this array.",
+    "resource_formula_links[] contains 59 primary resource formula references; full source-native records remain in resource-production-source-catalogue.json and are not included in summary.total_formulas.",
+    "input_edges[] represent consumed per-batch ingredients; output_edges[] represent primary formula outputs.",
+    "byproduct_rules[] represent co-outputs that do not have separate timers.",
+    "downstream_consumer_edges[] preserve named consumer crosswalks; normalized_formula edges include formula_id.",
+    "Facility upgrade costs, RV gates, power infrastructure, worker rosters and full logistics are maintained in their dedicated datasets or facility ledgers."
   ]
 }
