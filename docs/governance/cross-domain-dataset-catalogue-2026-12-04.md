@@ -1,140 +1,121 @@
 # Cross-Domain Dataset Catalogue
 
 **Snapshot:** 2026-12-04  
-**Coverage:** all 57 JSON data files under `data/`  
-**Canonical machine-readable register:** [`data/dataset-catalogue.json`](../../data/dataset-catalogue.json)
+**Coverage:** all 60 registered JSON datasets under `data/`  
+**Canonical machine-readable register:** [`data/dataset-catalogue.json`](../../data/dataset-catalogue.json)  
+**Architecture standard:** [Database Foundation Architecture](database-foundation-architecture-2026-12-04.md)
 
 ## Purpose
 
-This catalogue answers four questions before anyone uses a data file:
-
-1. What is this file for?
-2. Which domain owns it?
-3. Is it a source capture, canonical candidate, audit, derived output, index, template or operational record?
-4. What record collection, key, schema mapping and known downstream consumers does it have?
-
-It prevents source evidence, reconciliations, canonical records and calculations from being treated as interchangeable.
+Use this guide to identify the owner, role, authority, primary collection, key, schema, provenance scope and relationships for each structured dataset. The machine-readable catalogue is the source for file-level metadata; this page explains how to interpret it.
 
 ## Coverage by domain
 
-| Domain | Files |
+| Domain | Datasets |
 |---|---:|
-| Aniimo forms | 14 |
+| Aniimo forms | 15 |
 | Aniimo roster | 2 |
 | Aniimo skills | 1 |
 | Aniimo traits | 1 |
 | Database governance | 2 |
 | Homeland | 1 |
-| Homeland facilities | 3 |
+| Homeland external sources | 1 |
+| Homeland facilities | 4 |
 | Homeland production | 1 |
-| Homeland resources | 1 |
+| Homeland resources | 2 |
 | Homeland RV progression | 1 |
-| Homeland work abilities | 15 |
+| Homeland work abilities | 16 |
 | Homeland staffing | 7 |
-| Project governance | 1 |
 | Player progression | 1 |
+| Project governance | 1 |
 | Research operations | 2 |
-| World systems | 1 |
 | Version history | 1 |
-| **Total** | **57** |
+| World systems | 1 |
+| **Total** | **60** |
 
 ## Record-layer model
 
 | Layer | Meaning | Use |
 |---|---|---|
-| Source capture/catalogue | Transcribes a named source and preserves provenance | Evidence and source-backed lookup |
-| Canonical candidate | Normalized identity or facts intended for stable joins | Querying and calculation after authority rules are resolved |
-| Reconciliation/audit | Compares sources and records disagreements | Decide what needs resolution; never substitute for source rows |
-| Derived output | Calculated from declared source inputs | Planning and analysis; never proof that inputs are correct |
-| Navigation/profile | Stable IDs, paths or documentation status | Routing and completeness management, not game mechanics |
-| Template/test contract | Defines how future observations should be recorded | Data capture only; not completed results |
-| Operational state | Mutable monitor configuration or last-seen state | Automation only; not gameplay evidence |
-| Governance | Tracks the database and research project itself | Maintenance and ownership |
+| Evidence archive | Source pages, captures, excerpts, research narratives and dated audits | Traceability and historical context |
+| Source capture | Faithful structured transcription preserving source-native identity and wording | Source-backed lookup |
+| Normalized record | Stable entity/fact identity for consistent lookup and joins | Canonical querying |
+| Relationship | Typed link between stable IDs | Cross-domain joins and dependency traversal |
+| Derived output | Calculation generated from declared inputs and method | Reproducible analysis |
+| Reconciliation/audit | Comparison, conflict, gap or decision record | Resolution and history |
+| Navigation/registry | Stable IDs, paths, ownership and routing metadata | Discovery, not game mechanics |
+| Operational record | Monitor state, templates, validation and project governance | Maintenance only |
 
-## Important distinctions found
+A source capture is not automatically canonical. An audit does not replace the records it compares. A derived output is not evidence for its own inputs. A registry should route to records, not duplicate them.
 
-- The 225-row multi-form catalogue and the 130-row official-wiki index capture are different datasets with different row identities and purposes.
-- The five cross-source audit batches and two aggregate audit summaries are reconciliation records, not Aniimo form records.
-- The 585-row consolidated work-ability assignment file is a combined lookup catalogue; the 13 category files remain source-specific evidence.
-- The facility navigation registry and documentation profiles describe identity and documentation readiness only. The 29-record facility specifications dataset adds source-backed mechanics where available, while retaining missing fields and conflicts.
-- The canonical production graph has separate item, formula, input, output, resource-link, byproduct and downstream-consumer collections. Its heterogeneous record counts must not be added and presented as unique game entities.
-- The RV staffing baseline, demand crosswalk and staffing plan are derived planning layers, not source evidence or recipe-specific worker recommendations.
-- `data/progression/foundation-progress-register.json` is a project research-progress record misfiled in player progression; retain its current path until a link-safe migration is prepared.
-- `data/research-monitor/state.json` is operational state and must never be treated as source evidence.
+## Current structural validation
 
-## Schema and validation status
+The latest successful GitHub Actions run is [47438016830](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
 
-The register maps **55 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. All 55 registered datasets passed GitHub Actions JSON Schema validation on 2026-12-04. The CI runner validates whole-document datasets and per-record collections according to each dataset's explicit `schema_validation_mode`. All 56 datasets are now mapped to formal schemas and passed the recorded CI validation run.
+- **60/60** registered datasets passed their declared JSON Schema validation.
+- **706** cross-dataset integrity checks passed.
+- **307** provenance and source-lineage checks passed.
+- JSON parsing and Python syntax checks passed.
+- The 60-dataset catalogue and 16-entry Homeland registry counts match their stored collections.
+- The 373-file placement inventory matches the live repository tree at the latest refresh.
 
-## Remaining work
+These are structural and metadata/link checks. They do not prove that every source claim is accurate, current or independently verified.
 
-1. Complete per-field provenance coverage and source authority mapping for each structured dataset.
-2. Maintain explicit consumer declarations and distinguish current runtime wiring from planned consumers. Expand stable foreign-key and semantic joins beyond the automated checks already in place.
-3. Keep all 55 schema mappings synchronized as records evolve; expand cross-record foreign-key and semantic validation beyond structural JSON Schema checks.
-4. Normalize facility specifications as a separate layer linked to the 29-facility navigation registry.
-5. Add automated checks for record IDs, duplicate keys, broken references, schema conformance and stale generated counts.
-6. Move misfiled records only after link and history checks; do not bulk-move or delete source evidence.
+## Important domain relationships
 
-## Maintenance rule
+### Aniimo identity and capabilities
 
-Update the machine-readable catalogue whenever a JSON data file is added, renamed, split, merged or changes its primary collection/key. A file without an entry is not ready for application ingestion.
+- The 225-record form catalogue and 130-record Official Wiki roster index have different identities and coverage.
+- The form-to-skill/trait crosswalk links 50 detail records, 39 form IDs, 253 skill references and 50 trait references.
+- The work-ability identity crosswalk groups 585 assignment rows into 261 species-form profiles. Exact, suffix-normalized, ambiguous and unmatched statuses remain distinct.
 
+### Homeland production and resources
 
-## Integrity validation — 2026-12-04
+- The canonical production graph contains 240 item identities, 198 normalized formulas, 327 consumed-input edges, 198 primary-output edges, 59 source-native resource formula links, two byproduct rules and 40 downstream-consumer links.
+- Each of the 240 item records now contains at least one explicit `source_refs` entry: **281 item-source links** in total across formula outputs, source-native resource rows and byproduct fields.
+- The 59 source-native resource formula rows are linked to canonical item identities. Source-native formula IDs remain distinct from normalized graph formula IDs.
+- The facility operating-constraints dataset references formula IDs through the normalized graph and resource formula links.
+- The resource-production operating models cover Farmland, Mine, Well and Woodland and join through stable facility IDs.
 
-The CI pipeline now runs `scripts/validate_data_integrity.py` after schema validation. The first run exposed stale catalogue counts for the dataset catalogue itself (54 recorded versus 55 actual) and the Homeland domain registry (11 versus 12 actual). Both metadata counts were corrected; no underlying game records were changed.
+### External source crosswalks
 
-The corrected run passed **141 integrity checks**, including applicable record-count comparisons, unique primary-key checks, exact facility-navigation/specification ID parity, and production-graph item/formula/facility references. Resource-native formula identifiers intentionally remain separate from normalized graph formula identifiers; only their item and facility joins are checked across those layers.
+- The OPIEST crosswalk contains 27 named item examples, 26 exact canonical item-ID matches and nine facility mappings.
+- All exact item IDs resolve to the canonical production graph; all nine facility IDs resolve to the facility registry.
+- Unmatched external names retain null IDs. External claims remain supporting evidence, not replacements for canonical records.
 
-These checks are now automated in GitHub Actions. They do not yet establish complete field-level provenance or consumer wiring.
+## Provenance status
 
+The catalogue distinguishes provenance granularity from provenance audit status. A file-level source URL is not equivalent to record-level or field-level attribution.
 
-## Floot runtime and consumer mapping — 2026-12-04
+Current audit-status distribution:
 
-Every one of the 57 datasets now has a declared downstream-consumer relationship or an explicit no-direct-consumer designation, plus a separate runtime classification. Current distribution:
+| Status | Datasets |
+|---|---:|
+| Not yet audited | 47 |
+| Record-level required fields verified | 3 |
+| Metadata scope only | 1 |
+| Facility source paths and field-status labels verified; field-specific paths pending | 1 |
+| File-level source metadata verified; row-level lineage pending | 3 |
+| Derived inputs and method declared; source-lineage audit pending | 1 |
+| Record-level source fields verified | 2 |
+| Source lineage declared; audit pending | 2 |
+| **Total** | **60** |
 
-| Runtime classification | Datasets | Meaning |
-|---|---:|---|
-| Live runtime feed | 2 | Currently fetched by the Aniimo Optimization Companion |
-| Planned runtime feed | 15 | Intended application/search/calculator inputs, not yet all wired |
-| Reference only | 32 | Source captures, reconciliation, support and documentation reference |
-| Project operations only | 5 | Governance, research monitoring and version history |
-| Test capture only | 3 | Controlled trial register, capture contract and blank template |
-| **Total** | **57** | |
+Specific remaining lineage work includes:
+- Row-level source attribution for the 585 work-ability assignments.
+- Row-level source attribution for RV cost and quest reward records.
+- Field-specific source paths for the 29 facility specifications.
+- Field-level provenance review across the remaining 47 unaudited datasets.
+- Review of unresolved source identities and conflicting records.
 
-The two live feeds are the RV staffing baseline and RV ability-demand crosswalk. The other classifications do not imply that Floot currently loads those datasets. The runtime summary and consumer declaration count are machine-checked against the individual catalogue entries in CI.
+The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. This is a lineage-link milestone, not source-accuracy verification.
 
+## Maintenance rules
 
-## Cross-domain identity join — work abilities to Aniimo forms
-
-A derived identity crosswalk is now registered at [aniimo-form-identity-crosswalk.json](../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json). It groups 585 Homeland assignment rows into 261 unique species-form pairs and compares them with the 225-record Aniimo form catalogue:
-- 57 exact label matches.
-- 150 suffix-normalized candidates where the source label gains the literal suffix " Form".
-- 54 profiles with no current catalogue match.
-- 0 ambiguous matches.
-
-Suffix-normalized candidates are not represented as independently verified identities. Unmatched records keep null form IDs. The crosswalk preserves the distinction between source-native work-ability labels and canonical Aniimo form IDs.
-
-
-## Aniimo form-to-skill/trait identity join
-
-A second derived relationship dataset, [form-skill-trait-identity-crosswalk.json](../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json), links 50 Official Wiki detail records to the canonical form, skill and trait catalogues. It contains 39 resolvable form IDs, 11 detail records outside the 225-form subset, 253 skill links and 50 trait links. All skill and trait names resolve to unique canonical IDs. Detail records remain the evidence; the crosswalk stores IDs and links rather than copying source descriptions.
-
-
-The work-ability identity crosswalk also joins the 261 species names to the Official Wiki's 130-row index: 235 unique-name matches, 24 ambiguous duplicate-name matches and 2 names absent from the current index. Ambiguous names retain candidate entry IDs and do not select one. This index join is species-level only and does not manufacture form IDs.
-
-
-## Provenance granularity and audit status — 2026-12-04
-
-The catalogue now separates provenance granularity from provenance audit status. This prevents a file-level source URL from being mistaken for per-record or per-field provenance.
-
-A CI provenance-presence audit currently covers:
-- 225 Aniimo form records, 355 skill records and 72 trait records: required record-level source URL/page, evidence class and verification fields present.
-- 23 weather spawn and 18 Prismana assignments: record-level source, snapshot and verification fields present.
-- 585 work-ability assignment rows: file-level source and capture timestamp present; per-row lineage remains pending.
-- 22 RV cost levels and 23 quest rewards: file-level source metadata present; per-row lineage remains pending.
-- 21 RV staffing baseline rows: declared source inputs, method and update time present.
-- 29 facility specifications: facility source paths and per-field status labels present; field-specific source-path attribution remains pending.
-- Production formula and edge rows: source paths present; the 240 item identities still need item-level lineage review.
-
-The audit checks metadata presence, not source accuracy or complete field attribution. At this snapshot, 44 of 57 datasets remain explicitly marked not audited for provenance; do not infer full provenance coverage from the 57/57 schema pass.
+1. Register every new JSON dataset before considering it part of the foundation.
+2. Give each dataset one owner, role, authority status, primary collection/key where applicable, schema and update rule.
+3. Keep source captures, normalized records, relationships, derived outputs and audits distinct.
+4. Use stable IDs for joins; names are labels or source aliases.
+5. Keep null, disputed, candidate and unmatched states explicit.
+6. Update counts from the machine-readable catalogue; do not hand-maintain conflicting totals.
+7. Move or rename files only after inbound references, schemas, scripts and workflows have been checked.
