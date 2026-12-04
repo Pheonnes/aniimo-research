@@ -138,3 +138,8 @@ Current AniimoTools recipe page lists Farmland as 25 rows, not the older 23-row 
 - [Master Research Protocol](docs/governance/master-research-documentation-knowledge-management-protocol.md) — authoritative research lifecycle, evidence classification, filing and platform rules.
 - [Dropbox Master Research Governance Protocol](https://www.dropbox.com/scl/fi/ocx0yy1n3483y3flzka8j/Aniimo-Master-Research-Documentation-Knowledge-Management-Protocol-2026-12-03.paper?rlkey=ojghksg5xwo3eu5f4gvxmzn8h&dl=0) — canonical permanent narrative copy in the Aniimo Research Library.
 - [Master Research Register](docs/governance/master-research-register.md) — active objective, controlled roadmap, statuses, blockers and completion gates.
+
+
+## Season 1 closure impact audit — 2026-12-03
+
+- [Official-notice impact audit](docs/version-history/season-1-closure-official-notice-impact-audit-2026-12-03.md) and [structured transition data](data/version-history/season-1-closure-impact-2026-12-03.json) map the 25 closure items, regional end times, Egg Heist rank settlement and carryover rules. The checklist remains open for canonical item joins and post-transition client verification.
