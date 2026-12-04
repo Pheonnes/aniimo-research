@@ -1,0 +1,322 @@
+{
+  "audit_id": "ANI-001-CROSS-SOURCE-AUDIT-SUMMARY-001-040",
+  "title": "Official Wiki and AniimoVerse Paired Audit Summary — Entries 001–040",
+  "retrieved_date": "2026-12-03",
+  "scope": "Four sequential ten-record capture batches. Entries 001–029 and 031–040 are Basic Form pages; entry 030 is Somniwing Prismana Form.",
+  "sources": [
+    {
+      "name": "Official Aniimo Wiki",
+      "url": "https://wiki.aniimo.com/",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI"
+    },
+    {
+      "name": "AniimoVerse Aniilog",
+      "url": "https://www.aniimoverse.com/aniilog",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE"
+    }
+  ],
+  "aggregate_counts": {
+    "captured_records": 40,
+    "source_index_range": "001–040",
+    "basic_form_pages": 39,
+    "prismana_form_pages": 1,
+    "named_skill_rows": 168,
+    "skill_rows_including_basic_attack": 208,
+    "trait_rows": 40,
+    "visible_resonance_training_rows": 80,
+    "exact_form_id_links_to_225_subset": 31,
+    "records_outside_225_subset": 9,
+    "identity_matches": 40,
+    "element_matches": 38,
+    "role_matches": 40,
+    "base_attack_matches": 39,
+    "stat_sum_matches": 40,
+    "trait_matches": 40,
+    "skills_found": 168,
+    "exact_skill_descriptions": 163,
+    "description_mismatches": 5,
+    "power_matches": 152,
+    "power_mismatches": 5,
+    "power_non_comparable": 11,
+    "cost_matches": 145,
+    "cost_mismatches": 0,
+    "cost_non_comparable": 23
+  },
+  "batch_audits": [
+    {
+      "audit_id": "ANI-001-CROSS-SOURCE-AUDIT-001-010",
+      "counts": {
+        "entries": 10,
+        "identity_matches": 10,
+        "element_matches": 10,
+        "role_matches": 10,
+        "base_attack_matches": 10,
+        "stat_sum_matches": 10,
+        "trait_matches": 10,
+        "mobility_comparable": 6,
+        "mobility_matches": 6,
+        "named_skill_rows": 49,
+        "skills_found": 49,
+        "exact_skill_descriptions": 46,
+        "description_mismatches": 3,
+        "power_matches": 40,
+        "power_mismatches": 3,
+        "power_non_comparable": 6,
+        "cost_matches": 43,
+        "cost_mismatches": 0,
+        "cost_non_comparable": 6
+      }
+    },
+    {
+      "audit_id": "ANI-001-CROSS-SOURCE-AUDIT-011-020",
+      "counts": {
+        "records": 10,
+        "matched_to_225": 8,
+        "outside_225": 2,
+        "skill_rows": 48,
+        "named_skill_rows": 38,
+        "traits": 10,
+        "training_rows": 20,
+        "cross_identity": 10,
+        "cross_elements": 10,
+        "cross_roles": 10,
+        "cross_base_attack": 10,
+        "cross_stat_sums": 10,
+        "cross_traits": 10,
+        "skills_found": 38,
+        "skill_desc_exact": 38,
+        "skill_desc_mismatch": 0,
+        "power_matches": 35,
+        "power_mismatches": 0,
+        "power_non_comparable": 3,
+        "cost_matches": 33,
+        "cost_non_comparable": 5
+      }
+    },
+    {
+      "audit_id": "ANI-001-CROSS-SOURCE-AUDIT-021-030",
+      "counts": {
+        "records": 10,
+        "matched_to_225": 8,
+        "outside_225": 2,
+        "skill_rows": 55,
+        "named_skill_rows": 45,
+        "traits": 10,
+        "training_rows": 20,
+        "cross_identity": 10,
+        "cross_elements": 8,
+        "cross_roles": 10,
+        "cross_base_attack": 9,
+        "cross_stat_sums": 10,
+        "cross_traits": 10,
+        "skills_found": 45,
+        "skill_desc_exact": 45,
+        "skill_desc_mismatch": 0,
+        "power_matches": 42,
+        "power_mismatches": 2,
+        "power_non_comparable": 1,
+        "cost_matches": 38,
+        "cost_non_comparable": 7
+      }
+    },
+    {
+      "audit_id": "ANI-001-CROSS-SOURCE-AUDIT-031-040",
+      "counts": {
+        "records": 10,
+        "matched_to_225": 6,
+        "outside_225": 4,
+        "skill_rows": 46,
+        "named_skill_rows": 36,
+        "traits": 10,
+        "training_rows": 20,
+        "cross_identity": 10,
+        "cross_elements": 10,
+        "cross_roles": 10,
+        "cross_base_attack": 10,
+        "cross_stat_sums": 10,
+        "cross_traits": 10,
+        "skills_found": 36,
+        "skill_desc_exact": 34,
+        "skill_desc_mismatch": 2,
+        "power_matches": 35,
+        "power_mismatches": 0,
+        "power_non_comparable": 1,
+        "cost_matches": 31,
+        "cost_non_comparable": 5
+      }
+    }
+  ],
+  "batch_data": [
+    {
+      "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-001-010",
+      "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 001–010",
+      "counts": {
+        "records": 10,
+        "matched_to_225_form_ids": 9,
+        "outside_225_subset": 1,
+        "skill_rows_including_basic_attack": 59,
+        "named_skill_rows": 49,
+        "unique_named_skill_names": 33,
+        "trait_rows": 10,
+        "resonance_training_rows": 20
+      }
+    },
+    {
+      "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-011-020",
+      "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 011–020",
+      "counts": {
+        "records": 10,
+        "matched_to_225": 8,
+        "outside_225": 2,
+        "skill_rows": 48,
+        "named_skill_rows": 38,
+        "traits": 10,
+        "training_rows": 20,
+        "cross_identity": 10,
+        "cross_elements": 10,
+        "cross_roles": 10,
+        "cross_base_attack": 10,
+        "cross_stat_sums": 10,
+        "cross_traits": 10,
+        "skills_found": 38,
+        "skill_desc_exact": 38,
+        "skill_desc_mismatch": 0,
+        "power_matches": 35,
+        "power_mismatches": 0,
+        "power_non_comparable": 3,
+        "cost_matches": 33,
+        "cost_non_comparable": 5
+      }
+    },
+    {
+      "catalogue_id": "ANI-001-OFFICIAL-WIKI-FORM-DETAIL-021-030",
+      "title": "Official Aniimo Wiki Form Detail Capture — Entries 021–030",
+      "counts": {
+        "records": 10,
+        "matched_to_225": 8,
+        "outside_225": 2,
+        "skill_rows": 55,
+        "named_skill_rows": 45,
+        "traits": 10,
+        "training_rows": 20,
+        "cross_identity": 10,
+        "cross_elements": 8,
+        "cross_roles": 10,
+        "cross_base_attack": 9,
+        "cross_stat_sums": 10,
+        "cross_traits": 10,
+        "skills_found": 45,
+        "skill_desc_exact": 45,
+        "skill_desc_mismatch": 0,
+        "power_matches": 42,
+        "power_mismatches": 2,
+        "power_non_comparable": 1,
+        "cost_matches": 38,
+        "cost_non_comparable": 7
+      }
+    },
+    {
+      "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-031-040",
+      "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 031–040",
+      "counts": {
+        "records": 10,
+        "matched_to_225": 6,
+        "outside_225": 4,
+        "skill_rows": 46,
+        "named_skill_rows": 36,
+        "traits": 10,
+        "training_rows": 20,
+        "cross_identity": 10,
+        "cross_elements": 10,
+        "cross_roles": 10,
+        "cross_base_attack": 10,
+        "cross_stat_sums": 10,
+        "cross_traits": 10,
+        "skills_found": 36,
+        "skill_desc_exact": 34,
+        "skill_desc_mismatch": 2,
+        "power_matches": 35,
+        "power_mismatches": 0,
+        "power_non_comparable": 1,
+        "cost_matches": 31,
+        "cost_non_comparable": 5
+      }
+    }
+  ],
+  "open_conflicts": [
+    {
+      "conflict_id": "ANI-CONFLICT-TORNADO-001",
+      "aniimo": [
+        "Chirpi",
+        "Tromber",
+        "Tubster"
+      ],
+      "field": "skill description and power",
+      "official_wiki": "Air vortex; Power 59",
+      "aniimoverse": "Leaf vortex; Might 45",
+      "ep_cost_both_sources": 20,
+      "status": "UNRESOLVED"
+    },
+    {
+      "conflict_id": "ANI-CONFLICT-VERDANT-BEAM-001",
+      "aniimo": [
+        "Budclaw",
+        "Shrubclaw"
+      ],
+      "field": "skill power",
+      "official_wiki": "Power 67",
+      "aniimoverse": "Might 80",
+      "ep_cost_both_sources": 20,
+      "description_match": true,
+      "status": "UNRESOLVED"
+    },
+    {
+      "conflict_id": "ANI-CONFLICT-ARC-STRIKE-001",
+      "aniimo": [
+        "Eko",
+        "Eklue"
+      ],
+      "field": "skill description/effect",
+      "official_wiki": "Arc-shaped sweep; stuns Weakness Mark targets for 2.5 seconds",
+      "aniimoverse": "Arc-shaped sweep deals Ice damage; Frozen for 2.5 seconds",
+      "power_both_sources": 20,
+      "ep_cost_both_sources": 10,
+      "status": "UNRESOLVED"
+    },
+    {
+      "conflict_id": "ANI-CONFLICT-ELEMENT-ROCK-EARTH-001",
+      "aniimo": [
+        "Budclaw",
+        "Shrubclaw"
+      ],
+      "field": "element terminology",
+      "official_wiki": "Rock / Grass",
+      "aniimoverse": "Earth / Grass",
+      "status": "UNRESOLVED"
+    },
+    {
+      "conflict_id": "ANI-CONFLICT-HEXXIN-ATK-001",
+      "aniimo": [
+        "Hexxin"
+      ],
+      "field": "base attack",
+      "official_wiki_ATK": 100,
+      "aniimoverse_base_magic_attack": 88,
+      "status": "UNRESOLVED"
+    }
+  ],
+  "methodological_notes": [
+    "Official Wiki six-stat totals were independently recomputed for all 40 records and matched the displayed Attributes total in all 40 cases.",
+    "AniimoVerse Level-60 projected stat totals were not compared to Official Wiki base attribute totals; only the separately labelled Base Magic Attack was compared to Official Wiki ATK.",
+    "Segmented/multi-stage Might values are not treated as direct numeric mismatches.",
+    "The 225-row catalogue is a multi-form subset, not a complete roster; records outside it are not automatically missing species.",
+    "Somniwing entry 030 is captured as Prismana Form; its AniimoVerse page is species-level, so form-specific equivalence is not asserted.",
+    "No current live-client verification is claimed."
+  ],
+  "next_actions": [
+    "Resolve five source conflicts using a current in-game capture or authoritative versioned data.",
+    "Continue sequential Official Wiki and AniimoVerse page captures for entries 041–050.",
+    "Extract habitat and Home Ability strings into normalized arrays once delimiters are independently established.",
+    "Build an identity join across the 130 Official Wiki index rows, 124 AniimoVerse numbered entries, 277 forms and AniimoPlay alternate-form list."
+  ]
+}
