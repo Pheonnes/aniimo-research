@@ -52,7 +52,10 @@
       }
     },
     "reward_units": {
-      "type": "object",
+      "type": [
+        "object",
+        "string"
+      ],
       "additionalProperties": {
         "type": "string"
       }
@@ -64,7 +67,11 @@
       "type": "string"
     },
     "source": {
-      "type": "string"
+      "type": [
+        "object",
+        "string"
+      ],
+      "additionalProperties": true
     }
   },
   "additionalProperties": true
