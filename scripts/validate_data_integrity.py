@@ -136,6 +136,30 @@ def main() -> int:
         require(sum(1 for row in crosswalk_rows if row["match_status"] == status) == crosswalk["summary"][summary_key],
                 f"Crosswalk status total does not match summary for {status}.")
 
+    form_skill_trait = load("data/aniimo/forms/form-skill-trait-identity-crosswalk.json")
+    fs_records = form_skill_trait["records"]
+    skill_ids = {row["skill_id"] for row in skills}
+    trait_ids = {row["trait_id"] for row in traits}
+    unique(fs_records, ["detail_record_id"], "Form-skill-trait crosswalk")
+    require(all(row["related_form_id"] in form_ids for row in fs_records if row["related_form_id"] is not None),
+            "Form-skill-trait crosswalk contains an unknown form ID.")
+    require(all(link["skill_id"] in skill_ids for row in fs_records for link in row["skill_links"] if link["skill_id"] is not None),
+            "Form-skill-trait crosswalk contains an unknown skill ID.")
+    require(all(link["trait_id"] in trait_ids for row in fs_records for link in row["trait_links"] if link["trait_id"] is not None),
+            "Form-skill-trait crosswalk contains an unknown trait ID.")
+    require(all(link["skill_id"] is not None for row in fs_records for link in row["skill_links"]),
+            "Form-skill-trait crosswalk has unresolved skill names.")
+    require(all(link["trait_id"] is not None for row in fs_records for link in row["trait_links"]),
+            "Form-skill-trait crosswalk has unresolved trait names.")
+    require(len(fs_records) == form_skill_trait["summary"]["form_detail_records"],
+            "Form-skill-trait crosswalk detail-record count does not match summary.")
+    require(sum(len(row["skill_links"]) for row in fs_records) == form_skill_trait["summary"]["skill_links"],
+            "Form-skill-trait crosswalk skill-link count does not match summary.")
+    require(sum(len(row["trait_links"]) for row in fs_records) == form_skill_trait["summary"]["trait_links"],
+            "Form-skill-trait crosswalk trait-link count does not match summary.")
+    require(sum(1 for row in fs_records if row["related_form_id"] is not None) == form_skill_trait["summary"]["linked_form_ids"],
+            "Form-skill-trait crosswalk linked-form count does not match summary.")
+
     registry = load("data/homeland/dataset-registry.json")
     for item in registry["datasets"]:
         target = ROOT / item["path"]
