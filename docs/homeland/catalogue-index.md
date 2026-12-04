@@ -55,6 +55,9 @@ This is the subject catalogue. Use the [Homeland start page](README.md) for a qu
 - [Calculated RV staffing baseline](work-abilities/calculated-rv-staffing-baseline-2026-12-04.md)
 - [Worker suitability and production staffing](work-abilities/worker-suitability-and-production-staffing-2026-12-03.md)
 
+## External references and comparison sources
+- [OPIEST calculator integration register](external-sources/opiest-calculator-integration-register-2026-12-04.md) — external source catalogue and comparison tasks; does not replace canonical datasets.
+
 ## Research audits and historical evidence
 - [Homeland foundation audit index](foundations/README.md)
 - [Source-scope and ingestion gaps](foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md)
