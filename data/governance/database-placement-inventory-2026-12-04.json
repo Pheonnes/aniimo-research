@@ -45,7 +45,7 @@
     "homeland-progression": 4,
     "homeland-staffing": 11,
     "project-navigation": 1,
-    "Database governance": 4,
+    "Database governance": 5,
     "Homeland facilities": 2
   },
   "github_review_relocation_counts": {
@@ -2976,6 +2976,15 @@
       "current_path": "docs/homeland/facilities/specifications.md",
       "recommended_path": "docs/homeland/facilities/specifications.md",
       "disposition": "KEEP"
+    },
+    {
+      "path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "owner": "Database governance",
+      "type": "execution_report",
+      "current_path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "recommended_path": "docs/governance/database-redesign-execution-report-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Dated record of database foundation redesign work and outcomes."
     }
   ],
   "dropbox_records": [
