@@ -397,5 +397,26 @@
       "Wind"
     ],
     "note": "Only the four named categories have completed row-level joins against AniimoTools as of this revision."
+  },
+  "tinyfish_provenance": {
+    "directory": "ae9fe87e-83db-42f4-ad12-9fcfa926f9cb",
+    "categories": {
+      "Artisanship": "0e7e205f-fcf9-43a2-b2cb-2b11a733ec8c",
+      "Dark": "82aa9d2d-24ad-4d52-a526-4fcb22e8521e",
+      "Earth": "b3d9d72d-df01-4737-83bb-fed102988967",
+      "Fire": "5d217d66-c0e1-476d-a6dd-45e1e1cac968",
+      "Grass": "bd36d1a9-6220-447d-adca-772e4f9df9f7",
+      "Hauling": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+      "Ice": "433c9b33-344c-4ca6-a21e-0e5ccd7b8787",
+      "Leisure": "835016e8-b6ac-4918-b7ce-831f8a2120a1",
+      "Light": "4131c980-37df-403c-9203-b13bcc7b14f1",
+      "Lightning": "f1d0ae4c-8af3-411c-a476-74de85758bcf",
+      "Perfumery": "3ccabf7a-55f9-4855-a34a-350092db06b1",
+      "Water": "49039d47-3573-4454-a0cf-6034436d27fc",
+      "Wind": "a1998bd2-432a-49d2-aa6f-6d665da81244"
+    },
+    "crosschecks": {
+      "AniimoToolsFire": "c4cdb9cd-0fba-4ecc-a393-df1abc768e9e"
+    }
   }
 }
