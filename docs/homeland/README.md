@@ -34,6 +34,7 @@
 - [Joy Wheel Loom — complete 7-formula textile catalogue](resources/joy-wheel-loom-full-catalogue-2026-12-04.md)
 - [Aniipod Maker — complete 3-formula capture-device catalogue](resources/aniipod-maker-full-catalogue-2026-12-04.md)
 - [Dance Pad Polisher — complete 3-formula EXP consumable catalogue](resources/dance-pad-polisher-full-catalogue-2026-12-04.md)
+- [Leisure gathering facilities — 14 canonical output formulas](resources/leisure-gathering-facilities-catalogue-2026-12-04.md)
 
 - [Crafting Table — complete 32-recipe catalogue](resources/crafting-table-full-catalogue-2026-12-04.md)
 
