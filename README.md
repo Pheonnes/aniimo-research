@@ -29,6 +29,7 @@ A version-scoped, source-aware reference system for the currently playable game.
 - [Calculated RV staffing baseline](docs/homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md)
 - [Homeland data model and lookup guide](docs/homeland/data-model.md)
 - [Database placement audit](docs/governance/database-placement-audit-2026-12-04.md) — exact ownership and recommended placement for all current GitHub and Dropbox files.
+- [Database redesign execution report](docs/governance/database-redesign-execution-report-2026-12-04.md) — measured status, remaining work and Floot integration gaps.
 - [Homeland structured dataset registry](data/homeland/dataset-registry.json)
 - [Homeland production graph schema](schemas/homeland-production-graph.schema.json)
 
