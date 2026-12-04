@@ -64,13 +64,13 @@ It prevents source evidence, reconciliations, canonical records and calculations
 
 ## Schema and validation status
 
-The register maps **30 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. The 30 mapped datasets passed GitHub Actions JSON Schema validation on 2026-12-04. The CI runner validates whole-document datasets and per-record collections according to each dataset's explicit `schema_validation_mode`. The remaining 25 datasets are not yet schema-mapped; do not treat them as validated.
+The register maps **38 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. The 38 mapped datasets passed GitHub Actions JSON Schema validation on 2026-12-04. The CI runner validates whole-document datasets and per-record collections according to each dataset's explicit `schema_validation_mode`. The remaining 17 datasets are not yet schema-mapped; do not treat them as validated.
 
 ## Remaining work
 
 1. Complete per-field provenance coverage and source authority mapping for each structured dataset.
 2. Declare exact downstream consumers and stable foreign-key joins, distinguishing existing use from intended future use.
-3. Add formal schemas for the remaining 25 datasets that need machine validation, prioritizing worker-suitability outputs, facility navigation, source formula catalogues, Aniimo roster reconciliation and operational/governance contracts.
+3. Add formal schemas for the remaining 17 datasets that need machine validation, prioritizing worker-suitability outputs, facility navigation, source formula catalogues, Aniimo roster reconciliation and operational/governance contracts.
 4. Normalize facility specifications as a separate layer linked to the 29-facility navigation registry.
 5. Add automated checks for record IDs, duplicate keys, broken references, schema conformance and stale generated counts.
 6. Move misfiled records only after link and history checks; do not bulk-move or delete source evidence.
