@@ -114,17 +114,19 @@
       "id": "work-ability-rosters",
       "path": "data/homeland/work-abilities/",
       "role": "exact_form_work_ability_catalogue",
-      "status": "585_assignment_rows_across_13_categories",
+      "status": "585_assignment_rows_across_13_categories_with_exact_row_level_lineage",
       "contains": [
         "exact Aniimo forms",
         "work ability categories and levels",
-        "category-specific rosters"
+        "category-specific rosters",
+        "deterministic assignment_id for each consolidated row",
+        "source_ref to the exact category source file, record ID and row index"
       ],
       "consumers": [
         "worker eligibility lookup",
         "staffing planner"
       ],
-      "update_rule": "Preserve source roster rows and source date; do not collapse distinct forms."
+      "update_rule": "Preserve source roster rows and source date; do not collapse distinct forms. Keep each consolidated assignment_id stable and its source_ref pointed at the exact source category row."
     },
     {
       "id": "worker-suitability-model",
