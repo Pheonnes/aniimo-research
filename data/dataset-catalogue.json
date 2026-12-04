@@ -85,7 +85,7 @@
       "Homeland external sources": 1
     },
     "formal_schema_mappings": 60,
-    "formal_validation_claims": 57,
+    "formal_validation_claims": 60,
     "floot_runtime_status_counts": {
       "reference_only": 35,
       "planned_runtime_feed": 15,
@@ -604,7 +604,7 @@
       "primary_key": "opiest_name / opiest_facility",
       "schema_path": "schemas/homeland-opiest-crosswalk.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "File-level source and matching method are declared; individual external claims are not independently verified.",
       "downstream_consumers": [
         "External-source reconciliation; exact item and facility identity joins; unresolved external-name review"
@@ -669,7 +669,7 @@
       "primary_key": null,
       "schema_path": "schemas/homeland-facility-operating-constraints.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "File-level source records are declared; per-rule and field-level source attribution has not been audited.",
       "downstream_consumers": [
         "Facility operating eligibility; formula environment gates; staffing and power constraints; non-recipe workflows"
@@ -715,7 +715,7 @@
       "primary_key": "facility_id",
       "schema_path": "schemas/homeland-resource-production-operating-models.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions_2026-12-04",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "Facility-level source paths and operating-stage references are declared; per-field attribution has not been audited.",
       "downstream_consumers": [
         "Resource lifecycle lookup; production timing and capacity calculations; facility operating model"
