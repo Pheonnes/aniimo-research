@@ -1,0 +1,913 @@
+{
+  "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-031-040",
+  "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 031–040",
+  "source_url": "https://wiki.aniimo.com/",
+  "retrieved_date": "2026-12-03",
+  "scope": "Direct capture of Official Wiki Basic Form pages 031 through 040.",
+  "counts": {
+    "records": 10,
+    "matched_to_225": 6,
+    "outside_225": 4,
+    "skill_rows": 46,
+    "named_skill_rows": 36,
+    "traits": 10,
+    "training_rows": 20,
+    "cross_identity": 10,
+    "cross_elements": 10,
+    "cross_roles": 10,
+    "cross_base_attack": 10,
+    "cross_stat_sums": 10,
+    "cross_traits": 10,
+    "skills_found": 36,
+    "skill_desc_exact": 34,
+    "skill_desc_mismatch": 2,
+    "power_matches": 35,
+    "power_mismatches": 0,
+    "power_non_comparable": 1,
+    "cost_matches": 31,
+    "cost_non_comparable": 5
+  },
+  "field_notes": [
+    "Stats and totals are transcribed as displayed; all ten six-stat sums independently recompute to the displayed Attributes total.",
+    "Habitat and Home Ability strings are preserved verbatim where Markdown concatenates labels.",
+    "ATK is stored as a basic-attack row separate from named skills.",
+    "Only visible LV6 and LV7 Resonance Training rows are captured.",
+    "No live-client verification is claimed."
+  ],
+  "records": [
+    {
+      "record_id": "ANI-WIKI-DETAIL-031-eko-basic",
+      "source_number": "031",
+      "aniimo": "Eko",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/031/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "Support",
+      "overview": "With their big ears perked up, they are extremely sensitive to sound. They won’t miss any movement that catches their attention, near or far.",
+      "displayed_total_attributes": 427,
+      "displayed_stats": {
+        "HP": 70,
+        "BREAK": 42,
+        "ATK": 108,
+        "M_DEF": 57,
+        "P_DEF": 70,
+        "REGEN": 80
+      },
+      "habitats_raw": "Cloudreach FallsForest of Falling Stars",
+      "home_abilities_raw": "11\n\nPathfinding\n\nFly Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Judgment Storm",
+          "description": "When applies a debuff to a target, Wind damage for the whole team increases by 16% for 20s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Sonar Attack",
+          "description": "Fires a Sonar Attack in a cone, dealing damage 10 times to targets within range. The final hit applies Weakness Mark, reducing the Crit Resistance Rate of targets hit by 12% for 5s.",
+          "type": "Support",
+          "cost": 20,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Arc Strike",
+          "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets at close range.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-032-eklue-basic",
+      "source_number": "032",
+      "aniimo": "Eklue",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/032/basic-form",
+      "elements": [
+        "Wind"
+      ],
+      "combat_role": "Support",
+      "overview": "Curious and eager to search for traces and track targets. The ring on their tail amplifies ultrasound, allowing them to easily detect cloaked creatures.",
+      "displayed_total_attributes": 510,
+      "displayed_stats": {
+        "HP": 100,
+        "BREAK": 49,
+        "ATK": 120,
+        "M_DEF": 67,
+        "P_DEF": 83,
+        "REGEN": 91
+      },
+      "habitats_raw": "Cloudreach FallsForest of Falling Stars",
+      "home_abilities_raw": "33\n\nPathfinding\n\nFly Lv.2",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Judgment Storm",
+          "description": "When applies a debuff to a target, Wind damage for the whole team increases by 16% for 20s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Detect Weakness",
+          "description": "Uses its tail amplifier to continuously emit sonar, detecting the weak points of targets within range. Keeping the target’s Weakness at the center for 0.8s applies Weakness Mark to it, reducing its CRIT resistance by 12% for 20s.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Arc Strike",
+          "description": "Performs an arc-shaped sweep. Enemies hit while affected by [Weakness Mark] are also [stunned] for 2.5s.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Tactical Kick",
+          "description": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of wind to attack targets at close range.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Target Weakness",
+          "description": "Applies Weakness Mark to all targets within view range for 30s. Also reduces targets’ Wind Resistance by 20% for 30s.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-033-budsquire-basic",
+      "source_number": "033",
+      "aniimo": "Budsquire",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/033/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "DPS",
+      "overview": "The timid crybabies can also rise up against enemies when cornered. The buds on their heads will blossom as they do so.",
+      "displayed_total_attributes": 428,
+      "displayed_stats": {
+        "HP": 82,
+        "BREAK": 43,
+        "ATK": 107,
+        "M_DEF": 59,
+        "P_DEF": 59,
+        "REGEN": 78
+      },
+      "habitats_raw": "Sea of FlowersRosetower Woods",
+      "home_abilities_raw": "11",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Sword Dance",
+          "description": "Each skill used grants 1 stack of [Sword Dance], up to 4 stacks, lasting 15s. Each basic attack costs 1 stack of [Sword Dance] to deal 180% extra damage."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Thorny Defense",
+          "description": "Enters a defensive stance, reducing damage taken by 20%. While in this state, it counters when attacked. If attacked just as the skill is used, its Crit Rate increases by 30% for 15s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Thorny Impact",
+          "description": "Thrusts toward the target. On hit, increases this Aniimo’s Crit Rate by 15% for 15s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 57,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of grass to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-budsquire-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-034-thornblade-basic",
+      "source_number": "034",
+      "aniimo": "Thornblade",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/034/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "DPS",
+      "overview": "The swords made from thorny stems are drawn only when it’s time to protect their family against enemies.",
+      "displayed_total_attributes": 509,
+      "displayed_stats": {
+        "HP": 96,
+        "BREAK": 53,
+        "ATK": 121,
+        "M_DEF": 73,
+        "P_DEF": 74,
+        "REGEN": 92
+      },
+      "habitats_raw": "Sea of Flowers",
+      "home_abilities_raw": "33",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Sword Dance",
+          "description": "Each skill used grants 1 stack of [Sword Dance], up to 4 stacks, lasting 15s. Each basic attack costs 1 stack of [Sword Dance] to deal 180% extra damage."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Thorny Defense",
+          "description": "Enters a defensive stance, reducing damage taken by 20%. While in this state, it counters when attacked. If attacked just as the skill is used, its Crit Rate increases by 30% for 15s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Aqua Defense",
+          "description": "Enters a defensive stance, reducing damage taken by 20%. If attacked during the stance, counterattacks the target. If attacked at the moment the skill is cast, applies [Lockdown] to the target for 12s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Thorny Impact",
+          "description": "Thrusts toward the target. On hit, increases this Aniimo’s Crit Rate by 15% for 15s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 57,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Lightning Impact",
+          "description": "Thrusts toward the target. On hit, increases this Aniimo’s Crit Rate by 15% for 15s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 57,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Thorny Rain",
+          "description": "Rapidly attacks the target with its thorn blade. Can be used up to 3 times in a row.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Elegant Waltz",
+          "description": "Repeatedly stabs a target with its thorn blade.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 172,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of grass to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-thornblade-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-035-melloblum-basic",
+      "source_number": "035",
+      "aniimo": "Melloblum",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/035/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "Support",
+      "overview": "To quell disputes, they scatter fragrant petals, causing those who touch them to feel happiness and crush their fighting spirit.",
+      "displayed_total_attributes": 517,
+      "displayed_stats": {
+        "HP": 95,
+        "BREAK": 91,
+        "ATK": 113,
+        "M_DEF": 70,
+        "P_DEF": 70,
+        "REGEN": 78
+      },
+      "habitats_raw": "Rosetower Woods",
+      "home_abilities_raw": "33",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Phantom Opening",
+          "description": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks. Each stack of [Rose Mark] reduces Melloblum’s EP cost by 3."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Thorny Blessing",
+          "description": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s.",
+          "type": "Magic",
+          "cost": 30,
+          "power": 25,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Healing Rose",
+          "description": "Summons a rose that explodes and applies Rose Mark to the target. Rose Mark blooms after the target takes 3 critical hits, healing all nearby allies for 5% of Melloblum's HP.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Sparkling Rose",
+          "description": "Removes negative effects on the whole team and releases a Light element rose to track and attack the target. The skill has an additional 15% Crit Rate.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Blasting Roses",
+          "description": "Releases petals that track and attack the target. This skill gains 35% extra Crit Rate.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of grass to attack targets from a distance.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Rose Garden",
+          "description": "Creates a magic circle beneath itself. Allies within range gain 70% increased Grass Crit Damage for 30s.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-melloblum-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-036-pomegg-basic",
+      "source_number": "036",
+      "aniimo": "Pomegg",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/036/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "BREAK",
+      "overview": "They retreat into their shells to rest, often getting mistaken for eggs. They fear battle but love a crowd, dancing with grass pompoms to cheer others on.",
+      "displayed_total_attributes": 455,
+      "displayed_stats": {
+        "HP": 74,
+        "BREAK": 91,
+        "ATK": 72,
+        "M_DEF": 65,
+        "P_DEF": 68,
+        "REGEN": 85
+      },
+      "habitats_raw": "Rosetower Woods",
+      "home_abilities_raw": "11",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Tuning",
+          "description": "Each skill cast grants 1 stack of [Volume], up to 6 stacks. At 6 stacks of [Volume], increases Crit Rate by 20% for 15s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Frost Strike",
+          "description": "Strikes targets around itself. Targets hit enter a Frozen state for 2.5s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Jittering Beats",
+          "description": "Strikes targets around itself. Targets hit enter a [Silence] state for 4s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Rhythm Combo",
+          "description": "Performs a rhythmic combo on the target. Can be used up to 3 times in a row.Casting with the right timing adds 1 extra stack of [Volume].",
+          "type": "Physical",
+          "cost": 10,
+          "power": 36,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of grass to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-pomegg-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-037-pomawk-basic",
+      "source_number": "037",
+      "aniimo": "Pomawk",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/037/basic-form",
+      "elements": [
+        "Grass"
+      ],
+      "combat_role": "BREAK",
+      "overview": "Their towering manes display their wild nature, while their feral roars reveal their true colors. Their tails are built to store sound waves, releasing a sonic boom when they strike an opponent.",
+      "displayed_total_attributes": 540,
+      "displayed_stats": {
+        "HP": 87,
+        "BREAK": 107,
+        "ATK": 90,
+        "M_DEF": 76,
+        "P_DEF": 80,
+        "REGEN": 100
+      },
+      "habitats_raw": "Rosetower Woods",
+      "home_abilities_raw": "33",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Tuning",
+          "description": "Each skill cast grants 1 stack of [Volume], up to 6 stacks. At 6 stacks of [Volume], increases Crit Rate by 20% for 15s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Wild Show",
+          "description": "Hold to charge the microphone, then release to unleash a massive sound wave, damaging targets in front. A well-timed release deals an additional 30% BREAK damage.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 70,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Frost Strike",
+          "description": "Strikes targets around itself. Targets hit enter a Frozen state for 2.5s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Jittering Beats",
+          "description": "Strikes targets around itself. Targets hit enter a [Silence] state for 4s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Rhythm Combo",
+          "description": "Performs a rhythmic combo on the target. Can be used up to 3 times in a row.Casting with the right timing adds 1 extra stack of [Volume].",
+          "type": "Physical",
+          "cost": 10,
+          "power": 36,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of grass to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Sonic Boom",
+          "description": "Unleashes a sonic blast around itself and instantly fills [Volume].",
+          "type": "Magic",
+          "cost": 0,
+          "power": 176,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-pomawk-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-038-dewy-basic",
+      "source_number": "038",
+      "aniimo": "Dewy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/038/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "Support",
+      "overview": "As partners to perfumers, they store and ferment nectar within their bodies, transforming it into perfume ingredients.",
+      "displayed_total_attributes": 441,
+      "displayed_stats": {
+        "HP": 71,
+        "BREAK": 69,
+        "ATK": 94,
+        "M_DEF": 55,
+        "P_DEF": 58,
+        "REGEN": 94
+      },
+      "habitats_raw": "Sea of FlowersRosetower Woods",
+      "home_abilities_raw": "111\n\nPathfinding\n\nFly Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Dangerous Fragrance",
+          "description": "When deals damage to a target, reduces the target’s Dark Resistance by 12% for 20s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Blossoming Moment",
+          "description": "Jumps up to dodge an attack, allowing a scent to encircle itself before dive-pecking the targets to deal damage. A successful dodge will generate a shield equal to 10% of max HP for 20s.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Withering Bloom",
+          "description": "Releases a fragrance, dealing damage to targets within range and restoring HP to all team members equal to 5% of its own max HP. If there is only one target in range, the healing amount is doubled.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 10,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-039-fragrancier-basic",
+      "source_number": "039",
+      "aniimo": "Fragrancier",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/039/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "Support",
+      "overview": "They’re picky about odors, so they harvest and store various nectar within them to craft unique perfume ingredients.",
+      "displayed_total_attributes": 519,
+      "displayed_stats": {
+        "HP": 84,
+        "BREAK": 81,
+        "ATK": 111,
+        "M_DEF": 65,
+        "P_DEF": 68,
+        "REGEN": 110
+      },
+      "habitats_raw": "Sea of Flowers",
+      "home_abilities_raw": "333\n\nPathfinding\n\nFly Lv.2",
+      "mobility": {
+        "name": "Take Off",
+        "description": "Enters the Flying state to evade attacks from ground enemies. Takes more DMG while airborne."
+      },
+      "traits": [
+        {
+          "name": "Dangerous Fragrance",
+          "description": "When deals damage to a target, reduces the target’s Dark Resistance by 12% for 20s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Withering Bloom",
+          "description": "Releases a fragrance, dealing damage to targets within range and restoring HP to all team members equal to 5% of its own max HP. If there is only one target in range, the healing amount is doubled.",
+          "type": "Magic",
+          "cost": 20,
+          "power": 22,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Blossoming Moment",
+          "description": "Jumps up to dodge an attack, allowing a scent to encircle itself before dive-pecking the targets to deal damage. A successful dodge will generate a shield equal to 10% of max HP for 20s.",
+          "type": "Magic",
+          "cost": 10,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Secret Fragrance Mark",
+          "description": "Deals damage to targets in front and applies Secret Fragrance for 20s. While the marks are active, Dark-type basic attacks deal 50% extra damage to the targets.",
+          "type": "Magic",
+          "cost": 0,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Fragrance Bomb",
+          "description": "Flaps its wings to release a fragrance, increasing Dark Elemental Boost for all team members by 20% for 30s. Also [charms] targets within range, leaving them dizzy for a short duration.",
+          "type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-040-wisptis-basic",
+      "source_number": "040",
+      "aniimo": "Wisptis",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/040/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "DPS",
+      "overview": "If the only way to evolve is to defeat other Wisptises, then there is no other choice but to keep their claws sharp.",
+      "displayed_total_attributes": 423,
+      "displayed_stats": {
+        "HP": 77,
+        "BREAK": 43,
+        "ATK": 112,
+        "M_DEF": 54,
+        "P_DEF": 60,
+        "REGEN": 77
+      },
+      "habitats_raw": "Berylline Vale",
+      "home_abilities_raw": "11\n\nPathfinding\n\nFly Lv.1",
+      "mobility": {
+        "name": "Cloak",
+        "description": "Enter Cloak state."
+      },
+      "traits": [
+        {
+          "name": "Battle Fervor",
+          "description": "Defeating a target grants 1 stack of Battlelust, increasing damage by 25% for 20s. Stacks up to 2 times."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Scythe Dance",
+          "description": "Spins to slash, dealing Dark damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Forest Whirl",
+          "description": "Spins to slash, dealing Grass damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Dark Dash",
+          "description": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 25,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-wisptis-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    }
+  ]
+}
