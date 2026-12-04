@@ -5,9 +5,9 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 355,
-      "tree_entries": 411,
-      "directories": 56
+      "blob_files": 373,
+      "tree_entries": 431,
+      "directories": 58
     },
     "dropbox": {
       "root": "/Aniimo Research/Research Library",
@@ -19,7 +19,7 @@
     "repository-operations": 5,
     "application": 11,
     "aniimo-encyclopedia": 69,
-    "schema-governance": 35,
+    "schema-governance": 38,
     "Database governance": 5,
     "data-governance": 4,
     "homeland": 4,
@@ -27,10 +27,10 @@
     "progression": 2,
     "worker-eligibility": 16,
     "staffing-calculations": 7,
-    "research-governance": 17,
+    "research-governance": 18,
     "player-progression": 10,
     "data-navigation": 1,
-    "research-operations": 7,
+    "research-operations": 8,
     "systems-data": 1,
     "game-systems": 3,
     "version-history": 8,
@@ -38,15 +38,17 @@
     "combat": 2,
     "combat-foundation": 1,
     "foundation-navigation": 13,
-    "homeland-navigation": 3,
-    "homeland-facilities": 52,
+    "homeland-navigation": 5,
+    "homeland-facilities": 57,
     "homeland-evidence-audits": 18,
     "homeland-systems": 14,
     "homeland-recipes": 2,
     "homeland-production": 21,
     "homeland-progression": 4,
     "homeland-staffing": 11,
-    "project-navigation": 1
+    "project-navigation": 1,
+    "homeland-external-sources": 5,
+    "homeland-resources": 1
   },
   "github_review_relocation_counts": {
     "aniimo-encyclopedia": 15,
@@ -467,6 +469,24 @@
       "reason": "Dataset ownership and consumer map."
     },
     {
+      "path": "data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json",
+      "owner": "homeland-external-sources",
+      "type": "external-source-crosswalk-data",
+      "current_path": "data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json",
+      "recommended_path": "data/homeland/external-sources/opiest-named-item-facility-crosswalk-2026-12-04.json",
+      "disposition": "KEEP",
+      "reason": "Supporting exact-name external identity joins; canonical item and facility records remain elsewhere."
+    },
+    {
+      "path": "data/homeland/external-sources/README.md",
+      "owner": "homeland-navigation",
+      "type": "domain-navigation-document",
+      "current_path": "data/homeland/external-sources/README.md",
+      "recommended_path": "data/homeland/external-sources/README.md",
+      "disposition": "KEEP",
+      "reason": "Index for external-source identity crosswalks; navigation only."
+    },
+    {
       "path": "data/homeland/facilities/facility-documentation-profiles.json",
       "owner": "homeland",
       "type": "facility-registry-or-profile",
@@ -485,6 +505,15 @@
       "reason": "Facility identity/navigation or documentation coverage, not numeric facility mechanics."
     },
     {
+      "path": "data/homeland/facilities/facility-operating-constraints.json",
+      "owner": "homeland-facilities",
+      "type": "operating-constraints-data",
+      "current_path": "data/homeland/facilities/facility-operating-constraints.json",
+      "recommended_path": "data/homeland/facilities/facility-operating-constraints.json",
+      "disposition": "KEEP",
+      "reason": "Cross-facility operational constraints; formulas and facility identities remain in their canonical datasets."
+    },
+    {
       "path": "data/homeland/facilities/facility-specifications.json",
       "owner": "Homeland facilities",
       "type": "canonical_facility_specifications",
@@ -492,6 +521,15 @@
       "current_path": "data/homeland/facilities/facility-specifications.json",
       "recommended_path": "data/homeland/facilities/facility-specifications.json",
       "disposition": "KEEP"
+    },
+    {
+      "path": "data/homeland/facilities/resource-production-operating-models.json",
+      "owner": "homeland-resources",
+      "type": "resource-operating-model-data",
+      "current_path": "data/homeland/facilities/resource-production-operating-models.json",
+      "recommended_path": "data/homeland/facilities/resource-production-operating-models.json",
+      "disposition": "KEEP",
+      "reason": "Four resource-facility lifecycle models linked to source-native formula rows."
     },
     {
       "path": "data/homeland/README.md",
@@ -771,6 +809,15 @@
       "recommended_path": "data/README.md",
       "disposition": "KEEP",
       "reason": "Structured-data root entry point routing users to domain-owned datasets and record-layer rules."
+    },
+    {
+      "path": "data/research-monitor/change-log.jsonl",
+      "owner": "research-operations",
+      "type": "operational-change-log",
+      "current_path": "data/research-monitor/change-log.jsonl",
+      "recommended_path": "data/research-monitor/change-log.jsonl",
+      "disposition": "KEEP",
+      "reason": "Append-only research-monitor operational log, not game-mechanics data."
     },
     {
       "path": "data/research-monitor/README.md",
@@ -1511,6 +1558,15 @@
       "reason": "Project-wide standards, progress, source inventory and filing."
     },
     {
+      "path": "docs/governance/database-foundation-architecture-2026-12-04.md",
+      "owner": "research-governance",
+      "type": "database-architecture-standard",
+      "current_path": "docs/governance/database-foundation-architecture-2026-12-04.md",
+      "recommended_path": "docs/governance/database-foundation-architecture-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Normative architecture, ownership, record lifecycle and migration standard."
+    },
+    {
       "path": "docs/governance/database-foundation-optimization-plan-2026-12-04.md",
       "owner": "research-governance",
       "type": "governance-or-audit",
@@ -1635,6 +1691,42 @@
       "recommended_path": "docs/homeland/data-model.md",
       "disposition": "KEEP",
       "reason": "Homeland navigation."
+    },
+    {
+      "path": "docs/homeland/external-sources/opiest-calculator-integration-register-2026-12-04.md",
+      "owner": "homeland-external-sources",
+      "type": "external-source-research-document",
+      "current_path": "docs/homeland/external-sources/opiest-calculator-integration-register-2026-12-04.md",
+      "recommended_path": "docs/homeland/external-sources/opiest-calculator-integration-register-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "External calculator source/integration register and evidence routing."
+    },
+    {
+      "path": "docs/homeland/external-sources/opiest-first-pass-reconciliation-2026-12-04.md",
+      "owner": "homeland-external-sources",
+      "type": "source-reconciliation-document",
+      "current_path": "docs/homeland/external-sources/opiest-first-pass-reconciliation-2026-12-04.md",
+      "recommended_path": "docs/homeland/external-sources/opiest-first-pass-reconciliation-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "First-pass comparison of external source names against canonical identities."
+    },
+    {
+      "path": "docs/homeland/external-sources/opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md",
+      "owner": "homeland-external-sources",
+      "type": "source-reconciliation-audit",
+      "current_path": "docs/homeland/external-sources/opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md",
+      "recommended_path": "docs/homeland/external-sources/opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Dated external benchmark audit; supporting evidence, not canonical recipe data."
+    },
+    {
+      "path": "docs/homeland/external-sources/opiest-rv20-land-utilization-reconciliation-2026-12-04.md",
+      "owner": "homeland-external-sources",
+      "type": "source-reconciliation-audit",
+      "current_path": "docs/homeland/external-sources/opiest-rv20-land-utilization-reconciliation-2026-12-04.md",
+      "recommended_path": "docs/homeland/external-sources/opiest-rv20-land-utilization-reconciliation-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Dated land-utilization reconciliation against external calculator output."
     },
     {
       "path": "docs/homeland/facilities/aniipod-maker.md",
@@ -1853,6 +1945,15 @@
       "reason": "Facility overview, subpage, registry or documentation-readiness reference."
     },
     {
+      "path": "docs/homeland/facilities/full-production-and-facility-coverage-audit-2026-12-04.md",
+      "owner": "homeland-facilities",
+      "type": "facility-coverage-audit",
+      "current_path": "docs/homeland/facilities/full-production-and-facility-coverage-audit-2026-12-04.md",
+      "recommended_path": "docs/homeland/facilities/full-production-and-facility-coverage-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Coverage audit for production facilities; not a replacement for canonical specifications."
+    },
+    {
       "path": "docs/homeland/facilities/hatchinator.md",
       "owner": "homeland-facilities",
       "type": "facility-reference-or-index",
@@ -1869,6 +1970,24 @@
       "recommended_path": "docs/homeland/facilities/heat-furnace.md",
       "disposition": "KEEP",
       "reason": "Facility overview, subpage, registry or documentation-readiness reference."
+    },
+    {
+      "path": "docs/homeland/facilities/infrastructure-and-hatchinator-coverage-audit-2026-12-04.md",
+      "owner": "homeland-facilities",
+      "type": "facility-coverage-audit",
+      "current_path": "docs/homeland/facilities/infrastructure-and-hatchinator-coverage-audit-2026-12-04.md",
+      "recommended_path": "docs/homeland/facilities/infrastructure-and-hatchinator-coverage-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Coverage audit for infrastructure and Hatchinator workflows."
+    },
+    {
+      "path": "docs/homeland/facilities/item-and-leisure-production-coverage-audit-2026-12-04.md",
+      "owner": "homeland-facilities",
+      "type": "facility-coverage-audit",
+      "current_path": "docs/homeland/facilities/item-and-leisure-production-coverage-audit-2026-12-04.md",
+      "recommended_path": "docs/homeland/facilities/item-and-leisure-production-coverage-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Coverage audit for item and leisure production families."
     },
     {
       "path": "docs/homeland/facilities/joy-wheel-loom.md",
@@ -1959,6 +2078,15 @@
       "recommended_path": "docs/homeland/facilities/pickling-jar.md",
       "disposition": "KEEP",
       "reason": "Facility overview, subpage, registry or documentation-readiness reference."
+    },
+    {
+      "path": "docs/homeland/facilities/processing-facility-coverage-audit-2026-12-04.md",
+      "owner": "homeland-facilities",
+      "type": "facility-coverage-audit",
+      "current_path": "docs/homeland/facilities/processing-facility-coverage-audit-2026-12-04.md",
+      "recommended_path": "docs/homeland/facilities/processing-facility-coverage-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Coverage audit for processing facility families."
     },
     {
       "path": "docs/homeland/facilities/README.md",
@@ -2256,6 +2384,15 @@
       "recommended_path": "docs/homeland/audits/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
       "reason": "Multi-facility audit."
+    },
+    {
+      "path": "docs/homeland/foundations/opiest-calculator-comparative-audit-2026-12-04.md",
+      "owner": "homeland-external-sources",
+      "type": "source-comparison-audit",
+      "current_path": "docs/homeland/foundations/opiest-calculator-comparative-audit-2026-12-04.md",
+      "recommended_path": "docs/homeland/foundations/opiest-calculator-comparative-audit-2026-12-04.md",
+      "disposition": "KEEP",
+      "reason": "Comparative audit of external calculator claims against the Homeland foundation."
     },
     {
       "path": "docs/homeland/foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md",
@@ -3068,6 +3205,24 @@
       "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
     },
     {
+      "path": "schemas/homeland-facility-operating-constraints.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema",
+      "current_path": "schemas/homeland-facility-operating-constraints.schema.json",
+      "recommended_path": "schemas/homeland-facility-operating-constraints.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema for cross-facility operating constraints."
+    },
+    {
+      "path": "schemas/homeland-opiest-crosswalk.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema",
+      "current_path": "schemas/homeland-opiest-crosswalk.schema.json",
+      "recommended_path": "schemas/homeland-opiest-crosswalk.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema for the external item/facility identity crosswalk."
+    },
+    {
       "path": "schemas/homeland-production-graph.schema.json",
       "owner": "schema-governance",
       "type": "json-schema",
@@ -3084,6 +3239,15 @@
       "recommended_path": "schemas/homeland-raw-trial-template.schema.json",
       "disposition": "KEEP",
       "reason": "Formal schema added during database redesign; shared schema namespace is the canonical owner."
+    },
+    {
+      "path": "schemas/homeland-resource-production-operating-models.schema.json",
+      "owner": "schema-governance",
+      "type": "json-schema",
+      "current_path": "schemas/homeland-resource-production-operating-models.schema.json",
+      "recommended_path": "schemas/homeland-resource-production-operating-models.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal schema for resource production lifecycle models."
     },
     {
       "path": "schemas/homeland-resource-source-catalogue.schema.json",
