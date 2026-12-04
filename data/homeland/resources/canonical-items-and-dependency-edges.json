@@ -8,7 +8,8 @@
     "Quick formulas point to the same canonical output item as standard counterparts; Quick is a formula variant, not a separate item identity.",
     "Premium outputs remain distinct when the source names a distinct output.",
     "Mineral Sand and Wood Block are co-output items, not separate timed formulas.",
-    "Unknown output quantity remains null; do not infer it from sale value."
+    "Unknown output quantity remains null; do not infer it from sale value.",
+    "Every canonical item has one or more source_refs linking its identity to a source-native resource row, normalized formula output or source-native byproduct field; these are lineage links, not game-provided item IDs."
   ],
   "summary": {
     "canonical_items": 240,
@@ -39,7 +40,9 @@
     "nimbus_bed_formulas": 3,
     "dewy_house_formulas": 2,
     "starfall_hammock_formulas": 2,
-    "floral_windmill_formulas": 2
+    "floral_windmill_formulas": 2,
+    "items_with_source_lineage": 240,
+    "item_source_reference_links": 281
   },
   "sources": [
     {
@@ -60,7 +63,33 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "wheat",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-wheat",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-potato",
@@ -70,7 +99,33 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "potato",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-potato",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rice",
@@ -80,7 +135,33 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "rice",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-rice",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-soybean",
@@ -90,7 +171,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "soybean",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cotton",
@@ -100,7 +195,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "cotton",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rose",
@@ -110,7 +219,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "rose",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lavender",
@@ -120,7 +243,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "lavender",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-strawberry",
@@ -130,7 +267,33 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "strawberry",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-strawberry",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sugarcane",
@@ -140,7 +303,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "sugarcane",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-ginseng",
@@ -150,7 +327,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "ginseng",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-grapes",
@@ -160,7 +351,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "grapes",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-wheat",
@@ -170,7 +375,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "premium-wheat",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-agave",
@@ -180,7 +399,33 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "agave",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-agave",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cranberry",
@@ -190,7 +435,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "cranberry",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-potato",
@@ -200,7 +459,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "premium-potato",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sorghum",
@@ -210,7 +483,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "sorghum",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-magic-pumpkin",
@@ -220,7 +507,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "magic-pumpkin",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-memory-lanternfruit",
@@ -230,7 +531,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "memory-lanternfruit",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-moondew-radish",
@@ -240,7 +555,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "moondew-radish",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-waxing-moon-pepper",
@@ -250,7 +579,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "waxing-moon-pepper",
+          "source_facility_id": "farmland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/farmland/recipes.md",
+          "source_url": "https://aniimoguide.com/homeland/recipes",
+          "source_snapshot": "AniimoGuide community table updated 2026-11-23; build 1.1.3846247",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rock",
@@ -260,7 +603,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "rock",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-clay",
@@ -270,7 +627,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "clay",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-shell",
@@ -280,7 +651,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "shell",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-copper-ore",
@@ -290,7 +675,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "copper-ore",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-quartz-ore",
@@ -300,7 +699,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quartz-ore",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-gem",
@@ -310,7 +723,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "gem",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-silver-ore",
@@ -320,7 +747,21 @@
         "Mine"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "silver-ore",
+          "source_facility_id": "mine",
+          "source_field": "output_id",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-well-water",
@@ -330,7 +771,33 @@
         "Well"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "well-water",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "well-water-detector-1",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-plain-fresh-water",
@@ -342,7 +809,33 @@
       "aliases": [
         "Plain Fresh Water"
       ],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "plain-fresh-water",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "plain-fresh-water-detector-4",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-deep-rock-spring-water",
@@ -352,7 +845,33 @@
         "Well"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "deep-rock-spring-water",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "deep-rock-spring-water-detector-6",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-natural-mineral-spring",
@@ -362,7 +881,33 @@
         "Well"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "natural-mineral-spring",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "natural-mineral-spring-detector-7",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-snowmelt-cold-spring",
@@ -372,7 +917,33 @@
         "Well"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "snowmelt-cold-spring",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "snowmelt-cold-spring-detector-10",
+          "source_facility_id": "well",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/well/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-willow-wood",
@@ -382,7 +953,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "willow-wood",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-bamboo",
@@ -392,7 +977,33 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "bamboo",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-bamboo",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lemon",
@@ -402,7 +1013,33 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "lemon",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-lemon",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-apple",
@@ -413,7 +1050,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "apple",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cherry-blossom",
@@ -423,7 +1074,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "cherry-blossom",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-maple-syrup",
@@ -433,7 +1098,33 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "maple-syrup",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-maple-syrup",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-chestnut",
@@ -443,7 +1134,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "chestnut",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-palm-bark",
@@ -453,7 +1158,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "palm-bark",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-walnut",
@@ -463,7 +1182,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "walnut",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut",
@@ -473,7 +1206,33 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "coconut",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        },
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-coconut",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-natural-rubber",
@@ -483,7 +1242,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "natural-rubber",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cocoa",
@@ -493,7 +1266,21 @@
         "Woodland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "cocoa",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower",
@@ -504,7 +1291,21 @@
         "Farmland"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "resource_output",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "orange-flower",
+          "source_facility_id": "woodland",
+          "source_field": "output",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-mineral-sand",
@@ -516,6 +1317,92 @@
       "aliases": [],
       "notes": [
         "Co-output of the primary harvest; not a separate timed production job."
+      ],
+      "source_refs": [
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "rock",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "clay",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "shell",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "copper-ore",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quartz-ore",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "gem",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "silver-ore",
+          "source_facility_id": "mine",
+          "source_field": "mineral_sand_byproduct",
+          "source_path": "docs/homeland/facilities/mine/outputs.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+          "source_snapshot": "AniimoTools community data snapshot 2026-11-28",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        }
       ]
     },
     {
@@ -528,6 +1415,212 @@
       "aliases": [],
       "notes": [
         "Co-output of the primary harvest; not a separate timed production job."
+      ],
+      "source_refs": [
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "willow-wood",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "bamboo",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "lemon",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "apple",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "cherry-blossom",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "maple-syrup",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-bamboo",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "chestnut",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "palm-bark",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-lemon",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "walnut",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "coconut",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "natural-rubber",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-maple-syrup",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "cocoa",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "orange-flower",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        },
+        {
+          "relationship": "byproduct",
+          "source_record_type": "source_native_resource_row",
+          "source_dataset_path": "data/homeland/resources/resource-production-source-catalogue.json",
+          "source_record_id": "quick-coconut",
+          "source_facility_id": "woodland",
+          "source_field": "wood_block_byproduct",
+          "source_path": "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+          "source_snapshot": "Source-reconciled baseline last updated 2026-12-02",
+          "lineage_scope": "source_row_byproduct_identity_link"
+        }
       ]
     },
     {
@@ -538,7 +1631,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-wheatmeal",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-milled-rice",
@@ -548,7 +1651,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-milled-rice",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-tofu",
@@ -558,7 +1671,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-tofu",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lavender-powder",
@@ -568,7 +1691,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-lavender-powder",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-ginseng-powder",
@@ -578,7 +1711,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-ginseng-powder",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rice-drink",
@@ -588,7 +1731,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-rice-drink",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut-oil",
@@ -598,7 +1751,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-coconut-oil",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-refined-flour",
@@ -608,7 +1771,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-refined-flour",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cocoa-powder",
@@ -618,7 +1791,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-cocoa-powder",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut-milk",
@@ -628,7 +1811,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-coconut-milk",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-pearl-powder",
@@ -638,7 +1831,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-pearl-powder",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-pearl",
@@ -649,7 +1852,25 @@
         "tidewhisper-sandcastle"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "tidewhisper-sandcastle-pearl",
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        },
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "tidewhisper-sandcastle-pearl-quick",
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-bright-silver-powder",
@@ -659,7 +1880,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-bright-silver-powder",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-gold-dust",
@@ -669,7 +1900,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-gold-dust",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-gold-speck-cap",
@@ -680,7 +1921,17 @@
         "starfall-hammock"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "starfall-hammock-gold-speck-cap",
+          "source_path": "docs/homeland/facilities/starfall-hammock.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sorghum-flour",
@@ -690,7 +1941,17 @@
         "Carousel Mill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "carousel-mill-sorghum-flour",
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-bread",
@@ -700,7 +1961,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-bread",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-bread",
@@ -710,7 +1980,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-premium-bread",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-apple-tart",
@@ -720,7 +1999,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-apple-tart",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rose-shortbread",
@@ -730,7 +2018,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-rose-shortbread",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rose-concentrate",
@@ -740,7 +2037,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-rose-concentrate",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lavender-cookies",
@@ -750,7 +2057,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-lavender-cookies",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-toasted-rice-green-tea",
@@ -760,7 +2076,16 @@
         "bouncy-brew-keg"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-toasted-rice-green-tea",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-plain-rice-porridge",
@@ -770,7 +2095,16 @@
         "simmering-pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-plain-rice-porridge",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-ginseng-porridge",
@@ -780,7 +2114,16 @@
         "simmering-pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-ginseng-porridge",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-ginseng",
@@ -790,7 +2133,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-ginseng",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cherry-blossom-rice-ball",
@@ -800,7 +2152,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-cherry-blossom-rice-ball",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-salted-cherry-blossom",
@@ -811,7 +2172,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-salted-cherry-blossom",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-soy-sauce-fried-rice",
@@ -821,7 +2191,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-soy-sauce-fried-rice",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-soy-sauce",
@@ -831,7 +2210,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-soy-sauce",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-magic-pumpkin-cake",
@@ -841,7 +2229,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-magic-pumpkin-cake",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-soy-sauce-tofu",
@@ -851,7 +2248,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-soy-sauce-tofu",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-strawberry-cream-puff",
@@ -861,7 +2267,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-strawberry-cream-puff",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-soap",
@@ -871,7 +2286,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-soap",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-petals",
@@ -882,7 +2306,17 @@
         "nimbus-bed"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "nimbus-bed-petals",
+          "source_path": "docs/homeland/facilities/nimbus-bed.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-soap",
@@ -892,7 +2326,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-premium-soap",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lotion",
@@ -902,7 +2345,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-lotion",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut-milk-lotion",
@@ -912,7 +2364,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-coconut-milk-lotion",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-aromathyst",
@@ -923,7 +2384,25 @@
         "dewy-house"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "dewy-house-aromathyst",
+          "source_path": "docs/homeland/facilities/dewy-house.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        },
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "dewy-house-aromathyst-quick",
+          "source_path": "docs/homeland/facilities/dewy-house.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-gold-dust-sachet",
@@ -933,7 +2412,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-gold-dust-sachet",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-flowers",
@@ -943,7 +2431,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-flowers",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower-skin-balm",
@@ -953,7 +2450,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-orange-flower-skin-balm",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-orange-flower",
@@ -963,7 +2469,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-orange-flower",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-malt-sugar",
@@ -973,7 +2488,16 @@
         "simmering-pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-malt-sugar",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cocoa-spread",
@@ -983,7 +2507,16 @@
         "simmering-pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-cocoa-spread",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut-cocoa",
@@ -993,7 +2526,16 @@
         "bouncy-brew-keg"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-coconut-cocoa",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-hot-cocoa",
@@ -1003,7 +2545,16 @@
         "bouncy-brew-keg"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-hot-cocoa",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-berry-chocolate-coconut-pudding",
@@ -1013,7 +2564,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-berry-chocolate-coconut-pudding",
@@ -1023,7 +2583,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sweet-rice-drink",
@@ -1033,7 +2602,16 @@
         "pickling-jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-sweet-rice-drink",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rock-candy",
@@ -1043,7 +2621,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-rock-candy",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-sweet-rice-wine",
@@ -1053,7 +2641,16 @@
         "pickling-jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-premium-sweet-rice-wine",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rice-vinegar",
@@ -1063,7 +2660,16 @@
         "pickling-jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-rice-vinegar",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-bean-curd",
@@ -1073,7 +2679,16 @@
         "jukebox-dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-bean-curd",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-herbal-ginseng-aroma",
@@ -1083,7 +2698,16 @@
         "phonolfactory-table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-herbal-ginseng-aroma",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lavender-sachet",
@@ -1093,7 +2717,16 @@
         "crafting-table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-lavender-sachet",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cotton-fabric",
@@ -1104,7 +2737,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-cotton-fabric",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-pearl-face-cream",
@@ -1114,7 +2757,16 @@
         "crafting-table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-pearl-face-cream",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-glitter-powder",
@@ -1124,7 +2776,16 @@
         "crafting-table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-glitter-powder",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-scales",
@@ -1135,7 +2796,25 @@
         "floral-windmill"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "floral-windmill-scales",
+          "source_path": "docs/homeland/facilities/floral-windmill.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        },
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "floral-windmill-scales-quick",
+          "source_path": "docs/homeland/facilities/floral-windmill.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-ginseng-chestnut-cake",
@@ -1145,7 +2824,16 @@
         "Blazing Stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-ginseng-chestnut-cake",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-walnut-cake",
@@ -1155,7 +2843,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-walnut-cake",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-steamed-vermicelli-roll",
@@ -1165,7 +2862,16 @@
         "blazing-stove"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-steamed-vermicelli-roll",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut-cookie",
@@ -1175,7 +2881,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-coconut-cookie",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-shredded-coconut",
@@ -1185,7 +2900,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-shredded-coconut",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-flower-bread",
@@ -1195,7 +2919,16 @@
         "claw-game-cooker"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-flower-bread",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-bamboo-joss-stick",
@@ -1205,7 +2938,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-bamboo-joss-stick",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rose-incense",
@@ -1215,7 +2957,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-rose-incense",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cherry-incense",
@@ -1225,7 +2976,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-cherry-incense",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-cherry-blossom",
@@ -1235,7 +2995,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-cherry-blossom",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lavender-incense",
@@ -1245,7 +3014,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-lavender-incense",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-lemon-incense",
@@ -1255,7 +3033,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-lemon-incense",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-advanced-lemon-incense",
@@ -1265,7 +3052,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-advanced-lemon-incense",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-mixed-perfume",
@@ -1275,7 +3071,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-mixed-perfume",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower-incense",
@@ -1285,7 +3090,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-orange-flower-incense",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-mixed-perfume",
@@ -1295,7 +3109,16 @@
         "Phonolfactory Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "phonolfactory-table-premium-mixed-perfume",
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sea-salt",
@@ -1305,7 +3128,25 @@
         "tidewhisper-sandcastle"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "tidewhisper-sandcastle-sea-salt",
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        },
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "tidewhisper-sandcastle-sea-salt-quick",
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-candied-lanternfruit",
@@ -1315,7 +3156,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-candied-lanternfruit",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cider-vinegar",
@@ -1325,7 +3175,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-cider-vinegar",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-salted-lemon",
@@ -1335,7 +3194,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-salted-lemon",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-salted-lemon",
@@ -1345,7 +3213,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-premium-salted-lemon",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-candied-strawberries",
@@ -1355,7 +3232,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-candied-strawberries",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-candied-orange-flower",
@@ -1365,7 +3251,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-candied-orange-flower",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-agave-syrup",
@@ -1375,7 +3270,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-agave-syrup",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sorghum-fermented-mash",
@@ -1385,7 +3290,16 @@
         "Pickling Jar"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "pickling-jar-sorghum-fermented-mash",
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-potato-chips",
@@ -1395,7 +3309,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-potato-chips",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-lemon-slices",
@@ -1405,7 +3328,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-lemon-slices",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-apple-slices",
@@ -1415,7 +3347,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-apple-slices",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-strawberries",
@@ -1425,7 +3366,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-strawberries",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-nuts",
@@ -1435,7 +3385,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-nuts",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-grapes",
@@ -1445,7 +3404,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-grapes",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dried-cranberries",
@@ -1455,7 +3423,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-dried-cranberries",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-agave-fiber",
@@ -1465,7 +3442,16 @@
         "Jukebox Dryer"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "jukebox-dryer-agave-fiber",
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-wood-sculpture",
@@ -1473,7 +3459,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-wood-sculpture",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-bamboo-ware",
@@ -1481,7 +3476,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-bamboo-ware",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-river-washed-stones",
@@ -1489,7 +3493,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-premium-river-washed-stones",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-river-washed-stones",
@@ -1497,7 +3510,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-river-washed-stones",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-pottery",
@@ -1505,7 +3527,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-pottery",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-rose-freshener",
@@ -1513,7 +3544,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-premium-rose-freshener",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rose-freshener",
@@ -1521,7 +3561,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-rose-freshener",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-bouquet",
@@ -1529,7 +3578,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-bouquet",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-shell-ornament",
@@ -1537,7 +3595,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-shell-ornament",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cotton-thread",
@@ -1547,7 +3614,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-cotton-thread",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-magic-pumpkin-lantern",
@@ -1555,7 +3632,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-magic-pumpkin-lantern",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-memory-lantern",
@@ -1563,7 +3649,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-memory-lantern",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-advanced-wind-chime",
@@ -1571,7 +3666,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-advanced-wind-chime",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-woolen-yarn",
@@ -1581,7 +3685,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-woolen-yarn",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-star",
@@ -1591,7 +3705,17 @@
         "starfall-hammock"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "starfall-hammock-star",
+          "source_path": "docs/homeland/facilities/starfall-hammock.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dream-catcher",
@@ -1599,7 +3723,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-dream-catcher",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-star-wish-lantern",
@@ -1607,7 +3740,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-star-wish-lantern",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-wind-chime",
@@ -1615,7 +3757,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-wind-chime",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-glowfruit-lantern-set",
@@ -1623,7 +3774,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-glowfruit-lantern-set",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-pearl-necklace",
@@ -1631,7 +3791,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-pearl-necklace",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-palm-rope",
@@ -1641,7 +3810,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-palm-rope",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-porcelain",
@@ -1649,7 +3828,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-porcelain",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rubber-duck",
@@ -1657,7 +3845,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-rubber-duck",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-woven-toy",
@@ -1665,7 +3862,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-woven-toy",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-advanced-gemstone-dust",
@@ -1673,7 +3879,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-advanced-gemstone-dust",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dye",
@@ -1683,7 +3898,16 @@
         "Crafting Table"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-dye",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-flowers-in-a-bottle",
@@ -1691,7 +3915,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-flowers-in-a-bottle",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-gemstone-dust",
@@ -1699,7 +3932,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-gemstone-dust",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-doll",
@@ -1707,7 +3949,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-doll",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-dyed-cotton-fabric",
@@ -1717,7 +3968,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-dyed-cotton-fabric",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-wool-fabric",
@@ -1727,7 +3988,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-wool-fabric",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-star-diamond",
@@ -1735,7 +4006,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-star-diamond",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower-scented-mat",
@@ -1743,7 +4023,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-orange-flower-scented-mat",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sisal-plush-mat",
@@ -1753,7 +4042,17 @@
         "Joy Wheel Loom"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "joy-wheel-loom-sisal-plush-mat",
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-quicksilver-springstone",
@@ -1761,7 +4060,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-premium-quicksilver-springstone",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-quicksilver-springstone",
@@ -1769,7 +4077,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "crafting-table-quicksilver-springstone",
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-wheat-tea",
@@ -1777,7 +4094,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-wheat-tea",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-apple-juice",
@@ -1785,7 +4111,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-apple-juice",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-potato-kvass",
@@ -1793,7 +4128,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-potato-kvass",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-strawberry-juice",
@@ -1801,7 +4145,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-strawberry-juice",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sugarcane-juice",
@@ -1809,7 +4162,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-sugarcane-juice",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-gleam-fruit-nectar",
@@ -1817,7 +4179,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-gleam-fruit-nectar",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-ginseng-water",
@@ -1825,7 +4196,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-ginseng-water",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-grape-juice",
@@ -1833,7 +4213,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-grape-juice",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-grape-lemon-drink",
@@ -1841,7 +4230,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-grape-lemon-drink",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-walnut-milk",
@@ -1849,7 +4247,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-walnut-milk",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coconut-cooler",
@@ -1857,7 +4264,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-coconut-cooler",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cranberry-juice",
@@ -1865,7 +4281,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-cranberry-juice",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-agave-drink",
@@ -1873,7 +4298,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-agave-drink",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower-dew",
@@ -1881,7 +4315,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-orange-flower-dew",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cocoa-sweet-cone",
@@ -1889,7 +4332,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-cocoa-sweet-cone",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sweet-cone",
@@ -1899,7 +4351,17 @@
         "tidewhisper-sandcastle"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "tidewhisper-sandcastle-sweet-cone",
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-red-sorghum-rice-drink",
@@ -1907,7 +4369,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-red-sorghum-rice-drink",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sugar-core-sweet-cone",
@@ -1915,7 +4386,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "bouncy-brew-keg-sugar-core-sweet-cone",
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-golden-lantern-pumpkin-soup",
@@ -1925,7 +4405,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-golden-lantern-pumpkin-soup",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-strawberry-jam",
@@ -1935,7 +4425,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-strawberry-jam",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-maple-candy-apple-jam",
@@ -1945,7 +4445,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-maple-candy-apple-jam",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-chestnut-puree",
@@ -1955,7 +4465,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-chestnut-puree",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-grape-jam",
@@ -1965,7 +4485,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-grape-jam",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-maple-sugar-chunk",
@@ -1975,7 +4505,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-maple-sugar-chunk",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cranberry-jam",
@@ -1985,7 +4525,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-cranberry-jam",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-potato-starch",
@@ -1995,7 +4545,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-potato-starch",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sorghum-porridge",
@@ -2005,7 +4565,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-sorghum-porridge",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower-syrup",
@@ -2015,7 +4585,17 @@
         "Simmering Pot"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "simmering-pot-orange-flower-syrup",
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-roasted-waxing-moon-pepper",
@@ -2023,7 +4603,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-roasted-waxing-moon-pepper",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sea-salt-roasted-pumpkin",
@@ -2031,7 +4621,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-sea-salt-roasted-pumpkin",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-roasted-soybeans",
@@ -2039,7 +4639,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-roasted-soybeans",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-maple-candy-roasted-potatoes",
@@ -2047,7 +4657,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-apple-candy",
@@ -2055,7 +4675,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-apple-candy",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-caramel-nut-chips",
@@ -2063,7 +4693,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-caramel-nut-chips",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-grape-candy",
@@ -2071,7 +4711,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-grape-candy",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-maple-candy-star",
@@ -2079,7 +4729,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "claw-game-cooker-maple-candy-star",
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-creamy-potato-soup",
@@ -2087,7 +4747,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-creamy-potato-soup",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-potato-soup",
@@ -2095,7 +4765,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-premium-potato-soup",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-honey-glazed-pumpkin-cup",
@@ -2103,7 +4783,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-honey-glazed-pumpkin-cup",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-sugar-roasted-chestnuts",
@@ -2111,7 +4801,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-sugar-roasted-chestnuts",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-tanghulu",
@@ -2119,7 +4819,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-tanghulu",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-jello",
@@ -2127,7 +4837,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-jello",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-premium-jello",
@@ -2135,7 +4855,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-premium-jello",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-rich-grape-compote",
@@ -2143,7 +4873,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-rich-grape-compote",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-strawberry-candy",
@@ -2151,7 +4891,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-strawberry-candy",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cranberry-chocolate",
@@ -2159,7 +4909,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-cranberry-chocolate",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-cranberry-soft-cake",
@@ -2167,7 +4927,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-cranberry-soft-cake",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-orange-flower-rice-drink",
@@ -2175,7 +4945,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-orange-flower-rice-drink",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-shredded-coconut-cake",
@@ -2183,7 +4963,17 @@
       "item_type": "processed_good",
       "known_acquisition_routes": [],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "blazing-stove-shredded-coconut-cake",
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-coarse-sifted-ore",
@@ -2195,6 +4985,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "chimney-kiln-coarse-sifted-ore",
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2207,6 +5007,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "chimney-kiln-sintered-ore-brick",
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2219,6 +5029,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "chimney-kiln-refined-ore",
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2231,6 +5051,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale price listed in the source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "chimney-kiln-microcrystalline-ore-plate",
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2243,6 +5073,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale value listed in current source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "woodworking-bench-rough-lumber",
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2255,6 +5095,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale value listed in current source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "woodworking-bench-standard-planks",
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2267,6 +5117,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale value listed in current source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "woodworking-bench-laminated-beams",
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2279,6 +5139,16 @@
       "aliases": [],
       "notes": [
         "Primary documented use is RV progression; no Co-op Store sale value listed in current source audit."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "woodworking-bench-densified-timber-component",
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2290,7 +5160,25 @@
         "nimbus-bed"
       ],
       "aliases": [],
-      "notes": []
+      "notes": [],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "nimbus-bed-wool",
+          "source_path": "docs/homeland/facilities/nimbus-bed.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        },
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "nimbus-bed-wool-quick",
+          "source_path": "docs/homeland/facilities/nimbus-bed.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
+      ]
     },
     {
       "item_id": "item-aniipod",
@@ -2302,6 +5190,16 @@
       "aliases": [],
       "notes": [
         "Capture utility item; no Co-op Store sale value listed."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "aniipod-maker-aniipod",
+          "source_path": "docs/homeland/facilities/aniipod-maker.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2314,6 +5212,16 @@
       "aliases": [],
       "notes": [
         "Capture utility item; no Co-op Store sale value listed."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "aniipod-maker-aniipod-pro",
+          "source_path": "docs/homeland/facilities/aniipod-maker.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2326,6 +5234,16 @@
       "aliases": [],
       "notes": [
         "Capture utility item; no Co-op Store sale value listed."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "aniipod-maker-aniipod-mega",
+          "source_path": "docs/homeland/facilities/aniipod-maker.md",
+          "source_section": "Complete recipe catalogue",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2338,6 +5256,16 @@
       "aliases": [],
       "notes": [
         "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "dance-pad-polisher-growth-bud",
+          "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+          "source_section": "Complete recipe catalogue and EXP output",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2350,6 +5278,16 @@
       "aliases": [],
       "notes": [
         "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "dance-pad-polisher-growth-flower",
+          "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+          "source_section": "Complete recipe catalogue and EXP output",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     },
     {
@@ -2362,6 +5300,16 @@
       "aliases": [],
       "notes": [
         "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ],
+      "source_refs": [
+        {
+          "relationship": "formula_output",
+          "source_record_type": "normalized_formula",
+          "source_record_id": "dance-pad-polisher-growth-fruit",
+          "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+          "source_section": "Complete recipe catalogue and EXP output",
+          "lineage_scope": "formula_output_identity_link"
+        }
       ]
     }
   ],
