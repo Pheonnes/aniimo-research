@@ -71,12 +71,11 @@ This is ingredient demand, not proof that all those inputs can be produced insid
 
 ## 5. Benchmark disposition
 
-**Do not mark the OPIEST benchmark as reproduced or validated.** The final sale arithmetic and downstream recipe quantities reconcile, but the OPIEST land-utilization figures are still unreconciled, and several formula graph fields need to be backfilled from already-captured source ledgers. The reported 12-unit result is a useful external target for future regression testing once those source records are complete.
+**Do not mark the OPIEST benchmark as reproduced or validated.** The final sale arithmetic and downstream recipe quantities reconcile, but the OPIEST land-utilization figures are still unreconciled. The two Carousel Mill output quantities have been normalized from their source ledger, but the complete land-utilization model is still not reproduced. The reported 12-unit result is a useful external target for future regression testing once those source records are complete.
 
 ## 6. Next data work
 
-1. Backfill Carousel Mill output_quantity=1 for Cocoa Powder and Milled Rice in the normalized graph, preserving the source path and nominal batch timing.
-2. Add the Well standard and Resource Detector variants plus Water Lv4 timing to the calculation crosswalk used by this benchmark.
-3. Reconcile OPIEST's Farmland and Woodland plot utilization against the full raw-resource demand and source-native yield rows; do not assume Quick Cranberry or Quick Cocoa formulas without evidence.
-4. Map authoritative RV20 Farmland and Woodland placement caps before inserting them into the canonical facility specification.
-5. Keep worker speed equations explicit and formula-specific; do not generalize the single Well timing to unrelated stations.
+1. Extend the calculation crosswalk to include the Well standard and Resource Detector variants plus Water Lv4 timing, preserving their source provenance.
+2. Reconcile OPIEST's Farmland and Woodland plot utilization against the full raw-resource demand and source-native yield rows; do not assume Quick Cranberry or Quick Cocoa formulas without evidence.
+3. Map authoritative RV20 Farmland and Woodland placement caps before inserting them into the canonical facility specification.
+4. Keep worker speed equations explicit and formula-specific; do not generalize the single Well timing to unrelated stations.
