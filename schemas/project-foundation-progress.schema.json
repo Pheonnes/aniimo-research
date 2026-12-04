@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Project Foundation Progress Register",
+  "type": "object",
+  "required": [
+    "foundations",
+    "phases",
+    "active_priority_queue",
+    "maintenance_rules"
+  ],
+  "properties": {
+    "foundations": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "status",
+          "known_gaps",
+          "next"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "known_gaps": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "next": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "status",
+          "exit"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "exit": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "active_priority_queue": {
+      "type": "array"
+    },
+    "maintenance_rules": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}
