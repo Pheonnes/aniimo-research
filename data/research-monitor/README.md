@@ -64,4 +64,4 @@ The first automated run completed successfully: [workflow run 47252843292](https
 - Content changes detected: 0. This was the initial baseline, not a claim that the sources had no recent changes.
 - Remaining secondary sources will be baselined through the 15-minute rotation.
 
-The workflow is enabled on the repository's default branch. The 15-minute cron (`*/15 * * * *`); scheduled execution reliability remains subject to GitHub's queueing and service availability.
+The workflow is active on the repository's default branch with the 15-minute cron (`*/15 * * * *`). As of the 2026-12-03 operations audit, push-triggered execution is verified, but no scheduled-event run had yet appeared in the Actions history. See [15-minute monitoring status](../../docs/governance/15-minute-monitoring-status-2026-12-03.md). Scheduled execution remains subject to GitHub's queueing and service availability.
