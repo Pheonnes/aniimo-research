@@ -1,0 +1,2908 @@
+{
+  "dataset_id": "aniimo-form-skill-trait-identity-crosswalk",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Derived ID relationship layer linking official-wiki form detail captures to canonical Aniimo form, skill and trait records without duplicating source descriptions.",
+  "identity_rules": [
+    "Detail record IDs remain source-capture identities and are not replaced by canonical form IDs.",
+    "related_form_id is retained only when supplied by the existing cross-source reconciliation and must resolve to the 225-record form catalogue.",
+    "Skill and trait links use exact normalized display-name equality against the skill and trait definition catalogues; no fuzzy matching is used.",
+    "If a name does not resolve uniquely, the ID remains null and the link is flagged for reconciliation.",
+    "Records outside the 225-form subset remain present with null related_form_id."
+  ],
+  "summary": {
+    "form_detail_records": 50,
+    "linked_form_ids": 39,
+    "outside_225_subset": 11,
+    "skill_links": 253,
+    "trait_links": 50,
+    "unmatched_skill_links": 0,
+    "unmatched_trait_links": 0
+  },
+  "sources": [
+    "data/aniimo/forms/official-wiki-base-form-details-001-010.json",
+    "data/aniimo/forms/official-wiki-base-form-details-011-020.json",
+    "data/aniimo/forms/official-wiki-base-form-details-031-040.json",
+    "data/aniimo/forms/official-wiki-base-form-details-041-050.json",
+    "data/aniimo/forms/official-wiki-form-details-021-030.json",
+    "data/aniimo/forms/multi-form-catalogue-225.json",
+    "data/aniimo/skills/skill-definitions-355.json",
+    "data/aniimo/traits/trait-definitions-72.json"
+  ],
+  "records": [
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-001-emberpup-basic",
+      "source_number": "001",
+      "aniimo": "Emberpup",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/001/basic-form",
+      "related_form_id": "ANI-FORM-emberpup-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Fire Kick",
+          "skill_id": "ANI-SKILL-fire-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 72,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Pebble Kick",
+          "skill_id": "ANI-SKILL-pebble-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fire Bolt",
+          "skill_id": "ANI-SKILL-fire-bolt",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Scorching Flames",
+          "trait_id": "ANI-TRAIT-scorching-flames"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-002-flameruff-basic",
+      "source_number": "002",
+      "aniimo": "Flameruff",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/002/basic-form",
+      "related_form_id": "ANI-FORM-flameruff-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Fire Kick",
+          "skill_id": "ANI-SKILL-fire-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 72,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Pebble Kick",
+          "skill_id": "ANI-SKILL-pebble-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fire Bolt",
+          "skill_id": "ANI-SKILL-fire-bolt",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Scorching Flames",
+          "trait_id": "ANI-TRAIT-scorching-flames"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-003-scorchhowl-basic",
+      "source_number": "003",
+      "aniimo": "Scorchhowl",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/003/basic-form",
+      "related_form_id": "ANI-FORM-scorchhowl-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Fire Kick",
+          "skill_id": "ANI-SKILL-fire-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 72,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Pebble Kick",
+          "skill_id": "ANI-SKILL-pebble-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Burn Breaker",
+          "skill_id": "ANI-SKILL-burn-breaker",
+          "detail_skill_type": "Physical",
+          "cost": 30,
+          "power": 84,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Lightning Kick",
+          "skill_id": "ANI-SKILL-lightning-kick",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fire Bolt",
+          "skill_id": "ANI-SKILL-fire-bolt",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Falling Star",
+          "skill_id": "ANI-SKILL-falling-star",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 170,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Scorching Flames",
+          "trait_id": "ANI-TRAIT-scorching-flames"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-004-inferlupa-basic",
+      "source_number": "004",
+      "aniimo": "Inferlupa",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/004/basic-form",
+      "related_form_id": "ANI-FORM-inferlupa-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Blazing Wolf Assault",
+          "skill_id": "ANI-SKILL-blazing-wolf-assault",
+          "detail_skill_type": "Physical",
+          "cost": 15,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Hunting Pack",
+          "skill_id": "ANI-SKILL-hunting-pack",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Crossfire",
+          "skill_id": "ANI-SKILL-crossfire",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Unbroken Flameruff Spirit",
+          "skill_id": "ANI-SKILL-unbroken-flameruff-spirit",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Wolfpack Onslaught",
+          "skill_id": "ANI-SKILL-wolfpack-onslaught",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 194,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Full Energy",
+          "trait_id": "ANI-TRAIT-full-energy"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-005-celestis-basic",
+      "source_number": "005",
+      "aniimo": "Celestis",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/005/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Shooting Stars",
+          "skill_id": "ANI-SKILL-shooting-stars",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 61,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Star Glide",
+          "skill_id": "ANI-SKILL-star-glide",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Grand Sorcerer",
+          "trait_id": "ANI-TRAIT-grand-sorcerer"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-006-stellarys-basic",
+      "source_number": "006",
+      "aniimo": "Stellarys",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/006/basic-form",
+      "related_form_id": "ANI-FORM-stellarys-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Shadow Magic",
+          "skill_id": "ANI-SKILL-shadow-magic",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Chill Glide",
+          "skill_id": "ANI-SKILL-chill-glide",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Shooting Star Glide",
+          "skill_id": "ANI-SKILL-shooting-star-glide",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Shooting Stars",
+          "skill_id": "ANI-SKILL-shooting-stars",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Aquatic Glide",
+          "skill_id": "ANI-SKILL-aquatic-glide",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Comet Aureus",
+          "skill_id": "ANI-SKILL-comet-aureus",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 166,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Grand Sorcerer",
+          "trait_id": "ANI-TRAIT-grand-sorcerer"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-007-chirpi-basic",
+      "source_number": "007",
+      "aniimo": "Chirpi",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/007/basic-form",
+      "related_form_id": "ANI-FORM-chirpi-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Leaf Tornado",
+          "skill_id": "ANI-SKILL-leaf-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Tornado Wind Orb",
+          "skill_id": "ANI-SKILL-tornado-wind-orb",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 67,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "March",
+          "skill_id": "ANI-SKILL-march",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Tornado",
+          "skill_id": "ANI-SKILL-water-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Tornado",
+          "skill_id": "ANI-SKILL-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Band Member",
+          "trait_id": "ANI-TRAIT-band-member"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-008-tromber-basic",
+      "source_number": "008",
+      "aniimo": "Tromber",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/008/basic-form",
+      "related_form_id": "ANI-FORM-tromber-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Leaf Tornado",
+          "skill_id": "ANI-SKILL-leaf-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Tornado",
+          "skill_id": "ANI-SKILL-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Spiral Blade",
+          "skill_id": "ANI-SKILL-spiral-blade",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 62,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Tornado",
+          "skill_id": "ANI-SKILL-water-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Waltz",
+          "skill_id": "ANI-SKILL-waltz",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Zephyr’s Breath",
+          "skill_id": "ANI-SKILL-zephyr-s-breath",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 92,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Band Member",
+          "trait_id": "ANI-TRAIT-band-member"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-009-cornet-basic",
+      "source_number": "009",
+      "aniimo": "Cornet",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/009/basic-form",
+      "related_form_id": "ANI-FORM-cornet-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Lightning Splitter",
+          "skill_id": "ANI-SKILL-lightning-splitter",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Wind Bomb Rush",
+          "skill_id": "ANI-SKILL-wind-bomb-rush",
+          "detail_skill_type": "Magic",
+          "cost": 45,
+          "power": 157,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Tornado",
+          "skill_id": "ANI-SKILL-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Scream Splitter",
+          "skill_id": "ANI-SKILL-scream-splitter",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Tornado",
+          "skill_id": "ANI-SKILL-water-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Leaf Tornado",
+          "skill_id": "ANI-SKILL-leaf-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Avian Harmony Ensemble",
+          "skill_id": "ANI-SKILL-avian-harmony-ensemble",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 179,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Air Superiority",
+          "trait_id": "ANI-TRAIT-air-superiority"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-010-tubster-basic",
+      "source_number": "010",
+      "aniimo": "Tubster",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/010/basic-form",
+      "related_form_id": "ANI-FORM-tubster-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Leaf Tornado",
+          "skill_id": "ANI-SKILL-leaf-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Resting Whirlwind",
+          "skill_id": "ANI-SKILL-resting-whirlwind",
+          "detail_skill_type": "Magic",
+          "cost": 15,
+          "power": 48,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Tornado",
+          "skill_id": "ANI-SKILL-water-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Tornado",
+          "skill_id": "ANI-SKILL-tornado",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 59,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Gale Guard",
+          "skill_id": "ANI-SKILL-gale-guard",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 54,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Truce",
+          "skill_id": "ANI-SKILL-truce",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Victory Concerto",
+          "trait_id": "ANI-TRAIT-victory-concerto"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-011-iris-basic",
+      "source_number": "011",
+      "aniimo": "Iris",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/011/basic-form",
+      "related_form_id": "ANI-FORM-iris-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Floral Storm",
+          "skill_id": "ANI-SKILL-floral-storm",
+          "detail_skill_type": "Magic",
+          "cost": 13,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Vortex of Petals",
+          "skill_id": "ANI-SKILL-vortex-of-petals",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Disco Aniimo",
+          "trait_id": "ANI-TRAIT-disco-aniimo"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-012-irisal-basic",
+      "source_number": "012",
+      "aniimo": "Irisal",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/012/basic-form",
+      "related_form_id": "ANI-FORM-irisal-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Focused Beam",
+          "skill_id": "ANI-SKILL-focused-beam",
+          "detail_skill_type": "Magic",
+          "cost": 50,
+          "power": 120,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Floral Storm",
+          "skill_id": "ANI-SKILL-floral-storm",
+          "detail_skill_type": "Magic",
+          "cost": 13,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Vortex of Petals",
+          "skill_id": "ANI-SKILL-vortex-of-petals",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Dancing Petals",
+          "skill_id": "ANI-SKILL-dancing-petals",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 187,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Disco Aniimo",
+          "trait_id": "ANI-TRAIT-disco-aniimo"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-013-skippy-basic",
+      "source_number": "013",
+      "aniimo": "Skippy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/013/basic-form",
+      "related_form_id": "ANI-FORM-skippy-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Healing Water",
+          "skill_id": "ANI-SKILL-healing-water",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Orb",
+          "skill_id": "ANI-SKILL-water-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Ice Orb",
+          "skill_id": "ANI-SKILL-ice-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Water Spirit",
+          "trait_id": "ANI-TRAIT-water-spirit"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-014-pranky-basic",
+      "source_number": "014",
+      "aniimo": "Pranky",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/014/basic-form",
+      "related_form_id": "ANI-FORM-pranky-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Healing Water",
+          "skill_id": "ANI-SKILL-healing-water",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Orb",
+          "skill_id": "ANI-SKILL-water-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Ice Orb",
+          "skill_id": "ANI-SKILL-ice-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Water Spirit",
+          "trait_id": "ANI-TRAIT-water-spirit"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-015-glacy-basic",
+      "source_number": "015",
+      "aniimo": "Glacy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/015/basic-form",
+      "related_form_id": "ANI-FORM-glacy-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Healing Water",
+          "skill_id": "ANI-SKILL-healing-water",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Ice Orb",
+          "skill_id": "ANI-SKILL-ice-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Glimmer Shot",
+          "skill_id": "ANI-SKILL-glimmer-shot",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Bubble Rush",
+          "skill_id": "ANI-SKILL-bubble-rush",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 32,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Orb",
+          "skill_id": "ANI-SKILL-water-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Spring of Life",
+          "skill_id": "ANI-SKILL-spring-of-life",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Water Spirit",
+          "trait_id": "ANI-TRAIT-water-spirit"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-016-leafy-basic",
+      "source_number": "016",
+      "aniimo": "Leafy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/016/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Vitality Blooms",
+          "skill_id": "ANI-SKILL-vitality-blooms",
+          "detail_skill_type": "Support",
+          "cost": 10,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Cyclone of Leaves",
+          "skill_id": "ANI-SKILL-cyclone-of-leaves",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 33,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Vine Entanglement",
+          "skill_id": "ANI-SKILL-vine-entanglement",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 16,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Lotus Bloom",
+          "skill_id": "ANI-SKILL-lotus-bloom",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Power of Nature",
+          "trait_id": "ANI-TRAIT-power-of-nature"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-017-nimbi-basic",
+      "source_number": "017",
+      "aniimo": "Nimbi",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/017/basic-form",
+      "related_form_id": "ANI-FORM-nimbi-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Cloud Orb",
+          "skill_id": "ANI-SKILL-cloud-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Thunder Bolt",
+          "skill_id": "ANI-SKILL-thunder-bolt",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Cloud Shield",
+          "skill_id": "ANI-SKILL-cloud-shield",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Shrouded in Mist",
+          "trait_id": "ANI-TRAIT-shrouded-in-mist"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-018-turbo-basic",
+      "source_number": "018",
+      "aniimo": "Turbo",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/018/basic-form",
+      "related_form_id": "ANI-FORM-turbo-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Nimbi Burst",
+          "skill_id": "ANI-SKILL-nimbi-burst",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Nebula Burst",
+          "skill_id": "ANI-SKILL-nebula-burst",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Cloud Orb",
+          "skill_id": "ANI-SKILL-cloud-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Thunder Bolt",
+          "skill_id": "ANI-SKILL-thunder-bolt",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Cloud Shield",
+          "skill_id": "ANI-SKILL-cloud-shield",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Collectible Drop",
+          "skill_id": "ANI-SKILL-collectible-drop",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Shrouded in Mist",
+          "trait_id": "ANI-TRAIT-shrouded-in-mist"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-019-dreaple-basic",
+      "source_number": "019",
+      "aniimo": "Dreaple",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/019/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Nimbi Attack",
+          "skill_id": "ANI-SKILL-nimbi-attack",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Nightmare Devourer",
+          "skill_id": "ANI-SKILL-nightmare-devourer",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Hypnotic Cloud Shot",
+          "skill_id": "ANI-SKILL-hypnotic-cloud-shot",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Dream Blast",
+          "skill_id": "ANI-SKILL-dream-blast",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 84,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Counting Sheep",
+          "trait_id": "ANI-TRAIT-counting-sheep"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-020-hummin-basic",
+      "source_number": "020",
+      "aniimo": "Hummin",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/020/basic-form",
+      "related_form_id": "ANI-FORM-hummin-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Gravel Tackle",
+          "skill_id": "ANI-SKILL-gravel-tackle",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Euphoric Sonic Blast",
+          "skill_id": "ANI-SKILL-euphoric-sonic-blast",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Plant Charge",
+          "skill_id": "ANI-SKILL-plant-charge",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Energized",
+          "trait_id": "ANI-TRAIT-energized"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-031-eko-basic",
+      "source_number": "031",
+      "aniimo": "Eko",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/031/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Sonar Attack",
+          "skill_id": "ANI-SKILL-sonar-attack",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Arc Strike",
+          "skill_id": "ANI-SKILL-arc-strike",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Judgment Storm",
+          "trait_id": "ANI-TRAIT-judgment-storm"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-032-eklue-basic",
+      "source_number": "032",
+      "aniimo": "Eklue",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/032/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Detect Weakness",
+          "skill_id": "ANI-SKILL-detect-weakness",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Arc Strike",
+          "skill_id": "ANI-SKILL-arc-strike",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Tactical Kick",
+          "skill_id": "ANI-SKILL-tactical-kick",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Target Weakness",
+          "skill_id": "ANI-SKILL-target-weakness",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Judgment Storm",
+          "trait_id": "ANI-TRAIT-judgment-storm"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-033-budsquire-basic",
+      "source_number": "033",
+      "aniimo": "Budsquire",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/033/basic-form",
+      "related_form_id": "ANI-FORM-budsquire-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Thorny Defense",
+          "skill_id": "ANI-SKILL-thorny-defense",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Thorny Impact",
+          "skill_id": "ANI-SKILL-thorny-impact",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 57,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Sword Dance",
+          "trait_id": "ANI-TRAIT-sword-dance"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-034-thornblade-basic",
+      "source_number": "034",
+      "aniimo": "Thornblade",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/034/basic-form",
+      "related_form_id": "ANI-FORM-thornblade-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Thorny Defense",
+          "skill_id": "ANI-SKILL-thorny-defense",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Aqua Defense",
+          "skill_id": "ANI-SKILL-aqua-defense",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Thorny Impact",
+          "skill_id": "ANI-SKILL-thorny-impact",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 57,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Lightning Impact",
+          "skill_id": "ANI-SKILL-lightning-impact",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 57,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Thorny Rain",
+          "skill_id": "ANI-SKILL-thorny-rain",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Elegant Waltz",
+          "skill_id": "ANI-SKILL-elegant-waltz",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 172,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Sword Dance",
+          "trait_id": "ANI-TRAIT-sword-dance"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-035-melloblum-basic",
+      "source_number": "035",
+      "aniimo": "Melloblum",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/035/basic-form",
+      "related_form_id": "ANI-FORM-melloblum-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Thorny Blessing",
+          "skill_id": "ANI-SKILL-thorny-blessing",
+          "detail_skill_type": "Magic",
+          "cost": 30,
+          "power": 25,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Healing Rose",
+          "skill_id": "ANI-SKILL-healing-rose",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Sparkling Rose",
+          "skill_id": "ANI-SKILL-sparkling-rose",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Blasting Roses",
+          "skill_id": "ANI-SKILL-blasting-roses",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Rose Garden",
+          "skill_id": "ANI-SKILL-rose-garden",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Phantom Opening",
+          "trait_id": "ANI-TRAIT-phantom-opening"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-036-pomegg-basic",
+      "source_number": "036",
+      "aniimo": "Pomegg",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/036/basic-form",
+      "related_form_id": "ANI-FORM-pomegg-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Frost Strike",
+          "skill_id": "ANI-SKILL-frost-strike",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Jittering Beats",
+          "skill_id": "ANI-SKILL-jittering-beats",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Rhythm Combo",
+          "skill_id": "ANI-SKILL-rhythm-combo",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 36,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Tuning",
+          "trait_id": "ANI-TRAIT-tuning"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-037-pomawk-basic",
+      "source_number": "037",
+      "aniimo": "Pomawk",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/037/basic-form",
+      "related_form_id": "ANI-FORM-pomawk-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Wild Show",
+          "skill_id": "ANI-SKILL-wild-show",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 70,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Frost Strike",
+          "skill_id": "ANI-SKILL-frost-strike",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Jittering Beats",
+          "skill_id": "ANI-SKILL-jittering-beats",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Rhythm Combo",
+          "skill_id": "ANI-SKILL-rhythm-combo",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 36,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Sonic Boom",
+          "skill_id": "ANI-SKILL-sonic-boom",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 176,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Tuning",
+          "trait_id": "ANI-TRAIT-tuning"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-038-dewy-basic",
+      "source_number": "038",
+      "aniimo": "Dewy",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/038/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Blossoming Moment",
+          "skill_id": "ANI-SKILL-blossoming-moment",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Withering Bloom",
+          "skill_id": "ANI-SKILL-withering-bloom",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 10,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Dangerous Fragrance",
+          "trait_id": "ANI-TRAIT-dangerous-fragrance"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-039-fragrancier-basic",
+      "source_number": "039",
+      "aniimo": "Fragrancier",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/039/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Withering Bloom",
+          "skill_id": "ANI-SKILL-withering-bloom",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 22,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Blossoming Moment",
+          "skill_id": "ANI-SKILL-blossoming-moment",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Secret Fragrance Mark",
+          "skill_id": "ANI-SKILL-secret-fragrance-mark",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fragrance Bomb",
+          "skill_id": "ANI-SKILL-fragrance-bomb",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Dangerous Fragrance",
+          "trait_id": "ANI-TRAIT-dangerous-fragrance"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-040-wisptis-basic",
+      "source_number": "040",
+      "aniimo": "Wisptis",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/040/basic-form",
+      "related_form_id": "ANI-FORM-wisptis-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Scythe Dance",
+          "skill_id": "ANI-SKILL-scythe-dance",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Forest Whirl",
+          "skill_id": "ANI-SKILL-forest-whirl",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Dark Dash",
+          "skill_id": "ANI-SKILL-dark-dash",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 25,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Battle Fervor",
+          "trait_id": "ANI-TRAIT-battle-fervor"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-041-ignitis-basic",
+      "source_number": "041",
+      "aniimo": "Ignitis",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/041/basic-form",
+      "related_form_id": "ANI-FORM-ignitis-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Dark Soul",
+          "skill_id": "ANI-SKILL-dark-soul",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 50,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fire Dash",
+          "skill_id": "ANI-SKILL-fire-dash",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 22,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Dark Dash",
+          "skill_id": "ANI-SKILL-dark-dash",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 25,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Scythe Dance",
+          "skill_id": "ANI-SKILL-scythe-dance",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Forest Whirl",
+          "skill_id": "ANI-SKILL-forest-whirl",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Dimension Rupture",
+          "skill_id": "ANI-SKILL-dimension-rupture",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 170,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Battle Fervor",
+          "trait_id": "ANI-TRAIT-battle-fervor"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-042-bonesky-basic",
+      "source_number": "042",
+      "aniimo": "Bonesky",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/042/basic-form",
+      "related_form_id": "ANI-FORM-bonesky-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Ice Strikes",
+          "skill_id": "ANI-SKILL-ice-strikes",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Night Slash",
+          "skill_id": "ANI-SKILL-night-slash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Boomerang Blade",
+          "skill_id": "ANI-SKILL-boomerang-blade",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Biting Wind",
+          "trait_id": "ANI-TRAIT-biting-wind"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-043-fenrier-basic",
+      "source_number": "043",
+      "aniimo": "Fenrier",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/043/basic-form",
+      "related_form_id": "ANI-FORM-fenrier-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Ice Strikes",
+          "skill_id": "ANI-SKILL-ice-strikes",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Night Slash",
+          "skill_id": "ANI-SKILL-night-slash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Boomerang Blade",
+          "skill_id": "ANI-SKILL-boomerang-blade",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Biting Wind",
+          "trait_id": "ANI-TRAIT-biting-wind"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-044-glynsera-basic",
+      "source_number": "044",
+      "aniimo": "Glynsera",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/044/basic-form",
+      "related_form_id": "ANI-FORM-glynsera-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Frost Tail Strike",
+          "skill_id": "ANI-SKILL-frost-tail-strike",
+          "detail_skill_type": "Physical",
+          "cost": 15,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Boomerang Blade",
+          "skill_id": "ANI-SKILL-boomerang-blade",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Prismana Slash",
+          "skill_id": "ANI-SKILL-prismana-slash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Ice Strikes",
+          "skill_id": "ANI-SKILL-ice-strikes",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Night Slash",
+          "skill_id": "ANI-SKILL-night-slash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Ice Tornado",
+          "skill_id": "ANI-SKILL-ice-tornado",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 155,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Biting Wind",
+          "trait_id": "ANI-TRAIT-biting-wind"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-045-bolty-basic",
+      "source_number": "045",
+      "aniimo": "Bolty",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/045/basic-form",
+      "related_form_id": "ANI-FORM-bolty-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "High-Voltage Dash",
+          "skill_id": "ANI-SKILL-high-voltage-dash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 48,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Thunder Tail",
+          "skill_id": "ANI-SKILL-thunder-tail",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Power Sustain",
+          "trait_id": "ANI-TRAIT-power-sustain"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-046-blazen-basic",
+      "source_number": "046",
+      "aniimo": "Blazen",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/046/basic-form",
+      "related_form_id": "ANI-FORM-blazen-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Lightning Cross",
+          "skill_id": "ANI-SKILL-lightning-cross",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Electrified Impact",
+          "skill_id": "ANI-SKILL-electrified-impact",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 33,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Dark Claw",
+          "skill_id": "ANI-SKILL-dark-claw",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Lightning Claw",
+          "skill_id": "ANI-SKILL-lightning-claw",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Lightning Flash",
+          "skill_id": "ANI-SKILL-lightning-flash",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 135,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Power Sustain",
+          "trait_id": "ANI-TRAIT-power-sustain"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-047-squarrel-basic",
+      "source_number": "047",
+      "aniimo": "Squarrel",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/047/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Heavy Tail Strike",
+          "skill_id": "ANI-SKILL-heavy-tail-strike",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Pinecone Bomb",
+          "skill_id": "ANI-SKILL-pinecone-bomb",
+          "detail_skill_type": "Physical",
+          "cost": 15,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Raging Fire",
+          "trait_id": "ANI-TRAIT-raging-fire"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-048-squashel-basic",
+      "source_number": "048",
+      "aniimo": "Squashel",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/048/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Pinecone Bomb",
+          "skill_id": "ANI-SKILL-pinecone-bomb",
+          "detail_skill_type": "Physical",
+          "cost": 15,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Heavy Tail Strike",
+          "skill_id": "ANI-SKILL-heavy-tail-strike",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Blazing Fist Barrage",
+          "skill_id": "ANI-SKILL-blazing-fist-barrage",
+          "detail_skill_type": "Physical",
+          "cost": 30,
+          "power": 85,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Blazing Rush",
+          "skill_id": "ANI-SKILL-blazing-rush",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 209,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Raging Fire",
+          "trait_id": "ANI-TRAIT-raging-fire"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-049-susuta-basic",
+      "source_number": "049",
+      "aniimo": "Susuta",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/049/basic-form",
+      "related_form_id": "ANI-FORM-susuta-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Water Cannon",
+          "skill_id": "ANI-SKILL-water-cannon",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Dash",
+          "skill_id": "ANI-SKILL-water-dash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Appeal",
+          "trait_id": "ANI-TRAIT-appeal"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-050-popota-basic",
+      "source_number": "050",
+      "aniimo": "Popota",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/050/basic-form",
+      "related_form_id": "ANI-FORM-popota-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Water Cannon",
+          "skill_id": "ANI-SKILL-water-cannon",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Water Dash",
+          "skill_id": "ANI-SKILL-water-dash",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Appeal",
+          "trait_id": "ANI-TRAIT-appeal"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-021-hexxin-basic-form",
+      "source_number": "021",
+      "aniimo": "Hexxin",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/021/basic-form",
+      "related_form_id": "ANI-FORM-hexxin-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Malicious Outburst",
+          "skill_id": "ANI-SKILL-malicious-outburst",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 82,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Euphoric Sonic Blast",
+          "skill_id": "ANI-SKILL-euphoric-sonic-blast",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 36,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Shard Impact",
+          "skill_id": "ANI-SKILL-shard-impact",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Black Hole Domain",
+          "skill_id": "ANI-SKILL-black-hole-domain",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Oozing Malice",
+          "skill_id": "ANI-SKILL-oozing-malice",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 82,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Annihilation Bomb",
+          "skill_id": "ANI-SKILL-annihilation-bomb",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 197,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Prank",
+          "trait_id": "ANI-TRAIT-prank"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-022-tuckin-basic-form",
+      "source_number": "022",
+      "aniimo": "Tuckin",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/022/basic-form",
+      "related_form_id": "ANI-FORM-tuckin-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Draw Nourishment",
+          "skill_id": "ANI-SKILL-draw-nourishment",
+          "detail_skill_type": "Support",
+          "cost": 30,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Haunting Choir",
+          "skill_id": "ANI-SKILL-haunting-choir",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 47,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Noisy Strikes",
+          "skill_id": "ANI-SKILL-noisy-strikes",
+          "detail_skill_type": "Physical",
+          "cost": 10,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Off-Key Shock Wave",
+          "skill_id": "ANI-SKILL-off-key-shock-wave",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Breaking Roar",
+          "skill_id": "ANI-SKILL-breaking-roar",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 165,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Prank Master",
+          "trait_id": "ANI-TRAIT-prank-master"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-023-budclaw-basic-form",
+      "source_number": "023",
+      "aniimo": "Budclaw",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/023/basic-form",
+      "related_form_id": "ANI-FORM-budclaw-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "The Luminus Gust",
+          "skill_id": "ANI-SKILL-the-luminus-gust",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 35,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Verdant Beam",
+          "skill_id": "ANI-SKILL-verdant-beam",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 67,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Leaf Slash",
+          "skill_id": "ANI-SKILL-leaf-slash",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Stealth",
+          "trait_id": "ANI-TRAIT-stealth"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-024-shrubclaw-basic-form",
+      "source_number": "024",
+      "aniimo": "Shrubclaw",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/024/basic-form",
+      "related_form_id": "ANI-FORM-shrubclaw-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "The Luminus Gust",
+          "skill_id": "ANI-SKILL-the-luminus-gust",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 35,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Charged Blow",
+          "skill_id": "ANI-SKILL-charged-blow",
+          "detail_skill_type": "Physical",
+          "cost": 30,
+          "power": 75,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Leaf Slash",
+          "skill_id": "ANI-SKILL-leaf-slash",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Verdant Beam",
+          "skill_id": "ANI-SKILL-verdant-beam",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 67,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Quake Impact",
+          "skill_id": "ANI-SKILL-quake-impact",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 173,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Stealth",
+          "trait_id": "ANI-TRAIT-stealth"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-025-geoclaw-basic-form",
+      "source_number": "025",
+      "aniimo": "Geoclaw",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/025/basic-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Ice Spikes",
+          "skill_id": "ANI-SKILL-ice-spikes",
+          "detail_skill_type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Icy Gravel Dance",
+          "skill_id": "ANI-SKILL-icy-gravel-dance",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 67,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Frost Slam",
+          "skill_id": "ANI-SKILL-frost-slam",
+          "detail_skill_type": "Physical",
+          "cost": 15,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Freezing Claws",
+          "skill_id": "ANI-SKILL-freezing-claws",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 173,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Frostbite Sunder",
+          "trait_id": "ANI-TRAIT-frostbite-sunder"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-026-sparki-basic-form",
+      "source_number": "026",
+      "aniimo": "Sparki",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/026/basic-form",
+      "related_form_id": "ANI-FORM-sparki-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Trick Fire Ring",
+          "skill_id": "ANI-SKILL-trick-fire-ring",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 42,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fire Orb",
+          "skill_id": "ANI-SKILL-fire-orb",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 50,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Blazing Flames",
+          "trait_id": "ANI-TRAIT-blazing-flames"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-027-flamerion-basic-form",
+      "source_number": "027",
+      "aniimo": "Flamerion",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/027/basic-form",
+      "related_form_id": "ANI-FORM-flamerion-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Trick Fire Ring",
+          "skill_id": "ANI-SKILL-trick-fire-ring",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 42,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Phantom Barrage",
+          "skill_id": "ANI-SKILL-phantom-barrage",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Fire Orb",
+          "skill_id": "ANI-SKILL-fire-orb",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 50,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Phantom Flame Cannon",
+          "skill_id": "ANI-SKILL-phantom-flame-cannon",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 100,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Blazing Flames",
+          "trait_id": "ANI-TRAIT-blazing-flames"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-028-flutternym-basic-form",
+      "source_number": "028",
+      "aniimo": "Flutternym",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/028/basic-form",
+      "related_form_id": "ANI-FORM-flutternym-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Purifying Dance",
+          "skill_id": "ANI-SKILL-purifying-dance",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Healing Dance",
+          "skill_id": "ANI-SKILL-healing-dance",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Phantom Dance",
+          "skill_id": "ANI-SKILL-phantom-dance",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Wind of Rejuvenation",
+          "skill_id": "ANI-SKILL-wind-of-rejuvenation",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Wind of Regeneration",
+          "skill_id": "ANI-SKILL-wind-of-regeneration",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Flutter Heal",
+          "trait_id": "ANI-TRAIT-flutter-heal"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-029-gracewing-basic-form",
+      "source_number": "029",
+      "aniimo": "Gracewing",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/029/basic-form",
+      "related_form_id": "ANI-FORM-gracewing-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "skill_links": [
+        {
+          "skill_name": "Purifying Dance",
+          "skill_id": "ANI-SKILL-purifying-dance",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Healing Dance",
+          "skill_id": "ANI-SKILL-healing-dance",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Phantom Dance",
+          "skill_id": "ANI-SKILL-phantom-dance",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Wind of Rejuvenation",
+          "skill_id": "ANI-SKILL-wind-of-rejuvenation",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Phantomfly",
+          "skill_id": "ANI-SKILL-phantomfly",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Wind of Regeneration",
+          "skill_id": "ANI-SKILL-wind-of-regeneration",
+          "detail_skill_type": "Support",
+          "cost": 20,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Help! Gracewing!",
+          "skill_id": "ANI-SKILL-help-gracewing",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 150,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Flutter Heal",
+          "trait_id": "ANI-TRAIT-flutter-heal"
+        }
+      ]
+    },
+    {
+      "detail_record_id": "ANI-WIKI-DETAIL-030-somniwing-prismana-form",
+      "source_number": "030",
+      "aniimo": "Somniwing",
+      "form_context": "Prismana Form",
+      "source_url": "https://wiki.aniimo.com/item/030/prismana-form",
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "skill_links": [
+        {
+          "skill_name": "Hypnotic Spores",
+          "skill_id": "ANI-SKILL-hypnotic-spores",
+          "detail_skill_type": "Magic",
+          "cost": 20,
+          "power": 28,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Energy Orb",
+          "skill_id": "ANI-SKILL-energy-orb",
+          "detail_skill_type": "Magic",
+          "cost": 10,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "Ethereal Light Wave",
+          "skill_id": "ANI-SKILL-ethereal-light-wave",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        },
+        {
+          "skill_name": "ATK",
+          "skill_id": "ANI-SKILL-atk",
+          "detail_skill_type": "Magic",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "skill_name": "Butterfly Dance",
+          "skill_id": "ANI-SKILL-butterfly-dance",
+          "detail_skill_type": "Support",
+          "cost": 0,
+          "power": 0,
+          "is_basic_attack": false
+        }
+      ],
+      "trait_links": [
+        {
+          "trait_name": "Energy Full",
+          "trait_id": "ANI-TRAIT-energy-full"
+        }
+      ]
+    }
+  ]
+}
