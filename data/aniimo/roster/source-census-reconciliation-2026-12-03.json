@@ -1,0 +1,47 @@
+{
+  "catalogue_id": "ANI-001-SOURCE-CENSUS-2026-12-03",
+  "title": "Aniimo Source Census & Count Reconciliation — 2026-12-03",
+  "retrieved_date": "2026-12-03",
+  "observations": [
+    {
+      "source": "Official Aniimo Wiki",
+      "url": "https://wiki.aniimo.com/",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI_INDEX",
+      "rendered_index_rows": 130,
+      "unique_display_names": 120,
+      "distinct_source_numbers": 91,
+      "duplicate_source_number_groups": 33,
+      "duplicate_display_name_groups": 10,
+      "interpretation": "The page exposes 130 number/name rows and no region column. Repeated numbers and names prevent treating raw row count or number alone as a unique roster count."
+    },
+    {
+      "source": "AniimoPlay Aniidex",
+      "url": "https://aniimoplay.com/aniidex",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE",
+      "headline_entries": 265,
+      "reported_numbered_entries": 124,
+      "reported_alternate_forms": 141,
+      "visible_tracker_counter": 261,
+      "headline_to_tracker_gap": 4,
+      "source_build": "1.1.3846247",
+      "interpretation": "The page's 265 headline and 124+141 decomposition coexist with a visible 0/261 tracker counter. The four-entry discrepancy is unresolved. Site states its stats/skills/traits/habitats/evolution are sourced from the official Wiki, while some additional values are extracted from build 1.1.3846247."
+    },
+    {
+      "source": "AniimoVerse Aniilog",
+      "url": "https://www.aniimoverse.com/aniilog",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE",
+      "headline_aniimo_entries": 124,
+      "headline_forms": 277,
+      "additional_release_discovery_matches": 4,
+      "relationship_of_additional_matches_to_277": "UNKNOWN",
+      "interpretation": "The page headline reports 124 Aniimo and 277 forms. A separate Additional Release Discoveries section displays four matching records and says additional research forms are being kept while complete species pages are assembled; their inclusion in the 277 headline is not established by this page extraction."
+    }
+  ],
+  "cross_source_disposition": "These source totals describe different index, tracker, numbered-entry and form scopes. Do not reconcile by subtraction alone. Row-level identity mapping is required; preserve source-native identifiers and duplicate rows.",
+  "next_actions": [
+    "Map the 130 official Wiki index rows to the 124 AniimoVerse numbered/source-entry rows while preserving repeated number namespaces.",
+    "Inspect AniimoPlay's 265 headline versus 261 tracker count and identify the four unmatched entries by name/URL.",
+    "Identify the four AniimoVerse additional-release-discovery records and determine whether they overlap the 277 headline.",
+    "Crosswalk all 225 detailed multi-form records against official Wiki pages and AniimoPlay alternate-form entries."
+  ]
+}
