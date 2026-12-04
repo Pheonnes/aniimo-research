@@ -2455,9 +2455,9 @@
       "owner": "homeland-production",
       "type": "production-catalogue-or-dependency-report",
       "current_path": "docs/homeland/resources/phonolfactory-full-catalogue-2026-12-04.md",
-      "recommended_path": "docs/homeland/facilities/phonolfactory/recipes.md",
+      "recommended_path": "docs/homeland/facilities/phonolfactory-table/recipes.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Facility-specific formula catalogue should sit under that facility's own record, not generic resources."
+      "reason": "Facility-specific formula catalogue should sit under the Phonolfactory Table record."
     },
     {
       "path": "docs/homeland/resources/pickling-jar-full-catalogue-2026-12-04.md",
@@ -4686,5 +4686,12 @@
     "No file is moved, overwritten or deleted by this inventory.",
     "The inventory includes its own JSON record and its companion Markdown audit; its GitHub count is 308 files at publication.",
     "Inventory was refreshed to include the governance navigation indexes; current GitHub count is 310 tracked files."
+  ],
+  "classification_method": "Path- and filename-based classification for every file, supplemented by targeted content inspection of governance, data indexes, key Homeland milestones, recipe crosswalk and Dropbox sync/migration records. This is a placement baseline, not a full semantic review of every file body, duplicate-content audit or factual verification.",
+  "review_limitations": [
+    "Before moving any file, compare its full content and provenance with the proposed destination.",
+    "The 74 GitHub REVIEW_RELOCATE records are candidates, not approved automatic moves.",
+    "Dropbox Notion-derived exports remain preserved historical evidence; do not delete them.",
+    "Some documents contain mixed content and may need to be split into canonical reference plus audit rather than moved wholesale."
   ]
 }
