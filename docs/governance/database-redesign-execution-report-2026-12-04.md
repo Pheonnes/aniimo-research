@@ -185,3 +185,12 @@ The crosswalk covers 50 detail records, 39 related form IDs in the 225-form subs
 The crosswalk is schema-mapped, registered in the dataset catalogue and linked from the Aniimo data and encyclopedia navigation. Its integrity checks confirm form, skill and trait IDs resolve to the canonical catalogues.
 
 **Verified result:** GitHub Actions run 47334868968 passed schema validation for all 57 datasets and 166 integrity checks, including both cross-domain identity crosswalks. JSON parsing and Python syntax checks also passed.
+
+
+## 12. DB-O2 Official Wiki roster identity join — 2026-12-04
+
+Extended the Homeland work-ability identity crosswalk with Official Wiki roster-entry references. Exact normalized species-name joins link 235 of 261 unique species-form profiles to one roster entry. Twenty-four profiles have duplicate Official Wiki names and retain all candidate entry IDs without selecting one; two species names (Fennelun and Soleon) are absent from the current 130-entry index and remain unlinked.
+
+This is a species-level index join, not a form-level match. It does not convert an ambiguous source number into a unique species identity or create form IDs where the 225-form catalogue has no record.
+
+**Verified result:** GitHub Actions run 47335171350 passed all 57 schema validations and 691 integrity checks. The expanded integrity runner confirms every selected/candidate roster entry ID resolves, unique/ambiguous/missing counts match the crosswalk summary, and all prior form, skill, trait, facility and production graph references remain valid.
