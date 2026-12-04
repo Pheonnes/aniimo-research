@@ -11,17 +11,17 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 107,
+    "canonical_items": 108,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
     "downstream_facility_formulas": 13,
-    "total_formulas": 47,
-    "total_input_edges": 90,
-    "total_output_edges": 47,
-    "normalized_downstream_formulas": 33,
+    "total_formulas": 48,
+    "total_input_edges": 92,
+    "total_output_edges": 48,
+    "normalized_downstream_formulas": 34,
     "phonolfactory_formulas": 7,
     "simmering_pot_formulas": 2,
     "bouncy_brew_keg_formulas": 2,
@@ -1115,6 +1115,16 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "Floral Windmill"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-ginseng-chestnut-cake",
+      "canonical_name": "Ginseng Chestnut Cake",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Blazing Stove"
       ],
       "aliases": [],
       "notes": []
@@ -2451,6 +2461,22 @@
       "source_reported_sale_value": 11560,
       "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
       "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "blazing-stove-ginseng-chestnut-cake",
+      "facility_id": "blazing-stove",
+      "output_item_id": "item-ginseng-chestnut-cake",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 13,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2510,
+      "source_path": "docs/homeland/facilities/blazing-stove.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
     }
   ],
   "input_edges": [
@@ -3083,6 +3109,20 @@
       "quantity": 12,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-ginseng-powder",
+      "to_formula_id": "blazing-stove-ginseng-chestnut-cake",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_item_id": "item-chestnut",
+      "to_formula_id": "blazing-stove-ginseng-chestnut-cake",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
     }
   ],
   "output_edges": [
@@ -3414,6 +3454,13 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "blazing-stove-ginseng-chestnut-cake",
+      "to_item_id": "item-ginseng-chestnut-cake",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
     }
   ],
   "byproduct_rules": [
@@ -3595,9 +3642,10 @@
     {
       "from_item_id": "item-ginseng-powder",
       "downstream_recipe_name": "Ginseng Chestnut Cake",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-ginseng-chestnut-cake"
     },
     {
       "from_item_id": "item-ginseng-powder",
