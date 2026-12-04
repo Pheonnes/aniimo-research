@@ -77,7 +77,6 @@
         "domains",
         "formal_schema_mappings",
         "formal_validation_claims",
-        "floot_runtime_status_counts",
         "downstream_consumer_declarations",
         "provenance_granularity_counts",
         "provenance_audit_status_counts"
@@ -101,39 +100,6 @@
         "formal_validation_claims": {
           "type": "integer",
           "minimum": 0
-        },
-        "floot_runtime_status_counts": {
-          "type": "object",
-          "required": [
-            "live_runtime_feed",
-            "planned_runtime_feed",
-            "reference_only",
-            "project_operations_only",
-            "test_capture_only"
-          ],
-          "properties": {
-            "live_runtime_feed": {
-              "type": "integer",
-              "minimum": 0
-            },
-            "planned_runtime_feed": {
-              "type": "integer",
-              "minimum": 0
-            },
-            "reference_only": {
-              "type": "integer",
-              "minimum": 0
-            },
-            "project_operations_only": {
-              "type": "integer",
-              "minimum": 0
-            },
-            "test_capture_only": {
-              "type": "integer",
-              "minimum": 0
-            }
-          },
-          "additionalProperties": false
         },
         "downstream_consumer_declarations": {
           "type": "integer",
@@ -172,10 +138,9 @@
           "schema_validation_status",
           "provenance_status",
           "downstream_consumers",
-          "downstream_consumers_status",
+          "consumer_mapping_status",
           "notes",
           "schema_validation_mode",
-          "floot_runtime_status",
           "provenance_granularity",
           "provenance_audit_status"
         ],
@@ -232,9 +197,6 @@
               "type": "string"
             }
           },
-          "downstream_consumers_status": {
-            "type": "string"
-          },
           "notes": {
             "type": "string"
           },
@@ -243,15 +205,6 @@
               "document",
               "records",
               "not_mapped"
-            ]
-          },
-          "floot_runtime_status": {
-            "enum": [
-              "live_runtime_feed",
-              "planned_runtime_feed",
-              "reference_only",
-              "project_operations_only",
-              "test_capture_only"
             ]
           },
           "provenance_granularity": {
@@ -289,6 +242,12 @@
               "formula_and_edge_source_paths_verified_item_identity_lineage_pending",
               "record_level_source_fields_verified",
               "derived_inputs_and_method_declared_source_lineage_audit_pending"
+            ]
+          },
+          "consumer_mapping_status": {
+            "enum": [
+              "declared",
+              "not_declared"
             ]
           }
         },
