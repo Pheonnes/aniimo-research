@@ -1,0 +1,750 @@
+{
+  "dataset_id": "homeland_resource_production_operating_models",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Structured operational parameters for the four primary resource-producing facilities. Formula identities and yields remain canonical in resource-production-source-catalogue.json; this file models operating stages, facility constraints, timing modes, and unresolved fields without duplicating recipe rows.",
+  "source_of_truth_relationship": {
+    "formula_identity_and_yield": "data/homeland/resources/resource-production-source-catalogue.json",
+    "item_identity_and_downstream_dependencies": "data/homeland/resources/canonical-items-and-dependency-edges.json",
+    "facility_identity_and_placement": "data/homeland/facilities/facility-specifications.json",
+    "rule": "Use formula_id references to join. Do not copy formula output quantities into this file."
+  },
+  "facilities": [
+    {
+      "facility_id": "farmland",
+      "source_records": [
+        "docs/homeland/facilities/farmland/recipes.md",
+        "docs/homeland/facilities/farmland/watering-timing.md",
+        "docs/homeland/facilities/farmland/upgrades.md"
+      ],
+      "upgrade_levels": [
+        {
+          "level": 1,
+          "rv_unlock": 1,
+          "cost": 10,
+          "storage": 5
+        },
+        {
+          "level": 2,
+          "rv_unlock": 2,
+          "cost": 60,
+          "storage": 10
+        },
+        {
+          "level": 3,
+          "rv_unlock": 5,
+          "cost": 700,
+          "storage": 15
+        },
+        {
+          "level": 4,
+          "rv_unlock": 7,
+          "cost": 6200,
+          "storage": 20
+        },
+        {
+          "level": 5,
+          "rv_unlock": 9,
+          "cost": 23500,
+          "storage": 25
+        },
+        {
+          "level": 6,
+          "rv_unlock": 12,
+          "cost": 107000,
+          "storage": 30
+        },
+        {
+          "level": 7,
+          "rv_unlock": 16,
+          "cost": 480000,
+          "storage": 35
+        },
+        {
+          "level": 8,
+          "rv_unlock": 21,
+          "cost": 2180000,
+          "storage": 40
+        }
+      ],
+      "placement_cap_schedule_ref": "data/homeland/facilities/facility-specifications.json#/facilities/farmland/specification/placement_cap_schedule",
+      "production_stages": [
+        {
+          "stage": "seed_and_plot_preparation",
+          "status": "partially_documented",
+          "timing_seconds": null,
+          "ability": "formula_specific"
+        },
+        {
+          "stage": "planting_and_tending",
+          "status": "abilities_source_reported",
+          "timing_seconds": null,
+          "ability": "formula-specific; use resource formula source_reported_tending_abilities"
+        },
+        {
+          "stage": "growth",
+          "status": "formula_timers_source_reported",
+          "timing_seconds": null,
+          "ability": null,
+          "formula_source_ref": "resource-production-source-catalogue.json#/catalogue/farmland/records"
+        },
+        {
+          "stage": "watering",
+          "status": "patch_sensitive",
+          "timing_seconds": null,
+          "ability": "Water role may be formula-dependent; official 2026-11-26 patch says Home rain automatically waters crops"
+        },
+        {
+          "stage": "harvest_reaping",
+          "status": "not_quantified",
+          "timing_seconds": null,
+          "ability": "not normalized"
+        },
+        {
+          "stage": "facility_storage",
+          "status": "source_reported",
+          "capacity_by_level": [
+            5,
+            10,
+            15,
+            20,
+            25,
+            30,
+            35,
+            40
+          ],
+          "unit": "items"
+        },
+        {
+          "stage": "hauling_to_home_storage",
+          "status": "function_confirmed_duration_unknown",
+          "timing_seconds": null,
+          "ability": "Hauling"
+        }
+      ],
+      "formula_variant_rules": {
+        "quick_formulas_are_variants": true,
+        "seasonal_formulas_are_separately_tagged": true,
+        "premium_formulas_are_separately_tagged": true
+      },
+      "environment_rules": [
+        {
+          "condition": "Cool",
+          "formula_ids": [
+            "rose",
+            "strawberry",
+            "ginseng"
+          ]
+        },
+        {
+          "condition": "Scorching",
+          "formula_ids": [
+            "sugarcane",
+            "agave",
+            "quick-agave"
+          ]
+        },
+        {
+          "condition": "Freeze",
+          "formula_ids": [
+            "cranberry"
+          ]
+        },
+        {
+          "condition": "Adequate light",
+          "formula_ids": [
+            "lavender",
+            "grapes",
+            "sorghum",
+            "magic-pumpkin",
+            "memory-lanternfruit"
+          ]
+        }
+      ],
+      "patch_rules": [
+        {
+          "date": "2026-11-26",
+          "change": "Official update says rain automatically waters Home crops without player or Aniimo action.",
+          "effect_on_existing_data": "Do not treat pre-patch 'watered twice' as current. Formula-level Water distribution, weather dependence and timer/yield effects remain unresolved.",
+          "source": "https://store.steampowered.com/news/app/4126040/view/686396970470736784"
+        }
+      ],
+      "unresolved": [
+        "No universal elapsed-time model for planting/tending, harvest/reaping or hauling.",
+        "Post-2026-11-26 per-formula Ability Distribution and Water role are not reconciled.",
+        "Whether rain is continuous or weather-state dependent and whether offline growth is affected is unknown.",
+        "Published source gross/hour values may rely on pre-patch watering assumptions and are not calculator-grade verified."
+      ]
+    },
+    {
+      "facility_id": "mine",
+      "source_records": [
+        "docs/homeland/facilities/mine/outputs.md",
+        "docs/homeland/facilities/mine/timing-staffing.md",
+        "docs/homeland/facilities/mine/upgrades.md"
+      ],
+      "upgrade_levels": [
+        {
+          "level": 1,
+          "rv_unlock": 3,
+          "cost": null,
+          "storage": 120,
+          "power_draw": 30
+        },
+        {
+          "level": 2,
+          "rv_unlock": null,
+          "cost": 4200,
+          "storage": 200,
+          "power_draw": 60
+        },
+        {
+          "level": 3,
+          "rv_unlock": null,
+          "cost": 31000,
+          "storage": 200,
+          "power_draw": 90
+        },
+        {
+          "level": 4,
+          "rv_unlock": null,
+          "cost": 143000,
+          "storage": 200,
+          "power_draw": 120
+        },
+        {
+          "level": 5,
+          "rv_unlock": null,
+          "cost": 340000,
+          "storage": 200,
+          "power_draw": 150
+        },
+        {
+          "level": 6,
+          "rv_unlock": null,
+          "cost": 910000,
+          "storage": 200,
+          "power_draw": 180
+        },
+        {
+          "level": 7,
+          "rv_unlock": 21,
+          "cost": 2550000,
+          "storage": 200,
+          "power_draw": 210
+        }
+      ],
+      "worker_model": {
+        "worker_slots": 1,
+        "ability": "Earth",
+        "matching_personality": "Playful",
+        "personality_bonus_source_reported": "+20% efficiency",
+        "personality_bonus_verified": false
+      },
+      "staffed_work_stage": [
+        {
+          "formula_ids": [
+            "rock"
+          ],
+          "workload": 900,
+          "required_ability_level": 1,
+          "elapsed_at_required_level_seconds": 900,
+          "elapsed_at_earth_level_4_seconds": 360
+        },
+        {
+          "formula_ids": [
+            "clay",
+            "shell"
+          ],
+          "workload": 2250,
+          "required_ability_level": 2,
+          "elapsed_at_required_level_seconds": 1800,
+          "elapsed_at_earth_level_4_seconds": 1000
+        },
+        {
+          "formula_ids": [
+            "copper-ore",
+            "quartz-ore",
+            "gem",
+            "silver-ore"
+          ],
+          "workload": 2700,
+          "required_ability_level": 3,
+          "elapsed_at_required_level_seconds": 1800,
+          "elapsed_at_earth_level_4_seconds": 1350
+        }
+      ],
+      "electric_mode": {
+        "status": "source_model_not_stopwatch_verified",
+        "available_rv": null,
+        "power_draw_by_level": [
+          30,
+          60,
+          90,
+          120,
+          150,
+          180,
+          210
+        ],
+        "timers": [
+          {
+            "formula_ids": [
+              "rock"
+            ],
+            "at_100_percent_supply_seconds": 900,
+            "at_120_percent_supply_seconds": 750
+          },
+          {
+            "formula_ids": [
+              "clay",
+              "shell",
+              "copper-ore",
+              "quartz-ore",
+              "gem",
+              "silver-ore"
+            ],
+            "at_100_percent_supply_seconds": 1800,
+            "at_120_percent_supply_seconds": 1500
+          }
+        ]
+      },
+      "byproduct_rule": {
+        "item": "Mineral Sand",
+        "source": "each mine batch",
+        "is_input": false,
+        "quantities_are_in_resource_formula_records": true
+      },
+      "storage_and_delivery": {
+        "stockpile_capacity": 120,
+        "upgraded_capacity": 200,
+        "capacity_by_level": [
+          120,
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "hauling_duration_seconds": null,
+        "hauling_ability": "Hauling"
+      },
+      "placement_cap_schedule_ref": "data/homeland/facilities/facility-specifications.json#/facilities/mine/specification/placement_cap_schedule",
+      "unresolved": [
+        "Electric mode RV unlock is not specified in this focused ledger; do not infer it.",
+        "Worker ability and personality efficiency claims are source-reported and not live-client verified in this snapshot.",
+        "Hauling time, carrying capacity and stockpile blocking behavior are not quantified."
+      ]
+    },
+    {
+      "facility_id": "well",
+      "source_records": [
+        "docs/homeland/facilities/well/outputs.md",
+        "docs/homeland/facilities/well/timing-staffing.md",
+        "docs/homeland/facilities/well/upgrades.md"
+      ],
+      "upgrade_levels": [
+        {
+          "level": 1,
+          "rv_unlock": 4,
+          "cost": null,
+          "storage": 300,
+          "power_draw": 30
+        },
+        {
+          "level": 2,
+          "rv_unlock": null,
+          "cost": 20000,
+          "storage": 300,
+          "power_draw": 60
+        },
+        {
+          "level": 3,
+          "rv_unlock": null,
+          "cost": 98000,
+          "storage": 340,
+          "power_draw": 90
+        },
+        {
+          "level": 4,
+          "rv_unlock": null,
+          "cost": 240000,
+          "storage": 340,
+          "power_draw": 120
+        },
+        {
+          "level": 5,
+          "rv_unlock": null,
+          "cost": 720000,
+          "storage": 340,
+          "power_draw": 150
+        },
+        {
+          "level": 6,
+          "rv_unlock": 21,
+          "cost": 1820000,
+          "storage": 340,
+          "power_draw": 180
+        }
+      ],
+      "worker_model": {
+        "worker_slots": 1,
+        "ability": "Water",
+        "matching_personality": "Faithful",
+        "personality_bonus_source_reported": "+20% efficiency",
+        "personality_bonus_verified": false
+      },
+      "staffed_work_stage": [
+        {
+          "formula_ids": [
+            "well-water",
+            "well-water-detector-1"
+          ],
+          "workload": 1800,
+          "required_ability_level": 1,
+          "elapsed_at_required_level_seconds": 1800,
+          "elapsed_at_water_level_4_seconds": 720
+        },
+        {
+          "formula_ids": [
+            "plain-fresh-water"
+          ],
+          "workload": 2250,
+          "required_ability_level": 2,
+          "elapsed_at_required_level_seconds": 1800,
+          "elapsed_at_water_level_4_seconds": 1000
+        },
+        {
+          "formula_ids": [
+            "plain-fresh-water-detector-4",
+            "deep-rock-spring-water",
+            "deep-rock-spring-water-detector-6",
+            "natural-mineral-spring",
+            "natural-mineral-spring-detector-7",
+            "snowmelt-cold-spring",
+            "snowmelt-cold-spring-detector-10"
+          ],
+          "workload": 2700,
+          "required_ability_level": 3,
+          "elapsed_at_required_level_seconds": 1800,
+          "elapsed_at_water_level_4_seconds": 1350
+        }
+      ],
+      "electric_mode": {
+        "status": "source_model_not_stopwatch_verified",
+        "unlock_rv": 12,
+        "power_draw_by_level": [
+          30,
+          60,
+          90,
+          120,
+          150,
+          180
+        ],
+        "timers": [
+          {
+            "formula_ids": [
+              "well-water",
+              "well-water-detector-1",
+              "plain-fresh-water",
+              "plain-fresh-water-detector-4",
+              "deep-rock-spring-water",
+              "deep-rock-spring-water-detector-6",
+              "natural-mineral-spring",
+              "natural-mineral-spring-detector-7",
+              "snowmelt-cold-spring",
+              "snowmelt-cold-spring-detector-10"
+            ],
+            "at_100_percent_supply_seconds": 1800,
+            "at_120_percent_supply_seconds": 1500
+          }
+        ]
+      },
+      "resource_detector_rules": [
+        {
+          "gate": "Resource Detector Lv1",
+          "formula_id": "well-water-detector-1",
+          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+        },
+        {
+          "gate": "Resource Detector Lv4",
+          "formula_id": "plain-fresh-water-detector-4",
+          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+        },
+        {
+          "gate": "Resource Detector Lv6",
+          "formula_id": "deep-rock-spring-water-detector-6",
+          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+        },
+        {
+          "gate": "Resource Detector Lv7",
+          "formula_id": "natural-mineral-spring-detector-7",
+          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+        },
+        {
+          "gate": "Resource Detector Lv10",
+          "formula_id": "snowmelt-cold-spring-detector-10",
+          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+        }
+      ],
+      "storage_and_delivery": {
+        "capacity_by_level": [
+          300,
+          300,
+          340,
+          340,
+          340,
+          340
+        ],
+        "hauling_duration_seconds": null,
+        "hauling_ability": "Hauling"
+      },
+      "placement_cap_schedule_ref": "data/homeland/facilities/facility-specifications.json#/facilities/well/specification/placement_cap_schedule",
+      "unresolved": [
+        "E-mode timer is a source model, not stopwatch-verified.",
+        "Prismana Water Lv4 forms need exact-form mapping before staffing calculations.",
+        "Hauling time, capacity and stockpile blocking behavior are not quantified."
+      ]
+    },
+    {
+      "facility_id": "woodland",
+      "source_records": [
+        "docs/homeland/facilities/woodland/outputs.md",
+        "docs/homeland/facilities/woodland/timing-environment.md",
+        "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md",
+        "docs/homeland/facilities/woodland/upgrades.md"
+      ],
+      "upgrade_levels": [
+        {
+          "level": 1,
+          "rv_unlock": 2,
+          "cost": null,
+          "storage": 8,
+          "wood_block_byproduct": 1
+        },
+        {
+          "level": 2,
+          "rv_unlock": 4,
+          "cost": 400,
+          "storage": 12,
+          "wood_block_byproduct": 8
+        },
+        {
+          "level": 3,
+          "rv_unlock": 7,
+          "cost": 8200,
+          "storage": 16,
+          "wood_block_byproduct": 21
+        },
+        {
+          "level": 4,
+          "rv_unlock": 11,
+          "cost": 49000,
+          "storage": 20,
+          "wood_block_byproduct": 47
+        },
+        {
+          "level": 5,
+          "rv_unlock": 14,
+          "cost": 199000,
+          "storage": 24,
+          "wood_block_byproduct": 75
+        },
+        {
+          "level": 6,
+          "rv_unlock": 18,
+          "cost": 910000,
+          "storage": 28,
+          "wood_block_byproduct": 122
+        }
+      ],
+      "production_stages": [
+        {
+          "stage": "plot_preparation_reclaiming",
+          "ability": "Earth",
+          "elapsed_seconds": null
+        },
+        {
+          "stage": "sowing",
+          "ability": "Grass",
+          "elapsed_seconds": null,
+          "seed_consumption": "one matching seed per batch"
+        },
+        {
+          "stage": "growth",
+          "ability": null,
+          "elapsed_seconds_by_formula": {
+            "willow-wood": 640,
+            "bamboo": 2400,
+            "lemon": 2400,
+            "apple": 2400,
+            "cherry-blossom": 2400,
+            "maple-syrup": 2400,
+            "quick-bamboo": 2400,
+            "chestnut": 2400,
+            "palm-bark": 2400,
+            "quick-lemon": 2400,
+            "walnut": 2400,
+            "coconut": 2400,
+            "natural-rubber": 2400,
+            "quick-maple-syrup": 2400,
+            "cocoa": 2400,
+            "orange-flower": 2400,
+            "quick-coconut": 2400
+          }
+        },
+        {
+          "stage": "watering",
+          "ability": "Water where formula Ability Distribution requires it",
+          "elapsed_seconds": null
+        },
+        {
+          "stage": "gathering_logging",
+          "ability": "Dark where formula Ability Distribution requires it",
+          "elapsed_seconds": null
+        },
+        {
+          "stage": "facility_stockpile",
+          "primary_and_byproduct": "Primary output plus Wood Block byproduct",
+          "capacity_by_level": [
+            8,
+            12,
+            16,
+            20,
+            24,
+            28
+          ]
+        },
+        {
+          "stage": "hauling_to_home_storage",
+          "ability": "Hauling",
+          "elapsed_seconds": null,
+          "carrying_capacity": null
+        }
+      ],
+      "environment_rules": [
+        {
+          "condition": "Warm +1; Heat Furnace",
+          "formula_ids": [
+            "cherry-blossom",
+            "chestnut"
+          ],
+          "without_condition_speed": "80%"
+        },
+        {
+          "condition": "Warm +2; Heat Furnace",
+          "formula_ids": [
+            "palm-bark",
+            "natural-rubber",
+            "coconut",
+            "cocoa",
+            "quick-coconut"
+          ],
+          "without_condition_speed": "50%"
+        },
+        {
+          "condition": "Cool -1; Cooling Unit",
+          "formula_ids": [
+            "apple"
+          ],
+          "without_condition_speed": "80%"
+        },
+        {
+          "condition": "Freeze -2; Cooling Unit",
+          "formula_ids": [
+            "maple-syrup",
+            "quick-maple-syrup"
+          ],
+          "without_condition_speed": "50%"
+        },
+        {
+          "condition": "Light; Sunlamp",
+          "formula_ids": [
+            "walnut",
+            "orange-flower"
+          ],
+          "without_condition": "no work"
+        }
+      ],
+      "ecological_module_gates": [
+        {
+          "formula_id": "quick-bamboo",
+          "module_level": 2
+        },
+        {
+          "formula_id": "quick-lemon",
+          "module_level": 4
+        },
+        {
+          "formula_id": "quick-maple-syrup",
+          "module_level": 6
+        },
+        {
+          "formula_id": "quick-coconut",
+          "module_level": 8
+        }
+      ],
+      "work_model": {
+        "abilities": [
+          "Earth",
+          "Grass",
+          "Water",
+          "Dark"
+        ],
+        "source_conflict": "Ability Distribution varies by formula and source presentation; use live selected formula distribution. Do not assign all four to every tree.",
+        "workload_unit_mapping": "unresolved",
+        "aniiland_work_field": 11,
+        "source_reported_work_time_minutes": 11
+      },
+      "byproduct_rule": {
+        "item": "Wood Block",
+        "same_batch_as_primary_output": true,
+        "quantity_by_woodland_level": [
+          1,
+          8,
+          21,
+          47,
+          75,
+          122
+        ],
+        "independent_tree_formula": false
+      },
+      "storage_and_delivery": {
+        "capacity_by_level": [
+          8,
+          12,
+          16,
+          20,
+          24,
+          28
+        ],
+        "unit_semantics": "unresolved; do not assume this is Home Storage capacity",
+        "hauling_duration_seconds": null,
+        "hauling_capacity_per_trip": null,
+        "hauling_ability": "Hauling"
+      },
+      "placement_cap_schedule_ref": "data/homeland/facilities/facility-specifications.json#/facilities/woodland/specification/placement_cap_schedule",
+      "unresolved": [
+        "Willow growth conflict: outputs.md says 11m; detailed lifecycle and canonical resource catalogue say 10m40s. Preserve both until source priority/current client resolves.",
+        "Workload value 11 and displayed 11-minute figure have unresolved unit mapping.",
+        "Exact formula-level ability distributions differ across source tables.",
+        "Hauling capacity, time per trip, transfer limits and full-stockpile behavior are unknown.",
+        "Woodland stockpile limit unit semantics are not confirmed.",
+        "Climate modifier wording differs between records (e.g. Cold -2 vs Freeze -2); normalize only after authoritative source mapping."
+      ]
+    }
+  ],
+  "global_rules": [
+    "Growth time, active worker time, queue/wait time, facility stockpile time, hauling time and Home Storage arrival are separate quantities.",
+    "Electric operation is a distinct method; do not apply staffed ability or personality modifiers to it unless the source explicitly supports the combination.",
+    "Storage capacity and RV placement caps are constraints, not production yields.",
+    "Resource Detector variants and Quick Formulas are formula variants, not new item identities.",
+    "Byproducts are separate output edges from the same production batch, never additional input demand.",
+    "Unknown/null means unknown, not zero."
+  ],
+  "source_status": {
+    "source_snapshot": "AniimoTools community facility snapshots checked 2026-11-28; Farmland recipe source snapshot 2026-11-23/build 1.1.3846247; official Farmland rain change 2026-11-26; Woodland lifecycle reconciliation 2026-12-02.",
+    "live_client_verified": false,
+    "calculation_ready": "Partial: yields and selected work/growth models available; end-to-end delivery and patch-sensitive Farmland/woodland work distributions remain incomplete."
+  }
+}
