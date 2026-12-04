@@ -385,3 +385,13 @@ A live browser audit observed the page headline of 265 entries, the 0/261 tracke
 - Paired AniimoVerse cross-check: 10/10 identity, element, role, trait and base-ATK agreements; all 38 skill descriptions match after normalization. 35 power rows match directly and 3 are segmented/multi-stage; 33 directly comparable EP costs match.
 - Structured data: [Official Wiki details 011–020](../../../data/aniimo/forms/official-wiki-base-form-details-011-020.json); cross-source audit: [011–020 audit](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json).
 - Evidence status: Official Wiki page observation cross-checked with secondary AniimoVerse. No live-client verification claimed.
+
+
+## Official Wiki form detail capture — entries 021–030 — 2026-12-03
+
+- Captured Official Wiki pages for Hexxin, Tuckin, Budclaw, Shrubclaw, Geoclaw, Sparki, Flamerion, Flutternym, Gracewing and Somniwing. Entries 021–029 are Basic Form; entry 030 is specifically Prismana Form.
+- Ten records contain 45 named-skill rows, 10 traits and 20 visible Resonance Training rows. All ten six-stat sums recompute to the displayed Attributes total.
+- Eight records match exact form IDs in the 225-row catalogue. Geoclaw and Somniwing remain outside that subset.
+- Paired AniimoVerse comparison: all ten identities, roles and traits agree; 8/10 element sets agree; 9/10 base ATK values agree. Source conflicts: Rock vs Earth for Budclaw/Shrubclaw; Hexxin ATK 100 vs Base Magic Attack 88; Verdant Beam Power 67 vs Might 80 for Budclaw/Shrubclaw. All 45 named skill descriptions match after punctuation/whitespace normalization.
+- Structured records: [Official Wiki details 021–030](../../../data/aniimo/forms/official-wiki-form-details-021-030.json); [cross-source audit 021–030](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-021-030.json).
+- Source conflicts remain open. Somniwing secondary page is species-level and not a form-specific Prismana page. No live-client verification claimed.
