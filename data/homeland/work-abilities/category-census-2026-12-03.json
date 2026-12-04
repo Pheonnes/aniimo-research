@@ -360,5 +360,22 @@
     "4": 68
   },
   "aggregate_level_sum": 585,
-  "aggregate_level_arithmetic_verified": true
+  "aggregate_level_arithmetic_verified": true,
+  "historical_comparison_source": {
+    "site": "AniimoGuide",
+    "url": "https://aniimoguide.com/homeland/workers",
+    "page_update_date": "2026-11-23",
+    "scope": "96-worker species-level roster",
+    "fire_crosscheck": {
+      "shared_base_species": 8,
+      "shared_base_species_level_matches": 8,
+      "newer_aniimotools_base_species_absent_from_older_guide": [
+        "Sparkelf",
+        "Squashel",
+        "Lavazar",
+        "Squarrel"
+      ],
+      "interpretation": "dated coverage difference; exact-form crosswalk unavailable because this source does not enumerate regional forms"
+    }
+  }
 }
