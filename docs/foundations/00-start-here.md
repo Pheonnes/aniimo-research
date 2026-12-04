@@ -38,6 +38,7 @@
 - [Homeland question-first lookup and data model](../homeland/data-model.md) — record types, relationships and unknown-value rules.
 - [Homeland dataset registry](../../data/homeland/dataset-registry.json) — canonical data ownership, coverage and application consumers.
 - [Homeland catalogue index](../homeland/catalogue-index.md) — categorized production and facility references.
+- [Current database placement audit](../governance/database-placement-audit-2026-12-04.md) — path-by-path ownership and what belongs in each layer.
 - [Work-ability catalogue](../homeland/work-abilities/README.md) — category rosters and staffing crosswalks.
 - [RV progression](../homeland/rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md) — RV1–22 upgrade ladder and disputed values.
 - [Calculated staffing baseline](../homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md) — derived staffing scenarios, not raw source facts.
