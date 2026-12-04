@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Cross-Source Audit Summary",
+  "type": "object",
+  "required": [
+    "sources",
+    "batch_audits",
+    "batch_data",
+    "open_conflicts",
+    "next_actions"
+  ],
+  "properties": {
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "batch_audits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "audit_id",
+          "counts"
+        ],
+        "properties": {
+          "audit_id": {
+            "type": "string"
+          },
+          "counts": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "batch_data": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "catalogue_id"
+        ],
+        "properties": {
+          "catalogue_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "open_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "conflict_id",
+          "status"
+        ],
+        "properties": {
+          "conflict_id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "next_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
