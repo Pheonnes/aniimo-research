@@ -375,3 +375,13 @@ A live browser audit observed the page headline of 265 entries, the 0/261 tracke
 - Power: 40 direct matches, three Tornado mismatches, six segmented/multi-stage values not directly comparable. Preserve the latter as such.
 - Structured record: [cross-source audit JSON](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-001-010.json); narrative report: [Cross-Source Audit](cross-source-audit-official-wiki-vs-aniimoverse-001-010.md).
 - Neither source is a live-client capture. Current in-game Tornado behaviour/power remains unverified.
+
+
+## Official Wiki direct base-form capture — entries 011–020 — 2026-12-03
+
+- Directly captured ten numbered Official Wiki Basic Form pages (Iris through Hummin), including six-stat blocks, displayed totals, elements, combat role, overview, raw habitats/Home Abilities, mobility, traits, skill rows and visible Resonance Training.
+- Ten entries contain 38 named-skill rows, 10 traits and 20 visible Resonance Training rows. All ten six-stat sums recompute exactly to the displayed Attributes total.
+- Eight records link to exact Basic Form IDs in the 225-row secondary-source subset. Leafy and Dreaple are retained as Official Wiki records outside that subset.
+- Paired AniimoVerse cross-check: 10/10 identity, element, role, trait and base-ATK agreements; all 38 skill descriptions match after normalization. 35 power rows match directly and 3 are segmented/multi-stage; 33 directly comparable EP costs match.
+- Structured data: [Official Wiki details 011–020](../../../data/aniimo/forms/official-wiki-base-form-details-011-020.json); cross-source audit: [011–020 audit](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-011-020.json).
+- Evidence status: Official Wiki page observation cross-checked with secondary AniimoVerse. No live-client verification claimed.
