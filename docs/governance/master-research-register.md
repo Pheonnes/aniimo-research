@@ -108,7 +108,7 @@ Fifty Official Wiki page records are captured and paired with AniimoVerse pages:
 - Captured all 13 AniimoVerse Homeland work-ability category pages and transcribed 585 exact species-form rows into 13 structured JSON rosters. Aggregate level totals reconcile: Lv4 68, Lv3 265, Lv2 84, Lv1 168.
 - Completed row-level cross-source joins for Artisanship (38/38 shared AniimoTools assignments), Fire (21/21), Leisure (32/32) and Perfumery (2/2). Nine category joins remain open: Dark, Earth, Grass, Hauling, Ice, Light, Lightning, Water and Wind.
 - Species coverage comparison: 122 distinct species across AniimoVerse categories versus 96 in the older AniimoGuide roster; 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. Treat as unresolved source-scope difference, not proof of new or deleted species.
-- Availability filters tested on Artisanship, Ice and Hauling; no additional rows appeared. Ten category filters remain untested.
+- Artisanship and Ice toggles added no rows; Hauling was captured with the checkbox enabled at 108 rows, but a before/after comparison was not performed. Ten category filters remain untested.
 - Artisanship label issue: Jabster Level 3 visibly reads “Rainfall Form”; its detail URL slug is “rainstorm-form”. Preserve visible label and record slug mismatch separately.
 - Canonical catalogue: [Homeland work-abilities index](../../docs/homeland/work-abilities/README.md); [13-category census and reconciliation report](../../docs/homeland/work-abilities/category-census-and-source-reconciliation-2026-12-03.md); [structured data directory](../../data/homeland/work-abilities/).
 - Verification boundary: secondary-source comparison only; no live-client verification claimed.
