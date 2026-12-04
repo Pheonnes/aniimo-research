@@ -43,6 +43,36 @@ The November 2 MOANIIMO guide enumerates 14 named Pathfinders across four Whispe
 - The detailed teams and other Round 2 effects are recorded on the source page but have not yet been transcribed into this register. Do not infer their values from the levels table.
 - The separate Astra Kyle and Lainey Lv.75 Elite Pathfinder Rematches each award one Phenomena Crystal on first clear; these are not Whisperwake Isles Pathfinders.
 
+## Team and Round 2 modifier catalogue — November 2 snapshot
+
+The following rosters, recommendations and modifiers are transcribed from the dated MOANIIMO guide. They are pre-patch source observations and have not been independently checked in the post-November-26 client.
+
+| Pathfinder | Round 1 team | Suggested elements | Round 2 team | Round 2 effect |
+|---|---|---|---|---|
+| Kiko | Reefish, Coinwisp, Popapus, Bubbeep | Grass, Lightning, Ice | Coraliz, Pouchwisp, Gachapus, Glameep | Lightning-Fast Combo — ATK Speed +100% |
+| Orso | Bubbeep, Pouchwisp, Luminelle | Ice, Wind | Glameep, Pouchwisp, Luminelle, Gachapus | Healing Momentum — healing +50%; party damage +3% per 1,000 HP restored |
+| Kaliga | Gachapus, Ekrim, Pouchwisp | Wind, Light | Gachapus, Ekrim, Pouchwisp, Mesmerowl | High-Power Overload — Skill Damage +50%; Energy recovery -50% |
+| Fina | Bubbeep, Coraliz, Dewple, Scrubbit | Grass, Lightning, Ice | Glameep, Coraliz, Dewple, Scrubbit | Power of the Tides — damage taken +5% per Water Debuff stack |
+| Nicoletta | Sherro, Jeburst, Glameep | Ice, Grass, Lightning | Sherro, Jeburst, Glameep, Dewple | Thunder Zone — random lightning strikes across arena |
+| Challenge Robot 1 | Hypnyto | None listed | Hypnyto, Ekrim, Eklue, Mesmerowl | Controlled Vulnerability — damage taken +50% while controlled |
+| Challenge Robot 2 | Glameep, Pouchwisp, Jeburst, Royalby | Wind, Light | Glameep, Pouchwisp, Jeburst, Royalby | Biding Your Time — damage dealt -90% initially; party damage +50% each time an Ultimate is cast |
+| Antara | Royalby Antara, Buffby, Glameep | Lightning, Light | Royalby Antara, Buffby ×2, Glameep | Biding Your Time — same source description |
+| Ruggero | Jabster, Squashel, Dewple, Sugarslime | Grass, Lightning, Ice | Jabster, Squashel, Dewple, Sugarslime | Deepening Hardship — control duration +100%; damage taken +50% while controlled |
+| Sandro | Saws, Jeglid, Scrubbit | Grass, Lightning, Ice | Whirlbite, Jeburst, Dewple, Mesmerowl | Wave Treader — movement speed +40% while target has over 10 Water Debuff stacks |
+| Tito | Buffby, Royalby, Ignitis | Light, Lightning | Buffby, Royalby, Ignitis, Sugartini | High-Power Overload — Skill Damage +50%; Energy recovery -50% |
+| Phoebe | Sugarslime, Crocobask, Jabster | Grass, Ice | Sugarslime, Crocobask, Jabster, Buffby | Biding Your Time — same source description |
+| Renato | Jeburst, Dewple, Whirlbite | Grass, Lightning, Ice | Jeburst, Dewple, Whirlbite, Sugarslime | Drizzle — gain 1 Water Debuff stack every 2s; Water damage and BREAK efficiency +20% |
+| Jieke | Gachapus, Jabster, Whirlbite | Grass, Lightning, Ice | Gachapus, Jabster, Whirlbite, Jeburst | Lucky Bonus — Jieke's Gachapus gains a random buff when it leaves Jackpot |
+
+**Reward matrix — first clear only, November 2 snapshot**
+
+| Pathfinder class | Round 1 | Round 2 |
+|---|---|---|
+| 12 regular Pathfinders | 500 Safaris; 40 Whisperwake Isles Dewdrop Crystal; 3 Star Dust; 2 Common Held Item Core; 50,000 Credits | 20 Sparkling Crystal; 4 Star Shard; 5 Growth Fruit; 50,000 Credits |
+| Antara and Jieke | 800 Safaris; 3 Flux Crystal; 1 Starcryst Essence; 4 Common Held Item Core; 50,000 Credits | 2 Echoes of the Sea; 50 Sparkling Crystal; 2 Starcryst Essence; 2 Advanced Held Item Core; 50,000 Credits |
+
+These rewards are source-transcribed and not asserted to be changed by the November 26 patch. Repeatability is not implied; the guide labels these as first-clear rewards.
+
 ## November 26, 2026 official patch impact
 
 The official notice states:
