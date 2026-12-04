@@ -24,6 +24,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install JSON Schema validator
+        run: python -m pip install jsonschema
+
+      - name: Validate mapped datasets against JSON Schema
+        run: python scripts/validate_data_schemas.py
+
       - name: Validate JSON files
         run: |
           python - <<'PY'
