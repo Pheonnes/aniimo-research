@@ -98,7 +98,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Nimbus Fields",
@@ -108,7 +110,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "The Argent Strait",
@@ -118,7 +122,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Sea of Flowers",
@@ -128,7 +134,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Tideblossom Coast",
@@ -138,7 +146,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Forest of Falling Stars",
@@ -148,7 +158,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Forest of Falling Stars",
@@ -158,7 +170,9 @@
         "Rainy",
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Crescent Bay",
@@ -167,7 +181,9 @@
       "weather_labels": [
         "Rainy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Crescent Bay",
@@ -176,7 +192,9 @@
       "weather_labels": [
         "Rainy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Rosy Mirelands",
@@ -185,7 +203,9 @@
       "weather_labels": [
         "Rainy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Wildwater Gorge",
@@ -194,7 +214,9 @@
       "weather_labels": [
         "Rainy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Echoback Landing",
@@ -203,7 +225,9 @@
       "weather_labels": [
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Beast Fang Ridge",
@@ -212,7 +236,9 @@
       "weather_labels": [
         "Thunderstorm"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Russet Highlands",
@@ -221,7 +247,9 @@
       "weather_labels": [
         "Snowy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Russet Highlands",
@@ -230,7 +258,9 @@
       "weather_labels": [
         "Snowy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Russet Highlands",
@@ -239,7 +269,9 @@
       "weather_labels": [
         "Snowy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Russet Highlands",
@@ -248,7 +280,9 @@
       "weather_labels": [
         "Snowy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Driftwise Meadow",
@@ -257,7 +291,9 @@
       "weather_labels": [
         "Snowy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Rosetower Woods",
@@ -266,7 +302,9 @@
       "weather_labels": [
         "Snowy"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Crescent Bay",
@@ -276,7 +314,9 @@
         "Storm",
         "Wind"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Cloudreach Falls",
@@ -286,7 +326,9 @@
         "Storm",
         "Wind"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Cloudreach Falls",
@@ -296,7 +338,9 @@
         "Storm",
         "Wind"
       ],
-      "verification_status": "secondary_source_corroborated_live_client_pending"
+      "verification_status": "secondary_source_corroborated_live_client_pending",
+      "source": "AniimoGuide",
+      "source_snapshot": "updated 2026-11-02; build 1.1.3846247"
     },
     {
       "region": "Russet Highlands",
@@ -306,7 +350,8 @@
         "Snowy"
       ],
       "source_snapshot": "AniimoVerse updated 2026-09-19",
-      "verification_status": "source_specific_conflict_not_in_AniimoGuide_2026-11-02"
+      "verification_status": "source_specific_conflict_not_in_AniimoGuide_2026-11-02",
+      "source": "AniimoVerse"
     }
   ],
   "unresolved": [
@@ -358,5 +403,12 @@
       "updated": "2026-09-19",
       "scope": "core weather mechanics, older spawn snapshot"
     }
-  ]
+  ],
+  "dataset_scope": {
+    "included_assignments": 23,
+    "guide_snapshot_assignments": 22,
+    "older_source_only_disputed_assignments": 1,
+    "excluded": "All 18 Prismana Flow form entries are not yet expanded into this file. This is a partial weather-linked spawn catalogue, not the complete 39-form weather/Prismana catalogue.",
+    "counting_note": "Rainy and Thunderstorm buckets overlap; a single region/form assignment may list both conditions."
+  }
 }
