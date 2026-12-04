@@ -29,7 +29,7 @@
         "4": 12
       },
       "aniimoverse_arithmetic_verified": true,
-      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "include_unavailable_scope": "Tested unchecked and checked; 56 rows in both states, no additional rows.",
       "aniimotools_level_rows": 38,
       "aniimotools_level_counts": {
         "1": 8,
@@ -159,7 +159,7 @@
         "4": 11
       },
       "aniimoverse_arithmetic_verified": true,
-      "include_unavailable_scope": "Checkbox enabled; no additional rows appeared",
+      "include_unavailable_scope": "Tested with checkbox enabled; 108 rows, no additional rows.",
       "aniimotools_level_rows": 65,
       "aniimotools_level_counts": {
         "1": 16,
@@ -185,7 +185,7 @@
         "4": 3
       },
       "aniimoverse_arithmetic_verified": true,
-      "include_unavailable_scope": "Unchecked by default where observed; unavailable-entry scope not fully verified",
+      "include_unavailable_scope": "Tested unchecked and checked; 32 rows in both states, no additional rows.",
       "aniimotools_level_rows": 26,
       "aniimotools_level_counts": {
         "1": 8,
@@ -431,5 +431,51 @@
     "crosschecks": {
       "AniimoToolsFire": "c4cdb9cd-0fba-4ecc-a393-df1abc768e9e"
     }
+  },
+  "species_coverage_crosscheck": {
+    "aniimoverse_distinct_species": 122,
+    "aniimoguide_distinct_species": 96,
+    "shared_species": 92,
+    "aniimoverse_only_species": [
+      "Buffby",
+      "Coinwisp",
+      "Crocobask",
+      "Dewlop",
+      "Dewple",
+      "Ekrim",
+      "Hoptail",
+      "Hypnowl",
+      "Hypnyto",
+      "Jabster",
+      "Jaguaraun",
+      "Jeburst",
+      "Jeglid",
+      "Lilipole",
+      "Mesmerowl",
+      "Pouchwisp",
+      "Prawnch",
+      "Puffby",
+      "Royalby",
+      "Salabask",
+      "Saws",
+      "Scrubbit",
+      "Soleon",
+      "Sparkelf",
+      "Squarrel",
+      "Squashel",
+      "Sugarfish",
+      "Sugarslime",
+      "Sugartini",
+      "Whirlbite"
+    ],
+    "aniimoguide_only_species": [
+      "Cheekie",
+      "Malangel",
+      "Malevsera",
+      "Wavwal"
+    ],
+    "aniimoguide_source_updated": "2026-11-23",
+    "aniimoverse_category_scope": "13 category-page exact-form rosters, 585 rows",
+    "interpretation": "Coverage difference between the current AniimoVerse category roster and the older AniimoGuide species-level roster. Do not label AniimoVerse-only names as new species or AniimoGuide-only names as deleted without build/client evidence."
   }
 }
