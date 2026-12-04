@@ -1,3 +1,5 @@
+> **Historical snapshot — superseded for current placement.** This filing map records the 139-file repository state from 2026-12-02. The current path-by-path audit covers 306 GitHub files and 182 Dropbox files: [Database Placement Audit](database-placement-audit-2026-12-04.md) and [machine-readable placement inventory](../../data/governance/database-placement-inventory-2026-12-04.json). Retain this document for its historical GOV-001 dispositions; do not use its file count or provisional destinations as the current inventory.
+
 # Research Record Filing Map — repository inventory
 
 **Inventory date:** 2026-12-02  
