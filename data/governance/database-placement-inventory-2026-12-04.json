@@ -5,8 +5,8 @@
   "source_systems": {
     "github": {
       "repository": "Pheonnes/aniimo-research",
-      "blob_files": 319,
-      "tree_entries": 375,
+      "blob_files": 320,
+      "tree_entries": 376,
       "directories": 56
     },
     "dropbox": {
@@ -45,7 +45,7 @@
     "homeland-progression": 4,
     "homeland-staffing": 11,
     "project-navigation": 1,
-    "Database governance": 2
+    "Database governance": 3
   },
   "github_review_relocation_counts": {
     "aniimo-encyclopedia": 15,
@@ -2939,6 +2939,15 @@
       "reason": "Explains record-layer boundaries, catalogue coverage and maintenance rules.",
       "current_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md",
       "recommended_path": "docs/governance/cross-domain-dataset-catalogue-2026-12-04.md"
+    },
+    {
+      "path": "schemas/dataset-catalogue.schema.json",
+      "owner": "Database governance",
+      "type": "json_schema",
+      "current_path": "schemas/dataset-catalogue.schema.json",
+      "recommended_path": "schemas/dataset-catalogue.schema.json",
+      "disposition": "KEEP",
+      "reason": "Formal metadata contract for the cross-domain structured dataset catalogue."
     }
   ],
   "dropbox_records": [
