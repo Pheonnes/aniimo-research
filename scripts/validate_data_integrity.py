@@ -226,6 +226,24 @@ def main() -> int:
     # normalized production-graph formula IDs; only item/facility links are joined.
     crosswalk = load("data/homeland/work-abilities/aniimo-form-identity-crosswalk.json")
     crosswalk_rows = crosswalk["records"]
+    assignment_by_id = {row["assignment_id"]: row for row in assignment_rows}
+    linked_assignment_ids = []
+    for profile in crosswalk_rows:
+        profile_ids = profile.get("assignment_ids", [])
+        require(len(profile_ids) == profile["assignment_rows"],
+                f"Crosswalk assignment ID count does not match profile count for {profile['species']}/{profile['form_as_reported']}.")
+        for assignment_id in profile_ids:
+            assignment = assignment_by_id.get(assignment_id)
+            require(bool(assignment and assignment["species"] == profile["species"]
+                         and assignment["form"] == profile["form_as_reported"]),
+                    f"Crosswalk assignment ID does not resolve to its exact species-form profile: {assignment_id}.")
+        linked_assignment_ids.extend(profile_ids)
+    require(len(linked_assignment_ids) == len(assignment_rows),
+            "Crosswalk assignment ID links do not cover all consolidated assignments.")
+    unique([{"assignment_id": value} for value in linked_assignment_ids],
+           ["assignment_id"], "Crosswalk assignment ID links")
+    require(set(linked_assignment_ids) == set(assignment_by_id),
+            "Crosswalk assignment IDs do not exactly match the consolidated assignment catalogue.")
     form_ids = {row["form_id"] for row in forms}
     unique(crosswalk_rows, ["species", "form_as_reported"], "Work-ability Aniimo form crosswalk")
     require(sum(row["assignment_rows"] for row in crosswalk_rows) == crosswalk["summary"]["assignment_rows"],
