@@ -50,7 +50,7 @@ A source capture is not automatically canonical. An audit does not replace the r
 
 ## Current structural validation
 
-The latest successful GitHub Actions run is [47439152072](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
+The latest successful GitHub Actions run is [47439152072](https://github.com/Pheonnes/aniimo-research/actions/runs/47439152072).
 
 - **60/60** registered datasets passed their declared JSON Schema validation.
 - **2,729** cross-dataset integrity checks passed.
