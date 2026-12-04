@@ -1,61 +1,76 @@
 # Aniimo 15-Minute Monitoring Status — checked 2026-12-04
 
-**Status:** Workflow deployed and active; offset 15-minute schedule configured; scheduled execution not yet independently confirmed by the Actions run history.  
+**Status:** Scheduled execution VERIFIED. The Aniimo source-watch workflow has completed a genuine `schedule`-triggered run successfully. The workflow configuration is now aligned with the working My Hero Academia research monitor.  
 **Repository:** https://github.com/Pheonnes/aniimo-research  
 **Workflow:** [Aniimo source watch](https://github.com/Pheonnes/aniimo-research/blob/main/.github/workflows/aniimo-source-watch.yml)  
 **Workflow run history:** https://github.com/Pheonnes/aniimo-research/actions/workflows/aniimo-source-watch.yml
 
-## Configuration verified
+## Scheduled execution verified
 
-- Workflow file: `.github/workflows/aniimo-source-watch.yml`
-- Current cron: `7,22,37,52 * * * *` (every 15 minutes, UTC; offset away from the start of the hour)
-- The previous `*/15 * * * *` schedule was changed to the offset minute list to avoid the top-of-hour load window documented by GitHub and to refresh the cron registration on the default branch.
-- Triggers: schedule, manual `workflow_dispatch`, and targeted pushes to the monitor workflow/script/source-list files on `main`
-- Default branch: `main`; repository is public, enabled, and not archived
-- GitHub workflow state: `active`
-- Job: Ubuntu runner, Python 3.12, three-minute timeout
-- Scope per run: official Aniimo news page plus one rotating secondary source
-- Permissions: `contents: write` only, to persist monitor state and change events
-- Dependencies: Python standard library only; no paid API, browser automation, or secrets
+- First confirmed scheduled run: [Run #11](https://github.com/Pheonnes/aniimo-research/actions/runs/47267073801)
+- Event: `schedule`
+- Started: 2026-12-04 04:30:33 UTC
+- Result: `completed / success`
+- Workflow ID: `440385240`
+- Job inspection confirmed all steps succeeded: runner setup, checkout, Python setup, official news plus rotating source check, monitor-state commit step, and job completion.
+- This is the first direct proof that GitHub automatically dispatched the Aniimo workflow. It is not a manual `workflow_dispatch` or a push-triggered run.
 
-## Deployment and manual test history observed
+## Reference workflow comparison and alignment
 
-- Initial push-triggered runs 1, 2, 3, 5 and 6 succeeded; run 4 failed during a non-fast-forward state push.
-- The current workflow includes `git pull --rebase origin main` before pushing. Run 6 succeeded after this safeguard was introduced.
-- Subsequent manual `workflow_dispatch` runs 7, 8 and 9 all completed successfully. Run 9's job inspection confirmed every step passed, including source checking and the state-commit step.
-- A fresh Actions API query for `event=schedule` returned `total_count: 0` both before and immediately after the cron offset update. Manual runs prove the workflow job works; they do not prove the scheduler is dispatching it.
-- The schedule update was committed to `main` in commit `22bfa090fdf7579585b79abd7c8b1aa488d5cd13`, and the workflow file was read back to verify the new cron.
+The user's My Hero Academia repository provided a working reference:
+- Repository: https://github.com/Pheonnes/My-Hero-Academia-Research
+- Workflow: `.github/workflows/research-source-watch.yml`
+- Confirmed scheduled run: [MHA run #17](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47266410676), event `schedule`, completed successfully at 2026-12-04 04:25:03 UTC.
+- Its job steps all succeeded, including checking out latest `main`, running the monitor and the commit step.
+
+Aniimo's workflow has now been aligned with the proven MHA configuration:
+- Cron restored to `*/15 * * * *` (every 15 minutes, UTC).
+- Explicit checkout of `main` with `fetch-depth: 0`.
+- Serialized concurrency with `cancel-in-progress: false`.
+- Python 3.12, Ubuntu runner, three-minute timeout.
+- `contents: write` only.
+- State commits retain the `git pull --rebase origin main` safeguard.
+- No paid APIs or external monitoring service.
+
+The alignment update was committed to `main` in commit `c1197d3737106eb6ae64fab073369f39c168ebe1` and read back from GitHub. The workflow remains active.
+
+## Manual and push-triggered test history
+
+- Manual runs 7, 8 and 9 completed successfully.
+- Push-triggered runs 1, 2, 3, 5, 6 and 10 completed successfully.
+- An earlier push-triggered run 4 failed from a non-fast-forward state push; the rebase-before-push safeguard was added and later tested successfully.
+- Run 11 is the confirmed scheduled execution and completed successfully.
+- Run 12 was queued by the workflow-alignment commit at the time of this report update; its final result is not assumed here.
 
 ## Source coverage baseline
 
-The current `state.json` contains four successful baselines:
+The latest saved `state.json` readback still contains four baselines:
 1. Official Aniimo news
 2. AniimoGuide Aniidex
 3. AniimoTools Homeland work abilities
 4. AniimoVerse Aniilog
 
-Three configured secondary sources have not yet appeared in the saved state:
+Three configured secondary sources still need baselines:
 - AniimoPlay Aniidex
 - AniimoVerse Skills
 - AniimoVerse Traits
 
-No change-log file was present at the time of review, consistent with no page-text changes being detected by the successful runs examined. This is not evidence that the game or sources have had no changes outside the monitor's capture window.
+The schedule is working, but the rotating monitor has not yet completed initial coverage of all seven sources. A successful schedule run does not by itself mean all seven are baselined.
 
 ## Monitoring design and limitations
 
 - The monitor stores SHA-256 fingerprints of extracted visible page text, not full page archives.
 - HTTP ETag and Last-Modified validators are used when provided by a source.
 - New or changed pages create unreviewed evidence events; they are not automatically promoted into canonical game data.
-- The script chooses the secondary source by the current 15-minute epoch slot. If GitHub skips or delays scheduled runs, source coverage can lag or skip expected wall-clock slots.
-- GitHub documents that scheduled events can be delayed during high load and, in sufficiently high load, dropped. Scheduling is best-effort, not a real-time alert SLA.
+- Each run checks official Aniimo news plus one rotating secondary source.
+- GitHub scheduled workflows are best-effort and may be delayed; this is a 15-minute target cadence, not a real-time alert SLA.
 
 ## Operational follow-up
 
-1. Check for a run with event `schedule` after the next offset quarter-hour boundaries (UTC minutes 7, 22, 37 and 52).
+1. Continue checking scheduled run history for recurring `schedule` events and successful conclusions.
 2. Confirm all seven configured sources have a baseline in `state.json`.
-3. Investigate any further non-fast-forward failures; preserve the current rebase-before-push safeguard.
-4. Review every `UNREVIEWED` change event against the source passage and independent evidence before updating canonical Aniimo data.
-5. Keep the ChatGPT recurring research automation separate: its automation service does not support 15-minute recurrence. Its currently listed daily research and weekly infrastructure tasks are paused, so they are not a substitute for this GitHub monitor.
+3. Review every unreviewed change event against its source passage and independent evidence before updating canonical Aniimo data.
+4. Keep the ChatGPT recurring research automation separate; it is not the 15-minute scheduler.
 
 **Last checked:** 2026-12-04.  
-**Verification classification:** Configuration, manual execution and state-commit path verified; scheduled cadence pending verification.
+**Verification classification:** Workflow configuration, manual execution, push execution, and at least one automatic scheduled execution verified. Ongoing long-term cadence and complete seven-source baseline coverage remain under observation.
