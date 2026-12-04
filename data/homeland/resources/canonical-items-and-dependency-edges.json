@@ -11,24 +11,24 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 140,
+    "canonical_items": 176,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 69,
-    "total_formulas": 83,
-    "total_input_edges": 148,
-    "total_output_edges": 83,
-    "normalized_downstream_formulas": 69,
+    "downstream_facility_formulas": 98,
+    "total_formulas": 112,
+    "total_input_edges": 203,
+    "total_output_edges": 112,
+    "normalized_downstream_formulas": 98,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 2,
     "bouncy_brew_keg_formulas": 2,
     "claw_game_cooker_formulas": 2,
     "pickling_jar_formulas": 12,
     "jukebox_dryer_formulas": 14,
-    "crafting_table_formulas": 3
+    "crafting_table_formulas": 32
   },
   "sources": [
     {
@@ -1445,6 +1445,294 @@
       "known_acquisition_routes": [
         "Jukebox Dryer"
       ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-wood-sculpture",
+      "canonical_name": "Wood Sculpture",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-bamboo-ware",
+      "canonical_name": "Bamboo Ware",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-river-washed-stones",
+      "canonical_name": "Premium River-Washed Stones",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-river-washed-stones",
+      "canonical_name": "River-Washed Stones",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-pottery",
+      "canonical_name": "Pottery",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-rose-freshener",
+      "canonical_name": "Premium Rose Freshener",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rose-freshener",
+      "canonical_name": "Rose Freshener",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-bouquet",
+      "canonical_name": "Bouquet",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-shell-ornament",
+      "canonical_name": "Shell Ornament",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-cotton-thread",
+      "canonical_name": "Cotton Thread",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-magic-pumpkin-lantern",
+      "canonical_name": "Magic Pumpkin Lantern",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-memory-lantern",
+      "canonical_name": "Memory Lantern",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-advanced-wind-chime",
+      "canonical_name": "Advanced Wind Chime",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-woolen-yarn",
+      "canonical_name": "Woolen Yarn",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-star",
+      "canonical_name": "Star",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dream-catcher",
+      "canonical_name": "Dream Catcher",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-star-wish-lantern",
+      "canonical_name": "Star Wish Lantern",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-wind-chime",
+      "canonical_name": "Wind Chime",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-glowfruit-lantern-set",
+      "canonical_name": "Glowfruit Lantern Set",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-pearl-necklace",
+      "canonical_name": "Pearl Necklace",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-palm-rope",
+      "canonical_name": "Palm Rope",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-porcelain",
+      "canonical_name": "Porcelain",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-rubber-duck",
+      "canonical_name": "Rubber Duck",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-woven-toy",
+      "canonical_name": "Woven Toy",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-advanced-gemstone-dust",
+      "canonical_name": "Advanced Gemstone Dust",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dye",
+      "canonical_name": "Dye",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-flowers-in-a-bottle",
+      "canonical_name": "Flowers in a Bottle",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-gemstone-dust",
+      "canonical_name": "Gemstone Dust",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-doll",
+      "canonical_name": "Doll",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-dyed-cotton-fabric",
+      "canonical_name": "Dyed Cotton Fabric",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-wool-fabric",
+      "canonical_name": "Wool Fabric",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-star-diamond",
+      "canonical_name": "Star Diamond",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-orange-flower-scented-mat",
+      "canonical_name": "Orange Flower Scented Mat",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-sisal-plush-mat",
+      "canonical_name": "Sisal Plush Mat",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-premium-quicksilver-springstone",
+      "canonical_name": "Premium Quicksilver Springstone",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-quicksilver-springstone",
+      "canonical_name": "Quicksilver Springstone",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [],
       "aliases": [],
       "notes": []
     }
@@ -3360,6 +3648,478 @@
       "source_reported_sale_value": 2660,
       "source_path": "docs/homeland/facilities/jukebox-dryer.md",
       "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-wood-sculpture",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-wood-sculpture",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Artisanship",
+      "required_ability_level": 1,
+      "facility_level": 1,
+      "rv_unlock": 3,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 90,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-bamboo-ware",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-bamboo-ware",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 54,
+      "required_ability": "Artisanship",
+      "required_ability_level": 1,
+      "facility_level": 2,
+      "rv_unlock": 5,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 190,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-premium-river-washed-stones",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-premium-river-washed-stones",
+      "output_quantity": 1,
+      "formula_variant": "premium",
+      "workload": 108,
+      "required_ability": "Artisanship",
+      "required_ability_level": 1,
+      "facility_level": 2,
+      "rv_unlock": 5,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 360,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "variant_note": "Premium output/formula is distinct despite matching base inputs."
+    },
+    {
+      "formula_id": "crafting-table-river-washed-stones",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-river-washed-stones",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 108,
+      "required_ability": "Artisanship",
+      "required_ability_level": 1,
+      "facility_level": 2,
+      "rv_unlock": 5,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 300,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-pottery",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-pottery",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Artisanship",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 7,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 630,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-premium-rose-freshener",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-premium-rose-freshener",
+      "output_quantity": 1,
+      "formula_variant": "premium",
+      "workload": 203,
+      "required_ability": "Perfumery",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 7,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1420,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "source_conflict": "AniimoPlay and Aniiland list Perfumery Lv2; AniimoTools lists Artisanship Lv2. Perfumery Lv2 used provisionally.",
+      "variant_note": "Premium output/formula is distinct despite matching base inputs."
+    },
+    {
+      "formula_id": "crafting-table-rose-freshener",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-rose-freshener",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 203,
+      "required_ability": "Artisanship",
+      "required_ability_level": 2,
+      "facility_level": 3,
+      "rv_unlock": 7,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1270,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-bouquet",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-bouquet",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Artisanship",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": 9,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1120,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-shell-ornament",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-shell-ornament",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 135,
+      "required_ability": "Artisanship",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": 9,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1190,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-magic-pumpkin-lantern",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-magic-pumpkin-lantern",
+      "output_quantity": 1,
+      "formula_variant": "seasonal",
+      "workload": 68,
+      "required_ability": "Artisanship",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": null,
+      "unlock_condition": "seasonal_availability",
+      "source_reported_sale_value": 650,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "unlock_note": "Magical Wonder Night seasonal Formula Note; provisional Crafting Table tier per AniimoPlay/Aniiland. AniimoTools places this formula in Level 1; live-client confirmation required."
+    },
+    {
+      "formula_id": "crafting-table-memory-lantern",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-memory-lantern",
+      "output_quantity": 1,
+      "formula_variant": "seasonal",
+      "workload": 135,
+      "required_ability": "Artisanship",
+      "required_ability_level": 2,
+      "facility_level": 4,
+      "rv_unlock": null,
+      "unlock_condition": "seasonal_availability",
+      "source_reported_sale_value": 1220,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "unlock_note": "Magical Wonder Night seasonal Formula Note; provisional Crafting Table tier per AniimoPlay/Aniiland. AniimoTools places this formula in Level 1; live-client confirmation required."
+    },
+    {
+      "formula_id": "crafting-table-advanced-wind-chime",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-advanced-wind-chime",
+      "output_quantity": 1,
+      "formula_variant": "advanced",
+      "workload": 243,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3600,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-dream-catcher",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-dream-catcher",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1730,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-star-wish-lantern",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-star-wish-lantern",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2140,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-wind-chime",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-wind-chime",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": 12,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3180,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-glowfruit-lantern-set",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-glowfruit-lantern-set",
+      "output_quantity": 1,
+      "formula_variant": "seasonal",
+      "workload": 243,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 5,
+      "rv_unlock": null,
+      "unlock_condition": "seasonal_availability",
+      "source_reported_sale_value": 2710,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "unlock_note": "Magical Wonder Night seasonal Formula Note; provisional Crafting Table tier per AniimoPlay/Aniiland. AniimoTools places this formula in Level 1; live-client confirmation required."
+    },
+    {
+      "formula_id": "crafting-table-pearl-necklace",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-pearl-necklace",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 15,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3210,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-porcelain",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-porcelain",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 15,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2960,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-rubber-duck",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-rubber-duck",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 15,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1540,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-woven-toy",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-woven-toy",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 81,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 15,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 1580,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-advanced-gemstone-dust",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-advanced-gemstone-dust",
+      "output_quantity": 1,
+      "formula_variant": "advanced",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 5210,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-dye",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-dye",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 4280,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-flowers-in-a-bottle",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-flowers-in-a-bottle",
+      "output_quantity": 1,
+      "formula_variant": "recipe_note",
+      "workload": 243,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 7700,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "unlock_note": "Requires Flowers in a Bottle Recipe Note; acquisition channel unresolved between Home Shop bot and previously captured Dream Spark Exchange catalogue."
+    },
+    {
+      "formula_id": "crafting-table-gemstone-dust",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-gemstone-dust",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 18,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 4600,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-doll",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-doll",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 324,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 8,
+      "rv_unlock": 20,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 11110,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-star-diamond",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-star-diamond",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 8,
+      "rv_unlock": 20,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3990,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-orange-flower-scented-mat",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-orange-flower-scented-mat",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 9,
+      "rv_unlock": 22,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 10050,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "crafting-table-premium-quicksilver-springstone",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-premium-quicksilver-springstone",
+      "output_quantity": 1,
+      "formula_variant": "premium_module",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 9,
+      "rv_unlock": 22,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 7330,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test",
+      "unlock_note": "Crafting Module Level 8 gate; distinct from Crafting Table Level 9."
+    },
+    {
+      "formula_id": "crafting-table-quicksilver-springstone",
+      "facility_id": "crafting-table",
+      "output_item_id": "item-quicksilver-springstone",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Artisanship",
+      "required_ability_level": 3,
+      "facility_level": 9,
+      "rv_unlock": 22,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 6430,
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+      "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
     }
   ],
   "input_edges": [
@@ -4398,6 +5158,391 @@
       "quantity": 8,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_item_id": "item-willow-wood",
+      "to_formula_id": "crafting-table-wood-sculpture",
+      "quantity": 19,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-bamboo",
+      "to_formula_id": "crafting-table-bamboo-ware",
+      "quantity": 10,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-rock",
+      "to_formula_id": "crafting-table-premium-river-washed-stones",
+      "quantity": 18,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-well-water",
+      "to_formula_id": "crafting-table-premium-river-washed-stones",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-rock",
+      "to_formula_id": "crafting-table-river-washed-stones",
+      "quantity": 18,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-well-water",
+      "to_formula_id": "crafting-table-river-washed-stones",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-clay",
+      "to_formula_id": "crafting-table-pottery",
+      "quantity": 15,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-well-water",
+      "to_formula_id": "crafting-table-pottery",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-rose-incense",
+      "to_formula_id": "crafting-table-premium-rose-freshener",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-bamboo",
+      "to_formula_id": "crafting-table-premium-rose-freshener",
+      "quantity": 13,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-rose-incense",
+      "to_formula_id": "crafting-table-rose-freshener",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-bamboo",
+      "to_formula_id": "crafting-table-rose-freshener",
+      "quantity": 13,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-rose",
+      "to_formula_id": "crafting-table-bouquet",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-lavender",
+      "to_formula_id": "crafting-table-bouquet",
+      "quantity": 7,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-shell",
+      "to_formula_id": "crafting-table-shell-ornament",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-cotton-thread",
+      "to_formula_id": "crafting-table-shell-ornament",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-magic-pumpkin",
+      "to_formula_id": "crafting-table-magic-pumpkin-lantern",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-memory-lanternfruit",
+      "to_formula_id": "crafting-table-memory-lantern",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-cotton-thread",
+      "to_formula_id": "crafting-table-memory-lantern",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-copper-ore",
+      "to_formula_id": "crafting-table-advanced-wind-chime",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-woolen-yarn",
+      "to_formula_id": "crafting-table-advanced-wind-chime",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-star",
+      "to_formula_id": "crafting-table-advanced-wind-chime",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-cotton-thread",
+      "to_formula_id": "crafting-table-dream-catcher",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-woolen-yarn",
+      "to_formula_id": "crafting-table-dream-catcher",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-copper-ore",
+      "to_formula_id": "crafting-table-star-wish-lantern",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-star",
+      "to_formula_id": "crafting-table-star-wish-lantern",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-copper-ore",
+      "to_formula_id": "crafting-table-wind-chime",
+      "quantity": 5,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-woolen-yarn",
+      "to_formula_id": "crafting-table-wind-chime",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-star",
+      "to_formula_id": "crafting-table-wind-chime",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-memory-lantern",
+      "to_formula_id": "crafting-table-glowfruit-lantern-set",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-magic-pumpkin-lantern",
+      "to_formula_id": "crafting-table-glowfruit-lantern-set",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-pearl",
+      "to_formula_id": "crafting-table-pearl-necklace",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-palm-rope",
+      "to_formula_id": "crafting-table-pearl-necklace",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-quartz-ore",
+      "to_formula_id": "crafting-table-porcelain",
+      "quantity": 4,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-deep-rock-spring-water",
+      "to_formula_id": "crafting-table-porcelain",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-natural-rubber",
+      "to_formula_id": "crafting-table-rubber-duck",
+      "quantity": 3,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-palm-rope",
+      "to_formula_id": "crafting-table-woven-toy",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-gem",
+      "to_formula_id": "crafting-table-advanced-gemstone-dust",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-scales",
+      "to_formula_id": "crafting-table-advanced-gemstone-dust",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-petals",
+      "to_formula_id": "crafting-table-dye",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-scales",
+      "to_formula_id": "crafting-table-dye",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-dried-flowers",
+      "to_formula_id": "crafting-table-flowers-in-a-bottle",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-porcelain",
+      "to_formula_id": "crafting-table-flowers-in-a-bottle",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-gem",
+      "to_formula_id": "crafting-table-gemstone-dust",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-scales",
+      "to_formula_id": "crafting-table-gemstone-dust",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-dyed-cotton-fabric",
+      "to_formula_id": "crafting-table-doll",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-wool-fabric",
+      "to_formula_id": "crafting-table-doll",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-gem",
+      "to_formula_id": "crafting-table-star-diamond",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-star",
+      "to_formula_id": "crafting-table-star-diamond",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-dried-orange-flower",
+      "to_formula_id": "crafting-table-orange-flower-scented-mat",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-sisal-plush-mat",
+      "to_formula_id": "crafting-table-orange-flower-scented-mat",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-silver-ore",
+      "to_formula_id": "crafting-table-premium-quicksilver-springstone",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-snowmelt-cold-spring",
+      "to_formula_id": "crafting-table-premium-quicksilver-springstone",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-silver-ore",
+      "to_formula_id": "crafting-table-quicksilver-springstone",
+      "quantity": 2,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_item_id": "item-snowmelt-cold-spring",
+      "to_formula_id": "crafting-table-quicksilver-springstone",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
     }
   ],
   "output_edges": [
@@ -4981,6 +6126,209 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/jukebox-dryer.md"
+    },
+    {
+      "from_formula_id": "crafting-table-wood-sculpture",
+      "to_item_id": "item-wood-sculpture",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-bamboo-ware",
+      "to_item_id": "item-bamboo-ware",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-premium-river-washed-stones",
+      "to_item_id": "item-premium-river-washed-stones",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-river-washed-stones",
+      "to_item_id": "item-river-washed-stones",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-pottery",
+      "to_item_id": "item-pottery",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-premium-rose-freshener",
+      "to_item_id": "item-premium-rose-freshener",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-rose-freshener",
+      "to_item_id": "item-rose-freshener",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-bouquet",
+      "to_item_id": "item-bouquet",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-shell-ornament",
+      "to_item_id": "item-shell-ornament",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-magic-pumpkin-lantern",
+      "to_item_id": "item-magic-pumpkin-lantern",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-memory-lantern",
+      "to_item_id": "item-memory-lantern",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-advanced-wind-chime",
+      "to_item_id": "item-advanced-wind-chime",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-dream-catcher",
+      "to_item_id": "item-dream-catcher",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-star-wish-lantern",
+      "to_item_id": "item-star-wish-lantern",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-wind-chime",
+      "to_item_id": "item-wind-chime",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-glowfruit-lantern-set",
+      "to_item_id": "item-glowfruit-lantern-set",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-pearl-necklace",
+      "to_item_id": "item-pearl-necklace",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-porcelain",
+      "to_item_id": "item-porcelain",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-rubber-duck",
+      "to_item_id": "item-rubber-duck",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-woven-toy",
+      "to_item_id": "item-woven-toy",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-advanced-gemstone-dust",
+      "to_item_id": "item-advanced-gemstone-dust",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-dye",
+      "to_item_id": "item-dye",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-flowers-in-a-bottle",
+      "to_item_id": "item-flowers-in-a-bottle",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-gemstone-dust",
+      "to_item_id": "item-gemstone-dust",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-doll",
+      "to_item_id": "item-doll",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-star-diamond",
+      "to_item_id": "item-star-diamond",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-orange-flower-scented-mat",
+      "to_item_id": "item-orange-flower-scented-mat",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-premium-quicksilver-springstone",
+      "to_item_id": "item-premium-quicksilver-springstone",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
+    },
+    {
+      "from_formula_id": "crafting-table-quicksilver-springstone",
+      "to_item_id": "item-quicksilver-springstone",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/crafting-table/recipes.md"
     }
   ],
   "byproduct_rules": [
