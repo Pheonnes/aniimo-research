@@ -9,6 +9,8 @@
 - [ANI-001 Catalogue Plan](aniimo-encyclopedia-catalogue-plan.md) — active consolidation scope, subcatalogue boundaries and acceptance gates.
 - [Roster & Skill Count Reconciliation](reconciliation/2026-12-02-roster-and-skill-count-conflicts.md) — source-specific count conflicts and outstanding identity reconciliation.
 
+- [Form–skill–trait identity crosswalk](../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json) — stable IDs connecting official form-detail captures to the canonical skill and trait definition catalogues.
+
 ## Canonical record structure
 - [Form records — data schema and reconciliation](form-record-schema.md)
 - [Roster census and dataset reconciliation](roster-census.md)
