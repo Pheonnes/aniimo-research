@@ -17,3 +17,5 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 2. Add remaining full-roster records only after source-native identity mapping.
 3. Populate form-level stats, skills, traits, habitat, acquisition and mobility as linked records; never inherit fields without evidence.
 4. Build separate species/family, numbered-entry, skill-definition, learner-association and trait catalogues.
+
+- [Official Wiki detail samples](forms/official-wiki-detail-samples-2026-12-03.json) — five form-context page records with six-stat blocks, skills, traits, mobility/Home abilities and Resonance Training. Four match records in the 225-row subset; Somniwing is outside that subset. See also the official detail schema.
