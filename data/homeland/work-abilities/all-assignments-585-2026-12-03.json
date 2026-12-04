@@ -3,7 +3,7 @@
   "source": "AniimoVerse 13-category Homeland work-abilities directory",
   "captured_at": "2026-12-03",
   "counting_unit": "one exact species-form-work-ability-level assignment per row",
-  "assignment_count": 371,
+  "assignment_count": 585,
   "unique_species_form_pairs_in_partial_batch": 222,
   "expected_total_categories": 13,
   "included_categories": [
@@ -13,7 +13,13 @@
     "Fire",
     "Grass",
     "Hauling",
-    "Ice"
+    "Ice",
+    "Leisure",
+    "Light",
+    "Lightning",
+    "Perfumery",
+    "Water",
+    "Wind"
   ],
   "rows": [
     {
@@ -2241,6 +2247,1315 @@
       "form": "Basic",
       "ability": "Ice",
       "level": 1
+    },
+    {
+      "species": "Irisal",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Irisalis",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Panpanta",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Pouchwisp",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Sherro",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Somniwing",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Stellarys",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Turbo",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 4
+    },
+    {
+      "species": "Dreaple",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Fragrancier",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Flowerfield",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Nighttime",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Timberline Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Highland Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Forest",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Grassland Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Plateau Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Timberline Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Nighttime",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Nighttime",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Pouchwisp",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Thunderstorm",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Rainfall Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Sugarslime",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Rainfall Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Cloudmist Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Plateau Form",
+      "ability": "Leisure",
+      "level": 3
+    },
+    {
+      "species": "Popota",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 2
+    },
+    {
+      "species": "Popota",
+      "form": "Nighttime",
+      "ability": "Leisure",
+      "level": 2
+    },
+    {
+      "species": "Sheldon",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 2
+    },
+    {
+      "species": "Celestis",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Coinwisp",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Dewy",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Flowerfield",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Nighttime",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Timberline Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Highland Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Forest",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Grassland Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Prismana",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Plateau Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Timberline Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Rainfall Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Cloudmist Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Plateau Form",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Shelly",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Sugarfish",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Basic",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Nighttime",
+      "ability": "Leisure",
+      "level": 1
+    },
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Fennelun",
+      "form": "Basic",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Glynsera",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Helion",
+      "form": "Basic",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Hypnyto",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Lunara",
+      "form": "Basic",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Melloblum",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Royalby",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Prismana",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Soleon",
+      "form": "Basic",
+      "ability": "Light",
+      "level": 3
+    },
+    {
+      "species": "Blazen",
+      "form": "Prismana",
+      "ability": "Lightning",
+      "level": 4
+    },
+    {
+      "species": "Fenmane",
+      "form": "Prismana",
+      "ability": "Lightning",
+      "level": 4
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Prismana",
+      "ability": "Lightning",
+      "level": 4
+    },
+    {
+      "species": "Luminelle",
+      "form": "Prismana",
+      "ability": "Lightning",
+      "level": 4
+    },
+    {
+      "species": "Besauce",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Blazen",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Blazen",
+      "form": "Timberline Form",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Prismana",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Dazmand",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Fenmane",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Fulmintis",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Jabster",
+      "form": "Prismana",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Jaguaraun",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Luminelle",
+      "form": "Rainfall Form",
+      "ability": "Lightning",
+      "level": 3
+    },
+    {
+      "species": "Hoptail",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 2
+    },
+    {
+      "species": "Scorchhowl",
+      "form": "Thunderstorm",
+      "ability": "Lightning",
+      "level": 2
+    },
+    {
+      "species": "Sherro",
+      "form": "Thunderstorm",
+      "ability": "Lightning",
+      "level": 2
+    },
+    {
+      "species": "Thornblade",
+      "form": "Thunderstorm",
+      "ability": "Lightning",
+      "level": 2
+    },
+    {
+      "species": "Turbo",
+      "form": "Rainfall Form",
+      "ability": "Lightning",
+      "level": 2
+    },
+    {
+      "species": "Veilfloat",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 2
+    },
+    {
+      "species": "Bolty",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 1
+    },
+    {
+      "species": "Bolty",
+      "form": "Timberline Form",
+      "ability": "Lightning",
+      "level": 1
+    },
+    {
+      "species": "Bulbly",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 1
+    },
+    {
+      "species": "Fentuft",
+      "form": "Basic",
+      "ability": "Lightning",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Rainfall Form",
+      "ability": "Lightning",
+      "level": 1
+    },
+    {
+      "species": "Dewy",
+      "form": "Basic",
+      "ability": "Perfumery",
+      "level": 1
+    },
+    {
+      "species": "Fragrancier",
+      "form": "Basic",
+      "ability": "Perfumery",
+      "level": 3
+    },
+    {
+      "species": "Gachapus",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 4
+    },
+    {
+      "species": "Glacy",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 4
+    },
+    {
+      "species": "Jeburst",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 4
+    },
+    {
+      "species": "Panpanta",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 4
+    },
+    {
+      "species": "Sherro",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 4
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 4
+    },
+    {
+      "species": "Dewlop",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Dewlop",
+      "form": "Waterfall Form",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Waterfall Form",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Erlath",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Gachapus",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Flowerfield",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Snowfield",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Tempest Form",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Nighttime",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Nighttime",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Popapus",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Scrubbit",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Scrubbit",
+      "form": "Rainfall Form",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Thunderstorm",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Prismana",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Cornet",
+      "form": "Beach Form",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Crocobask",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Glameep",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Jabster",
+      "form": "Rainfall Form",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Leafy",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Luminelle",
+      "form": "Rainfall Form",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Popota",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Popota",
+      "form": "Nighttime",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Flowerfield",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Snowfield",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Sheldon",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Stellarys",
+      "form": "Rainfall Form",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Tromber",
+      "form": "Beach Form",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Tubster",
+      "form": "Beach Form",
+      "ability": "Water",
+      "level": 2
+    },
+    {
+      "species": "Bubbeep",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Chirpi",
+      "form": "Beach Form",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Fahloo",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Tempest Form",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Lilipole",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Reefish",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Salabask",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Saws",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Shelly",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Flowerfield",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Snowfield",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Basic",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Nighttime",
+      "ability": "Water",
+      "level": 1
+    },
+    {
+      "species": "Cornet",
+      "form": "Prismana",
+      "ability": "Wind",
+      "level": 4
+    },
+    {
+      "species": "Hypnyto",
+      "form": "Prismana",
+      "ability": "Wind",
+      "level": 4
+    },
+    {
+      "species": "Royalby",
+      "form": "Prismana",
+      "ability": "Wind",
+      "level": 4
+    },
+    {
+      "species": "Turbo",
+      "form": "Prismana",
+      "ability": "Wind",
+      "level": 4
+    },
+    {
+      "species": "Buffby",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Beach Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Cornet",
+      "form": "Highland Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Eklue",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Flowerfield",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Nighttime",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Timberline Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Helgon",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Helgon",
+      "form": "Mountain",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Hoptail",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Hypnyto",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Infergon",
+      "form": "Prismana",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Mesmerowl",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Royalby",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Somniwing",
+      "form": "Prismana",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Tromber",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Tromber",
+      "form": "Beach Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Tromber",
+      "form": "Highland Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Tubster",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Tubster",
+      "form": "Beach Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Tubster",
+      "form": "Highland Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Rainfall Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Cloudmist Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Plateau Form",
+      "ability": "Wind",
+      "level": 3
+    },
+    {
+      "species": "Glameep",
+      "form": "Tempest Form",
+      "ability": "Wind",
+      "level": 2
+    },
+    {
+      "species": "Helmwhelp",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 2
+    },
+    {
+      "species": "Helmwhelp",
+      "form": "Mountain",
+      "ability": "Wind",
+      "level": 2
+    },
+    {
+      "species": "Jeburst",
+      "form": "Tempest Form",
+      "ability": "Wind",
+      "level": 2
+    },
+    {
+      "species": "Chirpi",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Chirpi",
+      "form": "Beach Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Chirpi",
+      "form": "Highland Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Eko",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Flowerfield",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Nighttime",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Timberline Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Hypnowl",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Jawling",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Jawling",
+      "form": "Mountain",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Tempest Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Rainfall Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Cloudmist Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Plateau Form",
+      "ability": "Wind",
+      "level": 1
+    },
+    {
+      "species": "Puffby",
+      "form": "Basic",
+      "ability": "Wind",
+      "level": 1
     }
-  ]
+  ],
+  "unique_species_form_profile_count": 261,
+  "unique_species_name_count": 122,
+  "ability_assignment_counts": {
+    "Artisanship": 56,
+    "Dark": 50,
+    "Earth": 35,
+    "Fire": 34,
+    "Grass": 56,
+    "Hauling": 108,
+    "Ice": 32,
+    "Leisure": 61,
+    "Light": 13,
+    "Lightning": 26,
+    "Perfumery": 2,
+    "Water": 60,
+    "Wind": 52
+  },
+  "unique_form_profiles_comparison": {
+    "aniimoverse_staffing_guide_claim": 261,
+    "counted_from_13_category_rosters": 261,
+    "matches": true,
+    "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+    "source_updated": "2026-11-14",
+    "status": "HEADLINE_COUNT_MATCHES"
+  }
 }
