@@ -237,8 +237,8 @@
     {
       "rank": 1,
       "id": "F11-S1-CLOSURE",
-      "task": "Map the December 3 Season 1 wrap-up notice to all affected event, item, reward, shop, production, quest and activity records before regional closure.",
-      "status": "open",
+      "task": "Complete the 25-item Season 1 closure impact checklist by mapping each announced transition to its canonical records and verifying affected current values before regional closure.",
+      "status": "in_progress",
       "deadline": "2026-12-09T23:00:00Z (Europe; other regions have local end times)"
     },
     {
@@ -358,5 +358,19 @@
     "status": "active_existing_project_objective",
     "note": "Preserve the existing master research register objective. Complete P0 inventory/currentness control and the time-sensitive Season 1 impact audit as supporting governance tasks; do not silently replace ANI-001."
   },
-  "version_history_record": "docs/version-history/2026-12-01-hotfix-and-2026-12-03-season-wrap-up.md"
+  "version_history_record": "docs/version-history/2026-12-01-hotfix-and-2026-12-03-season-wrap-up.md",
+  "season_transition_checklist": {
+    "record": "docs/version-history/season-1-closure-impact-checklist-2026-12-03.md",
+    "dropbox_paper": "https://www.dropbox.com/scl/fi/v96e8zhsjhvz6nto6g9hn/Aniimo-Season-1-Closure-Impact-Checklist-2026-12-03.paper?rlkey=jqs4rf28eo271vvds1q7qeavz&dl=0",
+    "official_source": "https://www.aniimo.com/newslist/detail/100359",
+    "task_count": 25,
+    "status": "open",
+    "groups": {
+      "priority_A_rewards_items_conversions": 9,
+      "priority_B_events_homeland": 6,
+      "priority_C_modes_progression_carryover": 10
+    },
+    "deadline_europe": "2026-12-09T23:00:00Z",
+    "note": "Officially announced transitions are recorded; each affected canonical item/event/mode record still needs mapping and verification. Do not mark as completed based on notice capture alone."
+  }
 }
