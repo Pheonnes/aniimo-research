@@ -1,152 +1,174 @@
-# Aniimo Database Foundation Optimization Plan — 2026-12-04
+# Aniimo Database Foundation — Optimization and Reorganization Plan
 
 **Record:** DB-FOUNDATION-OPT-2026-12-04  
-**Status:** Architecture plan; no source values changed  
-**Scope:** Organization, lookup, relationships, maintainability and application-readiness. This is not a factual re-verification exercise.
+**Snapshot:** 2026-12-04  
+**Status:** Active implementation plan  
+**Scope:** Database organization, canonical ownership, schemas, identifiers, relationships, provenance, lookup and calculation readiness. Application integration is outside the current work scope.
 
-## 1. Current architecture baseline
+## 1. Objective
 
-The repository already has eleven game foundations, domain-specific JSON datasets, several Aniimo schemas, Homeland navigation registries, a progress register, a static application and calculation code. Dropbox is the narrative/evidence archive; GitHub is canonical for structured data, schemas, validation and calculations; Floot is the application layer; Notion is retired.
+Turn the existing Aniimo research collection into a coherent database that is easy to navigate, query, maintain and extend. The goal is not to create another master file or flatten everything into a spreadsheet. The goal is one clear authoritative home for each entity/fact, connected to evidence and related records through stable identifiers.
 
-The 2026-12-04 placement audit classifies 320 tracked GitHub files and 182 Dropbox Research Library files. The structured-data directory now has a domain ownership index and the schema directory has a schema catalogue. These are inventory counts, not measures of factual completeness.
+The architecture and placement rules are defined in the [Database Foundation Architecture](database-foundation-architecture-2026-12-04.md). This plan tracks implementation against those rules.
 
-The foundation should be optimized in place. Do not create a second master database, flatten everything into one spreadsheet, or duplicate canonical facts in navigation pages.
+## 2. Current baseline
 
-## 2. Main structural issue to solve
+The current structured-data catalogue contains **57 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest recorded automated checks include **691 cross-dataset integrity checks** and **22 core provenance-presence checks**. These are structural/metadata checks, not proof that every game fact is accurate or fully attributed.
 
-The data is organized by domain and research batch, but a user or application still needs to know:
-- Which dataset is canonical for a given entity or question.
-- Which schema governs each dataset.
-- Which stable IDs join records across foundations.
-- Which values are source-reported, normalized, calculated, disputed or unknown.
-- Which version/build and evidence records support a field.
-- Which indexes are navigation-only versus authoritative data.
-- Which calculated outputs depend on which input records.
+The current repository inventory records **355 tracked GitHub files across 56 directories** and **182 Dropbox Research Library files**. These are dated inventory counts, not measures of database completeness.
 
-This is a discoverability and relationship-contract problem, not a reason to re-research every fact.
+The foundation already has:
+- A cross-domain dataset catalogue and domain-level registries.
+- A schema mapping for every registered structured JSON dataset.
+- Automated schema, integrity, provenance-presence, JSON parsing and Python syntax checks.
+- Aniimo form/skill/trait and Homeland work-ability identity crosswalks.
+- A refreshed placement inventory and a documented set of migration candidates.
 
-## 3. Target architecture: five layers
+The foundation is **not complete**. The main remaining problems are source-to-record lineage, uneven normalization, unresolved identities, duplicated or historical captures that are difficult to navigate, incomplete domain-level relationships, and known ownership/placement inconsistencies.
 
-### Layer A — Source and evidence
-Preserve source-native values and exact provenance. Evidence records identify source, URL or capture, source date, game build/version scope, retrieval date, evidence class and the exact claim/field supported. Historical and superseded evidence remains queryable but is not silently treated as current.
+## 3. Canonical architecture
 
-### Layer B — Canonical entities and attributes
-Maintain one canonical entity record per Aniimo/form, facility, item/resource, recipe, quest, progression gate, activity, region and other durable subject. Use stable project IDs; retain source-native IDs/names and aliases as attributes. Keep species identity separate from exact form, stage and mutable state.
+Follow the [Database Foundation Architecture](database-foundation-architecture-2026-12-04.md) as the normative standard.
 
-### Layer C — Relationships and dependencies
-Represent many-to-many facts as explicit relationship records rather than copied text or duplicated nested lists. Examples:
-- form ↔ work ability ↔ level ↔ source
-- recipe ↔ facility ↔ method ↔ input/output item
-- resource producer ↔ output/co-output ↔ cycle/yield
-- quest ↔ prerequisite ↔ reward ↔ region/NPC
-- item ↔ acquisition route ↔ vendor/event/season
-- worker instance ↔ personality ↔ assignment slot
+The core layers are:
 
-Every relationship needs its own stable ID where it has independent provenance, conditions or version scope.
+1. **Evidence archive** — source pages, captures, excerpts, research narratives and dated audits.
+2. **Source captures** — faithful structured records preserving source-native identity and wording.
+3. **Normalized records** — stable entities and typed facts for lookup and joins.
+4. **Relationships** — explicit links between stable IDs, including inputs, outputs, requirements, ownership and eligibility.
+5. **Derived outputs** — calculations with declared inputs, units, conditions and methods.
+6. **Governance and navigation** — catalogues, schemas, registries, documentation and validation.
 
-### Layer D — Calculations and scenarios
-Keep formulas and derived results separate from source facts. Each calculation declares input record IDs, formula/version, units, scenario conditions, assumptions, and output. If an input is missing or disputed, return BLOCKED_BY_DATA or parallel scenarios; do not fill gaps with estimates. A calculation can be deterministic without claiming its input facts are verified.
+Do not collapse these layers. An audit is not a canonical dataset; a derived result is not evidence for its inputs; a navigation index is not a second record store.
 
-### Layer E — Navigation and application views
-Generate indexes, search views, dashboards and Floot screens from canonical datasets. These are views, not additional sources of truth. A player’s selected facilities and owned Aniimo are profile inputs layered over the complete game catalogue; they must never filter or overwrite the master reference data.
+## 4. Implementation workstreams
 
-## 4. Shared record contract
+### DB-O1 — Dataset ownership and navigation
 
-Introduce a reusable metadata contract for canonical structured records. Domain schemas may extend it with their own required fields.
+**Goal:** Every dataset has one clear owner, role, authority status, schema, primary key and navigation route.
 
-Required common metadata:
-- `record_id`: stable project identifier.
-- `record_type`: controlled entity or relationship type.
-- `canonical_name`: normalized display name.
-- `source_native_ids` and `aliases`: source identity preservation.
-- `game_version_scope` / `build_scope`: version boundary; null only when genuinely unavailable.
-- `record_updated`: last structured-record update date.
-- `evidence_class`: controlled evidence classification.
-- `verification_status`: explicit state; never inferred from transcription.
-- `source_refs`: one or more evidence identifiers.
-- `supersedes` / `superseded_by`: lineage when a record is replaced.
-- `conflict_status`: none, open, resolved or not_assessed.
+Tasks:
+- Reconcile the cross-domain catalogue against the actual repository tree.
+- Check that every domain README routes users to the canonical datasets and distinguishes source captures, normalized records, audits, derived outputs and operational data.
+- Identify duplicate-purpose files and historical snapshots; do not delete or merge them until their role and references are understood.
+- Correct known misplacements only after a complete inbound-reference scan.
+- Keep human-readable counts generated from or checked against the machine-readable catalogue.
 
-Field-level provenance is required when different attributes come from different sources or have different evidence states. Do not force every field to share the record's strongest evidence class.
+**Acceptance:** Every in-scope structured file has a documented role and canonical path; every canonical dataset is reachable from its domain index; no known misplacement is silently treated as correct.
 
-## 5. Canonical registries and generated indexes
+### DB-O2 — Stable identities and relationships
 
-Create/maintain a small number of machine-readable registries:
-1. **Dataset registry:** dataset ID, path, owning foundation/subpage/catalogue, schema path/version, primary key, record count, lifecycle state, update date and dependencies.
-2. **Entity ID registry:** canonical ID, entity type, canonical name, source-native identifiers and aliases.
-3. **Relationship registry:** relationship type, source/target entity types, join keys and condition/version fields.
-4. **Evidence registry:** evidence ID, source, capture, date/build, evidence class and linked claim/record IDs.
-5. **Calculation registry:** calculation ID, code/formula version, input datasets/fields, units, scenario requirements and output type.
+**Goal:** Records connect through durable IDs rather than display-name matching or duplicated prose.
 
-Generate the human-facing navigation and app lookup indexes from these registries. Do not hand-maintain the same counts or paths in multiple places.
+Tasks:
+- Establish entity identity contracts for Aniimo species/forms, skills, traits, facilities, items, formulas, quests, resources and progression gates.
+- Keep source-native identifiers and aliases separate from internal IDs.
+- Expand crosswalks while preserving exact, candidate, ambiguous and unmatched statuses.
+- Audit all foreign-key-like fields for resolution, uniqueness and relationship direction.
+- Represent recipe ingredients, outputs, byproducts, unlock gates, work eligibility and facility requirements as distinct relationship types.
 
-## 6. Lookup experience
+**Acceptance:** Every declared relationship resolves to the correct entity type or is explicitly marked unresolved; ambiguous candidates remain visible and are not silently selected.
 
-The database should answer common questions through direct routes:
-- “How long does wheat grow?” → Farmland crop record → growth duration by watering condition → evidence.
-- “What does this facility produce?” → Facility record → recipe/method relationships → output items.
-- “What do I need for this recipe?” → Recipe record → input item edges → quantities and dependencies.
-- “Which Aniimo can work here?” → Facility requirement → ability roster → exact form records.
-- “What if I do not operate this facility?” → Exclude it from the active plan; retain the full facility catalogue.
-- “What should I produce next?” → Calculation view using the player's RV, selected facilities, owned roster and target.
+### DB-O3 — Provenance and authority
 
-The answer path should show the value, unit, conditions, version scope, evidence status and link to the canonical record without requiring the user to read the full research archive.
+**Goal:** A maintainer can trace important values to their source and understand whether they are source-reported, normalized, derived, disputed or unknown.
 
-## 7. Optimization sequence
+Tasks:
+- Extend provenance checks from file-level metadata to record-level and field-level lineage where sources differ by field.
+- Prioritize production graph item identities, resource formula rows, work-ability assignments, RV costs, quest rewards and facility specifications.
+- Preserve source URL/title, capture date, game/build scope, source-native row/ID, evidence class and verification state as appropriate to each record type.
+- Distinguish metadata-presence validation from source-accuracy review.
+- Record gaps as explicit unresolved lineage, not as fabricated citations.
 
-### DB-O1 — Dataset and schema registry
-Inventory every structured file; assign owner, primary key, schema, record count, lifecycle state and downstream consumers. Flag unregistered or duplicate-purpose datasets. Do not merge until field semantics and provenance are compared.
+**Acceptance:** Each high-value canonical field has a source reference or a specific unresolved-lineage status; derived outputs identify their inputs and method.
 
-### DB-O2 — Stable ID and relationship audit
-Identify missing IDs, inconsistent join keys, source-native aliases and relationships currently embedded as prose. Define canonical joins before bulk data movement.
+### DB-O4 — Domain normalization and safe placement
 
-### DB-O3 — Shared metadata contract
-Add the common metadata definition and map each existing domain schema to it. Preserve domain-specific fields and existing source evidence. Migrate in small batches with read-back.
+**Goal:** The folder structure reflects subject ownership and record roles without breaking existing links.
 
-### DB-O4 — Generated navigation and lookup
-Build indexes from the dataset/entity registries. Remove hand-copied counts and duplicated navigation facts only after generated replacements are validated.
+Tasks:
+- Review Aniimo source-detail batches and reconciliation files for a clearer evidence/canonical separation.
+- Review Homeland facilities, production/resource cycles, work abilities, staffing and RV progression for clear ownership boundaries.
+- Move project operations out of gameplay domains where safe. The project-progress register under `data/progression/` is a known candidate for governance ownership.
+- Scan Markdown, JSON registries, schemas, workflows, scripts and external references before every move.
+- Migrate one bounded domain batch at a time; update inbound paths in the same change and run validation immediately afterward.
 
-### DB-O5 — Calculation input contracts
-For each calculator, declare exact input datasets, units, conditions, missing-data behavior and output status. Separate complete-game catalogues from player-selected operating scenarios.
+**Acceptance:** No moved file has broken references; each moved file has a documented destination and retained history; source records are preserved.
 
-### DB-O6 — App/Floot integration contract
-Publish stable read-only data endpoints or repository paths, field definitions, example queries and update rules. The app consumes canonical structured records; Dropbox remains an archive and is not a runtime dependency.
+### DB-O5 — Calculation-ready contracts
 
-### DB-O7 — Structural release audit
-Run JSON/schema validation, ID uniqueness, foreign-key/reference integrity, duplicate-purpose detection, stale-index checks, provenance coverage and calculation-input completeness. Report results by dataset and foundation.
+**Goal:** Calculations use clearly defined inputs and cannot confuse unlike mechanics or missing values.
 
-## 8. Non-goals and safeguards
+Tasks:
+- Declare input datasets, fields, units, conditions and method/version for each calculation.
+- Keep workload, processing duration, fixed timers, crop growth, environmental waits, harvesting, hauling and storage transfer separate.
+- Keep consumed inputs, primary outputs, byproducts and unlock gates separate.
+- Define missing/disputed input behavior: block the calculation or produce clearly labelled parallel scenarios; never silently estimate.
+- Keep source values unchanged when producing totals, capacity estimates or recommendations.
 
-- Do not re-test game facts merely to prove the database structure.
-- Do not overwrite conflicting source values with a preferred guess.
-- Do not mark missing app functionality as missing research.
-- Do not count a navigation entry as a populated catalogue.
-- Do not infer whole-game completion percentages from partial domains.
-- Do not delete, bulk-move or merge Dropbox records during structural optimization.
-- Do not treat a derived calculation as evidence that its input values are correct.
-- Do not expose provisional calculations as verified recommendations.
+**Acceptance:** Every derived value is reproducible from identified inputs and a named method; missing/uncertain inputs are explicit; units and conditions are visible.
 
-## 9. Current execution status and immediate next action
+### DB-O6 — Validation and maintenance automation
 
-### DB-O1 — Inventory and ownership
+**Goal:** The database stays coherent as records are added or changed.
 
-**Status: first-pass file-level dataset catalogue completed for all 55 structured JSON files; DB-O1 remains in progress for field-level provenance, full downstream-consumer mapping and formal validation.** The current file-by-file placement inventory covers 320 GitHub files and 182 Dropbox files. The [structured-data directory guide](../../data/README.md) routes each data domain, and the [schema catalogue](../../schemas/README.md) identifies current and legacy schema locations. The Homeland-specific [dataset registry](../../data/homeland/dataset-registry.json) defines eleven domain datasets and their update contracts.
+Tasks:
+- Extend automated checks for stable-ID uniqueness, natural-key collisions, foreign-key resolution, schema coverage, catalogue counts and stale navigation.
+- Add dataset-specific checks for relationship types and required provenance.
+- Detect unregistered structured files and catalogue entries pointing to missing paths.
+- Verify generated indexes and derived datasets after their source records change.
+- Record validation scope and results without presenting structural checks as factual verification.
 
-The [cross-domain dataset catalogue](../../data/dataset-catalogue.json) now records all 55 structured JSON files, including owner, record role, primary collection/key, record count where meaningful, schema mapping, provenance status and notes. The [catalogue guide](cross-domain-dataset-catalogue-2026-12-04.md) explains the record layers. A formal [dataset catalogue schema](../../schemas/dataset-catalogue.schema.json) now defines its metadata contract; formal validation remains pending. Remaining DB-O1 work is to complete field-level provenance review, exact foreign-key/consumer mapping, and formal schema validation; empty consumer mappings and unmapped schemas remain explicit gaps. Do not mark a dataset schema-validated merely because a schema file exists.
+**Acceptance:** Every committed migration or schema/data change passes the relevant automated checks; exceptions are explicit and reviewable.
 
-### Immediate next action — finish DB-O1 dataset metadata
+## 5. Current known structural gaps
 
-Build the cross-domain dataset register from the existing structured files. For each data file, capture its owner, record role, primary collection and key, record count where meaningful, schema mapping, provenance coverage, validation state, consumers and update rule. Keep source captures, audits, canonical records, derived outputs and operational state visibly distinct. Do not infer a schema or claim validation where none exists.
+| Area | Current state | Next action |
+|---|---|---|
+| Dataset inventory | 57 registered datasets; all schema-mapped | Keep catalogue and navigation synchronized |
+| Structural validation | 57 schema validations and 691 integrity checks in latest recorded baseline | Expand relationship and uniqueness coverage |
+| Provenance | 22 core metadata-presence checks; many datasets not yet audited | Prioritize item identity, row-level and field-level lineage |
+| Production graph | 240 item identities; formula and edge source paths present | Trace item identities to source-native rows/records |
+| Resource formulas | 59 source-native rows | Audit row identity and link each row to normalized items/formulas |
+| Work abilities | 585 assignment rows; cross-domain identity crosswalk exists | Add row-level source lineage and resolve candidate/unmatched identities deliberately |
+| Facilities | 29 facility families with source paths and field status labels | Add field-specific source attribution where source differs |
+| Placement | One known project-progress register is under player progression | Complete reference scan before moving it |
+| Navigation | Domain guides and catalogues exist but are uneven | Reconcile all domain guides against the current catalogue |
 
-After DB-O1 is complete, proceed to DB-O2 with the Homeland facility specification layer. Keep the 29-facility navigation registry lightweight and add a separate canonical specification dataset with field-level provenance. This creates the stable join point for recipes, RV unlocks, work abilities, staffing, utilities and logistics.
+## 6. Execution order
 
-**Acceptance:** every structured data file has a declared owner and role; dataset/schema coverage and validation status are explicit; all facility IDs join to source-backed specifications or localized unknowns; no source facts are duplicated or silently inferred.
+Work in this order to reduce rework:
 
+1. **Architecture and navigation:** establish one consistent placement and authority standard.
+2. **Production/resource lineage:** connect item identities and source formula rows to normalized graph entities.
+3. **Work-ability lineage:** attach source row identity to the 585 assignments and preserve crosswalk uncertainty.
+4. **Facility field lineage:** make every important specification traceable at field level.
+5. **Aniimo identity relationships:** continue exact stable-ID joins across forms, roster, skills, traits and work abilities.
+6. **Safe domain migrations:** move only after exhaustive reference scanning and same-change path updates.
+7. **Calculation contracts:** formalize inputs, units, conditions and missing-data behavior.
+8. **Final structural audit:** rerun catalogue, schema, relationship, provenance and navigation checks.
 
-## 10. 2026-12-04 reconciliation update
+## 7. Migration safeguards
 
-The current machine-readable dataset catalogue contains **55** entries and its summary records 13 schema mappings, zero formal validation claims, and explicit downstream consumers for 10 of 55 datasets (45 remain unmapped or not explicitly declared). The domain summary now totals 55; the human-readable catalogue guide was corrected to match.
+- Do not move, rename, merge or delete source records before checking every inbound reference.
+- Do not create a second authoritative copy to make navigation easier.
+- Do not silently promote fuzzy or suffix-normalized identity candidates to exact matches.
+- Do not overwrite source-reported values with normalized or calculated values.
+- Do not use null as zero or assume an absent record proves an in-game mechanic does not exist.
+- Do not spend effort re-testing calculations when the underlying input data is missing or known to be incomplete; expose the missing dependency.
+- Preserve historical snapshots and audit trails, but label them as historical rather than current.
+- Verify every write by reading the committed file back and running relevant validation.
 
-The placement audit and machine-readable inventory record 320 GitHub files and 182 Dropbox files. Earlier 310/317 GitHub counts in this plan are stale snapshot figures and are superseded by the 320-file placement inventory. The live repository tree may be larger because new governance artifacts are added after inventory snapshots; do not compare a later live tree count to an earlier inventory without a new dated inventory.
+## 8. Definition of done
 
-The current GitHub Actions workflow validates that JSON files parse and Python scripts compile. It does **not** validate JSON files against JSON Schema. Therefore, the zero formal schema-validation claims remain correct. Add actual schema-conformance and reference-integrity checks before marking DB-O1 complete.
+The database foundation is ready for routine maintenance when:
+- Every dataset has one clear owner, role, schema and canonical path.
+- Every domain has a concise start page that routes directly to authoritative records.
+- Stable IDs and relationship contracts connect the major domains.
+- Source evidence and version/build scope can be traced from important values.
+- Derived calculations are reproducible and preserve their source inputs.
+- Historical, disputed, candidate and unknown states remain explicit.
+- Safe migrations leave no broken paths or duplicate authoritative copies.
+- Automated checks cover schema shape, identity, references, provenance metadata and navigation.
+
+Do not publish a single overall completion percentage. Report completion by workstream and acceptance criteria.
