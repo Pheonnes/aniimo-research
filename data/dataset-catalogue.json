@@ -60,13 +60,13 @@
     "change_impact_audit": "Historical interpretation of a version/season transition."
   },
   "summary": {
-    "total_files": 53,
+    "total_files": 54,
     "domains": {
       "Aniimo forms": 14,
       "Aniimo roster": 2,
       "Aniimo skills": 1,
       "Aniimo traits": 1,
-      "Database governance": 1,
+      "Database governance": 2,
       "Homeland": 1,
       "Homeland facilities": 2,
       "Homeland production": 1,
@@ -359,6 +359,24 @@
       ],
       "notes": "source-reported trait definitions; description status and evidence class remain attached",
       "downstream_consumers_status": "known or intended consumer relationship; application wiring must be confirmed separately"
+    },
+    {
+      "path": "data/dataset-catalogue.json",
+      "domain": "Database governance",
+      "record_role": "catalogue_registry",
+      "authority_status": "governance_not_game_data",
+      "primary_collection": "datasets",
+      "record_count": 54,
+      "primary_key": "path",
+      "schema_path": null,
+      "schema_validation_status": "no_formal_schema_mapping_recorded",
+      "provenance_status": "describes file metadata and source provenance coverage; does not establish factual game-data provenance itself",
+      "downstream_consumers": [
+        "data/README.md",
+        "repository data governance and ingestion checks"
+      ],
+      "downstream_consumers_status": "known navigation and governance consumer",
+      "notes": "Self-entry for the cross-domain register; record_count includes this catalogue entry. Update whenever a structured JSON data file is added or removed."
     },
     {
       "path": "data/governance/database-placement-inventory-2026-12-04.json",
