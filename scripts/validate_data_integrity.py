@@ -160,6 +160,24 @@ def main() -> int:
     require(sum(1 for row in fs_records if row["related_form_id"] is not None) == form_skill_trait["summary"]["linked_form_ids"],
             "Form-skill-trait crosswalk linked-form count does not match summary.")
 
+    wiki_index = load("data/aniimo/roster/official-wiki-index-entries-2026-12-03.json")["records"]
+    wiki_entry_ids = {row["entry_id"] for row in wiki_index}
+    for row in crosswalk_rows:
+        require(all(entry_id in wiki_entry_ids for entry_id in row["official_wiki_entry_ids"]),
+                f"Work-ability crosswalk has unknown Official Wiki entry ID for {row['species']}.")
+        if row["roster_identity_status"] == "unique_species_name_match":
+            require(len(row["official_wiki_entry_ids"]) == 1 and row["official_wiki_entry_id"] == row["official_wiki_entry_ids"][0],
+                    f"Unique roster match is inconsistent for {row['species']}.")
+        elif row["roster_identity_status"] in ("ambiguous_duplicate_name", "not_in_official_wiki_index"):
+            require(row["official_wiki_entry_id"] is None,
+                    f"Ambiguous or absent roster match must not select one entry for {row['species']}.")
+    require(sum(1 for row in crosswalk_rows if row["roster_identity_status"] == "unique_species_name_match") == crosswalk["summary"]["roster_unique_matches"],
+            "Crosswalk unique roster-match count does not match summary.")
+    require(sum(1 for row in crosswalk_rows if row["roster_identity_status"] == "ambiguous_duplicate_name") == crosswalk["summary"]["roster_ambiguous_names"],
+            "Crosswalk ambiguous roster-match count does not match summary.")
+    require(sum(1 for row in crosswalk_rows if row["roster_identity_status"] == "not_in_official_wiki_index") == crosswalk["summary"]["roster_not_found"],
+            "Crosswalk roster-not-found count does not match summary.")
+
     registry = load("data/homeland/dataset-registry.json")
     for item in registry["datasets"]:
         target = ROOT / item["path"]
