@@ -23,3 +23,5 @@ This folder holds system-level rules and navigation. Individual facility, recipe
 AniimoVerse Homeland guide updated 14 Nov 2026; Aniimo Guide facility data build 1.1.3846247, checked 23 Nov 2026. Community-maintained, not official developer documentation. Validate live-client values after patches.
 
 Last updated: 2026-12-02.
+
+- [OPIEST Homeland Calculator — Comparative Audit (2026-12-04)](opiest-calculator-comparative-audit-2026-12-04.md) — external tool scope, v6.5 optimizer claims, data-model comparison and extraction limitations.
