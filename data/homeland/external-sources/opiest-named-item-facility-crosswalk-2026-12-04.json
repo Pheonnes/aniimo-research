@@ -294,11 +294,19 @@
           "total_cap": 40
         },
         {
+          "rv": 20,
+          "total_cap": 40
+        },
+        {
+          "rv": 21,
+          "total_cap": 40
+        },
+        {
           "rv": 22,
           "total_cap": 42
         }
       ],
-      "cap_status": "source_reported"
+      "cap_status": "source_reconciled"
     },
     {
       "opiest_facility": "Woodland",
@@ -323,8 +331,93 @@
         }
       ],
       "trait": null,
-      "cap_schedule": null,
-      "cap_status": "not_stated"
+      "cap_schedule": [
+        {
+          "rv": 2,
+          "total_cap": 3
+        },
+        {
+          "rv": 3,
+          "total_cap": 4
+        },
+        {
+          "rv": 4,
+          "total_cap": 5
+        },
+        {
+          "rv": 5,
+          "total_cap": 6
+        },
+        {
+          "rv": 6,
+          "total_cap": 7
+        },
+        {
+          "rv": 7,
+          "total_cap": 8
+        },
+        {
+          "rv": 8,
+          "total_cap": 9
+        },
+        {
+          "rv": 9,
+          "total_cap": 10
+        },
+        {
+          "rv": 10,
+          "total_cap": 11
+        },
+        {
+          "rv": 11,
+          "total_cap": 12
+        },
+        {
+          "rv": 12,
+          "total_cap": 13
+        },
+        {
+          "rv": 13,
+          "total_cap": 14
+        },
+        {
+          "rv": 14,
+          "total_cap": 15
+        },
+        {
+          "rv": 15,
+          "total_cap": 16
+        },
+        {
+          "rv": 16,
+          "total_cap": 17
+        },
+        {
+          "rv": 17,
+          "total_cap": 18
+        },
+        {
+          "rv": 18,
+          "total_cap": 19
+        },
+        {
+          "rv": 19,
+          "total_cap": 20
+        },
+        {
+          "rv": 20,
+          "total_cap": 20
+        },
+        {
+          "rv": 21,
+          "total_cap": 20
+        },
+        {
+          "rv": 22,
+          "total_cap": 21
+        }
+      ],
+      "cap_status": "source_reconciled"
     },
     {
       "opiest_facility": "Well",
@@ -492,11 +585,12 @@
     "exact_item_matches": 26,
     "named_facilities": 9,
     "canonical_facility_matches": 9,
-    "facility_caps_in_canonical": 6
+    "facility_caps_in_canonical": 7
   },
   "caveats": [
     "Sample only; not a full extraction of OPIEST's 220+ items.",
     "Quick Formula labels are variants/unlocks, not item identities.",
-    "OPIEST values remain external claims until reconciled."
+    "OPIEST values remain external claims until reconciled.",
+    "Farmland and Woodland placement-cap schedules were completed from later RV progression references on 2026-12-04; Well and Mine caps remain unstated in the current canonical facility specification."
   ]
 }
