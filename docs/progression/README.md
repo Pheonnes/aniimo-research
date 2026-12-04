@@ -45,3 +45,5 @@ The December 3 main-story gate reconciliation records the current official Novem
 ## Notion migration reconciliation — 2026-12-03
 
 - [Full-Lifecycle Research Architecture migration audit](full-lifecycle-architecture-notion-migration-audit-2026-12-03.md): official November 26 progression gates are already represented here; the larger Notion page remains partially migrated pending section-level reconciliation.
+
+- [Season 1 closure official-notice impact audit — 2026-12-03](../version-history/season-1-closure-official-notice-impact-audit-2026-12-03.md) — maps the official notice's 25 transition items, regional deadlines, Egg Heist rank settlement and carryover rules; item-level joins and live-client verification remain open.
