@@ -100,3 +100,13 @@ The [Aniimo form identity crosswalk](../../../data/homeland/work-abilities/aniim
 | Ambiguous | 0 |
 
 The 150 suffix-normalized matches are explicit candidates, not independently verified identity claims. The 54 unmatched profiles remain in the crosswalk with null form IDs. This prevents missing forms from disappearing or being assigned invented IDs.
+
+
+### Official Wiki species-index joins
+
+The identity crosswalk also joins the 261 unique species-form profiles against the 130-row Official Wiki index:
+- 235 profiles have one unique species-name match.
+- 24 profiles have duplicate-name candidates in the Official Wiki index; all candidate entry IDs are retained and no single entry is selected.
+- 2 names, Fennelun and Soleon, are not present in the current index.
+
+These are species-level joins only. They do not prove a specific form-level identity or resolve the 54 profiles outside the 225-form catalogue.
