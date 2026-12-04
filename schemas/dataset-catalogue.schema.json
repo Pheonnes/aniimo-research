@@ -118,7 +118,8 @@
           "provenance_status",
           "downstream_consumers",
           "downstream_consumers_status",
-          "notes"
+          "notes",
+          "schema_validation_mode"
         ],
         "properties": {
           "path": {
@@ -178,6 +179,13 @@
           },
           "notes": {
             "type": "string"
+          },
+          "schema_validation_mode": {
+            "enum": [
+              "document",
+              "records",
+              "not_mapped"
+            ]
           }
         },
         "additionalProperties": true
