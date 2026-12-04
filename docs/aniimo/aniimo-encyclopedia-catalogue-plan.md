@@ -419,3 +419,8 @@ Forty Official Wiki page records are now captured and paired with AniimoVerse pa
 - Paired AniimoVerse comparison: 10/10 identity, element, role and trait agreement; 9/10 base ATK agreement. Blazen differs: Official Wiki ATK 90 vs AniimoVerse Base Magic Attack 100. All 35 named skill descriptions match after normalization. 31 direct power and 31 directly comparable EP-cost values match; four each are not directly comparable.
 - Structured data: [Official Wiki details 041–050](../../../data/aniimo/forms/official-wiki-base-form-details-041-050.json); [cross-source audit 041–050](../../../data/aniimo/forms/cross-source-audit-official-wiki-vs-aniimoverse-041-050.json).
 - The Blazen discrepancy remains unresolved. No live-client verification claimed.
+
+
+## Paired source audit summary — Official Wiki and AniimoVerse entries 001–050 — 2026-12-03
+
+Fifty Official Wiki page records are captured and paired with AniimoVerse pages: 49 Basic Form pages plus Somniwing Prismana Form 030. The structured foundation contains 203 named-skill rows, 253 skill rows including ATK basic attacks, 50 traits and 100 visible Resonance Training rows. Thirty-nine records link to the 225-row multi-form subset; eleven are outside that subset. Cross-source agreement: 50/50 identities, 48/50 element sets, 50/50 roles, 48/50 base ATK values, 50/50 stat-sum checks and 50/50 trait names. 198/203 skill descriptions match after normalization. Six unresolved conflict groups are preserved: Tornado, Verdant Beam, Arc Strike, Rock/Earth element terminology, Hexxin ATK and Blazen ATK. See [aggregate audit JSON](../../../data/aniimo/forms/cross-source-audit-summary-001-050.json) and [aggregate report](../species-forms/cross-source-audit-summary-001-050.md).
