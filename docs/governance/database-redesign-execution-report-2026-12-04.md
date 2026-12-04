@@ -161,3 +161,16 @@ The two current Floot feeds are the RV staffing baseline and RV ability-demand c
 **Verified result:** GitHub Actions run 47333505717 passed all 55 schema validations, the 141 cross-dataset integrity checks, JSON parsing and Python syntax checks.
 
 DB-O1 now has complete file ownership/catalogue coverage, formal schema coverage, a defined runtime-consumer map and automated structural/reference checks. Remaining foundation work moves to deeper field-level provenance, source-authority reconciliation and expanding semantic joins to more domains.
+
+
+## 10. DB-O2 initial identity join — 2026-12-04
+
+Created `data/homeland/work-abilities/aniimo-form-identity-crosswalk.json` to connect Homeland's exact-form work-ability assignments to the Aniimo form catalogue without altering either source dataset.
+
+The 585 assignment rows resolve to 261 unique species-form pairs. The crosswalk records 57 exact matches, 150 suffix-normalized candidates (the source label plus the literal suffix " Form"), 54 unmatched profiles and zero ambiguous matches. Every matched record points to a stable `form_id`; unmatched and ambiguous records retain null IDs. The 150 suffix-normalized candidates are explicitly not claimed as independently verified identities.
+
+The new dataset has a formal schema, is registered in the cross-domain catalogue and Homeland dataset registry, and is linked from the Homeland/work-abilities navigation pages.
+
+**Verified result:** GitHub Actions run 47334273195 passed schema validation for all 56 datasets and 154 integrity checks, including crosswalk assignment totals, status counts and form-ID resolution. The CI run also passed JSON parsing and Python syntax checks.
+
+The crosswalk is an identity-join aid. Its 54 unmatched profiles are not automatically errors: the 225-record form catalogue and 585-row work-ability source have different coverage. These gaps are now visible and preserved for deliberate reconciliation rather than silently discarded.
