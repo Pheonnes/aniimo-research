@@ -367,7 +367,8 @@
     "Perfumery: 2/2 exact species/form/level rows match between AniimoTools and AniimoVerse.",
     "The other nine categories have page-level arithmetic verified and exact-form JSON rosters stored; their row-level AniimoTools joins remain pending.",
     "Artisanship and Ice were toggled unchecked/checked with no additional rows. Hauling was captured with the checkbox enabled and 108 rows visible, but no before/after toggle comparison was performed. The other ten categories have not yet had this filter test.",
-    "AniimoVerse rosters contain 122 distinct species names versus 96 in the 23 November AniimoGuide list: 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. Treat this as an unresolved source-coverage difference, not proof of new or deleted species."
+    "AniimoVerse rosters contain 122 distinct species names versus 96 in the 23 November AniimoGuide list: 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. Treat this as an unresolved source-coverage difference, not proof of new or deleted species.",
+    "The AniimoVerse staffing guide states 261 unique form profiles across 13 abilities. Deduplicating the 585 category assignment rows by species + form yields exactly 261 profiles; the headline count matches."
   ],
   "aggregate_level_counts": {
     "1": 168,
@@ -558,5 +559,16 @@
     "visible_category_form_label": "Rainfall Form",
     "linked_detail_path": "/aniilog/jabster/rainstorm-form",
     "status": "VISIBLE_LABEL_AND_LINK_SLUG_DIFFER; preserve visible label, investigate slug"
+  },
+  "unique_species_form_profile_count": 261,
+  "unique_species_name_count": 122,
+  "consolidated_assignment_catalogue_path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
+  "aniimoverse_staffing_guide_profile_count_check": {
+    "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+    "source_updated": "2026-11-14",
+    "guide_claimed_unique_form_profiles": 261,
+    "deduplicated_species_form_pairs_from_13_category_rows": 261,
+    "matches": true,
+    "status": "HEADLINE_COUNT_MATCHES"
   }
 }
