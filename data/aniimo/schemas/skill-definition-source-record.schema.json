@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Skill Definition Source-List Record",
+  "type": "object",
+  "required": [
+    "skill_id",
+    "name",
+    "skill_class",
+    "learner_count_reported",
+    "description_excerpt",
+    "description_status",
+    "source_page",
+    "evidence_class",
+    "verification_status"
+  ],
+  "properties": {
+    "skill_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "skill_class": {
+      "enum": [
+        "Combat",
+        "Ultimate",
+        "Innate"
+      ]
+    },
+    "learner_count_reported": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "description_excerpt": {
+      "type": "string"
+    },
+    "description_status": {
+      "enum": [
+        "TRUNCATED",
+        "AS_DISPLAYED"
+      ]
+    },
+    "source_page": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_page_number": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "evidence_class": {
+      "const": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION"
+    },
+    "verification_status": {
+      "const": "NOT_INDEPENDENTLY_VERIFIED"
+    }
+  },
+  "additionalProperties": false
+}
