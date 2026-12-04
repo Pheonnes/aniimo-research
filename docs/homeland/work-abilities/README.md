@@ -67,9 +67,11 @@ The ability rosters below are the input to staffing decisions, not the answer by
 - [Controlled staffing test system](controlled-staffing-test-system-2026-12-03.md) — repeatable protocol, evidence gates, raw-run metrics and recommendation rules.
 - [Raw trial template — JSON](../../../data/homeland/worker-suitability/raw-trial-template-2026-12-03.json) — reusable blank record for each immutable live-client run.
 - [RV2 controlled staffing test](rv2-controlled-staffing-test-2026-12-03.md) — pre-registered Wheatmeal, Growth Bud, Wheat and Potato tests; candidate pools and live-client validation requirements.
-- [Worker suitability and production staffing by RV — 2 to 22](worker-suitability-and-production-staffing-2026-12-03.md) — hauling-first priority, efficiency and personality math, per-station best pick, per-RV slot budget and phase plan.
+- [Calculated RV staffing baseline — 2026-12-04](calculated-rv-staffing-baseline-2026-12-04.md) — E4 capacity arithmetic for all RV2–22, recipe-driven RV2 Wheatmeal/Growth Bud calculations, current source conflicts and the corrected marginal-hauling method.
+- [Calculated RV staffing baseline — JSON](../../../data/homeland/worker-suitability/calculated-rv-staffing-baseline-2026-12-04.json) — machine-readable 21-level capacity table and worked recipe calculations.
+- [Worker suitability and production staffing by RV — 2 to 22](worker-suitability-and-production-staffing-2026-12-03.md) — historical source-derived roster, efficiency and personality math, station coverage and phase plan. Its fixed hauling targets are legacy heuristics, not recommendations.
 - [Worker suitability model — JSON](../../../data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json) — efficiency matrices, personality map, assignment rules, ability rosters by level, hauling overlap counts.
-- [Per-RV production staffing plan — JSON](../../../data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json) — 21 RV rows with capacity, production slots, field plot caps, hauling target and station lists.
+- [Per-RV production staffing plan — JSON](../../../data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json) — 21 RV rows with capacity, production slots, field plot caps, legacy hauling heuristic and station lists.
 
 ## Fire evidence provenance
 
@@ -81,4 +83,4 @@ The ability rosters below are the input to staffing decisions, not the answer by
 - The AniimoTools guide's 21 level-specific Fire assignments match the corresponding AniimoVerse species/level records; 13 additional regional-form rows are enumerated only by AniimoVerse.
 - Live-client verification remains open.
 
-Last updated: 2026-12-03.
+Last updated: 2026-12-04.
