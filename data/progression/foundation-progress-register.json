@@ -98,6 +98,10 @@
       "id": "F04",
       "name": "Player Progression",
       "status": "research_in_progress",
+      "known_metrics": {
+        "main_story_reward_quests_transcribed": 23,
+        "main_story_reward_row_sum_completed": true
+      },
       "known_gaps": [
         "Exact post-patch levels for 14 Whisperwake Pathfinders",
         "Safari level 41–54 thresholds and compensation",
