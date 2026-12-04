@@ -2,7 +2,8 @@
 
 **Research status:** preliminary public-source reconciliation; not yet live-client verified  
 **Research date:** 2026-12-03  
-**Data build cited by newer sources:** 1.1.3846247 (AniimoGuide / AniimoPlay, October–November 2026)
+**Data build cited by newer sources:** 1.1.3846247 (AniimoGuide / AniimoPlay, October–November 2026)  
+**Dataset scope:** 23 region-form assignments; 22 from the November AniimoGuide snapshot plus one older-source Pawney record retained as disputed. The 18 Prismana Flow entries are not yet expanded here.
 
 ## Executive findings
 
