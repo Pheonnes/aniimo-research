@@ -7,9 +7,9 @@
 
 ## Directory census
 
-TinyFish inspected the AniimoVerse work-abilities directory and confirmed all **13 categories** on one page (page 1 of 1). Each category page was then inspected separately. The category pages show **585 matching exact species-form rows in total** across the 13 categories.
+TinyFish inspected the AniimoVerse work-abilities directory and confirmed all **13 categories** on one page (page 1 of 1). Each category page was then inspected separately. The 13 category pages contain **585 species-form ability assignments**.
 
-This 585 is a sum of category-specific worker records, not a unique species count. A single Aniimo species/form can occur in multiple work-ability categories.
+A single species-form can appear in multiple abilities, so 585 is not the unique form count. Deduplicating the 585 assignments by exact species + form yields **261 unique form profiles** across **122 distinct species names**. The AniimoVerse staffing guide, updated 14 November 2026, independently states that its 13 abilities cover 261 form profiles; the counts match exactly. This is a strong internal source-consistency check, not live-client verification.
 
 ## Category totals and level badges
 
