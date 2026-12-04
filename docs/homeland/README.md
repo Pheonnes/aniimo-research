@@ -50,6 +50,9 @@ A question-first entry point for the Homeland knowledge base. This page is delib
 
 Counts are snapshot values, not proof that every field is complete or independently verified. See [data model](data-model.md) for exact count semantics and known boundaries.
 
+## External references and comparisons
+- [OPIEST calculator integration register](external-sources/opiest-calculator-integration-register-2026-12-04.md) — versioned external claims, facility/worker references, RV20 benchmark, v6.5 optimizer changes and reconciliation queue.
+
 ## Catalogue and research
 - [All production catalogues, facility groups, progression and audits](catalogue-index.md)
 - [Facility documentation index](facilities/README.md)
