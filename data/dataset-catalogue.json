@@ -112,9 +112,14 @@
       "derived_relationships_with_source_lineage": 2
     },
     "provenance_audit_status_counts": {
-      "not_audited": 53,
+      "not_audited": 44,
+      "record_level_required_fields_verified": 3,
       "metadata_scope_only": 1,
-      "field_level_provenance_encoded_audit_pending": 1,
+      "facility_source_paths_and_field_status_verified_field_specific_paths_pending": 1,
+      "formula_and_edge_source_paths_verified_item_identity_lineage_pending": 1,
+      "file_level_source_metadata_verified_row_level_lineage_pending": 3,
+      "derived_inputs_and_method_declared_source_lineage_audit_pending": 1,
+      "record_level_source_fields_verified": 1,
       "source_lineage_declared_audit_pending": 2
     }
   },
@@ -285,7 +290,7 @@
       "schema_validation_mode": "records",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "record_level_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "record_level_required_fields_verified"
     },
     {
       "path": "data/aniimo/forms/official-wiki-base-form-details-001-010.json",
@@ -475,7 +480,7 @@
       "schema_validation_mode": "records",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "record_level_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "record_level_required_fields_verified"
     },
     {
       "path": "data/aniimo/traits/trait-definitions-72.json",
@@ -497,7 +502,7 @@
       "schema_validation_mode": "records",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "record_level_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "record_level_required_fields_verified"
     },
     {
       "path": "data/dataset-catalogue.json",
@@ -630,7 +635,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "field_level_source_provenance",
-      "provenance_audit_status": "field_level_provenance_encoded_audit_pending"
+      "provenance_audit_status": "facility_source_paths_and_field_status_verified_field_specific_paths_pending"
     },
     {
       "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
@@ -653,7 +658,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "record_and_edge_level_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "formula_and_edge_source_paths_verified_item_identity_lineage_pending"
     },
     {
       "path": "data/homeland/resources/resource-production-source-catalogue.json",
@@ -696,7 +701,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "file_and_record_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "file_level_source_metadata_verified_row_level_lineage_pending"
     },
     {
       "path": "data/homeland/work-abilities/all-assignments-585-2026-12-03.json",
@@ -718,7 +723,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "file_level_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "file_level_source_metadata_verified_row_level_lineage_pending"
     },
     {
       "path": "data/homeland/work-abilities/artisanship-1101-2026-12-03.json",
@@ -1033,7 +1038,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "live_runtime_feed",
       "provenance_granularity": "derived_inputs_and_method",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending"
     },
     {
       "path": "data/homeland/worker-suitability/controlled-test-register-2026-12-03.json",
@@ -1201,7 +1206,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "file_level_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "file_level_source_metadata_verified_row_level_lineage_pending"
     },
     {
       "path": "data/research-monitor/sources.json",
@@ -1264,7 +1269,7 @@
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed",
       "provenance_granularity": "file_and_record_source_provenance",
-      "provenance_audit_status": "not_audited"
+      "provenance_audit_status": "record_level_source_fields_verified"
     },
     {
       "path": "data/version-history/season-1-closure-impact-2026-12-03.json",
