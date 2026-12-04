@@ -126,8 +126,16 @@ Run JSON/schema validation, ID uniqueness, foreign-key/reference integrity, dupl
 - Do not treat a derived calculation as evidence that its input values are correct.
 - Do not expose provisional calculations as verified recommendations.
 
-## 9. Immediate next action
+## 9. Current execution status and immediate next action
 
-Start DB-O1 with a complete machine-readable inventory of the existing GitHub data files and schemas. Produce a dataset registry that identifies each file's canonical role, owner, primary key, schema coverage, record count, provenance coverage, downstream consumers and migration action. This inventory must be read-only and must not alter source datasets.
+### DB-O1 — Inventory and ownership
 
-**Acceptance:** every structured data file has one declared purpose and owner; every dataset has a known schema/validation state; overlapping datasets are identified without destructive merging; and the next ID/relationship work can be planned from actual fields rather than assumptions.
+**Status: directory-level ownership and path inventory established; dataset-level metadata catalog still incomplete.** The current file-by-file placement inventory covers 317 GitHub files and 182 Dropbox files. The [structured-data directory guide](../../data/README.md) routes each data domain, and the [schema catalogue](../../schemas/README.md) identifies current and legacy schema locations. The Homeland-specific [dataset registry](../../data/homeland/dataset-registry.json) defines eleven domain datasets and their update contracts.
+
+Remaining DB-O1 work is to build a cross-domain dataset register with per-file primary collection/key, schema mapping, record count, provenance coverage, validation state and downstream consumers. Do not mark a dataset schema-validated merely because a schema file exists.
+
+### Immediate next action — DB-O2 facility and entity relationships
+
+Begin with the Homeland facility specification layer because it is a shared join point for recipes, RV unlocks, work abilities, staffing, utilities and logistics. Keep the existing 29-facility navigation registry lightweight; add a separate canonical specification dataset with field-level source provenance and explicit unknowns. Then continue the cross-domain ID/relationship audit.
+
+**Acceptance:** each facility ID joins to a source-backed specification or an explicit field-level unknown; recipe, RV and worker datasets join by stable IDs; no source facts are duplicated or silently inferred.
