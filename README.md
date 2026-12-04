@@ -10,13 +10,15 @@ A version-scoped, source-aware reference system for the currently playable game.
 - [Research and documentation protocol](docs/governance/master-research-documentation-knowledge-management-protocol.md) — source handling and change control.
 
 ## Primary reference areas
+- [Structured data directory](data/README.md) — canonical data ownership by domain.
+- [Schema catalogue](schemas/README.md) — schema locations and validation boundaries.
 - [Aniimo Encyclopedia](docs/aniimo/README.md)
-- [Combat](docs/combat/combat-foundations-team-optimization.md)
+- [Combat](docs/combat/README.md)
 - [Player progression](docs/progression/README.md)
 - [Homeland](docs/homeland/README.md)
 - [Items and economy](docs/items-economy/held-items/README.md)
 - [Systems and weather](docs/systems/README.md)
-- [Version history](docs/version-history/2026-12-02-season-transition-and-hotfix.md)
+- [Version history](docs/version-history/README.md)
 
 ## Homeland optimization references
 - [Facility catalogue](docs/homeland/facilities/README.md)
