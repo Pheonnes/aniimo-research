@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101820"><title>Aniimo Optimization Companion</title>
+<style>
+:root{color-scheme:dark;--bg:#0d141b;--panel:#17232d;--panel2:#1d2c38;--text:#edf4f7;--muted:#a9bbc5;--line:#344754;--accent:#8bd3c7;--warn:#f4c879}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#101d27,#0b1117 65%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:26px max(18px,calc((100vw - 1100px)/2));border-bottom:1px solid var(--line);background:#111d26}
+h1{font-size:clamp(25px,5vw,38px);margin:0 0 5px}h2{font-size:19px;margin:0 0 14px}h3{font-size:15px;margin:0 0 8px;color:var(--accent)}
+p{margin:5px 0;color:var(--muted)}main{max-width:1100px;margin:auto;padding:20px 16px 60px}
+.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+select,input{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font:inherit}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:13px}.card{background:linear-gradient(145deg,var(--panel),#131e27);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}.span3{grid-column:span 3}.span4{grid-column:span 4}.span6{grid-column:span 6}.span8{grid-column:span 8}.span12{grid-column:span 12}
+.metric{font-size:30px;font-weight:750;letter-spacing:-1px}.sub{font-size:12px;color:var(--muted)}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:600}
+.pill{display:inline-block;padding:3px 8px;border-radius:20px;background:#263b45;color:var(--accent);font-size:11px}.warning{border-left:3px solid var(--warn);padding:10px 12px;background:#30291d;border-radius:7px;color:#f7e3b9;font-size:13px}
+a{color:var(--accent)}.calc{display:grid;grid-template-columns:1fr 1fr;gap:10px}.calc label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}.calc input{width:100%}.result{font-size:21px;font-weight:700;margin-top:8px}
+@media(max-width:720px){.span3,.span4,.span6,.span8{grid-column:span 12}.metric{font-size:26px}.calc{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<header><h1>Aniimo Optimization Companion</h1><p>Progression-aware production, staffing and resource planning</p></header>
+<main>
+<div class="toolbar"><label for="rv">Current Research Village</label><select id="rv"></select><span class="pill">Research build snapshot · 2026-12-04</span></div>
+<section class="grid">
+<div class="card span3"><h3>Aniimo capacity</h3><div class="metric" id="capacity">—</div><div class="sub">Maximum available workers</div></div>
+<div class="card span3"><h3>Workshop slots</h3><div class="metric" id="slots">—</div><div class="sub">If every unlocked station is staffed</div></div>
+<div class="card span3"><h3>Residual capacity</h3><div class="metric" id="residual">—</div><div class="sub">Before fields, hauling and utilities</div></div>
+<div class="card span3"><h3>Staffing pressure</h3><div class="metric" id="pressure">—</div><div class="sub">Workshop slots ÷ capacity</div></div>
+<div class="card span8"><h2>Workshop ability demand</h2><p>Counts are unlocked station posts, not a recommended worker roster.</p><div id="abilities"></div></div>
+<div class="card span4"><h2>Progression checkpoints</h2><div id="checkpoint"></div></div>
+<div class="card span6"><h2>Wheatmeal supply calculator</h2><p>Carousel Mill Lv1 · 50 Wheat → 1 Wheatmeal</p><div class="calc"><div><label>Target batches</label><input id="wheatBatches" type="number" min="1" value="1"></div><div><label>Plots growing Wheat</label><input id="wheatPlots" type="number" min="1" value="1"></div></div><div class="result" id="wheatResult"></div><p class="sub">Uses 5 Wheat per 4-minute growth cycle; excludes handling and tending.</p></div>
+<div class="card span6"><h2>Growth Bud supply calculator</h2><p>Dance Pad Polisher Lv1 · 23 Potato → 3 Growth Bud</p><div class="calc"><div><label>Target batches</label><input id="budBatches" type="number" min="1" value="1"></div><div><label>Plots growing Potato</label><input id="potatoPlots" type="number" min="1" value="1"></div><div><label>Lightning worker level</label><select id="lightning"><option>1</option><option>2</option><option>3</option><option>4</option></select></div></div><div class="result" id="budResult"></div><p class="sub">Standard Potato: 2 per 10m40s. Processing estimate excludes food penalties and player assistance.</p></div>
+<div class="card span12"><div class="warning"><strong>Model status:</strong> This MVP displays source-derived calculations, not verified personalized recommendations. Wheatmeal's recorded timer conflicts with its reported gross/hour. Current Farmland tending formulas may be affected by the rain-watering update. These uncertainties are deliberately visible.</div><p style="margin-top:12px">Research: <a href="https://github.com/Pheonnes/aniimo-research/tree/main/data/homeland">data catalogue</a> · <a href="https://github.com/Pheonnes/aniimo-research/tree/main/docs/homeland">documentation</a> · <a href="https://github.com/Pheonnes/aniimo-research/blob/main/docs/homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md">staffing model</a></p></div>
+</section></main>
+<script>
+const base='../data/homeland/worker-suitability/';
+let baseline,crosswalk;
+async function init(){try{[baseline,crosswalk]=await Promise.all([fetch(base+'calculated-rv-staffing-baseline-2026-12-04.json').then(r=>r.json()),fetch(base+'rv-ability-demand-crosswalk-2026-12-04.json').then(r=>r.json())]);const sel=document.querySelector('#rv');crosswalk.rv_rows.forEach(x=>{const o=document.createElement('option');o.value=x.rv;o.textContent='RV '+x.rv;sel.append(o)});sel.value='2';sel.addEventListener('change',render);['wheatBatches','wheatPlots','budBatches','potatoPlots','lightning'].forEach(id=>document.getElementById(id).addEventListener('input',calculators));render();calculators()}catch(e){document.querySelector('main').insertAdjacentHTML('afterbegin','<p class="warning">Could not load research data. Open this app through the repository site, not as a local file.</p>')}}
+function render(){const rv=+document.querySelector('#rv').value;const x=crosswalk.rv_rows.find(v=>v.rv===rv);document.querySelector('#capacity').textContent=x.capacity;document.querySelector('#slots').textContent=x.all_staffed_slots;document.querySelector('#residual').textContent=x.residual;document.querySelector('#pressure').textContent=(100*x.all_staffed_slots/x.capacity).toFixed(0)+'%';const entries=Object.entries(x.ability_demand).sort((a,b)=>b[1].station_slots-a[1].station_slots);document.querySelector('#abilities').innerHTML='<table><thead><tr><th>Ability</th><th>Station posts</th><th>Catalogue forms L1–L4</th></tr></thead><tbody>'+entries.map(([a,v])=>'<tr><td>'+a+'</td><td>'+v.station_slots+'</td><td>'+[1,2,3,4].map(n=>v.forms_by_level[n]??'—').join(' / ')+'</td></tr>').join('')+'</tbody></table>';const checkpoints=[2,6,12,17,18,22];document.querySelector('#checkpoint').innerHTML=checkpoints.map(n=>{const z=crosswalk.rv_rows.find(v=>v.rv===n);return '<p><strong>RV '+n+'</strong> · '+z.capacity+' capacity · '+z.all_staffed_slots+' posts</p>'}).join('')}
+function calculators(){const wb=Math.max(1,+wheatBatches.value||1),wp=Math.max(1,+wheatPlots.value||1);const wheatCycles=wb*10;const wheatMin=Math.ceil(wheatCycles/wp)*4;wheatResult.textContent=wb*50+' Wheat · ~'+wheatMin+' min growth';const bb=Math.max(1,+budBatches.value||1),pp=Math.max(1,+potatoPlots.value||1),lv=+lightning.value;const cycles=Math.ceil(bb*23/2);const cropMin=Math.ceil(cycles/pp)*(640/60);const procMin=bb*1200/([60,90,120,150][lv-1]);budResult.textContent=bb*23+' Potato · ~'+cropMin.toFixed(1)+' min growth · '+procMin.toFixed(1)+' min processing'}
+init();
+</script></body></html>
