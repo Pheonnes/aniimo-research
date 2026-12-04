@@ -23,3 +23,7 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 - [355 skill definitions](skills/skill-definitions-355.json) — five source-list pages, unique skill names and reported learner counts; 273 descriptions are truncated excerpts.
 - [72 trait definitions](traits/trait-definitions-72.json) — all listed trait names and reported user counts; 56 descriptions are truncated excerpts; 44 shared / 28 exclusive remains a source-level aggregate.
 - [Skill source-record schema](schemas/skill-definition-source-record.schema.json) and [trait source-record schema](schemas/trait-definition-source-record.schema.json).
+
+- [Official Wiki index rows](roster/official-wiki-index-entries-2026-12-03.json) — 130 rendered number/name rows with duplicate-number/name flags.
+- [Source census reconciliation](roster/source-census-reconciliation-2026-12-03.json) — preserves the 130/120/91 Official Wiki index counts, AniimoPlay 265 vs 261 discrepancy, and AniimoVerse 124/277 plus four additional discovery matches.
+- [Official Wiki index entry schema](schemas/official-wiki-index-entry.schema.json).
