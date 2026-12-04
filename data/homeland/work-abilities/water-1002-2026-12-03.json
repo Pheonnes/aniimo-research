@@ -1,0 +1,347 @@
+{
+  "record_id": "HWA-WATER-2026-12-03",
+  "ability": "Water",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/water-1002",
+    "captured_at": "2026-12-03",
+    "tinyfish_run_id": "49039d47-3573-4454-a0cf-6034436d27fc",
+    "capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 60,
+  "unique_species_count": 38,
+  "level_counts": {
+    "1": 15,
+    "2": 16,
+    "3": 23,
+    "4": 6
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Gachapus",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Glacy",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Jeburst",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Panpanta",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Sherro",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Dewlop",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Dewlop",
+      "form": "Waterfall Form",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Dewple",
+      "form": "Waterfall Form",
+      "level": 3
+    },
+    {
+      "species": "Erlath",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Gachapus",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Flowerfield",
+      "level": 3
+    },
+    {
+      "species": "Glacy",
+      "form": "Snowfield",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Jeburst",
+      "form": "Tempest Form",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Popapus",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Scrubbit",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Scrubbit",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Thunderstorm",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Thornblade",
+      "form": "Prismana",
+      "level": 3
+    },
+    {
+      "species": "Whirlbite",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Coraliz",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Cornet",
+      "form": "Beach Form",
+      "level": 2
+    },
+    {
+      "species": "Crocobask",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Glameep",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Jabster",
+      "form": "Rainfall Form",
+      "level": 2
+    },
+    {
+      "species": "Leafy",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Luminelle",
+      "form": "Rainfall Form",
+      "level": 2
+    },
+    {
+      "species": "Popota",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Popota",
+      "form": "Nighttime",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Flowerfield",
+      "level": 2
+    },
+    {
+      "species": "Pranky",
+      "form": "Snowfield",
+      "level": 2
+    },
+    {
+      "species": "Sheldon",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Stellarys",
+      "form": "Rainfall Form",
+      "level": 2
+    },
+    {
+      "species": "Tromber",
+      "form": "Beach Form",
+      "level": 2
+    },
+    {
+      "species": "Tubster",
+      "form": "Beach Form",
+      "level": 2
+    },
+    {
+      "species": "Bubbeep",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Chirpi",
+      "form": "Beach Form",
+      "level": 1
+    },
+    {
+      "species": "Fahloo",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Jeglid",
+      "form": "Tempest Form",
+      "level": 1
+    },
+    {
+      "species": "Lilipole",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Reefish",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Salabask",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Saws",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Shelly",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Flowerfield",
+      "level": 1
+    },
+    {
+      "species": "Skippy",
+      "form": "Snowfield",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Nighttime",
+      "level": 1
+    }
+  ],
+  "aniimotools_comparison": {
+    "source_url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "page_updated": "2026-11-28",
+    "visible_level_assignments": 44,
+    "level_counts": {
+      "1": 11,
+      "2": 13,
+      "3": 14,
+      "4": 6
+    },
+    "row_level_crosswalk_status": "PENDING",
+    "aniimoverse_minus_aniimotools_visible_rows": 16
+  },
+  "filter_scope_note": "Default visible category-page scope; unavailable-entry checkbox was unchecked where observed, so unavailable forms may be excluded.",
+  "verification": {
+    "extracted_rows": 60,
+    "expected_page_rows": 60,
+    "level_badges_sum": 60,
+    "page_arithmetic_verified": true,
+    "cross_source_row_join": false,
+    "live_client_verified": false,
+    "status": "PAGE_TRANSCRIPTION_AND_ARITHMETIC_VERIFIED; CROSS_SOURCE_ROW_JOIN_PENDING; NOT_CLIENT_VERIFIED"
+  }
+}
