@@ -1,5 +1,8 @@
 # Homeland Facilities
 
+- [Canonical facility specifications](specifications.md) — source-backed mechanics for all 29 facility families.
+- [Structured specification data](../../../data/homeland/facilities/facility-specifications.json) · [Schema](../../../schemas/facility-specifications.schema.json)
+
 **Last updated:** 2026-12-02  
 **Focused audit coverage:** 29 of 29 facility families complete.
 
