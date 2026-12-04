@@ -1,0 +1,740 @@
+{
+  "catalogue_id": "ANI-001-TRAIT-DEFINITIONS-72",
+  "title": "Aniimo Trait Definition Catalogue — 72 source-list records",
+  "source": "https://www.aniimoverse.com/traits",
+  "retrieved_date": "2026-12-03",
+  "scope": "All 72 listed trait definitions. The source reports 44 shared and 28 exclusive traits; per-record shared/exclusive assignment and learner associations are not present in the list extraction.",
+  "reported_totals": {
+    "all": 72,
+    "shared": 44,
+    "exclusive": 28
+  },
+  "counts": {
+    "records": 72,
+    "unique_ids": 72,
+    "truncated_descriptions": 56
+  },
+  "evidence_policy": "Names, reported user counts and exact visible description excerpts are preserved. Ellipses are treated as truncation markers. Do not infer full effect text, exact users, shared/exclusive assignment or form-level trait inheritance.",
+  "records": [
+    {
+      "trait_id": "ANI-TRAIT-air-superiority",
+      "name": "Air Superiority",
+      "user_count_reported": 1,
+      "description_excerpt": "Increases Crit Rate by 20% while flying.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-appeal",
+      "name": "Appeal",
+      "user_count_reported": 3,
+      "description_excerpt": "When entering battle, if the party has an opposite-sex Susuta family member, increases own…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-arc-surge",
+      "name": "Arc Surge",
+      "user_count_reported": 3,
+      "description_excerpt": "Teammates who receive this Aniimo’s skill buff also gain a 12%–21% Lightning boost for 20s…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-band-member",
+      "name": "Band Member",
+      "user_count_reported": 2,
+      "description_excerpt": "When switching Aniimo in battle, restores 20–30 EP to the next Chirpi family member switched…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-battle-fervor",
+      "name": "Battle Fervor",
+      "user_count_reported": 2,
+      "description_excerpt": "Defeating a target grants 1 stack of Battlelust, increasing damage by 25% for 20s. Stacks up…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-biting-wind",
+      "name": "Biting Wind",
+      "user_count_reported": 3,
+      "description_excerpt": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-blazing-flames",
+      "name": "Blazing Flames",
+      "user_count_reported": 2,
+      "description_excerpt": "Skills inflict [Fire Debuff] on the target. [Trick Fire Ring] applies 4 stacks, and [Fire Orb]…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-bloodthirst",
+      "name": "Bloodthirst",
+      "user_count_reported": 2,
+      "description_excerpt": "For every 1% HP lost, increases damage by 0.8%, up to 48%.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-bloom-cluster",
+      "name": "Bloom Cluster",
+      "user_count_reported": 1,
+      "description_excerpt": "When casting Whirling Blossom Rain or landing the final hit of a basic attack, all Irisalis…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-bubble",
+      "name": "Bubble",
+      "user_count_reported": 2,
+      "description_excerpt": "Every 12s, enters Bathing. The next skill cast creates a puddle.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-bubble-energy",
+      "name": "Bubble Energy",
+      "user_count_reported": 2,
+      "description_excerpt": "After entering battle, restores 1 [Bubble Energy] every 4s, and restores 3 [Bubble Energy]…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-bubble-gachapon",
+      "name": "Bubble Gachapon",
+      "user_count_reported": 2,
+      "description_excerpt": "Each basic attack triggers the [Gacha] once, randomly firing an orange, purple, blue, or gold…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-coral-cluster-reef",
+      "name": "Coral Cluster Reef",
+      "user_count_reported": 2,
+      "description_excerpt": "When entering battle, restores 4–6 EP for each Earth-type Aniimo on the team. Cooldown: 15s…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-counter-strike",
+      "name": "Counter Strike",
+      "user_count_reported": 3,
+      "description_excerpt": "After being attacked, increases BREAK efficiency by 25% for 10s.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-counting-sheep",
+      "name": "Counting Sheep",
+      "user_count_reported": 1,
+      "description_excerpt": "Every 10s, the next skill applies 1 stack of [Drowsiness] to the target. At 3 stacks, the…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-dangerous-fragrance",
+      "name": "Dangerous Fragrance",
+      "user_count_reported": 2,
+      "description_excerpt": "When deals damage to a target, reduces the target’s Dark Resistance by 12%–21% for 20s. Gains…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-dewtide-surge",
+      "name": "Dewtide Surge",
+      "user_count_reported": 2,
+      "description_excerpt": "When a Water-type Aniimo on the team deals damage to a target with at least 10 stacks of Water…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-disco-aniimo",
+      "name": "Disco Aniimo",
+      "user_count_reported": 2,
+      "description_excerpt": "While on Turf, Damage Amp increases by 30%. After entering battle, each skill hit grants 1…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-earth-affinity",
+      "name": "Earth Affinity",
+      "user_count_reported": 3,
+      "description_excerpt": "While in [Tunneling] state, can cast skills and deal 20% extra BREAK damage.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-elastic-potential",
+      "name": "Elastic Potential",
+      "user_count_reported": 1,
+      "description_excerpt": "Upon entering combat, Hoptail gains 1 stack of [Elasticity] each time it lands a tail attack…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-electro-stash",
+      "name": "Electro Stash",
+      "user_count_reported": 1,
+      "description_excerpt": "Restores 4 EP when a skill lands a critical hit.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-energized",
+      "name": "Energized",
+      "user_count_reported": 1,
+      "description_excerpt": "For every 1,000 max HP, increases BREAK damage by 2%.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-energy-full",
+      "name": "Energy Full",
+      "user_count_reported": 1,
+      "description_excerpt": "Increases max EP by 10.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-flutter-heal",
+      "name": "Flutter Heal",
+      "user_count_reported": 2,
+      "description_excerpt": "When entering battle as the active Aniimo, increases healing by 20%. If off field, appears as…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-frostbite-sunder",
+      "name": "Frostbite Sunder",
+      "user_count_reported": 1,
+      "description_excerpt": "Basic attacks apply [Ice Debuff]. Deals 35% extra BREAK to targets with more than 5 stacks of…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-full-energy",
+      "name": "Full Energy",
+      "user_count_reported": 1,
+      "description_excerpt": "After using 8 basic attacks in battle, Inferlupa enters Full Energy, enhancing its next skill…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-grand-sorcerer",
+      "name": "Grand Sorcerer",
+      "user_count_reported": 2,
+      "description_excerpt": "For 5s after using a skill, basic attack hits deal additional damage equal to 6 Might.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-guardbreak-resonance",
+      "name": "Guardbreak Resonance",
+      "user_count_reported": 2,
+      "description_excerpt": "Increases BREAK by 0–120. Gains 1 per 5 P.DEF.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-hard-winter",
+      "name": "Hard Winter",
+      "user_count_reported": 2,
+      "description_excerpt": "After casting 3 skills, enhances the next skill used during Icebreaker and adds an extra…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-heart-spike",
+      "name": "Heart Spike",
+      "user_count_reported": 1,
+      "description_excerpt": "Landing a CRIT grants 1 stack of [Shadow]. Accumulating 8 stacks of [Shadow] turns the next…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-honeydew-hauling",
+      "name": "Honeydew Hauling",
+      "user_count_reported": 2,
+      "description_excerpt": "Hitting a target with a skill generates Honeydew that only the caster can pick up. Picking it…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-judgment-storm",
+      "name": "Judgment Storm",
+      "user_count_reported": 2,
+      "description_excerpt": "When applies a debuff to a target, Wind damage for the whole team increases by 16%–27% for…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-knuckle-burst",
+      "name": "Knuckle Burst",
+      "user_count_reported": 2,
+      "description_excerpt": "The first time a skill hits a target, gains 1 Strike Points. After charging, the skill’s first…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-lunar-power",
+      "name": "Lunar Power",
+      "user_count_reported": 1,
+      "description_excerpt": "When not attacking with an advantageous element, final damage increases by 30%. Casting a…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-overloaded-engine",
+      "name": "Overloaded Engine",
+      "user_count_reported": 2,
+      "description_excerpt": "Moving and using skills builds [Overload Energy]. When [Overload Energy] is full, the next…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-phantom-opening",
+      "name": "Phantom Opening",
+      "user_count_reported": 1,
+      "description_excerpt": "When a party member deals basic attack damage, gains 1 stack of [Rose Mark], up to 10 stacks…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-potent-erosion",
+      "name": "Potent Erosion",
+      "user_count_reported": 2,
+      "description_excerpt": "When a skill or an Ultimate hits a target, reduces the target’s Earth Resistance by 2%–4% for…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-power-of-fire",
+      "name": "Power of Fire",
+      "user_count_reported": 1,
+      "description_excerpt": "Deals 30% extra damage to targets with more than 5 stacks of Fire Debuff.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-power-of-nature",
+      "name": "Power of Nature",
+      "user_count_reported": 1,
+      "description_excerpt": "While off field, creates a patch of Turf under a teammate after they cast 3 skills.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-power-surge",
+      "name": "Power Surge",
+      "user_count_reported": 1,
+      "description_excerpt": "When casting a skill with less than 20 EP, restores 4–6 EP. Gains 0.40 per 100 REGEN.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-power-sustain",
+      "name": "Power Sustain",
+      "user_count_reported": 2,
+      "description_excerpt": "After skills land 6 critical hits, becomes [Overcharged], immediately gaining a shield equal…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-prank",
+      "name": "Prank",
+      "user_count_reported": 1,
+      "description_excerpt": "Every 18s, the next skill applies [Curse] to enemies hit for 10s. Dark basic attacks restore…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-prank-master",
+      "name": "Prank Master",
+      "user_count_reported": 1,
+      "description_excerpt": "Increases BREAK damage by 2% for every 1,000 max HP. Upon entering battle, summons 1 Hummin to…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-pursuit",
+      "name": "Pursuit",
+      "user_count_reported": 1,
+      "description_excerpt": "When dealing damage to targets in Controlled or Break State, increases an additional 30%…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-pyro-charge",
+      "name": "Pyro Charge",
+      "user_count_reported": 2,
+      "description_excerpt": "After spending a total of 50 EP, gains [Pyro Charge]. Every 2s, applies 1 stack of [Fire…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-queen-s-protection",
+      "name": "Queen’s Protection",
+      "user_count_reported": 1,
+      "description_excerpt": "Royalby restores 4–6 EP when casting a skill. When its own skill damages a target, it restores…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-radiant-charm",
+      "name": "Radiant Charm",
+      "user_count_reported": 1,
+      "description_excerpt": "Increases Water damage by16%–27% for all opposite-sex Aniimo in the party. Gains 1.50% per 100…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-raging-fire",
+      "name": "Raging Fire",
+      "user_count_reported": 2,
+      "description_excerpt": "After using a skill, the next basic attack used within 10s will directly release the final hit…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-raging-rampage",
+      "name": "Raging Rampage",
+      "user_count_reported": 2,
+      "description_excerpt": "Builds [Rage] during battle. Basic attacks grant 2 points, every 10 EP spent on skills grants…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-refracted-feather-array",
+      "name": "Refracted Feather Array",
+      "user_count_reported": 1,
+      "description_excerpt": "When a Basic Attack lands a hit, drops 1 [Refracting Feather] behind the target. The feather…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-reliable-fire-companion",
+      "name": "Reliable Fire Companion",
+      "user_count_reported": 1,
+      "description_excerpt": "When in a party, increases party 15%–18% Fire Elemental Boost. When Energy is above 40, the…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-rock-empowerment",
+      "name": "Rock Empowerment",
+      "user_count_reported": 1,
+      "description_excerpt": "[Rock Piles] created by Bouldus can be destroyed by Waleetle’s [Stone Ball Drift], releasing…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-scorching-flames",
+      "name": "Scorching Flames",
+      "user_count_reported": 3,
+      "description_excerpt": "Increases damage dealt to elementally countered targets by 25%.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-shrouded-in-mist",
+      "name": "Shrouded in Mist",
+      "user_count_reported": 2,
+      "description_excerpt": "Gains 1 stack after being off the field for 5s or casting a basic attack. At 4 stacks, enters…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-solar-grace",
+      "name": "Solar Grace",
+      "user_count_reported": 1,
+      "description_excerpt": "When not attacking with an advantageous element, final damage increases by 30%. Every 4 basic…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-spotlight-moment",
+      "name": "Spotlight Moment",
+      "user_count_reported": 1,
+      "description_excerpt": "The first skill this Aniimo uses within 5s of entering battle does not consume EP. Cooldown…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-stealth",
+      "name": "Stealth",
+      "user_count_reported": 2,
+      "description_excerpt": "Builds Momentum when dealing damage, up to 6 stacks. Momentum gain is doubled while tunneling…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-sugar-overload",
+      "name": "Sugar Overload",
+      "user_count_reported": 1,
+      "description_excerpt": "When Sugartini deals Skill Damage or Ultimate Damage, immediately increases Ice allies’ Skill…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-sugary-sharing",
+      "name": "Sugary Sharing",
+      "user_count_reported": 2,
+      "description_excerpt": "When an Aniimo in the party applies [Ice Debuff], scatters 1 [Sweet Blob] around it. Picking…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-surging-wave",
+      "name": "Surging Wave",
+      "user_count_reported": 2,
+      "description_excerpt": "When a skill deals damage, applies 2 stacks of [Water Debuff]. After moving 40m in total…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-sword-dance",
+      "name": "Sword Dance",
+      "user_count_reported": 2,
+      "description_excerpt": "Each skill used grants 1 stack of [Sword Dance], up to 4 stacks, lasting 15s. Each basic…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-the-more-the-merrier",
+      "name": "The More, the Merrier",
+      "user_count_reported": 2,
+      "description_excerpt": "During battle, each Dark-type Aniimo in the party increases the entire party’s Energy…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-thoughtful-service",
+      "name": "Thoughtful Service",
+      "user_count_reported": 2,
+      "description_excerpt": "The final hit of a Basic Attack marks the target on the farther side with [Sludge]. Hitting…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-thunderbond",
+      "name": "Thunderbond",
+      "user_count_reported": 2,
+      "description_excerpt": "When this Aniimo’s attack hits a target, it gains 1 stack of [Thunderbond]. At 30 stacks, it…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-thundercloud-surge",
+      "name": "Thundercloud Surge",
+      "user_count_reported": 1,
+      "description_excerpt": "Gains Thunderstorm stacks in combat. Each stack increases Basic Attack Speed by 4%, up to 20…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-tidal-heart",
+      "name": "Tidal Heart",
+      "user_count_reported": 3,
+      "description_excerpt": "While in water terrain or after absorbing water, increases Water damage by 20% for 10s.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-tuning",
+      "name": "Tuning",
+      "user_count_reported": 2,
+      "description_excerpt": "Each skill cast grants 1 stack of [Volume], up to 6 stacks. At 6 stacks of [Volume], increases…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-turbo-boost",
+      "name": "Turbo Boost",
+      "user_count_reported": 2,
+      "description_excerpt": "Using a skill or Ultimate grants the caster 1 stack of [Turbo Boost], causing the next Basic…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-victory-concerto",
+      "name": "Victory Concerto",
+      "user_count_reported": 1,
+      "description_excerpt": "While shielded, BREAK efficiency +40%. When triggering BREAK, plays [Concerto], reducing the…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-water-spirit",
+      "name": "Water Spirit",
+      "user_count_reported": 3,
+      "description_excerpt": "While in water terrain, reduces the EP cost of all skills by 16%–24%. Gains 1.60% per 100 REGEN.",
+      "description_status": "AS_DISPLAYED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-windveil-harvest",
+      "name": "Windveil Harvest",
+      "user_count_reported": 2,
+      "description_excerpt": "Each time an ally deals Wind Crit Damage to a target, they recover 1.5 Energy. Can trigger up…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "trait_id": "ANI-TRAIT-withered-wood-rot",
+      "name": "Withered Wood Rot",
+      "user_count_reported": 2,
+      "description_excerpt": "Skill and Ultimate damage dealt to a target reduces its Grass Resistance by 17%–30% for 10s…",
+      "description_status": "TRUNCATED",
+      "source_page": "https://www.aniimoverse.com/traits",
+      "evidence_class": "OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION",
+      "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+    }
+  ]
+}
