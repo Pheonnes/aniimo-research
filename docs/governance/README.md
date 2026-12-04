@@ -4,7 +4,7 @@ Use this folder for project-wide rules and operating records—not game mechanic
 
 ## Start here
 
-- [Database placement audit](database-placement-audit-2026-12-04.md) — current path-by-path filing decisions for GitHub and Dropbox.
+- [Database foundation architecture](database-foundation-architecture-2026-12-04.md) — normative rules for data layers, authority, identifiers, relationships and safe migration.\n- [Database optimization plan](database-foundation-optimization-plan-2026-12-04.md) — active implementation workstreams and acceptance criteria.\n- [Database placement audit](database-placement-audit-2026-12-04.md) — current path-by-path filing decisions for GitHub and Dropbox.
 - [Cross-platform foundation inventory](cross-platform-foundation-inventory-2026-12-04.md) — platform and folder inventory.
 - [Canonical subject map](canonical-subject-map-github-dropbox-2026-12-04.md) — where each major subject is maintained across GitHub and Dropbox.
 - [Database foundation optimization plan](database-foundation-optimization-plan-2026-12-04.md) — target architecture and normalization sequence.
