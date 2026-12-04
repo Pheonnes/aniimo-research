@@ -150,3 +150,14 @@ The first run exposed two stale metadata counts: the cross-domain dataset catalo
 **Verified result:** GitHub Actions run 47333103339 passed schema validation for 55/55 datasets and all 141 cross-dataset integrity checks. JSON parsing and Python syntax checks also passed.
 
 The current pipeline now checks structural schemas and a defined subset of semantic relationships. Remaining DB-O1 work includes field-level provenance coverage, explicit current-versus-planned consumer mappings, broader natural-key uniqueness and relationship coverage for the remaining domains.
+
+
+## 9. DB-O1 consumer and runtime mapping — 2026-12-04
+
+The cross-domain catalogue now declares consumer relationships for all 55 datasets. Every entry also has a `floot_runtime_status` that separates actual runtime use from planned use and non-runtime material. The resulting distribution is: 2 live runtime feeds, 13 planned runtime feeds, 32 reference-only datasets, 5 project-operations datasets and 3 test-capture datasets.
+
+The two current Floot feeds are the RV staffing baseline and RV ability-demand crosswalk. The other 13 planned runtime datasets are not claimed to be connected yet. The catalogue schema now requires the runtime classification and summary counts; the CI schema runner checks that the summary matches the 55 individual entries.
+
+**Verified result:** GitHub Actions run 47333505717 passed all 55 schema validations, the 141 cross-dataset integrity checks, JSON parsing and Python syntax checks.
+
+DB-O1 now has complete file ownership/catalogue coverage, formal schema coverage, a defined runtime-consumer map and automated structural/reference checks. Remaining foundation work moves to deeper field-level provenance, source-authority reconciliation and expanding semantic joins to more domains.
