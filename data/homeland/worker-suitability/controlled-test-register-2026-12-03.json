@@ -1,0 +1,191 @@
+{
+  "record_id": "HWA-STAFFING-CONTROLLED-TEST-REGISTER-2026-12-03",
+  "status": "READY_FOR_CLIENT_DATA",
+  "game_build": null,
+  "methodology_ref": "docs/homeland/work-abilities/controlled-staffing-test-system-2026-12-03.md",
+  "schema_ref": "data/homeland/worker-suitability/controlled-test-schema-2026-12-03.json",
+  "final_coverage_target": {
+    "rv_min": 2,
+    "rv_max": 22,
+    "all_levels_required": true,
+    "rv1_manual_baseline": true
+  },
+  "checkpoints": [
+    {
+      "checkpoint_id": "RV2-BASELINE",
+      "rv": 2,
+      "home_capacity": 8,
+      "status": "NOT_TESTED",
+      "priority": "P0",
+      "rationale": "First automated staffing; tight eight-slot roster and first hauling/workshop trade-offs.",
+      "recipe_tests": [],
+      "open_questions": [
+        "Which recipes are active and supplied in this RV?",
+        "What exact Ability Distribution/recipe step is selected in the client?",
+        "Which exact form and work level performs the target job most reliably?",
+        "Does a multi-suitability worker switch tasks, and under what conditions?",
+        "What is the marginal benefit and opportunity cost of each additional hauler?"
+      ]
+    },
+    {
+      "checkpoint_id": "RV6-BASELINE",
+      "rv": 6,
+      "home_capacity": 20,
+      "status": "NOT_TESTED",
+      "priority": "P0",
+      "rationale": "Early facility breadth and dispatch/plant research create competing capacity demands.",
+      "recipe_tests": [],
+      "open_questions": [
+        "Which recipes are active and supplied in this RV?",
+        "What exact Ability Distribution/recipe step is selected in the client?",
+        "Which exact form and work level performs the target job most reliably?",
+        "Does a multi-suitability worker switch tasks, and under what conditions?",
+        "What is the marginal benefit and opportunity cost of each additional hauler?"
+      ]
+    },
+    {
+      "checkpoint_id": "RV12-BASELINE",
+      "rv": 12,
+      "home_capacity": 32,
+      "status": "NOT_TESTED",
+      "priority": "P0",
+      "rationale": "Power module and Electric mode create a staffed-versus-powered comparison.",
+      "recipe_tests": [],
+      "open_questions": [
+        "Which recipes are active and supplied in this RV?",
+        "What exact Ability Distribution/recipe step is selected in the client?",
+        "Which exact form and work level performs the target job most reliably?",
+        "Does a multi-suitability worker switch tasks, and under what conditions?",
+        "What is the marginal benefit and opportunity cost of each additional hauler?"
+      ]
+    },
+    {
+      "checkpoint_id": "RV17-BASELINE",
+      "rv": 17,
+      "home_capacity": 42,
+      "status": "NOT_TESTED",
+      "priority": "P0",
+      "rationale": "Mature roster with expanded workshop and leisure demands.",
+      "recipe_tests": [],
+      "open_questions": [
+        "Which recipes are active and supplied in this RV?",
+        "What exact Ability Distribution/recipe step is selected in the client?",
+        "Which exact form and work level performs the target job most reliably?",
+        "Does a multi-suitability worker switch tasks, and under what conditions?",
+        "What is the marginal benefit and opportunity cost of each additional hauler?"
+      ]
+    },
+    {
+      "checkpoint_id": "RV18-BASELINE",
+      "rv": 18,
+      "home_capacity": 43,
+      "status": "NOT_TESTED",
+      "priority": "P0",
+      "rationale": "Paired comparison with RV17 isolates marginal facility/post and capacity changes.",
+      "recipe_tests": [],
+      "open_questions": [
+        "Which recipes are active and supplied in this RV?",
+        "What exact Ability Distribution/recipe step is selected in the client?",
+        "Which exact form and work level performs the target job most reliably?",
+        "Does a multi-suitability worker switch tasks, and under what conditions?",
+        "What is the marginal benefit and opportunity cost of each additional hauler?"
+      ]
+    },
+    {
+      "checkpoint_id": "RV22-BASELINE",
+      "rv": 22,
+      "home_capacity": 47,
+      "status": "NOT_TESTED",
+      "priority": "P0",
+      "rationale": "Current maximum capacity and late-game facility tiers.",
+      "recipe_tests": [],
+      "open_questions": [
+        "Which recipes are active and supplied in this RV?",
+        "What exact Ability Distribution/recipe step is selected in the client?",
+        "Which exact form and work level performs the target job most reliably?",
+        "Does a multi-suitability worker switch tasks, and under what conditions?",
+        "What is the marginal benefit and opportunity cost of each additional hauler?"
+      ]
+    }
+  ],
+  "intermediate_rv_queue": [
+    {
+      "rv": 3,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 4,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 5,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 7,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 8,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 9,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 10,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 11,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 13,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 14,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 15,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 16,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 19,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    },
+    {
+      "rv": 20,
+      "status": "NOT_TESTED",
+      "requirement": "Populate after checkpoint phase changes are measured; all RV2-RV22 require recipe-specific coverage."
+    }
+  ],
+  "recommendations": [],
+  "notes": [
+    "No fabricated test results are included.",
+    "Populate recipe_tests only from exact current-client recipe and facility observations.",
+    "Do not infer recommendations from the candidate suitability census.",
+    "Compare RV18 directly against RV17; RV22 is the current maximum checkpoint.",
+    "User-reported task switching remains a U observation until reproduced in controlled trials."
+  ]
+}
