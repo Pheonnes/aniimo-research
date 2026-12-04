@@ -242,3 +242,12 @@ Last audited: 2026-12-04.
 ## Inventory refresh after redesign work
 
 The machine-readable inventory now covers **355 GitHub files** and **182 Dropbox Research Library files**. The GitHub tree contains 411 entries across 56 directories. The original 324-file inventory was refreshed with 31 redesign additions: two cross-domain identity crosswalks, 26 shared JSON Schemas and three validation scripts. All 31 were classified as KEEP in their current correct locations; the existing relocation candidates remain pending reference-safe migration.
+
+
+## 2026-12-04 live-tree reconciliation — second refresh
+
+A second live-tree comparison found 18 tracked files added since the previous 355-file inventory: three previously unregistered Homeland JSON datasets, three matching JSON Schemas, the new database architecture standard, an external-source navigation page and crosswalk, four external-source/facility coverage audits, and one research-monitor change log.
+
+**Current repository tree:** 373 blob files, 58 directories and 431 total tree entries. The machine-readable placement inventory now includes all 373 GitHub paths and retains the 182-file Dropbox Research Library count. All 18 new paths are classified KEEP in their current locations with an explicit owner, file type and reason. No source records were moved or deleted.
+
+The three newly registered structured datasets bring the cross-domain catalogue to 60 datasets. Their schema mappings are in place; the latest schema-validation run is being followed by integrity and provenance validation. This inventory refresh is about path ownership and file coverage, not a claim that all records are complete or fully source-attributed.
