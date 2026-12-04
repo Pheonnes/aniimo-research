@@ -22,9 +22,9 @@ The `downstream_consumers` field describes functional use cases, not named appli
 | Database governance | 2 |
 | Homeland | 1 |
 | Homeland external sources | 1 |
-| Homeland facilities | 4 |
+| Homeland facilities | 5 |
 | Homeland production | 1 |
-| Homeland resources | 2 |
+| Homeland resources | 1 |
 | Homeland RV progression | 1 |
 | Homeland work abilities | 16 |
 | Homeland staffing | 7 |
