@@ -76,7 +76,9 @@
         "total_files",
         "domains",
         "formal_schema_mappings",
-        "formal_validation_claims"
+        "formal_validation_claims",
+        "floot_runtime_status_counts",
+        "downstream_consumer_declarations"
       ],
       "properties": {
         "total_files": {
@@ -95,6 +97,43 @@
           "minimum": 0
         },
         "formal_validation_claims": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "floot_runtime_status_counts": {
+          "type": "object",
+          "required": [
+            "live_runtime_feed",
+            "planned_runtime_feed",
+            "reference_only",
+            "project_operations_only",
+            "test_capture_only"
+          ],
+          "properties": {
+            "live_runtime_feed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "planned_runtime_feed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "reference_only": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "project_operations_only": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "test_capture_only": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "downstream_consumer_declarations": {
           "type": "integer",
           "minimum": 0
         }
