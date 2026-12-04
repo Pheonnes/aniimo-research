@@ -50,11 +50,11 @@ A source capture is not automatically canonical. An audit does not replace the r
 
 ## Current structural validation
 
-The latest successful GitHub Actions run is [47438016830](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
+The latest successful GitHub Actions run is [47438799948](https://github.com/Pheonnes/aniimo-research/actions/runs/47438016830).
 
 - **60/60** registered datasets passed their declared JSON Schema validation.
-- **706** cross-dataset integrity checks passed.
-- **307** provenance and source-lineage checks passed.
+- **1,880** cross-dataset integrity checks passed.
+- **308** provenance and source-lineage checks passed.
 - JSON parsing and Python syntax checks passed.
 - The 60-dataset catalogue and 16-entry Homeland registry counts match their stored collections.
 - The 373-file placement inventory matches the live repository tree at the latest refresh.
@@ -95,9 +95,9 @@ Current audit-status distribution:
 | Record-level required fields verified | 3 |
 | Metadata scope only | 1 |
 | Facility source paths and field-status labels verified; field-specific paths pending | 1 |
-| File-level source metadata verified; row-level lineage pending | 3 |
+| File-level source metadata verified; row-level lineage pending | 2 |
 | Derived inputs and method declared; source-lineage audit pending | 1 |
-| Record-level source fields verified | 2 |
+| Record-level source fields verified | 3 |
 | Source lineage declared; audit pending | 2 |
 | **Total** | **60** |
 
@@ -108,7 +108,7 @@ Specific remaining lineage work includes:
 - Field-level provenance review across the remaining 47 unaudited datasets.
 - Review of unresolved source identities and conflicting records.
 
-The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. This is a lineage-link milestone, not source-accuracy verification.
+The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. The 585 work-ability assignments also have exact row-level links to the 13 source category captures. These are lineage-link milestones, not source-accuracy verification.
 
 ## Maintenance rules
 
