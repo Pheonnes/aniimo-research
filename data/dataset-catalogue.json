@@ -1001,9 +1001,11 @@
       "schema_path": "schemas/homeland-rv-production-staffing-plan.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Floot staffing planner; RV staffing and facility-slot scenario reference"
+      ],
       "notes": "facility slot plan; not recipe-specific staffing assignment",
-      "downstream_consumers_status": "no_downstream_consumer_applicable",
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed"
     },
@@ -1018,9 +1020,11 @@
       "schema_path": "schemas/homeland-worker-suitability-model.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "source metadata is present in file-level and/or record-level fields; field-by-field provenance coverage not audited",
-      "downstream_consumers": [],
+      "downstream_consumers": [
+        "Staffing calculator; Floot recommendation engine; worker efficiency and multi-ability trade-off reference"
+      ],
       "notes": "efficiency, personality, assignment and multi-ability rules; embedded roster reference",
-      "downstream_consumers_status": "no_downstream_consumer_applicable",
+      "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
       "floot_runtime_status": "planned_runtime_feed"
     },
