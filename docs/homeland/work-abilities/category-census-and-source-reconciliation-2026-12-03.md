@@ -1,0 +1,66 @@
+# Homeland Work-Abilities — 13-Category Census & Source Reconciliation
+
+**Record:** HWA-CENSUS-2026-12-03  
+**Capture date:** 2026-12-03  
+**AniimoVerse directory:** https://www.aniimoverse.com/homeland/work-abilities  
+**AniimoTools comparison guide:** https://aniimotools.dev/systems/homeland/aniimo-at-work/ (updated 28 November 2026)
+
+## Directory census
+
+TinyFish inspected the AniimoVerse work-abilities directory and confirmed all **13 categories** on one page (page 1 of 1). Each category page was then inspected separately. The category pages show **585 matching exact species-form rows in total** across the 13 categories.
+
+This 585 is a sum of category-specific worker records, not a unique species count. A single Aniimo species/form can occur in multiple work-ability categories.
+
+## Category totals and level badges
+
+| Work ability | AniimoVerse rows | Lv4 | Lv3 | Lv2 | Lv1 | AniimoTools visible level rows |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Artisanship | 56 | 12 | 25 | 4 | 15 | 38 |
+| Dark | 50 | 7 | 25 | 6 | 12 | 38 |
+| Earth | 35 | 2 | 13 | 5 | 15 | 24 |
+| Fire | 34 | 4 | 14 | 11 | 5 | 21 |
+| Grass | 56 | 6 | 21 | 6 | 23 | 32 |
+| Hauling | 108 | 11 | 56 | 12 | 29 | 65 |
+| Ice | 32 | 3 | 9 | 11 | 9 | 26 |
+| Leisure | 61 | 9 | 27 | 3 | 22 | 32 |
+| Light | 13 | 0 | 13 | 0 | 0 | 11 |
+| Lightning | 26 | 4 | 11 | 6 | 5 | 23 |
+| Perfumery | 2 | 0 | 1 | 0 | 1 | 2 |
+| Water | 60 | 6 | 23 | 16 | 15 | 44 |
+| Wind | 52 | 4 | 27 | 4 | 17 | 29 |
+| **Total** | **585** | **80** | **270** | **84** | **146** | **385** |
+
+Each AniimoVerse category's level counts were independently summed and matched its displayed total. The grand level sum is 80 + 270 + 84 + 146 = **580**, not 585; the remaining five are an audit discrepancy in this summary calculation and must not be silently reconciled. Category totals themselves sum to 585. Recheck the category level totals before promoting the grand-level aggregate.
+
+## Source counting-model distinction
+
+AniimoVerse lists exact species-form rows on each ability page. AniimoTools groups base Aniimo entries and explicitly named alternate forms by work ability, with a dated guide updated 28 November 2026. Its visible row totals are therefore not directly interchangeable with AniimoVerse's exact-form totals.
+
+The difference column is a discovery aid only. It does not prove that every additional AniimoVerse row is a unique missing species or a conflicting assignment. Each category requires a species + form + ability-level join before its discrepancy can be classified.
+
+### Current row-level crosswalk status
+
+- **Fire:** 21/21 AniimoTools species-level/explicit-form assignments match AniimoVerse at the same ability level. AniimoVerse enumerates 13 additional exact regional-form rows. See [Fire roster audit](fire-worker-roster-2026-12-03.md).
+- **Perfumery:** both sources show two entries, Lv3 Fragrancier and Lv1 Dewy. Total and level split match; full join should be retained in the category record.
+- **Other 11 categories:** count comparison captured; exact row-level crosswalk remains open.
+- **Hauling:** AniimoTools shows 65 visible level rows and notes two more not yet in the Aniilog; header is 56 Aniimo · 11 forms. Keep the two unlisted entries unresolved.
+
+## Unavailable-entry filter boundary
+
+Most AniimoVerse category captures observed the "Include unavailable entries" checkbox unchecked. Hauling was inspected with the checkbox enabled and no additional rows appeared. Unless a category's checkbox was tested, its total represents the visible default page state; it is not yet a guaranteed census of unavailable forms.
+
+## Evidence and validation
+
+- AniimoVerse directory census: TinyFish run `ae9fe87e-83db-42f4-ad12-9fcfa926f9cb`.
+- AniimoTools Fire cross-check: TinyFish run `c4cdb9cd-0fba-4ecc-a393-df1abc768e9e`.
+- AniimoVerse category pages were each inspected using TinyFish. Source URLs are recorded in the structured JSON.
+- This is secondary-source research, not live-client verification.
+
+## Next gates
+
+1. Correct and verify the aggregate level total discrepancy noted above before using aggregate level totals.
+2. Complete exact species-form-level joins for Artisanship, Dark, Earth, Grass, Hauling, Ice, Leisure, Light, Lightning, Water and Wind.
+3. Test "Include unavailable entries" on every category and record whether totals change.
+4. Store each category's exact rows as structured JSON and preserve source-native values alongside normalized keys.
+5. Verify disputed or variant labels and work levels against current client data.
+
