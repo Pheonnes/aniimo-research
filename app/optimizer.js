@@ -91,7 +91,7 @@ export function findDistinctAssignments(roster, requirements, options = {}) {
       return;
     }
     const item = prepared[position];
-    const roleId = String(item.requirement.id ?? item.requirement.ability ?? item.index);
+    const roleId = String(item.requirement.id ?? item.index);
     for (const candidate of item.result) {
       if (used.has(candidate.workerId)) continue;
       used.add(candidate.workerId);
