@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Raw Trial Entry Template",
+  "type": "object",
+  "required": [
+    "record_id",
+    "template_version",
+    "checkpoint",
+    "configuration",
+    "trial",
+    "derived_metrics",
+    "data_quality"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "template_version": {
+      "type": "string"
+    },
+    "checkpoint": {
+      "type": "object"
+    },
+    "configuration": {
+      "type": "object"
+    },
+    "trial": {
+      "type": "object"
+    },
+    "derived_metrics": {
+      "type": "object"
+    },
+    "data_quality": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}
