@@ -86,3 +86,17 @@ The ability rosters below are the input to staffing decisions, not the answer by
 - Live-client verification remains open.
 
 Last updated: 2026-12-04.
+
+
+## Cross-domain identity joins
+
+The [Aniimo form identity crosswalk](../../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json) groups the 585 assignment rows into 261 unique species-form pairs and links them to the 225-record Aniimo form catalogue where possible.
+
+| Match status | Profiles |
+|---|---:|
+| Exact species/form label match | 57 |
+| Suffix-normalized candidate (source label + " Form") | 150 |
+| Unmatched in the current 225-record catalogue | 54 |
+| Ambiguous | 0 |
+
+The 150 suffix-normalized matches are explicit candidates, not independently verified identity claims. The 54 unmatched profiles remain in the crosswalk with null form IDs. This prevents missing forms from disappearing or being assigned invented IDs.
