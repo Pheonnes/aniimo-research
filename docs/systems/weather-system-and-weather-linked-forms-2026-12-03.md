@@ -3,7 +3,7 @@
 **Research status:** preliminary public-source reconciliation; not yet live-client verified  
 **Research date:** 2026-12-03  
 **Data build cited by newer sources:** 1.1.3846247 (AniimoGuide / AniimoPlay, October–November 2026)  
-**Dataset scope:** 23 region-form assignments; 22 from the November AniimoGuide snapshot plus one older-source Pawney record retained as disputed. The 18 Prismana Flow entries are not yet expanded here.
+**Dataset scope:** 23 region-form assignments; 22 from the November AniimoGuide snapshot plus one older-source Pawney record retained as disputed. The 18 Prismana Flow region/form assignments are expanded in the separate `prismana_assignments` array.
 
 ## Executive findings
 
@@ -68,6 +68,34 @@ Aniimo Pocket labels the relevant condition **Wind** and describes the swirl ico
 
 AniimoGuide lists 18 Prismana form entries across 18 regions in its build 1.1.3846247 snapshot. Prismana Flow is not to be merged into Rainy, Thunderstorm, Snowy, or Wind/Storm. AniimoVerse describes a Silver Badge / Ecosystem Intervention unlock at a region's Branch and a Prismana Crystal activation cost, with a stated daily cap. Exact costs, unlock requirements and caps should be revalidated against the current client before being used as operational instructions.
 
+
+## Prismana Flow roster (separate phenomenon)
+
+The November 2026 AniimoGuide snapshot lists 18 Prismana region/form assignments. These are separate from natural weather-gated Rainy, Thunderstorm, Snowy and Storm forms. The region/form pairings below are source-listed; several precise location descriptions are explicitly marked likely/possibly by the source.
+
+| Region | Form | Location note |
+| --- | --- | --- |
+| Nimbus Fields | Turbo Prismana Form | Grassland near the Bloom |
+| The Mistwoods | Hexxin Prismana Form | No precise location note |
+| The Argent Strait | Cornet Prismana Form | White beach (likely) |
+| Blitzwood | Blazen Prismana Form | Under lightning storm (likely) |
+| Sea of Flowers | Thornblade Prismana Form | Collapsed ruins (likely) |
+| Tideblossom Coast | Luminelle Prismana Form | West side |
+| Russet Highlands | Pawney Prismana Form | South side of Rainbow Woods (likely) |
+| Berylline Vale | Ignitis Prismana Form | Forest edge (likely) |
+| Echoback Landing | Panpanta Prismana Form | Distant island (likely) |
+| Beast Fang Ridge | Scorchhowl Prismana Form | Under westernmost giant tree (likely) |
+| Forest of Falling Stars | Stellarys Prismana Form | Under the star tree |
+| Driftwise Meadow | Glacy Prismana Form | Northwest of frozen lake |
+| Zephyrus Landbridge | Magmarex Prismana Form | Scorched Rock of Mysterious Island (possibly) |
+| Rosetower Woods | Grizbo Prismana Form | Snow mountains |
+| Crescent Bay | Gachapus Prismana Form | Mountain top of hidden tidal land |
+| Rosy Mirelands | Sugartini Prismana Form | Flat-top mesa |
+| Wildwater Gorge | Jabster Prismana Form | Secret cave |
+| Cloudreach Falls | Jeburst Prismana Form | No precise location note |
+
+The source flags one-at-a-time/no-respawn for 16 entries; Hexxin and Jeburst are not marked with that warning in its table. This is source wording, not live-client verification.
+
 ## Forecast and player workflow
 
 The reviewed sources describe:
@@ -94,7 +122,7 @@ A fixed global weather rotation is not established. AniimoGuide says the schedul
 - [ ] Capture current map/weather card for Wildwater Gorge and confirm the Rainy wording and four-hour schedule.
 - [ ] Verify Jabster Rainfall Form's exact habitat marker and whether its spawn is guaranteed, chance-raised, or both; preserve the source's exact mechanic wording.
 - [ ] Reconcile Snowfield roster discrepancy: AniimoVerse's seven region-form assignments / six distinct forms versus AniimoGuide's six region-form assignments / five distinct forms.
-- [ ] Extract all 18 Prismana region/form entries into a separate catalogue; do not count them as natural weather forms.
+- [ ] Verify the 18 catalogued Prismana region/form assignments and their precise locations in the current client; do not count them as natural weather forms.
 - [ ] Verify whether weather is per-player/per-world, per-region, or session-scoped in the live client; current third-party sources indicate per-player and region-local.
 - [ ] Check whether weather conditions alter combat/environmental effects, or only spawn availability. Do not repeat unsourced claims such as rain weakening Fire abilities.
 - [ ] Obtain current client or client-data evidence for the complete weather enum and any regional restrictions.
