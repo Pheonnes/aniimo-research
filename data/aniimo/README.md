@@ -29,3 +29,6 @@ Every record retains its source URL, source batch, source blob SHA, raw Markdown
 - [Official Wiki index entry schema](schemas/official-wiki-index-entry.schema.json).
 
 - [AniimoPlay live Aniidex browser audit](../docs/aniimo/species-forms/aniimoplay-aniidex-live-browser-audit-2026-12-03.md) — 265 headline vs 261 tracker; only 126 grid rows rendered; four-entry hypothesis remains unresolved.
+
+- [Official Wiki base-form details 001–010](forms/official-wiki-base-form-details-001-010.json) — ten direct page captures with stats, elements, role, raw habitat/Home Ability text, mobility, traits, skills and visible Resonance Training.
+- [Official Wiki base-form detail schema](schemas/official-wiki-base-form-detail.schema.json).
