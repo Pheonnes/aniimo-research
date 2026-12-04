@@ -53,7 +53,7 @@ Formula counts below refer to normalized downstream formulas in `canonical-items
 | Floral Windmill | Specialized production / Leisure | 2 | Single-level Leisure audit; Scales outputs, family restrictions, Nimble staffing and Light gate. |
 | Hatchinator | Aniimo facility | 0 | Incubation/care workflow, Home vs Outpost behavior, placement progression and egg capacity; not an ordinary recipe facility. |
 
-**Totals:** 29 facility families; 4 resource producers; 12 materials-processing facilities; 2 item-production facilities; 5 auxiliary facilities; 5 specialized producers; 1 Aniimo facility. The 198 downstream formulas comprise 178 formulas across the 12 materials-processing facilities, 6 across the 2 item-production facilities, and 14 across the 5 specialized producers. The 59 source-native resource rows are stored separately. Ten facilities (the 5 auxiliary facilities plus Hatchinator and four? see scope note) have no ordinary downstream recipe formulas in the current graph.
+**Totals:** 29 facility families; 4 resource producers; 12 materials-processing facilities; 2 item-production facilities; 5 auxiliary facilities; 5 specialized producers; 1 Aniimo facility. The 198 downstream formulas comprise 178 formulas across the 12 materials-processing facilities, 6 across the 2 item-production facilities, and 14 across the 5 specialized producers. The 59 source-native resource rows are stored separately. Ten facilities do not have ordinary downstream recipe formulas in that graph: the four resource producers are represented separately in the 59-row resource catalogue, while the five auxiliary facilities and Hatchinator have no ordinary recipe rows.
 
 ## 3. Facility classes and dependencies
 
