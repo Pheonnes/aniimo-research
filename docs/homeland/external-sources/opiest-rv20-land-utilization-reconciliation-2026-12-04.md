@@ -56,11 +56,11 @@ Cocoa is listed as 6 primary output per tree batch, with a 40-minute growth time
 
 ## 6. Placement caps are a separate question
 
-Farmland's canonical placement schedule records RV19 = 40 and RV22 = 42, with RV20/RV21 explicitly null. OPIEST's RV20 claim of 40 is plausible but not yet independently sourced; do not fill the canonical null by interpolation.
+Farmland placement caps are now source-reconciled through RV22: RV19 = 40, RV20 = 40, RV21 = 40 and RV22 = 42. The RV20/RV21 values were added from the Aniiland RV1–RV22 progression table and cross-checked against the RV20 database page.
 
-Woodland's canonical facility specification currently has no placement-cap schedule. OPIEST's reported RV20/RV22 caps (20/21) remain external claims and must not be merged until a source and cap definition are captured.
+Woodland placement caps are now source-reconciled through RV22: RV19 = 20, RV20 = 20, RV21 = 20 and RV22 = 21. The full schedule is recorded in the canonical facility specification and focused Woodland upgrade ledger.
 
-Placement caps, plot-equivalents consumed by a recipe, and production yield are three distinct measures. Keep them separate in the schema.
+Well and Mine placement caps have also been source-reconciled, completing cap schedules for all nine named OPIEST facilities. Placement caps, plot-equivalents consumed by a recipe, and production yield are three distinct measures; keep them separate in the schema.
 
 ## 7. Required next evidence
 
