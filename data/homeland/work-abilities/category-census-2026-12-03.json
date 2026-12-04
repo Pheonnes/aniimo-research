@@ -41,7 +41,7 @@
       "aniimotools_header_form_count": 12,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 18,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "38/38 shared assignments match; 18 additional exact AniimoVerse rows (10 Lv3, 1 Lv2, 7 Lv1); row-level crosswalk verified"
     },
     {
       "category": "Dark",
@@ -116,7 +116,7 @@
       "aniimotools_header_form_count": 9,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 13,
-      "row_level_crosswalk_status": "21/21 shared species-level/explicit-form assignments matched; 13 additional exact AniimoVerse rows"
+      "row_level_crosswalk_status": "21/21 shared assignments match; 13 additional exact AniimoVerse rows (6 Lv3, 5 Lv2, 2 Lv1); row-level crosswalk verified"
     },
     {
       "category": "Grass",
@@ -216,7 +216,7 @@
       "aniimotools_header_form_count": 7,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 29,
-      "row_level_crosswalk_status": "Count comparison only; exact row-level crosswalk pending"
+      "row_level_crosswalk_status": "32/32 shared assignments match; 29 additional exact AniimoVerse rows (15 Lv3, 1 Lv2, 13 Lv1); row-level crosswalk verified"
     },
     {
       "category": "Light",
@@ -291,7 +291,7 @@
       "aniimotools_header_form_count": 0,
       "aniimotools_additional_not_yet_in_aniilog": 0,
       "aniimoverse_minus_aniimotools_visible_rows": 0,
-      "row_level_crosswalk_status": "2/2 rows and level split match"
+      "row_level_crosswalk_status": "2/2 exact species/form/level rows match; row-level crosswalk verified"
     },
     {
       "category": "Water",
@@ -377,5 +377,25 @@
       ],
       "interpretation": "dated coverage difference; exact-form crosswalk unavailable because this source does not enumerate regional forms"
     }
+  },
+  "row_level_crosswalk_summary": {
+    "verified_categories": [
+      "Artisanship",
+      "Fire",
+      "Leisure",
+      "Perfumery"
+    ],
+    "pending_categories": [
+      "Dark",
+      "Earth",
+      "Grass",
+      "Hauling",
+      "Ice",
+      "Light",
+      "Lightning",
+      "Water",
+      "Wind"
+    ],
+    "note": "Only the four named categories have completed row-level joins against AniimoTools as of this revision."
   }
 }
