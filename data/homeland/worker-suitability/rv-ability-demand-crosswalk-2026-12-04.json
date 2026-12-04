@@ -1,0 +1,1562 @@
+{
+  "record_id": "HWA-RV-ABILITY-DEMAND-2026-12-04",
+  "title": "RV ability demand and catalogue supply crosswalk",
+  "updated": "2026-12-04",
+  "status": "E4_DIAGNOSTIC_NOT_PLAYER_INVENTORY_OR_RECOMMENDATION",
+  "method": "Aggregate ability slots from the existing per-RV station unlock plan. Compare with global catalog form counts by ability level. Counts are catalogue candidate breadth, not owned Aniimo, simultaneous task capacity, recipe-step requirement, or optimized worker counts. Multi-ability forms overlap across pools and must not be summed as distinct workers.",
+  "caveats": [
+    "Station ability labels do not encode each recipe's required ability step; recipe-specific assignments require the active recipe.",
+    "Personality is instance-specific and is not inferred from form name.",
+    "Global catalogue availability is not proof the player owns or has unlocked a form.",
+    "Multi-suitability forms appear in multiple pools and can only occupy one post at a time.",
+    "Field work, hauling, leisure and utilities are not included in workshop slot demand.",
+    "The staffing plan's all-stations-staffed scenario is a ceiling stress test, not the recommended roster."
+  ],
+  "rv_rows": [
+    {
+      "rv": 2,
+      "capacity": 8,
+      "all_staffed_slots": 2,
+      "residual": 6,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Wind": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 3,
+      "capacity": 11,
+      "all_staffed_slots": 4,
+      "residual": 7,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Wind": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 4,
+      "capacity": 14,
+      "all_staffed_slots": 6,
+      "residual": 8,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 5,
+      "capacity": 17,
+      "all_staffed_slots": 8,
+      "residual": 9,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Leisure": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 6,
+      "capacity": 20,
+      "all_staffed_slots": 13,
+      "residual": 7,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 7,
+      "capacity": 22,
+      "all_staffed_slots": 14,
+      "residual": 8,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 8,
+      "capacity": 24,
+      "all_staffed_slots": 16,
+      "residual": 8,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 9,
+      "capacity": 26,
+      "all_staffed_slots": 16,
+      "residual": 10,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 10,
+      "capacity": 28,
+      "all_staffed_slots": 20,
+      "residual": 8,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 11,
+      "capacity": 30,
+      "all_staffed_slots": 22,
+      "residual": 8,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 12,
+      "capacity": 32,
+      "all_staffed_slots": 25,
+      "residual": 7,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 7,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 1,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 13,
+      "capacity": 34,
+      "all_staffed_slots": 27,
+      "residual": 7,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 7,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 14,
+      "capacity": 36,
+      "all_staffed_slots": 31,
+      "residual": 5,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 8,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 15,
+      "capacity": 38,
+      "all_staffed_slots": 34,
+      "residual": 4,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 16,
+      "capacity": 40,
+      "all_staffed_slots": 35,
+      "residual": 5,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 17,
+      "capacity": 42,
+      "all_staffed_slots": 36,
+      "residual": 6,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 7,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 18,
+      "capacity": 43,
+      "all_staffed_slots": 41,
+      "residual": 2,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 10,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 19,
+      "capacity": 44,
+      "all_staffed_slots": 41,
+      "residual": 3,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 10,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 20,
+      "capacity": 45,
+      "all_staffed_slots": 41,
+      "residual": 4,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 10,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 21,
+      "capacity": 46,
+      "all_staffed_slots": 41,
+      "residual": 5,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 10,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    },
+    {
+      "rv": 22,
+      "capacity": 47,
+      "all_staffed_slots": 41,
+      "residual": 6,
+      "ability_demand": {
+        "Lightning": {
+          "station_slots": 5,
+          "forms_by_level": {
+            "1": 5,
+            "2": 6,
+            "3": 11,
+            "4": 4
+          }
+        },
+        "Artisanship": {
+          "station_slots": 6,
+          "forms_by_level": {
+            "1": 15,
+            "2": 4,
+            "3": 25,
+            "4": 12
+          }
+        },
+        "Fire": {
+          "station_slots": 10,
+          "forms_by_level": {
+            "1": 5,
+            "2": 11,
+            "3": 14,
+            "4": 4
+          }
+        },
+        "Dark": {
+          "station_slots": 4,
+          "forms_by_level": {
+            "1": 12,
+            "2": 6,
+            "3": 25,
+            "4": 7
+          }
+        },
+        "Wind": {
+          "station_slots": 3,
+          "forms_by_level": {
+            "1": 17,
+            "2": 4,
+            "3": 27,
+            "4": 4
+          }
+        },
+        "Perfumery": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 1,
+            "3": 1
+          }
+        },
+        "Water": {
+          "station_slots": 2,
+          "forms_by_level": {
+            "1": 15,
+            "2": 16,
+            "3": 23,
+            "4": 6
+          }
+        },
+        "Leisure": {
+          "station_slots": 9,
+          "forms_by_level": {
+            "1": 22,
+            "2": 3,
+            "3": 27,
+            "4": 9
+          }
+        }
+      },
+      "staffing_note": "All unlocked stations staffed scenario only; not a recipe-specific roster recommendation."
+    }
+  ],
+  "summary": {
+    "total_rv_levels": 21,
+    "peak_ability_demands": {
+      "Lightning": 5,
+      "Wind": 3,
+      "Artisanship": 6,
+      "Fire": 10,
+      "Dark": 4,
+      "Leisure": 9,
+      "Perfumery": 2,
+      "Water": 2
+    },
+    "tightest_residual_rv": [
+      18
+    ],
+    "no_fixed_hauling_target": true
+  },
+  "source_records": [
+    "data/homeland/worker-suitability/rv-production-staffing-plan-2026-12-03.json",
+    "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
+    "docs/homeland/work-abilities/calculated-rv-staffing-baseline-2026-12-04.md"
+  ]
+}
