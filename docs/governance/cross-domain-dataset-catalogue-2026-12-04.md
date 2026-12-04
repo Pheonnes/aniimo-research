@@ -64,7 +64,7 @@ It prevents source evidence, reconciliations, canonical records and calculations
 
 ## Schema and validation status
 
-The register maps **11 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. The catalogue currently records **zero formal validation claims**. Validation must be run against the exact schema version and reported per dataset.
+The register maps **12 file-to-schema relationships** to the existing schemas. This does not mean validation has passed. The catalogue currently records **zero formal validation claims**. Its own metadata contract is now defined in [dataset-catalogue.schema.json](../../schemas/dataset-catalogue.schema.json); validation must still be run. Validation must be run against the exact schema version and reported per dataset.
 
 ## Remaining work
 
