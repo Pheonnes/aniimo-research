@@ -112,3 +112,12 @@ Fifty Official Wiki page records are captured and paired with AniimoVerse pages:
 - Artisanship label issue: Jabster Level 3 visibly reads “Rainfall Form”; its detail URL slug is “rainstorm-form”. Preserve visible label and record slug mismatch separately.
 - Canonical catalogue: [Homeland work-abilities index](../../docs/homeland/work-abilities/README.md); [13-category census and reconciliation report](../../docs/homeland/work-abilities/category-census-and-source-reconciliation-2026-12-03.md); [structured data directory](../../data/homeland/work-abilities/).
 - Verification boundary: secondary-source comparison only; no live-client verification claimed.
+
+
+## Main Story reward row-sum checkpoint — 2026-12-03
+
+- Transcribed and summed the 23 Main Story reward rows from AniimoGuide's current-build quest index (build 1.1.3846247; page updated 2026-12-01).
+- Derived totals: 818,000 Credits; 27,800 Safaris; 142,227 Aniimo EXP; 30 Growth Flower; 160 Growth Fruit; 12 Irisalis Petals; 7 Echoes of the Sea; 40 Aniipod; 50 Aniipod Pro; 120 Aniipod Mega; 3 Tumblers; 300 Voxel Coin; 1 Irisalis Armlet.
+- Independent AniimoVerse aggregate agrees on Credits, Safaris, Aniimo EXP, Irisalis Petals, Echoes of the Sea, Growth Fruit, Aniipod Mega and Aniipod Pro. The extra item totals are derived from AniimoGuide's individual rows.
+- Data: [main-story-quest-rewards-23-2026-12-03.json](../../../data/progression/main-story-quest-rewards-23-2026-12-03.json). Narrative audit: [main-story-quest-reward-audit-2026-12-03.md](../progression/main-story-quest-reward-audit-2026-12-03.md).
+- Evidence class: OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION; no live-client reward-screen verification claimed. Keep reward totals separate from Growth Story and optional Journey rewards.
