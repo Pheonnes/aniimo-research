@@ -35,7 +35,10 @@
       "type": "array"
     },
     "checklist_status": {
-      "type": "object"
+      "type": [
+        "object",
+        "string"
+      ]
     },
     "source": {
       "type": [
