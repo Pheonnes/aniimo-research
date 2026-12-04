@@ -433,8 +433,85 @@
         "name": "Faithful",
         "multiplier": 1.2
       },
-      "cap_schedule": null,
-      "cap_status": "not_stated"
+      "cap_schedule": [
+        {
+          "rv": 4,
+          "total_cap": 1
+        },
+        {
+          "rv": 5,
+          "total_cap": 1
+        },
+        {
+          "rv": 6,
+          "total_cap": 1
+        },
+        {
+          "rv": 7,
+          "total_cap": 1
+        },
+        {
+          "rv": 8,
+          "total_cap": 2
+        },
+        {
+          "rv": 9,
+          "total_cap": 2
+        },
+        {
+          "rv": 10,
+          "total_cap": 2
+        },
+        {
+          "rv": 11,
+          "total_cap": 2
+        },
+        {
+          "rv": 12,
+          "total_cap": 2
+        },
+        {
+          "rv": 13,
+          "total_cap": 2
+        },
+        {
+          "rv": 14,
+          "total_cap": 3
+        },
+        {
+          "rv": 15,
+          "total_cap": 3
+        },
+        {
+          "rv": 16,
+          "total_cap": 3
+        },
+        {
+          "rv": 17,
+          "total_cap": 3
+        },
+        {
+          "rv": 18,
+          "total_cap": 3
+        },
+        {
+          "rv": 19,
+          "total_cap": 4
+        },
+        {
+          "rv": 20,
+          "total_cap": 4
+        },
+        {
+          "rv": 21,
+          "total_cap": 4
+        },
+        {
+          "rv": 22,
+          "total_cap": 4
+        }
+      ],
+      "cap_status": "source_reconciled"
     },
     {
       "opiest_facility": "Mine",
@@ -450,8 +527,89 @@
         "name": "Playful",
         "multiplier": 1.2
       },
-      "cap_schedule": null,
-      "cap_status": "not_stated"
+      "cap_schedule": [
+        {
+          "rv": 3,
+          "total_cap": 2
+        },
+        {
+          "rv": 4,
+          "total_cap": 2
+        },
+        {
+          "rv": 5,
+          "total_cap": 3
+        },
+        {
+          "rv": 6,
+          "total_cap": 3
+        },
+        {
+          "rv": 7,
+          "total_cap": 4
+        },
+        {
+          "rv": 8,
+          "total_cap": 4
+        },
+        {
+          "rv": 9,
+          "total_cap": 5
+        },
+        {
+          "rv": 10,
+          "total_cap": 5
+        },
+        {
+          "rv": 11,
+          "total_cap": 6
+        },
+        {
+          "rv": 12,
+          "total_cap": 6
+        },
+        {
+          "rv": 13,
+          "total_cap": 7
+        },
+        {
+          "rv": 14,
+          "total_cap": 7
+        },
+        {
+          "rv": 15,
+          "total_cap": 8
+        },
+        {
+          "rv": 16,
+          "total_cap": 8
+        },
+        {
+          "rv": 17,
+          "total_cap": 9
+        },
+        {
+          "rv": 18,
+          "total_cap": 9
+        },
+        {
+          "rv": 19,
+          "total_cap": 10
+        },
+        {
+          "rv": 20,
+          "total_cap": 10
+        },
+        {
+          "rv": 21,
+          "total_cap": 10
+        },
+        {
+          "rv": 22,
+          "total_cap": 10
+        }
+      ],
+      "cap_status": "source_reconciled"
     },
     {
       "opiest_facility": "Tidewhisper Sandcastle",
@@ -585,12 +743,12 @@
     "exact_item_matches": 26,
     "named_facilities": 9,
     "canonical_facility_matches": 9,
-    "facility_caps_in_canonical": 7
+    "facility_caps_in_canonical": 9
   },
   "caveats": [
     "Sample only; not a full extraction of OPIEST's 220+ items.",
     "Quick Formula labels are variants/unlocks, not item identities.",
     "OPIEST values remain external claims until reconciled.",
-    "Farmland and Woodland placement-cap schedules were completed from later RV progression references on 2026-12-04; Well and Mine caps remain unstated in the current canonical facility specification."
+    "All nine named OPIEST facility placement-cap schedules are now populated in the canonical specification from source-backed RV progression references; continue monitoring future patches."
   ]
 }
