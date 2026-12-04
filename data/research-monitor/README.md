@@ -55,13 +55,14 @@ The workflow requests only `contents: write` so it can commit monitor state and 
 
 ## Initial deployment verification
 
-The first automated run completed successfully: [workflow run 47252843292](https://github.com/Pheonnes/aniimo-research/actions/runs/47252843292).
+## Current operational verification — 2026-12-04
 
-- Trigger: configuration push.
-- Result: success.
-- Source checks: 2/2 succeeded.
-- Initial baselines stored: official Aniimo news page and AniimoGuide Aniidex.
-- Content changes detected: 0. This was the initial baseline, not a claim that the sources had no recent changes.
-- Remaining secondary sources will be baselined through the 15-minute rotation.
+- Workflow: [Aniimo source watch](../../.github/workflows/aniimo-source-watch.yml), active with cron `*/15 * * * *`.
+- First confirmed automatic scheduled run: [run #11](https://github.com/Pheonnes/aniimo-research/actions/runs/47267073801), event `schedule`, completed successfully at 2026-12-04 04:30:33 UTC. All job steps passed.
+- The later workflow-alignment push run #12 also completed successfully; it is not counted as a scheduled run.
+- Latest checked state contains four baselines: official news, AniimoGuide Aniidex, AniimoTools Homeland work abilities and AniimoVerse Aniilog.
+- Three configured sources remain unbaselined: AniimoPlay Aniidex, AniimoVerse Skills and AniimoVerse Traits.
+- Only one `schedule` event was visible in the latest run-history query. Automatic dispatch is proven; sustained recurring cadence is still under observation.
+- No `change-log.jsonl` file exists yet. Do not interpret that alone as proof that no upstream changes occurred.
 
-The workflow is active on the repository's default branch with the 15-minute cron (`*/15 * * * *`). As of the 2026-12-03 operations audit, push-triggered execution is verified, but no scheduled-event run had yet appeared in the Actions history. See [15-minute monitoring status](../../docs/governance/15-minute-monitoring-status-2026-12-03.md). Scheduled execution remains subject to GitHub's queueing and service availability.
+See [15-minute monitoring status](../../docs/governance/15-minute-monitoring-status-2026-12-03.md). GitHub scheduled execution is best-effort and may be delayed; the workflow is a 15-minute target monitor, not a real-time alert guarantee.
