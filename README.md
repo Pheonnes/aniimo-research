@@ -14,7 +14,7 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 - Completed row-level AniimoTools crosswalks for Artisanship (38/38 shared assignments), Fire (21/21), Leisure (32/32) and Perfumery (2/2). AniimoVerse lists additional exact regional forms beyond the AniimoTools grouped roster in the first three categories.
 - Nine category row-level crosswalks remain open: Dark, Earth, Grass, Hauling, Ice, Light, Lightning, Water and Wind.
 - Species coverage audit: 122 distinct species across AniimoVerse categories versus 96 in the older AniimoGuide roster; 92 shared, 30 AniimoVerse-only and four AniimoGuide-only. This is an unresolved source-scope difference, not proof of new/deleted species.
-- Availability filters were tested on Artisanship, Ice and Hauling; no additional rows appeared. Ten category filters remain untested. Jabster's Artisanship row visibly says “Rainfall Form” while its detail URL slug says “rainstorm-form”; the visible label is preserved.
+- Artisanship and Ice were toggled with the unavailable-entry checkbox off and on; neither gained rows. Hauling was captured with the checkbox enabled at 108 rows, but a before/after toggle comparison remains open. Ten category filters remain untested. Jabster's Artisanship row visibly says “Rainfall Form” while its detail URL slug says “rainstorm-form”; the visible label is preserved.
 - Catalogue index: [Homeland work-abilities](docs/homeland/work-abilities/README.md). [13-category census and source reconciliation](docs/homeland/work-abilities/category-census-and-source-reconciliation-2026-12-03.md).
 
 
