@@ -149,4 +149,4 @@ This register is a navigational and comparison artifact. Canonical item, formula
 
 ## Latest benchmark reconstruction
 
-- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): partial recipe-chain reconstruction and exact data gaps. The benchmark is not marked reproduced; missing Carousel Mill output quantities, Deep Rock Spring Water production data, worker throughput equations and RV20 cap evidence prevent a reliable end-to-end calculation.
+- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled; Carousel Mill graph output quantities need normalization and RV20 placement-cap evidence remains incomplete.
