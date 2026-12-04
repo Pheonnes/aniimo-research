@@ -52,7 +52,15 @@ The following four category joins are now complete:
 
 ## Unavailable-entry filter boundary
 
-Most AniimoVerse category captures observed the "Include unavailable entries" checkbox unchecked. Hauling was inspected with the checkbox enabled and no additional rows appeared. Unless a category's checkbox was tested, its total represents the visible default page state; it is not yet a guaranteed census of unavailable forms.
+Artisanship, Ice and Hauling were explicitly inspected with the "Include unavailable entries" checkbox both unchecked and checked; none gained additional rows (56, 32 and 108 remained unchanged respectively). The other ten category pages were captured in their default visible state; unavailable-entry coverage remains untested for those categories.
+
+## Species coverage comparison: AniimoVerse vs AniimoGuide
+
+The 13 AniimoVerse category rosters contain **122 distinct species names** across 585 exact-form rows. The older AniimoGuide worker roster (updated 23 November 2026) lists **96 species**. A name-level comparison finds 92 shared names, 30 names present only in AniimoVerse, and four names present only in AniimoGuide.
+
+**AniimoVerse-only names (30):** Buffby, Coinwisp, Crocobask, Dewlop, Dewple, Ekrim, Hoptail, Hypnowl, Hypnyto, Jabster, Jaguaraun, Jeburst, Jeglid, Lilipole, Mesmerowl, Pouchwisp, Prawnch, Puffby, Royalby, Salabask, Saws, Scrubbit, Soleon, Sparkelf, Squarrel, Squashel, Sugarfish, Sugarslime, Sugartini and Whirlbite.
+
+**AniimoGuide-only names (4):** Cheekie, Malangel, Malevsera and Wavwal. AniimoGuide assigns these to Ice and/or Hauling/Artisanship. The relevant AniimoVerse pages were tested with "Include unavailable entries" enabled: Ice, Artisanship and Hauling totals did not change, and these four names remained absent. This is an unresolved source-coverage discrepancy; do not label the 30 names as new or the four as deleted without build/client evidence.
 
 ## Evidence and validation
 
@@ -65,6 +73,6 @@ Most AniimoVerse category captures observed the "Include unavailable entries" ch
 
 1. Preserve the verified aggregate level totals (Lv4 68, Lv3 265, Lv2 84, Lv1 168) in downstream summaries.
 2. Complete exact species-form-level joins for Dark, Earth, Grass, Hauling, Ice, Light, Lightning, Water and Wind.
-3. Test "Include unavailable entries" on every category and record whether totals change.
+3. Test "Include unavailable entries" on the remaining ten categories; Artisanship, Ice and Hauling have already been tested with no additions.
 4. Verify disputed or variant labels and work levels against current client data.
 
