@@ -4,10 +4,10 @@
 
 ## Inventory scope
 
-- GitHub: **324 tracked files**, 56 directories (380 tree entries total), including this audit and its machine-readable inventory.
+- GitHub: **355 tracked files**, 56 directories (411 tree entries total), including this audit and its machine-readable inventory.
 - Dropbox Research Library: **182 files**, 208 total file/folder objects.
 - Notion: retired; preserved exports are historical evidence only.
-- No source records were moved or deleted during this audit.
+- No source records were moved or deleted during this audit. The original 324-file inventory was refreshed after 31 redesign artifacts were added; all 31 were classified as KEEP in their correct current locations.
 - Exact path-by-path classifications are in [database-placement-inventory-2026-12-04.json](../../data/governance/database-placement-inventory-2026-12-04.json).
 
 ## 1. What belongs where — canonical ownership
