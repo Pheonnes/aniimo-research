@@ -53,4 +53,4 @@ A source capture is not automatically canonical. An audit is not a replacement f
 
 **Ownership boundary:** GitHub is the canonical home for structured records, schemas and validation code. Markdown explains and routes. Dropbox preserves the revisioned evidence and long-form research archive. Other consumers should read the canonical records rather than maintain competing copies.
 
-**Current repository inventory:** 373 tracked files across 58 directories; 57 registered structured JSON datasets and 57 schema mappings. See the [placement inventory](governance/database-placement-inventory-2026-12-04.json) for file-by-file ownership and disposition.
+**Current repository inventory:** 373 tracked files across 58 directories; 60 registered structured JSON datasets and 60 passing schema mappings. See the [placement inventory](governance/database-placement-inventory-2026-12-04.json) for file-by-file ownership and disposition.
