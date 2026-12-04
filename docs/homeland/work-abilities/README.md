@@ -65,6 +65,7 @@ All 13 AniimoVerse category pages have been transcribed into structured JSON. Th
 The ability rosters below are the input to staffing decisions, not the answer by themselves. Level, personality and slot scarcity interact, and every Hauling form in the catalogue also carries a production ability.
 
 - [Controlled staffing test system](controlled-staffing-test-system-2026-12-03.md) — repeatable protocol, evidence gates, raw-run metrics and recommendation rules.
+- [Raw trial template — JSON](../../../data/homeland/worker-suitability/raw-trial-template-2026-12-03.json) — reusable blank record for each immutable live-client run.
 - [RV2 controlled staffing test](rv2-controlled-staffing-test-2026-12-03.md) — pre-registered Wheatmeal, Growth Bud, Wheat and Potato tests; candidate pools and live-client validation requirements.
 - [Worker suitability and production staffing by RV — 2 to 22](worker-suitability-and-production-staffing-2026-12-03.md) — hauling-first priority, efficiency and personality math, per-station best pick, per-RV slot budget and phase plan.
 - [Worker suitability model — JSON](../../../data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json) — efficiency matrices, personality map, assignment rules, ability rosters by level, hauling overlap counts.
