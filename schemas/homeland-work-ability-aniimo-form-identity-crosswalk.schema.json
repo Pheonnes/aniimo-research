@@ -39,7 +39,10 @@
         "exact_matches",
         "suffix_normalized_matches",
         "ambiguous",
-        "unmatched"
+        "unmatched",
+        "roster_unique_matches",
+        "roster_ambiguous_names",
+        "roster_not_found"
       ],
       "properties": {
         "assignment_rows": {
@@ -59,6 +62,18 @@
         },
         "unmatched": {
           "type": "integer"
+        },
+        "roster_unique_matches": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "roster_ambiguous_names": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "roster_not_found": {
+          "type": "integer",
+          "minimum": 0
         }
       },
       "additionalProperties": false
@@ -96,7 +111,11 @@
           "match_status",
           "form_id",
           "candidate_form_ids",
-          "match_rule"
+          "match_rule",
+          "official_wiki_entry_id",
+          "official_wiki_entry_ids",
+          "official_wiki_source_numbers",
+          "roster_identity_status"
         ],
         "properties": {
           "species": {
@@ -143,6 +162,31 @@
           },
           "match_rule": {
             "type": "string"
+          },
+          "official_wiki_entry_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_wiki_entry_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "official_wiki_source_numbers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "roster_identity_status": {
+            "enum": [
+              "unique_species_name_match",
+              "ambiguous_duplicate_name",
+              "not_in_official_wiki_index"
+            ]
           }
         },
         "additionalProperties": false
