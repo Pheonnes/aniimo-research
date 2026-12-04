@@ -30,6 +30,9 @@ jobs:
       - name: Validate mapped datasets against JSON Schema
         run: python scripts/validate_data_schemas.py
 
+      - name: Validate cross-dataset integrity
+        run: python scripts/validate_data_integrity.py
+
       - name: Validate JSON files
         run: |
           python - <<'PY'
