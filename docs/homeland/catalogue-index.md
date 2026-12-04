@@ -2,6 +2,10 @@
 
 This is the subject catalogue. Use the [Homeland start page](README.md) for a question-first route and the [data model](data-model.md) for record definitions.
 
+## Facility specifications and identity
+
+- [Facility specification reference](facilities/specifications.md) — normalized facility mechanics for all 29 registered facilities.
+
 ## Production catalogues
 
 ### Primary resource systems
