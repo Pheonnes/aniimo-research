@@ -1,0 +1,903 @@
+{
+  "catalogue_id": "ANI-001-OFFICIAL-WIKI-BASE-FORM-041-050",
+  "title": "Official Aniimo Wiki Base-Form Detail Capture — Entries 041–050",
+  "source_url": "https://wiki.aniimo.com/",
+  "retrieved_date": "2026-12-03",
+  "scope": "Direct capture of Official Wiki Basic Form pages 041 through 050.",
+  "counts": {
+    "records": 10,
+    "matched_to_225": 8,
+    "outside_225": 2,
+    "skill_rows": 45,
+    "named_skill_rows": 35,
+    "traits": 10,
+    "training_rows": 20
+  },
+  "field_notes": [
+    "Stats and totals are transcribed as displayed; all ten six-stat sums independently recompute to the displayed Attributes total.",
+    "Habitat and Home Ability strings are preserved verbatim where Markdown concatenates labels.",
+    "ATK is stored as a basic-attack row separate from named skills.",
+    "Only visible LV6 and LV7 Resonance Training rows are captured.",
+    "No live-client verification is claimed."
+  ],
+  "records": [
+    {
+      "record_id": "ANI-WIKI-DETAIL-041-ignitis-basic",
+      "source_number": "041",
+      "aniimo": "Ignitis",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/041/basic-form",
+      "elements": [
+        "Dark"
+      ],
+      "combat_role": "DPS",
+      "overview": "They sharpen their blades and wait for the perfect moment, hiding in the shadows as they toy with their prey. As cold-blooded assassins, they seek to end every fight in a single strike.",
+      "displayed_total_attributes": 505,
+      "displayed_stats": {
+        "HP": 90,
+        "BREAK": 52,
+        "ATK": 125,
+        "M_DEF": 70,
+        "P_DEF": 77,
+        "REGEN": 91
+      },
+      "habitats_raw": "Berylline Vale",
+      "home_abilities_raw": "33\n\nPathfinding\n\nFly Lv.2",
+      "mobility": {
+        "name": "Cloak",
+        "description": "Enter Cloak state."
+      },
+      "traits": [
+        {
+          "name": "Battle Fervor",
+          "description": "Defeating a target grants 1 stack of Battlelust, increasing damage by 25% for 20s. Stacks up to 2 times."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Dark Soul",
+          "description": "Transports itself to a target and attacks. If the target has less than 50% HP left, for each 1% HP lost, increases the Aniimo’s damage by 1%. Defeating a target with this skill grants a time-limited free recast.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 50,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Fire Dash",
+          "description": "Tackles the target with the power of flame. After casting the skill, gains [Super Armor] for 5s.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 22,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Dark Dash",
+          "description": "Tackles the target with the power of shadows, increasing basic attack damage by 40% for 10s after casting.",
+          "type": "Physical",
+          "cost": 10,
+          "power": 25,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Scythe Dance",
+          "description": "Spins to slash, dealing Dark damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Forest Whirl",
+          "description": "Spins to slash, dealing Grass damage 4 times to all nearby targets. Each hit increases own damage by 4%, up to 32%, for 10s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields dark power to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Dimension Rupture",
+          "description": "Cleaves through space, dealing heavy Physical damage.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 170,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-ignitis-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-042-bonesky-basic",
+      "source_number": "042",
+      "aniimo": "Bonesky",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/042/basic-form",
+      "elements": [
+        "Ice"
+      ],
+      "combat_role": "DPS",
+      "overview": "An energetic pup with a pair of big ears. The ice-bone bow tie on its chest is its favorite toy. It hates Emberpups that don’t respect personal space.",
+      "displayed_total_attributes": 377,
+      "displayed_stats": {
+        "HP": 71,
+        "BREAK": 38,
+        "ATK": 88,
+        "M_DEF": 57,
+        "P_DEF": 56,
+        "REGEN": 67
+      },
+      "habitats_raw": "Beast Fang RidgeDriftwise Meadow",
+      "home_abilities_raw": "11",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Biting Wind",
+          "description": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of that damage by 15%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Ice Strikes",
+          "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Night Slash",
+          "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Boomerang Blade",
+          "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of ice to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-bonesky-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-043-fenrier-basic",
+      "source_number": "043",
+      "aniimo": "Fenrier",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/043/basic-form",
+      "elements": [
+        "Ice"
+      ],
+      "combat_role": "DPS",
+      "overview": "Resisting gentle pets that might soften its resolve, it leads family hunts with its ice blade.",
+      "displayed_total_attributes": 453,
+      "displayed_stats": {
+        "HP": 86,
+        "BREAK": 45,
+        "ATK": 105,
+        "M_DEF": 68,
+        "P_DEF": 68,
+        "REGEN": 81
+      },
+      "habitats_raw": "Beast Fang RidgeDriftwise Meadow",
+      "home_abilities_raw": "22",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Biting Wind",
+          "description": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of that damage by 15%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Ice Strikes",
+          "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Night Slash",
+          "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Boomerang Blade",
+          "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of ice to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-fenrier-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-044-glynsera-basic",
+      "source_number": "044",
+      "aniimo": "Glynsera",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/044/basic-form",
+      "elements": [
+        "Ice"
+      ],
+      "combat_role": "DPS",
+      "overview": "Proud and confident warriors, they send shivers down their enemies’ spines with the chilling blades in their mouths.",
+      "displayed_total_attributes": 512,
+      "displayed_stats": {
+        "HP": 95,
+        "BREAK": 53,
+        "ATK": 118,
+        "M_DEF": 76,
+        "P_DEF": 72,
+        "REGEN": 98
+      },
+      "habitats_raw": "Beast Fang Ridge",
+      "home_abilities_raw": "33",
+      "mobility": {
+        "name": "Hustle",
+        "description": "Enters the Hustle state to move at high speed by continuously consuming stamina."
+      },
+      "traits": [
+        {
+          "name": "Biting Wind",
+          "description": "When dealing damage to targets with more than 5 stacks of [Ice Debuff], increases Crit Rate of that damage by 15%."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Frost Tail Strike",
+          "description": "Flips forward toward the target and slams the ground with a tail strike, dealing damage. Can consume 10 stacks of [Ice Debuff] to deal 85% extra damage.",
+          "type": "Physical",
+          "cost": 15,
+          "power": 60,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Boomerang Blade",
+          "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 39,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Prismana Slash",
+          "description": "Lunges forward and spins to create a magic field that fires 3 light blades for 3 hits, dealing damage.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Ice Strikes",
+          "description": "Lunges forward and spins to create a magic field that fires 3 ice blades for 3 hits, dealing damage and applying 5 stacks of [Ice Debuff].",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Night Slash",
+          "description": "Steps forward and spins to release 3 shadow blades, dealing damage and [silencing] the target for 4s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 55,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Ice Tornado",
+          "description": "Turns into an icy tornado to continuously attack its targets.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 155,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of ice to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-glynsera-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-045-bolty-basic",
+      "source_number": "045",
+      "aniimo": "Bolty",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/045/basic-form",
+      "elements": [
+        "Lightning"
+      ],
+      "combat_role": "BREAK",
+      "overview": "They live among the trees. When they attack, golden sparks flash from their tails with crackling electric sounds. Agile and quick on their feet, they are very difficult to catch.",
+      "displayed_total_attributes": 450,
+      "displayed_stats": {
+        "HP": 85,
+        "BREAK": 87,
+        "ATK": 85,
+        "M_DEF": 60,
+        "P_DEF": 60,
+        "REGEN": 73
+      },
+      "habitats_raw": "Blitzwood",
+      "home_abilities_raw": "11\n\nPathfinding\n\nClimb Lv.2",
+      "mobility": {
+        "name": "High Jump",
+        "description": "Allows you to perform a higher jump."
+      },
+      "traits": [
+        {
+          "name": "Power Sustain",
+          "description": "After skills land 6 critical hits, becomes [Overcharged], immediately gaining a shield equal to 5% HP. All skills cost 12 less EP, but UP cannot be gained. Lasts 6s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "High-Voltage Dash",
+          "description": "While electrified, charges toward the target to deal damage.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 48,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Thunder Tail",
+          "description": "Channels the power of lightning, swinging its tail to attack targets ahead. This skill grants 50% additional Crit Rate.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of lightning to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-bolty-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-046-blazen-basic",
+      "source_number": "046",
+      "aniimo": "Blazen",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/046/basic-form",
+      "elements": [
+        "Lightning"
+      ],
+      "combat_role": "BREAK",
+      "overview": "It stores power by using the static electricity in its special fur to attract charged particles from the air. Water weakens this ability, so it rarely appears on rainy days.",
+      "displayed_total_attributes": 544,
+      "displayed_stats": {
+        "HP": 112,
+        "BREAK": 104,
+        "ATK": 90,
+        "M_DEF": 70,
+        "P_DEF": 70,
+        "REGEN": 98
+      },
+      "habitats_raw": "Blitzwood",
+      "home_abilities_raw": "33\n\nPathfinding\n\nClimb Lv.3",
+      "mobility": {
+        "name": "High Jump",
+        "description": "Allows you to perform a higher jump."
+      },
+      "traits": [
+        {
+          "name": "Power Sustain",
+          "description": "After skills land 6 critical hits, becomes [Overcharged], immediately gaining a shield equal to 5% HP. All skills cost 12 less EP, but UP cannot be gained. Lasts 6s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Lightning Cross",
+          "description": "Channels the power of lightning, sending a lightning claw mark surging forward that deals up to 3 hits to the target. This skill grants an additional 50% CRIT Rate.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 45,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Electrified Impact",
+          "description": "Dashes toward the target with electricity and cannot be blocked during the dash. Restores 5 EP when landing a critical hit.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 33,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Dark Claw",
+          "description": "Unleashes consecutive Dark claw strikes on the target, dealing damage and [silencing] the target for 4s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 30,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Lightning Claw",
+          "description": "Channels the power of lightning and strikes the target with a three-hit claw combo. This skill grants an additional 50% CRIT Rate.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 20,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "Wields the power of lightning to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Lightning Flash",
+          "description": "Leaps up at high speed, gathers electricity, then slams down onto the target and enters the [Overcharged] state.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 135,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-blazen-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-047-squarrel-basic",
+      "source_number": "047",
+      "aniimo": "Squarrel",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/047/basic-form",
+      "elements": [
+        "Fire"
+      ],
+      "combat_role": "BREAK",
+      "overview": "Squarrel has a large, fist-shaped tail. When its greasy tail fur is rubbed even slightly, it can burst into flames. Anyone who eyes its stockpiled pinecones will get a taste of its scorching fire fists.",
+      "displayed_total_attributes": 455,
+      "displayed_stats": {
+        "HP": 53,
+        "BREAK": 94,
+        "ATK": 80,
+        "M_DEF": 72,
+        "P_DEF": 79,
+        "REGEN": 77
+      },
+      "habitats_raw": "Blitzwood",
+      "home_abilities_raw": "11\n\nPathfinding\n\nClimb Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Raging Fire",
+          "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Heavy Tail Strike",
+          "description": "Throws a punch forward. If the target hit has a [Pinecone] Mark, consumes the Mark to deal 50% more damage, launch the target, and stuns it for [Stun]2.5s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Pinecone Bomb",
+          "description": "Throws a flaming pinecone that bursts on impact, scattering an additional 3 pinecone fragments in all directions. Targets hit are marked with [Pinecone].",
+          "type": "Physical",
+          "cost": 15,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-048-squashel-basic",
+      "source_number": "048",
+      "aniimo": "Squashel",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/048/basic-form",
+      "elements": [
+        "Fire"
+      ],
+      "combat_role": "BREAK",
+      "overview": "Squashel has twin fist-like tails, giving its power a super-boost. Pinecones thrown with that force strike like cannonballs — not to be underestimated.",
+      "displayed_total_attributes": 548,
+      "displayed_stats": {
+        "HP": 110,
+        "BREAK": 108,
+        "ATK": 82,
+        "M_DEF": 80,
+        "P_DEF": 80,
+        "REGEN": 88
+      },
+      "habitats_raw": "Blitzwood",
+      "home_abilities_raw": "22\n\nPathfinding\n\nClimb Lv.2",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Raging Fire",
+          "description": "After using a skill, the next basic attack used within 10s will directly release the final hit of the basic attack, and its Might is increased from 4 to 25."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Pinecone Bomb",
+          "description": "Throws a flaming pinecone that bursts on impact, scattering an additional 3 pinecone fragments in all directions. Targets hit are marked with [Pinecone].",
+          "type": "Physical",
+          "cost": 15,
+          "power": 38,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Heavy Tail Strike",
+          "description": "Throws a punch forward. If the target hit has a [Pinecone] Mark, consumes the Mark to deal 50% more damage, launch the target, and stuns it for [Stun]2.5s.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 40,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Blazing Fist Barrage",
+          "description": "Throws a two-hit punch forward. If the target hit carries the Pinecone mark, consumes the mark and empowers the next basic attack into [Punch Rush].[Punch Rush]: Continuously throws punches forward, dealing damage equal to 60 Might.",
+          "type": "Physical",
+          "cost": 30,
+          "power": 85,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of fire to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        },
+        {
+          "name": "Blazing Rush",
+          "description": "Squashel’s tail sparks with fire, whipping up cascading flames from the ground to deal heavy damage to the target.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 209,
+          "is_basic_attack": false
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": null,
+      "cross_source_identity_status": "OUTSIDE_225_SUBSET",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-049-susuta-basic",
+      "source_number": "049",
+      "aniimo": "Susuta",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/049/basic-form",
+      "elements": [
+        "Water"
+      ],
+      "combat_role": "BREAK",
+      "overview": "They dig around to search for gifts to give to their crushes, but their wooing always fails because they are so shy.",
+      "displayed_total_attributes": 411,
+      "displayed_stats": {
+        "HP": 81,
+        "BREAK": 72,
+        "ATK": 61,
+        "M_DEF": 80,
+        "P_DEF": 53,
+        "REGEN": 64
+      },
+      "habitats_raw": "Echoback Landing",
+      "home_abilities_raw": "11\n\nPathfinding\n\nSwim Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Appeal",
+          "description": "When entering battle, if the party has an opposite-sex Susuta family member, increases own BREAK efficiency by 30% for 15s. Cooldown: 20s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Water Cannon",
+          "description": "Jumps up and hurls a huge water ball at the target, dealing AoE damage and creating a puddle.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Dash",
+          "description": "Dashes at the target, dealing damage and knocking them back.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of water to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-susuta-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    },
+    {
+      "record_id": "ANI-WIKI-DETAIL-050-popota-basic",
+      "source_number": "050",
+      "aniimo": "Popota",
+      "form_context": "Basic Form",
+      "source_url": "https://wiki.aniimo.com/item/050/basic-form",
+      "elements": [
+        "Water"
+      ],
+      "combat_role": "BREAK",
+      "overview": "They select shells and make them into shovels. It’s said that they produce pink bubbles when they see someone they love.",
+      "displayed_total_attributes": 471,
+      "displayed_stats": {
+        "HP": 92,
+        "BREAK": 80,
+        "ATK": 96,
+        "M_DEF": 68,
+        "P_DEF": 68,
+        "REGEN": 67
+      },
+      "habitats_raw": "Echoback Landing",
+      "home_abilities_raw": "22\n\nPathfinding\n\nSwim Lv.1",
+      "mobility": null,
+      "traits": [
+        {
+          "name": "Appeal",
+          "description": "When entering battle, if the party has an opposite-sex Susuta family member, increases own BREAK efficiency by 30% for 15s. Cooldown: 20s."
+        }
+      ],
+      "skills": [
+        {
+          "name": "Water Cannon",
+          "description": "Jumps up and hurls a huge water ball at the target, dealing AoE damage and creating a puddle.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 65,
+          "is_basic_attack": false
+        },
+        {
+          "name": "Water Dash",
+          "description": "Dashes at the target, dealing damage and knocking them back.",
+          "type": "Physical",
+          "cost": 20,
+          "power": 74,
+          "is_basic_attack": false
+        },
+        {
+          "name": "ATK",
+          "description": "(BREAK) Wields the power of water to attack targets at close range.",
+          "type": "Physical",
+          "cost": 0,
+          "power": 6,
+          "is_basic_attack": true
+        }
+      ],
+      "resonance_training": [
+        {
+          "level": 6,
+          "requirement_level": 60,
+          "material": "Phenomena Crystal",
+          "quantity": 1
+        },
+        {
+          "level": 7,
+          "requirement_level": 65,
+          "material": "Phenomena Crystal",
+          "quantity": 2
+        }
+      ],
+      "related_form_id": "ANI-FORM-popota-basic-form",
+      "cross_source_identity_status": "CORROBORATED",
+      "evidence_class": "OBSERVED_OFFICIAL_WIKI",
+      "verification_status": "DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED"
+    }
+  ]
+}
