@@ -31,3 +31,13 @@
 ## AniimoPlay live Aniidex browser audit — 2026-12-03
 
 A live browser audit observed the page headline of 265 entries, the 0/261 tracker denominator, and a rendered grid counter of 126/126 after filters were reset. The browser report marked 118 of the 126 visible rows as included in the 261 tracker and eight as outside it. It proposed Lunara, Fennelun, Helion and Soleon as a possible four-entry explanation, but this conflicts with the same report's eight outside-tracker labels and the incomplete 126-row grid. **The four missing records remain UNKNOWN / UNRESOLVED.** See [AniimoPlay Live Browser Audit](aniimoplay-aniidex-live-browser-audit-2026-12-03.md) and the updated [source census JSON](../../../data/aniimo/roster/source-census-reconciliation-2026-12-03.json). Do not promote the four-name hypothesis into canonical records.
+
+
+## Official Wiki direct base-form capture — entries 001–010 — 2026-12-03
+
+- Directly fetched ten numbered Official Wiki Basic Form pages (Emberpup through Tubster) with TinyFish and transcribed page-native source number, identity, elements, combat role, overview, displayed six-stat block and total, habitat/Home Ability raw strings, mobility, trait, skill rows (including separate ATK basic-attack row), and visible Resonance Training rows.
+- The ten pages contain 59 skill rows including ATK basic attacks, 49 named-skill rows across 33 unique skill names, 10 trait rows and 20 visible Resonance Training rows. Each page currently exposes LV6 and LV7 requirements in this extraction.
+- Nine records match exact parent/Basic Form IDs in the 225-row secondary-source catalogue. Celestis has no matching row in that subset and is retained as OUTSIDE_225_SUBSET. All nine matching element sets agree; one match (Inferlupa) has null elements in the secondary table, so its comparison is not evaluated.
+- Exact habitat and Home Ability text is retained raw because the Markdown extraction concatenates adjacent names and labels; no speculative splitting has been performed.
+- Data: [Official Wiki base-form details 001–010](../../../data/aniimo/forms/official-wiki-base-form-details-001-010.json); schema: [base-form detail schema](../../../data/aniimo/schemas/official-wiki-base-form-detail.schema.json).
+- Evidence class is OBSERVED_OFFICIAL_WIKI; verification status is DIRECT_PAGE_CAPTURE_NOT_GAME_CLIENT_VERIFIED. This ten-entry capture does not establish current client truth or complete the full 124/265/277 roster.
