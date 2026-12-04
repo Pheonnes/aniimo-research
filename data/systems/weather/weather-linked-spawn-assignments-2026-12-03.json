@@ -1,0 +1,352 @@
+{
+  "schema_version": "1.0.0",
+  "research_date": "2026-12-03",
+  "status": "secondary_source_corroborated_live_client_pending",
+  "game_data_build": "1.1.3846247",
+  "weather_labels": [
+    {
+      "label": "Sunny",
+      "family": "ordinary_weather",
+      "status": "source_corroborated",
+      "notes": "Clear/base condition; no dedicated weather-form family identified."
+    },
+    {
+      "label": "Rainy",
+      "family": "ordinary_weather",
+      "status": "source_corroborated",
+      "spawn_families": [
+        "Rainstorm Form",
+        "Rainfall Form"
+      ]
+    },
+    {
+      "label": "Thunderstorm",
+      "family": "ordinary_weather",
+      "status": "source_corroborated",
+      "spawn_families": [
+        "Rainstorm Form",
+        "Thunderstorm Form"
+      ]
+    },
+    {
+      "label": "Snowy",
+      "family": "ordinary_weather",
+      "status": "source_corroborated",
+      "spawn_families": [
+        "Snowfield Form"
+      ]
+    },
+    {
+      "label": "Wind",
+      "family": "ordinary_weather",
+      "source_native": "Aniimo Pocket",
+      "status": "conflicted_alias",
+      "spawn_families": [
+        "Tempest Form"
+      ]
+    },
+    {
+      "label": "Storm",
+      "family": "ordinary_weather",
+      "source_native": "AniimoGuide",
+      "status": "conflicted_alias",
+      "spawn_families": [
+        "Tempest Form"
+      ]
+    },
+    {
+      "label": "Prismana Flow",
+      "family": "separate_rare_phenomenon",
+      "status": "separate_from_ordinary_weather",
+      "spawn_families": [
+        "Prismana Form"
+      ]
+    }
+  ],
+  "source_native_counts": [
+    {
+      "source": "AniimoGuide",
+      "updated": "2026-11-02",
+      "build": "1.1.3846247",
+      "scope": "weather-to-region catalogue",
+      "counts": {
+        "rainy": 11,
+        "thunderstorm": 9,
+        "snowy": 5,
+        "storm": 3,
+        "prismana_flow": 18
+      },
+      "headline": "39 forms across 18 regions",
+      "note": "Preserve source counts as reported; condition buckets overlap."
+    },
+    {
+      "source": "AniimoVerse",
+      "updated": "2026-09-19",
+      "scope": "weather and night guide",
+      "counts": {
+        "weather_spawns": 25
+      },
+      "note": "Older snapshot predates later Whisperwake Isles Rainfall/Tempest entries; not directly comparable."
+    }
+  ],
+  "spawn_assignments": [
+    {
+      "region": "Nimbus Fields",
+      "species": "Nimbi",
+      "form": "Rainstorm Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Nimbus Fields",
+      "species": "Turbo",
+      "form": "Rainstorm Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "The Argent Strait",
+      "species": "Tromber",
+      "form": "Basic Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Sea of Flowers",
+      "species": "Thornblade",
+      "form": "Thunderstorm Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Tideblossom Coast",
+      "species": "Luminelle",
+      "form": "Rainstorm Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Forest of Falling Stars",
+      "species": "Stellarys",
+      "form": "Rainstorm Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Forest of Falling Stars",
+      "species": "Tromber",
+      "form": "Beach Form",
+      "weather_labels": [
+        "Rainy",
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Crescent Bay",
+      "species": "Reefish",
+      "form": "Rainstorm Form",
+      "weather_labels": [
+        "Rainy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Crescent Bay",
+      "species": "Coraliz",
+      "form": "Rainstorm Form",
+      "weather_labels": [
+        "Rainy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Rosy Mirelands",
+      "species": "Scrubbit",
+      "form": "Rainfall Form",
+      "weather_labels": [
+        "Rainy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Wildwater Gorge",
+      "species": "Jabster",
+      "form": "Rainfall Form",
+      "weather_labels": [
+        "Rainy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Echoback Landing",
+      "species": "Sherro",
+      "form": "Thunderstorm Form",
+      "weather_labels": [
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Beast Fang Ridge",
+      "species": "Scorchhowl",
+      "form": "Thunderstorm Form",
+      "weather_labels": [
+        "Thunderstorm"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Russet Highlands",
+      "species": "Helmut",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Russet Highlands",
+      "species": "Rookey",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Russet Highlands",
+      "species": "Baleetle",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Russet Highlands",
+      "species": "Waleetle",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Driftwise Meadow",
+      "species": "Pomegg",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Rosetower Woods",
+      "species": "Pomegg",
+      "form": "Snowfield Form",
+      "weather_labels": [
+        "Snowy"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Crescent Bay",
+      "species": "Glameep",
+      "form": "Tempest Form",
+      "weather_labels": [
+        "Storm",
+        "Wind"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Cloudreach Falls",
+      "species": "Jeglid",
+      "form": "Tempest Form",
+      "weather_labels": [
+        "Storm",
+        "Wind"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    },
+    {
+      "region": "Cloudreach Falls",
+      "species": "Jeburst",
+      "form": "Tempest Form",
+      "weather_labels": [
+        "Storm",
+        "Wind"
+      ],
+      "verification_status": "secondary_source_corroborated_live_client_pending"
+    }
+  ],
+  "unresolved": [
+    {
+      "issue": "Wind versus Storm terminology",
+      "details": "Aniimo Pocket labels the Tempest condition Wind; AniimoGuide labels it Storm. Preserve source-native labels; do not normalize."
+    },
+    {
+      "issue": "Snowfield roster count",
+      "details": "AniimoGuide lists five region/form entries; AniimoVerse lists seven snow spawn records including Pawney. Requires current client/data comparison."
+    },
+    {
+      "issue": "Rainfall versus Rainstorm",
+      "details": "Distinct exact form labels. Jabster and Scrubbit are Rainfall; Nimbi, Turbo, Stellarys, Luminelle, Reefish and Coraliz include Rainstorm labels."
+    },
+    {
+      "issue": "Forecast mechanics",
+      "details": "Third-party sources report a region-local 24-hour forecast in four-hour blocks and player-specific world forecasts; live-client verification pending."
+    },
+    {
+      "issue": "Weather gameplay effects",
+      "details": "Spawn gating is supported. Combat/weather modifiers are not accepted without direct source evidence."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AniimoGuide Weather",
+      "url": "https://aniimoguide.com/weather",
+      "updated": "2026-11-02",
+      "build": "1.1.3846247",
+      "scope": "39 forms / 18 regions; weather categories"
+    },
+    {
+      "name": "AniimoPlay Jabster Rainfall",
+      "url": "https://aniimoplay.com/aniidex/jabster-rainfall",
+      "checked": "2026-10-29",
+      "build": "1.1.3846247",
+      "scope": "Jabster Rainfall form, Wildwater Gorge, Rainy"
+    },
+    {
+      "name": "Aniimo Pocket Weather",
+      "url": "https://www.aniimopocket.com/weather/",
+      "accessed": "2026-12-03",
+      "scope": "weather vocabulary and forecast workflow"
+    },
+    {
+      "name": "AniimoVerse Weather",
+      "url": "https://www.aniimoverse.com/guides/weather",
+      "updated": "2026-09-19",
+      "scope": "core weather mechanics, older spawn snapshot"
+    }
+  ]
+}
