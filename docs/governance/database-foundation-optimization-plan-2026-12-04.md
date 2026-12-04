@@ -134,8 +134,10 @@ Run JSON/schema validation, ID uniqueness, foreign-key/reference integrity, dupl
 
 Remaining DB-O1 work is to build a cross-domain dataset register with per-file primary collection/key, schema mapping, record count, provenance coverage, validation state and downstream consumers. Do not mark a dataset schema-validated merely because a schema file exists.
 
-### Immediate next action — DB-O2 facility and entity relationships
+### Immediate next action — finish DB-O1 dataset metadata
 
-Begin with the Homeland facility specification layer because it is a shared join point for recipes, RV unlocks, work abilities, staffing, utilities and logistics. Keep the existing 29-facility navigation registry lightweight; add a separate canonical specification dataset with field-level source provenance and explicit unknowns. Then continue the cross-domain ID/relationship audit.
+Build the cross-domain dataset register from the existing structured files. For each data file, capture its owner, record role, primary collection and key, record count where meaningful, schema mapping, provenance coverage, validation state, consumers and update rule. Keep source captures, audits, canonical records, derived outputs and operational state visibly distinct. Do not infer a schema or claim validation where none exists.
 
-**Acceptance:** each facility ID joins to a source-backed specification or an explicit field-level unknown; recipe, RV and worker datasets join by stable IDs; no source facts are duplicated or silently inferred.
+After DB-O1 is complete, proceed to DB-O2 with the Homeland facility specification layer. Keep the 29-facility navigation registry lightweight and add a separate canonical specification dataset with field-level provenance. This creates the stable join point for recipes, RV unlocks, work abilities, staffing, utilities and logistics.
+
+**Acceptance:** every structured data file has a declared owner and role; dataset/schema coverage and validation status are explicit; all facility IDs join to source-backed specifications or localized unknowns; no source facts are duplicated or silently inferred.
