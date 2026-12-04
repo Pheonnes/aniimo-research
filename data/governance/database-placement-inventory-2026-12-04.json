@@ -47,8 +47,8 @@
     "aniimo-encyclopedia": 15,
     "schema-governance": 7,
     "research-governance": 2,
-    "homeland-systems": 14,
     "homeland-evidence-audits": 18,
+    "homeland-systems": 14,
     "homeland-production": 18
   },
   "dropbox_summary_by_owner": {
@@ -2007,7 +2007,7 @@
       "current_path": "docs/homeland/foundations/aniimax-six-unverified-output-row-register-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/aniimax-six-unverified-output-row-register-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Unverified source-row register belongs with evidence audits."
     },
     {
       "path": "docs/homeland/foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md",
@@ -2016,7 +2016,7 @@
       "current_path": "docs/homeland/foundations/blazing-stove-formula-lifecycle-audit-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/blazing-stove-formula-lifecycle-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Dated facility formula audit."
     },
     {
       "path": "docs/homeland/foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md",
@@ -2025,7 +2025,7 @@
       "current_path": "docs/homeland/foundations/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/chimney-kiln-rv-ore-chain-reconciliation-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Cross-source ore-chain reconciliation."
     },
     {
       "path": "docs/homeland/foundations/economy-logistics.md",
@@ -2041,18 +2041,18 @@
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/facility-index.md",
-      "recommended_path": "docs/homeland/systems/facility-index.md",
+      "recommended_path": "docs/homeland/facilities/README.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Facility navigation belongs with the facility catalogue."
     },
     {
       "path": "docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md",
-      "recommended_path": "docs/homeland/systems/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md",
+      "recommended_path": "docs/homeland/audits/farmland-30-vs-40-minute-growth-time-conflict-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Explicit source conflict belongs in the audit area."
     },
     {
       "path": "docs/homeland/foundations/farmland-cross-source-scope-reconciliation-2026-12-02.md",
@@ -2061,7 +2061,7 @@
       "current_path": "docs/homeland/foundations/farmland-cross-source-scope-reconciliation-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/farmland-cross-source-scope-reconciliation-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Source reconciliation belongs in the audit area."
     },
     {
       "path": "docs/homeland/foundations/growables-raw-materials.md",
@@ -2077,9 +2077,9 @@
       "owner": "homeland-evidence-audits",
       "type": "audit-milestone-or-reconciliation",
       "current_path": "docs/homeland/foundations/homeland-resource-completion-collection-hauling-register-2026-12-02.md",
-      "recommended_path": "docs/homeland/audits/homeland-resource-completion-collection-hauling-register-2026-12-02.md",
+      "recommended_path": "docs/homeland/resources/resource-lifecycle.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Canonical resource completion, collection, hauling and storage lifecycle reference."
     },
     {
       "path": "docs/homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md",
@@ -2088,7 +2088,7 @@
       "current_path": "docs/homeland/foundations/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/homeland-source-scope-and-build-4047363-attribution-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Source-scope/build attribution audit."
     },
     {
       "path": "docs/homeland/foundations/hpf-1-production-intelligence-milestone.md",
@@ -2097,7 +2097,7 @@
       "current_path": "docs/homeland/foundations/hpf-1-production-intelligence-milestone.md",
       "recommended_path": "docs/homeland/audits/hpf-1-production-intelligence-milestone.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Dated milestone and acceptance record."
     },
     {
       "path": "docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md",
@@ -2106,7 +2106,7 @@
       "current_path": "docs/homeland/foundations/hpf-1-source-reconciliation-first-dependency-cluster.md",
       "recommended_path": "docs/homeland/audits/hpf-1-source-reconciliation-first-dependency-cluster.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Source-reconciliation milestone audit."
     },
     {
       "path": "docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md",
@@ -2115,7 +2115,7 @@
       "current_path": "docs/homeland/foundations/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md",
       "recommended_path": "docs/homeland/audits/hpf-1a-canonical-recipe-catalogue-dependency-graph-milestone.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Dated milestone acceptance record."
     },
     {
       "path": "docs/homeland/foundations/hpf-1a-notion-migration-reconciliation-2026-12-03.md",
@@ -2124,7 +2124,7 @@
       "current_path": "docs/homeland/foundations/hpf-1a-notion-migration-reconciliation-2026-12-03.md",
       "recommended_path": "docs/homeland/audits/hpf-1a-notion-migration-reconciliation-2026-12-03.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Historical migration reconciliation."
     },
     {
       "path": "docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md",
@@ -2133,7 +2133,7 @@
       "current_path": "docs/homeland/foundations/hpf-1b-primary-resource-systems-catalogue-milestone.md",
       "recommended_path": "docs/homeland/audits/hpf-1b-primary-resource-systems-catalogue-milestone.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Dated resource-catalogue milestone record."
     },
     {
       "path": "docs/homeland/foundations/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md",
@@ -2142,7 +2142,7 @@
       "current_path": "docs/homeland/foundations/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/jukebox-dryer-bouncy-brew-keg-claw-game-cooker-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Multi-facility audit."
     },
     {
       "path": "docs/homeland/foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md",
@@ -2151,7 +2151,7 @@
       "current_path": "docs/homeland/foundations/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/phonolfactory-table-formula-lifecycle-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Facility formula lifecycle audit."
     },
     {
       "path": "docs/homeland/foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md",
@@ -2160,25 +2160,25 @@
       "current_path": "docs/homeland/foundations/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/primary-resource-aniimoplay-recipe-index-crosswalk-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Cross-source row crosswalk."
     },
     {
       "path": "docs/homeland/foundations/primary-resource-co-output-classification-correction-2026-12-02.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/primary-resource-co-output-classification-correction-2026-12-02.md",
-      "recommended_path": "docs/homeland/systems/primary-resource-co-output-classification-correction-2026-12-02.md",
+      "recommended_path": "docs/homeland/audits/primary-resource-co-output-classification-correction-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Correction record for source-native co-output classification."
     },
     {
       "path": "docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/primary-resource-systems-source-native-manifests-2026-12-02.md",
-      "recommended_path": "docs/homeland/systems/primary-resource-systems-source-native-manifests-2026-12-02.md",
+      "recommended_path": "docs/homeland/resources/primary-resource-source-manifests.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Source-native resource manifests belong beside the structured resource catalogue."
     },
     {
       "path": "docs/homeland/foundations/README.md",
@@ -2187,16 +2187,16 @@
       "current_path": "docs/homeland/foundations/README.md",
       "recommended_path": "docs/homeland/systems/README.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Navigation for durable Homeland system references."
     },
     {
       "path": "docs/homeland/foundations/recipe-scope-production-economics-integration.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/recipe-scope-production-economics-integration.md",
-      "recommended_path": "docs/homeland/systems/recipe-scope-production-economics-integration.md",
+      "recommended_path": "docs/homeland/recipes/production-economics.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Cross-facility recipe scope and production economics."
     },
     {
       "path": "docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md",
@@ -2205,43 +2205,43 @@
       "current_path": "docs/homeland/foundations/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/rv-processing-execution-and-calculator-scope-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Processing execution and calculator scope audit."
     },
     {
       "path": "docs/homeland/foundations/rv-progression-modules.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/rv-progression-modules.md",
-      "recommended_path": "docs/homeland/systems/rv-progression-modules.md",
+      "recommended_path": "docs/homeland/rv-progression/modules.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "RV module unlock requirements belong with RV progression."
     },
     {
       "path": "docs/homeland/foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md",
-      "recommended_path": "docs/homeland/systems/rv2-22-phased-resource-supply-upgrade-gate-model-2026-12-02.md",
+      "recommended_path": "docs/homeland/rv-progression/phased-resource-supply-model.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "RV-gated material supply model belongs with RV progression."
     },
     {
       "path": "docs/homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md",
-      "recommended_path": "docs/homeland/systems/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md",
+      "recommended_path": "docs/homeland/audits/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Explicit RV material-cost conflict belongs in the audit area."
     },
     {
       "path": "docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/rv6-22-dual-chain-production-model-2026-12-02.md",
-      "recommended_path": "docs/homeland/systems/rv6-22-dual-chain-production-model-2026-12-02.md",
+      "recommended_path": "docs/homeland/recipes/rv6-22-dual-chain-production-model-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Cross-facility ore and woodworking production chains."
     },
     {
       "path": "docs/homeland/foundations/simmering-pot-formula-lifecycle-audit-2026-12-02.md",
@@ -2250,7 +2250,7 @@
       "current_path": "docs/homeland/foundations/simmering-pot-formula-lifecycle-audit-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/simmering-pot-formula-lifecycle-audit-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Facility formula lifecycle audit."
     },
     {
       "path": "docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md",
@@ -2259,7 +2259,7 @@
       "current_path": "docs/homeland/foundations/source-row-gap-localization-and-ingestion-status-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/source-row-gap-localization-and-ingestion-status-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Source-row gap and ingestion status audit."
     },
     {
       "path": "docs/homeland/foundations/system-foundations.md",
@@ -2277,16 +2277,16 @@
       "current_path": "docs/homeland/foundations/woodworking-bench-rv-material-chain-errata-2026-12-02.md",
       "recommended_path": "docs/homeland/audits/woodworking-bench-rv-material-chain-errata-2026-12-02.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Evidence audit/milestone belongs in a dedicated audit area, separate from durable mechanics reference."
+      "reason": "Errata and source correction record."
     },
     {
       "path": "docs/homeland/foundations/work-ability-timing.md",
       "owner": "homeland-systems",
       "type": "system-reference-or-audit",
       "current_path": "docs/homeland/foundations/work-ability-timing.md",
-      "recommended_path": "docs/homeland/systems/work-ability-timing.md",
+      "recommended_path": "docs/homeland/work-abilities/timing.md",
       "disposition": "REVIEW_RELOCATE",
-      "reason": "Durable system reference belongs in a systems/foundations area, not mixed with audit records."
+      "reason": "Work-rate timing belongs with work-ability and staffing rules."
     },
     {
       "path": "docs/homeland/README.md",
