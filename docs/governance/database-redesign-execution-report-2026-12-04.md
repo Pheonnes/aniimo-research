@@ -128,3 +128,14 @@ The schema catalogue has expanded from 30 to 38 mapped datasets. New coverage in
 The first validation pass surfaced real shape differences: the worker-suitability model stores ability-level rosters as arrays, the staffing baseline's method is structured, and the resource catalogue uses output IDs for Mine rows rather than formula IDs. The schemas were adjusted to preserve those source structures instead of forcing the data into an incorrect normalized shape.
 
 **Verified result:** GitHub Actions run 47332169568 completed the mapped-dataset validation step successfully for all 38 mapped datasets. The catalogue records 38 schema mappings and 38 passing validation claims. **17 of 55 datasets remain unmapped.**
+
+
+## 7. DB-O1 schema coverage completed — 2026-12-04
+
+The dataset catalogue now maps every one of the 55 registered structured JSON datasets to a formal JSON Schema. The final 17 mappings cover Aniimo cross-source audit batches and summaries, the cross-platform placement inventory, Homeland dataset and facility registries, controlled-test contracts and templates, project foundation progress, research-monitor configuration/state and Season 1 impact history.
+
+The first full-inventory CI pass exposed five contract mismatches. The schemas were corrected to match the actual stored data types: source-system inventory metadata is an object; optional dataset-registry exclusions are not mandatory; controlled-test field contracts and maintenance rules are objects; and the season checklist status accepts the source's string representation. All corrections preserve source data without forcing a false shape.
+
+**Verified result:** GitHub Actions run 47332602887 completed successfully. It reports **55 schema-mapped datasets, 55 passing datasets, and 55 registered datasets**. The workflow also completed JSON parsing and Python syntax checks successfully.
+
+The catalogue now records 55 schema mappings and 55 passing validation claims for the 2026-12-04 CI run. This closes the structural schema-mapping portion of DB-O1. It does **not** close semantic integrity: stable cross-file foreign keys, duplicate natural-key checks, source-field provenance completeness and consumer/runtime mappings remain separate work.
