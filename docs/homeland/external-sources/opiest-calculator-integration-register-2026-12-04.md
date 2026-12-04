@@ -143,13 +143,13 @@ This register is a navigational and comparison artifact. Canonical item, formula
 - 27 named item examples checked: 26 exact canonical item-name matches. One unresolved guide label, "Flour", is not mapped to a canonical identity.
 - Four Quick Formula names are controls/variants, not separate item identities.
 - All 9 named OPIEST facility families resolve to canonical facility IDs.
-- Only 6 of the 9 have a populated placement-cap schedule in the current canonical facility specification; several OPIEST caps therefore remain comparison gaps.
+- 7 of the 9 have a populated placement-cap schedule in the current canonical facility specification; Well and Mine placement-cap schedules remain unstated.
 - The sample is not a full 220+ item reconciliation.
 
 
 ## Latest benchmark reconstruction
 
-- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled. The canonical graph already records Cocoa Powder and Milled Rice output quantities as 1 each, source-transcribed from the Carousel Mill recipe ledger. Farmland RV20 and Woodland placement-cap evidence remains incomplete.
+- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled. The canonical graph already records Cocoa Powder and Milled Rice output quantities as 1 each, source-transcribed from the Carousel Mill recipe ledger. Farmland and Woodland placement-cap schedules are now source-reconciled through RV22. Well and Mine caps remain unstated.
 
 
 ## Land-utilization reconciliation (2026-12-04)
@@ -159,3 +159,11 @@ This register is a navigational and comparison artifact. Canonical item, formula
 - OPIEST's reported 10.53 Farmland and 8 Woodland figures imply yields/allocation rules not represented in the source-native catalogue. Quick Rice can reduce the Rice batch-equivalent, but no Quick Cranberry, Quick Premium Wheat or Quick Cocoa formula is recorded.
 - The 26-November automatic-rain change makes the old "watered twice" Farmland source snapshot unsafe to use as a current multiplier. No current post-patch yield or crop-by-crop timing multiplier has been added.
 - No canonical yield, formula or placement-cap values were changed. OPIEST land estimates remain a benchmark target, not promoted facts.
+
+
+## Facility-cap reconciliation update (2026-12-04)
+- Farmland: RV20 40, RV21 40, RV22 42. Added to the canonical schedule from the RV1–RV22 Aniiland progression table and cross-checked against the RV20 database page.
+- Woodland: RV2 3; +1 per RV through RV19 20; RV20 20; RV21 20; RV22 21. Added from the Aniiland progression table and cross-checked against the RV20 database page.
+- Updated canonical specification: `data/homeland/facilities/facility-specifications.json`.
+- Updated focused ledgers: `docs/homeland/facilities/farmland/upgrades.md` and `docs/homeland/facilities/woodland/upgrades.md`.
+- Well and Mine placement-cap schedules remain unstated; do not infer them.
