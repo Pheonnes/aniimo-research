@@ -11,17 +11,17 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 237,
+    "canonical_items": 240,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 167,
-    "total_formulas": 181,
-    "total_input_edges": 324,
-    "total_output_edges": 181,
-    "normalized_downstream_formulas": 167,
+    "downstream_facility_formulas": 170,
+    "total_formulas": 184,
+    "total_input_edges": 327,
+    "total_output_edges": 184,
+    "normalized_downstream_formulas": 170,
     "phonolfactory_formulas": 16,
     "simmering_pot_formulas": 17,
     "bouncy_brew_keg_formulas": 20,
@@ -33,7 +33,8 @@
     "chimney_kiln_formulas": 4,
     "woodworking_bench_formulas": 4,
     "joy_wheel_loom_formulas": 7,
-    "aniipod_maker_formulas": 3
+    "aniipod_maker_formulas": 3,
+    "dance_pad_polisher_formulas": 3
   },
   "sources": [
     {
@@ -2308,6 +2309,42 @@
       "aliases": [],
       "notes": [
         "Capture utility item; no Co-op Store sale value listed."
+      ]
+    },
+    {
+      "item_id": "item-growth-bud",
+      "canonical_name": "Growth Bud",
+      "item_type": "aniimo_exp_consumable",
+      "known_acquisition_routes": [
+        "Dance Pad Polisher"
+      ],
+      "aliases": [],
+      "notes": [
+        "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ]
+    },
+    {
+      "item_id": "item-growth-flower",
+      "canonical_name": "Growth Flower",
+      "item_type": "aniimo_exp_consumable",
+      "known_acquisition_routes": [
+        "Dance Pad Polisher"
+      ],
+      "aliases": [],
+      "notes": [
+        "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
+      ]
+    },
+    {
+      "item_id": "item-growth-fruit",
+      "canonical_name": "Growth Fruit",
+      "item_type": "aniimo_exp_consumable",
+      "known_acquisition_routes": [
+        "Dance Pad Polisher"
+      ],
+      "aliases": [],
+      "notes": [
+        "EXP per item is source-corroborated; this facility recipe produces a fixed batch quantity."
       ]
     }
   ],
@@ -6031,6 +6068,87 @@
       "source_path": "docs/homeland/facilities/aniipod-maker.md",
       "source_section": "Complete recipe catalogue",
       "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+    },
+    {
+      "formula_id": "dance-pad-polisher-growth-bud",
+      "facility_id": "dance-pad-polisher",
+      "output_item_id": "item-growth-bud",
+      "output_quantity": 3,
+      "formula_variant": "standard",
+      "workload": 1200,
+      "required_ability": "Lightning",
+      "required_ability_level": 1,
+      "facility_level": 1,
+      "rv_unlock": 2,
+      "facility_tier": "Lv1 / RV2",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 1200,
+        "at_120_percent_seconds": 1000,
+        "timer_status": "source-reported/modelled; per recipe fixed timer"
+      },
+      "output_item_effect": {
+        "aniimo_exp_per_item": 1000,
+        "total_exp_per_batch": 3000
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+      "source_section": "Complete recipe catalogue and EXP output",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+    },
+    {
+      "formula_id": "dance-pad-polisher-growth-flower",
+      "facility_id": "dance-pad-polisher",
+      "output_item_id": "item-growth-flower",
+      "output_quantity": 2,
+      "formula_variant": "standard",
+      "workload": 3000,
+      "required_ability": "Lightning",
+      "required_ability_level": 2,
+      "facility_level": 2,
+      "rv_unlock": 5,
+      "facility_tier": "Lv2 / RV5",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 2400,
+        "at_120_percent_seconds": 2000,
+        "timer_status": "source-reported/modelled; per recipe fixed timer"
+      },
+      "output_item_effect": {
+        "aniimo_exp_per_item": 5000,
+        "total_exp_per_batch": 10000
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+      "source_section": "Complete recipe catalogue and EXP output",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+    },
+    {
+      "formula_id": "dance-pad-polisher-growth-fruit",
+      "facility_id": "dance-pad-polisher",
+      "output_item_id": "item-growth-fruit",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 5400,
+      "required_ability": "Lightning",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 7,
+      "facility_tier": "Lv3 / RV7",
+      "electric_method": {
+        "available_from_rv": 12,
+        "timer_seconds": 3600,
+        "at_120_percent_seconds": 3000,
+        "timer_status": "source-reported/modelled; per recipe fixed timer"
+      },
+      "output_item_effect": {
+        "aniimo_exp_per_item": 25000,
+        "total_exp_per_batch": 25000
+      },
+      "source_reported_sale_value": null,
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+      "source_section": "Complete recipe catalogue and EXP output",
+      "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
     }
   ],
   "input_edges": [
@@ -8301,6 +8419,27 @@
       "quantity": 6,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/aniipod-maker.md"
+    },
+    {
+      "from_item_id": "item-potato",
+      "to_formula_id": "dance-pad-polisher-growth-bud",
+      "quantity": 23,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md"
+    },
+    {
+      "from_item_id": "item-soybean",
+      "to_formula_id": "dance-pad-polisher-growth-flower",
+      "quantity": 16,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md"
+    },
+    {
+      "from_item_id": "item-rose",
+      "to_formula_id": "dance-pad-polisher-growth-fruit",
+      "quantity": 8,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md"
     }
   ],
   "output_edges": [
@@ -9570,6 +9709,27 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/aniipod-maker.md"
+    },
+    {
+      "from_formula_id": "dance-pad-polisher-growth-bud",
+      "to_item_id": "item-growth-bud",
+      "quantity": 3,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md"
+    },
+    {
+      "from_formula_id": "dance-pad-polisher-growth-flower",
+      "to_item_id": "item-growth-flower",
+      "quantity": 2,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md"
+    },
+    {
+      "from_formula_id": "dance-pad-polisher-growth-fruit",
+      "to_item_id": "item-growth-fruit",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/dance-pad-polisher.md"
     }
   ],
   "byproduct_rules": [
@@ -9952,6 +10112,9 @@
     "Joy Wheel Loom: footprint and Habitability are not listed in the current in-game-checked station record; do not infer.",
     "Aniipod Maker: no Co-op Store sale values are listed; capture devices are utility outputs, not ordinary Home Coin products.",
     "Aniipod Maker: catch-rate multipliers (base, Pro 1.5×, Mega 2×) are community-guide values, not controlled in-client tests.",
-    "Aniipod Maker: Mine supply and hauling must be modeled as separate upstream stages; Aniipod requires two Rock Mine batches for one Maker batch."
+    "Aniipod Maker: Mine supply and hauling must be modeled as separate upstream stages; Aniipod requires two Rock Mine batches for one Maker batch.",
+    "Dance Pad Polisher: no matching personality bonus is listed; staff by Lightning ability level and opportunity cost.",
+    "Dance Pad Polisher: EXP values per item are source-corroborated; full EXP optimization also depends on target Aniimo's current EXP requirement and external Growth-item acquisition.",
+    "Dance Pad Polisher: crop growth, preparation, watering, harvesting and hauling are separate upstream stages; E-mode timers are not whole-chain times."
   ]
 }
