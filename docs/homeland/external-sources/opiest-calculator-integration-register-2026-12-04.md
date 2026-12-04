@@ -143,13 +143,13 @@ This register is a navigational and comparison artifact. Canonical item, formula
 - 27 named item examples checked: 26 exact canonical item-name matches. One unresolved guide label, "Flour", is not mapped to a canonical identity.
 - Four Quick Formula names are controls/variants, not separate item identities.
 - All 9 named OPIEST facility families resolve to canonical facility IDs.
-- 7 of the 9 have a populated placement-cap schedule in the current canonical facility specification; Well and Mine placement-cap schedules remain unstated.
+- All 9 of the 9 named OPIEST facility families now have populated placement-cap schedules in the canonical facility specification.
 - The sample is not a full 220+ item reconciliation.
 
 
 ## Latest benchmark reconstruction
 
-- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled. The canonical graph already records Cocoa Powder and Milled Rice output quantities as 1 each, source-transcribed from the Carousel Mill recipe ledger. Farmland and Woodland placement-cap schedules are now source-reconciled through RV22. Well and Mine caps remain unstated.
+- [OPIEST RV20 Cranberry Chocolate benchmark audit](opiest-rv20-cranberry-chocolate-benchmark-audit-2026-12-04.md): recipe chain reconstructed and Well demand now reproduces the 3.75-Well benchmark under the Resource Detector Lv6 + Water Lv4 + Faithful assumptions. Land utilization remains unreconciled. The canonical graph already records Cocoa Powder and Milled Rice output quantities as 1 each, source-transcribed from the Carousel Mill recipe ledger. Farmland and Woodland placement-cap schedules are now source-reconciled through RV22. Well and Mine placement-cap schedules have now been populated from the RV progression records.
 
 
 ## Land-utilization reconciliation (2026-12-04)
@@ -167,3 +167,10 @@ This register is a navigational and comparison artifact. Canonical item, formula
 - Updated canonical specification: `data/homeland/facilities/facility-specifications.json`.
 - Updated focused ledgers: `docs/homeland/facilities/farmland/upgrades.md` and `docs/homeland/facilities/woodland/upgrades.md`.
 - Well and Mine placement-cap schedules remain unstated; do not infer them.
+
+
+## Complete facility-cap reconciliation (2026-12-04)
+- Well: 1 at RV4, 2 at RV8, 3 at RV14, 4 at RV19; cap remains 4 through RV22.
+- Mine: 2 at RV3, then +1 every two RV levels through 10 at RV19; cap remains 10 through RV22.
+- Sources: https://aniimotools.dev/systems/homeland/stations/well/ and https://aniimotools.dev/systems/homeland/stations/mine/ (in-game snapshots checked 27 Nov 2026); RV19/RV20 database pages cross-check the terminal caps.
+- Result: all 9 named OPIEST facility cap schedules are populated in `facility-specifications.json`. This resolves the cap coverage gap for this nine-facility comparison set.
