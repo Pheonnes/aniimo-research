@@ -78,7 +78,9 @@
         "formal_schema_mappings",
         "formal_validation_claims",
         "floot_runtime_status_counts",
-        "downstream_consumer_declarations"
+        "downstream_consumer_declarations",
+        "provenance_granularity_counts",
+        "provenance_audit_status_counts"
       ],
       "properties": {
         "total_files": {
@@ -136,6 +138,20 @@
         "downstream_consumer_declarations": {
           "type": "integer",
           "minimum": 0
+        },
+        "provenance_granularity_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "provenance_audit_status_counts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
         }
       },
       "additionalProperties": true
@@ -159,7 +175,9 @@
           "downstream_consumers_status",
           "notes",
           "schema_validation_mode",
-          "floot_runtime_status"
+          "floot_runtime_status",
+          "provenance_granularity",
+          "provenance_audit_status"
         ],
         "properties": {
           "path": {
@@ -234,6 +252,37 @@
               "reference_only",
               "project_operations_only",
               "test_capture_only"
+            ]
+          },
+          "provenance_granularity": {
+            "enum": [
+              "file_and_record_source_evidence",
+              "file_level_source_reconciliation",
+              "record_level_source_provenance",
+              "file_level_source_provenance",
+              "project_registry_metadata",
+              "generated_documentation_metadata",
+              "documentation_navigation_metadata",
+              "field_level_source_provenance",
+              "record_and_edge_level_source_provenance",
+              "file_and_record_source_provenance",
+              "derived_inputs_and_method",
+              "methodology_only",
+              "no_observation_template",
+              "mixed_source_and_derived",
+              "project_metadata",
+              "operational_configuration",
+              "operational_state",
+              "source_linked_audit",
+              "derived_relationships_with_source_lineage"
+            ]
+          },
+          "provenance_audit_status": {
+            "enum": [
+              "not_audited",
+              "field_level_provenance_encoded_audit_pending",
+              "source_lineage_declared_audit_pending",
+              "metadata_scope_only"
             ]
           }
         },
