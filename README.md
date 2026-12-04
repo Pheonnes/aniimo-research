@@ -8,6 +8,8 @@ Structured, source-aware research for Aniimo. The repository is organized so tha
 
 ## Current checkpoint — 2026-12-03
 
+- [Priority research sweep — 2026-12-03](docs/governance/priority-research-sweep-2026-12-03.md) records the current evidence boundary for post-November-26 Pathfinder levels, Safari requirements/compensation, Crescent Bay Legendary quest mapping, the 265-entry Aniidex count discrepancy, and the nine open Homeland crosswalks. It also flags a mismatch between the consolidated 585-row Homeland JSON's 222-pair metadata and the 261-profile census; the unique-profile metadata must be audited before downstream use.
+
 ## Weather-system research checkpoint — 2026-12-03
 
 - Added a preliminary weather-system report and structured weather-linked spawn assignments. Secondary-source research supports region-local weather, 24-hour forecasts in four-hour blocks, Rainy / Thunderstorm / Snowy and a Whisperwake Tempest condition; exact Wind-versus-Storm terminology remains unresolved.
