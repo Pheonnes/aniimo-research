@@ -4,6 +4,7 @@ Schemas define the shape and validation contract for structured records. They ar
 
 ## Shared schema location
 
+- [Homeland facility specifications schema](facility-specifications.schema.json) — facility unlocks, levels, staffing slots, storage, power, environment and placement metadata.
 - [Cross-domain dataset catalogue schema](dataset-catalogue.schema.json) — metadata contract for all structured JSON data files under `data/`.
 
 - [Homeland production graph schema](homeland-production-graph.schema.json) — canonical item, formula, input/output edge, resource link, byproduct and downstream-consumer graph.
