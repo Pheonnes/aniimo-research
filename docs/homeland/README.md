@@ -25,6 +25,8 @@
 
 ## Primary resource systems
 
+- [Bouncy Brew Keg — complete 20-recipe catalogue](resources/bouncy-brew-keg-full-catalogue-2026-12-04.md)
+
 - [Crafting Table — complete 32-recipe catalogue](resources/crafting-table-full-catalogue-2026-12-04.md)
 
 - [Jukebox Dryer — full 14-recipe catalogue](resources/jukebox-dryer-full-catalogue-2026-12-04.md)
