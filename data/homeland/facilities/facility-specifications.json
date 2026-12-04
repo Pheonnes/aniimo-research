@@ -81,7 +81,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "2×2",
@@ -259,7 +259,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -354,7 +354,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -451,7 +451,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -549,7 +549,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "5.5×5.5",
@@ -659,7 +659,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "4×4",
@@ -758,7 +758,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "2.5×2.5",
@@ -853,7 +853,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "3.5×3.5",
@@ -948,7 +948,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "1.5×1.5",
@@ -1049,7 +1049,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "3×3",
@@ -1143,7 +1143,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "3.5×3.5",
@@ -1235,7 +1235,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "2×1.5",
@@ -1318,7 +1318,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "5.5×5.5",
@@ -1402,7 +1402,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -1494,7 +1494,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "2.5×1.75",
@@ -1595,7 +1595,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "2.5×2",
@@ -1687,7 +1687,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "4.5×4.5",
@@ -1775,7 +1775,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "4.5×4.5",
@@ -2374,7 +2374,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -2469,7 +2469,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -2562,7 +2562,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -2655,7 +2655,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -2744,7 +2744,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": null,
@@ -2821,7 +2821,7 @@
         },
         "coverage": {
           "value": null,
-          "status": "not_applicable_or_unknown"
+          "status": "not_applicable"
         },
         "footprint": {
           "value": "2×2",
