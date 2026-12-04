@@ -5,9 +5,10 @@ Stage-based player guidance, first-clear optimization, currency priorities and e
 - [Player progression — stage-based route and min-max](stage-based-progression.md)
 - [Pathfinder Challenges — encounter and reward optimization](pathfinder-challenges.md)
 - [Crescent Bay Legendary badge requirements audit — 2026-12-03](crescent-bay-legendary-badge-requirements-audit-2026-12-03.md)
+- [Whisperwake Pathfinder census and post-patch impact — 2026-12-03](whisperwake-pathfinder-census-and-post-patch-impact-2026-12-03.md)
 - [Currencies and resource economy](currency-economy.md)
 
-## Current research baseline — 2026-12-01
+## Current research baseline — 2026-12-03
 
 - Current patch baseline: official November 26 update; Season 2 is announced for December 10 and is not yet live as of this snapshot.
 - Progression gates, event windows and qualitative difficulty changes are taken from the official November 26 notice.
@@ -30,6 +31,8 @@ Stage-based player guidance, first-clear optimization, currency priorities and e
 The December 1 audit reconciled the 9 badge-holding Elite count against an 11-name fixed-level/high-end Pathfinder list, added the official November 26 progression gates and limited-time Fantasy Resonance acquisition route, and added conditional Primegy arithmetic plus currency-token taxonomy rules. See the individual records for evidence and unresolved questions.
 
 The December 3 Crescent Bay badge audit corroborates the Crescent Glow I–III and Dreamfoam Ode requirements. It identifies three Crescent Bay `Legend:` quest records as the strongest candidates for the Legendary Crescent Glow challenge gate, while preserving the badge-to-quest mapping as unconfirmed.
+
+The December 3 Whisperwake Pathfinder register captures all 14 named challenge records and their November 2 pre-patch levels, coordinates and selected unlock/reward facts. It preserves the November 26 post-patch trainer/round levels as OPEN because the official notice does not identify the affected trainers or replacement values. The linked Safari requirements and compensation quantity also remain OPEN.
 
 ## Notion migration reconciliation — 2026-12-03
 
