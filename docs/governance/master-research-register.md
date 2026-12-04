@@ -123,10 +123,11 @@ Fifty Official Wiki page records are captured and paired with AniimoVerse pages:
 - Evidence class: OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION; no live-client reward-screen verification claimed. Keep reward totals separate from Growth Story and optional Journey rewards.
 
 
-## Main Story reward row-sum checkpoint — 2026-12-03
+## Season 1 closure official-notice impact audit — 2026-12-03
 
-- Transcribed and summed the 23 Main Story reward rows from AniimoGuide's current-build quest index (build 1.1.3846247; page updated 2026-12-01).
-- Derived totals: 818,000 Credits; 27,800 Safaris; 142,227 Aniimo EXP; 30 Growth Flower; 160 Growth Fruit; 12 Irisalis Petals; 7 Echoes of the Sea; 40 Aniipod; 50 Aniipod Pro; 120 Aniipod Mega; 3 Tumblers; 300 Voxel Coin; 1 Irisalis Armlet.
-- Independent AniimoVerse aggregate agrees on Credits, Safaris, Aniimo EXP, Irisalis Petals, Echoes of the Sea, Growth Fruit, Aniipod Mega and Aniipod Pro. The extra item totals are derived from AniimoGuide's individual rows.
-- Data: [main-story-quest-rewards-23-2026-12-03.json](../../../data/progression/main-story-quest-rewards-23-2026-12-03.json). Narrative audit: [main-story-quest-reward-audit-2026-12-03.md](../progression/main-story-quest-reward-audit-2026-12-03.md).
-- Evidence class: OBSERVED_SECONDARY_SOURCE_TRANSCRIPTION; no live-client reward-screen verification claimed. Keep reward totals separate from Growth Story and optional Journey rewards.
+- Completed a source-linked interpretation of all 25 Season 1 closure checklist items against the official December 3 notice. This resolves publisher-stated behavior, not canonical item IDs or live-client post-transition state.
+- Europe ends December 9 at 23:00 UTC; Egg Heist settlement is 22:30 UTC. Americas/APAC use their published regional times.
+- Important distinctions: Windchaser Stamps convert to Credits at 1:2000; Interlink unclaimed rewards are mailed while Holo-Battle Sim unclaimed rewards are lost; Prismatic Energy, uncaught spawned Prismana and Elite Training/Journey Journal progress carry over.
+- Homeland seed/confection conversion rates, some mail expiry categories and final exchange details remain OPEN. All 25 checklist rows remain open for canonical joins/client verification.
+- Audit: [Season 1 closure official-notice impact audit](../version-history/season-1-closure-official-notice-impact-audit-2026-12-03.md); [structured transition data](../../data/version-history/season-1-closure-impact-2026-12-03.json).
+- Evidence: official primary notice https://www.aniimo.com/newslist/detail/100359.
