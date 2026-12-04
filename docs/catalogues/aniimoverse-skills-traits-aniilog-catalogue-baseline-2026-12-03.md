@@ -1,48 +1,60 @@
-# AniimoVerse Skills, Traits and Aniilog Catalogue Baseline — 2026-12-03
+# AniimoVerse Skills, Traits and Aniilog — Fresh Source Checkpoint (2026-12-03)
 
 ## Purpose
 
-Record the visible catalogue scope and source-native counters for the AniimoVerse Skills, Traits and Aniilog pages. This is an inventory baseline, not a transcription of every record and not proof of live-client verification.
+Record a fresh check of the public AniimoVerse catalogue counters and reconcile them with the structured catalogues already present in this repository. This is a source-counter verification checkpoint, not a duplicate transcription project.
 
-## Source-native catalogue counts
+## Current visible source counters
 
-| Dataset | Visible count | Subdivision / related counter | Scope note |
-|---|---:|---|---|
-| Aniimo Skills | 355 skill records | 282 Combat, 53 Ultimate, 20 Innate | The category counts sum to 355. The page is paginated (72 records per page; five pages). |
-| Aniimo Traits | 72 trait records | 44 shared, 28 exclusive | The shared/exclusive counts sum to 72. |
-| Aniilog | 124 Aniimo | 277 forms, 9 elements, 605 skills | 605 is the Aniilog page's related skill counter; do not treat it as 605 unique skill definitions. |
+| Dataset | Current page count | Source-native split / related counter |
+|---|---:|---|
+| Skills | 355 | 282 Combat, 53 Ultimate, 20 Innate |
+| Traits | 72 | 44 shared, 28 exclusive |
+| Aniilog | 124 Aniimo | 277 forms, 9 elements, 605 related skill references |
 
-## Source and evidence classification
+The visible counters are internally additive where applicable: 282 + 53 + 20 = 355; 44 + 28 = 72.
+
+## Existing canonical structured records — already ingested
+
+This research is not new ingestion. The repository already contains:
+
+- [355 skill source-list records](../../data/aniimo/skills/skill-definitions-355.json)
+- [72 trait source-list records](../../data/aniimo/traits/trait-definitions-72.json)
+- [Skill source-record schema](../../data/aniimo/schemas/skill-definition-source-record.schema.json)
+- [Trait source-record schema](../../data/aniimo/schemas/trait-definition-source-record.schema.json)
+- [Master Research Register skill/trait ingestion checkpoint](../governance/master-research-register.md)
+
+The existing skill catalogue preserves 355 unique name keys and source learner counts. It records 273/355 descriptions as visibly truncated and 82/355 as displayed without truncation. The existing trait catalogue preserves all 72 source-list entries. Both catalogues are classified as secondary-source transcriptions and NOT_INDEPENDENTLY_VERIFIED.
+
+## Source links and methodology
 
 - Skills: https://www.aniimoverse.com/skills
 - Traits: https://www.aniimoverse.com/traits
 - Aniilog: https://www.aniimoverse.com/aniilog
-- AniimoVerse describes its data as compiled from the Aniimo wiki's dex entries / game data and says it uses game data, the official index and public datamines. This remains a secondary compiled source, not a direct live-client capture.
-- The public page counters and visible entries are directly observable on the cited pages; individual mechanics and values still require record-level checking and, where possible, client verification.
+- AniimoVerse describes the catalogues as compiled from the Aniimo wiki's dex entries / game data, and its About page describes a mixture of game data, the official index and public datamines. These are compiled secondary datasets, not direct live-client captures.
 
-## Important scope distinctions
+## Counter interpretation — preserve distinctions
 
-1. **Unique skill definitions vs Aniilog skill references:** the Skills page lists 355 definitions (282 Combat + 53 Ultimate + 20 Innate). The Aniilog page separately displays 605 skills as a related counter. These are different measures and must not be added or substituted for one another.
-2. **Aniilog forms vs other catalogue totals:** the current Aniilog page reports 277 forms. This is not directly interchangeable with AniimoGuide's 265 entries, its 261 collection slots, or the 261 Homeland species-form profiles in the existing project census. Preserve each source's native terminology and count until a row-level crosswalk establishes equivalence.
-3. **Trait distribution:** 44 shared + 28 exclusive = 72. This is a source-level split; the actual trait-to-Aniimo mapping still needs extraction and deduplication.
-4. **No automatic canonical promotion:** these counts are source baselines only. They do not independently establish that every listed record is current, correctly localized, or client-verified.
+1. **355 definitions vs 605 Aniilog skill references:** 355 is the number of skill records on the dedicated Skills page. The Aniilog's 605 counter is a separate related-reference count. Do not treat 605 as 605 unique skill definitions.
+2. **277 Aniilog forms vs other totals:** 277 is the current Aniilog page's form counter. It is not interchangeable with AniimoGuide's 265 entries, AniimoPlay's 261 tracker slots, or the project's 261 Homeland species-form profiles. Their scope and key rules differ; a row-level join is required.
+3. **Shared/exclusive trait split:** the page reports 44 shared and 28 exclusive, but the existing trait JSON does not yet assign those classifications to individual trait records or link every trait to exact Aniimo/form records.
+4. **Evidence boundary:** page counters and list entries are observable source content. They do not establish that each effect, learner association, form label or mechanic matches the current game client.
 
-## Research status
+## Remaining work — next non-redundant steps
 
-- [x] Capture the Skills page total and category split.
-- [x] Capture the Traits page total and shared/exclusive split.
-- [x] Capture the Aniilog total and its forms/elements/skills counters.
-- [x] Record source methodology and avoid conflating counters.
-- [ ] Extract all 355 skill definitions, descriptions, scaling fields and Aniimo mappings.
-- [ ] Extract all 72 traits, full effects and Aniimo mappings.
-- [ ] Crosswalk the 277 Aniilog forms against AniimoGuide's entries and the existing Homeland species-form census.
-- [ ] Identify records changed by the current live build and verify a representative sample in-client.
-- [ ] Add source-page fingerprints to the monitor baseline when the rotating monitor reaches the Skills and Traits URLs.
+- [x] Verify current Skills, Traits and Aniilog page counters against the existing structured source-list catalogues.
+- [x] Confirm the existing project already contains all 355 skill list rows and 72 trait list rows; do not repeat extraction.
+- [ ] Capture skill detail pages to recover full descriptions, damage type, element, power, EP cost, cooldown and exact learner names.
+- [ ] Capture trait detail pages to recover full effects and exact users; assign the 44/28 shared/exclusive labels at record level.
+- [ ] Build skill-to-Aniimo and trait-to-form relation tables using exact source IDs, not display order.
+- [ ] Crosswalk Aniilog's 277 forms against AniimoGuide's entries and the existing 261 Homeland profile census; retain unresolved joins.
+- [ ] Verify representative details against the current playable client where practical.
 
-## Research priority
+## Normalized target model
 
-Build normalized tables with separate entities and relations:
-- `skills`: stable source ID, source name, category, description, damage type, element, scaling, source URL, verification status.
+Keep definitions and associations separate:
+
+- `skills`: stable source ID, source name, category, full effect, damage type, element, scaling, source URL, verification status.
 - `traits`: stable source ID, name, shared/exclusive classification, full effect, source URL, verification status.
 - `aniimo_skill_map`: Aniimo/form ID, skill ID, learn/equip context, source evidence.
 - `aniimo_trait_map`: Aniimo/form ID, trait ID, source evidence.
