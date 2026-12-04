@@ -1,0 +1,349 @@
+{
+  "record_id": "HWA-LEISURE-2026-12-03",
+  "ability": "Leisure",
+  "source": {
+    "site": "AniimoVerse",
+    "url": "https://www.aniimoverse.com/homeland/work-abilities/leisure-1102",
+    "captured_at": "2026-12-03",
+    "capture_method": "TinyFish complete page extraction",
+    "page_update_date": null
+  },
+  "counting_unit": "exact species-form rows",
+  "total_rows": 61,
+  "level_counts": {
+    "1": 22,
+    "2": 3,
+    "3": 27,
+    "4": 9
+  },
+  "arithmetic_verified": true,
+  "rows": [
+    {
+      "species": "Irisal",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Irisalis",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Panpanta",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Pouchwisp",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Sherro",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Somniwing",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Stellarys",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Sugartini",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Turbo",
+      "form": "Prismana",
+      "level": 4
+    },
+    {
+      "species": "Dreaple",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Fragrancier",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Flowerfield",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Gracewing",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Highland Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Forest",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Grassland Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Plateau Form",
+      "level": 3
+    },
+    {
+      "species": "Irisal",
+      "form": "Timberline Form",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Panpanta",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Piopiota",
+      "form": "Nighttime",
+      "level": 3
+    },
+    {
+      "species": "Pouchwisp",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sherro",
+      "form": "Thunderstorm",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Stellarys",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Sugarslime",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Sugartini",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Basic",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Rainfall Form",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Cloudmist Form",
+      "level": 3
+    },
+    {
+      "species": "Turbo",
+      "form": "Plateau Form",
+      "level": 3
+    },
+    {
+      "species": "Popota",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Popota",
+      "form": "Nighttime",
+      "level": 2
+    },
+    {
+      "species": "Sheldon",
+      "form": "Basic",
+      "level": 2
+    },
+    {
+      "species": "Celestis",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Coinwisp",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Dewy",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Flowerfield",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Nighttime",
+      "level": 1
+    },
+    {
+      "species": "Flutternym",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Highland Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Forest",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Grassland Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Prismana",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Plateau Form",
+      "level": 1
+    },
+    {
+      "species": "Iris",
+      "form": "Timberline Form",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Rainfall Form",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Cloudmist Form",
+      "level": 1
+    },
+    {
+      "species": "Nimbi",
+      "form": "Plateau Form",
+      "level": 1
+    },
+    {
+      "species": "Shelly",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Sugarfish",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Basic",
+      "level": 1
+    },
+    {
+      "species": "Susuta",
+      "form": "Nighttime",
+      "level": 1
+    }
+  ],
+  "cross_source": {
+    "site": "AniimoTools",
+    "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+    "updated": "2026-11-28",
+    "level_counts": {
+      "1": 9,
+      "2": 2,
+      "3": 12,
+      "4": 9
+    },
+    "visible_assignments": 32,
+    "matched_assignments": 32,
+    "additional_aniimoverse_forms": 29,
+    "additional_by_level": {
+      "1": 13,
+      "2": 1,
+      "3": 15,
+      "4": 0
+    },
+    "status": "32/32 shared species-level/explicit-form assignments match; 29 additional AniimoVerse exact-form rows"
+  },
+  "notes": []
+}
