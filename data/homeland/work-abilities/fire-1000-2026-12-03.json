@@ -33,6 +33,24 @@
       "explicitly_named_alternate_forms": 9,
       "distinct_species_across_rows": 15,
       "source_basis_note": "Guide states that job levels are sourced from game data files; the specific build identifier is not stated alongside the Fire section."
+    },
+    {
+      "site": "AniimoGuide",
+      "url": "https://aniimoguide.com/homeland/workers",
+      "evidence_class": "OBSERVED_SECONDARY_WEB_PAGE_HISTORICAL_SNAPSHOT",
+      "page_updated": "2026-11-23",
+      "counting_unit": "base species-level job assignments; no exact regional-form roster",
+      "fire_base_species_levels": {
+        "Emberpup": 1,
+        "Flamerion": 3,
+        "Flameruff": 2,
+        "Infergon": 3,
+        "Inferlupa": 2,
+        "Magmarex": 3,
+        "Scorchhowl": 3,
+        "Sparki": 2
+      },
+      "page_scope": "96 workers; page says levels are from game data files"
     }
   ],
   "scope": {
@@ -261,7 +279,22 @@
       "The 13 additional AniimoVerse rows are regional forms not individually enumerated by AniimoTools; this is a granularity difference, not a demonstrated contradiction.",
       "AniimoTools labels Prismana variants 'Prismana Form'; AniimoVerse category rows use 'Prismana'. These are treated as equivalent source labels for this comparison.",
       "The AniimoVerse category's own displayed row count is 34. Its pagination text '13 entries' must not be interpreted as 13 unique species. Independent row counting gives 15 distinct species."
-    ]
+    ],
+    "aniimoguide": {
+      "page_updated": "2026-11-23",
+      "listed_fire_base_species_count": 8,
+      "shared_base_species_with_aniimotools": 8,
+      "shared_base_species_level_matches": 8,
+      "additional_aniimotools_base_species_not_listed_in_older_guide": [
+        "Sparkelf",
+        "Squashel",
+        "Lavazar",
+        "Squarrel"
+      ],
+      "named_regional_forms_listed": false,
+      "level4_fire_rows_listed": 0,
+      "interpretation": "Older species-level snapshot. All eight shared base species have matching Fire levels; four base species in the newer AniimoTools roster are absent from the older guide. Treat these as dated coverage differences, not proof of a current-client conflict."
+    }
   },
   "normalization_notes": [
     "Species and form labels are preserved as displayed in the AniimoVerse category roster.",
@@ -286,6 +319,6 @@
       "unresolved_source_conflicts": 0
     },
     "live_client_validation": false,
-    "status": "PAGE_TRANSCRIPTION_AND_CROSS_SOURCE_COMPARISON_VERIFIED; NOT_CLIENT_VERIFIED"
+    "status": "PAGE_TRANSCRIPTION_AND_TWO_SOURCE_CROSS_CHECKS_VERIFIED; NOT_CLIENT_VERIFIED"
   }
 }
