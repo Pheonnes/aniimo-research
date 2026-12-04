@@ -62,7 +62,12 @@
       "official_wiki_source_numbers": [
         "046"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-blazen-prismana-lv4",
+        "hwa-dark-blazen-prismana-lv3",
+        "hwa-lightning-blazen-prismana-lv4"
+      ]
     },
     {
       "species": "Ekrim",
@@ -91,7 +96,12 @@
       "official_wiki_source_numbers": [
         "029"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-artisanship-ekrim-prismana-lv4",
+        "hwa-dark-ekrim-prismana-lv4",
+        "hwa-fire-ekrim-prismana-lv3"
+      ]
     },
     {
       "species": "Fenmane",
@@ -120,7 +130,13 @@
       "official_wiki_source_numbers": [
         "060"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-fenmane-prismana-lv4",
+        "hwa-hauling-fenmane-prismana-lv3",
+        "hwa-light-fenmane-prismana-lv3",
+        "hwa-lightning-fenmane-prismana-lv4"
+      ]
     },
     {
       "species": "Fulmintis",
@@ -148,7 +164,12 @@
       "official_wiki_source_numbers": [
         "10003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-fulmintis-prismana-lv4",
+        "hwa-light-fulmintis-prismana-lv3",
+        "hwa-lightning-fulmintis-prismana-lv4"
+      ]
     },
     {
       "species": "Gachapus",
@@ -176,7 +197,12 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-gachapus-prismana-lv4",
+        "hwa-dark-gachapus-prismana-lv3",
+        "hwa-water-gachapus-prismana-lv4"
+      ]
     },
     {
       "species": "Hexxin",
@@ -204,7 +230,12 @@
       "official_wiki_source_numbers": [
         "021"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-hexxin-prismana-lv4",
+        "hwa-dark-hexxin-prismana-lv4",
+        "hwa-grass-hexxin-prismana-lv3"
+      ]
     },
     {
       "species": "Ignitis",
@@ -232,7 +263,12 @@
       "official_wiki_source_numbers": [
         "041"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-ignitis-prismana-lv4",
+        "hwa-dark-ignitis-prismana-lv4",
+        "hwa-fire-ignitis-prismana-lv3"
+      ]
     },
     {
       "species": "Jabster",
@@ -260,7 +296,12 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-jabster-prismana-lv4",
+        "hwa-ice-jabster-prismana-lv4",
+        "hwa-lightning-jabster-prismana-lv3"
+      ]
     },
     {
       "species": "Luminelle",
@@ -288,7 +329,12 @@
       "official_wiki_source_numbers": [
         "079"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-luminelle-prismana-lv4",
+        "hwa-light-luminelle-prismana-lv3",
+        "hwa-lightning-luminelle-prismana-lv4"
+      ]
     },
     {
       "species": "Melloblum",
@@ -317,7 +363,12 @@
       "official_wiki_source_numbers": [
         "035"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-artisanship-melloblum-prismana-lv4",
+        "hwa-grass-melloblum-prismana-lv4",
+        "hwa-light-melloblum-prismana-lv3"
+      ]
     },
     {
       "species": "Royalby",
@@ -346,7 +397,12 @@
       "official_wiki_source_numbers": [
         "022"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-artisanship-royalby-prismana-lv4",
+        "hwa-light-royalby-prismana-lv3",
+        "hwa-wind-royalby-prismana-lv4"
+      ]
     },
     {
       "species": "Thornblade",
@@ -374,7 +430,12 @@
       "official_wiki_source_numbers": [
         "034"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-thornblade-prismana-lv4",
+        "hwa-grass-thornblade-prismana-lv4",
+        "hwa-water-thornblade-prismana-lv3"
+      ]
     },
     {
       "species": "Blazen",
@@ -400,7 +461,11 @@
       "official_wiki_source_numbers": [
         "046"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-blazen-basic-lv3",
+        "hwa-lightning-blazen-basic-lv3"
+      ]
     },
     {
       "species": "Blazen",
@@ -426,7 +491,11 @@
       "official_wiki_source_numbers": [
         "046"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-blazen-timberline-form-lv3",
+        "hwa-lightning-blazen-timberline-form-lv3"
+      ]
     },
     {
       "species": "Dazmand",
@@ -450,7 +519,11 @@
       "official_wiki_source_numbers": [
         "10002"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-dazmand-basic-lv3",
+        "hwa-lightning-dazmand-basic-lv3"
+      ]
     },
     {
       "species": "Eklue",
@@ -474,7 +547,11 @@
       "official_wiki_source_numbers": [
         "032"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-eklue-basic-lv3",
+        "hwa-wind-eklue-basic-lv3"
+      ]
     },
     {
       "species": "Ekrim",
@@ -501,7 +578,11 @@
       "official_wiki_source_numbers": [
         "029"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-artisanship-ekrim-basic-lv3",
+        "hwa-dark-ekrim-basic-lv3"
+      ]
     },
     {
       "species": "Fulmintis",
@@ -527,7 +608,11 @@
       "official_wiki_source_numbers": [
         "10003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-fulmintis-basic-lv3",
+        "hwa-lightning-fulmintis-basic-lv3"
+      ]
     },
     {
       "species": "Gachapus",
@@ -553,7 +638,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-gachapus-basic-lv3",
+        "hwa-water-gachapus-basic-lv3"
+      ]
     },
     {
       "species": "Hoptail",
@@ -579,7 +668,12 @@
       "official_wiki_source_numbers": [
         "10004"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-hoptail-basic-lv3",
+        "hwa-lightning-hoptail-basic-lv2",
+        "hwa-wind-hoptail-basic-lv3"
+      ]
     },
     {
       "species": "Ignitis",
@@ -605,7 +699,11 @@
       "official_wiki_source_numbers": [
         "041"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-ignitis-basic-lv3",
+        "hwa-dark-ignitis-basic-lv3"
+      ]
     },
     {
       "species": "Ignitis",
@@ -633,7 +731,12 @@
       "official_wiki_source_numbers": [
         "041"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-ignitis-forest-lv3",
+        "hwa-dark-ignitis-forest-lv3",
+        "hwa-grass-ignitis-forest-lv2"
+      ]
     },
     {
       "species": "Ignitis",
@@ -661,7 +764,12 @@
       "official_wiki_source_numbers": [
         "041"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-ignitis-highland-form-lv3",
+        "hwa-dark-ignitis-highland-form-lv3",
+        "hwa-fire-ignitis-highland-form-lv2"
+      ]
     },
     {
       "species": "Jabster",
@@ -689,7 +797,12 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-jabster-basic-lv3",
+        "hwa-dark-jabster-basic-lv2",
+        "hwa-ice-jabster-basic-lv3"
+      ]
     },
     {
       "species": "Jabster",
@@ -717,7 +830,12 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-jabster-rainfall-form-lv3",
+        "hwa-ice-jabster-rainfall-form-lv3",
+        "hwa-water-jabster-rainfall-form-lv2"
+      ]
     },
     {
       "species": "Luminelle",
@@ -743,7 +861,11 @@
       "official_wiki_source_numbers": [
         "079"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-luminelle-basic-lv3",
+        "hwa-lightning-luminelle-basic-lv3"
+      ]
     },
     {
       "species": "Luminelle",
@@ -771,7 +893,12 @@
       "official_wiki_source_numbers": [
         "079"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-luminelle-rainfall-form-lv3",
+        "hwa-lightning-luminelle-rainfall-form-lv3",
+        "hwa-water-luminelle-rainfall-form-lv2"
+      ]
     },
     {
       "species": "Melloblum",
@@ -798,7 +925,11 @@
       "official_wiki_source_numbers": [
         "035"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-artisanship-melloblum-basic-lv3",
+        "hwa-grass-melloblum-basic-lv3"
+      ]
     },
     {
       "species": "Pomawk",
@@ -824,7 +955,11 @@
       "official_wiki_source_numbers": [
         "037"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomawk-basic-lv3",
+        "hwa-grass-pomawk-basic-lv3"
+      ]
     },
     {
       "species": "Pomawk",
@@ -852,7 +987,12 @@
       "official_wiki_source_numbers": [
         "037"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomawk-snowfield-lv3",
+        "hwa-grass-pomawk-snowfield-lv3",
+        "hwa-ice-pomawk-snowfield-lv2"
+      ]
     },
     {
       "species": "Pomawk",
@@ -878,7 +1018,11 @@
       "official_wiki_source_numbers": [
         "037"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomawk-highland-form-lv3",
+        "hwa-grass-pomawk-highland-form-lv3"
+      ]
     },
     {
       "species": "Pomawk",
@@ -904,7 +1048,11 @@
       "official_wiki_source_numbers": [
         "037"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomawk-flowerfield-lv3",
+        "hwa-grass-pomawk-flowerfield-lv3"
+      ]
     },
     {
       "species": "Popapus",
@@ -928,7 +1076,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-popapus-basic-lv3",
+        "hwa-water-popapus-basic-lv3"
+      ]
     },
     {
       "species": "Prawnch",
@@ -952,7 +1104,11 @@
       "official_wiki_source_numbers": [
         "025"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-prawnch-basic-lv3",
+        "hwa-ice-prawnch-basic-lv3"
+      ]
     },
     {
       "species": "Thornblade",
@@ -978,7 +1134,11 @@
       "official_wiki_source_numbers": [
         "034"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-thornblade-basic-lv3",
+        "hwa-grass-thornblade-basic-lv3"
+      ]
     },
     {
       "species": "Thornblade",
@@ -1006,7 +1166,12 @@
       "official_wiki_source_numbers": [
         "034"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-thornblade-thunderstorm-lv3",
+        "hwa-grass-thornblade-thunderstorm-lv3",
+        "hwa-lightning-thornblade-thunderstorm-lv2"
+      ]
     },
     {
       "species": "Thornblade",
@@ -1032,7 +1197,11 @@
       "official_wiki_source_numbers": [
         "034"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-thornblade-towerwood-form-lv3",
+        "hwa-grass-thornblade-towerwood-form-lv3"
+      ]
     },
     {
       "species": "Hexxin",
@@ -1060,7 +1229,12 @@
       "official_wiki_source_numbers": [
         "021"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-hexxin-basic-lv2",
+        "hwa-dark-hexxin-basic-lv2",
+        "hwa-grass-hexxin-basic-lv1"
+      ]
     },
     {
       "species": "Hexxin",
@@ -1088,7 +1262,12 @@
       "official_wiki_source_numbers": [
         "021"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-hexxin-mountain-lv2",
+        "hwa-dark-hexxin-mountain-lv2",
+        "hwa-grass-hexxin-mountain-lv1"
+      ]
     },
     {
       "species": "Squashel",
@@ -1112,7 +1291,11 @@
       "official_wiki_source_numbers": [
         "048"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-squashel-basic-lv2",
+        "hwa-fire-squashel-basic-lv2"
+      ]
     },
     {
       "species": "Veilfloat",
@@ -1136,7 +1319,11 @@
       "official_wiki_source_numbers": [
         "078"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-veilfloat-basic-lv2",
+        "hwa-lightning-veilfloat-basic-lv2"
+      ]
     },
     {
       "species": "Besauce",
@@ -1161,7 +1348,11 @@
       "official_wiki_source_numbers": [
         "082"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-besauce-basic-lv1",
+        "hwa-lightning-besauce-basic-lv3"
+      ]
     },
     {
       "species": "Bolty",
@@ -1187,7 +1378,11 @@
       "official_wiki_source_numbers": [
         "045"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-bolty-basic-lv1",
+        "hwa-lightning-bolty-basic-lv1"
+      ]
     },
     {
       "species": "Bolty",
@@ -1213,7 +1408,11 @@
       "official_wiki_source_numbers": [
         "045"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-bolty-timberline-form-lv1",
+        "hwa-lightning-bolty-timberline-form-lv1"
+      ]
     },
     {
       "species": "Budsquire",
@@ -1239,7 +1438,11 @@
       "official_wiki_source_numbers": [
         "033"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-budsquire-basic-lv1",
+        "hwa-grass-budsquire-basic-lv1"
+      ]
     },
     {
       "species": "Budsquire",
@@ -1265,7 +1468,11 @@
       "official_wiki_source_numbers": [
         "033"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-budsquire-towerwood-form-lv1",
+        "hwa-grass-budsquire-towerwood-form-lv1"
+      ]
     },
     {
       "species": "Bulbly",
@@ -1289,7 +1496,11 @@
       "official_wiki_source_numbers": [
         "077"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-bulbly-basic-lv1",
+        "hwa-lightning-bulbly-basic-lv1"
+      ]
     },
     {
       "species": "Eko",
@@ -1313,7 +1524,11 @@
       "official_wiki_source_numbers": [
         "031"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-eko-basic-lv1",
+        "hwa-wind-eko-basic-lv1"
+      ]
     },
     {
       "species": "Pomegg",
@@ -1339,7 +1554,11 @@
       "official_wiki_source_numbers": [
         "036"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomegg-basic-lv1",
+        "hwa-grass-pomegg-basic-lv1"
+      ]
     },
     {
       "species": "Pomegg",
@@ -1366,7 +1585,12 @@
       "official_wiki_source_numbers": [
         "036"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomegg-snowfield-lv1",
+        "hwa-grass-pomegg-snowfield-lv1",
+        "hwa-ice-pomegg-snowfield-lv1"
+      ]
     },
     {
       "species": "Pomegg",
@@ -1392,7 +1616,11 @@
       "official_wiki_source_numbers": [
         "036"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomegg-highland-form-lv1",
+        "hwa-grass-pomegg-highland-form-lv1"
+      ]
     },
     {
       "species": "Pomegg",
@@ -1416,7 +1644,11 @@
       "official_wiki_source_numbers": [
         "036"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-pomegg-flowerfield-lv1",
+        "hwa-grass-pomegg-flowerfield-lv1"
+      ]
     },
     {
       "species": "Squarrel",
@@ -1440,7 +1672,11 @@
       "official_wiki_source_numbers": [
         "047"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-squarrel-basic-lv1",
+        "hwa-fire-squarrel-basic-lv1"
+      ]
     },
     {
       "species": "Wisptis",
@@ -1466,7 +1702,11 @@
       "official_wiki_source_numbers": [
         "040"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-wisptis-basic-lv1",
+        "hwa-dark-wisptis-basic-lv1"
+      ]
     },
     {
       "species": "Wisptis",
@@ -1493,7 +1733,12 @@
       "official_wiki_source_numbers": [
         "040"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-wisptis-forest-lv1",
+        "hwa-dark-wisptis-forest-lv1",
+        "hwa-grass-wisptis-forest-lv1"
+      ]
     },
     {
       "species": "Wisptis",
@@ -1520,7 +1765,12 @@
       "official_wiki_source_numbers": [
         "040"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-artisanship-wisptis-highland-form-lv1",
+        "hwa-dark-wisptis-highland-form-lv1",
+        "hwa-fire-wisptis-highland-form-lv1"
+      ]
     },
     {
       "species": "Inferlupa",
@@ -1549,7 +1799,12 @@
       "official_wiki_source_numbers": [
         "004"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-inferlupa-prismana-lv4",
+        "hwa-fire-inferlupa-prismana-lv3",
+        "hwa-hauling-inferlupa-prismana-lv4"
+      ]
     },
     {
       "species": "Pawney",
@@ -1575,7 +1830,11 @@
       "official_wiki_source_numbers": [
         "062"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-pawney-prismana-lv4",
+        "hwa-hauling-pawney-prismana-lv4"
+      ]
     },
     {
       "species": "Pouchwisp",
@@ -1602,7 +1861,11 @@
       "official_wiki_source_numbers": [
         "008"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-pouchwisp-prismana-lv4",
+        "hwa-leisure-pouchwisp-prismana-lv4"
+      ]
     },
     {
       "species": "Stellarys",
@@ -1630,7 +1893,12 @@
       "official_wiki_source_numbers": [
         "006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-stellarys-prismana-lv4",
+        "hwa-ice-stellarys-prismana-lv3",
+        "hwa-leisure-stellarys-prismana-lv4"
+      ]
     },
     {
       "species": "Dreaple",
@@ -1654,7 +1922,11 @@
       "official_wiki_source_numbers": [
         "019"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-dreaple-basic-lv3",
+        "hwa-leisure-dreaple-basic-lv3"
+      ]
     },
     {
       "species": "Fragrancier",
@@ -1679,7 +1951,12 @@
       "official_wiki_source_numbers": [
         "039"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-fragrancier-basic-lv3",
+        "hwa-leisure-fragrancier-basic-lv3",
+        "hwa-perfumery-fragrancier-basic-lv3"
+      ]
     },
     {
       "species": "Glameep",
@@ -1707,7 +1984,11 @@
       "official_wiki_source_numbers": [
         "010"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-glameep-prismana-lv3",
+        "hwa-grass-glameep-prismana-lv4"
+      ]
     },
     {
       "species": "Grizbo",
@@ -1735,7 +2016,12 @@
       "official_wiki_source_numbers": [
         "069"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-grizbo-prismana-lv3",
+        "hwa-earth-grizbo-prismana-lv4",
+        "hwa-hauling-grizbo-prismana-lv4"
+      ]
     },
     {
       "species": "Inferlupa",
@@ -1764,7 +2050,12 @@
       "official_wiki_source_numbers": [
         "004"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-inferlupa-basic-lv3",
+        "hwa-fire-inferlupa-basic-lv2",
+        "hwa-hauling-inferlupa-basic-lv3"
+      ]
     },
     {
       "species": "Jeburst",
@@ -1793,7 +2084,12 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-jeburst-prismana-lv3",
+        "hwa-hauling-jeburst-prismana-lv4",
+        "hwa-water-jeburst-prismana-lv4"
+      ]
     },
     {
       "species": "Magmarex",
@@ -1821,7 +2117,12 @@
       "official_wiki_source_numbers": [
         "072"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-magmarex-prismana-lv3",
+        "hwa-fire-magmarex-prismana-lv4",
+        "hwa-hauling-magmarex-prismana-lv4"
+      ]
     },
     {
       "species": "Pawney",
@@ -1847,7 +2148,11 @@
       "official_wiki_source_numbers": [
         "062"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-pawney-basic-lv3",
+        "hwa-hauling-pawney-basic-lv3"
+      ]
     },
     {
       "species": "Pawney",
@@ -1875,7 +2180,12 @@
       "official_wiki_source_numbers": [
         "062"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-pawney-snowfield-lv3",
+        "hwa-hauling-pawney-snowfield-lv3",
+        "hwa-ice-pawney-snowfield-lv2"
+      ]
     },
     {
       "species": "Pawney",
@@ -1901,7 +2211,11 @@
       "official_wiki_source_numbers": [
         "062"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-pawney-timberline-form-lv3",
+        "hwa-hauling-pawney-timberline-form-lv3"
+      ]
     },
     {
       "species": "Pouchwisp",
@@ -1928,7 +2242,11 @@
       "official_wiki_source_numbers": [
         "008"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-pouchwisp-basic-lv3",
+        "hwa-leisure-pouchwisp-basic-lv3"
+      ]
     },
     {
       "species": "Rookey",
@@ -1954,7 +2272,11 @@
       "official_wiki_source_numbers": [
         "063"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-rookey-basic-lv3",
+        "hwa-hauling-rookey-basic-lv3"
+      ]
     },
     {
       "species": "Rookey",
@@ -1982,7 +2304,12 @@
       "official_wiki_source_numbers": [
         "063"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-rookey-snowfield-lv3",
+        "hwa-hauling-rookey-snowfield-lv3",
+        "hwa-ice-rookey-snowfield-lv2"
+      ]
     },
     {
       "species": "Rookey",
@@ -2008,7 +2335,11 @@
       "official_wiki_source_numbers": [
         "063"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-rookey-timberline-form-lv3",
+        "hwa-hauling-rookey-timberline-form-lv3"
+      ]
     },
     {
       "species": "Stellarys",
@@ -2034,7 +2365,11 @@
       "official_wiki_source_numbers": [
         "006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-stellarys-basic-lv3",
+        "hwa-leisure-stellarys-basic-lv3"
+      ]
     },
     {
       "species": "Stellarys",
@@ -2062,7 +2397,12 @@
       "official_wiki_source_numbers": [
         "006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-stellarys-rainfall-form-lv3",
+        "hwa-leisure-stellarys-rainfall-form-lv3",
+        "hwa-water-stellarys-rainfall-form-lv2"
+      ]
     },
     {
       "species": "Turbo",
@@ -2090,7 +2430,12 @@
       "official_wiki_source_numbers": [
         "018"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-turbo-prismana-lv3",
+        "hwa-leisure-turbo-prismana-lv4",
+        "hwa-wind-turbo-prismana-lv4"
+      ]
     },
     {
       "species": "Waleetle",
@@ -2119,7 +2464,12 @@
       "official_wiki_source_numbers": [
         "057"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-waleetle-prismana-lv3",
+        "hwa-earth-waleetle-prismana-lv4",
+        "hwa-hauling-waleetle-prismana-lv4"
+      ]
     },
     {
       "species": "Whirlbite",
@@ -2146,7 +2496,11 @@
       "official_wiki_source_numbers": [
         "024"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-whirlbite-prismana-lv3",
+        "hwa-water-whirlbite-prismana-lv4"
+      ]
     },
     {
       "species": "Glynsera",
@@ -2175,7 +2529,12 @@
       "official_wiki_source_numbers": [
         "044"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-dark-glynsera-nighttime-lv2",
+        "hwa-hauling-glynsera-nighttime-lv3",
+        "hwa-ice-glynsera-nighttime-lv3"
+      ]
     },
     {
       "species": "Gracewing",
@@ -2203,7 +2562,12 @@
       "official_wiki_source_numbers": [
         "029"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-gracewing-nighttime-lv2",
+        "hwa-leisure-gracewing-nighttime-lv3",
+        "hwa-wind-gracewing-nighttime-lv3"
+      ]
     },
     {
       "species": "Piopiota",
@@ -2231,7 +2595,12 @@
       "official_wiki_source_numbers": [
         "051"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-piopiota-nighttime-lv2",
+        "hwa-leisure-piopiota-nighttime-lv3",
+        "hwa-water-piopiota-nighttime-lv3"
+      ]
     },
     {
       "species": "Bonesky",
@@ -2258,7 +2627,12 @@
       "official_wiki_source_numbers": [
         "042"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-bonesky-nighttime-lv1",
+        "hwa-hauling-bonesky-nighttime-lv1",
+        "hwa-ice-bonesky-nighttime-lv1"
+      ]
     },
     {
       "species": "Celestis",
@@ -2282,7 +2656,11 @@
       "official_wiki_source_numbers": [
         "005"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-celestis-basic-lv1",
+        "hwa-leisure-celestis-basic-lv1"
+      ]
     },
     {
       "species": "Coinwisp",
@@ -2306,7 +2684,11 @@
       "official_wiki_source_numbers": [
         "007"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-coinwisp-basic-lv1",
+        "hwa-leisure-coinwisp-basic-lv1"
+      ]
     },
     {
       "species": "Dewy",
@@ -2331,7 +2713,12 @@
       "official_wiki_source_numbers": [
         "038"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-dewy-basic-lv1",
+        "hwa-leisure-dewy-basic-lv1",
+        "hwa-perfumery-dewy-basic-lv1"
+      ]
     },
     {
       "species": "Fenrier",
@@ -2359,7 +2746,12 @@
       "official_wiki_source_numbers": [
         "043"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-fenrier-nighttime-lv1",
+        "hwa-hauling-fenrier-nighttime-lv2",
+        "hwa-ice-fenrier-nighttime-lv2"
+      ]
     },
     {
       "species": "Flutternym",
@@ -2386,7 +2778,12 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-flutternym-nighttime-lv1",
+        "hwa-leisure-flutternym-nighttime-lv1",
+        "hwa-wind-flutternym-nighttime-lv1"
+      ]
     },
     {
       "species": "Helmut",
@@ -2412,7 +2809,11 @@
       "official_wiki_source_numbers": [
         "061"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-helmut-basic-lv1",
+        "hwa-hauling-helmut-basic-lv1"
+      ]
     },
     {
       "species": "Helmut",
@@ -2439,7 +2840,12 @@
       "official_wiki_source_numbers": [
         "061"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-helmut-snowfield-lv1",
+        "hwa-hauling-helmut-snowfield-lv1",
+        "hwa-ice-helmut-snowfield-lv1"
+      ]
     },
     {
       "species": "Helmut",
@@ -2465,7 +2871,11 @@
       "official_wiki_source_numbers": [
         "061"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-dark-helmut-timberline-form-lv1",
+        "hwa-hauling-helmut-timberline-form-lv1"
+      ]
     },
     {
       "species": "Bailite",
@@ -2489,7 +2899,11 @@
       "official_wiki_source_numbers": [
         "076"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-bailite-basic-lv3",
+        "hwa-hauling-bailite-basic-lv3"
+      ]
     },
     {
       "species": "Bouldus",
@@ -2515,7 +2929,11 @@
       "official_wiki_source_numbers": [
         "058"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-bouldus-basic-lv3",
+        "hwa-hauling-bouldus-basic-lv3"
+      ]
     },
     {
       "species": "Bouldus",
@@ -2543,7 +2961,12 @@
       "official_wiki_source_numbers": [
         "058"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-bouldus-snowfield-lv3",
+        "hwa-hauling-bouldus-snowfield-lv3",
+        "hwa-ice-bouldus-snowfield-lv2"
+      ]
     },
     {
       "species": "Coraliz",
@@ -2571,7 +2994,12 @@
       "official_wiki_source_numbers": [
         "002"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-coraliz-basic-lv3",
+        "hwa-hauling-coraliz-basic-lv3",
+        "hwa-water-coraliz-basic-lv2"
+      ]
     },
     {
       "species": "Coraliz",
@@ -2597,7 +3025,11 @@
       "official_wiki_source_numbers": [
         "002"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-coraliz-rainfall-form-lv3",
+        "hwa-hauling-coraliz-rainfall-form-lv3"
+      ]
     },
     {
       "species": "Grizbo",
@@ -2623,7 +3055,11 @@
       "official_wiki_source_numbers": [
         "069"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-grizbo-basic-lv3",
+        "hwa-hauling-grizbo-basic-lv3"
+      ]
     },
     {
       "species": "Minespine",
@@ -2647,7 +3083,11 @@
       "official_wiki_source_numbers": [
         "074"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-minespine-basic-lv3",
+        "hwa-hauling-minespine-basic-lv3"
+      ]
     },
     {
       "species": "Shrubclaw",
@@ -2675,7 +3115,12 @@
       "official_wiki_source_numbers": [
         "024"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-shrubclaw-basic-lv3",
+        "hwa-grass-shrubclaw-basic-lv2",
+        "hwa-hauling-shrubclaw-basic-lv3"
+      ]
     },
     {
       "species": "Shrubclaw",
@@ -2701,7 +3146,11 @@
       "official_wiki_source_numbers": [
         "024"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-shrubclaw-mudflat-form-lv3",
+        "hwa-hauling-shrubclaw-mudflat-form-lv3"
+      ]
     },
     {
       "species": "Shrubclaw",
@@ -2727,7 +3176,11 @@
       "official_wiki_source_numbers": [
         "024"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-shrubclaw-beach-form-lv3",
+        "hwa-hauling-shrubclaw-beach-form-lv3"
+      ]
     },
     {
       "species": "Shrubclaw",
@@ -2753,7 +3206,11 @@
       "official_wiki_source_numbers": [
         "024"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-shrubclaw-bay-form-lv3",
+        "hwa-hauling-shrubclaw-bay-form-lv3"
+      ]
     },
     {
       "species": "Waleetle",
@@ -2780,7 +3237,11 @@
       "official_wiki_source_numbers": [
         "057"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-earth-waleetle-basic-lv3",
+        "hwa-hauling-waleetle-basic-lv3"
+      ]
     },
     {
       "species": "Waleetle",
@@ -2809,7 +3270,12 @@
       "official_wiki_source_numbers": [
         "057"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-earth-waleetle-snowfield-lv3",
+        "hwa-hauling-waleetle-snowfield-lv3",
+        "hwa-ice-waleetle-snowfield-lv2"
+      ]
     },
     {
       "species": "Geodeback",
@@ -2833,7 +3299,11 @@
       "official_wiki_source_numbers": [
         "073"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-geodeback-basic-lv2",
+        "hwa-hauling-geodeback-basic-lv2"
+      ]
     },
     {
       "species": "Gracewing",
@@ -2861,7 +3331,12 @@
       "official_wiki_source_numbers": [
         "029"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-gracewing-timberline-form-lv2",
+        "hwa-leisure-gracewing-timberline-form-lv3",
+        "hwa-wind-gracewing-timberline-form-lv3"
+      ]
     },
     {
       "species": "Magmarex",
@@ -2889,7 +3364,12 @@
       "official_wiki_source_numbers": [
         "072"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-magmarex-basic-lv2",
+        "hwa-fire-magmarex-basic-lv3",
+        "hwa-hauling-magmarex-basic-lv3"
+      ]
     },
     {
       "species": "Scorchhowl",
@@ -2917,7 +3397,12 @@
       "official_wiki_source_numbers": [
         "003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-scorchhowl-highland-form-lv2",
+        "hwa-fire-scorchhowl-highland-form-lv3",
+        "hwa-hauling-scorchhowl-highland-form-lv3"
+      ]
     },
     {
       "species": "Tuckin",
@@ -2945,7 +3430,12 @@
       "official_wiki_source_numbers": [
         "022"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-tuckin-mountain-lv2",
+        "hwa-grass-tuckin-mountain-lv3",
+        "hwa-hauling-tuckin-mountain-lv3"
+      ]
     },
     {
       "species": "Baleetle",
@@ -2971,7 +3461,11 @@
       "official_wiki_source_numbers": [
         "056"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-baleetle-basic-lv1",
+        "hwa-hauling-baleetle-basic-lv1"
+      ]
     },
     {
       "species": "Baleetle",
@@ -2998,7 +3492,12 @@
       "official_wiki_source_numbers": [
         "056"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-baleetle-snowfield-lv1",
+        "hwa-hauling-baleetle-snowfield-lv1",
+        "hwa-ice-baleetle-snowfield-lv1"
+      ]
     },
     {
       "species": "Budclaw",
@@ -3025,7 +3524,12 @@
       "official_wiki_source_numbers": [
         "023"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-budclaw-basic-lv1",
+        "hwa-grass-budclaw-basic-lv1",
+        "hwa-hauling-budclaw-basic-lv1"
+      ]
     },
     {
       "species": "Budclaw",
@@ -3051,7 +3555,11 @@
       "official_wiki_source_numbers": [
         "023"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-budclaw-mudflat-form-lv1",
+        "hwa-hauling-budclaw-mudflat-form-lv1"
+      ]
     },
     {
       "species": "Budclaw",
@@ -3077,7 +3585,11 @@
       "official_wiki_source_numbers": [
         "023"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-budclaw-beach-form-lv1",
+        "hwa-hauling-budclaw-beach-form-lv1"
+      ]
     },
     {
       "species": "Budclaw",
@@ -3103,7 +3615,11 @@
       "official_wiki_source_numbers": [
         "023"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-budclaw-bay-form-lv1",
+        "hwa-hauling-budclaw-bay-form-lv1"
+      ]
     },
     {
       "species": "Cozite",
@@ -3127,7 +3643,11 @@
       "official_wiki_source_numbers": [
         "075"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-cozite-basic-lv1",
+        "hwa-hauling-cozite-basic-lv1"
+      ]
     },
     {
       "species": "Cubbo",
@@ -3151,7 +3671,11 @@
       "official_wiki_source_numbers": [
         "068"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-cubbo-basic-lv1",
+        "hwa-hauling-cubbo-basic-lv1"
+      ]
     },
     {
       "species": "Emberpup",
@@ -3178,7 +3702,12 @@
       "official_wiki_source_numbers": [
         "001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-emberpup-highland-form-lv1",
+        "hwa-fire-emberpup-highland-form-lv1",
+        "hwa-hauling-emberpup-highland-form-lv1"
+      ]
     },
     {
       "species": "Flameruff",
@@ -3206,7 +3735,12 @@
       "official_wiki_source_numbers": [
         "002"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-flameruff-highland-form-lv1",
+        "hwa-fire-flameruff-highland-form-lv2",
+        "hwa-hauling-flameruff-highland-form-lv2"
+      ]
     },
     {
       "species": "Flutternym",
@@ -3233,7 +3767,12 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-flutternym-timberline-form-lv1",
+        "hwa-leisure-flutternym-timberline-form-lv1",
+        "hwa-wind-flutternym-timberline-form-lv1"
+      ]
     },
     {
       "species": "Lavazar",
@@ -3259,7 +3798,12 @@
       "official_wiki_source_numbers": [
         "071"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-lavazar-basic-lv1",
+        "hwa-fire-lavazar-basic-lv2",
+        "hwa-hauling-lavazar-basic-lv2"
+      ]
     },
     {
       "species": "Pebbling",
@@ -3283,7 +3827,11 @@
       "official_wiki_source_numbers": [
         "070"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-pebbling-basic-lv1",
+        "hwa-hauling-pebbling-basic-lv1"
+      ]
     },
     {
       "species": "Reefish",
@@ -3309,7 +3857,11 @@
       "official_wiki_source_numbers": [
         "001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-reefish-basic-lv1",
+        "hwa-water-reefish-basic-lv1"
+      ]
     },
     {
       "species": "Reefish",
@@ -3332,7 +3884,10 @@
       "official_wiki_source_numbers": [
         "001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-earth-reefish-rainfall-form-lv1"
+      ]
     },
     {
       "species": "Infergon",
@@ -3361,7 +3916,12 @@
       "official_wiki_source_numbers": [
         "067"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-fire-infergon-prismana-lv4",
+        "hwa-hauling-infergon-prismana-lv4",
+        "hwa-wind-infergon-prismana-lv3"
+      ]
     },
     {
       "species": "Scorchhowl",
@@ -3387,7 +3947,11 @@
       "official_wiki_source_numbers": [
         "003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-scorchhowl-prismana-lv4",
+        "hwa-hauling-scorchhowl-prismana-lv4"
+      ]
     },
     {
       "species": "Sparkelf",
@@ -3412,7 +3976,10 @@
       "official_wiki_source_numbers": [
         "11001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-sparkelf-prismana-lv4"
+      ]
     },
     {
       "species": "Flamerion",
@@ -3437,7 +4004,10 @@
       "official_wiki_source_numbers": [
         "027"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-flamerion-basic-lv3"
+      ]
     },
     {
       "species": "Flamerion",
@@ -3462,7 +4032,10 @@
       "official_wiki_source_numbers": [
         "027"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-flamerion-highland-form-lv3"
+      ]
     },
     {
       "species": "Flamerion",
@@ -3487,7 +4060,10 @@
       "official_wiki_source_numbers": [
         "027"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-flamerion-forest-lv3"
+      ]
     },
     {
       "species": "Flamerion",
@@ -3512,7 +4088,10 @@
       "official_wiki_source_numbers": [
         "027"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-flamerion-flowerfield-lv3"
+      ]
     },
     {
       "species": "Infergon",
@@ -3539,7 +4118,11 @@
       "official_wiki_source_numbers": [
         "067"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-fire-infergon-basic-lv3",
+        "hwa-hauling-infergon-basic-lv3"
+      ]
     },
     {
       "species": "Scorchhowl",
@@ -3565,7 +4148,11 @@
       "official_wiki_source_numbers": [
         "003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-scorchhowl-basic-lv3",
+        "hwa-hauling-scorchhowl-basic-lv3"
+      ]
     },
     {
       "species": "Scorchhowl",
@@ -3593,7 +4180,12 @@
       "official_wiki_source_numbers": [
         "003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-scorchhowl-thunderstorm-lv3",
+        "hwa-hauling-scorchhowl-thunderstorm-lv3",
+        "hwa-lightning-scorchhowl-thunderstorm-lv2"
+      ]
     },
     {
       "species": "Scorchhowl",
@@ -3619,7 +4211,11 @@
       "official_wiki_source_numbers": [
         "003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-scorchhowl-timberline-form-lv3",
+        "hwa-hauling-scorchhowl-timberline-form-lv3"
+      ]
     },
     {
       "species": "Sparkelf",
@@ -3644,7 +4240,10 @@
       "official_wiki_source_numbers": [
         "11001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-sparkelf-basic-lv3"
+      ]
     },
     {
       "species": "Flameruff",
@@ -3670,7 +4269,11 @@
       "official_wiki_source_numbers": [
         "002"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-flameruff-basic-lv2",
+        "hwa-hauling-flameruff-basic-lv2"
+      ]
     },
     {
       "species": "Flameruff",
@@ -3696,7 +4299,11 @@
       "official_wiki_source_numbers": [
         "002"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-flameruff-timberline-form-lv2",
+        "hwa-hauling-flameruff-timberline-form-lv2"
+      ]
     },
     {
       "species": "Sparki",
@@ -3721,7 +4328,10 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-sparki-basic-lv2"
+      ]
     },
     {
       "species": "Sparki",
@@ -3746,7 +4356,10 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-sparki-highland-form-lv2"
+      ]
     },
     {
       "species": "Sparki",
@@ -3771,7 +4384,10 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-sparki-forest-lv2"
+      ]
     },
     {
       "species": "Sparki",
@@ -3794,7 +4410,10 @@
       "official_wiki_source_numbers": [
         "026"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-sparki-flowerfield-lv2"
+      ]
     },
     {
       "species": "Emberpup",
@@ -3820,7 +4439,11 @@
       "official_wiki_source_numbers": [
         "001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-emberpup-basic-lv1",
+        "hwa-hauling-emberpup-basic-lv1"
+      ]
     },
     {
       "species": "Emberpup",
@@ -3846,7 +4469,11 @@
       "official_wiki_source_numbers": [
         "001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-fire-emberpup-timberline-form-lv1",
+        "hwa-hauling-emberpup-timberline-form-lv1"
+      ]
     },
     {
       "species": "Irisal",
@@ -3872,7 +4499,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-prismana-lv4",
+        "hwa-leisure-irisal-prismana-lv4"
+      ]
     },
     {
       "species": "Irisalis",
@@ -3896,7 +4527,11 @@
       "official_wiki_source_numbers": [
         "10001"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisalis-prismana-lv4",
+        "hwa-leisure-irisalis-prismana-lv4"
+      ]
     },
     {
       "species": "Somniwing",
@@ -3922,7 +4557,12 @@
       "official_wiki_source_numbers": [
         "030"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-somniwing-prismana-lv4",
+        "hwa-leisure-somniwing-prismana-lv4",
+        "hwa-wind-somniwing-prismana-lv3"
+      ]
     },
     {
       "species": "Crocobask",
@@ -3948,7 +4588,12 @@
       "official_wiki_source_numbers": [
         "019"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-crocobask-basic-lv3",
+        "hwa-hauling-crocobask-basic-lv3",
+        "hwa-water-crocobask-basic-lv2"
+      ]
     },
     {
       "species": "Glameep",
@@ -3976,7 +4621,11 @@
       "official_wiki_source_numbers": [
         "010"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-grass-glameep-basic-lv3",
+        "hwa-water-glameep-basic-lv2"
+      ]
     },
     {
       "species": "Glameep",
@@ -4004,7 +4653,11 @@
       "official_wiki_source_numbers": [
         "010"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-grass-glameep-tempest-form-lv3",
+        "hwa-wind-glameep-tempest-form-lv2"
+      ]
     },
     {
       "species": "Irisal",
@@ -4030,7 +4683,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-basic-lv3",
+        "hwa-leisure-irisal-basic-lv3"
+      ]
     },
     {
       "species": "Irisal",
@@ -4056,7 +4713,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-highland-form-lv3",
+        "hwa-leisure-irisal-highland-form-lv3"
+      ]
     },
     {
       "species": "Irisal",
@@ -4082,7 +4743,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-forest-lv3",
+        "hwa-leisure-irisal-forest-lv3"
+      ]
     },
     {
       "species": "Irisal",
@@ -4108,7 +4773,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-grassland-form-lv3",
+        "hwa-leisure-irisal-grassland-form-lv3"
+      ]
     },
     {
       "species": "Irisal",
@@ -4134,7 +4803,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-plateau-form-lv3",
+        "hwa-leisure-irisal-plateau-form-lv3"
+      ]
     },
     {
       "species": "Irisal",
@@ -4158,7 +4831,11 @@
       "official_wiki_source_numbers": [
         "012"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-irisal-timberline-form-lv3",
+        "hwa-leisure-irisal-timberline-form-lv3"
+      ]
     },
     {
       "species": "Leafy",
@@ -4184,7 +4861,12 @@
       "official_wiki_source_numbers": [
         "016"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-leafy-basic-lv3",
+        "hwa-hauling-leafy-basic-lv3",
+        "hwa-water-leafy-basic-lv2"
+      ]
     },
     {
       "species": "Tuckin",
@@ -4210,7 +4892,11 @@
       "official_wiki_source_numbers": [
         "022"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-tuckin-basic-lv3",
+        "hwa-hauling-tuckin-basic-lv3"
+      ]
     },
     {
       "species": "Cornet",
@@ -4237,7 +4923,11 @@
       "official_wiki_source_numbers": [
         "009"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-cornet-highland-form-lv2",
+        "hwa-wind-cornet-highland-form-lv3"
+      ]
     },
     {
       "species": "Gracewing",
@@ -4265,7 +4955,12 @@
       "official_wiki_source_numbers": [
         "029"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-gracewing-flowerfield-lv2",
+        "hwa-leisure-gracewing-flowerfield-lv3",
+        "hwa-wind-gracewing-flowerfield-lv3"
+      ]
     },
     {
       "species": "Tromber",
@@ -4292,7 +4987,11 @@
       "official_wiki_source_numbers": [
         "008"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-tromber-highland-form-lv2",
+        "hwa-wind-tromber-highland-form-lv3"
+      ]
     },
     {
       "species": "Tubster",
@@ -4319,7 +5018,11 @@
       "official_wiki_source_numbers": [
         "010"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-tubster-highland-form-lv2",
+        "hwa-wind-tubster-highland-form-lv3"
+      ]
     },
     {
       "species": "Bubbeep",
@@ -4343,7 +5046,11 @@
       "official_wiki_source_numbers": [
         "009"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-bubbeep-basic-lv1",
+        "hwa-water-bubbeep-basic-lv1"
+      ]
     },
     {
       "species": "Chirpi",
@@ -4369,7 +5076,11 @@
       "official_wiki_source_numbers": [
         "007"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-chirpi-highland-form-lv1",
+        "hwa-wind-chirpi-highland-form-lv1"
+      ]
     },
     {
       "species": "Flutternym",
@@ -4396,7 +5107,12 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-flutternym-flowerfield-lv1",
+        "hwa-leisure-flutternym-flowerfield-lv1",
+        "hwa-wind-flutternym-flowerfield-lv1"
+      ]
     },
     {
       "species": "Hummin",
@@ -4421,7 +5137,10 @@
       "official_wiki_source_numbers": [
         "020"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-hummin-basic-lv1"
+      ]
     },
     {
       "species": "Hummin",
@@ -4446,7 +5165,10 @@
       "official_wiki_source_numbers": [
         "020"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-hummin-mountain-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4472,7 +5194,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-basic-lv1",
+        "hwa-leisure-iris-basic-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4498,7 +5224,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-highland-form-lv1",
+        "hwa-leisure-iris-highland-form-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4524,7 +5254,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-forest-lv1",
+        "hwa-leisure-iris-forest-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4550,7 +5284,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-grassland-form-lv1",
+        "hwa-leisure-iris-grassland-form-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4576,7 +5314,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-prismana-lv1",
+        "hwa-leisure-iris-prismana-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4602,7 +5344,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-plateau-form-lv1",
+        "hwa-leisure-iris-plateau-form-lv1"
+      ]
     },
     {
       "species": "Iris",
@@ -4626,7 +5372,11 @@
       "official_wiki_source_numbers": [
         "011"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-iris-timberline-form-lv1",
+        "hwa-leisure-iris-timberline-form-lv1"
+      ]
     },
     {
       "species": "Salabask",
@@ -4651,7 +5401,12 @@
       "official_wiki_source_numbers": [
         "018"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-grass-salabask-basic-lv1",
+        "hwa-hauling-salabask-basic-lv1",
+        "hwa-water-salabask-basic-lv1"
+      ]
     },
     {
       "species": "Glacy",
@@ -4679,7 +5434,12 @@
       "official_wiki_source_numbers": [
         "015"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-glacy-prismana-lv4",
+        "hwa-light-glacy-prismana-lv3",
+        "hwa-water-glacy-prismana-lv4"
+      ]
     },
     {
       "species": "Glynsera",
@@ -4708,7 +5468,12 @@
       "official_wiki_source_numbers": [
         "044"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-hauling-glynsera-prismana-lv4",
+        "hwa-ice-glynsera-prismana-lv4",
+        "hwa-light-glynsera-prismana-lv3"
+      ]
     },
     {
       "species": "Sugartini",
@@ -4737,7 +5502,13 @@
       "official_wiki_source_numbers": [
         "015"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-sugartini-prismana-lv4",
+        "hwa-ice-sugartini-prismana-lv4",
+        "hwa-leisure-sugartini-prismana-lv4",
+        "hwa-water-sugartini-prismana-lv3"
+      ]
     },
     {
       "species": "Dewlop",
@@ -4763,7 +5534,11 @@
       "official_wiki_source_numbers": [
         "005"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-dewlop-basic-lv3",
+        "hwa-water-dewlop-basic-lv3"
+      ]
     },
     {
       "species": "Dewlop",
@@ -4789,7 +5564,11 @@
       "official_wiki_source_numbers": [
         "005"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-dewlop-waterfall-form-lv3",
+        "hwa-water-dewlop-waterfall-form-lv3"
+      ]
     },
     {
       "species": "Dewple",
@@ -4815,7 +5594,11 @@
       "official_wiki_source_numbers": [
         "006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-dewple-basic-lv3",
+        "hwa-water-dewple-basic-lv3"
+      ]
     },
     {
       "species": "Dewple",
@@ -4841,7 +5624,11 @@
       "official_wiki_source_numbers": [
         "006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-dewple-waterfall-form-lv3",
+        "hwa-water-dewple-waterfall-form-lv3"
+      ]
     },
     {
       "species": "Fenmane",
@@ -4867,7 +5654,11 @@
       "official_wiki_source_numbers": [
         "060"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-fenmane-basic-lv3",
+        "hwa-lightning-fenmane-basic-lv3"
+      ]
     },
     {
       "species": "Fennelun",
@@ -4887,7 +5678,11 @@
       "official_wiki_entry_id": null,
       "official_wiki_entry_ids": [],
       "official_wiki_source_numbers": [],
-      "roster_identity_status": "not_in_official_wiki_index"
+      "roster_identity_status": "not_in_official_wiki_index",
+      "assignment_ids": [
+        "hwa-hauling-fennelun-basic-lv3",
+        "hwa-light-fennelun-basic-lv3"
+      ]
     },
     {
       "species": "Geoclaw",
@@ -4911,7 +5706,11 @@
       "official_wiki_source_numbers": [
         "025"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-geoclaw-basic-lv3",
+        "hwa-ice-geoclaw-basic-lv3"
+      ]
     },
     {
       "species": "Glacy",
@@ -4939,7 +5738,12 @@
       "official_wiki_source_numbers": [
         "015"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-glacy-basic-lv3",
+        "hwa-ice-glacy-basic-lv2",
+        "hwa-water-glacy-basic-lv3"
+      ]
     },
     {
       "species": "Glacy",
@@ -4967,7 +5771,12 @@
       "official_wiki_source_numbers": [
         "015"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-glacy-flowerfield-lv3",
+        "hwa-ice-glacy-flowerfield-lv2",
+        "hwa-water-glacy-flowerfield-lv3"
+      ]
     },
     {
       "species": "Glacy",
@@ -4995,7 +5804,12 @@
       "official_wiki_source_numbers": [
         "015"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-glacy-snowfield-lv3",
+        "hwa-ice-glacy-snowfield-lv2",
+        "hwa-water-glacy-snowfield-lv3"
+      ]
     },
     {
       "species": "Glynsera",
@@ -5022,7 +5836,11 @@
       "official_wiki_source_numbers": [
         "044"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-hauling-glynsera-basic-lv3",
+        "hwa-ice-glynsera-basic-lv3"
+      ]
     },
     {
       "species": "Helgon",
@@ -5048,7 +5866,11 @@
       "official_wiki_source_numbers": [
         "066"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-helgon-basic-lv3",
+        "hwa-wind-helgon-basic-lv3"
+      ]
     },
     {
       "species": "Helgon",
@@ -5074,7 +5896,11 @@
       "official_wiki_source_numbers": [
         "066"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-helgon-mountain-lv3",
+        "hwa-wind-helgon-mountain-lv3"
+      ]
     },
     {
       "species": "Helion",
@@ -5098,7 +5924,11 @@
       "official_wiki_source_numbers": [
         "99998"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-helion-basic-lv3",
+        "hwa-light-helion-basic-lv3"
+      ]
     },
     {
       "species": "Hypnyto",
@@ -5124,7 +5954,11 @@
       "official_wiki_source_numbers": [
         "10006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-hypnyto-basic-lv3",
+        "hwa-wind-hypnyto-basic-lv3"
+      ]
     },
     {
       "species": "Jaguaraun",
@@ -5148,7 +5982,11 @@
       "official_wiki_source_numbers": [
         "10007"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-jaguaraun-basic-lv3",
+        "hwa-lightning-jaguaraun-basic-lv3"
+      ]
     },
     {
       "species": "Jeburst",
@@ -5175,7 +6013,11 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-hauling-jeburst-basic-lv3",
+        "hwa-water-jeburst-basic-lv3"
+      ]
     },
     {
       "species": "Jeburst",
@@ -5204,7 +6046,12 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-hauling-jeburst-tempest-form-lv3",
+        "hwa-water-jeburst-tempest-form-lv3",
+        "hwa-wind-jeburst-tempest-form-lv2"
+      ]
     },
     {
       "species": "Lunara",
@@ -5228,7 +6075,11 @@
       "official_wiki_source_numbers": [
         "99996"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-lunara-basic-lv3",
+        "hwa-light-lunara-basic-lv3"
+      ]
     },
     {
       "species": "Mesmerowl",
@@ -5252,7 +6103,11 @@
       "official_wiki_source_numbers": [
         "004"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-mesmerowl-basic-lv3",
+        "hwa-wind-mesmerowl-basic-lv3"
+      ]
     },
     {
       "species": "Soleon",
@@ -5272,7 +6127,11 @@
       "official_wiki_entry_id": null,
       "official_wiki_entry_ids": [],
       "official_wiki_source_numbers": [],
-      "roster_identity_status": "not_in_official_wiki_index"
+      "roster_identity_status": "not_in_official_wiki_index",
+      "assignment_ids": [
+        "hwa-hauling-soleon-basic-lv3",
+        "hwa-light-soleon-basic-lv3"
+      ]
     },
     {
       "species": "Sugarslime",
@@ -5297,7 +6156,12 @@
       "official_wiki_source_numbers": [
         "014"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-sugarslime-basic-lv3",
+        "hwa-ice-sugarslime-basic-lv3",
+        "hwa-leisure-sugarslime-basic-lv3"
+      ]
     },
     {
       "species": "Sugartini",
@@ -5324,7 +6188,12 @@
       "official_wiki_source_numbers": [
         "015"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-sugartini-basic-lv3",
+        "hwa-ice-sugartini-basic-lv3",
+        "hwa-leisure-sugartini-basic-lv3"
+      ]
     },
     {
       "species": "Whirlbite",
@@ -5350,7 +6219,11 @@
       "official_wiki_source_numbers": [
         "024"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-whirlbite-basic-lv3",
+        "hwa-water-whirlbite-basic-lv3"
+      ]
     },
     {
       "species": "Fenrier",
@@ -5376,7 +6249,11 @@
       "official_wiki_source_numbers": [
         "043"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-fenrier-basic-lv2",
+        "hwa-ice-fenrier-basic-lv2"
+      ]
     },
     {
       "species": "Helmwhelp",
@@ -5402,7 +6279,11 @@
       "official_wiki_source_numbers": [
         "065"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-helmwhelp-basic-lv2",
+        "hwa-wind-helmwhelp-basic-lv2"
+      ]
     },
     {
       "species": "Helmwhelp",
@@ -5428,7 +6309,11 @@
       "official_wiki_source_numbers": [
         "065"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-helmwhelp-mountain-lv2",
+        "hwa-wind-helmwhelp-mountain-lv2"
+      ]
     },
     {
       "species": "Pranky",
@@ -5454,7 +6339,11 @@
       "official_wiki_source_numbers": [
         "014"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-pranky-basic-lv2",
+        "hwa-water-pranky-basic-lv2"
+      ]
     },
     {
       "species": "Pranky",
@@ -5478,7 +6367,11 @@
       "official_wiki_source_numbers": [
         "014"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-pranky-flowerfield-lv2",
+        "hwa-water-pranky-flowerfield-lv2"
+      ]
     },
     {
       "species": "Pranky",
@@ -5506,7 +6399,12 @@
       "official_wiki_source_numbers": [
         "014"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-pranky-snowfield-lv2",
+        "hwa-ice-pranky-snowfield-lv1",
+        "hwa-water-pranky-snowfield-lv2"
+      ]
     },
     {
       "species": "Bonesky",
@@ -5532,7 +6430,11 @@
       "official_wiki_source_numbers": [
         "042"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-bonesky-basic-lv1",
+        "hwa-ice-bonesky-basic-lv1"
+      ]
     },
     {
       "species": "Fentuft",
@@ -5556,7 +6458,11 @@
       "official_wiki_source_numbers": [
         "059"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-fentuft-basic-lv1",
+        "hwa-lightning-fentuft-basic-lv1"
+      ]
     },
     {
       "species": "Hypnowl",
@@ -5580,7 +6486,11 @@
       "official_wiki_source_numbers": [
         "003"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-hypnowl-basic-lv1",
+        "hwa-wind-hypnowl-basic-lv1"
+      ]
     },
     {
       "species": "Jawling",
@@ -5606,7 +6516,11 @@
       "official_wiki_source_numbers": [
         "064"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-jawling-basic-lv1",
+        "hwa-wind-jawling-basic-lv1"
+      ]
     },
     {
       "species": "Jawling",
@@ -5632,7 +6546,11 @@
       "official_wiki_source_numbers": [
         "064"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-jawling-mountain-lv1",
+        "hwa-wind-jawling-mountain-lv1"
+      ]
     },
     {
       "species": "Jeglid",
@@ -5658,7 +6576,11 @@
       "official_wiki_source_numbers": [
         "027"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-jeglid-basic-lv1",
+        "hwa-water-jeglid-basic-lv1"
+      ]
     },
     {
       "species": "Jeglid",
@@ -5685,7 +6607,12 @@
       "official_wiki_source_numbers": [
         "027"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-jeglid-tempest-form-lv1",
+        "hwa-water-jeglid-tempest-form-lv1",
+        "hwa-wind-jeglid-tempest-form-lv1"
+      ]
     },
     {
       "species": "Saws",
@@ -5709,7 +6636,11 @@
       "official_wiki_source_numbers": [
         "023"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-saws-basic-lv1",
+        "hwa-water-saws-basic-lv1"
+      ]
     },
     {
       "species": "Skippy",
@@ -5735,7 +6666,11 @@
       "official_wiki_source_numbers": [
         "013"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-skippy-basic-lv1",
+        "hwa-water-skippy-basic-lv1"
+      ]
     },
     {
       "species": "Skippy",
@@ -5761,7 +6696,11 @@
       "official_wiki_source_numbers": [
         "013"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-skippy-flowerfield-lv1",
+        "hwa-water-skippy-flowerfield-lv1"
+      ]
     },
     {
       "species": "Skippy",
@@ -5788,7 +6727,12 @@
       "official_wiki_source_numbers": [
         "013"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-skippy-snowfield-lv1",
+        "hwa-ice-skippy-snowfield-lv1",
+        "hwa-water-skippy-snowfield-lv1"
+      ]
     },
     {
       "species": "Sugarfish",
@@ -5813,7 +6757,12 @@
       "official_wiki_source_numbers": [
         "013"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-hauling-sugarfish-basic-lv1",
+        "hwa-ice-sugarfish-basic-lv1",
+        "hwa-leisure-sugarfish-basic-lv1"
+      ]
     },
     {
       "species": "Turbo",
@@ -5841,7 +6790,12 @@
       "official_wiki_source_numbers": [
         "018"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-ice-turbo-plateau-form-lv2",
+        "hwa-leisure-turbo-plateau-form-lv3",
+        "hwa-wind-turbo-plateau-form-lv3"
+      ]
     },
     {
       "species": "Nimbi",
@@ -5868,7 +6822,12 @@
       "official_wiki_source_numbers": [
         "017"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-ice-nimbi-plateau-form-lv1",
+        "hwa-leisure-nimbi-plateau-form-lv1",
+        "hwa-wind-nimbi-plateau-form-lv1"
+      ]
     },
     {
       "species": "Panpanta",
@@ -5894,7 +6853,11 @@
       "official_wiki_source_numbers": [
         "052"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-panpanta-prismana-lv4",
+        "hwa-water-panpanta-prismana-lv4"
+      ]
     },
     {
       "species": "Sherro",
@@ -5922,7 +6885,12 @@
       "official_wiki_source_numbers": [
         "055"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-sherro-prismana-lv4",
+        "hwa-light-sherro-prismana-lv3",
+        "hwa-water-sherro-prismana-lv4"
+      ]
     },
     {
       "species": "Gracewing",
@@ -5948,7 +6916,11 @@
       "official_wiki_source_numbers": [
         "029"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-gracewing-basic-lv3",
+        "hwa-wind-gracewing-basic-lv3"
+      ]
     },
     {
       "species": "Panpanta",
@@ -5974,7 +6946,11 @@
       "official_wiki_source_numbers": [
         "052"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-panpanta-basic-lv3",
+        "hwa-water-panpanta-basic-lv3"
+      ]
     },
     {
       "species": "Panpanta",
@@ -6000,7 +6976,11 @@
       "official_wiki_source_numbers": [
         "052"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-panpanta-nighttime-lv3",
+        "hwa-water-panpanta-nighttime-lv3"
+      ]
     },
     {
       "species": "Piopiota",
@@ -6026,7 +7006,11 @@
       "official_wiki_source_numbers": [
         "051"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-piopiota-basic-lv3",
+        "hwa-water-piopiota-basic-lv3"
+      ]
     },
     {
       "species": "Sherro",
@@ -6052,7 +7036,11 @@
       "official_wiki_source_numbers": [
         "055"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-sherro-basic-lv3",
+        "hwa-water-sherro-basic-lv3"
+      ]
     },
     {
       "species": "Sherro",
@@ -6080,7 +7068,12 @@
       "official_wiki_source_numbers": [
         "055"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-sherro-thunderstorm-lv3",
+        "hwa-lightning-sherro-thunderstorm-lv2",
+        "hwa-water-sherro-thunderstorm-lv3"
+      ]
     },
     {
       "species": "Turbo",
@@ -6106,7 +7099,11 @@
       "official_wiki_source_numbers": [
         "018"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-turbo-basic-lv3",
+        "hwa-wind-turbo-basic-lv3"
+      ]
     },
     {
       "species": "Turbo",
@@ -6134,7 +7131,12 @@
       "official_wiki_source_numbers": [
         "018"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-turbo-rainfall-form-lv3",
+        "hwa-lightning-turbo-rainfall-form-lv2",
+        "hwa-wind-turbo-rainfall-form-lv3"
+      ]
     },
     {
       "species": "Turbo",
@@ -6160,7 +7162,11 @@
       "official_wiki_source_numbers": [
         "018"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-turbo-cloudmist-form-lv3",
+        "hwa-wind-turbo-cloudmist-form-lv3"
+      ]
     },
     {
       "species": "Popota",
@@ -6186,7 +7192,11 @@
       "official_wiki_source_numbers": [
         "050"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-popota-basic-lv2",
+        "hwa-water-popota-basic-lv2"
+      ]
     },
     {
       "species": "Popota",
@@ -6212,7 +7222,11 @@
       "official_wiki_source_numbers": [
         "050"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-popota-nighttime-lv2",
+        "hwa-water-popota-nighttime-lv2"
+      ]
     },
     {
       "species": "Sheldon",
@@ -6236,7 +7250,11 @@
       "official_wiki_source_numbers": [
         "054"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-sheldon-basic-lv2",
+        "hwa-water-sheldon-basic-lv2"
+      ]
     },
     {
       "species": "Flutternym",
@@ -6262,7 +7280,11 @@
       "official_wiki_source_numbers": [
         "028"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-flutternym-basic-lv1",
+        "hwa-wind-flutternym-basic-lv1"
+      ]
     },
     {
       "species": "Nimbi",
@@ -6288,7 +7310,11 @@
       "official_wiki_source_numbers": [
         "017"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-nimbi-basic-lv1",
+        "hwa-wind-nimbi-basic-lv1"
+      ]
     },
     {
       "species": "Nimbi",
@@ -6315,7 +7341,12 @@
       "official_wiki_source_numbers": [
         "017"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-nimbi-rainfall-form-lv1",
+        "hwa-lightning-nimbi-rainfall-form-lv1",
+        "hwa-wind-nimbi-rainfall-form-lv1"
+      ]
     },
     {
       "species": "Nimbi",
@@ -6341,7 +7372,11 @@
       "official_wiki_source_numbers": [
         "017"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-nimbi-cloudmist-form-lv1",
+        "hwa-wind-nimbi-cloudmist-form-lv1"
+      ]
     },
     {
       "species": "Shelly",
@@ -6365,7 +7400,11 @@
       "official_wiki_source_numbers": [
         "053"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-shelly-basic-lv1",
+        "hwa-water-shelly-basic-lv1"
+      ]
     },
     {
       "species": "Susuta",
@@ -6391,7 +7430,11 @@
       "official_wiki_source_numbers": [
         "049"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-susuta-basic-lv1",
+        "hwa-water-susuta-basic-lv1"
+      ]
     },
     {
       "species": "Susuta",
@@ -6417,7 +7460,11 @@
       "official_wiki_source_numbers": [
         "049"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-leisure-susuta-nighttime-lv1",
+        "hwa-water-susuta-nighttime-lv1"
+      ]
     },
     {
       "species": "Hypnyto",
@@ -6444,7 +7491,11 @@
       "official_wiki_source_numbers": [
         "10006"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-light-hypnyto-prismana-lv3",
+        "hwa-wind-hypnyto-prismana-lv4"
+      ]
     },
     {
       "species": "Cornet",
@@ -6471,7 +7522,11 @@
       "official_wiki_source_numbers": [
         "009"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-lightning-cornet-prismana-lv3",
+        "hwa-wind-cornet-prismana-lv4"
+      ]
     },
     {
       "species": "Erlath",
@@ -6494,7 +7549,10 @@
       "official_wiki_source_numbers": [
         "081"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-erlath-basic-lv3"
+      ]
     },
     {
       "species": "Scrubbit",
@@ -6519,7 +7577,10 @@
       "official_wiki_source_numbers": [
         "017"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-scrubbit-basic-lv3"
+      ]
     },
     {
       "species": "Scrubbit",
@@ -6544,7 +7605,10 @@
       "official_wiki_source_numbers": [
         "017"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-scrubbit-rainfall-form-lv3"
+      ]
     },
     {
       "species": "Cornet",
@@ -6571,7 +7635,11 @@
       "official_wiki_source_numbers": [
         "009"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-cornet-beach-form-lv2",
+        "hwa-wind-cornet-beach-form-lv3"
+      ]
     },
     {
       "species": "Tromber",
@@ -6598,7 +7666,11 @@
       "official_wiki_source_numbers": [
         "008"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-tromber-beach-form-lv2",
+        "hwa-wind-tromber-beach-form-lv3"
+      ]
     },
     {
       "species": "Tubster",
@@ -6625,7 +7697,11 @@
       "official_wiki_source_numbers": [
         "010"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-tubster-beach-form-lv2",
+        "hwa-wind-tubster-beach-form-lv3"
+      ]
     },
     {
       "species": "Chirpi",
@@ -6651,7 +7727,11 @@
       "official_wiki_source_numbers": [
         "007"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-chirpi-beach-form-lv1",
+        "hwa-wind-chirpi-beach-form-lv1"
+      ]
     },
     {
       "species": "Fahloo",
@@ -6674,7 +7754,10 @@
       "official_wiki_source_numbers": [
         "080"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-fahloo-basic-lv1"
+      ]
     },
     {
       "species": "Lilipole",
@@ -6697,7 +7780,10 @@
       "official_wiki_source_numbers": [
         "016"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-water-lilipole-basic-lv1"
+      ]
     },
     {
       "species": "Buffby",
@@ -6720,7 +7806,10 @@
       "official_wiki_source_numbers": [
         "021"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-wind-buffby-basic-lv3"
+      ]
     },
     {
       "species": "Cornet",
@@ -6745,7 +7834,10 @@
       "official_wiki_source_numbers": [
         "009"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-wind-cornet-basic-lv3"
+      ]
     },
     {
       "species": "Royalby",
@@ -6771,7 +7863,10 @@
       "official_wiki_source_numbers": [
         "022"
       ],
-      "roster_identity_status": "ambiguous_duplicate_name"
+      "roster_identity_status": "ambiguous_duplicate_name",
+      "assignment_ids": [
+        "hwa-wind-royalby-basic-lv3"
+      ]
     },
     {
       "species": "Tromber",
@@ -6796,7 +7891,10 @@
       "official_wiki_source_numbers": [
         "008"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-wind-tromber-basic-lv3"
+      ]
     },
     {
       "species": "Tubster",
@@ -6821,7 +7919,10 @@
       "official_wiki_source_numbers": [
         "010"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-wind-tubster-basic-lv3"
+      ]
     },
     {
       "species": "Chirpi",
@@ -6846,7 +7947,10 @@
       "official_wiki_source_numbers": [
         "007"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-wind-chirpi-basic-lv1"
+      ]
     },
     {
       "species": "Puffby",
@@ -6869,7 +7973,10 @@
       "official_wiki_source_numbers": [
         "020"
       ],
-      "roster_identity_status": "unique_species_name_match"
+      "roster_identity_status": "unique_species_name_match",
+      "assignment_ids": [
+        "hwa-wind-puffby-basic-lv1"
+      ]
     }
   ]
 }
