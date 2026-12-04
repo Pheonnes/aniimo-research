@@ -45,7 +45,7 @@ The source list is derived from URLs already cited in the project's current GitH
 
 ## Cost and limits
 
-The repository is private. GitHub-hosted runner usage therefore draws on the repository owner's included private-repository compute allowance; usage beyond that allowance may be billed. The job is intentionally short and uses only Python's standard library. Check the GitHub billing dashboard before expanding the schedule or adding heavier jobs.
+The repository is public. The monitor uses standard GitHub-hosted runners and Python's standard library; no paid API or third-party automation service is required. GitHub may delay scheduled runs during periods of high platform load.
 
 Scheduled GitHub Actions runs can be delayed or dropped during periods of high platform load. This is a monitor, not a real-time alerting guarantee.
 
