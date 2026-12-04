@@ -524,22 +524,24 @@
     },
     "filter_tests": {
       "Artisanship": {
-        "checked": false,
-        "unchecked": true,
-        "rowsBefore": 56,
-        "rowsAfter": 56,
-        "added": 0
+        "checkbox_present": true,
+        "default_checked": false,
+        "toggled_checked": true,
+        "rows_default": 56,
+        "rows_checked": 56,
+        "additional_rows": 0
       },
       "Ice": {
-        "checked": false,
-        "unchecked": true,
-        "rowsBefore": 32,
-        "rowsAfter": 32,
-        "added": 0
+        "checkbox_present": true,
+        "default_checked": false,
+        "toggled_checked": true,
+        "rows_default": 32,
+        "rows_checked": 32,
+        "additional_rows": 0
       },
       "Hauling": {
         "checkbox_present": true,
-        "checked_state": true,
+        "checked_state_during_capture": true,
         "visible_rows": 108,
         "before_after_toggle_comparison": false
       }
