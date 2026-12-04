@@ -11,17 +11,17 @@
     "Unknown output quantity remains null; do not infer it from sale value."
   ],
   "summary": {
-    "canonical_items": 108,
+    "canonical_items": 113,
     "resource_formula_rows": 59,
     "carousel_mill_formulas": 14,
     "carousel_mill_input_edges": 16,
     "carousel_mill_output_edges": 14,
     "named_downstream_consumer_edges": 40,
-    "downstream_facility_formulas": 34,
-    "total_formulas": 48,
-    "total_input_edges": 92,
-    "total_output_edges": 48,
-    "normalized_downstream_formulas": 34,
+    "downstream_facility_formulas": 38,
+    "total_formulas": 52,
+    "total_input_edges": 99,
+    "total_output_edges": 52,
+    "normalized_downstream_formulas": 38,
     "phonolfactory_formulas": 7,
     "simmering_pot_formulas": 2,
     "bouncy_brew_keg_formulas": 2,
@@ -1125,6 +1125,56 @@
       "item_type": "raw_or_processed_input",
       "known_acquisition_routes": [
         "Blazing Stove"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-walnut-cake",
+      "canonical_name": "Walnut Cake",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "blazing-stove"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-steamed-vermicelli-roll",
+      "canonical_name": "Steamed Vermicelli Roll",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "blazing-stove"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-coconut-cookie",
+      "canonical_name": "Coconut Cookie",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "claw-game-cooker"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-shredded-coconut",
+      "canonical_name": "Shredded Coconut",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "Jukebox Dryer"
+      ],
+      "aliases": [],
+      "notes": []
+    },
+    {
+      "item_id": "item-flower-bread",
+      "canonical_name": "Flower Bread",
+      "item_type": "raw_or_processed_input",
+      "known_acquisition_routes": [
+        "claw-game-cooker"
       ],
       "aliases": [],
       "notes": []
@@ -2477,6 +2527,70 @@
       "source_reported_sale_value": 2510,
       "source_path": "docs/homeland/facilities/blazing-stove.md",
       "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "blazing-stove-walnut-cake",
+      "facility_id": "blazing-stove",
+      "output_item_id": "item-walnut-cake",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 243,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 13,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3550,
+      "source_path": "docs/homeland/facilities/blazing-stove.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "blazing-stove-steamed-vermicelli-roll",
+      "facility_id": "blazing-stove",
+      "output_item_id": "item-steamed-vermicelli-roll",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 3,
+      "rv_unlock": 13,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 2510,
+      "source_path": "docs/homeland/facilities/blazing-stove.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "claw-game-cooker-coconut-cookie",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-coconut-cookie",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 6,
+      "rv_unlock": 16,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 3700,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+    },
+    {
+      "formula_id": "claw-game-cooker-flower-bread",
+      "facility_id": "claw-game-cooker",
+      "output_item_id": "item-flower-bread",
+      "output_quantity": 1,
+      "formula_variant": "standard",
+      "workload": 162,
+      "required_ability": "Fire",
+      "required_ability_level": 3,
+      "facility_level": 7,
+      "rv_unlock": 19,
+      "unlock_condition": "facility_level",
+      "source_reported_sale_value": 4610,
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+      "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
     }
   ],
   "input_edges": [
@@ -3123,6 +3237,55 @@
       "quantity": 7,
       "edge_type": "consumed_input",
       "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_item_id": "item-walnut",
+      "to_formula_id": "blazing-stove-walnut-cake",
+      "quantity": 6,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_item_id": "item-rice-drink",
+      "to_formula_id": "blazing-stove-walnut-cake",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_item_id": "item-rice-drink",
+      "to_formula_id": "blazing-stove-steamed-vermicelli-roll",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_item_id": "item-shredded-coconut",
+      "to_formula_id": "claw-game-cooker-coconut-cookie",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-refined-flour",
+      "to_formula_id": "claw-game-cooker-coconut-cookie",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-refined-flour",
+      "to_formula_id": "claw-game-cooker-flower-bread",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_item_id": "item-dried-flowers",
+      "to_formula_id": "claw-game-cooker-flower-bread",
+      "quantity": 1,
+      "edge_type": "consumed_input",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
     }
   ],
   "output_edges": [
@@ -3461,6 +3624,34 @@
       "quantity": 1,
       "edge_type": "primary_output",
       "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_formula_id": "blazing-stove-walnut-cake",
+      "to_item_id": "item-walnut-cake",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_formula_id": "blazing-stove-steamed-vermicelli-roll",
+      "to_item_id": "item-steamed-vermicelli-roll",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/blazing-stove.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-coconut-cookie",
+      "to_item_id": "item-coconut-cookie",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
+    },
+    {
+      "from_formula_id": "claw-game-cooker-flower-bread",
+      "to_item_id": "item-flower-bread",
+      "quantity": 1,
+      "edge_type": "primary_output",
+      "source_path": "docs/homeland/facilities/claw-game-cooker.md"
     }
   ],
   "byproduct_rules": [
@@ -3658,16 +3849,18 @@
     {
       "from_item_id": "item-rice-drink",
       "downstream_recipe_name": "Steamed Vermicelli Roll",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-steamed-vermicelli-roll"
     },
     {
       "from_item_id": "item-rice-drink",
       "downstream_recipe_name": "Walnut Cake",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "blazing-stove",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "blazing-stove-walnut-cake"
     },
     {
       "from_item_id": "item-rice-drink",
@@ -3712,16 +3905,18 @@
     {
       "from_item_id": "item-refined-flour",
       "downstream_recipe_name": "Coconut Cookie",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-coconut-cookie"
     },
     {
       "from_item_id": "item-refined-flour",
       "downstream_recipe_name": "Flower Bread",
-      "downstream_facility_id": null,
-      "edge_status": "consumer_named_formula_not_yet_normalized",
-      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md"
+      "downstream_facility_id": "claw-game-cooker",
+      "edge_status": "normalized_formula",
+      "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+      "formula_id": "claw-game-cooker-flower-bread"
     },
     {
       "from_item_id": "item-refined-flour",
@@ -3819,7 +4014,6 @@
     "Pearl and Gold-Speck Cap upstream routes are source-attributed but upstream formula records are not structured here.",
     "Strawberry Cream Puff sale value was not present in the captured source excerpt and remains null.",
     "Several ingredient acquisition routes are only named or partially attributed; no unsupported upstream recipe edges were created.",
-    "Phonolfactory Table E-mode is available from RV12, but per-recipe Electric timer values were not transcribed in this expansion; no timer has been inferred.",
-    "Four named downstream consumers remain unnormalized because their full source recipe rows have not yet been transcribed into this graph: Steamed Vermicelli Roll, Walnut Cake, Coconut Cookie and Flower Bread."
+    "Phonolfactory Table E-mode is available from RV12, but per-recipe Electric timer values were not transcribed in this expansion; no timer has been inferred."
   ]
 }
