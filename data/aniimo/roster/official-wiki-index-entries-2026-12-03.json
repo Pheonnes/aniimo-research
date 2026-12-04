@@ -1,0 +1,1187 @@
+{
+  "catalogue_id": "ANI-001-OFFICIAL-WIKI-INDEX-130",
+  "title": "Official Aniimo Wiki Index — 130 rendered source rows",
+  "source_url": "https://wiki.aniimo.com/",
+  "retrieved_date": "2026-12-03",
+  "counts": {
+    "rendered_rows": 130,
+    "unique_display_names": 120,
+    "distinct_source_numbers": 91,
+    "source_numbers_repeated": 33,
+    "display_names_repeated": 10
+  },
+  "limitations": "The index page exposes number/name pairs but no explicit region or namespace column. Source numbers repeat across rows, and some display names repeat. Do not use source_number alone or name alone as a universal identity key. This is an index-row transcription, not a claim of 130 unique species.",
+  "evidence_class": "OBSERVED_OFFICIAL_WIKI_INDEX",
+  "records": [
+    {
+      "entry_id": "ANI-WIKI-INDEX-001-emberpup-01",
+      "source_order": 1,
+      "source_number": "001",
+      "name": "Emberpup",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-001-reefish-02",
+      "source_order": 2,
+      "source_number": "001",
+      "name": "Reefish",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-002-flameruff-01",
+      "source_order": 3,
+      "source_number": "002",
+      "name": "Flameruff",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-002-coraliz-02",
+      "source_order": 4,
+      "source_number": "002",
+      "name": "Coraliz",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-003-scorchhowl-01",
+      "source_order": 5,
+      "source_number": "003",
+      "name": "Scorchhowl",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-003-hypnowl-02",
+      "source_order": 6,
+      "source_number": "003",
+      "name": "Hypnowl",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-004-inferlupa-01",
+      "source_order": 7,
+      "source_number": "004",
+      "name": "Inferlupa",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-004-inferlupa-02",
+      "source_order": 8,
+      "source_number": "004",
+      "name": "Inferlupa",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-004-mesmerowl-03",
+      "source_order": 9,
+      "source_number": "004",
+      "name": "Mesmerowl",
+      "number_occurrence": 3,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-005-celestis-01",
+      "source_order": 10,
+      "source_number": "005",
+      "name": "Celestis",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-005-dewlop-02",
+      "source_order": 11,
+      "source_number": "005",
+      "name": "Dewlop",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-006-stellarys-01",
+      "source_order": 12,
+      "source_number": "006",
+      "name": "Stellarys",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-006-dewple-02",
+      "source_order": 13,
+      "source_number": "006",
+      "name": "Dewple",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-007-chirpi-01",
+      "source_order": 14,
+      "source_number": "007",
+      "name": "Chirpi",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-007-coinwisp-02",
+      "source_order": 15,
+      "source_number": "007",
+      "name": "Coinwisp",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-008-pouchwisp-01",
+      "source_order": 16,
+      "source_number": "008",
+      "name": "Pouchwisp",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-008-tromber-02",
+      "source_order": 17,
+      "source_number": "008",
+      "name": "Tromber",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-008-pouchwisp-03",
+      "source_order": 18,
+      "source_number": "008",
+      "name": "Pouchwisp",
+      "number_occurrence": 3,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-009-cornet-01",
+      "source_order": 19,
+      "source_number": "009",
+      "name": "Cornet",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-009-bubbeep-02",
+      "source_order": 20,
+      "source_number": "009",
+      "name": "Bubbeep",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-010-glameep-01",
+      "source_order": 21,
+      "source_number": "010",
+      "name": "Glameep",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-010-tubster-02",
+      "source_order": 22,
+      "source_number": "010",
+      "name": "Tubster",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-010-glameep-03",
+      "source_order": 23,
+      "source_number": "010",
+      "name": "Glameep",
+      "number_occurrence": 3,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-011-iris-01",
+      "source_order": 24,
+      "source_number": "011",
+      "name": "Iris",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-011-popapus-02",
+      "source_order": 25,
+      "source_number": "011",
+      "name": "Popapus",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-012-irisal-01",
+      "source_order": 26,
+      "source_number": "012",
+      "name": "Irisal",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-012-gachapus-02",
+      "source_order": 27,
+      "source_number": "012",
+      "name": "Gachapus",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-013-skippy-01",
+      "source_order": 28,
+      "source_number": "013",
+      "name": "Skippy",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-013-sugarfish-02",
+      "source_order": 29,
+      "source_number": "013",
+      "name": "Sugarfish",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-014-pranky-01",
+      "source_order": 30,
+      "source_number": "014",
+      "name": "Pranky",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-014-sugarslime-02",
+      "source_order": 31,
+      "source_number": "014",
+      "name": "Sugarslime",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-015-glacy-01",
+      "source_order": 32,
+      "source_number": "015",
+      "name": "Glacy",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-015-sugartini-02",
+      "source_order": 33,
+      "source_number": "015",
+      "name": "Sugartini",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-016-leafy-01",
+      "source_order": 34,
+      "source_number": "016",
+      "name": "Leafy",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-016-lilipole-02",
+      "source_order": 35,
+      "source_number": "016",
+      "name": "Lilipole",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-017-nimbi-01",
+      "source_order": 36,
+      "source_number": "017",
+      "name": "Nimbi",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-017-scrubbit-02",
+      "source_order": 37,
+      "source_number": "017",
+      "name": "Scrubbit",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-018-turbo-01",
+      "source_order": 38,
+      "source_number": "018",
+      "name": "Turbo",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-018-salabask-02",
+      "source_order": 39,
+      "source_number": "018",
+      "name": "Salabask",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-019-dreaple-01",
+      "source_order": 40,
+      "source_number": "019",
+      "name": "Dreaple",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-019-crocobask-02",
+      "source_order": 41,
+      "source_number": "019",
+      "name": "Crocobask",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-020-hummin-01",
+      "source_order": 42,
+      "source_number": "020",
+      "name": "Hummin",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-020-puffby-02",
+      "source_order": 43,
+      "source_number": "020",
+      "name": "Puffby",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-021-hexxin-01",
+      "source_order": 44,
+      "source_number": "021",
+      "name": "Hexxin",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-021-buffby-02",
+      "source_order": 45,
+      "source_number": "021",
+      "name": "Buffby",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-022-royalby-01",
+      "source_order": 46,
+      "source_number": "022",
+      "name": "Royalby",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-022-tuckin-02",
+      "source_order": 47,
+      "source_number": "022",
+      "name": "Tuckin",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-022-royalby-03",
+      "source_order": 48,
+      "source_number": "022",
+      "name": "Royalby",
+      "number_occurrence": 3,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-023-budclaw-01",
+      "source_order": 49,
+      "source_number": "023",
+      "name": "Budclaw",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-023-saws-02",
+      "source_order": 50,
+      "source_number": "023",
+      "name": "Saws",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-024-shrubclaw-01",
+      "source_order": 51,
+      "source_number": "024",
+      "name": "Shrubclaw",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-024-whirlbite-02",
+      "source_order": 52,
+      "source_number": "024",
+      "name": "Whirlbite",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-025-geoclaw-01",
+      "source_order": 53,
+      "source_number": "025",
+      "name": "Geoclaw",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-025-prawnch-02",
+      "source_order": 54,
+      "source_number": "025",
+      "name": "Prawnch",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-026-sparki-01",
+      "source_order": 55,
+      "source_number": "026",
+      "name": "Sparki",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-026-jabster-02",
+      "source_order": 56,
+      "source_number": "026",
+      "name": "Jabster",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-027-flamerion-01",
+      "source_order": 57,
+      "source_number": "027",
+      "name": "Flamerion",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-027-jeglid-02",
+      "source_order": 58,
+      "source_number": "027",
+      "name": "Jeglid",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-028-jeburst-01",
+      "source_order": 59,
+      "source_number": "028",
+      "name": "Jeburst",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-028-flutternym-02",
+      "source_order": 60,
+      "source_number": "028",
+      "name": "Flutternym",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-028-jeburst-03",
+      "source_order": 61,
+      "source_number": "028",
+      "name": "Jeburst",
+      "number_occurrence": 3,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-029-ekrim-01",
+      "source_order": 62,
+      "source_number": "029",
+      "name": "Ekrim",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-029-gracewing-02",
+      "source_order": 63,
+      "source_number": "029",
+      "name": "Gracewing",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-029-ekrim-03",
+      "source_order": 64,
+      "source_number": "029",
+      "name": "Ekrim",
+      "number_occurrence": 3,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-030-somniwing-01",
+      "source_order": 65,
+      "source_number": "030",
+      "name": "Somniwing",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-031-eko-01",
+      "source_order": 66,
+      "source_number": "031",
+      "name": "Eko",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-032-eklue-01",
+      "source_order": 67,
+      "source_number": "032",
+      "name": "Eklue",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-033-budsquire-01",
+      "source_order": 68,
+      "source_number": "033",
+      "name": "Budsquire",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-034-thornblade-01",
+      "source_order": 69,
+      "source_number": "034",
+      "name": "Thornblade",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-035-melloblum-01",
+      "source_order": 70,
+      "source_number": "035",
+      "name": "Melloblum",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-035-melloblum-02",
+      "source_order": 71,
+      "source_number": "035",
+      "name": "Melloblum",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-036-pomegg-01",
+      "source_order": 72,
+      "source_number": "036",
+      "name": "Pomegg",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-037-pomawk-01",
+      "source_order": 73,
+      "source_number": "037",
+      "name": "Pomawk",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-038-dewy-01",
+      "source_order": 74,
+      "source_number": "038",
+      "name": "Dewy",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-039-fragrancier-01",
+      "source_order": 75,
+      "source_number": "039",
+      "name": "Fragrancier",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-040-wisptis-01",
+      "source_order": 76,
+      "source_number": "040",
+      "name": "Wisptis",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-041-ignitis-01",
+      "source_order": 77,
+      "source_number": "041",
+      "name": "Ignitis",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-042-bonesky-01",
+      "source_order": 78,
+      "source_number": "042",
+      "name": "Bonesky",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-043-fenrier-01",
+      "source_order": 79,
+      "source_number": "043",
+      "name": "Fenrier",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-044-glynsera-01",
+      "source_order": 80,
+      "source_number": "044",
+      "name": "Glynsera",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-044-glynsera-02",
+      "source_order": 81,
+      "source_number": "044",
+      "name": "Glynsera",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-045-bolty-01",
+      "source_order": 82,
+      "source_number": "045",
+      "name": "Bolty",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-046-blazen-01",
+      "source_order": 83,
+      "source_number": "046",
+      "name": "Blazen",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-047-squarrel-01",
+      "source_order": 84,
+      "source_number": "047",
+      "name": "Squarrel",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-048-squashel-01",
+      "source_order": 85,
+      "source_number": "048",
+      "name": "Squashel",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-049-susuta-01",
+      "source_order": 86,
+      "source_number": "049",
+      "name": "Susuta",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-050-popota-01",
+      "source_order": 87,
+      "source_number": "050",
+      "name": "Popota",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-051-piopiota-01",
+      "source_order": 88,
+      "source_number": "051",
+      "name": "Piopiota",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-052-panpanta-01",
+      "source_order": 89,
+      "source_number": "052",
+      "name": "Panpanta",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-053-shelly-01",
+      "source_order": 90,
+      "source_number": "053",
+      "name": "Shelly",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-054-sheldon-01",
+      "source_order": 91,
+      "source_number": "054",
+      "name": "Sheldon",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-055-sherro-01",
+      "source_order": 92,
+      "source_number": "055",
+      "name": "Sherro",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-056-baleetle-01",
+      "source_order": 93,
+      "source_number": "056",
+      "name": "Baleetle",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-057-waleetle-01",
+      "source_order": 94,
+      "source_number": "057",
+      "name": "Waleetle",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-057-waleetle-02",
+      "source_order": 95,
+      "source_number": "057",
+      "name": "Waleetle",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-058-bouldus-01",
+      "source_order": 96,
+      "source_number": "058",
+      "name": "Bouldus",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-059-fentuft-01",
+      "source_order": 97,
+      "source_number": "059",
+      "name": "Fentuft",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-060-fenmane-01",
+      "source_order": 98,
+      "source_number": "060",
+      "name": "Fenmane",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-061-helmut-01",
+      "source_order": 99,
+      "source_number": "061",
+      "name": "Helmut",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-062-pawney-01",
+      "source_order": 100,
+      "source_number": "062",
+      "name": "Pawney",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-063-rookey-01",
+      "source_order": 101,
+      "source_number": "063",
+      "name": "Rookey",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-064-jawling-01",
+      "source_order": 102,
+      "source_number": "064",
+      "name": "Jawling",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-065-helmwhelp-01",
+      "source_order": 103,
+      "source_number": "065",
+      "name": "Helmwhelp",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-066-helgon-01",
+      "source_order": 104,
+      "source_number": "066",
+      "name": "Helgon",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-067-infergon-01",
+      "source_order": 105,
+      "source_number": "067",
+      "name": "Infergon",
+      "number_occurrence": 1,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-067-infergon-02",
+      "source_order": 106,
+      "source_number": "067",
+      "name": "Infergon",
+      "number_occurrence": 2,
+      "duplicate_source_number": true,
+      "duplicate_name": true
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-068-cubbo-01",
+      "source_order": 107,
+      "source_number": "068",
+      "name": "Cubbo",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-069-grizbo-01",
+      "source_order": 108,
+      "source_number": "069",
+      "name": "Grizbo",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-070-pebbling-01",
+      "source_order": 109,
+      "source_number": "070",
+      "name": "Pebbling",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-071-lavazar-01",
+      "source_order": 110,
+      "source_number": "071",
+      "name": "Lavazar",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-072-magmarex-01",
+      "source_order": 111,
+      "source_number": "072",
+      "name": "Magmarex",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-073-geodeback-01",
+      "source_order": 112,
+      "source_number": "073",
+      "name": "Geodeback",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-074-minespine-01",
+      "source_order": 113,
+      "source_number": "074",
+      "name": "Minespine",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-075-cozite-01",
+      "source_order": 114,
+      "source_number": "075",
+      "name": "Cozite",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-076-bailite-01",
+      "source_order": 115,
+      "source_number": "076",
+      "name": "Bailite",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-077-bulbly-01",
+      "source_order": 116,
+      "source_number": "077",
+      "name": "Bulbly",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-078-veilfloat-01",
+      "source_order": 117,
+      "source_number": "078",
+      "name": "Veilfloat",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-079-luminelle-01",
+      "source_order": 118,
+      "source_number": "079",
+      "name": "Luminelle",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-080-fahloo-01",
+      "source_order": 119,
+      "source_number": "080",
+      "name": "Fahloo",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-081-erlath-01",
+      "source_order": 120,
+      "source_number": "081",
+      "name": "Erlath",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-082-besauce-01",
+      "source_order": 121,
+      "source_number": "082",
+      "name": "Besauce",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-10001-irisalis-01",
+      "source_order": 122,
+      "source_number": "10001",
+      "name": "Irisalis",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-10002-dazmand-01",
+      "source_order": 123,
+      "source_number": "10002",
+      "name": "Dazmand",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-10003-fulmintis-01",
+      "source_order": 124,
+      "source_number": "10003",
+      "name": "Fulmintis",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-10004-hoptail-01",
+      "source_order": 125,
+      "source_number": "10004",
+      "name": "Hoptail",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-10006-hypnyto-01",
+      "source_order": 126,
+      "source_number": "10006",
+      "name": "Hypnyto",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-10007-jaguaraun-01",
+      "source_order": 127,
+      "source_number": "10007",
+      "name": "Jaguaraun",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-11001-sparkelf-01",
+      "source_order": 128,
+      "source_number": "11001",
+      "name": "Sparkelf",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-99996-lunara-01",
+      "source_order": 129,
+      "source_number": "99996",
+      "name": "Lunara",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    },
+    {
+      "entry_id": "ANI-WIKI-INDEX-99998-helion-01",
+      "source_order": 130,
+      "source_number": "99998",
+      "name": "Helion",
+      "number_occurrence": 1,
+      "duplicate_source_number": false,
+      "duplicate_name": false
+    }
+  ]
+}
