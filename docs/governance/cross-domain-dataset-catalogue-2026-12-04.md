@@ -122,3 +122,19 @@ A second derived relationship dataset, [form-skill-trait-identity-crosswalk.json
 
 
 The work-ability identity crosswalk also joins the 261 species names to the Official Wiki's 130-row index: 235 unique-name matches, 24 ambiguous duplicate-name matches and 2 names absent from the current index. Ambiguous names retain candidate entry IDs and do not select one. This index join is species-level only and does not manufacture form IDs.
+
+
+## Provenance granularity and audit status — 2026-12-04
+
+The catalogue now separates provenance granularity from provenance audit status. This prevents a file-level source URL from being mistaken for per-record or per-field provenance.
+
+A CI provenance-presence audit currently covers:
+- 225 Aniimo form records, 355 skill records and 72 trait records: required record-level source URL/page, evidence class and verification fields present.
+- 23 weather spawn and 18 Prismana assignments: record-level source, snapshot and verification fields present.
+- 585 work-ability assignment rows: file-level source and capture timestamp present; per-row lineage remains pending.
+- 22 RV cost levels and 23 quest rewards: file-level source metadata present; per-row lineage remains pending.
+- 21 RV staffing baseline rows: declared source inputs, method and update time present.
+- 29 facility specifications: facility source paths and per-field status labels present; field-specific source-path attribution remains pending.
+- Production formula and edge rows: source paths present; the 240 item identities still need item-level lineage review.
+
+The audit checks metadata presence, not source accuracy or complete field attribution. At this snapshot, 44 of 57 datasets remain explicitly marked not audited for provenance; do not infer full provenance coverage from the 57/57 schema pass.
