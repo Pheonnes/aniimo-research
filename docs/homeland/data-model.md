@@ -1,117 +1,140 @@
-# Homeland Data Model and Lookup Guide
+# Homeland Data Model
 
-**Purpose:** Define where each fact lives, how records connect, and which dataset an application or calculation should read first.
+**Purpose:** A single navigation and relationship guide for Homeland records. Use the dataset registry for exact ownership and update rules; use this page to identify the correct record type and join path.
 
-## Start with the record type, not the document pile
+## 1. Start with the question
 
 | Question | Canonical record | Start here |
 |---|---|---|
-| What facilities exist and where are their docs? | Facility identity/navigation | `data/homeland/facilities/facility-navigation-registry.json` |
-| What does a facility unlock, cost, require or consume in power? | Facility-specific ledger | `docs/homeland/facilities/<facility>.md` and focused subpages |
-| What item is this, and what are its aliases? | Canonical item | `data/homeland/resources/canonical-items-and-dependency-edges.json` → `items[]` |
-| What does a production recipe consume and produce? | Formula + input/output edges | Canonical production graph |
-| What does a crop, Mine, Well or Woodland batch produce? | Source-native resource formula | `data/homeland/resources/resource-production-source-catalogue.json` |
-| What are RV upgrade requirements? | RV progression row | `data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json` |
-| Which Aniimo forms can perform an ability? | Exact-form roster row | `data/homeland/work-abilities/` |
-| How fast is a worker, and which assignment is best? | Mechanics model + derived staffing output | `data/homeland/worker-suitability/` |
-| What evidence supports a value or why is it disputed? | Source/audit record | Linked source path, Dropbox evidence archive and unresolved register |
+| Which facilities exist and what are their IDs? | Facility navigation registry | `data/homeland/facilities/facility-navigation-registry.json` |
+| What does a facility unlock, require, cost or draw in power? | Facility specification | `data/homeland/facilities/facility-specifications.json` |
+| Which operating gates or modifiers apply? | Facility operating constraints | `data/homeland/facilities/facility-operating-constraints.json` |
+| What item is this, and what are its aliases? | Canonical item identity | `data/homeland/resources/canonical-items-and-dependency-edges.json` → `items[]` |
+| What does a recipe consume or produce? | Formula and typed input/output edges | Canonical production graph |
+| What does a Farmland, Mine, Well or Woodland source row produce? | Source-native resource formula | `data/homeland/resources/resource-production-source-catalogue.json` |
+| How does a resource facility operate through its lifecycle? | Resource facility operating model | `data/homeland/facilities/resource-production-operating-models.json` |
+| Which Aniimo forms can perform an ability? | Consolidated work-ability assignment | `data/homeland/work-abilities/all-assignments-585-2026-12-03.json` |
+| What RV materials and costs are required? | RV progression row | `data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json` |
+| How fast is a worker, and what staffing is needed? | Worker mechanics and derived staffing output | `data/homeland/worker-suitability/` |
+| What supports a value or explains a conflict? | Source reference and audit record | Linked source path and Dropbox evidence archive |
 
-## Facility specification layer
+## 2. Canonical data layers
 
-The [facility specification dataset](../../data/homeland/facilities/facility-specifications.json) stores facility-level mechanics and joins to the [29-ID navigation registry](../../data/homeland/facilities/facility-navigation-registry.json). It does not duplicate recipe formulas, exact-form work-ability rosters, RV material costs or calculated staffing outputs. Those remain separate datasets joined by stable facility and record IDs. Null and field-status values preserve unknowns and source conflicts.
+| Layer | Owns | Does not own |
+|---|---|---|
+| Facility identity | Stable facility IDs, display names and navigation | Facility costs, recipes or staffing calculations |
+| Facility specifications | Unlocks, levels, costs, slots, power and documented attributes | Recipe inputs/outputs or player-selected scope |
+| Operating constraints | Power, environment, formula gates, detector variants and non-recipe workflows | Canonical formula yields or item identities |
+| Item catalogue | Stable item IDs, canonical names and aliases | Recipes or source evidence narratives |
+| Production graph | Normalized formulas, input/output edges, byproducts and downstream-use links | Source-native resource rows |
+| Resource source catalogue | Source-native Farmland/Mine/Well/Woodland formula rows | Normalized downstream dependency graph |
+| Resource operating models | Facility operating stages, lifecycle parameters and source-row references | Canonical item identities and formula yields |
+| Work-ability assignments | Exact-form work eligibility and assignment levels | Worker speed or staffing recommendations |
+| Worker suitability | Work rates, modifiers, demand and derived staffing baselines | The complete facility or item catalogue |
+| RV progression | RV upgrade costs and material requirements | Player quest rewards |
 
-## Canonical production graph
+## 3. Production graph contract
 
 File: [canonical-items-and-dependency-edges.json](../../data/homeland/resources/canonical-items-and-dependency-edges.json)  
-Contract: [JSON Schema](../../schemas/homeland-production-graph.schema.json)
+Schema: [homeland-production-graph.schema.json](../../schemas/homeland-production-graph.schema.json)
 
-The graph currently contains:
-
-| Layer | Count | Meaning |
+| Record layer | Count | Meaning |
 |---|---:|---|
 | Canonical item identities | 240 | Stable project-local item IDs |
-| Resource formula links | 59 | Farmland, Mine, Well and Woodland source-native formulas |
-| Formula records | 198 | Carousel Mill and downstream facility formulas |
+| Item source references | 281 | Source links across all 240 item records |
+| Resource formula links | 59 | Source-native Farmland, Mine, Well and Woodland rows |
+| Normalized formula records | 198 | Processing and production transformations |
 | Consumed-input edges | 327 | Item → formula, with quantity where documented |
 | Primary-output edges | 198 | Formula → item |
-| Named downstream consumer links | 40 | Crosswalk of downstream uses; normalized links point to formula IDs |
+| Downstream-use links | 40 | Typed links from produced items to downstream use |
 | Byproduct rules | 2 | Mine Mineral Sand and Woodland Wood Block co-output rules |
 
-The 59 resource formula links are a separate layer from the 198 records in `formulas[]`. Do not add them together and then compare against `summary.total_formulas`; the summary count applies to `formulas[]` only. Resource formula details live in the source-native resource catalogue and are linked by `source_record_id`.
+The 281 item `source_refs` link identities to normalized formula outputs, source-native resource rows and source-native byproduct fields. CI verifies that these references resolve. This is traceability, not independent source-accuracy verification.
 
-## Record relationships
+The 59 resource formula links are separate from the 198 records in `formulas[]`. Do not add them together when interpreting `summary.total_formulas`. Source-native resource IDs and normalized graph formula IDs are different identifiers; join them through `resource_formula_links`.
+
+## 4. Work-ability identity contract
+
+The consolidated assignment catalogue contains **585 assignments** across 13 source-category captures. Every assignment has:
+- A deterministic `assignment_id`.
+- The exact species, form, ability and level tuple.
+- A `source_ref` to its category file, source record ID, row index, source URL and capture metadata.
+
+The 261-profile Aniimo form identity crosswalk links all 585 assignment IDs exactly once. Its form joins retain separate statuses for exact matches, suffix-normalized candidates, ambiguous identities and unmatched profiles. Do not promote candidate matches to exact matches without evidence.
+
+## 5. Relationship map
 
 ```text
 facility registry
-  └── facility_id ──> facility documentation
+  ├── facility_id ──> facility specifications
+  ├── facility_id ──> operating constraints
+  └── facility_id ──> resource operating models
 
 canonical item
+  ├── source_refs ──> source-native resource row / normalized formula output / byproduct field
   ├── input edge ──> formula ──> output edge ──> canonical item
-  ├── resource formula link ──> source-native resource row
-  └── byproduct rule ──> co-output item
+  └── downstream-use link ──> consuming formula or use
 
-RV progression ──> facility unlock / upgrade requirements
-work ability roster ──> worker eligibility
-worker mechanics + recipe demand + active facility scope
-  └──> calculated staffing recommendation
+source-native resource row
+  └── resource_formula_links ──> normalized formula and canonical output item
+
+Aniimo species-form profile
+  └── assignment_ids ──> exact-form work-ability assignment
+       └── source_ref ──> original category capture row
+
+worker mechanics + recipe demand + facility scope
+  └──> derived staffing baseline
 ```
 
-## Formula, method and facility are separate concepts
+## 6. Keep these concepts separate
 
-- **Item:** identity of the thing in inventory.
-- **Formula:** transformation or gathering job producing an item.
-- **Formula variant:** a distinct source-documented variant such as Quick or Resource Detector.
-- **Execution method:** normal worker operation or Electric mode; method changes timing/power but does not create a second item identity or recipe unless the source explicitly says so.
-- **Input edge:** a consumed ingredient with a per-batch quantity.
-- **Output edge:** primary output quantity. Null means the source did not state it.
-- **Byproduct rule:** a co-output of a harvest; not a separate timer or recipe.
-- **Unlock gate:** facility level, RV level, module, Recipe Note, event or environmental condition. It is not a consumed ingredient.
-- **Staffing eligibility:** ability category/level and any hard family/form restrictions.
-- **Staffing modifier:** personality, food, power or other rate modifiers. Keep these separate from eligibility.
+| Concept | Meaning |
+|---|---|
+| Item | Identity of an inventory thing |
+| Formula | Transformation or gathering job that produces an item |
+| Formula variant | A source-documented variant such as Quick or Resource Detector |
+| Execution method | Normal worker operation or Electric mode; affects timing/power without creating a new item identity |
+| Input edge | Consumed ingredient and per-batch quantity |
+| Output edge | Primary output and quantity; null means the source did not state it |
+| Byproduct rule | Co-output of a harvest, not a separate recipe or timer |
+| Unlock gate | Facility level, RV level, module, Recipe Note, event or environmental condition |
+| Staffing eligibility | Ability category/level and hard family/form restrictions |
+| Staffing modifier | Personality, food, power or rate modifiers; separate from eligibility |
 
-## Timing vocabulary
+## 7. Timing vocabulary
 
 Never collapse these into one generic duration:
 
 1. Workload (abstract work units).
-2. Worker processing time (workload divided by the correct facility-specific worker rate).
+2. Worker processing time (workload divided by the correct facility-specific rate).
 3. Fixed Electric timer.
 4. Crop growth or other unattended timer.
 5. Environment wait or interruption.
-6. Preparation/harvest time.
+6. Preparation and harvest time.
 7. Hauling and warehouse transfer.
-8. Buffer/storage wait.
+8. Buffer or storage wait.
 
-Whole-chain throughput must include each applicable stage and concurrency. Facility timer alone is not resource-to-inventory time.
+Whole-chain throughput includes each applicable stage and concurrency. A facility timer alone is not resource-to-inventory time.
 
-## Evidence and unknown-value rules
+## 8. Evidence and unknown-value rules
 
-- Preserve the original source value, source URL/path, source snapshot/build and evidence class.
-- Keep source-reported values separate from normalized identities and calculated values.
-- Preserve source disagreements as explicit conflict records or unresolved entries; do not overwrite with an unmarked preferred value.
-- Null means not supplied, unresolved or not applicable only when the field's semantics say so. It never means zero.
-- Do not infer input quantities from sale values, output yields from unrelated rows, or acquisition routes from item names.
-- A formula can be catalogued even when the player does not operate that facility. Active scope belongs to the planner configuration.
-- Do not mark the entire record unknown because one field is missing. Localize uncertainty to the field.
+- Preserve source-reported values separately from normalized identities and calculated values.
+- Keep source URL/path, capture date, game/build scope and evidence class with the narrowest practical record.
+- Preserve source disagreements as explicit conflicts; do not overwrite with an unmarked preferred value.
+- Null means unknown, not supplied or not applicable only as defined by the field contract. It never means zero.
+- Do not infer input quantities from sale values, yields from unrelated rows or acquisition routes from item names.
+- A formula can exist in the complete catalogue even when a player does not operate that facility. Active scope belongs in a separate player configuration.
+- Localize uncertainty to the affected field rather than marking an entire record unknown.
 
-## Application consumption rules
-
-Floot and other clients should:
-1. Load the dataset registry first.
-2. Load only the canonical datasets required for the selected screen/calculation.
-3. Join records by stable IDs, never by display names.
-4. Resolve formula inputs and outputs through edge IDs.
-5. Read source provenance and unresolved fields alongside values.
-6. Calculate derived outputs without writing them back over source facts.
-7. Keep selected facilities, worker roster and inventory as user configuration separate from the canonical catalogue.
-
-## Maintenance sequence
+## 9. Maintenance workflow
 
 When new evidence arrives:
-1. Preserve it in Dropbox's evidence archive and link the exact source.
-2. Update the source-native ledger or facility source record.
-3. Reconcile identity and scope.
-4. Update canonical items/formulas/edges and registry counts.
-5. Run ID/reference validation against the schema.
-6. Update the relevant catalogue page and navigation link.
-7. Recompute dependent staffing/economy outputs; record calculation inputs and version.
+
+1. Preserve the source and capture metadata in the evidence archive.
+2. Update the source-native capture in its owning domain.
+3. Reconcile source identity and scope.
+4. Update normalized entities and typed relationships using stable IDs.
+5. Update the schema, dataset catalogue and domain registry when the record contract changes.
+6. Run schema, integrity and provenance validation.
+7. Recompute dependent outputs from declared inputs and methods; never write calculations over source facts.
+8. Update the domain README only when navigation or ownership changes.
