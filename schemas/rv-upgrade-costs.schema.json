@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/rv-upgrade-costs.schema.json",
+  "title": "Homeland Research Village Upgrade Cost Ledger",
+  "type": "object",
+  "required": [
+    "levels"
+  ],
+  "properties": {
+    "levels": {
+      "type": "array",
+      "minItems": 22,
+      "maxItems": 22,
+      "items": {
+        "type": "object",
+        "required": [
+          "rv",
+          "wood",
+          "ore",
+          "rewards"
+        ],
+        "properties": {
+          "rv": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 22
+          },
+          "home_coin_cost": {
+            "type": [
+              "number",
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "build_time_seconds": {
+            "type": [
+              "number",
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "habitability_required": {
+            "type": [
+              "number",
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "wood": {
+            "type": "object",
+            "required": [
+              "item",
+              "quantity",
+              "raw_equivalent"
+            ],
+            "properties": {
+              "item": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "quantity": {
+                "type": [
+                  "number",
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "raw_equivalent": {
+                "type": [
+                  "number",
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "additionalProperties": true
+          },
+          "ore": {
+            "type": "object",
+            "required": [
+              "item",
+              "quantity",
+              "raw_equivalent"
+            ],
+            "properties": {
+              "item": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "quantity": {
+                "type": [
+                  "number",
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "raw_equivalent": {
+                "type": [
+                  "number",
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              }
+            },
+            "additionalProperties": true
+          },
+          "rewards": {
+            "type": "object",
+            "properties": {
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "credits": {
+                "type": [
+                  "number",
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "source": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": true
+          },
+          "flags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "disputes": {
+      "type": "array"
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": true
+}
