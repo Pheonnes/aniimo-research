@@ -532,7 +532,7 @@
       "record_role": "governance_inventory",
       "authority_status": "supporting_not_primary",
       "primary_collection": "github_records + dropbox_records",
-      "record_count": 499,
+      "record_count": 537,
       "primary_key": "path (GitHub) / file_id (Dropbox)",
       "schema_path": "schemas/database-placement-inventory.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -540,7 +540,7 @@
       "downstream_consumers": [
         "Database placement review, ownership and migration planning"
       ],
-      "notes": "file-placement register; 317 GitHub and 182 Dropbox records",
+      "notes": "Placement inventory snapshot refreshed 2026-12-04: 355 GitHub paths and 182 Dropbox files; current repository tree has 355 tracked files and 56 directories.",
       "downstream_consumers_status": "declared_relationship_runtime_status_separate",
       "schema_validation_mode": "document",
       "floot_runtime_status": "project_operations_only",
