@@ -14,14 +14,18 @@ The foundation is complete only when every in-scope subject has an inventory and
 
 ## 2. Version boundary
 
-The initial baseline is the repository's 2026-12-03 research checkpoint:
-- Official November 26, 2026 update.
-- December 1, 2026 hotfix (announced December 2), where documented.
-- Season 1 is active at this snapshot. Season 2 was announced for December 10 and is future content at this snapshot.
-- Build 4047363 is a community-attributed reference, not independently confirmed as the live-client build.
-- No comprehensive live-client verification is claimed.
+**Baseline snapshot:** 2026-12-03, current playable Season 1 / Version 1.1 Part 2 (“Departure with the Wind: Part 2”). The official December 3 Season 1 wrap-up notice confirms that Europe Season 1 ends December 9 at 23:00 UTC and Season 2 begins December 10 after update maintenance. Americas and APAC have their own published local-server end times. The exact deployed client build is not independently confirmed; build 4047363 remains a community-attributed reference only.
 
-Refresh this boundary whenever a patch, hotfix, maintenance update, season transition or server-side change becomes playable. The latest playable release—not the latest announcement—is the active target.
+Included in this baseline:
+- Official November 26 Version 1.1 Part 2 update and its published changes.
+- December 1 hotfix/improvements, published December 2: Sanctum guard spawn reduction in Operation: Egg Heist, shorter Nighttime Gathering turn-in cooldown, Giant Magmarex egg-size behavior adjustment, and listed Journey Quest/Lumin Marking fixes.
+- December 3 official Season 1 wrap-up and carryover/closure rules. These rules are current operational facts and must be catalogued under the affected season, event, reward, item and progression records.
+
+Season 2 “Echoes of the Singing Sea” was previewed on December 3 and is announced to begin December 10 after maintenance. It remains future/unreleased content at this snapshot and is excluded from current playable completion. Its preview belongs in the separate incoming-content watchlist until it becomes playable.
+
+Official evidence: [Aniimo Season 1 wrap-up notice (2026-12-03)](https://www.aniimo.com/newslist/detail/100359); [Known Issues & Fixes (2026-12-02; December 1 changes)](https://www.aniimo.com/newslist/detail/100275); [Season 2 preview (2026-12-03)](https://www.aniimo.com/newslist/detail/100372).
+
+Refresh this boundary whenever a patch, hotfix, maintenance update, season transition or server-side change becomes playable. The latest playable release—not the latest announcement—is the active target. No comprehensive live-client verification is claimed.
 
 ### Inclusion and exclusion
 
