@@ -243,35 +243,35 @@
       },
       "staffed_work_stage": [
         {
-          "formula_ids": [
-            "rock"
-          ],
           "workload": 900,
           "required_ability_level": 1,
           "elapsed_at_required_level_seconds": 900,
-          "elapsed_at_earth_level_4_seconds": 360
+          "elapsed_at_earth_level_4_seconds": 360,
+          "source_record_ids": [
+            "rock"
+          ]
         },
         {
-          "formula_ids": [
-            "clay",
-            "shell"
-          ],
           "workload": 2250,
           "required_ability_level": 2,
           "elapsed_at_required_level_seconds": 1800,
-          "elapsed_at_earth_level_4_seconds": 1000
+          "elapsed_at_earth_level_4_seconds": 1000,
+          "source_record_ids": [
+            "clay",
+            "shell"
+          ]
         },
         {
-          "formula_ids": [
+          "workload": 2700,
+          "required_ability_level": 3,
+          "elapsed_at_required_level_seconds": 1800,
+          "elapsed_at_earth_level_4_seconds": 1350,
+          "source_record_ids": [
             "copper-ore",
             "quartz-ore",
             "gem",
             "silver-ore"
-          ],
-          "workload": 2700,
-          "required_ability_level": 3,
-          "elapsed_at_required_level_seconds": 1800,
-          "elapsed_at_earth_level_4_seconds": 1350
+          ]
         }
       ],
       "electric_mode": {
@@ -288,23 +288,23 @@
         ],
         "timers": [
           {
-            "formula_ids": [
-              "rock"
-            ],
             "at_100_percent_supply_seconds": 900,
-            "at_120_percent_supply_seconds": 750
+            "at_120_percent_supply_seconds": 750,
+            "source_record_ids": [
+              "rock"
+            ]
           },
           {
-            "formula_ids": [
+            "at_100_percent_supply_seconds": 1800,
+            "at_120_percent_supply_seconds": 1500,
+            "source_record_ids": [
               "clay",
               "shell",
               "copper-ore",
               "quartz-ore",
               "gem",
               "silver-ore"
-            ],
-            "at_100_percent_supply_seconds": 1800,
-            "at_120_percent_supply_seconds": 1500
+            ]
           }
         ]
       },
@@ -463,28 +463,23 @@
       "resource_detector_rules": [
         {
           "gate": "Resource Detector Lv1",
-          "formula_id": "well-water-detector-1",
-          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+          "formula_id": "well-water-detector-1"
         },
         {
           "gate": "Resource Detector Lv4",
-          "formula_id": "plain-fresh-water-detector-4",
-          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+          "formula_id": "plain-fresh-water-detector-4"
         },
         {
           "gate": "Resource Detector Lv6",
-          "formula_id": "deep-rock-spring-water-detector-6",
-          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+          "formula_id": "deep-rock-spring-water-detector-6"
         },
         {
           "gate": "Resource Detector Lv7",
-          "formula_id": "natural-mineral-spring-detector-7",
-          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+          "formula_id": "natural-mineral-spring-detector-7"
         },
         {
           "gate": "Resource Detector Lv10",
-          "formula_id": "snowmelt-cold-spring-detector-10",
-          "yield_record_ref": "resource-production-source-catalogue.json#/catalogue/well/records"
+          "formula_id": "snowmelt-cold-spring-detector-10"
         }
       ],
       "storage_and_delivery": {
