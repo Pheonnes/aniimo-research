@@ -182,7 +182,8 @@
       "id": "P0",
       "name": "Baseline and inventory control",
       "status": "active",
-      "exit": "Version boundary fixed; existing material mapped; denominators and queues established."
+      "exit": "Version boundary fixed; existing material mapped; denominators and queues established.",
+      "progress_note": "Initial platform inventory completed: GitHub tree enumerated (231 files, 45 folders); Dropbox recursive listing completed (178 files, 26 folders, 83 Notion-named archival snapshots). Selected governance records reconciled. Full file-level cross-platform audit remains open."
     },
     {
       "id": "P1",
@@ -219,13 +220,13 @@
     {
       "rank": 1,
       "id": "F11-P0",
-      "task": "Verify current playable version boundary and reconcile official notices, hotfixes and season state.",
-      "status": "open"
+      "task": "Complete version-boundary and currentness audit against official update/hotfix records, then map existing GitHub/Dropbox material into F01–F11 without duplicating research.",
+      "status": "in_progress"
     },
     {
       "rank": 2,
       "id": "F02-IDENTITY",
-      "task": "Resolve roster identity/count discrepancies and stable IDs.",
+      "task": "Reconcile Aniimo roster identities/counts using existing source-native manifests and archival evidence; establish stable canonical IDs.",
       "status": "open",
       "dependency": "F11-P0"
     },
@@ -291,5 +292,47 @@
     "source_monitor": "Alerts are unverified research leads only; never auto-promote to canonical facts.",
     "future_content": "Keep separate in an incoming-content watchlist; exclude until playable.",
     "denominators": "Never publish percentages without stable, comparable inventories."
+  },
+  "audit_snapshot": {
+    "audited_at": "2026-12-03",
+    "github": {
+      "repository": "Pheonnes/aniimo-research",
+      "default_branch": "main",
+      "tracked_files": 231,
+      "folders": 45,
+      "tree_truncated": false
+    },
+    "dropbox": {
+      "root": "/Aniimo Research/Research Library",
+      "files": 178,
+      "folders": 26,
+      "total_entries": 204,
+      "pagination_complete": true,
+      "notion_named_archival_snapshots": 83,
+      "subject_areas": 11
+    },
+    "cross_platform_reconciliation": {
+      "status": "in_progress",
+      "verified_records": [
+        "Current Dropbox Sync Index",
+        "Notion Retirement & Content Migration Register",
+        "Aniimo Master Research, Documentation & Knowledge Management Protocol",
+        "Aniimo Platform Reconciliation Audit",
+        "Aniimo Research Priority Sweep",
+        "Aniimo Foundation Completion Roadmap"
+      ],
+      "all_dropbox_files_compared_to_github": false
+    },
+    "platform_roles": {
+      "dropbox": "Authoritative narrative foundation, evidence archive and audit history",
+      "github": "Version-controlled structured datasets, schemas, code, scripts and technical artifacts",
+      "notion": "Retired; preserved Dropbox exports are archival evidence only"
+    }
+  },
+  "dropbox_archive": {
+    "roadmap_title": "Aniimo Foundation Completion Roadmap — Version 1",
+    "roadmap_path": "/Aniimo Research/Research Library/00 - Project Governance/Aniimo Foundation Completion Roadmap — Version 1.paper",
+    "roadmap_url": "https://www.dropbox.com/scl/fi/hp3ljn2drx8cqfldmq86d/Aniimo-Foundation-Completion-Roadmap-Version-1.paper?rlkey=upjstrv2oft5wmxt3losqgcau&dl=0",
+    "readback_verified": true
   }
 }
