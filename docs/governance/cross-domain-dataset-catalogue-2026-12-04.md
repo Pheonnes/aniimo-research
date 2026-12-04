@@ -1,7 +1,7 @@
 # Cross-Domain Dataset Catalogue
 
 **Snapshot:** 2026-12-04  
-**Coverage:** all 53 JSON data files under `data/`  
+**Coverage:** all 54 JSON data files under `data/`  
 **Canonical machine-readable register:** [`data/dataset-catalogue.json`](../../data/dataset-catalogue.json)
 
 ## Purpose
