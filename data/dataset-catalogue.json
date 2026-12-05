@@ -89,7 +89,7 @@
       "Homeland resources and staffing": 1
     },
     "formal_schema_mappings": 66,
-    "formal_validation_claims": 63,
+    "formal_validation_claims": 66,
     "downstream_consumer_declarations": 66,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
@@ -1394,7 +1394,7 @@
       "primary_key": "formula_id",
       "schema_path": "schemas/homeland-formula-worker-level-efficiency-matrix.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Derived from canonical formula workloads/required levels and facility-specific operation worker-rate tables. Every formula record points to its facility timing source document; formula source paths and per-form assignment lineage are retained. Relative time is calculated against matching-level baseline; absolute times are not inferred.",
       "downstream_consumers": [
         "Aniimo form-level facility worker comparison",
@@ -1415,7 +1415,7 @@
       "primary_key": "facility_id",
       "schema_path": "schemas/aniimo-form-facility-work-suitability-index.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Derived from canonical formula workloads/required levels and facility-specific operation worker-rate tables. Every formula record points to its facility timing source document; formula source paths and per-form assignment lineage are retained. Relative time is calculated against matching-level baseline; absolute times are not inferred.",
       "downstream_consumers": [
         "Per-Aniimo Homeland job suitability reference",
@@ -1460,7 +1460,7 @@
       "primary_key": "formula_id",
       "schema_path": "schemas/homeland-formula-staffed-work-times-by-aniimo-level.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Calculated from source formula workload and facility-specific worker work/minute tables; source formula and rate-table paths retained per record. One formula excluded due source ability/rate-table mismatch.",
       "downstream_consumers": [
         "Per-formula production time calculator",
