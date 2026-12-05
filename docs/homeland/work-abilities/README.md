@@ -62,6 +62,16 @@ All 13 AniimoVerse category pages have been transcribed into structured JSON. Th
 - [Fire verification report](fire-worker-roster-2026-12-03.md)
 - [Dark work-ability crosswalk](dark-worker-crosswalk-2026-12-03.md)
 
+## Per-Aniimo work suitability and level lookup
+
+The [Aniimo form identity and Homeland work suitability crosswalk — JSON](../../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json) now retains each individual work assignment for all 261 source-captured species/form profiles. Each assignment is an explicit **work ability + level** pair, with its original assignment ID and exact source-row provenance. This preserves whether a particular form has, for example, Hauling Lv2 and Fire Lv3 without incorrectly combining separate ability and level summary arrays.
+
+- 585 individual work-ability assignments are linked to the 261 profiles.
+- All 585 assignment IDs join exactly once; zero are missing, duplicated or unlinked.
+- Every record retains the form-identity match status. Exact and suffix-normalized matches are distinguished; 54 profiles remain unmatched to the 225-form subset.
+- A profile with no assignment row in this capture is not proof that it cannot perform that work. It means only that this source snapshot contains no assignment row.
+- This dataset records work suitability and work level, not facility-specific efficiency, personality modifiers, job-slot capacity or output rates. Those remain separate linked systems.
+
 ## Worker suitability and staffing
 
 The ability rosters below are the input to staffing decisions, not the answer by themselves. Level, personality and slot scarcity interact, and every Hauling form in the catalogue also carries a production ability.
