@@ -14,14 +14,14 @@ This batch captures the next four species in the 74-species census: Jawling, Jeg
 
 | # | Census position | Source entry label | Parent Aniimo | Exact form label | Morphology type | Stage shown | Element(s) | Source description / notes | Evidence |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 61 | No.064 | Jawling | Basic Form | Basic | Lumin | Flexible jaw opens extremely wide; shows affection through gentle nibbles and likes biting metal | https://www.aniimoverse.com/aniilog/jawling |
-| 2 | 61 | No.064 | Jawling | Mountain Form | Mountain | Lumin | Metal ores sharpen its teeth and make its skin tougher, with a metallic jaw | https://www.aniimoverse.com/aniilog/jawling |
-| 3 | 62 | Whisperwake No.027 | Jeglid | Basic Form | Basic | Lumin | Side fins release stored water power to launch it from the surface into a glide | https://www.aniimoverse.com/aniilog/jeglid |
-| 4 | 62 | Whisperwake No.027 | Jeglid | Tempest Form | Tempest | Lumin | Storms and waves scar its fin edges and strengthen its body | https://www.aniimoverse.com/aniilog/jeglid |
-| 5 | 63 | No.035 | Melloblum | Basic Form | Basic | Nova | Scatters fragrant petals to ease disputes and suppress fighting spirit | https://www.aniimoverse.com/aniilog/melloblum |
-| 6 | 63 | No.035 | Melloblum | Prismana Form | Prismana | Nova | Prismatic energy turns its floral gown crystal-like; thorn crown becomes gentle protection | https://www.aniimoverse.com/aniilog/melloblum |
-| 7 | 64 | No.051 | Piopiota | Basic Form | Basic | Nova | Grooms its fur and poses; charm can make nearby Popota blush | https://www.aniimoverse.com/aniilog/piopiota |
-| 8 | 64 | No.051 | Piopiota | Nighttime Form | Nighttime | Nova | Lack of sunlight makes its fur colourless; the source describes nighttime courtship | https://www.aniimoverse.com/aniilog/piopiota |
+| 1 | 61 | No.064 | Jawling | Basic Form | Basic | Lumin | Wind | Flexible jaw opens extremely wide; shows affection through gentle nibbles and likes biting metal | https://www.aniimoverse.com/aniilog/jawling |
+| 2 | 61 | No.064 | Jawling | Mountain Form | Mountain | Lumin | Wind | Metal ores sharpen its teeth and make its skin tougher, with a metallic jaw | https://www.aniimoverse.com/aniilog/jawling |
+| 3 | 62 | Whisperwake No.027 | Jeglid | Basic Form | Basic | Lumin | Water | Side fins release stored water power to launch it from the surface into a glide | https://www.aniimoverse.com/aniilog/jeglid |
+| 4 | 62 | Whisperwake No.027 | Jeglid | Tempest Form | Tempest | Lumin | Water / Wind | Storms and waves scar its fin edges and strengthen its body | https://www.aniimoverse.com/aniilog/jeglid |
+| 5 | 63 | No.035 | Melloblum | Basic Form | Basic | Nova | Grass | Scatters fragrant petals to ease disputes and suppress fighting spirit | https://www.aniimoverse.com/aniilog/melloblum |
+| 6 | 63 | No.035 | Melloblum | Prismana Form | Prismana | Nova | Grass / Light | Prismatic energy turns its floral gown crystal-like; thorn crown becomes gentle protection | https://www.aniimoverse.com/aniilog/melloblum |
+| 7 | 64 | No.051 | Piopiota | Basic Form | Basic | Nova | Water | Grooms its fur and poses; charm can make nearby Popota blush | https://www.aniimoverse.com/aniilog/piopiota |
+| 8 | 64 | No.051 | Piopiota | Nighttime Form | Nighttime | Nova | Water / Dark | Lack of sunlight makes its fur colourless; the source describes nighttime courtship | https://www.aniimoverse.com/aniilog/piopiota |
 
 ## Species-level checks
 
