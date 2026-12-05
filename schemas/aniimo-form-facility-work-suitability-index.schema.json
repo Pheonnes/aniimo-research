@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Form Facility Work Suitability Index",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "interpretation_rules",
+    "unmatched_form_ids",
+    "facilities"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "aniimo-form-facility-work-suitability-index"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "interpretation_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unmatched_form_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "facilities": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "facility_name",
+          "facility_class",
+          "staffing_requirement_status",
+          "staffing_ability_groups",
+          "formula_count",
+          "formula_suitability",
+          "source_facility_specification_paths"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "facility_name": {
+            "type": "string"
+          },
+          "facility_class": {
+            "type": "string"
+          },
+          "staffing_requirement_status": {
+            "type": "string"
+          },
+          "staffing_ability_groups": {
+            "type": "array"
+          },
+          "formula_count": {
+            "type": "integer"
+          },
+          "formula_suitability": {
+            "type": "array"
+          },
+          "source_facility_specification_paths": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}
