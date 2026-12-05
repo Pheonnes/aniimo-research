@@ -1394,7 +1394,7 @@
       "primary_key": "formula_id",
       "schema_path": "schemas/homeland-formula-worker-level-efficiency-matrix.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "passed_github_actions_2026-12-05",
+      "schema_validation_status": "pending_github_actions",
       "provenance_status": "Derived from canonical formula workloads/required levels and source worker-suitability efficiency matrices. Formula and model source paths retained per record. Relative time is calculated against matching-level baseline; absolute times are intentionally not inferred.",
       "downstream_consumers": [
         "Aniimo form-level facility worker comparison",
@@ -1415,7 +1415,7 @@
       "primary_key": "facility_id",
       "schema_path": "schemas/aniimo-form-facility-work-suitability-index.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "passed_github_actions_2026-12-05",
+      "schema_validation_status": "pending_github_actions",
       "provenance_status": "Derived exact ability-label joins between form-level assignments and facility/formula requirements. Form and assignment IDs retained; source lineage is in the source form-work dataset. Does not assert full operational eligibility.",
       "downstream_consumers": [
         "Per-Aniimo Homeland job suitability reference",
