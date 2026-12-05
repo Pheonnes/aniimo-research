@@ -14,14 +14,14 @@ This batch captures the next four species in the 74-species census: Hummin, Hypn
 
 | # | Census position | Source entry label | Parent Aniimo | Exact form label | Morphology type | Stage shown | Element(s) | Source description / notes | Evidence |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 57 | No.020 | Hummin | Basic Form | Basic | Lumin | Grassland group-dweller that burrows for nutrients and sings off-key with others | https://www.aniimoverse.com/aniilog/hummin |
-| 2 | 57 | No.020 | Hummin | Mountain Form | Mountain | Lumin | Earth exposure makes its skin mineral-red and thicker to retain hydration | https://www.aniimoverse.com/aniilog/hummin |
-| 3 | 58 | No.10006 | Hypnyto | Basic Form | Basic | Nova | Lazy but sharp; rests in soft nests and uses eye-like wing markings to strengthen hypnosis | https://www.aniimoverse.com/aniilog/hypnyto |
-| 4 | 58 | No.10006 | Hypnyto | Prismana Form | Prismana | Nova | Prismatic energy turns feathers pink; heart-shaped wing plumage enhances hypnosis | https://www.aniimoverse.com/aniilog/hypnyto |
-| 5 | 59 | No.067 | Infergon | Basic Form | Basic | Nova | Heavy metal armour forged in flames; releases fire that can turn surroundings to molten lava | https://www.aniimoverse.com/aniilog/infergon |
-| 6 | 59 | No.067 | Infergon | Prismana Form | Prismana | Nova | Prismana intensifies its Power of Fire, erupting as blazing violet flames | https://www.aniimoverse.com/aniilog/infergon |
-| 7 | 60 | No.004 | Inferlupa | Basic Form | Basic | Nova | Flameruff that lost a challenge and absorbed fallen companions' souls, driven by revenge | https://www.aniimoverse.com/aniilog/inferlupa |
-| 8 | 60 | No.004 | Inferlupa | Prismana Form | Prismana | Nova | Prismana intensifies its vengeful flames; drifting soul-heads release a chilling aura | https://www.aniimoverse.com/aniilog/inferlupa |
+| 1 | 57 | No.020 | Hummin | Basic Form | Basic | Lumin | Grass | Grassland group-dweller that burrows for nutrients and sings off-key with others | https://www.aniimoverse.com/aniilog/hummin |
+| 2 | 57 | No.020 | Hummin | Mountain Form | Mountain | Lumin | Grass | Earth exposure makes its skin mineral-red and thicker to retain hydration | https://www.aniimoverse.com/aniilog/hummin |
+| 3 | 58 | No.10006 | Hypnyto | Basic Form | Basic | Nova | Wind | Lazy but sharp; rests in soft nests and uses eye-like wing markings to strengthen hypnosis | https://www.aniimoverse.com/aniilog/hypnyto |
+| 4 | 58 | No.10006 | Hypnyto | Prismana Form | Prismana | Nova | Wind / Light | Prismatic energy turns feathers pink; heart-shaped wing plumage enhances hypnosis | https://www.aniimoverse.com/aniilog/hypnyto |
+| 5 | 59 | No.067 | Infergon | Basic Form | Basic | Nova | Fire | Heavy metal armour forged in flames; releases fire that can turn surroundings to molten lava | https://www.aniimoverse.com/aniilog/infergon |
+| 6 | 59 | No.067 | Infergon | Prismana Form | Prismana | Nova | Fire / Wind | Prismana intensifies its Power of Fire, erupting as blazing violet flames | https://www.aniimoverse.com/aniilog/infergon |
+| 7 | 60 | No.004 | Inferlupa | Basic Form | Basic | Nova | Dark / Fire | Flameruff that lost a challenge and absorbed fallen companions' souls, driven by revenge | https://www.aniimoverse.com/aniilog/inferlupa |
+| 8 | 60 | No.004 | Inferlupa | Prismana Form | Prismana | Nova | Dark / Fire | Prismana intensifies its vengeful flames; drifting soul-heads release a chilling aura | https://www.aniimoverse.com/aniilog/inferlupa |
 
 ## Species-level checks
 
