@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/homeland-facility-work-requirements.schema.json",
+  "title": "Homeland Facility Work Requirements",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "interpretation_rules",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-facility-work-requirements"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "summary": {
+      "type": "object"
+    },
+    "interpretation_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 29,
+      "maxItems": 29,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "facility_name",
+          "facility_class",
+          "facility_staffing_requirement",
+          "facility_level_count",
+          "facility_level_count_status",
+          "formula_requirement_count",
+          "formula_requirements",
+          "source_facility_specification_paths",
+          "qualification"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "facility_name": {
+            "type": "string"
+          },
+          "facility_class": {
+            "type": "string"
+          },
+          "facility_staffing_requirement": {
+            "type": "object",
+            "required": [
+              "status",
+              "requirements",
+              "source_refs"
+            ],
+            "properties": {
+              "status": {
+                "type": "string"
+              },
+              "requirements": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "ability",
+                    "minimum_level"
+                  ],
+                  "properties": {
+                    "ability": {
+                      "type": "string"
+                    },
+                    "minimum_level": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "minimum": 1
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "facility_level_count": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "facility_level_count_status": {
+            "type": "string"
+          },
+          "formula_requirement_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "formula_requirements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "formula_id",
+                "formula_variant",
+                "required_ability",
+                "required_ability_level",
+                "workload",
+                "source_path",
+                "source_section",
+                "evidence_status"
+              ],
+              "properties": {
+                "formula_id": {
+                  "type": "string"
+                },
+                "formula_variant": {
+                  "type": "string"
+                },
+                "required_ability": {
+                  "type": "string"
+                },
+                "required_ability_level": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "workload": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "source_path": {
+                  "type": "string"
+                },
+                "source_section": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "evidence_status": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "source_facility_specification_paths": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "qualification": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
