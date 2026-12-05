@@ -24,3 +24,8 @@ This is an ability-only index. It does not apply family, personality, modules, e
 ## Operational restrictions
 
 The ability-only index does not apply family, personality, environment or Resource Detector restrictions. For the 14 Leisure formula variants where these are source-reported, use the [Leisure formula operational suitability crosswalk](leisure-formula-operational-suitability.md). Do not treat ability-level eligibility as complete operational eligibility.
+
+
+## Personality modifier layer
+
+Each of the 29 facility records now carries a `personality_efficiency` object. Nineteen facilities have a source-reported matching letter and +20% work-efficiency modifier; the remaining ten are marked `NO_BONUS_DOCUMENTED`. This does not make personality a work-eligibility gate and does not assert an individual form's personality. See the [facility personality mapping](facility-personality-efficiency-mapping.md) and [conditional adjusted work-time scenarios](formula-staffed-work-times-with-conditional-personality-bonus.md).
