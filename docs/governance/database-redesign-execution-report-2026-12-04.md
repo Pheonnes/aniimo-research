@@ -94,7 +94,7 @@ A dedicated schema requires the stable ID and source reference. CI validates eac
 
 ### 9. Automated validation
 
-Latest successful run: [GitHub Actions 47453687630](https://github.com/Pheonnes/aniimo-research/actions/runs/47453687630).
+Latest successful run: [GitHub Actions 47453765007](https://github.com/Pheonnes/aniimo-research/actions/runs/47453765007).
 
 | Validation | Result |
 |---|---:|
