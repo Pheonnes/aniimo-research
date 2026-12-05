@@ -1336,6 +1336,28 @@
       "provenance_granularity": "source_linked_audit",
       "provenance_audit_status": "not_audited",
       "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/work-abilities/aniimo-form-homeland-work-suitability.json",
+      "domain": "Aniimo forms + Homeland work abilities",
+      "record_role": "derived_form_level_work_suitability_lookup",
+      "authority_status": "supporting_not_primary",
+      "primary_collection": "records",
+      "record_count": 225,
+      "primary_key": "form_id",
+      "schema_path": "schemas/aniimo-form-homeland-work-suitability.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Derived join of the 225-row Aniimo form subset and the 261-profile / 585-assignment Homeland work-ability crosswalk. Every attached ability + level row retains its assignment ID and exact category source-row reference. Eighteen forms have no matched work profile and remain explicit unresolved gaps.",
+      "downstream_consumers": [
+        "Aniimo encyclopedia work suitability lookup",
+        "Homeland worker eligibility lookup",
+        "Per-form job and facility staffing calculations"
+      ],
+      "notes": "225 form rows retained; 207 matched to work profiles and 18 unmatched. No-match is not evidence of ineligibility. Work ability + level is separate from facility productivity or efficiency.",
+      "provenance_granularity": "derived_relationships_with_source_lineage",
+      "provenance_audit_status": "source_lineage_declared_audit_pending",
+      "consumer_mapping_status": "declared"
     }
   ]
 }
