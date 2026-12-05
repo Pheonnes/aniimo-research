@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Formula Staffed Times with Conditional Personality Bonus",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "inputs",
+    "summary",
+    "calculation_rules",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-formula-staffed-work-times-with-conditional-personality-bonus"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object"
+    },
+    "calculation_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "formula_id",
+          "facility_id",
+          "worker_ability_level",
+          "base_work_rate_per_minute",
+          "base_work_time_seconds",
+          "matching_personality_letter",
+          "matching_personality_name",
+          "personality_bonus_status",
+          "work_efficiency_bonus_percent",
+          "conditional_adjusted_work_rate_per_minute",
+          "conditional_adjusted_work_time_seconds",
+          "per_form_personality_status"
+        ],
+        "properties": {
+          "formula_id": {
+            "type": "string"
+          },
+          "facility_id": {
+            "type": "string"
+          },
+          "worker_ability_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "base_work_rate_per_minute": {
+            "type": "number"
+          },
+          "base_work_time_seconds": {
+            "type": "number"
+          },
+          "matching_personality_letter": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "matching_personality_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "personality_bonus_status": {
+            "type": "string"
+          },
+          "work_efficiency_bonus_percent": {
+            "type": "number"
+          },
+          "conditional_adjusted_work_rate_per_minute": {
+            "type": "number"
+          },
+          "conditional_adjusted_work_time_seconds": {
+            "type": "number"
+          },
+          "per_form_personality_status": {
+            "const": "UNKNOWN_NOT_JOINED_TO_FORM"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}
