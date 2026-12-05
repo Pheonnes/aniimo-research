@@ -11,8 +11,8 @@ The foundation now has a platform-neutral architecture standard, a current cross
 Current baseline:
 - **60 structured JSON datasets** registered under `data/`.
 - **60/60 schema validations** passed.
-- **706 cross-dataset integrity checks** passed.
-- **308 provenance/source-lineage checks** passed.
+- **2,729 cross-dataset integrity checks** passed.
+- **314 provenance/source-lineage checks** passed.
 - **374 tracked GitHub files across 58 directories** in the latest placement inventory.
 - **182 Dropbox Research Library files** remain in the evidence and narrative archive.
 
@@ -116,7 +116,8 @@ The provenance checks confirm required fields and declared links. They do not es
 
 ### DB-O3 — Provenance and authority
 - **47 of 60 datasets remain not yet audited for provenance.**
-- Add row-level source lineage to RV cost and quest reward records.
+- RV cost lineage is complete at the row-link level: all 22 levels link to their source; RV15 and RV21/RV22 retain explicit conflict/dispute links.
+- Main Story reward lineage is complete at the row-link level: all 23 quest rows link to the source index and stated build.
 - Work-ability assignment lineage is complete at the row-link level: 585/585 records resolve to the 13 source category captures.
 - Add field-specific source attribution to the 29 facility specifications.
 - Review field-level provenance across the remaining datasets.
