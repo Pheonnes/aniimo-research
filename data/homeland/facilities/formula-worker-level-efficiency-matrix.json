@@ -9,8 +9,80 @@
       "role": "formula_workload_and_required_ability_level"
     },
     {
-      "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-      "role": "worker_level_efficiency_percentages"
+      "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+      "role": "operation_specific_worker_rate_table:carousel-mill"
+    },
+    {
+      "path": "docs/homeland/facilities/claw-game-cooker.md",
+      "role": "operation_specific_worker_rate_table:claw-game-cooker"
+    },
+    {
+      "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+      "role": "operation_specific_worker_rate_table:bouncy-brew-keg"
+    },
+    {
+      "path": "docs/homeland/facilities/simmering-pot.md",
+      "role": "operation_specific_worker_rate_table:simmering-pot"
+    },
+    {
+      "path": "docs/homeland/facilities/blazing-stove.md",
+      "role": "operation_specific_worker_rate_table:blazing-stove"
+    },
+    {
+      "path": "docs/homeland/facilities/phonolfactory-table.md",
+      "role": "operation_specific_worker_rate_table:phonolfactory-table"
+    },
+    {
+      "path": "docs/homeland/facilities/pickling-jar.md",
+      "role": "operation_specific_worker_rate_table:pickling-jar"
+    },
+    {
+      "path": "docs/homeland/facilities/jukebox-dryer.md",
+      "role": "operation_specific_worker_rate_table:jukebox-dryer"
+    },
+    {
+      "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+      "role": "operation_specific_worker_rate_table:crafting-table"
+    },
+    {
+      "path": "docs/homeland/facilities/chimney-kiln.md",
+      "role": "operation_specific_worker_rate_table:chimney-kiln"
+    },
+    {
+      "path": "docs/homeland/facilities/woodworking-bench.md",
+      "role": "operation_specific_worker_rate_table:woodworking-bench"
+    },
+    {
+      "path": "docs/homeland/facilities/joy-wheel-loom.md",
+      "role": "operation_specific_worker_rate_table:joy-wheel-loom"
+    },
+    {
+      "path": "docs/homeland/facilities/aniipod-maker.md",
+      "role": "operation_specific_worker_rate_table:aniipod-maker"
+    },
+    {
+      "path": "docs/homeland/facilities/dance-pad-polisher.md",
+      "role": "operation_specific_worker_rate_table:dance-pad-polisher"
+    },
+    {
+      "path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+      "role": "operation_specific_worker_rate_table:tidewhisper-sandcastle"
+    },
+    {
+      "path": "docs/homeland/facilities/nimbus-bed.md",
+      "role": "operation_specific_worker_rate_table:nimbus-bed"
+    },
+    {
+      "path": "docs/homeland/facilities/dewy-house.md",
+      "role": "operation_specific_worker_rate_table:dewy-house"
+    },
+    {
+      "path": "docs/homeland/facilities/starfall-hammock.md",
+      "role": "operation_specific_worker_rate_table:starfall-hammock"
+    },
+    {
+      "path": "docs/homeland/facilities/floral-windmill.md",
+      "role": "operation_specific_worker_rate_table:floral-windmill"
     }
   ],
   "summary": {
@@ -81,8 +153,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -127,8 +199,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -173,8 +245,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -219,8 +291,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -265,8 +337,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -311,8 +383,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -357,8 +429,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -403,8 +475,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -449,8 +521,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -495,8 +567,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -541,8 +613,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -587,8 +659,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -633,8 +705,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -679,8 +751,8 @@
         "section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/carousel-mill/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -725,8 +797,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -771,8 +843,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -817,8 +889,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -863,8 +935,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -909,8 +981,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -955,8 +1027,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1001,8 +1073,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1047,8 +1119,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1093,8 +1165,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1139,8 +1211,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1185,8 +1257,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1231,8 +1303,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1277,8 +1349,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1323,8 +1395,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1369,8 +1441,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1415,8 +1487,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1461,8 +1533,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1507,8 +1579,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1553,8 +1625,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1599,8 +1671,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1645,8 +1717,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1691,8 +1763,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1737,8 +1809,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1783,8 +1855,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1829,8 +1901,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1875,8 +1947,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1921,8 +1993,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -1967,8 +2039,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2013,8 +2085,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2059,8 +2131,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2105,8 +2177,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2151,8 +2223,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2197,8 +2269,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2243,8 +2315,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2289,8 +2361,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2335,8 +2407,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2381,8 +2453,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2427,8 +2499,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2473,8 +2545,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2519,8 +2591,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2565,8 +2637,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2611,8 +2683,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2657,8 +2729,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2703,8 +2775,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2749,8 +2821,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2795,8 +2867,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2841,8 +2913,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/phonolfactory-table.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2887,8 +2959,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2933,8 +3005,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -2979,8 +3051,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3025,8 +3097,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3071,8 +3143,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3117,8 +3189,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3163,8 +3235,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3209,8 +3281,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3255,8 +3327,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/pickling-jar.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3301,8 +3373,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3347,8 +3419,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3393,8 +3465,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3439,8 +3511,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3485,8 +3557,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3531,8 +3603,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3577,8 +3649,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3623,8 +3695,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3669,8 +3741,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3715,8 +3787,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3761,8 +3833,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3807,8 +3879,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3853,8 +3925,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/jukebox-dryer.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3899,8 +3971,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3945,8 +4017,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -3991,8 +4063,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4037,8 +4109,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4083,8 +4155,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4129,8 +4201,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4175,8 +4247,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4221,8 +4293,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4267,8 +4339,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4313,8 +4385,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4359,8 +4431,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4405,8 +4477,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4451,8 +4523,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4497,8 +4569,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4543,8 +4615,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4589,8 +4661,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4635,8 +4707,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4681,8 +4753,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4727,8 +4799,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4773,8 +4845,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4819,8 +4891,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4865,8 +4937,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4911,8 +4983,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -4957,8 +5029,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5003,8 +5075,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5049,8 +5121,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5095,8 +5167,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5141,8 +5213,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5187,8 +5259,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/crafting-table/timing-emode.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5233,8 +5305,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5279,8 +5351,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5325,8 +5397,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5371,8 +5443,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5417,8 +5489,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5463,8 +5535,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5509,8 +5581,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5555,8 +5627,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5601,8 +5673,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5647,8 +5719,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5693,8 +5765,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5739,8 +5811,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5785,8 +5857,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5831,8 +5903,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5877,8 +5949,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5923,8 +5995,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -5969,8 +6041,8 @@
         "section": null
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/bouncy-brew-keg.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6015,8 +6087,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6061,8 +6133,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6107,8 +6179,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6153,8 +6225,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6199,8 +6271,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6245,8 +6317,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6291,8 +6363,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6337,8 +6409,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6383,8 +6455,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6429,8 +6501,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6475,8 +6547,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6521,8 +6593,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6567,8 +6639,8 @@
         "section": "Complete recipe ledger; reconciled with formula lifecycle audit"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/simmering-pot.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6613,8 +6685,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6659,8 +6731,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6705,8 +6777,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6751,8 +6823,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6797,8 +6869,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6843,8 +6915,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6889,8 +6961,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6935,8 +7007,8 @@
         "section": "Complete recipe ledger; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/claw-game-cooker.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -6981,8 +7053,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7027,8 +7099,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7073,8 +7145,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7119,8 +7191,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7165,8 +7237,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7211,8 +7283,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7257,8 +7329,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7303,8 +7375,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7349,8 +7421,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7395,8 +7467,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7441,8 +7513,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7487,8 +7559,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7533,8 +7605,8 @@
         "section": "Complete current recipe catalogue; source reconciliation"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/blazing-stove.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7579,8 +7651,8 @@
         "section": "Complete recipe catalogue; 2026-12-02 errata"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/chimney-kiln.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7625,8 +7697,8 @@
         "section": "Complete recipe catalogue; 2026-12-02 errata"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/chimney-kiln.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7671,8 +7743,8 @@
         "section": "Complete recipe catalogue; 2026-12-02 errata"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/chimney-kiln.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7717,8 +7789,8 @@
         "section": "Complete recipe catalogue; 2026-12-02 errata"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/chimney-kiln.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7763,8 +7835,8 @@
         "section": "Complete recipe catalogue; source-reconciled 2026-12-02"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/woodworking-bench.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7809,8 +7881,8 @@
         "section": "Complete recipe catalogue; source-reconciled 2026-12-02"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/woodworking-bench.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7855,8 +7927,8 @@
         "section": "Complete recipe catalogue; source-reconciled 2026-12-02"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/woodworking-bench.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7901,8 +7973,8 @@
         "section": "Complete recipe catalogue; source-reconciled 2026-12-02"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/woodworking-bench.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7947,8 +8019,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -7993,8 +8065,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8039,8 +8111,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8085,8 +8157,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8131,8 +8203,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8177,8 +8249,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8223,8 +8295,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/joy-wheel-loom.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8270,7 +8342,7 @@
       },
       "source_efficiency_model": {
         "path": "docs/homeland/facilities/aniipod-maker.md",
-        "field": "operation_specific_lightning_work_rates"
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8316,7 +8388,7 @@
       },
       "source_efficiency_model": {
         "path": "docs/homeland/facilities/aniipod-maker.md",
-        "field": "operation_specific_lightning_work_rates"
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8362,7 +8434,7 @@
       },
       "source_efficiency_model": {
         "path": "docs/homeland/facilities/aniipod-maker.md",
-        "field": "operation_specific_lightning_work_rates"
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8408,7 +8480,7 @@
       },
       "source_efficiency_model": {
         "path": "docs/homeland/facilities/dance-pad-polisher.md",
-        "field": "operation_specific_lightning_work_rates"
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8454,7 +8526,7 @@
       },
       "source_efficiency_model": {
         "path": "docs/homeland/facilities/dance-pad-polisher.md",
-        "field": "operation_specific_lightning_work_rates"
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8500,7 +8572,7 @@
       },
       "source_efficiency_model": {
         "path": "docs/homeland/facilities/dance-pad-polisher.md",
-        "field": "operation_specific_lightning_work_rates"
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8545,8 +8617,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8591,8 +8663,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8637,8 +8709,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8683,8 +8755,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8729,8 +8801,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8775,8 +8847,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/nimbus-bed.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8821,8 +8893,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/nimbus-bed.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8867,8 +8939,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/nimbus-bed.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8913,8 +8985,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/dewy-house.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -8959,8 +9031,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/dewy-house.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -9005,8 +9077,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/starfall-hammock.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -9051,8 +9123,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/starfall-hammock.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -9097,8 +9169,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/floral-windmill.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     },
     {
@@ -9143,8 +9215,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.field_leisure_items_generator"
+        "path": "docs/homeland/facilities/floral-windmill.md",
+        "field": "facility_operation_specific_worker_rate_table"
       }
     }
   ]
