@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/research-monitor-event.schema.json",
+  "title": "Aniimo Research Monitor Change Event",
+  "description": "Validation contract for one append-only visible-page change event emitted by scripts/research_monitor.py. A detected change is a lead for human review, not a verified game fact.",
+  "type": "object",
+  "required": [
+    "event_id",
+    "detected_at",
+    "status",
+    "source_id",
+    "source_name",
+    "source_url",
+    "priority",
+    "title",
+    "old_fingerprint",
+    "new_fingerprint",
+    "excerpt",
+    "interpretation"
+  ],
+  "properties": {
+    "event_id": { "type": "string", "pattern": "^[a-f0-9]{20}$" },
+    "detected_at": { "type": "string", "format": "date-time" },
+    "status": { "enum": ["UNREVIEWED", "IN_REVIEW", "NEEDS_EVIDENCE", "CONFLICTED", "NO_GAME_DATA_CHANGE", "CHANGE_CONFIRMED", "CANONICAL_RECORD_UPDATED", "DUPLICATE"] },
+    "source_id": { "type": "string", "minLength": 1 },
+    "source_name": { "type": "string", "minLength": 1 },
+    "source_url": { "type": "string", "format": "uri" },
+    "priority": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string" },
+    "old_fingerprint": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "new_fingerprint": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "excerpt": { "type": "string" },
+    "interpretation": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": true
+}
