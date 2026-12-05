@@ -35,6 +35,8 @@ The AniimoVerse Aniilog currently advertises 124 Aniimo entries and 277 forms; i
 Do not promote a provisional family key or a name-only match to a confirmed relationship. Keep unresolved and out-of-subset rows visible in the reconciliation layer.
 A species or form record is not complete until its source-native ID, parent relationship, exact label, classification, attributes, skills, traits, habitat/acquisition, version/build, evidence class and unresolved fields are recorded.
 
+- [Individual Form Record Batch Standard](individual-form-record-batch-standard.md) — required ten-column layout, source/evidence rules and audit checklist for new or revised batch records.
+
 - [Form Census & Cross-Source Reconciliation](form-census-cross-source-reconciliation.md) — OBSERVED snapshot comparison: AniimoVerse 124/277, AniimoGuide 124+141=265, 225-form multi-form subset, historical counts and 12-record headline gap; row-level join NOT STARTED.
 
 - [Multi-Form Species & Morphology Census](multi-form-species-and-morphology-census.md) — OBSERVED AniimoVerse aggregate transcription: 74 multi-form species / 225 total forms (74 Basic + 151 alternatives) / 20 alternate-form types; 54 species change element in at least one form.
