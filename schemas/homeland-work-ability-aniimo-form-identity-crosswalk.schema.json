@@ -74,6 +74,37 @@
         "roster_not_found": {
           "type": "integer",
           "minimum": 0
+        },
+        "assignment_rows_linked": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assignment_rows_unlinked": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assignment_id_join_missing": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assignment_id_join_duplicates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "profiles_with_work_assignments": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "profiles_without_work_assignments": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assignment_source_capture": {
+          "type": "string"
+        },
+        "assignment_capture_date": {
+          "type": "string",
+          "format": "date"
         }
       },
       "additionalProperties": false
@@ -116,7 +147,9 @@
           "official_wiki_entry_ids",
           "official_wiki_source_numbers",
           "roster_identity_status",
-          "assignment_ids"
+          "assignment_ids",
+          "work_assignments",
+          "work_suitability_status"
         ],
         "properties": {
           "species": {
@@ -196,6 +229,90 @@
             "items": {
               "type": "string",
               "pattern": "^hwa-[a-z0-9-]+-lv[1-4]$"
+            }
+          },
+          "work_suitability_status": {
+            "enum": [
+              "SOURCE_CAPTURED",
+              "NO_ASSIGNMENT_ROW_IN_CAPTURE"
+            ]
+          },
+          "work_assignments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "assignment_id",
+                "ability",
+                "level",
+                "source_ref"
+              ],
+              "properties": {
+                "assignment_id": {
+                  "type": "string",
+                  "pattern": "^hwa-[a-z0-9-]+-lv[1-4]$"
+                },
+                "ability": {
+                  "type": "string"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "source_ref": {
+                  "type": "object",
+                  "required": [
+                    "source_dataset_path",
+                    "source_record_id",
+                    "source_collection",
+                    "source_row_index",
+                    "source_url",
+                    "source_site",
+                    "source_captured_at",
+                    "source_identity_scope",
+                    "source_run_id",
+                    "source_capture_method"
+                  ],
+                  "properties": {
+                    "source_dataset_path": {
+                      "type": "string"
+                    },
+                    "source_record_id": {
+                      "type": "string"
+                    },
+                    "source_collection": {
+                      "type": "string"
+                    },
+                    "source_row_index": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "source_url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "source_site": {
+                      "type": "string"
+                    },
+                    "source_captured_at": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "source_identity_scope": {
+                      "type": "string"
+                    },
+                    "source_run_id": {
+                      "type": "string"
+                    },
+                    "source_capture_method": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
             }
           }
         },
