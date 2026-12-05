@@ -11,7 +11,7 @@
     "rows": 225,
     "unique_form_ids": 225,
     "independently_verified": 0,
-    "missing_element_rows": 36
+    "missing_element_rows": 0
   },
   "evidence_policy": "Preserve source-native names, labels, source URLs and raw Markdown rows. Do not infer missing attributes. All rows remain secondary-source observations until independently validated.",
   "records": [
@@ -3909,7 +3909,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Grass"
+      ],
       "source_entry_label": "No.033",
       "census_position": 45,
       "source_description": "Timid creature that blossoms its head buds when cornered and forced to fight",
@@ -3930,7 +3932,9 @@
       "form_name": "Towerwood Form",
       "morphology_type": "Towerwood",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Grass"
+      ],
       "source_entry_label": "No.033",
       "census_position": 45,
       "source_description": "Carries a thorn and follows Thornblade courageously to protect what it values",
@@ -3951,7 +3955,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Earth"
+      ],
       "source_entry_label": "No.069 (page navigation: 69/98)",
       "census_position": 54,
       "source_description": "Suppressed aggression breaks into a frenzy when provoked or hungry",
@@ -3972,7 +3978,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Earth",
+        "Dark"
+      ],
       "source_entry_label": "No.069 (page navigation: 69/98)",
       "census_position": 54,
       "source_description": "Prismatic energy calms its rampaging soul into sleep, but disturbance triggers rage",
@@ -3993,7 +4002,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.066 (page navigation: 66/98)",
       "census_position": 55,
       "source_description": "Hard-armoured, statue-like creature that appears to guard ancient treasures",
@@ -4014,7 +4025,9 @@
       "form_name": "Mountain Form",
       "morphology_type": "Mountain",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.066 (page navigation: 66/98)",
       "census_position": 55,
       "source_description": "Evolved from mountain-dwelling Helmwhelp; collects gold and seeks a gilded appearance",
@@ -4035,7 +4048,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Gamma",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.065 (page navigation: 65/98)",
       "census_position": 56,
       "source_description": "Fledgling dragon hides weakness beneath its helmet and seeks strength to fly freely",
@@ -4056,7 +4071,9 @@
       "form_name": "Mountain Form",
       "morphology_type": "Mountain",
       "stage_as_reported": "Gamma",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.065 (page navigation: 65/98)",
       "census_position": 56,
       "source_description": "Mountain-dwelling form has a harder helmet that protects it from sharp rocks while searching for minerals",
@@ -4077,7 +4094,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Grass"
+      ],
       "source_entry_label": "No.020",
       "census_position": 57,
       "source_description": "Grassland group-dweller that burrows for nutrients and sings off-key with others",
@@ -4098,7 +4117,9 @@
       "form_name": "Mountain Form",
       "morphology_type": "Mountain",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Grass"
+      ],
       "source_entry_label": "No.020",
       "census_position": 57,
       "source_description": "Earth exposure makes its skin mineral-red and thicker to retain hydration",
@@ -4119,7 +4140,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.10006",
       "census_position": 58,
       "source_description": "Lazy but sharp; rests in soft nests and uses eye-like wing markings to strengthen hypnosis",
@@ -4140,7 +4163,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Wind",
+        "Light"
+      ],
       "source_entry_label": "No.10006",
       "census_position": 58,
       "source_description": "Prismatic energy turns feathers pink; heart-shaped wing plumage enhances hypnosis",
@@ -4161,7 +4187,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Fire"
+      ],
       "source_entry_label": "No.067",
       "census_position": 59,
       "source_description": "Heavy metal armour forged in flames; releases fire that can turn surroundings to molten lava",
@@ -4182,7 +4210,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Fire",
+        "Wind"
+      ],
       "source_entry_label": "No.067",
       "census_position": 59,
       "source_description": "Prismana intensifies its Power of Fire, erupting as blazing violet flames",
@@ -4203,7 +4234,10 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Dark",
+        "Fire"
+      ],
       "source_entry_label": "No.004",
       "census_position": 60,
       "source_description": "Flameruff that lost a challenge and absorbed fallen companions' souls, driven by revenge",
@@ -4224,7 +4258,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Dark",
+        "Fire"
+      ],
       "source_entry_label": "No.004",
       "census_position": 60,
       "source_description": "Prismana intensifies its vengeful flames; drifting soul-heads release a chilling aura",
@@ -4245,7 +4282,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.064",
       "census_position": 61,
       "source_description": "Flexible jaw opens extremely wide; shows affection through gentle nibbles and likes biting metal",
@@ -4266,7 +4305,9 @@
       "form_name": "Mountain Form",
       "morphology_type": "Mountain",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Wind"
+      ],
       "source_entry_label": "No.064",
       "census_position": 61,
       "source_description": "Metal ores sharpen its teeth and make its skin tougher, with a metallic jaw",
@@ -4287,7 +4328,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "Whisperwake No.027",
       "census_position": 62,
       "source_description": "Side fins release stored water power to launch it from the surface into a glide",
@@ -4308,7 +4351,10 @@
       "form_name": "Tempest Form",
       "morphology_type": "Tempest",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Water",
+        "Wind"
+      ],
       "source_entry_label": "Whisperwake No.027",
       "census_position": 62,
       "source_description": "Storms and waves scar its fin edges and strengthen its body",
@@ -4329,7 +4375,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Grass"
+      ],
       "source_entry_label": "No.035",
       "census_position": 63,
       "source_description": "Scatters fragrant petals to ease disputes and suppress fighting spirit",
@@ -4350,7 +4398,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Grass",
+        "Light"
+      ],
       "source_entry_label": "No.035",
       "census_position": 63,
       "source_description": "Prismatic energy turns its floral gown crystal-like; thorn crown becomes gentle protection",
@@ -4371,7 +4422,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "No.051",
       "census_position": 64,
       "source_description": "Grooms its fur and poses; charm can make nearby Popota blush",
@@ -4392,7 +4445,10 @@
       "form_name": "Nighttime Form",
       "morphology_type": "Nighttime",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Water",
+        "Dark"
+      ],
       "source_entry_label": "No.051",
       "census_position": 64,
       "source_description": "Lack of sunlight makes its fur colourless; the source describes nighttime courtship",
@@ -4583,7 +4639,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "Whisperwake No.017",
       "census_position": 69,
       "source_description": "Round and nimble; carries a shed tail-leaf used as a scrub towel and whip",
@@ -4604,7 +4662,9 @@
       "form_name": "Rainfall Form",
       "morphology_type": "Rainfall",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "Whisperwake No.017",
       "census_position": 69,
       "source_description": "Rainy weather gives it a pink blush and bouquet for a romantic date",
@@ -4625,7 +4685,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Fire"
+      ],
       "source_entry_label": "No.11001 (page navigation: 96/98)",
       "census_position": 70,
       "source_description": "SylphIsle creature gains energy from lively interactions with humans and Aniimo",
@@ -4646,7 +4708,9 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Fire"
+      ],
       "source_entry_label": "No.11001 (page navigation: 96/98)",
       "census_position": 70,
       "source_description": "Prismatic energy makes its flames shimmer and flow; movements become more lively",
@@ -4667,7 +4731,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Ice"
+      ],
       "source_entry_label": "Whisperwake No.015",
       "census_position": 71,
       "source_description": "Carefully styles its appearance and becomes enraged when its bangs are called its nose",
@@ -4688,7 +4754,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Ice",
+        "Water"
+      ],
       "source_entry_label": "Whisperwake No.015",
       "census_position": 71,
       "source_description": "Prismatic energy reshapes its slime into a fishtail, flowing hair and spiral crown",
@@ -4709,7 +4778,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "No.049",
       "census_position": 72,
       "source_description": "Shy creature digs for gifts to give its crushes, but its courtship usually fails",
@@ -4730,7 +4801,9 @@
       "form_name": "Nighttime Form",
       "morphology_type": "Nighttime",
       "stage_as_reported": "Lumin",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "No.049",
       "census_position": 72,
       "source_description": "Digs for treasures through the night; dark circles and night-black fur reflect its habits",
@@ -4751,7 +4824,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Grass"
+      ],
       "source_entry_label": "No.022",
       "census_position": 73,
       "source_description": "Absorbs soil nutrients through roots and dislikes leaving the ground",
@@ -4772,7 +4847,10 @@
       "form_name": "Mountain Form",
       "morphology_type": "Mountain",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Grass",
+        "Earth"
+      ],
       "source_entry_label": "No.022",
       "census_position": 73,
       "source_description": "Mineral absorption changes skin to orange-red and makes it thicker and more robust",
@@ -4793,7 +4871,9 @@
       "form_name": "Basic Form",
       "morphology_type": "Basic",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Water"
+      ],
       "source_entry_label": "Whisperwake No.024",
       "census_position": 74,
       "source_description": "Ferocious aquatic hunter uses its extendable lower jaw as a weapon",
@@ -4814,7 +4894,10 @@
       "form_name": "Prismana Form",
       "morphology_type": "Prismana",
       "stage_as_reported": "Nova",
-      "elements": null,
+      "elements": [
+        "Water",
+        "Dark"
+      ],
       "source_entry_label": "Whisperwake No.024",
       "census_position": 74,
       "source_description": "Prismatic energy strengthens its skeleton and gives it a faint glow in deep ocean trenches",
