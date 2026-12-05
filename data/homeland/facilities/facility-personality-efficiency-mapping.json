@@ -1,0 +1,507 @@
+{
+  "dataset_id": "homeland-facility-personality-efficiency-mapping",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-05",
+  "purpose": "Facility-to-personality-letter mapping for the 19 Homeland facility types with a +20% worker efficiency bonus. This is a facility modifier lookup, not a per-Aniimo personality roster or work-eligibility rule.",
+  "summary": {
+    "facility_types_with_personality_bonus": 19,
+    "personality_types": 8,
+    "efficiency_bonus_percent": 20,
+    "facility_types_without_bonus": [
+      "farmland",
+      "woodland",
+      "aniipod-maker",
+      "dance-pad-polisher",
+      "crackle-generator",
+      "heat-furnace",
+      "cooling-unit",
+      "sunlamp"
+    ]
+  },
+  "rules": [
+    "The worker must first meet the facility/formula's required Homeland work ability and level; personality does not replace ability eligibility.",
+    "A matching personality letter applies +20% work efficiency once at a facility that carries that letter.",
+    "The modifier is a work-efficiency/rate modifier, not a 20% item-yield increase.",
+    "When calculating time from an unmodified work rate, apply adjusted_rate = base_rate × 1.20 and adjusted_time = base_time ÷ 1.20; this is 83.333...% of base time, not 80% of base time.",
+    "One Aniimo carries one letter from each of four opposing pairs; the mapping lists one matching facility letter per facility.",
+    "No per-form personality assignment is inferred by this dataset. A missing form-personality value remains unknown."
+  ],
+  "facilities": [
+    {
+      "facility_id": "mine",
+      "facility_name": "Mine",
+      "personality_letter": "P",
+      "personality_name": "Playful",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "facility_name": "Nimbus Bed",
+      "personality_letter": "J",
+      "personality_name": "Judicious",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "dewy-house",
+      "facility_name": "Dewy House",
+      "personality_letter": "I",
+      "personality_name": "Instinctive",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "facility_name": "Starfall Hammock",
+      "personality_letter": "F",
+      "personality_name": "Faithful",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "facility_name": "Tidewhisper Sandcastle",
+      "personality_letter": "J",
+      "personality_name": "Judicious",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "floral-windmill",
+      "facility_name": "Floral Windmill",
+      "personality_letter": "N",
+      "personality_name": "Nimble",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "well",
+      "facility_name": "Well",
+      "personality_letter": "F",
+      "personality_name": "Faithful",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "carousel-mill",
+      "facility_name": "Carousel Mill",
+      "personality_letter": "T",
+      "personality_name": "Tenacious",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "crafting-table",
+      "facility_name": "Crafting Table",
+      "personality_letter": "J",
+      "personality_name": "Judicious",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "facility_name": "Jukebox Dryer",
+      "personality_letter": "N",
+      "personality_name": "Nimble",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "facility_name": "Claw Game Cooker",
+      "personality_letter": "S",
+      "personality_name": "Practical",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "facility_name": "Joy Wheel Loom",
+      "personality_letter": "F",
+      "personality_name": "Faithful",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "facility_name": "Phonolfactory Table",
+      "personality_letter": "I",
+      "personality_name": "Instinctive",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "facility_name": "Bouncy Brew Keg",
+      "personality_letter": "E",
+      "personality_name": "Energetic",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "simmering-pot",
+      "facility_name": "Simmering Pot",
+      "personality_letter": "T",
+      "personality_name": "Tenacious",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "blazing-stove",
+      "facility_name": "Blazing Stove",
+      "personality_letter": "N",
+      "personality_name": "Nimble",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "facility_name": "Woodworking Bench",
+      "personality_letter": "E",
+      "personality_name": "Energetic",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "facility_name": "Chimney Kiln",
+      "personality_letter": "S",
+      "personality_name": "Practical",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    },
+    {
+      "facility_id": "pickling-jar",
+      "facility_name": "Pickling Jar",
+      "personality_letter": "P",
+      "personality_name": "Playful",
+      "work_efficiency_bonus_percent": 20,
+      "bonus_type": "WORK_EFFICIENCY",
+      "eligibility_effect": "NONE",
+      "source_refs": [
+        {
+          "source_name": "AniimoVerse Homeland staffing guide",
+          "source_url": "https://www.aniimoverse.com/guides/homeland-staffing",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "A matching personality letter adds 20% work efficiency once at a facility carrying that letter; it does not replace required work ability."
+        },
+        {
+          "source_name": "AniimoTools Home stations",
+          "source_url": "https://aniimotools.dev/systems/homeland/stations/",
+          "source_snapshot": "2026-12-05",
+          "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE",
+          "claim": "Lists the 19 station-to-personality mappings and states matching workers work 20% faster; page says source checked in-game 2026-11-27."
+        }
+      ]
+    }
+  ],
+  "unmapped_facility_policy": "Facilities not listed in facilities have no matching-personality bonus documented in this source capture; this does not prove no future patch may add one."
+}
