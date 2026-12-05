@@ -14,14 +14,14 @@ This is a census-gap backfill plus the next three entries in the 74-species mult
 
 | # | Census position | Source entry label | Parent Aniimo | Exact form label | Morphology type | Stage shown | Element(s) | Source description / notes | Evidence |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 45 | No.033 | Budsquire | Basic Form | Basic | Lumin | Timid creature that blossoms its head buds when cornered and forced to fight | https://www.aniimoverse.com/aniilog/budsquire |
-| 2 | 45 | No.033 | Budsquire | Towerwood Form | Towerwood | Lumin | Carries a thorn and follows Thornblade courageously to protect what it values | https://www.aniimoverse.com/aniilog/budsquire |
-| 3 | 54 | No.069 (page navigation: 69/98) | Grizbo | Basic Form | Basic | Nova | Suppressed aggression breaks into a frenzy when provoked or hungry | https://www.aniimoverse.com/aniilog/grizbo |
-| 4 | 54 | No.069 (page navigation: 69/98) | Grizbo | Prismana Form | Prismana | Nova | Prismatic energy calms its rampaging soul into sleep, but disturbance triggers rage | https://www.aniimoverse.com/aniilog/grizbo |
-| 5 | 55 | No.066 (page navigation: 66/98) | Helgon | Basic Form | Basic | Nova | Hard-armoured, statue-like creature that appears to guard ancient treasures | https://www.aniimoverse.com/aniilog/helgon |
-| 6 | 55 | No.066 (page navigation: 66/98) | Helgon | Mountain Form | Mountain | Nova | Evolved from mountain-dwelling Helmwhelp; collects gold and seeks a gilded appearance | https://www.aniimoverse.com/aniilog/helgon |
-| 7 | 56 | No.065 (page navigation: 65/98) | Helmwhelp | Basic Form | Basic | Gamma | Fledgling dragon hides weakness beneath its helmet and seeks strength to fly freely | https://www.aniimoverse.com/aniilog/helmwhelp |
-| 8 | 56 | No.065 (page navigation: 65/98) | Helmwhelp | Mountain Form | Mountain | Gamma | Mountain-dwelling form has a harder helmet that protects it from sharp rocks while searching for minerals | https://www.aniimoverse.com/aniilog/helmwhelp |
+| 1 | 45 | No.033 | Budsquire | Basic Form | Basic | Lumin | Grass | Timid creature that blossoms its head buds when cornered and forced to fight | https://www.aniimoverse.com/aniilog/budsquire |
+| 2 | 45 | No.033 | Budsquire | Towerwood Form | Towerwood | Lumin | Grass | Carries a thorn and follows Thornblade courageously to protect what it values | https://www.aniimoverse.com/aniilog/budsquire |
+| 3 | 54 | No.069 (page navigation: 69/98) | Grizbo | Basic Form | Basic | Nova | Earth | Suppressed aggression breaks into a frenzy when provoked or hungry | https://www.aniimoverse.com/aniilog/grizbo |
+| 4 | 54 | No.069 (page navigation: 69/98) | Grizbo | Prismana Form | Prismana | Nova | Earth / Dark | Prismatic energy calms its rampaging soul into sleep, but disturbance triggers rage | https://www.aniimoverse.com/aniilog/grizbo |
+| 5 | 55 | No.066 (page navigation: 66/98) | Helgon | Basic Form | Basic | Nova | Wind | Hard-armoured, statue-like creature that appears to guard ancient treasures | https://www.aniimoverse.com/aniilog/helgon |
+| 6 | 55 | No.066 (page navigation: 66/98) | Helgon | Mountain Form | Mountain | Nova | Wind | Evolved from mountain-dwelling Helmwhelp; collects gold and seeks a gilded appearance | https://www.aniimoverse.com/aniilog/helgon |
+| 7 | 56 | No.065 (page navigation: 65/98) | Helmwhelp | Basic Form | Basic | Gamma | Wind | Fledgling dragon hides weakness beneath its helmet and seeks strength to fly freely | https://www.aniimoverse.com/aniilog/helmwhelp |
+| 8 | 56 | No.065 (page navigation: 65/98) | Helmwhelp | Mountain Form | Mountain | Gamma | Wind | Mountain-dwelling form has a harder helmet that protects it from sharp rocks while searching for minerals | https://www.aniimoverse.com/aniilog/helmwhelp |
 
 ## Species-level checks
 
