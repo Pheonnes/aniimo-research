@@ -1,0 +1,3737 @@
+{
+  "dataset_id": "aniimo-form-hauling-suitability",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-05",
+  "purpose": "Form-level lookup of captured Hauling work ability and level for all 225 Aniimo forms in the current subset. It identifies candidate haulers only; no carrying capacity, transfer duration or trips are inferred.",
+  "source_datasets": [
+    {
+      "path": "data/aniimo/forms/multi-form-catalogue-225.json",
+      "role": "Aniimo form identities"
+    },
+    {
+      "path": "data/homeland/work-abilities/aniimo-form-homeland-work-suitability.json",
+      "role": "linked work ability assignments and row provenance"
+    },
+    {
+      "path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+      "role": "source category census and 108-row Hauling roster"
+    }
+  ],
+  "summary": {
+    "form_count": 225,
+    "source_captured_hauling_form_count": 85,
+    "matched_work_profiles_without_hauling_row": 122,
+    "forms_without_matched_work_profile": 18,
+    "hauling_assignment_count": 85,
+    "assignment_counts_by_level": {
+      "1": 21,
+      "2": 9,
+      "3": 44,
+      "4": 11
+    }
+  },
+  "rules": [
+    "A SOURCE_CAPTURED_HAULING_ASSIGNMENT means the source work-ability capture contains Hauling for that exact linked profile.",
+    "NO_HAULING_ROW_IN_CAPTURE means no Hauling row appears in a matched work profile; it is not a claim that the Aniimo cannot haul in the current client.",
+    "UNKNOWN_NO_MATCHED_WORK_PROFILE means identity/work coverage is unresolved, not level zero.",
+    "Exact and suffix-normalized identity match statuses are preserved; suffix-normalized candidates are not independently verified.",
+    "Hauling ability level is distinct from carrying capacity, item-per-trip limits, movement speed, work rate, route distance, trip scheduling and storage transfer semantics. Those values remain unknown unless sourced separately."
+  ],
+  "records": [
+    {
+      "form_id": "ANI-FORM-iris-basic-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-iris-highland-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-iris-forest-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Forest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-iris-grassland-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Grassland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-iris-prismana-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-iris-plateau-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Plateau Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-iris-mountain-woods-form",
+      "parent_aniimo": "Iris",
+      "form_name": "Mountain Woods Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-basic-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-highland-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-forest-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Forest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-grassland-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Grassland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-prismana-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-plateau-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Plateau Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-irisal-mountain-woods-form",
+      "parent_aniimo": "Irisal",
+      "form_name": "Mountain Woods Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-scorchhowl-basic-form",
+      "parent_aniimo": "Scorchhowl",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-scorchhowl-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 51,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-scorchhowl-highland-form",
+      "parent_aniimo": "Scorchhowl",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-scorchhowl-highland-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 52,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-scorchhowl-thunderstorm-form",
+      "parent_aniimo": "Scorchhowl",
+      "form_name": "Thunderstorm Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-scorchhowl-thunderstorm-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 53,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-scorchhowl-prismana-form",
+      "parent_aniimo": "Scorchhowl",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-scorchhowl-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 8,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-scorchhowl-timberline-form",
+      "parent_aniimo": "Scorchhowl",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-scorchhowl-timberline-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 54,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-scorchhowl-umbrabow-form",
+      "parent_aniimo": "Scorchhowl",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-turbo-basic-form",
+      "parent_aniimo": "Turbo",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-turbo-rainfall-form",
+      "parent_aniimo": "Turbo",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-turbo-cloudmist-form",
+      "parent_aniimo": "Turbo",
+      "form_name": "Cloudmist Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-turbo-prismana-form",
+      "parent_aniimo": "Turbo",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-turbo-plateau-form",
+      "parent_aniimo": "Turbo",
+      "form_name": "Plateau Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-turbo-umbrabow-form",
+      "parent_aniimo": "Turbo",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-cornet-basic-form",
+      "parent_aniimo": "Cornet",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-cornet-beach-form",
+      "parent_aniimo": "Cornet",
+      "form_name": "Beach Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-cornet-prismana-form",
+      "parent_aniimo": "Cornet",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-cornet-highland-form",
+      "parent_aniimo": "Cornet",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-cornet-umbrabow-form",
+      "parent_aniimo": "Cornet",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-ignitis-basic-form",
+      "parent_aniimo": "Ignitis",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-ignitis-forest-form",
+      "parent_aniimo": "Ignitis",
+      "form_name": "Forest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-ignitis-prismana-form",
+      "parent_aniimo": "Ignitis",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-ignitis-highland-form",
+      "parent_aniimo": "Ignitis",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-ignitis-umbrabow-form",
+      "parent_aniimo": "Ignitis",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-pawney-basic-form",
+      "parent_aniimo": "Pawney",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-pawney-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 45,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-pawney-snowfield-form",
+      "parent_aniimo": "Pawney",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-pawney-snowfield-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 46,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-pawney-timberline-form",
+      "parent_aniimo": "Pawney",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-pawney-timberline-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 47,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-pawney-prismana-form",
+      "parent_aniimo": "Pawney",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-pawney-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 7,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-pawney-umbrabow-form",
+      "parent_aniimo": "Pawney",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-thornblade-basic-form",
+      "parent_aniimo": "Thornblade",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-thornblade-thunderstorm-form",
+      "parent_aniimo": "Thornblade",
+      "form_name": "Thunderstorm Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-thornblade-prismana-form",
+      "parent_aniimo": "Thornblade",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-thornblade-towerwood-form",
+      "parent_aniimo": "Thornblade",
+      "form_name": "Towerwood Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-thornblade-umbrabow-form",
+      "parent_aniimo": "Thornblade",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-blazen-basic-form",
+      "parent_aniimo": "Blazen",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-blazen-prismana-form",
+      "parent_aniimo": "Blazen",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-blazen-timberline-form",
+      "parent_aniimo": "Blazen",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-blazen-umbrabow-form",
+      "parent_aniimo": "Blazen",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-budclaw-basic-form",
+      "parent_aniimo": "Budclaw",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-budclaw-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 83,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-budclaw-mudflat-form",
+      "parent_aniimo": "Budclaw",
+      "form_name": "Mudflat Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-budclaw-mudflat-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 84,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-budclaw-beach-form",
+      "parent_aniimo": "Budclaw",
+      "form_name": "Beach Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-budclaw-beach-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 85,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-budclaw-bay-form",
+      "parent_aniimo": "Budclaw",
+      "form_name": "Bay Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-budclaw-bay-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 86,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-flamerion-basic-form",
+      "parent_aniimo": "Flamerion",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flamerion-highland-form",
+      "parent_aniimo": "Flamerion",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flamerion-forest-form",
+      "parent_aniimo": "Flamerion",
+      "form_name": "Forest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flamerion-flowerfield-form",
+      "parent_aniimo": "Flamerion",
+      "form_name": "Flowerfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flutternym-basic-form",
+      "parent_aniimo": "Flutternym",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flutternym-flowerfield-form",
+      "parent_aniimo": "Flutternym",
+      "form_name": "Flowerfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flutternym-nighttime-form",
+      "parent_aniimo": "Flutternym",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-flutternym-timberline-form",
+      "parent_aniimo": "Flutternym",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-glacy-basic-form",
+      "parent_aniimo": "Glacy",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glacy-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 25,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-glacy-flowerfield-form",
+      "parent_aniimo": "Glacy",
+      "form_name": "Flowerfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glacy-flowerfield-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 26,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-glacy-snowfield-form",
+      "parent_aniimo": "Glacy",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glacy-snowfield-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 27,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-glacy-prismana-form",
+      "parent_aniimo": "Glacy",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glacy-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 0,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-gracewing-basic-form",
+      "parent_aniimo": "Gracewing",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-gracewing-flowerfield-form",
+      "parent_aniimo": "Gracewing",
+      "form_name": "Flowerfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-gracewing-nighttime-form",
+      "parent_aniimo": "Gracewing",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-gracewing-timberline-form",
+      "parent_aniimo": "Gracewing",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-hexxin-basic-form",
+      "parent_aniimo": "Hexxin",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-hexxin-mountain-form",
+      "parent_aniimo": "Hexxin",
+      "form_name": "Mountain Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-hexxin-prismana-form",
+      "parent_aniimo": "Hexxin",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-hexxin-umbrabow-form",
+      "parent_aniimo": "Hexxin",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-luminelle-basic-form",
+      "parent_aniimo": "Luminelle",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-luminelle-rainfall-form",
+      "parent_aniimo": "Luminelle",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-luminelle-prismana-form",
+      "parent_aniimo": "Luminelle",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-luminelle-umbrabow-form",
+      "parent_aniimo": "Luminelle",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-nimbi-basic-form",
+      "parent_aniimo": "Nimbi",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-nimbi-rainfall-form",
+      "parent_aniimo": "Nimbi",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-nimbi-cloudmist-form",
+      "parent_aniimo": "Nimbi",
+      "form_name": "Cloudmist Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-nimbi-plateau-form",
+      "parent_aniimo": "Nimbi",
+      "form_name": "Plateau Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomawk-basic-form",
+      "parent_aniimo": "Pomawk",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomawk-snowfield-form",
+      "parent_aniimo": "Pomawk",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomawk-highland-form",
+      "parent_aniimo": "Pomawk",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomawk-flowerfield-form",
+      "parent_aniimo": "Pomawk",
+      "form_name": "Flowerfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomegg-basic-form",
+      "parent_aniimo": "Pomegg",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomegg-snowfield-form",
+      "parent_aniimo": "Pomegg",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomegg-highland-form",
+      "parent_aniimo": "Pomegg",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pomegg-sea-of-flowers-form",
+      "parent_aniimo": "Pomegg",
+      "form_name": "Sea of Flowers Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-sherro-basic-form",
+      "parent_aniimo": "Sherro",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sherro-thunderstorm-form",
+      "parent_aniimo": "Sherro",
+      "form_name": "Thunderstorm Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sherro-prismana-form",
+      "parent_aniimo": "Sherro",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sherro-umbrabow-form",
+      "parent_aniimo": "Sherro",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-shrubclaw-basic-form",
+      "parent_aniimo": "Shrubclaw",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-shrubclaw-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 55,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-shrubclaw-mudflat-form",
+      "parent_aniimo": "Shrubclaw",
+      "form_name": "Mudflat Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-shrubclaw-mudflat-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 56,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-shrubclaw-beach-form",
+      "parent_aniimo": "Shrubclaw",
+      "form_name": "Beach Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-shrubclaw-beach-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 57,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-shrubclaw-bay-form",
+      "parent_aniimo": "Shrubclaw",
+      "form_name": "Bay Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-shrubclaw-bay-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 58,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-sparki-basic-form",
+      "parent_aniimo": "Sparki",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sparki-highland-form",
+      "parent_aniimo": "Sparki",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sparki-forest-form",
+      "parent_aniimo": "Sparki",
+      "form_name": "Forest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sparki-sea-of-flowers-form",
+      "parent_aniimo": "Sparki",
+      "form_name": "Sea of Flowers Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-stellarys-basic-form",
+      "parent_aniimo": "Stellarys",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-stellarys-rainfall-form",
+      "parent_aniimo": "Stellarys",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-stellarys-prismana-form",
+      "parent_aniimo": "Stellarys",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-stellarys-umbrabow-form",
+      "parent_aniimo": "Stellarys",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-chirpi-basic-form",
+      "parent_aniimo": "Chirpi",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-chirpi-beach-form",
+      "parent_aniimo": "Chirpi",
+      "form_name": "Beach Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-chirpi-highland-form",
+      "parent_aniimo": "Chirpi",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-emberpup-basic-form",
+      "parent_aniimo": "Emberpup",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-emberpup-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 89,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-emberpup-highland-form",
+      "parent_aniimo": "Emberpup",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-emberpup-highland-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 90,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-emberpup-timberline-form",
+      "parent_aniimo": "Emberpup",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-emberpup-timberline-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 91,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-flameruff-basic-form",
+      "parent_aniimo": "Flameruff",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-flameruff-basic-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 69,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-flameruff-highland-form",
+      "parent_aniimo": "Flameruff",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-flameruff-highland-form-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 70,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-flameruff-timberline-form",
+      "parent_aniimo": "Flameruff",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-flameruff-timberline-form-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 71,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-glameep-basic-form",
+      "parent_aniimo": "Glameep",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-glameep-prismana-form",
+      "parent_aniimo": "Glameep",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-glameep-tempest-form",
+      "parent_aniimo": "Glameep",
+      "form_name": "Tempest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-glynsera-basic-form",
+      "parent_aniimo": "Glynsera",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glynsera-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 28,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-glynsera-prismana-form",
+      "parent_aniimo": "Glynsera",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glynsera-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 1,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-glynsera-nighttime-form",
+      "parent_aniimo": "Glynsera",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-glynsera-nighttime-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 29,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helmut-basic-form",
+      "parent_aniimo": "Helmut",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helmut-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 93,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helmut-snowfield-form",
+      "parent_aniimo": "Helmut",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helmut-snowfield-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 94,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helmut-timberline-form",
+      "parent_aniimo": "Helmut",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helmut-timberline-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 95,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jabster-basic-form",
+      "parent_aniimo": "Jabster",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-jabster-prismana-form",
+      "parent_aniimo": "Jabster",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-jabster-rainfall-form",
+      "parent_aniimo": "Jabster",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-jeburst-basic-form",
+      "parent_aniimo": "Jeburst",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jeburst-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 38,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jeburst-tempest-form",
+      "parent_aniimo": "Jeburst",
+      "form_name": "Tempest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jeburst-tempest-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 39,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jeburst-prismana-form",
+      "parent_aniimo": "Jeburst",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jeburst-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 5,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-magmarex-basic-form",
+      "parent_aniimo": "Magmarex",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-magmarex-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 42,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-magmarex-prismana-form",
+      "parent_aniimo": "Magmarex",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-magmarex-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 6,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-magmarex-umbrabow-form",
+      "parent_aniimo": "Magmarex",
+      "form_name": "Umbrabow Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-panpanta-basic-form",
+      "parent_aniimo": "Panpanta",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-panpanta-nighttime-form",
+      "parent_aniimo": "Panpanta",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-panpanta-prismana-form",
+      "parent_aniimo": "Panpanta",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pranky-basic-form",
+      "parent_aniimo": "Pranky",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-pranky-basic-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 76,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-pranky-sea-of-flowers-form",
+      "parent_aniimo": "Pranky",
+      "form_name": "Sea of Flowers Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-pranky-snowfield-form",
+      "parent_aniimo": "Pranky",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-pranky-snowfield-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 78,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-rookey-basic-form",
+      "parent_aniimo": "Rookey",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-rookey-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 48,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-rookey-snowfield-form",
+      "parent_aniimo": "Rookey",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-rookey-snowfield-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 49,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-rookey-timberline-form",
+      "parent_aniimo": "Rookey",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-rookey-timberline-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 50,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-skippy-basic-form",
+      "parent_aniimo": "Skippy",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-skippy-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 104,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-skippy-flowerfield-form",
+      "parent_aniimo": "Skippy",
+      "form_name": "Flowerfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-skippy-flowerfield-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 105,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-skippy-snowfield-form",
+      "parent_aniimo": "Skippy",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-skippy-snowfield-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 106,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-tromber-basic-form",
+      "parent_aniimo": "Tromber",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-tromber-beach-form",
+      "parent_aniimo": "Tromber",
+      "form_name": "Beach Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-tromber-highland-form",
+      "parent_aniimo": "Tromber",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-tubster-basic-form",
+      "parent_aniimo": "Tubster",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-tubster-beach-form",
+      "parent_aniimo": "Tubster",
+      "form_name": "Beach Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-tubster-highland-form",
+      "parent_aniimo": "Tubster",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-waleetle-basic-form",
+      "parent_aniimo": "Waleetle",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-waleetle-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 64,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-waleetle-snowfield-form",
+      "parent_aniimo": "Waleetle",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-waleetle-snowfield-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 65,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-waleetle-prismana-form",
+      "parent_aniimo": "Waleetle",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-waleetle-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 10,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-wisptis-basic-form",
+      "parent_aniimo": "Wisptis",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-wisptis-forest-form",
+      "parent_aniimo": "Wisptis",
+      "form_name": "Forest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-wisptis-highland-form",
+      "parent_aniimo": "Wisptis",
+      "form_name": "Highland Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-baleetle-basic-form",
+      "parent_aniimo": "Baleetle",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-baleetle-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 79,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-baleetle-snowfield-form",
+      "parent_aniimo": "Baleetle",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-baleetle-snowfield-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 80,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-bolty-basic-form",
+      "parent_aniimo": "Bolty",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-bolty-timberline-form",
+      "parent_aniimo": "Bolty",
+      "form_name": "Timberline Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-bonesky-basic-form",
+      "parent_aniimo": "Bonesky",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-bonesky-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 81,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-bonesky-nighttime-form",
+      "parent_aniimo": "Bonesky",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-bonesky-nighttime-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 82,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-bouldus-basic-form",
+      "parent_aniimo": "Bouldus",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-bouldus-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 12,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-bouldus-snowfield-form",
+      "parent_aniimo": "Bouldus",
+      "form_name": "Snowfield Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-bouldus-snowfield-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 13,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-coraliz-basic-form",
+      "parent_aniimo": "Coraliz",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-coraliz-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 14,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-coraliz-rainfall-form",
+      "parent_aniimo": "Coraliz",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-coraliz-rainfall-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 15,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-dewlop-basic-form",
+      "parent_aniimo": "Dewlop",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-dewlop-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 17,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-dewlop-waterfall-form",
+      "parent_aniimo": "Dewlop",
+      "form_name": "Waterfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-dewlop-waterfall-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 18,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-dewple-basic-form",
+      "parent_aniimo": "Dewple",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-dewple-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 19,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-dewple-waterfall-form",
+      "parent_aniimo": "Dewple",
+      "form_name": "Waterfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-dewple-waterfall-form-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 20,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-ekrim-basic-form",
+      "parent_aniimo": "Ekrim",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-ekrim-prismana-form",
+      "parent_aniimo": "Ekrim",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-fenmane-basic-form",
+      "parent_aniimo": "Fenmane",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-fenmane-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 21,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-fenmane-prismana-form",
+      "parent_aniimo": "Fenmane",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-fenmane-prismana-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 22,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-fenrier-basic-form",
+      "parent_aniimo": "Fenrier",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-fenrier-basic-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 67,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-fenrier-nighttime-form",
+      "parent_aniimo": "Fenrier",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-fenrier-nighttime-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 68,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-fulmintis-basic-form",
+      "parent_aniimo": "Fulmintis",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-fulmintis-prismana-form",
+      "parent_aniimo": "Fulmintis",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-gachapus-basic-form",
+      "parent_aniimo": "Gachapus",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-gachapus-prismana-form",
+      "parent_aniimo": "Gachapus",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-budsquire-basic-form",
+      "parent_aniimo": "Budsquire",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-budsquire-towerwood-form",
+      "parent_aniimo": "Budsquire",
+      "form_name": "Towerwood Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-grizbo-basic-form",
+      "parent_aniimo": "Grizbo",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-grizbo-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 30,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-grizbo-prismana-form",
+      "parent_aniimo": "Grizbo",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-grizbo-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 2,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helgon-basic-form",
+      "parent_aniimo": "Helgon",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helgon-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 31,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helgon-mountain-form",
+      "parent_aniimo": "Helgon",
+      "form_name": "Mountain Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helgon-mountain-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 32,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helmwhelp-basic-form",
+      "parent_aniimo": "Helmwhelp",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helmwhelp-basic-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 73,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-helmwhelp-mountain-form",
+      "parent_aniimo": "Helmwhelp",
+      "form_name": "Mountain Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-helmwhelp-mountain-lv2",
+          "level": 2,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 74,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 2,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-hummin-basic-form",
+      "parent_aniimo": "Hummin",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-hummin-mountain-form",
+      "parent_aniimo": "Hummin",
+      "form_name": "Mountain Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-hypnyto-basic-form",
+      "parent_aniimo": "Hypnyto",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-hypnyto-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 34,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-hypnyto-prismana-form",
+      "parent_aniimo": "Hypnyto",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-infergon-basic-form",
+      "parent_aniimo": "Infergon",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-infergon-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 35,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-infergon-prismana-form",
+      "parent_aniimo": "Infergon",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-infergon-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 3,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-inferlupa-basic-form",
+      "parent_aniimo": "Inferlupa",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-inferlupa-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 36,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-inferlupa-prismana-form",
+      "parent_aniimo": "Inferlupa",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-inferlupa-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 4,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jawling-basic-form",
+      "parent_aniimo": "Jawling",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jawling-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 97,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jawling-mountain-form",
+      "parent_aniimo": "Jawling",
+      "form_name": "Mountain Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jawling-mountain-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 98,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jeglid-basic-form",
+      "parent_aniimo": "Jeglid",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jeglid-basic-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 99,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-jeglid-tempest-form",
+      "parent_aniimo": "Jeglid",
+      "form_name": "Tempest Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-jeglid-tempest-form-lv1",
+          "level": 1,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 100,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 1,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-melloblum-basic-form",
+      "parent_aniimo": "Melloblum",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-melloblum-prismana-form",
+      "parent_aniimo": "Melloblum",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-piopiota-basic-form",
+      "parent_aniimo": "Piopiota",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-piopiota-nighttime-form",
+      "parent_aniimo": "Piopiota",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-popota-basic-form",
+      "parent_aniimo": "Popota",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-popota-nighttime-form",
+      "parent_aniimo": "Popota",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pouchwisp-basic-form",
+      "parent_aniimo": "Pouchwisp",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-pouchwisp-prismana-form",
+      "parent_aniimo": "Pouchwisp",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-reefish-basic-form",
+      "parent_aniimo": "Reefish",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-reefish-rainstorm-form",
+      "parent_aniimo": "Reefish",
+      "form_name": "Rainstorm Form",
+      "work_profile_status": "NO_MATCHED_WORK_PROFILE",
+      "identity_match_status": "NO_MATCHED_WORK_PROFILE",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+    },
+    {
+      "form_id": "ANI-FORM-royalby-basic-form",
+      "parent_aniimo": "Royalby",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-royalby-prismana-form",
+      "parent_aniimo": "Royalby",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-scrubbit-basic-form",
+      "parent_aniimo": "Scrubbit",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-scrubbit-rainfall-form",
+      "parent_aniimo": "Scrubbit",
+      "form_name": "Rainfall Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "exact_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sparkelf-basic-form",
+      "parent_aniimo": "Sparkelf",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sparkelf-prismana-form",
+      "parent_aniimo": "Sparkelf",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-sugartini-basic-form",
+      "parent_aniimo": "Sugartini",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-sugartini-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 61,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-sugartini-prismana-form",
+      "parent_aniimo": "Sugartini",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-sugartini-prismana-lv4",
+          "level": 4,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 9,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 4,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-susuta-basic-form",
+      "parent_aniimo": "Susuta",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-susuta-nighttime-form",
+      "parent_aniimo": "Susuta",
+      "form_name": "Nighttime Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    },
+    {
+      "form_id": "ANI-FORM-tuckin-basic-form",
+      "parent_aniimo": "Tuckin",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-tuckin-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 62,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-tuckin-mountain-form",
+      "parent_aniimo": "Tuckin",
+      "form_name": "Mountain Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-tuckin-mountain-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 63,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-whirlbite-basic-form",
+      "parent_aniimo": "Whirlbite",
+      "form_name": "Basic Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [
+        {
+          "assignment_id": "hwa-hauling-whirlbite-basic-lv3",
+          "level": 3,
+          "source_ref": {
+            "source_dataset_path": "data/homeland/work-abilities/hauling-1100-2026-12-03.json",
+            "source_record_id": "HWA-HAULING-2026-12-03",
+            "source_collection": "rows",
+            "source_row_index": 66,
+            "source_url": "https://www.aniimoverse.com/homeland/work-abilities/hauling-1100",
+            "source_site": "AniimoVerse",
+            "source_captured_at": "2026-12-03",
+            "source_identity_scope": "exact_species_form_ability_level_row_match",
+            "source_run_id": "30b48c48-4788-4f4b-b6c6-e9a6d1fa9bc2",
+            "source_capture_method": "TinyFish complete rendered-page extraction; independent row and level-count reconciliation"
+          }
+        }
+      ],
+      "highest_hauling_level": 3,
+      "hauling_status": "SOURCE_CAPTURED_HAULING_ASSIGNMENT"
+    },
+    {
+      "form_id": "ANI-FORM-whirlbite-prismana-form",
+      "parent_aniimo": "Whirlbite",
+      "form_name": "Prismana Form",
+      "work_profile_status": "MATCHED_WORK_PROFILE",
+      "identity_match_status": "suffix_normalized_match",
+      "hauling_assignments": [],
+      "highest_hauling_level": null,
+      "hauling_status": "NO_HAULING_ROW_IN_CAPTURE"
+    }
+  ]
+}
