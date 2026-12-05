@@ -3,7 +3,11 @@
 **Parent:** Aniimo Encyclopedia  
 **Status:** DOCUMENTATION IN PROGRESS
 
-## Read this first\n\nFollow the [Aniimo Identity & Capability Data Model](../identity-domain-model.md) for entity definitions, key rules and evidence handling. This index routes to source captures and reconciliation work; it does not declare a complete canonical species master.\n\n## Scope
+## Read this first
+
+Follow the [Aniimo Identity & Capability Data Model](../identity-domain-model.md) for entity definitions, key rules and evidence handling. This index routes to source captures and reconciliation work; it does not declare a complete canonical species master.
+
+## Scope
 Canonical numbered Aniimo families, base records, regional forms, Prismana forms, Sparkling/Umbral states, special forms, combat/boss forms and unreleased/client-file discoveries.
 
 ## Canonical catalogues
@@ -16,7 +20,8 @@ Canonical numbered Aniimo families, base records, regional forms, Prismana forms
 - Alias and duplicate register — NOT STARTED
 
 ## Record boundaries
-- Source index entry, evolutionary family and form are distinct identities; retain source and namespace on every source-native key.\n- The numbered-entry register and 225-row multi-form catalogue are source-scoped inputs, not a complete universal roster.
+- Source index entry, evolutionary family and form are distinct identities; retain source and namespace on every source-native key.
+- The numbered-entry register and 225-row multi-form catalogue are source-scoped inputs, not a complete universal roster.
 - Evolution stages are not automatically separate families.
 - Mutable states such as Potential or Sparkling are not separate forms unless a source explicitly indexes them as such.
 - Keep unreleased client-file portraits separate from announced or obtainable content.
@@ -25,7 +30,9 @@ Canonical numbered Aniimo families, base records, regional forms, Prismana forms
 ## Current baseline and unresolved scope
 The AniimoVerse Aniilog currently advertises 124 Aniimo entries and 277 forms; its tier board independently describes 277 votable forms representing 124 Aniimo. Aniimo Play's 2 November 2026 Aniidex describes 124 numbered entries plus 141 alternate forms (265 indexed entries). These are source-specific scopes, not reconciled universal totals.
 
-## Acceptance gate\n\nDo not promote a provisional family key or a name-only match to a confirmed relationship. Keep unresolved and out-of-subset rows visible in the reconciliation layer.
+## Acceptance gate
+
+Do not promote a provisional family key or a name-only match to a confirmed relationship. Keep unresolved and out-of-subset rows visible in the reconciliation layer.
 A species or form record is not complete until its source-native ID, parent relationship, exact label, classification, attributes, skills, traits, habitat/acquisition, version/build, evidence class and unresolved fields are recorded.
 
 - [Form Census & Cross-Source Reconciliation](form-census-cross-source-reconciliation.md) — OBSERVED snapshot comparison: AniimoVerse 124/277, AniimoGuide 124+141=265, 225-form multi-form subset, historical counts and 12-record headline gap; row-level join NOT STARTED.
