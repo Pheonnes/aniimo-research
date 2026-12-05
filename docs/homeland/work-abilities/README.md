@@ -133,3 +133,10 @@ The identity crosswalk also joins the 261 unique species-form profiles against t
 - 2 names, Fennelun and Soleon, are not present in the current index.
 
 These are species-level joins only. They do not prove a specific form-level identity or resolve the 54 profiles outside the 225-form catalogue.
+
+
+## Exact-form Hauling suitability
+
+- [225-form Hauling suitability lookup](../../../data/homeland/work-abilities/aniimo-form-hauling-suitability.json)
+
+This derived lookup retains all 225 forms and links captured Hauling assignment levels and source row references. Current coverage: 85 forms with a captured Hauling assignment (21 Lv1, 9 Lv2, 44 Lv3, 11 Lv4); 122 matched work profiles have no Hauling row in this capture; 18 forms remain unmatched to a work profile. Missing rows are not proof of ineligibility. The lookup does not infer carrying capacity, item-per-trip limits, transfer speed or trip count.
