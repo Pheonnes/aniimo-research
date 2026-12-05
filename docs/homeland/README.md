@@ -6,10 +6,12 @@ A question-first entry point for the Homeland knowledge base. This page is delib
 
 | I need to know… | Go to |
 |---|---|
+| Which Aniimo forms can staff each facility or meet each formula work level? | [Aniimo form × facility suitability index](facilities/aniimo-form-facility-work-suitability-index.md) |
 | Which facilities exist and where is their documentation? | [Facility catalogue](facilities/README.md) |
 | What are a facility's RV unlock, levels, slots, power, storage and placement cap? | [Facility specifications](facilities/specifications.md) |
 | What can a facility produce? | [Production catalogue index](catalogue-index.md) |
 | What does a recipe consume, produce or depend on? | [Canonical production graph](data-model.md#canonical-production-graph) |
+| Which Aniimo can tend crops, work Mine/Well or support Woodland and Hauling? | [Resource production × Aniimo suitability](resources/resource-production-form-worker-suitability.md) |
 | How do resource production, growth and gathering work? | [Primary resource catalogue](resources/resource-production-catalogue.md) |
 | What are the RV unlocks and upgrade material costs? | [RV progression](rv-progression/rv-upgrade-cost-ladder-1-22-2026-12-03.md) |
 | Which Aniimo forms can staff a facility? | [Exact-form work-ability catalogue](work-abilities/README.md) |
