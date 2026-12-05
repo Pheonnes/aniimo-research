@@ -89,7 +89,7 @@
       "Homeland resources and staffing": 1
     },
     "formal_schema_mappings": 65,
-    "formal_validation_claims": 61,
+    "formal_validation_claims": 65,
     "downstream_consumer_declarations": 65,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
@@ -1372,7 +1372,7 @@
       "primary_key": "facility_id",
       "schema_path": "schemas/homeland-facility-work-requirements.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Derived linked lookup. Facility-level staffing requirements retain source_refs from facility-specifications.json; formula-specific ability/level requirements retain formula IDs and source path/section from the canonical production graph. No productivity effects are inferred.",
       "downstream_consumers": [
         "Aniimo per-form facility eligibility lookup",
@@ -1394,7 +1394,7 @@
       "primary_key": "formula_id",
       "schema_path": "schemas/homeland-formula-worker-level-efficiency-matrix.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Derived from canonical formula workloads/required levels and source worker-suitability efficiency matrices. Formula and model source paths retained per record. Relative time is calculated against matching-level baseline; absolute times are intentionally not inferred.",
       "downstream_consumers": [
         "Aniimo form-level facility worker comparison",
@@ -1415,7 +1415,7 @@
       "primary_key": "facility_id",
       "schema_path": "schemas/aniimo-form-facility-work-suitability-index.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Derived exact ability-label joins between form-level assignments and facility/formula requirements. Form and assignment IDs retained; source lineage is in the source form-work dataset. Does not assert full operational eligibility.",
       "downstream_consumers": [
         "Per-Aniimo Homeland job suitability reference",
@@ -1438,7 +1438,7 @@
       "primary_key": "facility_id",
       "schema_path": "schemas/resource-production-form-worker-suitability.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-05",
       "provenance_status": "Derived form-ability joins to source resource formula records and facility operating stages. Timing values copied only where source explicitly provides them; unknown worker levels and stage durations remain unstated.",
       "downstream_consumers": [
         "Resource facility staffing lookup",
