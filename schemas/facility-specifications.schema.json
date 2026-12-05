@@ -92,6 +92,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -107,6 +157,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -122,6 +222,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -137,6 +287,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -152,6 +352,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -167,6 +417,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -182,6 +482,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -197,6 +547,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -212,6 +612,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -227,6 +677,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -242,6 +742,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -257,6 +807,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -272,6 +872,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
@@ -287,6 +937,56 @@
                   "status": {
                     "type": "string",
                     "minLength": 1
+                  },
+                  "source_refs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "source_name",
+                        "source_url",
+                        "source_path",
+                        "source_section",
+                        "evidence_class",
+                        "verification_status",
+                        "relationship"
+                      ],
+                      "properties": {
+                        "source_name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "source_url": {
+                          "type": "string",
+                          "format": "uri"
+                        },
+                        "source_path": {
+                          "type": "string",
+                          "pattern": "^docs/.+\\.md$"
+                        },
+                        "source_snapshot": {
+                          "type": "string"
+                        },
+                        "source_section": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "evidence_class": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "verification_status": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "relationship": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": true
