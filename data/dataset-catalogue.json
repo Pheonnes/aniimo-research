@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 63,
+    "data_json_file_count": 64,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 63,
+    "total_files": 64,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -85,11 +85,11 @@
       "World systems": 1,
       "Version history": 1,
       "Aniimo forms + Homeland work abilities": 1,
-      "Homeland facilities and staffing": 1
+      "Homeland facilities and staffing": 2
     },
-    "formal_schema_mappings": 63,
+    "formal_schema_mappings": 64,
     "formal_validation_claims": 61,
-    "downstream_consumer_declarations": 63,
+    "downstream_consumer_declarations": 64,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
@@ -515,7 +515,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 63,
+      "record_count": 64,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1404,6 +1404,29 @@
       ],
       "notes": "198 formulas with four worker-level scenarios each; separate processing and Leisure rate models; no universal absolute time base.",
       "provenance_granularity": "derived_formula_level_source_linked",
+      "provenance_audit_status": "derived_inputs_and_method_declared",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/facilities/aniimo-form-facility-work-suitability-index.json",
+      "domain": "Homeland facilities and staffing",
+      "record_role": "aniimo_form_facility_ability_level_crosswalk",
+      "authority_status": "derived_supporting_lookup",
+      "primary_collection": "facilities",
+      "record_count": 29,
+      "primary_key": "facility_id",
+      "schema_path": "schemas/aniimo-form-facility-work-suitability-index.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Derived exact ability-label joins between form-level assignments and facility/formula requirements. Form and assignment IDs retained; source lineage is in the source form-work dataset. Does not assert full operational eligibility.",
+      "downstream_consumers": [
+        "Per-Aniimo Homeland job suitability reference",
+        "Facility staffing selection",
+        "Formula worker-level efficiency lookup",
+        "Future staffing optimizer"
+      ],
+      "notes": "29 facility-centric records; 225 Aniimo forms in scope; 198 formula requirements; ability/level only.",
+      "provenance_granularity": "derived_form_facility_and_formula_level",
       "provenance_audit_status": "derived_inputs_and_method_declared",
       "consumer_mapping_status": "declared"
     }
