@@ -71,11 +71,14 @@ def main() -> int:
     ), "One or more facility specification fields lack an explicit status.")
 
     resource_facility_ids = {"farmland", "mine", "well", "woodland"}
+    audited_facility_ids = resource_facility_ids | {"carousel-mill", "crafting-table", "jukebox-dryer", "claw-game-cooker", "simmering-pot"}
     resource_facilities = [row for row in facilities if row.get("facility_id") in resource_facility_ids]
+    audited_facilities = [row for row in facilities if row.get("facility_id") in audited_facility_ids]
     require(len(resource_facilities) == 4, "Expected four resource-production facility specifications.")
+    require(len(audited_facilities) == 9, "Expected nine facility families in the field-level provenance audit.")
     field_lineage_rows = [
         (facility, field_name, field)
-        for facility in resource_facilities
+        for facility in audited_facilities
         for field_name, field in facility.get("specification", {}).items()
         if field.get("status") == "source_reported"
     ]
