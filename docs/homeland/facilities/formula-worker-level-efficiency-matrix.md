@@ -34,6 +34,10 @@ The Chimney Kiln's Coarse-Sifted Ore formula has workload 34 and requires Fire L
 | Fire Lv3 | 300% | 33.33% |
 | Fire Lv4 | 400% | 25% |
 
+## Explicit unresolved rate-table exception
+
+Crafting Table's Premium Rose Freshener is source-listed with Perfumery Lv2 in the formula ledger, while the Crafting Table's operation-specific timing table documents Artisanship rates. The Perfumery work rate at this station is not established by that table. Its four worker-level rate and time cells are therefore null rather than borrowing a rate from another station.
+
 ## Limits
 
 - Relative time is a comparison against the matching-level worker, not seconds or minutes.
