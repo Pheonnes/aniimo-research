@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Leisure Formula Operational Suitability",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "rules",
+    "formulas",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-leisure-formula-operational-suitability"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "object"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "formulas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "formula_id",
+          "facility_id",
+          "ability",
+          "required_level",
+          "eligible_families",
+          "required_personality"
+        ],
+        "properties": {
+          "formula_id": {
+            "type": "string"
+          },
+          "facility_id": {
+            "type": "string"
+          },
+          "ability": {
+            "type": "string"
+          },
+          "required_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "eligible_families": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "required_personality": {
+            "type": "string"
+          },
+          "environment": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "resource_detector_unlock": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "form_id",
+          "parent_aniimo",
+          "form_name",
+          "formula_id",
+          "facility_id",
+          "work_profile_status",
+          "work_profile_match_status",
+          "ability",
+          "required_level",
+          "assignment_ids",
+          "captured_levels",
+          "highest_captured_level",
+          "ability_status",
+          "family_status",
+          "eligible_families",
+          "required_personality",
+          "personality_status",
+          "environment",
+          "resource_detector_unlock"
+        ],
+        "properties": {
+          "form_id": {
+            "type": "string"
+          },
+          "parent_aniimo": {
+            "type": "string"
+          },
+          "form_name": {
+            "type": "string"
+          },
+          "formula_id": {
+            "type": "string"
+          },
+          "facility_id": {
+            "type": "string"
+          },
+          "work_profile_status": {
+            "type": "string"
+          },
+          "work_profile_match_status": {
+            "type": "string"
+          },
+          "ability": {
+            "type": "string"
+          },
+          "required_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "assignment_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "captured_levels": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4
+            }
+          },
+          "highest_captured_level": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 4
+          },
+          "ability_status": {
+            "enum": [
+              "UNKNOWN",
+              "MEETS_OR_EXCEEDS",
+              "BELOW_REQUIRED"
+            ]
+          },
+          "family_status": {
+            "enum": [
+              "EXACT_NAME_MATCH",
+              "NO_EXACT_NAME_MATCH"
+            ]
+          },
+          "eligible_families": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "required_personality": {
+            "type": "string"
+          },
+          "personality_status": {
+            "const": "NOT_ASSESSED"
+          },
+          "environment": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "resource_detector_unlock": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
