@@ -1,7 +1,7 @@
 {
   "dataset_id": "aniimo-form-facility-work-suitability-index",
   "schema_version": "1.0.0",
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-05",
   "purpose": "Facility-centric index mapping Aniimo form work abilities and levels to facility staffing requirements and formula-level requirements.",
   "source_datasets": [
     {
@@ -15,6 +15,10 @@
     {
       "path": "data/homeland/facilities/formula-worker-level-efficiency-matrix.json",
       "role": "formula worker-level efficiency scenarios"
+    },
+    {
+      "path": "data/homeland/facilities/facility-personality-efficiency-mapping.json",
+      "role": "facility matching personality letter and conditional +20% work-efficiency modifier"
     }
   ],
   "summary": {
@@ -34,7 +38,10 @@
     "Relative time is relative to a worker exactly matching the formula level, not absolute elapsed time.",
     "No-match forms are retained in unmatched_form_ids; missing profile coverage is not evidence of ineligibility.",
     "Family, personality, modules, environment, RV unlock, facility upgrade level, E-mode, power, storage and hauling gates are not applied.",
-    "Artisanship remains the source-native label and is not renamed Crafting."
+    "Artisanship remains the source-native label and is not renamed Crafting.",
+    "personality_efficiency is a facility modifier reference only; the actual personality letters of individual Aniimo forms are not captured in this index.",
+    "A matching personality adds 20% work efficiency once, but does not replace the required Homeland ability or level and does not add 20% item yield.",
+    "NO_BONUS_DOCUMENTED means the current source mapping does not list a bonus for that facility; it is not a claim about future patches."
   ],
   "unmatched_form_ids": [
     "ANI-FORM-iris-mountain-woods-form",
@@ -70,7 +77,15 @@
         "docs/homeland/facilities/farmland/upgrades.md",
         "docs/homeland/facilities/farmland/recipes.md",
         "docs/homeland/facilities/farmland/watering-timing.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "mine",
@@ -224,7 +239,15 @@
         "docs/homeland/facilities/mine/upgrades.md",
         "docs/homeland/facilities/mine/outputs.md",
         "docs/homeland/facilities/mine/timing-staffing.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "P",
+        "personality": "Playful",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "well",
@@ -462,7 +485,15 @@
         "docs/homeland/facilities/well/upgrades.md",
         "docs/homeland/facilities/well/outputs.md",
         "docs/homeland/facilities/well/timing-staffing.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "F",
+        "personality": "Faithful",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "woodland",
@@ -1267,7 +1298,15 @@
         "docs/homeland/facilities/woodland/outputs.md",
         "docs/homeland/facilities/woodland/timing-environment.md",
         "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "carousel-mill",
@@ -4570,7 +4609,15 @@
         "docs/homeland/facilities/carousel-mill/upgrades.md",
         "docs/homeland/facilities/carousel-mill/recipes.md",
         "docs/homeland/facilities/carousel-mill/timing-emode.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "T",
+        "personality": "Tenacious",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "crafting-table",
@@ -11624,7 +11671,15 @@
         "docs/homeland/facilities/crafting-table/upgrades.md",
         "docs/homeland/facilities/crafting-table/recipes.md",
         "docs/homeland/facilities/crafting-table/timing-emode.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "J",
+        "personality": "Judicious",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "jukebox-dryer",
@@ -14984,7 +15039,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/jukebox-dryer.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "N",
+        "personality": "Nimble",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "claw-game-cooker",
@@ -17936,7 +17999,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/claw-game-cooker.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "S",
+        "personality": "Practical",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "simmering-pot",
@@ -20888,7 +20959,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/simmering-pot.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "T",
+        "personality": "Tenacious",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "bouncy-brew-keg",
@@ -25844,7 +25923,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/bouncy-brew-keg.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "E",
+        "personality": "Energetic",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "phonolfactory-table",
@@ -26039,7 +26126,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/phonolfactory-table.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "I",
+        "personality": "Instinctive",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "woodworking-bench",
@@ -27139,7 +27234,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/woodworking-bench.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "E",
+        "personality": "Energetic",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "chimney-kiln",
@@ -27959,7 +28062,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/chimney-kiln.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "S",
+        "personality": "Practical",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "joy-wheel-loom",
@@ -29719,7 +29830,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/joy-wheel-loom.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "F",
+        "personality": "Faithful",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "blazing-stove",
@@ -33327,7 +33446,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/blazing-stove.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "N",
+        "personality": "Nimble",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "pickling-jar",
@@ -36239,7 +36366,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/pickling-jar.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "P",
+        "personality": "Playful",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "aniipod-maker",
@@ -36719,7 +36854,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/aniipod-maker.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "dance-pad-polisher",
@@ -37199,7 +37342,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/dance-pad-polisher.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "crackle-generator",
@@ -37318,7 +37469,15 @@
       "formula_suitability": [],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/crackle-generator.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "crackle-power-pole",
@@ -37330,7 +37489,15 @@
       "formula_suitability": [],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/crackle-power-pole.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "heat-furnace",
@@ -37493,7 +37660,15 @@
       "formula_suitability": [],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/heat-furnace.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "cooling-unit",
@@ -37648,7 +37823,15 @@
       "formula_suitability": [],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/cooling-unit.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "sunlamp",
@@ -37709,7 +37892,15 @@
       "formula_suitability": [],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/sunlamp.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "tidewhisper-sandcastle",
@@ -39125,7 +39316,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/tidewhisper-sandcastle.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "J",
+        "personality": "Judicious",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "nimbus-bed",
@@ -40069,7 +40268,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/nimbus-bed.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "J",
+        "personality": "Judicious",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "dewy-house",
@@ -40777,7 +40984,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/dewy-house.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "I",
+        "personality": "Instinctive",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "starfall-hammock",
@@ -41485,7 +41700,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/starfall-hammock.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "F",
+        "personality": "Faithful",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "floral-windmill",
@@ -42193,7 +42416,15 @@
       ],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/floral-windmill.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "SOURCE_REPORTED",
+        "letter": "N",
+        "personality": "Nimble",
+        "bonus_percent": 20,
+        "bonus_type": "WORK_EFFICIENCY",
+        "eligibility_effect": "NONE"
+      }
     },
     {
       "facility_id": "hatchinator",
@@ -42205,7 +42436,15 @@
       "formula_suitability": [],
       "source_facility_specification_paths": [
         "docs/homeland/facilities/hatchinator.md"
-      ]
+      ],
+      "personality_efficiency": {
+        "status": "NO_BONUS_DOCUMENTED",
+        "letter": null,
+        "personality": null,
+        "bonus_percent": 0,
+        "bonus_type": "NONE_DOCUMENTED",
+        "eligibility_effect": "NONE"
+      }
     }
   ]
 }
