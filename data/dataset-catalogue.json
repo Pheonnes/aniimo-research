@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 66,
+    "data_json_file_count": 67,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 66,
+    "total_files": 67,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -85,12 +85,12 @@
       "World systems": 1,
       "Version history": 1,
       "Aniimo forms + Homeland work abilities": 1,
-      "Homeland facilities and staffing": 3,
+      "Homeland facilities and staffing": 4,
       "Homeland resources and staffing": 1
     },
-    "formal_schema_mappings": 66,
+    "formal_schema_mappings": 67,
     "formal_validation_claims": 66,
-    "downstream_consumer_declarations": 66,
+    "downstream_consumer_declarations": 67,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
@@ -103,7 +103,7 @@
       "field_level_source_provenance": 1,
       "record_and_edge_level_source_provenance": 1,
       "file_and_record_source_provenance": 6,
-      "derived_inputs_and_method": 8,
+      "derived_inputs_and_method": 9,
       "methodology_only": 2,
       "no_observation_template": 1,
       "mixed_source_and_derived": 1,
@@ -119,7 +119,7 @@
       "metadata_scope_only": 1,
       "partial_field_level_source_provenance_verified_9_of_29_facilities": 1,
       "record_level_source_fields_verified": 5,
-      "derived_inputs_and_method_declared_source_lineage_audit_pending": 6
+      "derived_inputs_and_method_declared_source_lineage_audit_pending": 7
     }
   },
   "datasets": [
@@ -513,7 +513,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 66,
+      "record_count": 67,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1468,6 +1468,28 @@
         "Staffing and throughput optimization"
       ],
       "notes": "197 formulas × four worker levels = 788 staffed work-stage time scenarios; one Crafting Table Perfumery ability mismatch excluded.",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/facilities/leisure-formula-operational-suitability.json",
+      "domain": "Homeland facilities and staffing",
+      "record_role": "derived_form_formula_operational_suitability_crosswalk",
+      "authority_status": "derived_supporting_lookup",
+      "primary_collection": "records",
+      "record_count": 3150,
+      "primary_key": "form_id + formula_id",
+      "schema_path": "schemas/homeland-leisure-formula-operational-suitability.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Derived exact-name join from form parent labels, captured form-level Leisure assignments, canonical formula identities and source-reported family/personality/environment/Resource Detector constraints. Work assignment IDs and match status retained; actual personality is not captured and remains unassessed.",
+      "downstream_consumers": [
+        "Leisure facility staffing eligibility lookup",
+        "Formula operational gate evaluation",
+        "Future per-form production planning"
+      ],
+      "notes": "225 forms × 14 Leisure formulas = 3,150 rows. Family comparison is exact parent-name only; 18 unmatched work profiles remain unknown; per-form personality is not available.",
       "provenance_granularity": "derived_inputs_and_method",
       "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
