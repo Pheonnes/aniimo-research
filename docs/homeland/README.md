@@ -25,6 +25,7 @@ A question-first entry point for the Homeland knowledge base. This page is delib
 - [Production graph JSON Schema](../../schemas/homeland-production-graph.schema.json) — structural contract for the normalized item/formula/edge graph.
 - [Canonical item and dependency graph](../../data/homeland/resources/canonical-items-and-dependency-edges.json) — item identities, formula records and dependencies.
 - [Resource production source catalogue](../../data/homeland/resources/resource-production-source-catalogue.json) — source-native crop, Mine, Well and Woodland rows.
+- [Formula worker-level efficiency matrix](../../data/homeland/facilities/formula-worker-level-efficiency-matrix.json) — relative work-rate comparisons for each formula and worker level.
 - [Facility work requirements](../../data/homeland/facilities/facility-work-requirements.json) — facility-level and formula-specific ability/level requirements.
 - [Facility navigation registry](../../data/homeland/facilities/facility-navigation-registry.json) — facility IDs and canonical document paths.
 - [RV upgrade-cost data](../../data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json).
