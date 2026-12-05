@@ -1548,13 +1548,13 @@
       "schema_path": "schemas/aniimo-form-hauling-suitability.schema.json",
       "schema_validation_mode": "document",
       "schema_validation_status": "pending_github_actions",
-      "provenance_status": "Derived join of the 225-form catalogue to linked Homeland work assignments, preserving source assignment IDs and identity match status. 85 forms have captured Hauling assignments; 122 matched work profiles have no Hauling row in this capture; 18 forms have no matched work profile.",
+      "provenance_status": "Derived join of the 225-form catalogue to linked Homeland work assignments. 85 Hauling assignments join to forms in the 225-form subset; 23 source Hauling assignments on unmatched profiles are retained in unmatched_source_profiles. Assignment IDs, source refs and identity status are preserved.",
       "downstream_consumers": [
         "Hauling worker shortlist",
         "Form-level worker suitability",
         "Future hauling capacity and route-time model"
       ],
-      "notes": "Hauling ability level is not carrying capacity or delivery speed. No hauling mechanics are inferred.",
+      "notes": "225-form lookup: 85 forms with captured Hauling assignments (21 Lv1, 9 Lv2, 44 Lv3, 11 Lv4); 122 matched profiles have no Hauling row; 18 form profiles unmatched. All 108 source Hauling rows are accounted for: 23 additional assignment rows on 23 source profiles are preserved in unmatched_source_profiles. No capacity or timing inferred.",
       "provenance_granularity": "derived_inputs_and_method",
       "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
