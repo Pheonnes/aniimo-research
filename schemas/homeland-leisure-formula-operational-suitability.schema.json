@@ -53,7 +53,7 @@
           "ability",
           "required_level",
           "eligible_families",
-          "required_personality"
+          "matching_personality_bonus"
         ],
         "properties": {
           "formula_id": {
@@ -76,9 +76,6 @@
               "type": "string"
             }
           },
-          "required_personality": {
-            "type": "string"
-          },
           "environment": {
             "type": [
               "object",
@@ -90,6 +87,9 @@
               "string",
               "null"
             ]
+          },
+          "matching_personality_bonus": {
+            "type": "string"
           }
         },
         "additionalProperties": false
@@ -115,7 +115,7 @@
           "ability_status",
           "family_status",
           "eligible_families",
-          "required_personality",
+          "matching_personality_bonus",
           "personality_status",
           "environment",
           "resource_detector_unlock"
@@ -191,11 +191,8 @@
               "type": "string"
             }
           },
-          "required_personality": {
-            "type": "string"
-          },
           "personality_status": {
-            "const": "NOT_ASSESSED"
+            "const": "BONUS_RULE_CAPTURED_FORM_PERSONALITY_UNKNOWN"
           },
           "environment": {
             "type": [
@@ -208,6 +205,9 @@
               "string",
               "null"
             ]
+          },
+          "matching_personality_bonus": {
+            "type": "string"
           }
         },
         "additionalProperties": false
