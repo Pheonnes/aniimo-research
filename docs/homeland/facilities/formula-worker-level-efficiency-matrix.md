@@ -1,31 +1,31 @@
 # Formula Worker-Level Efficiency Matrix
 
-This is the quantitative bridge between each formula's required work level and the worker's captured ability level.
+This lookup compares every canonical processing/Leisure formula against worker ability levels 1–4. It uses the facility-operation rate family that matches the formula's ability and station, rather than applying one generic rate table to every ability.
 
-- [Structured matrix — 198 formulas × 4 worker levels](../../../data/homeland/facilities/formula-worker-level-efficiency-matrix.json)
+- [Structured matrix — 198 formulas × four worker levels](../../../data/homeland/facilities/formula-worker-level-efficiency-matrix.json)
 - [JSON Schema](../../../schemas/homeland-formula-worker-level-efficiency-matrix.schema.json)
-- [Facility requirement lookup](../../../data/homeland/facilities/facility-work-requirements.json)
-- [Aniimo form suitability and work levels](../../../data/homeland/work-abilities/aniimo-form-homeland-work-suitability.json)
+- [Aniimo form × facility suitability](aniimo-form-facility-work-suitability-index.md)
+- [Resource production × Aniimo suitability](../resources/resource-production-form-worker-suitability.md)
 
-## How to read it
+## Rate families
 
-Each formula has four scenarios, for worker ability levels 1–4. The source uses separate processing and Leisure item-generator efficiency tables.
+**Standard processing** applies to the source tables used by Fire, Dark, Water, Artisanship, Wind and Perfumery processing facilities. The source processing matrix expresses relative work rate by required step and worker level.
 
-| Worker vs formula step | Processing rate | Leisure item-generator rate |
-|---|---:|---:|
-| Lv1 on Lv1 | 100% | 100% |
-| Lv2 on Lv1 | 300% | 150% |
-| Lv1 on Lv2 | 75% | 60% |
-| Lv2 on Lv2 | 100% | 100% |
-| Lv3 on Lv3 | 100% | 100% |
-| Lv4 on Lv3 | 300% | 133% |
-| Lv4 on Lv4 | 100% | 100% |
+**Leisure item-generator** applies to Leisure formulas. It is a distinct work-rate family and must not be replaced with the standard processing matrix.
 
-This shows why work levels are not simple eligible/ineligible flags. An over-level worker can work faster than the matching-level baseline; an under-level worker may still contribute at a reduced rate in the source model.
+**Lightning processing** applies to Aniipod Maker and Dance Pad Polisher. Their operation-specific table is slower than the standard processing family at higher worker levels:
+
+| Required Lightning level | Lv1 worker | Lv2 worker | Lv3 worker | Lv4 worker |
+|---|---:|---:|---:|---:|
+| Lv1 | 60 | 90 | 120 | 150 |
+| Lv2 | 45 | 75 | 105 | 135 |
+| Lv3 | 30 | 60 | 90 | 120 |
+
+Values are work/minute from the facility timing tables. The matrix calculates relative rate and time against the worker matching the required level.
 
 ## Worked comparison: Fire on a Fire Lv2 recipe
 
-The Chimney Kiln's Coarse-Sifted Ore formula has workload 34 and requires Fire Lv2. The source processing matrix gives:
+The Chimney Kiln's Coarse-Sifted Ore formula has workload 34 and requires Fire Lv2:
 
 | Worker | Rate vs matching baseline | Relative time |
 |---|---:|---:|
@@ -34,16 +34,12 @@ The Chimney Kiln's Coarse-Sifted Ore formula has workload 34 and requires Fire L
 | Fire Lv3 | 300% | 33.33% |
 | Fire Lv4 | 400% | 25% |
 
-So Fire Lv2 is 33.33% faster than Fire Lv1 for this Lv2 step (equivalently, the Lv1 worker takes 33.33% longer than the Lv2 baseline). Fire Lv3 completes the same workload in one-third of the matching-level time, and Fire Lv4 in one-quarter. These are relative comparisons; seconds require the facility-specific base rate.
-
-- This matrix covers the 198 formulas in the canonical processing/Leisure production graph. Resource producers (Farmland, Mine, Well and Woodland) use separate stage-specific models; see [Resource Production × Aniimo Work Suitability](../resources/resource-production-form-worker-suitability.md). Do not apply this matrix to their growth or extraction timers.
-
 ## Limits
 
-- The matrix reports relative work-rate percentages and relative time, not seconds or minutes.
-- There is no single universal base work rate for all facilities in the source model. Absolute elapsed time must use the correct facility-specific timing source.
-- Processing and Leisure models are distinct.
-- Personality, food bowl, E-mode, player assistance, station storage, and Hauling are separate modifiers or stages and are excluded.
-- These are calculations from source-reported model values, not new in-game tests.
+- Relative time is a comparison against the matching-level worker, not seconds or minutes.
+- Absolute elapsed time requires the correct facility-specific work rate and workload.
+- Resource producers (Farmland, Mine, Well and Woodland) use separate stage-specific models; see [Resource Production × Aniimo Work Suitability](../resources/resource-production-form-worker-suitability.md). Do not apply these processing matrices to their growth or extraction timers.
+- Personality, food bowl, E-mode, player assistance, station storage and Hauling are separate modifiers or stages and are excluded.
+- Values are calculations from source-reported model tables, not new in-game tests.
 
 Snapshot: 2026-12-04.
