@@ -6555,7 +6555,7 @@
           "workload": 203,
           "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
           "source_section": null,
-          "efficiency_model": "processing",
+          "efficiency_model": "station_rate_ability_mismatch",
           "workers_by_level": []
         },
         {
