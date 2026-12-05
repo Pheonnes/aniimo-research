@@ -20,11 +20,35 @@
       "specification": {
         "rv_unlock": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Farmland",
+              "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+              "source_snapshot": "2026-11-23; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_count": {
           "value": 8,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Farmland",
+              "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+              "source_snapshot": "2026-11-23; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": [
@@ -37,7 +61,19 @@
             16,
             21
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Farmland",
+              "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+              "source_snapshot": "2026-11-23; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "work_abilities": {
           "value": null,
@@ -65,7 +101,19 @@
             ],
             "unit": "plot storage items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Farmland",
+              "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+              "source_snapshot": "2026-11-23; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": null,
@@ -85,11 +133,35 @@
         },
         "footprint": {
           "value": "2×2",
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Farmland",
+              "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+              "source_snapshot": "2026-11-23; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "habitability": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Farmland",
+              "source_url": "https://aniimoguide.com/homeland/facilities/farmland",
+              "source_snapshot": "2026-11-23; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "placement_cap_schedule": {
           "value": [
@@ -182,7 +254,29 @@
               "total_cap": 42
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniiland — facility unlock and placement table",
+              "source_url": "https://aniiland.wintira.win/field-library/facility-unlocks",
+              "source_snapshot": "Planner 3.1.7 data; reviewed 2026-10-31",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Placement cap schedule RV1-RV22",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV20",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_20",
+              "source_snapshot": "RV20 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/farmland/upgrades.md",
+              "source_section": "Independent RV20 Farmland placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -200,11 +294,35 @@
       "specification": {
         "rv_unlock": {
           "value": 3,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_count": {
           "value": 7,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": null,
@@ -217,18 +335,54 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Playful",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
@@ -243,11 +397,35 @@
             ],
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -259,7 +437,19 @@
             180,
             210
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -360,7 +550,39 @@
               "total_cap": 10
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Mine",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+              "source_snapshot": "2026-11-28; in-game source snapshot",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Placement cap schedule by RV level",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV19",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_19",
+              "source_snapshot": "RV19 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Independent RV19 placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV20",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_20",
+              "source_snapshot": "RV20 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/mine/upgrades.md",
+              "source_section": "Independent RV20 placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -378,11 +600,35 @@
       "specification": {
         "rv_unlock": {
           "value": 4,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_count": {
           "value": 6,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": null,
@@ -395,18 +641,54 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Faithful",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
@@ -420,11 +702,35 @@
             ],
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -435,7 +741,19 @@
             150,
             180
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -532,7 +850,39 @@
               "total_cap": 4
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Well",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+              "source_snapshot": "2026-11-28; in-game source snapshot",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Placement cap schedule by RV level",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV19",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_19",
+              "source_snapshot": "RV19 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Independent RV19 placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV20",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_20",
+              "source_snapshot": "RV20 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/well/upgrades.md",
+              "source_section": "Independent RV20 placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -550,11 +900,35 @@
       "specification": {
         "rv_unlock": {
           "value": 2,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Woodland",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_count": {
           "value": 6,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Woodland",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": null,
@@ -579,7 +953,19 @@
               "minimum_level": null
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Woodland",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "personality_bonus": {
           "value": null,
@@ -601,7 +987,19 @@
             ],
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Woodland",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+              "source_snapshot": "2026-11-28",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Facility unlock, level, staffing and upgrade specifications",
+              "relationship": "field_support"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": null,
@@ -714,7 +1112,39 @@
               "total_cap": 21
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Woodland",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+              "source_snapshot": "2026-11-28; in-game source snapshot",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Placement cap schedule by RV level",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV19",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_19",
+              "source_snapshot": "RV19 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Independent RV19 placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "Aniimo Database — RV20",
+              "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_20",
+              "source_snapshot": "RV20 database page; capture date not stated",
+              "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+              "source_section": "Independent RV20 placement cap cross-check",
+              "evidence_class": "SECONDARY_SOURCE_CROSS_CHECK",
+              "verification_status": "SOURCE_REPORTED_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
