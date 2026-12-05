@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Resource Production Form Worker Suitability",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "interpretation_rules",
+    "facilities",
+    "hauling_role"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "resource-production-form-worker-suitability"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "interpretation_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "facilities": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "formula_records"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "formula_records": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "hauling_role": {
+      "type": "object"
+    }
+  }
+}
