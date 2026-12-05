@@ -1,0 +1,2896 @@
+{
+  "dataset_id": "homeland-facility-work-requirements",
+  "schema_version": "1.0.0",
+  "snapshot_date": "2026-12-04",
+  "purpose": "Facility-level staffing eligibility and formula-specific work ability/level requirements for all 29 registered Homeland facilities. These are distinct requirement layers and are linked to source-backed facility specifications and the canonical production graph.",
+  "source_datasets": [
+    {
+      "path": "data/homeland/facilities/facility-specifications.json",
+      "role": "facility_level_staffing_requirements"
+    },
+    {
+      "path": "data/homeland/resources/canonical-items-and-dependency-edges.json",
+      "role": "formula_specific_work_requirements"
+    }
+  ],
+  "summary": {
+    "facility_records": 29,
+    "facilities_with_source_reported_staffing_requirement": 26,
+    "facilities_with_unknown_or_formula_specific_staffing_requirement": 1,
+    "facilities_with_not_applicable_staffing_requirement": 2,
+    "formula_requirement_records": 198,
+    "formulas_without_explicit_ability_requirement": 0,
+    "distinct_source_ability_labels": [
+      "Artisanship",
+      "Dark",
+      "Fire",
+      "Leisure",
+      "Lightning",
+      "Perfumery",
+      "Water",
+      "Wind"
+    ]
+  },
+  "interpretation_rules": [
+    "facility_staffing_requirement describes the facility-level work ability and minimum level when source specification data states one.",
+    "formula_requirements describes the ability and level required by an individual recipe/formula; it must not be substituted for facility staffing eligibility.",
+    "A null minimum_level means the source specification does not state a minimum; it is not level zero and must not be treated as unrestricted.",
+    "A facility staffing status of unknown_or_formula_specific means no single facility-wide requirement is established by the current source record.",
+    "not_applicable is reserved for facilities documented with no worker slot, not a missing value.",
+    "Facility level_count is the number of facility upgrade levels, not an Aniimo work ability level.",
+    "No productivity multiplier, speed, output, or facility-level effect is inferred in this dataset.",
+    "Artisanship is preserved as the source-native ability label and is not renamed Crafting."
+  ],
+  "records": [
+    {
+      "facility_id": "farmland",
+      "facility_name": "Farmland",
+      "facility_class": "Resource Production",
+      "facility_staffing_requirement": {
+        "status": "unknown_or_formula_specific",
+        "requirements": [],
+        "source_refs": []
+      },
+      "facility_level_count": 8,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/farmland.md",
+        "docs/homeland/facilities/farmland/upgrades.md",
+        "docs/homeland/facilities/farmland/recipes.md",
+        "docs/homeland/facilities/farmland/watering-timing.md"
+      ],
+      "qualification": "Crop plot system; placement caps RV20 and RV21 now source-reconciled. Watering and weather rules remain patch-sensitive."
+    },
+    {
+      "facility_id": "mine",
+      "facility_name": "Mine",
+      "facility_class": "Resource Production",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Earth",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "AniimoTools — Mine",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/mine/",
+            "source_snapshot": "2026-11-28; source-reported checks 2026-11-27",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "source_path": "docs/homeland/facilities/mine/upgrades.md",
+            "source_section": "Facility unlock, level, staffing and upgrade specifications",
+            "relationship": "field_support"
+          }
+        ]
+      },
+      "facility_level_count": 7,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/mine.md",
+        "docs/homeland/facilities/mine/upgrades.md",
+        "docs/homeland/facilities/mine/outputs.md",
+        "docs/homeland/facilities/mine/timing-staffing.md"
+      ],
+      "qualification": "Placement caps RV3–RV22 now source-reconciled. Maximum Level 7 at RV21; one Earth worker and Playful +20% are source-reported."
+    },
+    {
+      "facility_id": "well",
+      "facility_name": "Well",
+      "facility_class": "Resource Production",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Water",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "AniimoTools — Well",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/well/",
+            "source_snapshot": "2026-11-28",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "source_path": "docs/homeland/facilities/well/upgrades.md",
+            "source_section": "Facility unlock, level, staffing and upgrade specifications",
+            "relationship": "field_support"
+          }
+        ]
+      },
+      "facility_level_count": 6,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/well.md",
+        "docs/homeland/facilities/well/upgrades.md",
+        "docs/homeland/facilities/well/outputs.md",
+        "docs/homeland/facilities/well/timing-staffing.md"
+      ],
+      "qualification": "Placement caps RV4–RV22 now source-reconciled. Maximum Level 6 at RV21; one Water worker and Faithful +20% are source-reported."
+    },
+    {
+      "facility_id": "woodland",
+      "facility_name": "Woodland",
+      "facility_class": "Resource Production",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Grass",
+            "minimum_level": null
+          },
+          {
+            "ability": "Water",
+            "minimum_level": null
+          },
+          {
+            "ability": "Earth",
+            "minimum_level": null
+          },
+          {
+            "ability": "Dark",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "AniimoTools — Woodland",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/woodland/",
+            "source_snapshot": "2026-11-28",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "source_path": "docs/homeland/facilities/woodland/upgrades.md",
+            "source_section": "Facility unlock, level, staffing and upgrade specifications",
+            "relationship": "field_support"
+          }
+        ]
+      },
+      "facility_level_count": 6,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/woodland.md",
+        "docs/homeland/facilities/woodland/upgrades.md",
+        "docs/homeland/facilities/woodland/outputs.md",
+        "docs/homeland/facilities/woodland/timing-environment.md",
+        "docs/homeland/facilities/woodland/tree-harvest-haul-rv-storage-lifecycle.md"
+      ],
+      "qualification": "Placement caps RV2–RV22 now source-reconciled. Maximum Level 6 at RV18; exact ability distribution remains formula-specific. Work-slot count and E-mode are not stated in this focused record."
+    },
+    {
+      "facility_id": "carousel-mill",
+      "facility_name": "Carousel Mill",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Wind",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "Aniimo Guide — Carousel Mill",
+            "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+            "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_support"
+          },
+          {
+            "source_name": "AniimoTools — Carousel Mill",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+            "source_snapshot": "Checked 2026-11-27",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          },
+          {
+            "source_name": "AniimoPlay — Carousel Mill",
+            "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+            "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          }
+        ]
+      },
+      "facility_level_count": 7,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 14,
+      "formula_requirements": [
+        {
+          "formula_id": "carousel-mill-wheatmeal",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-milled-rice",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source-transcribed from Carousel Mill recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "carousel-mill-tofu",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-lavender-powder",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-ginseng-powder",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-rice-drink",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-coconut-oil",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-refined-flour",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-cocoa-powder",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source-transcribed from Carousel Mill recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "carousel-mill-coconut-milk",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-pearl-powder",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-bright-silver-powder",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-gold-dust",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        },
+        {
+          "formula_id": "carousel-mill-sorghum-flour",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/recipes/recipe-method-normalization-dependency-crosswalk.md",
+          "source_section": "Carousel Mill — source-level lifecycle completion and expanded dependency graph",
+          "evidence_status": "source_transcribed_in_canonical_production_graph"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/carousel-mill.md",
+        "docs/homeland/facilities/carousel-mill/upgrades.md",
+        "docs/homeland/facilities/carousel-mill/recipes.md",
+        "docs/homeland/facilities/carousel-mill/timing-emode.md"
+      ],
+      "qualification": "Placement schedule: one from RV2, two from RV9. Direct-buy price and sequential upgrade arithmetic conflict at Level 7."
+    },
+    {
+      "facility_id": "crafting-table",
+      "facility_name": "Crafting Table",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Artisanship",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "Aniimo Guide — Crafting Table",
+            "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+            "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_support"
+          },
+          {
+            "source_name": "AniimoTools — Crafting Table",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+            "source_snapshot": "Checked 2026-11-27",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          },
+          {
+            "source_name": "AniimoPlay — Crafting Table",
+            "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+            "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          }
+        ]
+      },
+      "facility_level_count": 9,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 32,
+      "formula_requirements": [
+        {
+          "formula_id": "crafting-table-lavender-sachet",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-pearl-face-cream",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-glitter-powder",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-wood-sculpture",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-bamboo-ware",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-premium-river-washed-stones",
+          "formula_variant": "premium",
+          "required_ability": "Artisanship",
+          "required_ability_level": 1,
+          "workload": 108,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-river-washed-stones",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 1,
+          "workload": 108,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-pottery",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-premium-rose-freshener",
+          "formula_variant": "premium",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-rose-freshener",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-bouquet",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-shell-ornament",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-magic-pumpkin-lantern",
+          "formula_variant": "seasonal",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-memory-lantern",
+          "formula_variant": "seasonal",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-advanced-wind-chime",
+          "formula_variant": "advanced",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-dream-catcher",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-star-wish-lantern",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-wind-chime",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-glowfruit-lantern-set",
+          "formula_variant": "seasonal",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-pearl-necklace",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-porcelain",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-rubber-duck",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-woven-toy",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-advanced-gemstone-dust",
+          "formula_variant": "advanced",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-dye",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-flowers-in-a-bottle",
+          "formula_variant": "recipe_note",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-gemstone-dust",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-doll",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 324,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-star-diamond",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-orange-flower-scented-mat",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-premium-quicksilver-springstone",
+          "formula_variant": "premium_module",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "crafting-table-quicksilver-springstone",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/crafting-table/recipes.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from reconciled Crafting Table recipe ledger; no new gameplay test"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/crafting-table.md",
+        "docs/homeland/facilities/crafting-table/upgrades.md",
+        "docs/homeland/facilities/crafting-table/recipes.md",
+        "docs/homeland/facilities/crafting-table/timing-emode.md"
+      ],
+      "qualification": "Placement schedule: one from RV3, two from RV10. Direct-buy price and sum of sequential upgrade costs differ substantially; preserve as separate values."
+    },
+    {
+      "facility_id": "jukebox-dryer",
+      "facility_name": "Jukebox Dryer",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Dark",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "AniimoTools — Jukebox Dryer",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+            "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_support"
+          },
+          {
+            "source_name": "AniimoGuide — Jukebox Dryer",
+            "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+            "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          }
+        ]
+      },
+      "facility_level_count": 8,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 14,
+      "formula_requirements": [
+        {
+          "formula_id": "jukebox-dryer-dried-bean-curd",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-potato-chips",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-lemon-slices",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 1,
+          "workload": 54,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-cherry-blossom",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-apple-slices",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-strawberries",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-ginseng",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-nuts",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-grapes",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-shredded-coconut",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-cranberries",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-flowers",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-agave-fiber",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "jukebox-dryer-dried-orange-flower",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/jukebox-dryer.md"
+      ],
+      "qualification": "Maximum Level 8 at RV21. Placement: one RV4, two RV11. Level 8 cumulative purchase figure conflicts with upgrade arithmetic."
+    },
+    {
+      "facility_id": "claw-game-cooker",
+      "facility_name": "Claw Game Cooker",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Fire",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "AniimoTools — Claw Game Cooker",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+            "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_support"
+          },
+          {
+            "source_name": "Aniimoplay — Claw Game Cooker",
+            "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+            "source_snapshot": "2026-10-31; build 1.1.3846247",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          },
+          {
+            "source_name": "AniimoGuide — Claw Game Cooker",
+            "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+            "source_snapshot": "Older data-file cross-check; date not stated",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          }
+        ]
+      },
+      "facility_level_count": 7,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 17,
+      "formula_requirements": [
+        {
+          "formula_id": "claw-game-cooker-bread",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 1,
+          "workload": 108,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-premium-bread",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 1,
+          "workload": 108,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-apple-tart",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-rose-shortbread",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-lavender-cookies",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-berry-chocolate-coconut-pudding",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 567,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "claw-game-cooker-premium-berry-chocolate-coconut-pudding",
+          "formula_variant": "premium",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 567,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "claw-game-cooker-coconut-cookie",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "claw-game-cooker-flower-bread",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "claw-game-cooker-roasted-waxing-moon-pepper",
+          "formula_variant": "seasonal",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-sea-salt-roasted-pumpkin",
+          "formula_variant": "seasonal",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-roasted-soybeans",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 1,
+          "workload": 108,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-maple-candy-roasted-potatoes",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-apple-candy",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-caramel-nut-chips",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-grape-candy",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "claw-game-cooker-maple-candy-star",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+          "source_section": "Complete recipe ledger; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/claw-game-cooker.md"
+      ],
+      "qualification": "Maximum Level 7 at RV19. Placement: one RV4, two RV11."
+    },
+    {
+      "facility_id": "simmering-pot",
+      "facility_name": "Simmering Pot",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Fire",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": [
+          {
+            "source_name": "AniimoTools — Simmering Pot",
+            "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+            "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+            "source_path": "docs/homeland/facilities/simmering-pot.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_support"
+          },
+          {
+            "source_name": "Aniimoplay — Simmering Pot",
+            "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+            "source_snapshot": "2026-10-31; build 1.1.3846247",
+            "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+            "source_path": "docs/homeland/facilities/simmering-pot.md",
+            "source_section": "Facility identity and upgrade table",
+            "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+            "relationship": "field_cross_check"
+          }
+        ]
+      },
+      "facility_level_count": 7,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 17,
+      "formula_requirements": [
+        {
+          "formula_id": "simmering-pot-plain-rice-porridge",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 1,
+          "workload": 108,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-ginseng-porridge",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-malt-sugar",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "simmering-pot-cocoa-spread",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 324,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "simmering-pot-golden-lantern-pumpkin-soup",
+          "formula_variant": "seasonal",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-rose-concentrate",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-rock-candy",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-strawberry-jam",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-maple-candy-apple-jam",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-chestnut-puree",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-grape-jam",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-maple-sugar-chunk",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-cranberry-jam",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 324,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-agave-syrup",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-potato-starch",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-sorghum-porridge",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "simmering-pot-orange-flower-syrup",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/simmering-pot.md",
+          "source_section": "Complete recipe ledger; reconciled with formula lifecycle audit",
+          "evidence_status": "source-transcribed; not live-client verified"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/simmering-pot.md"
+      ],
+      "qualification": "Maximum Level 7 at RV21. Placement: one RV5, two RV12."
+    },
+    {
+      "facility_id": "bouncy-brew-keg",
+      "facility_name": "Bouncy Brew Keg",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Water",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 6,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 20,
+      "formula_requirements": [
+        {
+          "formula_id": "bouncy-brew-keg-toasted-rice-green-tea",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-coconut-cocoa",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-hot-cocoa",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new live-client test"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-wheat-tea",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-apple-juice",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-potato-kvass",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 270,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-strawberry-juice",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-sugarcane-juice",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-gleam-fruit-nectar",
+          "formula_variant": "seasonal",
+          "required_ability": "Water",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-ginseng-water",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-grape-juice",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-grape-lemon-drink",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-walnut-milk",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-coconut-cooler",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-cranberry-juice",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-agave-drink",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-orange-flower-dew",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-cocoa-sweet-cone",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 405,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-red-sorghum-rice-drink",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        },
+        {
+          "formula_id": "bouncy-brew-keg-sugar-core-sweet-cone",
+          "formula_variant": "standard",
+          "required_ability": "Water",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/bouncy-brew-keg.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; recommended Water level is not treated as a hard gate"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/bouncy-brew-keg.md"
+      ],
+      "qualification": "Placement extraction ambiguous: source shows an RV1 widget value despite RV6 unlock and a second placement at RV13; do not encode a definitive cap schedule."
+    },
+    {
+      "facility_id": "phonolfactory-table",
+      "facility_name": "Phonolfactory Table",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Perfumery",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 7,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 16,
+      "formula_requirements": [
+        {
+          "formula_id": "phonolfactory-table-soap",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+        },
+        {
+          "formula_id": "phonolfactory-table-premium-soap",
+          "formula_variant": "premium",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+        },
+        {
+          "formula_id": "phonolfactory-table-lotion",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+        },
+        {
+          "formula_id": "phonolfactory-table-coconut-milk-lotion",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+        },
+        {
+          "formula_id": "phonolfactory-table-gold-dust-sachet",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+        },
+        {
+          "formula_id": "phonolfactory-table-orange-flower-skin-balm",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; source page reports AniimoTools in-game check 2026-11-27 and AniimoPlay cross-check"
+        },
+        {
+          "formula_id": "phonolfactory-table-herbal-ginseng-aroma",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-bamboo-joss-stick",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-rose-incense",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-cherry-incense",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-lavender-incense",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-lemon-incense",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-advanced-lemon-incense",
+          "formula_variant": "advanced",
+          "required_ability": "Perfumery",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-mixed-perfume",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-orange-flower-incense",
+          "formula_variant": "standard",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "phonolfactory-table-premium-mixed-perfume",
+          "formula_variant": "premium",
+          "required_ability": "Perfumery",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/phonolfactory-table.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/phonolfactory-table.md"
+      ],
+      "qualification": "Placement: one RV6, two RV13. Individual recipes require Perfumery Lv2–3."
+    },
+    {
+      "facility_id": "woodworking-bench",
+      "facility_name": "Woodworking Bench",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Artisanship",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 4,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 4,
+      "formula_requirements": [
+        {
+          "formula_id": "woodworking-bench-rough-lumber",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 34,
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        },
+        {
+          "formula_id": "woodworking-bench-standard-planks",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 2,
+          "workload": 34,
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        },
+        {
+          "formula_id": "woodworking-bench-laminated-beams",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 41,
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        },
+        {
+          "formula_id": "woodworking-bench-densified-timber-component",
+          "formula_variant": "standard",
+          "required_ability": "Artisanship",
+          "required_ability_level": 3,
+          "workload": 41,
+          "source_path": "docs/homeland/facilities/woodworking-bench.md",
+          "source_section": "Complete recipe catalogue; source-reconciled 2026-12-02",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/woodworking-bench.md"
+      ],
+      "qualification": "Four levels at RV6/10/14/18; E-mode from RV12. Power draws and placement cap are not stated in the facility identity summary."
+    },
+    {
+      "facility_id": "chimney-kiln",
+      "facility_name": "Chimney Kiln",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Fire",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 4,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 4,
+      "formula_requirements": [
+        {
+          "formula_id": "chimney-kiln-coarse-sifted-ore",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 34,
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        },
+        {
+          "formula_id": "chimney-kiln-sintered-ore-brick",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 34,
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        },
+        {
+          "formula_id": "chimney-kiln-refined-ore",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 41,
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        },
+        {
+          "formula_id": "chimney-kiln-microcrystalline-ore-plate",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 41,
+          "source_path": "docs/homeland/facilities/chimney-kiln.md",
+          "source_section": "Complete recipe catalogue; 2026-12-02 errata",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27; not independently live-verified"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/chimney-kiln.md"
+      ],
+      "qualification": "Four levels at RV6/10/14/18; E-mode from RV12. Power draws and placement cap not stated in facility identity summary."
+    },
+    {
+      "facility_id": "joy-wheel-loom",
+      "facility_name": "Joy Wheel Loom",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Wind",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 5,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 7,
+      "formula_requirements": [
+        {
+          "formula_id": "joy-wheel-loom-cotton-thread",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "joy-wheel-loom-cotton-fabric",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "joy-wheel-loom-woolen-yarn",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "joy-wheel-loom-wool-fabric",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "joy-wheel-loom-palm-rope",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 81,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "joy-wheel-loom-dyed-cotton-fabric",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "joy-wheel-loom-sisal-plush-mat",
+          "formula_variant": "standard",
+          "required_ability": "Wind",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/joy-wheel-loom.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/joy-wheel-loom.md"
+      ],
+      "qualification": "Placement: one RV7, two RV14. Footprint, Habitability and per-level power draw not listed in current source record."
+    },
+    {
+      "facility_id": "blazing-stove",
+      "facility_name": "Blazing Stove",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Fire",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 6,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 21,
+      "formula_requirements": [
+        {
+          "formula_id": "blazing-stove-cherry-blossom-rice-ball",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-soy-sauce-fried-rice",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-magic-pumpkin-cake",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-soy-sauce-tofu",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-strawberry-cream-puff",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-ginseng-chestnut-cake",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "blazing-stove-walnut-cake",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "blazing-stove-steamed-vermicelli-roll",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "blazing-stove-creamy-potato-soup",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-premium-potato-soup",
+          "formula_variant": "premium",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-honey-glazed-pumpkin-cup",
+          "formula_variant": "seasonal",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 338,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-sugar-roasted-chestnuts",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-tanghulu",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-jello",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-premium-jello",
+          "formula_variant": "premium",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-rich-grape-compote",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-strawberry-candy",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 324,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-cranberry-chocolate",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 405,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-cranberry-soft-cake",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-orange-flower-rice-drink",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        },
+        {
+          "formula_id": "blazing-stove-shredded-coconut-cake",
+          "formula_variant": "standard",
+          "required_ability": "Fire",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/blazing-stove.md",
+          "source_section": "Complete current recipe catalogue; source reconciliation",
+          "evidence_status": "source-transcribed; not live-client verified"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/blazing-stove.md"
+      ],
+      "qualification": "Placement: one RV8, two RV15. Current source reports 21 formulas; two Harvest Moon entries archived."
+    },
+    {
+      "facility_id": "pickling-jar",
+      "facility_name": "Pickling Jar",
+      "facility_class": "Materials Processing",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Dark",
+            "minimum_level": null
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 6,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 12,
+      "formula_requirements": [
+        {
+          "formula_id": "pickling-jar-sweet-rice-drink",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 270,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-premium-sweet-rice-wine",
+          "formula_variant": "premium",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 270,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-rice-vinegar",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-salted-cherry-blossom",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-soy-sauce",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 135,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-candied-lanternfruit",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 203,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-cider-vinegar",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 2,
+          "workload": 68,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-salted-lemon",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-premium-salted-lemon",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-candied-strawberries",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-candied-orange-flower",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 243,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        },
+        {
+          "formula_id": "pickling-jar-sorghum-fermented-mash",
+          "formula_variant": "standard",
+          "required_ability": "Dark",
+          "required_ability_level": 3,
+          "workload": 162,
+          "source_path": "docs/homeland/facilities/pickling-jar.md",
+          "source_section": null,
+          "evidence_status": "source-transcribed from AniimoTools in-game-checked facility recipe ledger; no new gameplay test"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/pickling-jar.md"
+      ],
+      "qualification": "Placement: one RV8, two RV15. Candied Lanternfruit tier conflict retained; provisional Level 2/RV10."
+    },
+    {
+      "facility_id": "aniipod-maker",
+      "facility_name": "Aniipod Maker",
+      "facility_class": "Item Production",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Lightning",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 3,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 3,
+      "formula_requirements": [
+        {
+          "formula_id": "aniipod-maker-aniipod",
+          "formula_variant": "standard",
+          "required_ability": "Lightning",
+          "required_ability_level": 1,
+          "workload": 1800,
+          "source_path": "docs/homeland/facilities/aniipod-maker.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+        },
+        {
+          "formula_id": "aniipod-maker-aniipod-pro",
+          "formula_variant": "standard",
+          "required_ability": "Lightning",
+          "required_ability_level": 2,
+          "workload": 2250,
+          "source_path": "docs/homeland/facilities/aniipod-maker.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+        },
+        {
+          "formula_id": "aniipod-maker-aniipod-mega",
+          "formula_variant": "standard",
+          "required_ability": "Lightning",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/aniipod-maker.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/aniipod-maker.md"
+      ],
+      "qualification": "One placement from RV3. No matching personality bonus listed. Products are capture items, not sale-chain outputs."
+    },
+    {
+      "facility_id": "dance-pad-polisher",
+      "facility_name": "Dance Pad Polisher",
+      "facility_class": "Item Production",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Lightning",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 3,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 3,
+      "formula_requirements": [
+        {
+          "formula_id": "dance-pad-polisher-growth-bud",
+          "formula_variant": "standard",
+          "required_ability": "Lightning",
+          "required_ability_level": 1,
+          "workload": 1200,
+          "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+          "source_section": "Complete recipe catalogue and EXP output",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+        },
+        {
+          "formula_id": "dance-pad-polisher-growth-flower",
+          "formula_variant": "standard",
+          "required_ability": "Lightning",
+          "required_ability_level": 2,
+          "workload": 3000,
+          "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+          "source_section": "Complete recipe catalogue and EXP output",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+        },
+        {
+          "formula_id": "dance-pad-polisher-growth-fruit",
+          "formula_variant": "standard",
+          "required_ability": "Lightning",
+          "required_ability_level": 3,
+          "workload": 5400,
+          "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
+          "source_section": "Complete recipe catalogue and EXP output",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-19"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/dance-pad-polisher.md"
+      ],
+      "qualification": "One placement from RV2. Footprint and Habitability are older data-file values; later in-game-checked table omits them."
+    },
+    {
+      "facility_id": "crackle-generator",
+      "facility_name": "Crackle Generator",
+      "facility_class": "Auxiliary Facilities",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Lightning",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 5,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/crackle-generator.md"
+      ],
+      "qualification": "Power Module Lv1 unlocks at RV12. One generator at RV12, two RV15, three RV18. Footprint/Habitability are older furniture data, not current in-game-checked values. Full output requires Lightning Lv1, Lv2, then Lv3 for levels 3–5."
+    },
+    {
+      "facility_id": "crackle-power-pole",
+      "facility_name": "Crackle Power Pole",
+      "facility_class": "Auxiliary Facilities",
+      "facility_staffing_requirement": {
+        "status": "not_applicable",
+        "requirements": [],
+        "source_refs": []
+      },
+      "facility_level_count": 1,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/crackle-power-pole.md"
+      ],
+      "qualification": "Power Module Lv1 at RV12; cap 6 at RV12, rising by six per Power Module level to 30 at RV20. Extends shared grid; no worker."
+    },
+    {
+      "facility_id": "heat-furnace",
+      "facility_name": "Heat Furnace",
+      "facility_class": "Auxiliary Facilities",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Fire",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 1,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/heat-furnace.md"
+      ],
+      "qualification": "One placement RV7, two RV12, three RV17. Fire Lv1 gives Warm +1; Fire Lv2 gives Scorching +2."
+    },
+    {
+      "facility_id": "cooling-unit",
+      "facility_name": "Cooling Unit",
+      "facility_class": "Auxiliary Facilities",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Ice",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 1,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/cooling-unit.md"
+      ],
+      "qualification": "One placement RV7, two RV13, three RV17. Ice Lv1 gives Cool -1; Ice Lv2 gives Freeze -2."
+    },
+    {
+      "facility_id": "sunlamp",
+      "facility_name": "Sunlamp",
+      "facility_class": "Auxiliary Facilities",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Light",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 1,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/sunlamp.md"
+      ],
+      "qualification": "One placement RV9, two RV13, three RV19. No power draw; Light effect exists only while a Light Aniimo works the lamp."
+    },
+    {
+      "facility_id": "tidewhisper-sandcastle",
+      "facility_name": "Tidewhisper Sandcastle",
+      "facility_class": "Materials Production / Leisure",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Leisure",
+            "minimum_level": 1
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 5,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 5,
+      "formula_requirements": [
+        {
+          "formula_id": "tidewhisper-sandcastle-sea-salt",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 1,
+          "workload": 1800,
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "tidewhisper-sandcastle-sea-salt-quick",
+          "formula_variant": "resource_detector",
+          "required_ability": "Leisure",
+          "required_ability_level": 2,
+          "workload": 2250,
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "tidewhisper-sandcastle-pearl",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "tidewhisper-sandcastle-pearl-quick",
+          "formula_variant": "resource_detector",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "tidewhisper-sandcastle-sweet-cone",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/tidewhisper-sandcastle.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/tidewhisper-sandcastle.md"
+      ],
+      "qualification": "Placement: one RV5, two RV14. Family restrictions are recipe-specific; Pearl needs Warm and Sweet Cone needs Freeze."
+    },
+    {
+      "facility_id": "nimbus-bed",
+      "facility_name": "Nimbus Bed",
+      "facility_class": "Materials Production / Leisure",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Leisure",
+            "minimum_level": 2
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 3,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 3,
+      "formula_requirements": [
+        {
+          "formula_id": "nimbus-bed-wool",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 2,
+          "workload": 2250,
+          "source_path": "docs/homeland/facilities/nimbus-bed.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "nimbus-bed-wool-quick",
+          "formula_variant": "resource_detector",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/nimbus-bed.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "nimbus-bed-petals",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/nimbus-bed.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/nimbus-bed.md"
+      ],
+      "qualification": "Placement: one RV10, two RV16. Family restrictions are recipe-specific."
+    },
+    {
+      "facility_id": "dewy-house",
+      "facility_name": "Dewy House",
+      "facility_class": "Materials Production / Leisure",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Leisure",
+            "minimum_level": 2
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 2,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 2,
+      "formula_requirements": [
+        {
+          "formula_id": "dewy-house-aromathyst",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 2,
+          "workload": 2250,
+          "source_path": "docs/homeland/facilities/dewy-house.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "dewy-house-aromathyst-quick",
+          "formula_variant": "resource_detector",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/dewy-house.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/dewy-house.md"
+      ],
+      "qualification": "Placement: one RV6, two RV17. Family restrictions are recipe-specific."
+    },
+    {
+      "facility_id": "starfall-hammock",
+      "facility_name": "Starfall Hammock",
+      "facility_class": "Materials Production / Leisure",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Leisure",
+            "minimum_level": 3
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 2,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 2,
+      "formula_requirements": [
+        {
+          "formula_id": "starfall-hammock-star",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/starfall-hammock.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "starfall-hammock-gold-speck-cap",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/starfall-hammock.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/starfall-hammock.md"
+      ],
+      "qualification": "Placement: one RV12, two RV18. Family and climate gates apply per output."
+    },
+    {
+      "facility_id": "floral-windmill",
+      "facility_name": "Floral Windmill",
+      "facility_class": "Materials Production / Leisure",
+      "facility_staffing_requirement": {
+        "status": "source_reported",
+        "requirements": [
+          {
+            "ability": "Leisure",
+            "minimum_level": 3
+          }
+        ],
+        "source_refs": []
+      },
+      "facility_level_count": 1,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 2,
+      "formula_requirements": [
+        {
+          "formula_id": "floral-windmill-scales",
+          "formula_variant": "standard",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/floral-windmill.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        },
+        {
+          "formula_id": "floral-windmill-scales-quick",
+          "formula_variant": "resource_detector",
+          "required_ability": "Leisure",
+          "required_ability_level": 3,
+          "workload": 2700,
+          "source_path": "docs/homeland/facilities/floral-windmill.md",
+          "source_section": "Complete recipe catalogue",
+          "evidence_status": "source-reconciled; AniimoTools in-game checked 2026-11-27"
+        }
+      ],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/floral-windmill.md"
+      ],
+      "qualification": "One placement from RV18. Family restriction and Light climate gate apply; no E-mode."
+    },
+    {
+      "facility_id": "hatchinator",
+      "facility_name": "Hatchinator",
+      "facility_class": "Aniimo Facilities",
+      "facility_staffing_requirement": {
+        "status": "not_applicable",
+        "requirements": [],
+        "source_refs": []
+      },
+      "facility_level_count": 1,
+      "facility_level_count_status": "source_reported",
+      "formula_requirement_count": 0,
+      "formula_requirements": [],
+      "source_facility_specification_paths": [
+        "docs/homeland/facilities/hatchinator.md"
+      ],
+      "qualification": "No worker, work ability, recipe or power. Home capacity one egg per device; Outpost Hatchinator has a separate three-slot configuration. Placement cap 1 at RV2, 4 at RV3, then +1 per RV through RV9 (10 total)."
+    }
+  ]
+}
