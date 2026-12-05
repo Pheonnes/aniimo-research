@@ -36,6 +36,8 @@ The Chimney Kiln's Coarse-Sifted Ore formula has workload 34 and requires Fire L
 
 So Fire Lv2 is 33.33% faster than Fire Lv1 for this Lv2 step (equivalently, the Lv1 worker takes 33.33% longer than the Lv2 baseline). Fire Lv3 completes the same workload in one-third of the matching-level time, and Fire Lv4 in one-quarter. These are relative comparisons; seconds require the facility-specific base rate.
 
+- This matrix covers the 198 formulas in the canonical processing/Leisure production graph. Resource producers (Farmland, Mine, Well and Woodland) use separate stage-specific models; see [Resource Production × Aniimo Work Suitability](../resources/resource-production-form-worker-suitability.md). Do not apply this matrix to their growth or extraction timers.
+
 ## Limits
 
 - The matrix reports relative work-rate percentages and relative time, not seconds or minutes.
