@@ -58,9 +58,9 @@ This improves traceability only; it does not independently verify the secondary-
 
 ### 4. Resource-facility field provenance
 
-Added field-specific source references for 30 populated specification fields across Farmland, Mine, Well and Woodland. References identify the supporting facility document, source URL, source snapshot, evidence class and verification status. The four placement-cap schedules retain 11 cross-source references, including documented Aniiland/Aniimo Database or AniimoTools cross-checks.
+Added field-specific source references for 87 populated specification fields across nine facility families: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker and Simmering Pot. The 186 source links identify supporting facility documents, source URLs, source snapshots, evidence classes and verification statuses. The four resource-facility placement schedules retain 11 cross-source references, including documented Aniiland/Aniimo Database or AniimoTools cross-checks.
 
-The schema supports field-level source references, and CI checks that every source-reported field in these four facility records has a complete reference to a declared source path. This covers four of the 29 facility families; the other 25 remain pending. The references preserve source-reported status and do not imply live-client verification.
+The schema supports field-level source references, and CI checks that every source-reported field in these four facility records has a complete reference to a declared source path. This covers nine of the 29 facility families; the other 20 remain pending. The references preserve source-reported status and do not imply live-client verification.
 
 ### 5. Platform-neutral consumer metadata
 
@@ -94,7 +94,7 @@ A dedicated schema requires the stable ID and source reference. CI validates eac
 
 ### 9. Automated validation
 
-Latest successful run: [GitHub Actions 47453395604](https://github.com/Pheonnes/aniimo-research/actions/runs/47453395604).
+Latest successful run: [GitHub Actions 47453598106](https://github.com/Pheonnes/aniimo-research/actions/runs/47453598106).
 
 | Validation | Result |
 |---|---:|
