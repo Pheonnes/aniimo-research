@@ -88,7 +88,7 @@ A species or form record is not complete until its source-native ID, parent rela
 
 ## Canonical structured data — 2026-12-03
 
-The 225-row source-defined multi-form subset has been normalized into [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json). It contains 225 unique parent/form keys across 74 species; 36 rows currently retain unknown element values in the structured dataset. All rows remain secondary-source transcriptions pending official Wiki/current-client validation. See [structured-data README](../../../data/aniimo/README.md) and [form-record schema](../../../data/aniimo/schemas/form-record.schema.json).
+The 225-row source-defined multi-form subset has been normalized into [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json). It contains 225 unique parent/form keys across 74 species; all 225 structured rows now have element values after a 36-row reconciliation from the corrected batch tables. These remain secondary-source transcriptions pending official Wiki/current-client validation. See [structured-data README](../../../data/aniimo/README.md) and [form-record schema](../../../data/aniimo/schemas/form-record.schema.json).
 
 
 ## Official index and source-census reconciliation checkpoint — 2026-12-03
