@@ -67,6 +67,9 @@ jobs:
               raise SystemExit(1)
           PY
 
+      - name: Check repository-local references
+        run: python scripts/validate_repository_references.py
+
       - name: Check Python scripts
         run: |
           if [ -d scripts ]; then
