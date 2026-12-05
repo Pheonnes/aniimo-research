@@ -8,6 +8,7 @@ A question-first entry point for the Homeland knowledge base. This page is delib
 |---|---|
 | Which Aniimo forms can staff each facility or meet each formula work level? | [Aniimo form × facility suitability index](facilities/aniimo-form-facility-work-suitability-index.md) |
 | Which exact Aniimo families can staff Leisure outputs, and what other gates apply? | [Leisure formula operational suitability](facilities/leisure-formula-operational-suitability.md) |
+| Which facility personalities grant the work-efficiency bonus? | [Facility personality efficiency mapping](facilities/facility-personality-efficiency-mapping.md) |
 | Which facilities exist and where is their documentation? | [Facility catalogue](facilities/README.md) |
 | What are a facility's RV unlock, levels, slots, power, storage and placement cap? | [Facility specifications](facilities/specifications.md) |
 | What can a facility produce? | [Production catalogue index](catalogue-index.md) |
