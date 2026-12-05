@@ -75,9 +75,11 @@ A species or form record is not complete until its source-native ID, parent rela
 
 - [Detailed Multi-Form Records — Batch 17](detailed-multi-form-records-batch-17.md) — 8 individual form rows for Popota, Pouchwisp, Reefish and Royalby; cumulative detailed progress 213/225 rows across 68/74 species. Records Reefish's 83/98 navigation anomaly and Whisperwake identifiers.
 
-- [Detailed Multi-Form Records — Batch 18](detailed-multi-form-records-batch-18.md) — 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite; completes transcription at 225/225 rows across 74/74 species. Final subset transcription now awaits row-level audit and cross-source reconciliation.
+- [Detailed Multi-Form Records — Batch 18](detailed-multi-form-records-batch-18.md) — 12 individual form rows for Scrubbit, Sparkelf, Sugartini, Susuta, Tuckin and Whirlbite; completes transcription at 225/225 rows across 74/74 species. Census identity/count join passed; cross-source reconciliation and factual field verification remain open.
 
 - [Detailed Multi-Form Catalogue Audit — 2026-12-02](detailed-multi-form-catalogue-audit-2026-12-02.md) — 225/225 rows joined to all 74 census species; zero duplicate parent/form keys, zero missing/extra species and zero per-species count mismatches. Cross-source reconciliation remains open.
+
+- [Unresolved Form Catalogue Conflicts & Reconciliation Register](unresolved-form-catalogue-conflicts.md) — consolidated register of the 277/265/261 count differences, Prismana and Umbrabow scope, tracker gaps, taxonomy aliases, source IDs and navigation anomalies.
 
 - [Form Source Snapshot & Count Matrix](form-source-snapshot-matrix.md) — dated comparison of AniimoVerse 225/277, AniimoPlay 265, AniimoWiki 206/224, CozyGameGuides 252, AniimoGG 130, AniimoGame.wiki 223 and Aniimo FR's 53 regional-form species; raw totals are not directly comparable.
 
@@ -86,7 +88,7 @@ A species or form record is not complete until its source-native ID, parent rela
 
 ## Canonical structured data — 2026-12-03
 
-The 225-row source-defined multi-form subset has been normalized into [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json). It contains 225 unique parent/form keys across 74 species; 36 rows retain unknown elements because the source tables omit them. All rows remain secondary-source transcriptions pending official Wiki/current-client validation. See [structured-data README](../../../data/aniimo/README.md) and [form-record schema](../../../data/aniimo/schemas/form-record.schema.json).
+The 225-row source-defined multi-form subset has been normalized into [data/aniimo/forms/multi-form-catalogue-225.json](../../../data/aniimo/forms/multi-form-catalogue-225.json). It contains 225 unique parent/form keys across 74 species; 36 rows currently retain unknown element values in the structured dataset. All rows remain secondary-source transcriptions pending official Wiki/current-client validation. See [structured-data README](../../../data/aniimo/README.md) and [form-record schema](../../../data/aniimo/schemas/form-record.schema.json).
 
 
 ## Official index and source-census reconciliation checkpoint — 2026-12-03
