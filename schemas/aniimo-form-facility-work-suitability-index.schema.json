@@ -59,7 +59,8 @@
           "staffing_ability_groups",
           "formula_count",
           "formula_suitability",
-          "source_facility_specification_paths"
+          "source_facility_specification_paths",
+          "personality_efficiency"
         ],
         "properties": {
           "facility_id": {
@@ -85,6 +86,62 @@
           },
           "source_facility_specification_paths": {
             "type": "array"
+          },
+          "personality_efficiency": {
+            "type": "object",
+            "required": [
+              "status",
+              "letter",
+              "personality",
+              "bonus_percent",
+              "bonus_type",
+              "eligibility_effect"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "SOURCE_REPORTED",
+                  "NO_BONUS_DOCUMENTED"
+                ]
+              },
+              "letter": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "enum": [
+                  "E",
+                  "I",
+                  "S",
+                  "N",
+                  "T",
+                  "F",
+                  "J",
+                  "P",
+                  null
+                ]
+              },
+              "personality": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "bonus_percent": {
+                "type": "number",
+                "minimum": 0
+              },
+              "bonus_type": {
+                "enum": [
+                  "WORK_EFFICIENCY",
+                  "NONE_DOCUMENTED"
+                ]
+              },
+              "eligibility_effect": {
+                "const": "NONE"
+              }
+            },
+            "additionalProperties": false
           }
         }
       }
