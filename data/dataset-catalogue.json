@@ -786,13 +786,13 @@
       "schema_path": "schemas/homeland-work-ability-aniimo-form-identity-crosswalk.schema.json",
       "schema_validation_mode": "document",
       "schema_validation_status": "passed_github_actions_2026-12-04",
-      "provenance_status": "derived from two declared source datasets; field-level provenance inherits source records and match_rule",
+      "provenance_status": "Derived from the 585-row consolidated assignment capture and 225-form catalogue; each work assignment retains its exact category source path, source record ID, row index, source URL, capture date, and extraction run ID. Form identity match rule remains explicit; candidate matches are not independently verified.",
       "downstream_consumers": [
         "Worker eligibility lookup",
         "Aniimo encyclopedia identity joins",
         "Cross-domain identity and eligibility search"
       ],
-      "notes": "Maps 261 unique species/form profiles to the 225-form Aniimo catalogue and to all 585 consolidated work-ability assignment IDs: 57 exact form matches, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Candidate form matches remain unverified.",
+      "notes": "Maps 261 unique species/form profiles to the 225-form Aniimo catalogue and preserves all 585 individual Homeland work assignments as ability + level pairs with exact source-row references. Identity mapping: 57 exact matches, 150 suffix-normalized candidates, 54 unmatched, 0 ambiguous. Candidate form matches remain unverified. The abilities and levels are linked per assignment; they must not be cross-joined as independent arrays.",
       "provenance_granularity": "derived_relationships_with_source_lineage",
       "provenance_audit_status": "source_lineage_declared_audit_pending",
       "consumer_mapping_status": "declared"
