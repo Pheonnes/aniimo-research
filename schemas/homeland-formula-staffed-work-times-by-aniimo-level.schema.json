@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Formula Staffed Work Times by Aniimo Level",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "method",
+    "excluded_formulas",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-formula-staffed-work-times-by-aniimo-level"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "method": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "excluded_formulas": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 197,
+      "maxItems": 197,
+      "items": {
+        "type": "object",
+        "required": [
+          "formula_id",
+          "facility_id",
+          "required_ability",
+          "required_ability_level",
+          "workload",
+          "rate_model",
+          "matching_level_work_time_seconds",
+          "scenarios",
+          "source_formula",
+          "source_rate_table"
+        ],
+        "properties": {
+          "formula_id": {
+            "type": "string"
+          },
+          "facility_id": {
+            "type": "string"
+          },
+          "required_ability": {
+            "type": "string"
+          },
+          "required_ability_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "workload": {
+            "type": "number"
+          },
+          "rate_model": {
+            "enum": [
+              "processing",
+              "lightning_processing",
+              "field_leisure_items_generator"
+            ]
+          },
+          "matching_level_work_time_seconds": {
+            "type": "number"
+          },
+          "scenarios": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "object"
+            }
+          },
+          "source_formula": {
+            "type": "object"
+          },
+          "source_rate_table": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}
