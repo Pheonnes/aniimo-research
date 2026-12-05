@@ -88,7 +88,7 @@
   "summary": {
     "formula_count": 198,
     "worker_level_scenarios": 792,
-    "processing_formula_count": 184,
+    "processing_formula_count": 177,
     "leisure_formula_count": 14,
     "ability_labels": [
       "Artisanship",
@@ -103,7 +103,8 @@
     "absolute_elapsed_times_calculated": false,
     "calculated_formulas": 197,
     "unresolved_station_ability_rate_mismatches": 1,
-    "calculated_worker_level_scenarios": 788
+    "calculated_worker_level_scenarios": 788,
+    "lightning_processing_formula_count": 6
   },
   "method": [
     "Select processing efficiency for all non-Leisure formula work and field_leisure_items_generator for Leisure formulas.",
