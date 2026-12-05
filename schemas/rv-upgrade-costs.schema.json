@@ -206,12 +206,8 @@
               "required": [
                 "source_name",
                 "source_url",
-                "source_record_locator",
-                "source_record_id",
-                "captured_at",
-                "evidence_class",
-                "verification_status",
-                "relationship"
+                "relationship",
+                "verification_status"
               ],
               "properties": {
                 "source_name": {
@@ -222,25 +218,7 @@
                   "type": "string",
                   "format": "uri"
                 },
-                "source_page_updated": {
-                  "type": "string"
-                },
-                "stated_build": {
-                  "type": "string"
-                },
-                "source_record_locator": {
-                  "type": "string",
-                  "minLength": 1
-                },
-                "source_record_id": {
-                  "type": "string",
-                  "minLength": 1
-                },
-                "captured_at": {
-                  "type": "string",
-                  "minLength": 1
-                },
-                "evidence_class": {
+                "relationship": {
                   "type": "string",
                   "minLength": 1
                 },
@@ -248,9 +226,8 @@
                   "type": "string",
                   "minLength": 1
                 },
-                "relationship": {
-                  "type": "string",
-                  "minLength": 1
+                "note": {
+                  "type": "string"
                 }
               },
               "additionalProperties": true
