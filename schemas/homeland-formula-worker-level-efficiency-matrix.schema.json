@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Formula Worker Level Efficiency Matrix",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "method",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-formula-worker-level-efficiency-matrix"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "method": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 198,
+      "maxItems": 198,
+      "items": {
+        "type": "object",
+        "required": [
+          "formula_id",
+          "facility_id",
+          "required_ability",
+          "required_ability_level",
+          "workload",
+          "rate_model",
+          "scenarios",
+          "source_formula",
+          "source_efficiency_model"
+        ],
+        "properties": {
+          "formula_id": {
+            "type": "string"
+          },
+          "facility_id": {
+            "type": "string"
+          },
+          "required_ability": {
+            "type": "string"
+          },
+          "required_ability_level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "workload": {
+            "type": "number"
+          },
+          "rate_model": {
+            "enum": [
+              "processing",
+              "field_leisure_items_generator"
+            ]
+          },
+          "scenarios": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "object"
+            }
+          },
+          "source_formula": {
+            "type": "object"
+          },
+          "source_efficiency_model": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}
