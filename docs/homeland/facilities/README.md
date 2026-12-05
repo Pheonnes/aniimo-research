@@ -76,3 +76,5 @@ The wider source index lists 29 facilities across materials production, processi
 
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
+
+- [Leisure formula × Aniimo operational suitability](leisure-formula-operational-suitability.md) — 225 forms × 14 Leisure formula IDs, including family, ability level, personality, environment and Resource Detector gates.
