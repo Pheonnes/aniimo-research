@@ -1163,11 +1163,75 @@
       "specification": {
         "rv_unlock": {
           "value": 2,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_count": {
           "value": 7,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": [
@@ -1179,7 +1243,39 @@
             18,
             21
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "work_abilities": {
           "value": [
@@ -1188,29 +1284,189 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Tenacious",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
             "fixed": 20,
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -1222,7 +1478,39 @@
             90,
             105
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -1234,11 +1522,75 @@
         },
         "footprint": {
           "value": "5.5×5.5",
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "habitability": {
           "value": 10,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "placement_cap_schedule": {
           "value": [
@@ -1251,7 +1603,39 @@
               "total_cap": 2
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Carousel Mill",
+              "source_url": "https://aniimoguide.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Carousel Mill",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/carousel-mill/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Carousel Mill",
+              "source_url": "https://aniimoplay.com/homeland/facilities/carousel-mill",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/carousel-mill/upgrades.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -1269,11 +1653,75 @@
       "specification": {
         "rv_unlock": {
           "value": 3,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_count": {
           "value": 9,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": [
@@ -1287,7 +1735,39 @@
             20,
             22
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "work_abilities": {
           "value": [
@@ -1296,29 +1776,189 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Judicious",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
             "fixed": 20,
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -1332,7 +1972,39 @@
             120,
             135
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -1344,11 +2016,75 @@
         },
         "footprint": {
           "value": "4×4",
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "habitability": {
           "value": 10,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "placement_cap_schedule": {
           "value": [
@@ -1361,7 +2097,39 @@
               "total_cap": 2
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "Aniimo Guide — Crafting Table",
+              "source_url": "https://aniimoguide.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoTools — Crafting Table",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/crafting-table/",
+              "source_snapshot": "Checked 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoPlay — Crafting Table",
+              "source_url": "https://aniimoplay.com/homeland/facilities/crafting-table",
+              "source_snapshot": "Build 1.1.3846247; checked 2026-10-31",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/crafting-table/upgrades.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -1379,11 +2147,55 @@
       "specification": {
         "rv_unlock": {
           "value": 4,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_count": {
           "value": 8,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": null,
@@ -1396,29 +2208,139 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Nimble",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
             "fixed": 20,
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -1431,7 +2353,29 @@
             105,
             120
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -1443,11 +2387,55 @@
         },
         "footprint": {
           "value": "2.5×2.5",
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "habitability": {
           "value": 10,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "placement_cap_schedule": {
           "value": [
@@ -1460,7 +2448,29 @@
               "total_cap": 2
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Jukebox Dryer",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/jukebox-dryer/",
+              "source_snapshot": "Page dated 2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "AniimoGuide — Jukebox Dryer",
+              "source_url": "https://aniimoguide.com/homeland/facilities/jukebox-dryer",
+              "source_snapshot": "Updated 2026-10-31; build 1.1.3846247 checked 2026-11-23",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/jukebox-dryer.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -1475,11 +2485,75 @@
       "specification": {
         "rv_unlock": {
           "value": 4,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_count": {
           "value": 7,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": null,
@@ -1492,29 +2566,189 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Practical",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
             "fixed": 20,
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -1526,7 +2760,39 @@
             90,
             105
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -1538,11 +2804,75 @@
         },
         "footprint": {
           "value": "3.5×3.5",
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "habitability": {
           "value": 10,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "placement_cap_schedule": {
           "value": [
@@ -1555,7 +2885,39 @@
               "total_cap": 2
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Claw Game Cooker",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/claw-game-cooker/",
+              "source_snapshot": "2026-11-28; says checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Claw Game Cooker",
+              "source_url": "https://aniimoplay.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            },
+            {
+              "source_name": "AniimoGuide — Claw Game Cooker",
+              "source_url": "https://aniimoguide.com/homeland/facilities/claw-game-cooker",
+              "source_snapshot": "Older data-file cross-check; date not stated",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/claw-game-cooker.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
@@ -1570,11 +2932,55 @@
       "specification": {
         "rv_unlock": {
           "value": 5,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_count": {
           "value": 7,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "level_rv_unlocks": {
           "value": null,
@@ -1587,29 +2993,139 @@
               "minimum_level": 1
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "personality_bonus": {
           "value": {
             "name": "Tenacious",
             "multiplier": 1.2
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "worker_slots": {
           "value": 1,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "storage_capacity": {
           "value": {
             "fixed": 20,
             "unit": "items"
           },
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_mode_unlock_rv": {
           "value": 12,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "electric_power_draw_by_level": {
           "value": [
@@ -1621,7 +3137,29 @@
             90,
             105
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Upgrade and power table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "power_output_by_level": {
           "value": null,
@@ -1633,11 +3171,55 @@
         },
         "footprint": {
           "value": "1.5×1.5",
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "habitability": {
           "value": 10,
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Facility identity and upgrade table",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         },
         "placement_cap_schedule": {
           "value": [
@@ -1650,7 +3232,29 @@
               "total_cap": 2
             }
           ],
-          "status": "source_reported"
+          "status": "source_reported",
+          "source_refs": [
+            {
+              "source_name": "AniimoTools — Simmering Pot",
+              "source_url": "https://aniimotools.dev/systems/homeland/stations/simmering-pot/",
+              "source_snapshot": "2026-11-28; checked in-game 2026-11-27",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_TRANSCRIPTION",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_REPORTED_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_support"
+            },
+            {
+              "source_name": "Aniimoplay — Simmering Pot",
+              "source_url": "https://aniimoplay.com/homeland/facilities/simmering-pot",
+              "source_snapshot": "2026-10-31; build 1.1.3846247",
+              "evidence_class": "COMMUNITY_MAINTAINED_SECONDARY_SOURCE_CROSS_CHECK",
+              "source_path": "docs/homeland/facilities/simmering-pot.md",
+              "source_section": "Placement cap by RV level",
+              "verification_status": "SOURCE_CROSS_CHECK_NOT_LIVE_CLIENT_VERIFIED",
+              "relationship": "field_cross_check"
+            }
+          ]
         }
       },
       "source_paths": [
