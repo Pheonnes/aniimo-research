@@ -187,8 +187,7 @@
                     "source_captured_at",
                     "source_identity_scope",
                     "source_run_id",
-                    "source_capture_method",
-                    "source_evidence_class"
+                    "source_capture_method"
                   ],
                   "properties": {
                     "source_dataset_path": {
