@@ -2,7 +2,11 @@
 
 **Parent:** Aniimo Encyclopedia → Species & Forms  
 **Status:** DOCUMENTATION IN PROGRESS  
-**Reviewed:** 2026-12-02
+**Reviewed:** 2026-12-04
+
+## Read this first
+
+The [Aniimo Identity & Capability Data Model](identity-domain-model.md) is the governing definition of source entries, families, forms, stages, mutable states and linked capabilities. This page specifies the form-record field contract; it does not define a second identity taxonomy.
 
 ## Identity model
 
@@ -24,6 +28,8 @@ Project family key, family display label, lineage members, stage order, branchin
 Do not assign family membership from visual similarity, name similarity or assumed evolution stage alone.
 
 ## Required form fields
+
+Keep source-native values and normalized values separately addressable. Each field should carry field-level provenance where sources can disagree; a record-level source URL alone is insufficient for mixed-source forms.
 
 Form key, parent family key, exact form label, form classification, region/environment, elements, stats, combat skills, traits/passive changes, Home Abilities and levels, mobility abilities, habitat/spawn conditions, acquisition method, availability window, source/build, last checked and confidence.
 
