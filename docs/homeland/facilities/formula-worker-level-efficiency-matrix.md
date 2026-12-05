@@ -23,6 +23,19 @@ Each formula has four scenarios, for worker ability levels 1–4. The source use
 
 This shows why work levels are not simple eligible/ineligible flags. An over-level worker can work faster than the matching-level baseline; an under-level worker may still contribute at a reduced rate in the source model.
 
+## Worked comparison: Fire on a Fire Lv2 recipe
+
+The Chimney Kiln's Coarse-Sifted Ore formula has workload 34 and requires Fire Lv2. The source processing matrix gives:
+
+| Worker | Rate vs matching baseline | Relative time |
+|---|---:|---:|
+| Fire Lv1 | 75% | 133.33% |
+| Fire Lv2 | 100% | 100% |
+| Fire Lv3 | 300% | 33.33% |
+| Fire Lv4 | 400% | 25% |
+
+So Fire Lv2 is 33.33% faster than Fire Lv1 for this Lv2 step (equivalently, the Lv1 worker takes 33.33% longer than the Lv2 baseline). Fire Lv3 completes the same workload in one-third of the matching-level time, and Fire Lv4 in one-quarter. These are relative comparisons; seconds require the facility-specific base rate.
+
 ## Limits
 
 - The matrix reports relative work-rate percentages and relative time, not seconds or minutes.
