@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Homeland Facility Personality Efficiency Mapping",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "summary",
+    "rules",
+    "facilities",
+    "unmapped_facility_policy"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "homeland-facility-personality-efficiency-mapping"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "facilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "facility_id",
+          "facility_name",
+          "personality_letter",
+          "personality_name",
+          "work_efficiency_bonus_percent",
+          "bonus_type",
+          "eligibility_effect",
+          "source_refs"
+        ],
+        "properties": {
+          "facility_id": {
+            "type": "string"
+          },
+          "facility_name": {
+            "type": "string"
+          },
+          "personality_letter": {
+            "enum": [
+              "E",
+              "I",
+              "S",
+              "N",
+              "T",
+              "F",
+              "J",
+              "P"
+            ]
+          },
+          "personality_name": {
+            "type": "string"
+          },
+          "work_efficiency_bonus_percent": {
+            "const": 20
+          },
+          "bonus_type": {
+            "const": "WORK_EFFICIENCY"
+          },
+          "eligibility_effect": {
+            "const": "NONE"
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_name",
+                "source_url",
+                "source_snapshot",
+                "evidence_class",
+                "claim"
+              ],
+              "properties": {
+                "source_name": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "source_snapshot": {
+                  "type": "string"
+                },
+                "evidence_class": {
+                  "type": "string"
+                },
+                "claim": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unmapped_facility_policy": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
