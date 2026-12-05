@@ -11,6 +11,7 @@ This reference keeps two separate layers of work requirements for every register
 - [JSON Schema](../../../schemas/homeland-facility-work-requirements.schema.json)
 - [Facility specification source layer](../../../data/homeland/facilities/facility-specifications.json)
 - [Canonical formula and dependency graph](../../../data/homeland/resources/canonical-items-and-dependency-edges.json)
+- [Aniimo form × facility suitability index](aniimo-form-facility-work-suitability-index.md)
 - [Aniimo form-level work suitability and levels](../../../data/homeland/work-abilities/aniimo-form-homeland-work-suitability.json)
 
 ## Interpretation rules
