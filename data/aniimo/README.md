@@ -2,6 +2,10 @@
 
 This directory contains the structured Aniimo identity and capability records. Use the [Aniimo Encyclopedia index](../../docs/aniimo/README.md) for research navigation, source comparisons and open questions. This page is the short route to canonical datasets.
 
+## Read this first
+
+The [Identity & Capability Data Model](../../docs/aniimo/identity-domain-model.md) defines entity boundaries and relationship rules. This README is a dataset directory, not an independent catalogue. Use the research documentation for interpretation and the JSON files below for structured records.
+
 ## Canonical lookup datasets
 
 | Domain | Dataset | What it represents |
@@ -17,6 +21,8 @@ This directory contains the structured Aniimo identity and capability records. U
 
 - `forms/` contains source-native form captures, the 18 detailed multi-form batches, Official Wiki detail records and cross-source audit batches.
 - `roster/` contains source-native roster/index captures and count reconciliations.
+- `schemas/` defines the validation contract for structured Aniimo records; schemas validate shape, not factual accuracy.
+- Crosswalks are derived relationship datasets. Follow their source IDs back to the underlying capture before treating a match as confirmed.
 - The [Species & Forms research page](../../docs/aniimo/species-forms/README.md) is the navigation point for detailed form batches, source comparisons and unresolved taxonomy.
 - The [Aniimo Encyclopedia index](../../docs/aniimo/README.md) routes to the wider identity, attributes, abilities, evolution and acquisition foundations.
 
