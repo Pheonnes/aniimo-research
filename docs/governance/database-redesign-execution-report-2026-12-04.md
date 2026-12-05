@@ -95,7 +95,7 @@ Latest successful run: [GitHub Actions 47452995174](https://github.com/Pheonnes/
 | Registered JSON datasets | 60 |
 | Schema mappings passed | 60/60 |
 | Cross-dataset integrity checks | 2,729 |
-| Provenance/source-lineage checks | 308 |
+| Provenance/source-lineage checks | 314 |
 | JSON parsing | Passed |
 | Python syntax | Passed |
 
