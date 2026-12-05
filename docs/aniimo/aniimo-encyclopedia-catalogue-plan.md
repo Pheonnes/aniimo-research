@@ -8,6 +8,8 @@
 
 ## Objective
 
+The [Aniimo Identity & Capability Data Model](identity-domain-model.md) is the governing entity and relationship contract for this plan. This plan tracks catalogue ingestion and reconciliation; it does not redefine those entities.
+
 Build canonical, source-aware Aniimo Encyclopedia catalogues that distinguish family identity, numbered roster entries, forms, evolution stages, mutable states, skills, learner associations, traits, attributes and acquisition records. No source counter is accepted as a universal total until its scope and row identities are reconciled.
 
 ## Canonical subpage structure
@@ -132,7 +134,7 @@ Use the project verification labels exactly: CONFIRMED, OFFICIALLY ANNOUNCED, CO
 - All conflicts and unknowns have explicit statuses and next evidence requirements.
 - Canonical catalogues have stable IDs and are read back after writes.
 
-## Current progress checkpoint — 2026-12-02
+## Current progress checkpoint — 2026-12-04
 
 | Catalogue / work unit | Source denominator | Ingested / completed | Status |
 |---|---:|---:|---|
@@ -151,7 +153,7 @@ The 124 source-entry transcription is available in [Aniilog Numbered-Entry Regis
 
 **Current state:** ANI-001 is active. The 124-entry source transcription is complete; 122 regular Aniimo have provisional family keys with unresolved lineage details retained. The 225/225 form rows across the 74-species multi-form subset are transcribed, but this is not the complete 277-form universe. The 355 skill and 72 trait source-list definitions are ingested into structured datasets; full mechanics, learner associations, trait associations and source-scope reconciliation remain open.
 
-**Detailed subset progress:** 225/225 individual form rows across 74/74 species; [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) and [Batch 07](species-forms/detailed-multi-form-records-batch-07.md) and [Batch 08](species-forms/detailed-multi-form-records-batch-08.md) and [Batch 09](species-forms/detailed-multi-form-records-batch-09.md) and [Batch 10](species-forms/detailed-multi-form-records-batch-10.md) and [Batch 11](species-forms/detailed-multi-form-records-batch-11.md) and [Batch 12](species-forms/detailed-multi-form-records-batch-12.md) and [Batch 13](species-forms/detailed-multi-form-records-batch-13.md) and [Batch 14](species-forms/detailed-multi-form-records-batch-14.md) and [Batch 15](species-forms/detailed-multi-form-records-batch-15.md) and [Batch 16](species-forms/detailed-multi-form-records-batch-16.md) and [Batch 17](species-forms/detailed-multi-form-records-batch-17.md) and [Batch 18](species-forms/detailed-multi-form-records-batch-18.md) are now indexed.
+**Detailed subset progress:** 225/225 individual form rows across 74/74 multi-form species (subset coverage only; not equivalent to the 277-form AniimoVerse headline); [Batch 04](species-forms/detailed-multi-form-records-batch-04.md), [Batch 05](species-forms/detailed-multi-form-records-batch-05.md) and [Batch 06](species-forms/detailed-multi-form-records-batch-06.md) and [Batch 07](species-forms/detailed-multi-form-records-batch-07.md) and [Batch 08](species-forms/detailed-multi-form-records-batch-08.md) and [Batch 09](species-forms/detailed-multi-form-records-batch-09.md) and [Batch 10](species-forms/detailed-multi-form-records-batch-10.md) and [Batch 11](species-forms/detailed-multi-form-records-batch-11.md) and [Batch 12](species-forms/detailed-multi-form-records-batch-12.md) and [Batch 13](species-forms/detailed-multi-form-records-batch-13.md) and [Batch 14](species-forms/detailed-multi-form-records-batch-14.md) and [Batch 15](species-forms/detailed-multi-form-records-batch-15.md) and [Batch 16](species-forms/detailed-multi-form-records-batch-16.md) and [Batch 17](species-forms/detailed-multi-form-records-batch-17.md) and [Batch 18](species-forms/detailed-multi-form-records-batch-18.md) are now indexed.
 
 
 ## Evolutionary family crosswalk checkpoint — 2026-12-02
