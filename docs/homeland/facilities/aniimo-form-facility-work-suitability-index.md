@@ -5,6 +5,7 @@ This facility-centric index maps captured Aniimo work abilities and levels to al
 - [Structured facility suitability index](../../../data/homeland/facilities/aniimo-form-facility-work-suitability-index.json)
 - [Source Aniimo work assignments](../../../data/homeland/work-abilities/aniimo-form-homeland-work-suitability.json)
 - [Facility and formula requirements](../../../data/homeland/facilities/facility-work-requirements.json)
+- [Calculated staffed work times by worker level](formula-staffed-work-times-by-aniimo-level.md)
 - [Formula worker-level efficiency matrix](../../../data/homeland/facilities/formula-worker-level-efficiency-matrix.json)
 
 ## Coverage
