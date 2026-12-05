@@ -76,7 +76,8 @@
             "enum": [
               "processing",
               "field_leisure_items_generator",
-              "lightning_processing"
+              "lightning_processing",
+              "station_rate_ability_mismatch"
             ]
           },
           "scenarios": {
