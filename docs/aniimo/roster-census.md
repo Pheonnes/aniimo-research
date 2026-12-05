@@ -1,9 +1,13 @@
 # Aniimo Roster Census & Dataset Reconciliation
 
-**Current review:** 2026-12-02  
+**Current review:** 2026-12-04  
 **Status:** DOCUMENTATION IN PROGRESS — source scopes recorded; row-level identity reconciliation incomplete.  
 **Parent:** Aniimo Encyclopedia → Species & Forms  
 **Active objective:** [ANI-001 catalogue plan](aniimo-encyclopedia-catalogue-plan.md)
+
+## Read this first
+
+Use the [Aniimo Identity & Capability Data Model](identity-domain-model.md) for entity and key definitions. This document compares source scopes and counts; it is not the canonical roster itself. Source-native rows live in the structured roster captures, and family/form links remain in the reconciliation layer until reviewed.
 
 ## Current interpretation
 
@@ -79,9 +83,9 @@ The 124-entry AniimoVerse source transcription is in [Aniilog Numbered-Entry Reg
 - Build the evolutionary family/lineage crosswalk; determine which source entries are stages of the same lineage.
 - Match all 277 AniimoVerse form records against Aniimo Play's 141 alternate records and the historical 252/235 scopes.
 - Classify released, regional, Prismana, special/combat/boss, mutable state, unreleased portrait-only and historical records.
-- Capture all 355 skill definitions and separate their learner associations and variants.
+- The 355 skill definitions and 72 trait definitions have been transcribed into structured source-list datasets; remaining work is to complete descriptions/mechanics and build evidence-backed form-to-skill and form-to-trait associations.
 - Determine the 605 Aniilog counter's meaning from a documented schema or row-level export.
-- Reconcile trait definitions and per-form trait associations.
+- Reconcile trait classifications and per-form trait associations; the 72 source-list definitions are already transcribed.
 - Verify current availability and patch-sensitive values in the current client.
 
 ## Sources
