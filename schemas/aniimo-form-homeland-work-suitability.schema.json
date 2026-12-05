@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pheonnes/aniimo-research/blob/main/schemas/aniimo-form-homeland-work-suitability.schema.json",
+  "title": "Aniimo Form Homeland Work Suitability",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "rules",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "aniimo-form-homeland-work-suitability"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_datasets": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "form_records",
+        "matched_work_profiles",
+        "forms_without_matched_work_profile",
+        "linked_work_assignments",
+        "identity_match_status_counts"
+      ],
+      "properties": {
+        "form_records": {
+          "type": "integer"
+        },
+        "matched_work_profiles": {
+          "type": "integer"
+        },
+        "forms_without_matched_work_profile": {
+          "type": "integer"
+        },
+        "linked_work_assignments": {
+          "type": "integer"
+        },
+        "identity_match_status_counts": {
+          "type": "object",
+          "required": [
+            "exact_match",
+            "suffix_normalized_match"
+          ],
+          "properties": {
+            "exact_match": {
+              "type": "integer"
+            },
+            "suffix_normalized_match": {
+              "type": "integer"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "form_id",
+          "parent_aniimo",
+          "form_name",
+          "source_form_url",
+          "work_profile_status",
+          "work_profile_match_status",
+          "work_profile_source_species",
+          "work_profile_source_form",
+          "work_assignments"
+        ],
+        "properties": {
+          "form_id": {
+            "type": "string"
+          },
+          "parent_aniimo": {
+            "type": "string"
+          },
+          "form_name": {
+            "type": "string"
+          },
+          "source_form_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "work_profile_status": {
+            "enum": [
+              "MATCHED_WORK_PROFILE",
+              "NO_MATCHED_WORK_PROFILE"
+            ]
+          },
+          "work_profile_match_status": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "exact_match",
+              "suffix_normalized_match",
+              null
+            ]
+          },
+          "work_profile_source_species": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "work_profile_source_form": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "work_assignments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "assignment_id",
+                "ability",
+                "level",
+                "source_ref"
+              ],
+              "properties": {
+                "assignment_id": {
+                  "type": "string"
+                },
+                "ability": {
+                  "type": "string"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "source_ref": {
+                  "type": "object",
+                  "required": [
+                    "source_dataset_path",
+                    "source_record_id",
+                    "source_collection",
+                    "source_row_index",
+                    "source_url",
+                    "source_site",
+                    "source_captured_at",
+                    "source_identity_scope",
+                    "source_run_id",
+                    "source_capture_method",
+                    "source_evidence_class"
+                  ],
+                  "properties": {
+                    "source_dataset_path": {
+                      "type": "string"
+                    },
+                    "source_record_id": {
+                      "type": "string"
+                    },
+                    "source_collection": {
+                      "type": "string"
+                    },
+                    "source_row_index": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "source_url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "source_site": {
+                      "type": "string"
+                    },
+                    "source_captured_at": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "source_identity_scope": {
+                      "type": "string"
+                    },
+                    "source_run_id": {
+                      "type": "string"
+                    },
+                    "source_capture_method": {
+                      "type": "string"
+                    },
+                    "source_evidence_class": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
