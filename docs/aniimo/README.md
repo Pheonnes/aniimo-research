@@ -1,6 +1,6 @@
 # Aniimo Encyclopedia
 
-## Foundation subpages
+## Start here\n\nUse the [Identity & Capability Data Model](identity-domain-model.md) first when deciding where a record belongs or how two Aniimo records should relate. It defines the boundaries between source entries, families, forms, evolution stages, mutable states, skill/trait definitions and their associations.\n\nFor a direct lookup, choose the relevant domain index below. This page is navigation only; detailed records and evidence stay in their owning catalogues.\n\n## Foundation subpages
 - [Species & Forms](species-forms/README.md) — family identity, numbered roster, form classifications and aliases.
 - [Attributes & Types](attributes-types/README.md) — elements, dual typing, stats and role taxonomy.
 - [Abilities, Skills & Traits](abilities-traits/README.md) — separate skill definitions, learner links, traits and form overrides.
