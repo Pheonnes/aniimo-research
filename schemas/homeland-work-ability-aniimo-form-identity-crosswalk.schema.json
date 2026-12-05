@@ -272,7 +272,8 @@
                     "source_captured_at",
                     "source_identity_scope",
                     "source_run_id",
-                    "source_capture_method"
+                    "source_capture_method",
+                    "source_evidence_class"
                   ],
                   "properties": {
                     "source_dataset_path": {
@@ -306,6 +307,9 @@
                       "type": "string"
                     },
                     "source_capture_method": {
+                      "type": "string"
+                    },
+                    "source_evidence_class": {
                       "type": "string"
                     }
                   },
