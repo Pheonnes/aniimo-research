@@ -137,13 +137,31 @@ def main() -> int:
             "Production graph item source-reference count does not match item records.")
 
     rv = load("data/homeland/rv-progression/rv-upgrade-costs-1-22-2026-12-03.json")
-    require(len(rv.get("levels", [])) == 22, "RV cost ledger should cover RV1-RV22.")
+    rv_levels = rv.get("levels", [])
+    require(len(rv_levels) == 22, "RV cost ledger should cover RV1-RV22.")
     require(bool(rv.get("source")) and bool(rv.get("source_url")) and bool(rv.get("captured_at")) and bool(rv.get("evidence_class")),
             "RV cost ledger is missing file-level source metadata.")
+    require(records_have(rv_levels, ["source_ref"]), "RV level rows are missing record-level source references.")
+    require(all(row["source_ref"].get("source_url") == rv.get("source_url")
+                and row["source_ref"].get("source_record_id") == f"rv-level-{row['rv']:02d}"
+                and row["source_ref"].get("captured_at") == rv.get("captured_at")
+                and row["source_ref"].get("evidence_class") == rv.get("evidence_class")
+                for row in rv_levels), "RV level source references do not match the declared primary source metadata.")
+    require(all(bool(row.get("dispute_ref")) for row in rv_levels if row["rv"] in (21, 22)),
+            "RV21/RV22 ore disputes are missing links to their dispute evidence record.")
+    require(any(row["rv"] == 15 and row.get("cross_source_refs") for row in rv_levels),
+            "RV15 reward conflict is missing its second-source reference.")
 
     quests = load("data/progression/main-story-quest-rewards-23-2026-12-03.json")
-    require(len(quests.get("quests", [])) == 23 and bool(quests.get("source")) and bool(quests.get("retrieved_date")),
+    quest_rows = quests.get("quests", [])
+    require(len(quest_rows) == 23 and bool(quests.get("source")) and bool(quests.get("retrieved_date")),
             "Quest reward catalogue is missing file-level source metadata or expected quest coverage.")
+    require(records_have(quest_rows, ["source_ref"]), "Quest reward rows are missing record-level source references.")
+    require(all(row["source_ref"].get("source_url") == quests["source"].get("url")
+                and row["source_ref"].get("source_record_id") == row["quest_id"]
+                and row["source_ref"].get("captured_at") == quests.get("retrieved_date")
+                and row["source_ref"].get("stated_build") == quests["source"].get("stated_build")
+                for row in quest_rows), "Quest reward source references do not resolve to the declared page and quest rows.")
 
     weather = load("data/systems/weather/weather-linked-spawn-assignments-2026-12-03.json")
     require(records_have(weather.get("spawn_assignments", []), ["source", "source_snapshot", "verification_status"]),
