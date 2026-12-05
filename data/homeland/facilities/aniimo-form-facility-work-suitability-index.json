@@ -36364,7 +36364,7 @@
           "workload": 1800,
           "source_path": "docs/homeland/facilities/aniipod-maker.md",
           "source_section": "Complete recipe catalogue",
-          "efficiency_model": "processing",
+          "efficiency_model": "lightning_processing",
           "workers_by_level": [
             {
               "level": 1,
@@ -36389,8 +36389,8 @@
             {
               "level": 2,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 300,
-              "relative_time_percent_vs_matching_level": 33.33,
+              "work_rate_percent": 150,
+              "relative_time_percent_vs_matching_level": 66.67,
               "forms": [
                 {
                   "form_id": "ANI-FORM-scorchhowl-thunderstorm-form",
@@ -36413,8 +36413,8 @@
             {
               "level": 3,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 400,
-              "relative_time_percent_vs_matching_level": 25,
+              "work_rate_percent": 200,
+              "relative_time_percent_vs_matching_level": 50,
               "forms": [
                 {
                   "form_id": "ANI-FORM-cornet-prismana-form",
@@ -36453,8 +36453,8 @@
             {
               "level": 4,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 500,
-              "relative_time_percent_vs_matching_level": 20,
+              "work_rate_percent": 250,
+              "relative_time_percent_vs_matching_level": 40,
               "forms": [
                 {
                   "form_id": "ANI-FORM-blazen-prismana-form",
@@ -36484,13 +36484,13 @@
           "workload": 2250,
           "source_path": "docs/homeland/facilities/aniipod-maker.md",
           "source_section": "Complete recipe catalogue",
-          "efficiency_model": "processing",
+          "efficiency_model": "lightning_processing",
           "workers_by_level": [
             {
               "level": 1,
               "level_status": "BELOW_FORMULA_LEVEL",
-              "work_rate_percent": 75,
-              "relative_time_percent_vs_matching_level": 133.33,
+              "work_rate_percent": 60,
+              "relative_time_percent_vs_matching_level": 166.67,
               "forms": [
                 {
                   "form_id": "ANI-FORM-nimbi-rainfall-form",
@@ -36533,8 +36533,8 @@
             {
               "level": 3,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 300,
-              "relative_time_percent_vs_matching_level": 33.33,
+              "work_rate_percent": 140,
+              "relative_time_percent_vs_matching_level": 71.43,
               "forms": [
                 {
                   "form_id": "ANI-FORM-cornet-prismana-form",
@@ -36573,8 +36573,8 @@
             {
               "level": 4,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 400,
-              "relative_time_percent_vs_matching_level": 25,
+              "work_rate_percent": 180,
+              "relative_time_percent_vs_matching_level": 55.56,
               "forms": [
                 {
                   "form_id": "ANI-FORM-blazen-prismana-form",
@@ -36604,13 +36604,13 @@
           "workload": 2700,
           "source_path": "docs/homeland/facilities/aniipod-maker.md",
           "source_section": "Complete recipe catalogue",
-          "efficiency_model": "processing",
+          "efficiency_model": "lightning_processing",
           "workers_by_level": [
             {
               "level": 1,
               "level_status": "BELOW_FORMULA_LEVEL",
-              "work_rate_percent": 50,
-              "relative_time_percent_vs_matching_level": 200,
+              "work_rate_percent": 33.33,
+              "relative_time_percent_vs_matching_level": 300,
               "forms": [
                 {
                   "form_id": "ANI-FORM-nimbi-rainfall-form",
@@ -36629,8 +36629,8 @@
             {
               "level": 2,
               "level_status": "BELOW_FORMULA_LEVEL",
-              "work_rate_percent": 75,
-              "relative_time_percent_vs_matching_level": 133.33,
+              "work_rate_percent": 66.67,
+              "relative_time_percent_vs_matching_level": 150,
               "forms": [
                 {
                   "form_id": "ANI-FORM-scorchhowl-thunderstorm-form",
@@ -36693,8 +36693,8 @@
             {
               "level": 4,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 300,
-              "relative_time_percent_vs_matching_level": 33.33,
+              "work_rate_percent": 133.33,
+              "relative_time_percent_vs_matching_level": 75,
               "forms": [
                 {
                   "form_id": "ANI-FORM-blazen-prismana-form",
@@ -36844,7 +36844,7 @@
           "workload": 1200,
           "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
           "source_section": "Complete recipe catalogue and EXP output",
-          "efficiency_model": "processing",
+          "efficiency_model": "lightning_processing",
           "workers_by_level": [
             {
               "level": 1,
@@ -36869,8 +36869,8 @@
             {
               "level": 2,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 300,
-              "relative_time_percent_vs_matching_level": 33.33,
+              "work_rate_percent": 150,
+              "relative_time_percent_vs_matching_level": 66.67,
               "forms": [
                 {
                   "form_id": "ANI-FORM-scorchhowl-thunderstorm-form",
@@ -36893,8 +36893,8 @@
             {
               "level": 3,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 400,
-              "relative_time_percent_vs_matching_level": 25,
+              "work_rate_percent": 200,
+              "relative_time_percent_vs_matching_level": 50,
               "forms": [
                 {
                   "form_id": "ANI-FORM-cornet-prismana-form",
@@ -36933,8 +36933,8 @@
             {
               "level": 4,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 500,
-              "relative_time_percent_vs_matching_level": 20,
+              "work_rate_percent": 250,
+              "relative_time_percent_vs_matching_level": 40,
               "forms": [
                 {
                   "form_id": "ANI-FORM-blazen-prismana-form",
@@ -36964,13 +36964,13 @@
           "workload": 3000,
           "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
           "source_section": "Complete recipe catalogue and EXP output",
-          "efficiency_model": "processing",
+          "efficiency_model": "lightning_processing",
           "workers_by_level": [
             {
               "level": 1,
               "level_status": "BELOW_FORMULA_LEVEL",
-              "work_rate_percent": 75,
-              "relative_time_percent_vs_matching_level": 133.33,
+              "work_rate_percent": 60,
+              "relative_time_percent_vs_matching_level": 166.67,
               "forms": [
                 {
                   "form_id": "ANI-FORM-nimbi-rainfall-form",
@@ -37013,8 +37013,8 @@
             {
               "level": 3,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 300,
-              "relative_time_percent_vs_matching_level": 33.33,
+              "work_rate_percent": 140,
+              "relative_time_percent_vs_matching_level": 71.43,
               "forms": [
                 {
                   "form_id": "ANI-FORM-cornet-prismana-form",
@@ -37053,8 +37053,8 @@
             {
               "level": 4,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 400,
-              "relative_time_percent_vs_matching_level": 25,
+              "work_rate_percent": 180,
+              "relative_time_percent_vs_matching_level": 55.56,
               "forms": [
                 {
                   "form_id": "ANI-FORM-blazen-prismana-form",
@@ -37084,13 +37084,13 @@
           "workload": 5400,
           "source_path": "docs/homeland/facilities/dance-pad-polisher.md",
           "source_section": "Complete recipe catalogue and EXP output",
-          "efficiency_model": "processing",
+          "efficiency_model": "lightning_processing",
           "workers_by_level": [
             {
               "level": 1,
               "level_status": "BELOW_FORMULA_LEVEL",
-              "work_rate_percent": 50,
-              "relative_time_percent_vs_matching_level": 200,
+              "work_rate_percent": 33.33,
+              "relative_time_percent_vs_matching_level": 300,
               "forms": [
                 {
                   "form_id": "ANI-FORM-nimbi-rainfall-form",
@@ -37109,8 +37109,8 @@
             {
               "level": 2,
               "level_status": "BELOW_FORMULA_LEVEL",
-              "work_rate_percent": 75,
-              "relative_time_percent_vs_matching_level": 133.33,
+              "work_rate_percent": 66.67,
+              "relative_time_percent_vs_matching_level": 150,
               "forms": [
                 {
                   "form_id": "ANI-FORM-scorchhowl-thunderstorm-form",
@@ -37173,8 +37173,8 @@
             {
               "level": 4,
               "level_status": "ABOVE_FORMULA_LEVEL",
-              "work_rate_percent": 300,
-              "relative_time_percent_vs_matching_level": 33.33,
+              "work_rate_percent": 133.33,
+              "relative_time_percent_vs_matching_level": 75,
               "forms": [
                 {
                   "form_id": "ANI-FORM-blazen-prismana-form",
