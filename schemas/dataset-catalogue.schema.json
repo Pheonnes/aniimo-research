@@ -241,7 +241,8 @@
               "facility_source_paths_and_field_status_verified_field_specific_paths_pending",
               "formula_and_edge_source_paths_verified_item_identity_lineage_pending",
               "record_level_source_fields_verified",
-              "derived_inputs_and_method_declared_source_lineage_audit_pending"
+              "derived_inputs_and_method_declared_source_lineage_audit_pending",
+              "partial_field_level_source_provenance_verified_4_of_29_facilities"
             ]
           },
           "consumer_mapping_status": {
