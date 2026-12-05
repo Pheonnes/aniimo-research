@@ -2,67 +2,61 @@
 
 ## Purpose
 
-This is a low-cost, every-15-minute **change-detection** service for the Aniimo research project. It checks the official Aniimo news page every run and rotates through one secondary source per run. It does not claim that a changed page is a verified game fact.
+A low-cost, every-15-minute change-detection service. It checks the official Aniimo news page every run and rotates through one secondary source per run. A page-text change is a research lead, not a verified game fact.
 
-## Schedule
+## Schedule and execution
 
-- Scheduled every 15 minutes at :00, :15, :30 and :45 UTC.
-- Every run checks the official news page plus one rotating secondary source.
-- Secondary sources rotate once per 15-minute slot.
-- A manual run is available through GitHub Actions → Aniimo source watch → Run workflow.
+- Scheduled target: every 15 minutes at :00, :15, :30 and :45 UTC.
+- Each run checks the official news page plus one rotating secondary source.
+- GitHub Actions workflow: [Aniimo source watch](../../.github/workflows/aniimo-source-watch.yml).
+- Manual run: GitHub Actions → Aniimo source watch → Run workflow.
+- Scheduled execution has been confirmed; recurring runs are best-effort and may be delayed.
 
 ## What it does
 
-1. Fetches the selected pages with a descriptive User-Agent and a 20-second timeout.
-2. Uses ETag / Last-Modified validators when the source provides them.
-3. Normalizes visible page text and compares a SHA-256 fingerprint with the last stored baseline.
-4. Stores a first-seen baseline without creating a research finding.
-5. Appends a change event to `change-log.jsonl` when visible page text changes.
-6. Commits state only when a baseline or detected change actually changes; unchanged every-15-minute checks do not create commits.
+1. Fetches selected pages using a descriptive User-Agent and a 20-second timeout.
+2. Uses ETag / Last-Modified validators when supplied.
+3. Extracts visible HTML text and compares a SHA-256 fingerprint with the saved baseline.
+4. Stores first-seen baselines without creating findings.
+5. Appends detected text changes to `change-log.jsonl` with status `UNREVIEWED`.
+6. Commits only when monitor state or the change log changes.
 
-## What it deliberately does not do
+## What it does not do
 
-- It does not use a paid AI API, browser automation service, secret token or third-party action.
-- It does not scrape behind logins, bypass access controls, or download full page archives.
-- It does not automatically alter the Aniimo encyclopedia, progression values, skill data or other canonical game records.
-- It does not treat page changes as evidence that a specific game mechanic changed.
-- It does not automatically resolve contradictions or close research objectives.
+- It does not detect semantic game changes or reliably parse JavaScript-rendered application content.
+- It does not preserve full page archives or prove what passage changed.
+- It does not automatically alter canonical Aniimo records, resolve conflicts or close research objectives.
+- It does not use paid AI APIs, browser automation services or external secrets.
+
+## Current operational state — 2026-12-04
+
+- All **7 of 7** configured sources currently have saved baselines in `state.json`.
+- The append-only change log contains **1** detected change event.
+- The event is `4e5269a3346cc2cc7a28`, source AniimoTools — Aniimo at Work, detected at 2026-12-04 16:29:40 UTC, status `UNREVIEWED`.
+- A linked review case is open: [CASE-2026-12-04-001](../../docs/research-operations/cases/CASE-2026-12-04-001.md).
+- Baseline coverage does not mean each source is accurate, complete or authoritative.
 
 ## Review workflow
 
-Change events are appended to `change-log.jsonl` with source URL, detection time, old/new fingerprints, page title and a short visible-text excerpt. Each event starts as `UNREVIEWED`.
+Use the [Research Operations guide](../../docs/research-operations/README.md) and [research case template](../../docs/research-operations/research-case-template.md).
 
-A researcher must open the source, identify the actual changed passage, capture dated evidence, compare it with independent or primary evidence, assign the project's verification classification, and update the narrowest canonical record. Only then should the event be marked reviewed in a separate audit or follow-up commit.
+For each event:
+1. Open the source and identify the exact changed passage.
+2. Capture dated evidence, source locator and build/version scope.
+3. Determine whether the change affects game data or only page presentation.
+4. Compare against canonical records and relevant independent sources.
+5. Record conflicts and unresolved identities explicitly.
+6. Update canonical records only after evidence review; run affected schema, relationship, provenance and calculation checks.
+7. Preserve the original event line. Record decisions in a linked case/audit trail.
 
-## State and provenance
+## Files
 
-- `sources.json`: monitored source list and purpose.
+- `sources.json`: monitored source list, purpose and priority.
 - `state.json`: latest successful content fingerprints and HTTP validators.
 - `change-log.jsonl`: append-only detected-change queue.
-- Git history: baseline and change history.
+- [Research Operations](../../docs/research-operations/README.md): triage, evidence, reconciliation and publication rules.
+- Git history: state and event history.
 
-The source list is derived from URLs already cited in the project's current GitHub research records. Source priority is an operational ordering, not a reliability endorsement.
+## Security and cost
 
-## Cost and limits
-
-The repository is public. The monitor uses standard GitHub-hosted runners and Python's standard library; no paid API or third-party automation service is required. GitHub may delay scheduled runs during periods of high platform load.
-
-Scheduled GitHub Actions runs can be delayed or dropped during periods of high platform load. This is a monitor, not a real-time alerting guarantee.
-
-## Security
-
-The workflow requests only `contents: write` so it can commit monitor state and change events. No external secrets are required. The workflow does not execute content retrieved from monitored websites.
-
-## Initial deployment verification
-
-## Current operational verification — 2026-12-04
-
-- Workflow: [Aniimo source watch](../../.github/workflows/aniimo-source-watch.yml), active with cron `*/15 * * * *`.
-- First confirmed automatic scheduled run: [run #11](https://github.com/Pheonnes/aniimo-research/actions/runs/47267073801), event `schedule`, completed successfully at 2026-12-04 04:30:33 UTC. All job steps passed.
-- The later workflow-alignment push run #12 also completed successfully; it is not counted as a scheduled run.
-- Latest checked state contains four baselines: official news, AniimoGuide Aniidex, AniimoTools Homeland work abilities and AniimoVerse Aniilog.
-- Three configured sources remain unbaselined: AniimoPlay Aniidex, AniimoVerse Skills and AniimoVerse Traits.
-- Only one `schedule` event was visible in the latest run-history query. Automatic dispatch is proven; sustained recurring cadence is still under observation.
-- No `change-log.jsonl` file exists yet. Do not interpret that alone as proof that no upstream changes occurred.
-
-See [15-minute monitoring status](../../docs/governance/15-minute-monitoring-status-2026-12-03.md). GitHub scheduled execution is best-effort and may be delayed; the workflow is a 15-minute target monitor, not a real-time alert guarantee.
+The monitor uses GitHub-hosted runners and Python's standard library. The workflow requests `contents: write` only to commit monitor state and events. Retrieved page content is not executed. The repository is public; no paid API or third-party monitoring service is required.

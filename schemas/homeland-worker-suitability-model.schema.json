@@ -8,7 +8,8 @@
     "personality_facilities",
     "assignment_rules",
     "ability_rosters_by_level",
-    "multi_ability"
+    "multi_ability",
+    "workload_per_minute"
   ],
   "properties": {
     "sources": {
@@ -98,6 +99,200 @@
         }
       },
       "additionalProperties": true
+    },
+    "workload_per_minute": {
+      "type": "object",
+      "required": [
+        "unit",
+        "source_ref",
+        "worker_level_order",
+        "processing",
+        "field_mine_well_play_aniipods",
+        "modifiers",
+        "exclusions_and_interpretation"
+      ],
+      "properties": {
+        "unit": {
+          "const": "work_units_per_minute"
+        },
+        "source_ref": {
+          "type": "object",
+          "required": [
+            "name",
+            "url",
+            "page_date",
+            "captured_at",
+            "section",
+            "evidence_class",
+            "verification_status"
+          ],
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "page_date": {
+              "type": "string",
+              "format": "date"
+            },
+            "captured_at": {
+              "type": "string",
+              "format": "date"
+            },
+            "section": {
+              "type": "string"
+            },
+            "evidence_class": {
+              "type": "string"
+            },
+            "verification_status": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        },
+        "worker_level_order": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "processing": {
+          "type": "object",
+          "required": [
+            "scope",
+            "recommended_step_level_rates"
+          ],
+          "properties": {
+            "scope": {
+              "type": "string"
+            },
+            "recommended_step_level_rates": {
+              "type": "object",
+              "required": [
+                "1",
+                "2",
+                "3"
+              ],
+              "properties": {
+                "1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "3": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "field_mine_well_play_aniipods": {
+          "type": "object",
+          "required": [
+            "scope",
+            "recommended_step_level_rates"
+          ],
+          "properties": {
+            "scope": {
+              "type": "string"
+            },
+            "recommended_step_level_rates": {
+              "type": "object",
+              "required": [
+                "1",
+                "2",
+                "3"
+              ],
+              "properties": {
+                "1": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "2": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "3": {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        "modifiers": {
+          "type": "object",
+          "required": [
+            "matching_station_personality_multiplier",
+            "empty_food_bowl_multiplier"
+          ],
+          "properties": {
+            "matching_station_personality_multiplier": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "empty_food_bowl_multiplier": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "additionalProperties": true
+        },
+        "exclusions_and_interpretation": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false
     }
   },
   "additionalProperties": true

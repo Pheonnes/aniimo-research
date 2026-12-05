@@ -1,76 +1,61 @@
 # Aniimo 15-Minute Monitoring Status — checked 2026-12-04
 
-**Status:** Scheduled execution VERIFIED. The Aniimo source-watch workflow has completed a genuine `schedule`-triggered run successfully. The workflow configuration is now aligned with the working My Hero Academia research monitor.  
+**Status:** Scheduled execution verified; all configured sources have saved baselines; one detected content change is awaiting human review.  
 **Repository:** https://github.com/Pheonnes/aniimo-research  
 **Workflow:** [Aniimo source watch](https://github.com/Pheonnes/aniimo-research/blob/main/.github/workflows/aniimo-source-watch.yml)  
 **Workflow run history:** https://github.com/Pheonnes/aniimo-research/actions/workflows/aniimo-source-watch.yml
 
-## Scheduled execution verified
+## Scheduled execution
 
 - First confirmed scheduled run: [Run #11](https://github.com/Pheonnes/aniimo-research/actions/runs/47267073801)
 - Event: `schedule`
 - Started: 2026-12-04 04:30:33 UTC
-- Result: `completed / success`
-- Workflow ID: `440385240`
-- Job inspection confirmed all steps succeeded: runner setup, checkout, Python setup, official news plus rotating source check, monitor-state commit step, and job completion.
-- This is the first direct proof that GitHub automatically dispatched the Aniimo workflow. It is not a manual `workflow_dispatch` or a push-triggered run.
+- Result: completed successfully.
+- The workflow uses a 15-minute cron target, serialized concurrency, checkout of latest `main`, Python 3.12 and a three-minute timeout.
+- GitHub scheduled workflows are best-effort and may be delayed; this is not a real-time alert guarantee.
 
-## Reference workflow comparison and alignment
+## Source baseline coverage
 
-The user's My Hero Academia repository provided a working reference:
-- Repository: https://github.com/Pheonnes/My-Hero-Academia-Research
-- Workflow: `.github/workflows/research-source-watch.yml`
-- Confirmed scheduled run: [MHA run #17](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47266410676), event `schedule`, completed successfully at 2026-12-04 04:25:03 UTC.
-- Its job steps all succeeded, including checking out latest `main`, running the monitor and the commit step.
+The latest saved `data/research-monitor/state.json` readback contains baselines for **all seven configured sources**:
 
-Aniimo's workflow has now been aligned with the proven MHA configuration:
-- Cron restored to `*/15 * * * *` (every 15 minutes, UTC).
-- Explicit checkout of `main` with `fetch-depth: 0`.
-- Serialized concurrency with `cancel-in-progress: false`.
-- Python 3.12, Ubuntu runner, three-minute timeout.
-- `contents: write` only.
-- State commits retain the `git pull --rebase origin main` safeguard.
-- No paid APIs or external monitoring service.
-
-The alignment update was committed to `main` in commit `c1197d3737106eb6ae64fab073369f39c168ebe1` and read back from GitHub. The workflow remains active.
-
-## Manual and push-triggered test history
-
-- Manual runs 7, 8 and 9 completed successfully.
-- Push-triggered runs 1, 2, 3, 5, 6 and 10 completed successfully.
-- An earlier push-triggered run 4 failed from a non-fast-forward state push; the rebase-before-push safeguard was added and later tested successfully.
-- Run 11 is the confirmed scheduled execution and completed successfully.
-- [Run 12](https://github.com/Pheonnes/aniimo-research/actions/runs/47267292908) was triggered by the workflow-alignment push and completed successfully at 2026-12-04 04:32:18 UTC. It is a push event, not a scheduled run.
-
-## Source coverage baseline
-
-The latest saved `state.json` readback still contains four baselines:
 1. Official Aniimo news
-2. AniimoGuide Aniidex
-3. AniimoTools Homeland work abilities
-4. AniimoVerse Aniilog
+2. AniimoVerse Aniilog
+3. AniimoPlay Aniidex
+4. AniimoGuide Aniidex
+5. AniimoVerse Skills
+6. AniimoVerse Traits
+7. AniimoTools — Aniimo at Work
 
-Three configured secondary sources still need baselines:
-- AniimoPlay Aniidex
-- AniimoVerse Skills
-- AniimoVerse Traits
+This supersedes the earlier four-of-seven baseline status recorded during initial deployment. A baseline means the monitor has a comparison fingerprint; it does not certify source accuracy, completeness or authority.
 
-The schedule is working, but the rotating monitor has not yet completed initial coverage of all seven sources. A successful schedule run does not by itself mean all seven are baselined.
+## Detected event awaiting review
 
-## Monitoring design and limitations
+The append-only `data/research-monitor/change-log.jsonl` contains one detected change:
 
-- The monitor stores SHA-256 fingerprints of extracted visible page text, not full page archives.
-- HTTP ETag and Last-Modified validators are used when provided by a source.
-- New or changed pages create unreviewed evidence events; they are not automatically promoted into canonical game data.
-- Each run checks official Aniimo news plus one rotating secondary source.
-- GitHub scheduled workflows are best-effort and may be delayed; this is a 15-minute target cadence, not a real-time alert SLA.
+- Event ID: `4e5269a3346cc2cc7a28`
+- Source: AniimoTools — Aniimo at Work
+- Detected: 2026-12-04 16:29:40 UTC
+- Status: `UNREVIEWED`
+- Old fingerprint: `064534b290033e729b7fc53c9b72c45f7bfdd18d9baeb4a5b8953ae85b9679d3`
+- New fingerprint: `ec2243f601f8138d1c8faa617ce6fe27f6367cc8b82d355ea4e9cf73dbe7a6ab`
+
+The captured excerpt begins with page navigation and support content. The exact changed passage has not yet been isolated. It is not evidence that any Homeland work ability, suitability assignment or facility mechanic changed.
+
+A review case has been opened: [CASE-2026-12-04-001](../research-operations/cases/CASE-2026-12-04-001.md).
+
+## Monitor limitations
+
+- The monitor fingerprints extracted visible page text; it does not compare semantic records or identify changed passages.
+- It may miss content rendered only by JavaScript and does not preserve full page archives.
+- New/changed pages remain unreviewed until a researcher captures the exact passage and checks the underlying game fact.
+- The monitor never promotes findings automatically into canonical game data.
 
 ## Operational follow-up
 
-1. Continue checking scheduled run history for recurring `schedule` events and successful conclusions.
-2. Confirm all seven configured sources have a baseline in `state.json`.
-3. Review every unreviewed change event against its source passage and independent evidence before updating canonical Aniimo data.
-4. Keep the ChatGPT recurring research automation separate; it is not the 15-minute scheduler.
+1. Review the open AniimoTools case against the 585-row work-ability assignment catalogue.
+2. Continue observing scheduled execution and source availability.
+3. Add new sources only when they provide distinct coverage and can be maintained.
+4. Validate monitor events against the event schema and later automate JSONL validation.
+5. Keep research-case review and canonical data publication as separate controlled steps.
 
-**Last checked:** 2026-12-04.  
-**Verification classification:** Workflow configuration, manual execution, push execution, and at least one automatic scheduled execution verified. Ongoing long-term cadence and complete seven-source baseline coverage remain under observation.
+See the [Research Operations guide](../research-operations/README.md) for the intake, evidence, reconciliation and publication workflow.

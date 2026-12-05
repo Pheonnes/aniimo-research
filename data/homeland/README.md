@@ -10,7 +10,7 @@ Use [dataset-registry.json](dataset-registry.json) before opening individual dat
 - [Facilities](facilities/) — [29-facility specification dataset](facilities/facility-specifications.json), navigation registry, documentation coverage, cross-facility operating constraints and resource lifecycle models.
 - [RV progression](rv-progression/) — RV1–22 upgrade costs and material requirements.
 - [Work abilities](work-abilities/) — 585 consolidated assignments with stable IDs and exact source-row links to 13 category captures, plus the 261-profile Aniimo form identity crosswalk.
-- [Worker suitability](worker-suitability/) — efficiency mechanics, RV staffing crosswalks, calculated baselines and optional empirical test records.
+- [Worker suitability](worker-suitability/) — source-reported work-unit rates by recipe requirement and worker level, efficiency mechanics, personality modifiers, RV staffing crosswalks, calculated baselines and optional empirical test records. Workload-priced steps and fixed-timer recipes remain separate.
 
 ## Rules
 

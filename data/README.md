@@ -8,6 +8,7 @@ This directory contains machine-readable records for the Aniimo research foundat
 - [Dataset catalogue](dataset-catalogue.json) — file-by-file owner, record role, collection, key, schema mapping, provenance status and downstream consumers.
 - [Dataset catalogue guide](../docs/governance/cross-domain-dataset-catalogue-2026-12-04.md) — how to interpret and maintain the register.
 - [Database redesign execution report](../docs/governance/database-redesign-execution-report-2026-12-04.md) — dated implementation history, completed checks and remaining work.
+- [Research Operations](../docs/research-operations/README.md) — how source changes and research gaps become evidence-backed, reviewed database updates.
 
 ## Choose a domain
 

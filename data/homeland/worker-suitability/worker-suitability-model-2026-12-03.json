@@ -878,5 +878,82 @@
     "max_abilities_on_one_form": 4,
     "level4_forms": 36,
     "level4_forms_with_multiple_abilities": 31
+  },
+  "workload_per_minute": {
+    "unit": "work_units_per_minute",
+    "source_ref": {
+      "name": "AniimoTools — Aniimo at work: who does which job in your Home",
+      "url": "https://aniimotools.dev/systems/homeland/aniimo-at-work/",
+      "page_date": "2026-11-28",
+      "captured_at": "2026-12-04",
+      "section": "Ability Distribution – staffing your Home",
+      "evidence_class": "E3_secondary_source",
+      "verification_status": "source_reported_not_live_client_verified"
+    },
+    "worker_level_order": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "processing": {
+      "scope": "Kitchens, workshops and perfumery",
+      "recommended_step_level_rates": {
+        "1": [
+          60,
+          180,
+          240,
+          300
+        ],
+        "2": [
+          45,
+          60,
+          180,
+          240
+        ],
+        "3": [
+          30,
+          45,
+          60,
+          180
+        ]
+      }
+    },
+    "field_mine_well_play_aniipods": {
+      "scope": "Fields, mine, well, play facilities and Aniipods",
+      "recommended_step_level_rates": {
+        "1": [
+          60,
+          90,
+          120,
+          150
+        ],
+        "2": [
+          45,
+          75,
+          105,
+          135
+        ],
+        "3": [
+          30,
+          60,
+          90,
+          120
+        ]
+      }
+    },
+    "modifiers": {
+      "matching_station_personality_multiplier": 1.2,
+      "empty_food_bowl_multiplier": 0.2
+    },
+    "exclusions_and_interpretation": [
+      "Rates are ordered by assigned worker ability level Lv1, Lv2, Lv3, Lv4.",
+      "Rows are the recipe-step recommended ability level, not facility upgrade level.",
+      "Hauling is not included in these workload-rate tables; do not infer a hauling speed from them.",
+      "Fixed-timer recipes are separate from workload-priced steps and must not be calculated by dividing a workload cost by these rates.",
+      "The matching station personality letter is reported to increase work rate by 20 percent.",
+      "An empty food bowl is reported to apply a 0.2 multiplier.",
+      "These are source-reported secondary-source mechanics and are not independently live-client verified."
+    ]
   }
 }

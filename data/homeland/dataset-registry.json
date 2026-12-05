@@ -136,13 +136,14 @@
       "contains": [
         "work efficiency tables",
         "personality and hauling rules",
-        "multi-ability trade-offs"
+        "multi-ability trade-offs",
+        "explicit source-reported work-unit rates per minute by recipe-step recommended level and assigned Aniimo work-ability level, separated for processing and field/mine/well/play/Aniipod scopes"
       ],
       "consumers": [
         "staffing calculator",
         "recommendation engine"
       ],
-      "update_rule": "Separate source mechanics from derived staffing recommendations."
+      "update_rule": "Keep source-reported work-unit rates separate from normalized relative efficiency percentages and derived durations. Preserve scope, source date, source URL and verification status. Do not apply the workload rates to hauling or fixed-timer recipes."
     },
     {
       "id": "rv-staffing-baseline",
