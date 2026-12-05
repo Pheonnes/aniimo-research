@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 60,
+    "total_files": 61,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -85,12 +85,13 @@
       "Version history": 1,
       "Homeland external sources": 1
     },
-    "formal_schema_mappings": 60,
-    "formal_validation_claims": 60,
-    "downstream_consumer_declarations": 60,
+    "formal_schema_mappings": 61,
+    "formal_validation_claims": 61,
+    "downstream_consumer_declarations": 61,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
+      "derived_relationships_with_source_lineage": 3,
       "record_level_source_provenance": 9,
       "file_level_source_provenance": 16,
       "project_registry_metadata": 3,
@@ -106,12 +107,11 @@
       "project_metadata": 1,
       "operational_configuration": 1,
       "operational_state": 1,
-      "source_linked_audit": 1,
-      "derived_relationships_with_source_lineage": 2
+      "source_linked_audit": 1
     },
     "provenance_audit_status_counts": {
       "not_audited": 47,
-      "source_lineage_declared_audit_pending": 2,
+      "source_lineage_declared_audit_pending": 3,
       "record_level_required_fields_verified": 3,
       "metadata_scope_only": 1,
       "partial_field_level_source_provenance_verified_9_of_29_facilities": 1,
