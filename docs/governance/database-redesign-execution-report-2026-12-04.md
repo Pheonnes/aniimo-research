@@ -12,7 +12,7 @@ Current baseline:
 - **60 structured JSON datasets** registered under `data/`.
 - **60/60 schema validations** passed.
 - **2,729 cross-dataset integrity checks** passed.
-- **314 provenance/source-lineage checks** passed.
+- **318 provenance/source-lineage checks** passed.
 - **374 tracked GitHub files across 58 directories** in the latest placement inventory.
 - **182 Dropbox Research Library files** remain in the evidence and narrative archive.
 
@@ -56,13 +56,19 @@ Added explicit source references to all 22 RV level records and all 23 Main Stor
 
 This improves traceability only; it does not independently verify the secondary-source values or resolve the recorded conflicts.
 
-### 4. Platform-neutral consumer metadata
+### 4. Resource-facility field provenance
+
+Added field-specific source references for 30 populated specification fields across Farmland, Mine, Well and Woodland. References identify the supporting facility document, source URL, source snapshot, evidence class and verification status. The four placement-cap schedules retain 11 cross-source references, including documented Aniiland/Aniimo Database or AniimoTools cross-checks.
+
+The schema supports field-level source references, and CI checks that every source-reported field in these four facility records has a complete reference to a declared source path. This covers four of the 29 facility families; the other 25 remain pending. The references preserve source-reported status and do not imply live-client verification.
+
+### 5. Platform-neutral consumer metadata
 
 Removed application-specific runtime classifications from the canonical dataset catalogue. Dataset entries now describe functional downstream use cases only, with a generic declaration status. The catalogue schema and validator no longer require or count application runtime states, and the Homeland registry uses functional consumer roles rather than application names.
 
 This keeps application integration state outside the canonical data model and prevents the database foundation from becoming coupled to one interface.
 
-### 5. Production graph item lineage
+### 6. Production graph item lineage
 
 The canonical production graph contains 240 item identities. Previously, item records had no direct source-reference field even though formulas and edges had source paths.
 
@@ -74,28 +80,28 @@ Added `source_refs` to every item:
 
 The graph schema now requires at least one source reference per item. CI verifies that formula IDs, source-row IDs, facility IDs, source paths and byproduct fields resolve. This is a lineage-link check, not an accuracy review.
 
-### 6. Additional Homeland relationships
+### 7. Additional Homeland relationships
 
 - The OPIEST external crosswalk has 27 named item examples, 26 exact canonical item matches and nine facility mappings. All exact item IDs and facility IDs resolve; unmatched names remain null.
 - The facility operating-constraints dataset contains cross-facility power, environment, formula-gate and workflow constraints. Its formula references resolve through the normalized production graph or resource formula links.
 - The resource-production operating models cover Farmland, Mine, Well and Woodland. Their facility IDs and formula/source-record references resolve to their owning datasets.
 
-### 7. Work-ability assignment lineage
+### 8. Work-ability assignment lineage
 
 The consolidated assignment catalogue now contains 585 deterministic assignment IDs. Every row points to its exact source category capture, source record ID and zero-based row index. All 585 rows matched one-to-one against the 13 category source files, with no missing or duplicate source-row joins. The category files remain source captures; the consolidated catalogue is the normalized lookup layer.
 
 A dedicated schema requires the stable ID and source reference. CI validates each join. The 261-profile form identity crosswalk now stores `assignment_ids` for every profile; all 585 assignment IDs are linked exactly once and every link resolves to the matching species-form pair.
 
-### 8. Automated validation
+### 9. Automated validation
 
-Latest successful run: [GitHub Actions 47453170890](https://github.com/Pheonnes/aniimo-research/actions/runs/47453170890).
+Latest successful run: [GitHub Actions 47453395604](https://github.com/Pheonnes/aniimo-research/actions/runs/47453395604).
 
 | Validation | Result |
 |---|---:|
 | Registered JSON datasets | 60 |
 | Schema mappings passed | 60/60 |
 | Cross-dataset integrity checks | 2,729 |
-| Provenance/source-lineage checks | 314 |
+| Provenance/source-lineage checks | 318 |
 | JSON parsing | Passed |
 | Python syntax | Passed |
 
@@ -119,7 +125,7 @@ The provenance checks confirm required fields and declared links. They do not es
 - RV cost lineage is complete at the row-link level: all 22 levels link to their source; RV15 and RV21/RV22 retain explicit conflict/dispute links.
 - Main Story reward lineage is complete at the row-link level: all 23 quest rows link to the source index and stated build.
 - Work-ability assignment lineage is complete at the row-link level: 585/585 records resolve to the 13 source category captures.
-- Add field-specific source attribution to the 29 facility specifications.
+- Extend field-specific source attribution from the four resource-production facilities to the remaining 25 facility families.
 - Review field-level provenance across the remaining datasets.
 
 ### DB-O4 — Domain normalization and safe migration
