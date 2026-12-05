@@ -118,7 +118,10 @@ Whole-chain throughput includes each applicable stage and concurrency. A facilit
 
 ## 8. Evidence and unknown-value rules
 
+Field-level source references are now implemented for 87 populated specification fields across nine facility families. The remaining 20 families still need the same treatment; a facility-wide source list alone does not satisfy field-level attribution.
+
 - Preserve source-reported values separately from normalized identities and calculated values.
+- Attach `source_refs` to the narrowest practical record or specification field when different values rely on different sources. Each reference should identify the source path/URL, source section or record locator, snapshot/capture scope, evidence class and verification status.
 - Keep source URL/path, capture date, game/build scope and evidence class with the narrowest practical record.
 - Preserve source disagreements as explicit conflicts; do not overwrite with an unmarked preferred value.
 - Null means unknown, not supplied or not applicable only as defined by the field contract. It never means zero.
