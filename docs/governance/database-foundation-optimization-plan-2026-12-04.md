@@ -13,7 +13,7 @@ The architecture and placement rules are defined in the [Database Foundation Arc
 
 ## 2. Current baseline
 
-The current structured-data catalogue contains **60 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest successful automated run passed **2,729 cross-dataset integrity checks** and **308 provenance/source-lineage checks**. These are structural and metadata/link checks, not proof that every game fact is accurate or fully attributed.
+The current structured-data catalogue contains **60 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest successful automated run passed **2,729 cross-dataset integrity checks** and **314 provenance/source-lineage checks**. These are structural and metadata/link checks, not proof that every game fact is accurate or fully attributed.
 
 The current repository inventory records **374 tracked GitHub files across 58 directories** and **182 Dropbox Research Library files**. These are dated inventory counts, not measures of database completeness.
 
@@ -75,7 +75,7 @@ Tasks:
 
 Tasks:
 - Extend provenance checks from file-level metadata to record-level and field-level lineage where sources differ by field.
-- Prioritize work-ability assignments, RV costs, quest rewards and facility specifications. Production item lineage has been added and is now checked by CI.
+- Row-level links are now present for work-ability assignments, RV costs and Main Story quest rewards; production item lineage is also checked by CI. Prioritize field-specific facility attribution and audits of derived crosswalk lineage.
 - Preserve source URL/title, capture date, game/build scope, source-native row/ID, evidence class and verification state as appropriate to each record type.
 - Distinguish metadata-presence validation from source-accuracy review.
 - Record gaps as explicit unresolved lineage, not as fabricated citations.
@@ -127,12 +127,12 @@ Tasks:
 |---|---|---|
 | Dataset inventory | 60 registered datasets; all schema-mapped and validated | Keep catalogue and navigation synchronized |
 | Structural validation | 60 schema validations and 2,729 integrity checks in latest successful run | Expand relationship and uniqueness coverage |
-| Provenance | 308 provenance/source-lineage checks; 47/60 datasets not yet audited | Prioritize RV-cost, quest-reward and facility field lineage |
+| Provenance | 314 provenance/source-lineage checks; 47/60 datasets remain explicitly unaudited | Prioritize facility field attribution and derived crosswalk lineage |
 | Production graph | 240 item identities now carry 281 source_refs, all checked by CI | Continue reviewing source field attribution; do not confuse linkage with accuracy |
 | Resource formulas | 59 source-native rows linked to canonical items and formulas | Continue field-level source review where needed |
 | Work abilities | 585 deterministic assignment IDs and exact source-row links; 261 form profiles link all assignment IDs exactly once | Continue resolving candidate/unmatched Aniimo form identities without promoting fuzzy matches |
 | Facilities | 29 facility families with source paths and field status labels | Add field-specific source attribution where source differs |
-| Placement | 373 GitHub files inventoried; one known project-progress register is under player progression | Complete reference scan before moving it |
+| Placement | 374 GitHub files inventoried; one known project-progress register is under player progression | Complete reference scan before moving it |
 | Navigation | Domain guides and catalogues exist but are uneven | Reconcile all domain guides against the current catalogue |
 
 ## 6. Execution order
@@ -140,10 +140,10 @@ Tasks:
 Work in this order to reduce rework:
 
 1. **Architecture and navigation:** establish one consistent placement and authority standard.
-2. **RV and quest lineage:** attach row-level source references to cost and reward records.
-3. **Facility field lineage:** make every important specification traceable at field level.
-4. **Aniimo identity relationships:** continue exact stable-ID joins and preserve candidate/unmatched states.
-5. **Aniimo identity relationships:** continue exact stable-ID joins across forms, roster, skills, traits and work abilities.
+2. **Facility field lineage:** make every important specification traceable to its specific source field or path.
+3. **Derived crosswalk lineage:** audit source references for the Aniimo form/skill/trait and work-ability identity crosswalks.
+4. **Remaining provenance coverage:** audit the 47 datasets still marked not audited, prioritizing canonical game data over operational metadata.
+5. **Aniimo identity relationships:** continue exact stable-ID joins and preserve candidate/unmatched states.
 6. **Safe domain migrations:** move only after exhaustive reference scanning and same-change path updates.
 7. **Calculation contracts:** formalize inputs, units, conditions and missing-data behavior.
 8. **Final structural audit:** rerun catalogue, schema, relationship, provenance and navigation checks.
