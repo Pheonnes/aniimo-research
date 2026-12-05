@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 67,
+    "data_json_file_count": 69,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 67,
+    "total_files": 69,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -85,12 +85,12 @@
       "World systems": 1,
       "Version history": 1,
       "Aniimo forms + Homeland work abilities": 1,
-      "Homeland facilities and staffing": 4,
+      "Homeland facilities and staffing": 6,
       "Homeland resources and staffing": 1
     },
-    "formal_schema_mappings": 67,
+    "formal_schema_mappings": 69,
     "formal_validation_claims": 66,
-    "downstream_consumer_declarations": 67,
+    "downstream_consumer_declarations": 69,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
@@ -103,7 +103,7 @@
       "field_level_source_provenance": 1,
       "record_and_edge_level_source_provenance": 1,
       "file_and_record_source_provenance": 6,
-      "derived_inputs_and_method": 9,
+      "derived_inputs_and_method": 11,
       "methodology_only": 2,
       "no_observation_template": 1,
       "mixed_source_and_derived": 1,
@@ -119,7 +119,7 @@
       "metadata_scope_only": 1,
       "partial_field_level_source_provenance_verified_9_of_29_facilities": 1,
       "record_level_source_fields_verified": 5,
-      "derived_inputs_and_method_declared_source_lineage_audit_pending": 7
+      "derived_inputs_and_method_declared_source_lineage_audit_pending": 9
     }
   },
   "datasets": [
@@ -513,7 +513,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 67,
+      "record_count": 69,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1490,6 +1490,49 @@
         "Future per-form production planning"
       ],
       "notes": "225 forms × 14 Leisure formulas = 3,150 rows. Family comparison is exact parent-name only; 18 unmatched work profiles remain unknown; per-form personality is not available.",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/facilities/facility-personality-efficiency-mapping.json",
+      "domain": "Homeland facilities and staffing",
+      "record_role": "rules_and_reference_model",
+      "authority_status": "derived_supporting_lookup",
+      "primary_collection": "facilities",
+      "record_count": 19,
+      "primary_key": "facility_id",
+      "schema_path": "schemas/homeland-facility-personality-efficiency-mapping.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Secondary-source mapping of 19 facility personality letters and +20% work-efficiency effect. Two independent maintained references agree on the mapping; live-client verification remains source-reported only.",
+      "downstream_consumers": [
+        "Facility worker assignment optimizer",
+        "Conditional staffed work-time calculator",
+        "Homeland staffing reference"
+      ],
+      "notes": "Personality bonus is conditional +20% work efficiency, not a hard eligibility gate or item-yield multiplier. No per-form personality values are included.",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/facilities/formula-staffed-work-times-with-conditional-personality-bonus.json",
+      "domain": "Homeland facilities and staffing",
+      "record_role": "derived_formula_staffed_work_time_conditional_modifier",
+      "authority_status": "derived_supporting_lookup",
+      "primary_collection": "records",
+      "record_count": 788,
+      "primary_key": "formula_id + worker_ability_level",
+      "schema_path": "schemas/homeland-formula-staffed-work-times-with-conditional-personality-bonus.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Derived from existing 788 base staffed-time scenarios and facility personality mapping. The 20% modifier is applied conditionally; actual per-form personality remains unknown.",
+      "downstream_consumers": [
+        "Personality-aware staffing comparison",
+        "Conditional production time calculations"
+      ],
+      "notes": "764 scenarios have a documented facility personality mapping; 24 are at facilities without a documented personality bonus. This is staffed work-stage time only.",
       "provenance_granularity": "derived_inputs_and_method",
       "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
