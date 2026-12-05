@@ -103,26 +103,23 @@
       "field_level_source_provenance": 1,
       "record_and_edge_level_source_provenance": 1,
       "file_and_record_source_provenance": 6,
-      "derived_inputs_and_method": 3,
+      "derived_inputs_and_method": 7,
       "methodology_only": 2,
       "no_observation_template": 1,
       "mixed_source_and_derived": 1,
       "project_metadata": 1,
       "operational_configuration": 1,
       "operational_state": 1,
-      "source_linked_audit": 1,
-      "source_linked_facility_and_formula_requirements": 1,
-      "derived_formula_level_source_linked": 1
+      "source_linked_audit": 1
     },
     "provenance_audit_status_counts": {
       "not_audited": 47,
-      "source_lineage_declared_audit_pending": 4,
+      "source_lineage_declared_audit_pending": 3,
       "record_level_required_fields_verified": 3,
       "metadata_scope_only": 1,
       "partial_field_level_source_provenance_verified_9_of_29_facilities": 1,
       "record_level_source_fields_verified": 5,
-      "derived_inputs_and_method_declared_source_lineage_audit_pending": 1,
-      "derived_inputs_and_method_declared": 1
+      "derived_inputs_and_method_declared_source_lineage_audit_pending": 5
     }
   },
   "datasets": [
@@ -1383,8 +1380,8 @@
         "Future facility-level productivity and throughput models"
       ],
       "notes": "Separates facility-wide staffing eligibility from formula-specific work ability/level. Facility upgrade levels are not Aniimo work levels.",
-      "provenance_granularity": "source_linked_facility_and_formula_requirements",
-      "provenance_audit_status": "source_lineage_declared_audit_pending",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
     },
     {
@@ -1404,8 +1401,8 @@
         "Staffing optimization and formula throughput scenarios"
       ],
       "notes": "198 formulas with four worker-level scenarios each; separate processing and Leisure rate models; no universal absolute time base.",
-      "provenance_granularity": "derived_formula_level_source_linked",
-      "provenance_audit_status": "derived_inputs_and_method_declared",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
     },
     {
@@ -1427,8 +1424,8 @@
         "Future staffing optimizer"
       ],
       "notes": "29 facility-centric records; 225 Aniimo forms in scope; 198 formula requirements; ability/level only.",
-      "provenance_granularity": "derived_form_facility_and_formula_level",
-      "provenance_audit_status": "derived_inputs_and_method_declared",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
     },
     {
@@ -1449,8 +1446,8 @@
         "Hauling capacity and delivery model"
       ],
       "notes": "59 Farmland/Mine/Well/Woodland records; separates growth and active work times.",
-      "provenance_granularity": "formula_and_stage_source_linked",
-      "provenance_audit_status": "derived_inputs_and_method_declared",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
     }
   ]
