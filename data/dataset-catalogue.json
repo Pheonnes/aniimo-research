@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 62,
+    "data_json_file_count": 63,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 62,
+    "total_files": 63,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -86,9 +86,9 @@
       "Version history": 1,
       "Aniimo forms + Homeland work abilities": 1
     },
-    "formal_schema_mappings": 62,
+    "formal_schema_mappings": 63,
     "formal_validation_claims": 61,
-    "downstream_consumer_declarations": 62,
+    "downstream_consumer_declarations": 63,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
@@ -511,7 +511,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 62,
+      "record_count": 63,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1380,6 +1380,27 @@
       "notes": "Separates facility-wide staffing eligibility from formula-specific work ability/level. Facility upgrade levels are not Aniimo work levels.",
       "provenance_granularity": "source_linked_facility_and_formula_requirements",
       "provenance_audit_status": "source_lineage_declared_audit_pending",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/facilities/formula-worker-level-efficiency-matrix.json",
+      "domain": "Homeland facilities and staffing",
+      "record_role": "derived_formula_worker_level_efficiency_matrix",
+      "authority_status": "supporting_not_primary",
+      "primary_collection": "records",
+      "record_count": 198,
+      "primary_key": "formula_id",
+      "schema_path": "schemas/homeland-formula-worker-level-efficiency-matrix.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Derived from canonical formula workloads/required levels and source worker-suitability efficiency matrices. Formula and model source paths retained per record. Relative time is calculated against matching-level baseline; absolute times are intentionally not inferred.",
+      "downstream_consumers": [
+        "Aniimo form-level facility worker comparison",
+        "Staffing optimization and formula throughput scenarios"
+      ],
+      "notes": "198 formulas with four worker-level scenarios each; separate processing and Leisure rate models; no universal absolute time base.",
+      "provenance_granularity": "derived_formula_level_source_linked",
+      "provenance_audit_status": "derived_inputs_and_method_declared",
       "consumer_mapping_status": "declared"
     }
   ]
