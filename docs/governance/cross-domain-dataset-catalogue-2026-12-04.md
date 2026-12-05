@@ -56,7 +56,7 @@ The latest successful GitHub Actions run is [47452995174](https://github.com/Phe
 
 - **60/60** registered datasets passed their declared JSON Schema validation.
 - **2,729** cross-dataset integrity checks passed.
-- **308** provenance and source-lineage checks passed.
+- **314** provenance and source-lineage checks passed.
 - JSON parsing and Python syntax checks passed.
 - The 60-dataset catalogue and 16-entry Homeland registry counts match their stored collections.
 - The 373-file placement inventory matches the live repository tree at the latest refresh.
@@ -97,20 +97,19 @@ Current audit-status distribution:
 | Record-level required fields verified | 3 |
 | Metadata scope only | 1 |
 | Facility source paths and field-status labels verified; field-specific paths pending | 1 |
-| File-level source metadata verified; row-level lineage pending | 2 |
+| File-level source metadata verified; row-level lineage pending | 0 |
 | Derived inputs and method declared; source-lineage audit pending | 1 |
-| Record-level source fields verified | 3 |
+| Record-level source fields verified | 5 |
 | Source lineage declared; audit pending | 2 |
 | **Total** | **60** |
 
 Specific remaining lineage work includes:
-- Row-level source attribution for the 585 work-ability assignments.
-- Row-level source attribution for RV cost and quest reward records.
 - Field-specific source paths for the 29 facility specifications.
-- Field-level provenance review across the remaining 47 unaudited datasets.
+- Record-level source-lineage audits for the two derived identity crosswalks.
+- Field-level provenance review across the 47 datasets still marked not audited.
 - Review of unresolved source identities and conflicting records.
 
-The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. The 585 work-ability assignments also have exact row-level links to the 13 source category captures, and all 261 species-form profiles link back to those assignment IDs exactly once. These are lineage-link milestones, not source-accuracy verification.
+The production graph's 240 item identities are no longer unlinked: their 281 source references are now checked by CI. The 585 work-ability assignments have exact row-level links to the 13 source category captures, all 261 species-form profiles link back to those assignment IDs exactly once, and all 22 RV levels and 23 Main Story quest rows now carry individual source references. These are lineage-link milestones, not source-accuracy verification.
 
 ## Maintenance rules
 
