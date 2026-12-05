@@ -17,7 +17,8 @@
           "rv",
           "wood",
           "ore",
-          "rewards"
+          "rewards",
+          "source_ref"
         ],
         "properties": {
           "rv": {
@@ -143,6 +144,155 @@
             "items": {
               "type": "string"
             }
+          },
+          "source_ref": {
+            "type": "object",
+            "required": [
+              "source_name",
+              "source_url",
+              "source_record_locator",
+              "source_record_id",
+              "captured_at",
+              "evidence_class",
+              "verification_status",
+              "relationship"
+            ],
+            "properties": {
+              "source_name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "source_page_updated": {
+                "type": "string"
+              },
+              "stated_build": {
+                "type": "string"
+              },
+              "source_record_locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "captured_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_class": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification_status": {
+                "type": "string",
+                "minLength": 1
+              },
+              "relationship": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": true
+          },
+          "cross_source_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source_name",
+                "source_url",
+                "source_record_locator",
+                "source_record_id",
+                "captured_at",
+                "evidence_class",
+                "verification_status",
+                "relationship"
+              ],
+              "properties": {
+                "source_name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "source_page_updated": {
+                  "type": "string"
+                },
+                "stated_build": {
+                  "type": "string"
+                },
+                "source_record_locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "source_record_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "captured_at": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence_class": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "verification_status": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "relationship": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "additionalProperties": true
+            }
+          },
+          "dispute_ref": {
+            "type": "object",
+            "required": [
+              "evidence_record_path",
+              "source_names",
+              "field",
+              "working_value",
+              "alternate_values",
+              "verification_status"
+            ],
+            "properties": {
+              "evidence_record_path": {
+                "type": "string"
+              },
+              "source_names": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "field": {
+                "type": "string"
+              },
+              "working_value": {
+                "type": "number"
+              },
+              "alternate_values": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              },
+              "verification_status": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
           }
         },
         "additionalProperties": true
