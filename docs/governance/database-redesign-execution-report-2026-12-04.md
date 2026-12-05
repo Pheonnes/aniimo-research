@@ -12,7 +12,7 @@ Current baseline:
 - **60 structured JSON datasets** registered under `data/`.
 - **60/60 schema validations** passed.
 - **2,729 cross-dataset integrity checks** passed.
-- **318 provenance/source-lineage checks** passed.
+- **319 provenance/source-lineage checks** passed.
 - **374 tracked GitHub files across 58 directories** in the latest placement inventory.
 - **182 Dropbox Research Library files** remain in the evidence and narrative archive.
 
@@ -94,14 +94,14 @@ A dedicated schema requires the stable ID and source reference. CI validates eac
 
 ### 9. Automated validation
 
-Latest successful run: [GitHub Actions 47453598106](https://github.com/Pheonnes/aniimo-research/actions/runs/47453598106).
+Latest successful run: [GitHub Actions 47453687630](https://github.com/Pheonnes/aniimo-research/actions/runs/47453687630).
 
 | Validation | Result |
 |---|---:|
 | Registered JSON datasets | 60 |
 | Schema mappings passed | 60/60 |
 | Cross-dataset integrity checks | 2,729 |
-| Provenance/source-lineage checks | 318 |
+| Provenance/source-lineage checks | 319 |
 | JSON parsing | Passed |
 | Python syntax | Passed |
 
