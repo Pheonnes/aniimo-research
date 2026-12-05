@@ -3,18 +3,30 @@
 **Parent:** Aniimo Encyclopedia  
 **Status:** DOCUMENTATION IN PROGRESS
 
+## Read this first
+
+Follow the [Aniimo Identity & Capability Data Model](../identity-domain-model.md) for family/form identity and evidence rules. This domain owns form-scoped elements, stat blocks and role labels; combat matchup calculations remain in Combat.
+
 ## Scope
 Element identity, single/dual typing, base stat schema, combat role labels and form-specific attribute differences.
 
 ## Catalogues
 - Element catalogue — 9 indexed elements: Fire, Water, Grass, Lightning, Ice, Earth, Wind, Light and Dark.
 - Type matchup matrix — canonical record linked from [Combat → Elemental Matchup Matrix](../../combat/elemental-matchup-matrix.md); combat multiplier interpretation belongs to Combat.
-- Base stat catalogue — NOT STARTED; requires per-species and per-form source-row ingestion.
+- Base stat catalogue — PARTIAL SOURCE CAPTURE; 50 Official Wiki form-page records are captured with six-stat blocks, but full-roster ingestion and cross-source reconciliation remain incomplete.
 - Role taxonomy — DPS, Heal, Support, BREAK and REGEN; labels are classifications, not rankings.
-- Dual-type form register — NOT STARTED; record both types at form level.
+- Dual-type form register — NOT STARTED; record both types at form level and retain source-native labels before normalization.
 
 ## Evidence boundary
 AniimoVerse's type chart reports 81 attacker/defender pairs, ×1.6 super-effective, ×1.0 neutral and ×0.625 resisted, with no immunities. It also reports 17 dual-type Aniimo and multiplicative combination of both matchups. These are community-source transcriptions, not fresh client damage tests. See the existing combat matrix for detailed evidence.
+
+## Record boundaries
+
+- Store element(s), six displayed attributes and role against the exact form record, not only the family.
+- Preserve raw UI labels and source fields alongside normalized numeric/stat keys.
+- A displayed total is a source field; a recomputed sum is a separate calculated check with its inputs.
+- Keep matchup multipliers and damage interpretation in Combat; this page owns type identity and form-level typing only.
+- Keep source disagreements (including Rock/Earth terminology and base-ATK mismatches) in the audit layer rather than silently selecting a preferred value.
 
 ## Acceptance gate
 Do not assign a base species' typing or stats to every alternate form by inheritance. Preserve per-form values and identify missing fields explicitly.
