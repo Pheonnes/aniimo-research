@@ -39,6 +39,18 @@ This audit does not yet establish publisher accuracy, current-client availabilit
 
 **Interpretation:** all 225 transcribed rows join to the 74 species in the census; every species has exactly the number of rows stated in that census; no duplicate parent/form identity key or missing/extra species was detected in the current 18 batch files.
 
+## 2A. Batch table structural follow-up — 2026-12-04
+
+A follow-up document-quality pass checked the primary form table in each of the 18 batches against its own header:
+
+- All 225 detail rows now have the same cell count as their table header.
+- All 225 rows have a non-empty Element(s) cell.
+- All 225 rows place their individual-page URL in the Evidence column.
+- Batches 14, 15, 16 and 18 previously omitted the Element(s) cell in each data row, shifting descriptions and URLs left. The missing cells were restored using the element notes already recorded in each batch's species-level checks; no new external fact verification was performed.
+- The [Individual Form Record Batch Standard](individual-form-record-batch-standard.md) now defines the ten-column layout for new or substantively revised batches. Earlier batches retain their historical layouts.
+
+This is a structural/documentation repair, not a new accuracy audit. The restored element values remain secondary-source observations and retain the existing evidence limitations.
+
 ## 3. Batch row counts
 
 | Batch | Rows | Scope |
