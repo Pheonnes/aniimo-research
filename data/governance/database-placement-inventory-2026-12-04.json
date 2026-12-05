@@ -5267,9 +5267,9 @@
     "Derived calculations are stored separately from source facts and retain input references.",
     "Retired Notion exports remain historical evidence only.",
     "No file is moved, overwritten or deleted by this inventory.",
-    "The inventory includes its own JSON record and its companion Markdown audit; its GitHub count is 308 files at publication.",
-    "Inventory was refreshed to include the governance navigation indexes; current GitHub count is 310 tracked files.",
-    "Current placement inventory refreshed to 317 GitHub tracked files after adding data and schema navigation indexes."
+    "The current GitHub snapshot contains 374 tracked files across 58 directories (432 tree entries).",
+    "The Dropbox Research Library snapshot contains 182 files across 208 file/folder objects.",
+    "The inventory's path classifications are a placement baseline, not approval for automatic moves."
   ],
   "classification_method": "Path- and filename-based classification for every file, supplemented by targeted content inspection of governance, data indexes, key Homeland milestones, recipe crosswalk and Dropbox sync/migration records. This is a placement baseline, not a full semantic review of every file body, duplicate-content audit or factual verification.",
   "review_limitations": [
