@@ -72,6 +72,7 @@
       "Aniimo traits": 1,
       "Database governance": 2,
       "Homeland": 1,
+      "Homeland external sources": 1,
       "Homeland facilities": 5,
       "Homeland production": 1,
       "Homeland resources": 1,
@@ -83,7 +84,7 @@
       "Research operations": 2,
       "World systems": 1,
       "Version history": 1,
-      "Homeland external sources": 1
+      "Aniimo forms + Homeland work abilities": 1
     },
     "formal_schema_mappings": 61,
     "formal_validation_claims": 61,
