@@ -70,6 +70,30 @@ def main() -> int:
         for row in facilities
     ), "One or more facility specification fields lack an explicit status.")
 
+    resource_facility_ids = {"farmland", "mine", "well", "woodland"}
+    resource_facilities = [row for row in facilities if row.get("facility_id") in resource_facility_ids]
+    require(len(resource_facilities) == 4, "Expected four resource-production facility specifications.")
+    field_lineage_rows = [
+        (facility, field_name, field)
+        for facility in resource_facilities
+        for field_name, field in facility.get("specification", {}).items()
+        if field.get("status") == "source_reported"
+    ]
+    require(all(field.get("source_refs") for _, _, field in field_lineage_rows),
+            "A source-reported resource-facility specification field is missing field-level source references.")
+    require(all(
+        ref.get("source_path") in facility.get("source_paths", [])
+        and ref.get("source_url")
+        and ref.get("source_section")
+        and ref.get("evidence_class")
+        and ref.get("verification_status")
+        for facility, _, field in field_lineage_rows
+        for ref in field.get("source_refs", [])
+    ), "A resource-facility field source reference is incomplete or points outside the facility's declared source paths.")
+    require(all(len(facility["specification"]["placement_cap_schedule"].get("source_refs", [])) >= 2
+                for facility in resource_facilities),
+            "Resource-facility placement schedules must retain multiple source references where cross-checks are documented.")
+
     graph = load("data/homeland/resources/canonical-items-and-dependency-edges.json")
     for collection in ["formulas", "input_edges", "output_edges", "resource_formula_links", "downstream_consumer_edges"]:
         require(all(row.get("source_path") for row in graph.get(collection, [])),
