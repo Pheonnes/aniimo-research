@@ -72,6 +72,19 @@ The [Aniimo form identity and Homeland work suitability crosswalk — JSON](../.
 - A profile with no assignment row in this capture is not proof that it cannot perform that work. It means only that this source snapshot contains no assignment row.
 - This dataset records work suitability and work level, not facility-specific efficiency, personality modifiers, job-slot capacity or output rates. Those remain separate linked systems.
 
+## Per-Aniimo / per-form Homeland work suitability
+
+Two linked lookup layers are maintained:
+
+- [All 261 source-captured species/form profiles with individual ability + level assignments — JSON](../../../data/homeland/work-abilities/aniimo-form-identity-crosswalk.json). This preserves all 585 captured assignments, including source rows that cannot yet be joined to the 225-form AniimoVerse subset.
+- [225-form Aniimo Homeland work suitability lookup — JSON](../../../data/homeland/work-abilities/aniimo-form-homeland-work-suitability.json). This gives every form in the current 225-row Aniimo subset a record, with its matched work assignments or an explicit unmatched status.
+
+The 225-form lookup currently contains 207 matched profiles and 18 forms without a matched work profile. The matched rows carry 474 ability + level assignments; the remaining 111 source assignments belong to 54 source profiles that have not been matched to a form in the 225-row subset. Do not discard those assignments or interpret the 18 unmatched forms as ineligible.
+
+Each assignment keeps the work ability and level together (for example, a specific form's Hauling level is not inferred from another ability's level). All 13 captured categories are retained under their source-native labels: Artisanship, Dark, Earth, Fire, Grass, Hauling, Ice, Leisure, Light, Lightning, Perfumery, Water and Wind. Artisanship remains the source label; it is not silently renamed to Crafting.
+
+These records describe source-captured Homeland work suitability and levels. They do not yet encode facility-specific productivity, personality modifiers, station-level output, or job-slot efficiency. Those require separate joins to the facility and worker-efficiency models.
+
 ## Worker suitability and staffing
 
 The ability rosters below are the input to staffing decisions, not the answer by themselves. Level, personality and slot scarcity interact, and every Hauling form in the catalogue also carries a production ability.
