@@ -67,7 +67,7 @@ Evolution prerequisites and form-specific route conditions belong in the canonic
 
 ## Outstanding work
 
-- Audit all 225 rows against the 74-species census for duplicates, omissions, incorrect parent assignments and form-label inconsistencies.
+- The 225-row census identity/count join is recorded as PASS in the [Detailed Multi-Form Catalogue Audit](detailed-multi-form-catalogue-audit-2026-12-02.md); this does not validate the source facts or wider roster reconciliation.
 - Reconcile the 225 subset against AniimoGuide's 141 alternate-form list, AniimoVerse's 277-form headline and AniimoWiki's 224-form collection tracker by row identity.
 - Resolve the seven /98 page-navigation anomalies and the tracker coverage gaps.
 - Add stable project form keys and source-native IDs where exposed.
@@ -76,4 +76,4 @@ Evolution prerequisites and form-specific route conditions belong in the canonic
 
 ## Completion gate
 
-Batch 18 is complete as a 12-row individual-page transcription for the final six species at census positions 69–74. Cumulative detailed transcription reaches 225/225 rows across 74/74 species. The 225-row subset transcription is ready for a dedicated row-level audit; it is not yet an audited, fully reconciled or publisher-confirmed catalogue.
+Batch 18 is complete as a 12-row individual-page transcription for the final six species at census positions 69–74. Cumulative detailed transcription reaches 225/225 rows across 74/74 species, and the census identity/count join has passed. Cross-source identity reconciliation, row-level source-description review and authoritative/current-client verification remain open; the catalogue is not publisher-confirmed.
