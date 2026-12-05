@@ -73,7 +73,7 @@
       "Database governance": 2,
       "Homeland": 1,
       "Homeland external sources": 1,
-      "Homeland facilities": 5,
+      "Homeland facilities": 6,
       "Homeland production": 1,
       "Homeland resources": 1,
       "Homeland RV progression": 1,
@@ -84,7 +84,8 @@
       "Research operations": 2,
       "World systems": 1,
       "Version history": 1,
-      "Aniimo forms + Homeland work abilities": 1
+      "Aniimo forms + Homeland work abilities": 1,
+      "Homeland facilities and staffing": 1
     },
     "formal_schema_mappings": 63,
     "formal_validation_claims": 61,
@@ -108,16 +109,19 @@
       "project_metadata": 1,
       "operational_configuration": 1,
       "operational_state": 1,
-      "source_linked_audit": 1
+      "source_linked_audit": 1,
+      "source_linked_facility_and_formula_requirements": 1,
+      "derived_formula_level_source_linked": 1
     },
     "provenance_audit_status_counts": {
       "not_audited": 47,
-      "source_lineage_declared_audit_pending": 3,
+      "source_lineage_declared_audit_pending": 4,
       "record_level_required_fields_verified": 3,
       "metadata_scope_only": 1,
       "partial_field_level_source_provenance_verified_9_of_29_facilities": 1,
       "record_level_source_fields_verified": 5,
-      "derived_inputs_and_method_declared_source_lineage_audit_pending": 1
+      "derived_inputs_and_method_declared_source_lineage_audit_pending": 1,
+      "derived_inputs_and_method_declared": 1
     }
   },
   "datasets": [
