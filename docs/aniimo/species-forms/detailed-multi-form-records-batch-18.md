@@ -14,18 +14,18 @@ This batch captures the final six species in the 74-species multi-form census: S
 
 | # | Census position | Source entry label | Parent Aniimo | Exact form label | Morphology type | Stage shown | Element(s) | Source description / notes | Evidence |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 69 | Whisperwake No.017 | Scrubbit | Basic Form | Basic | Nova | Round and nimble; carries a shed tail-leaf used as a scrub towel and whip | https://www.aniimoverse.com/aniilog/scrubbit |
-| 2 | 69 | Whisperwake No.017 | Scrubbit | Rainfall Form | Rainfall | Nova | Rainy weather gives it a pink blush and bouquet for a romantic date | https://www.aniimoverse.com/aniilog/scrubbit |
-| 3 | 70 | No.11001 (page navigation: 96/98) | Sparkelf | Basic Form | Basic | Nova | SylphIsle creature gains energy from lively interactions with humans and Aniimo | https://www.aniimoverse.com/aniilog/sparkelf |
-| 4 | 70 | No.11001 (page navigation: 96/98) | Sparkelf | Prismana Form | Prismana | Nova | Prismatic energy makes its flames shimmer and flow; movements become more lively | https://www.aniimoverse.com/aniilog/sparkelf |
-| 5 | 71 | Whisperwake No.015 | Sugartini | Basic Form | Basic | Nova | Carefully styles its appearance and becomes enraged when its bangs are called its nose | https://www.aniimoverse.com/aniilog/sugartini |
-| 6 | 71 | Whisperwake No.015 | Sugartini | Prismana Form | Prismana | Nova | Prismatic energy reshapes its slime into a fishtail, flowing hair and spiral crown | https://www.aniimoverse.com/aniilog/sugartini |
-| 7 | 72 | No.049 | Susuta | Basic Form | Basic | Lumin | Shy creature digs for gifts to give its crushes, but its courtship usually fails | https://www.aniimoverse.com/aniilog/susuta |
-| 8 | 72 | No.049 | Susuta | Nighttime Form | Nighttime | Lumin | Digs for treasures through the night; dark circles and night-black fur reflect its habits | https://www.aniimoverse.com/aniilog/susuta |
-| 9 | 73 | No.022 | Tuckin | Basic Form | Basic | Nova | Absorbs soil nutrients through roots and dislikes leaving the ground | https://www.aniimoverse.com/aniilog/tuckin |
-| 10 | 73 | No.022 | Tuckin | Mountain Form | Mountain | Nova | Mineral absorption changes skin to orange-red and makes it thicker and more robust | https://www.aniimoverse.com/aniilog/tuckin |
-| 11 | 74 | Whisperwake No.024 | Whirlbite | Basic Form | Basic | Nova | Ferocious aquatic hunter uses its extendable lower jaw as a weapon | https://www.aniimoverse.com/aniilog/whirlbite |
-| 12 | 74 | Whisperwake No.024 | Whirlbite | Prismana Form | Prismana | Nova | Prismatic energy strengthens its skeleton and gives it a faint glow in deep ocean trenches | https://www.aniimoverse.com/aniilog/whirlbite |
+| 1 | 69 | Whisperwake No.017 | Scrubbit | Basic Form | Basic | Nova | Water | Round and nimble; carries a shed tail-leaf used as a scrub towel and whip | https://www.aniimoverse.com/aniilog/scrubbit |
+| 2 | 69 | Whisperwake No.017 | Scrubbit | Rainfall Form | Rainfall | Nova | Water | Rainy weather gives it a pink blush and bouquet for a romantic date | https://www.aniimoverse.com/aniilog/scrubbit |
+| 3 | 70 | No.11001 (page navigation: 96/98) | Sparkelf | Basic Form | Basic | Nova | Fire | SylphIsle creature gains energy from lively interactions with humans and Aniimo | https://www.aniimoverse.com/aniilog/sparkelf |
+| 4 | 70 | No.11001 (page navigation: 96/98) | Sparkelf | Prismana Form | Prismana | Nova | Fire | Prismatic energy makes its flames shimmer and flow; movements become more lively | https://www.aniimoverse.com/aniilog/sparkelf |
+| 5 | 71 | Whisperwake No.015 | Sugartini | Basic Form | Basic | Nova | Ice | Carefully styles its appearance and becomes enraged when its bangs are called its nose | https://www.aniimoverse.com/aniilog/sugartini |
+| 6 | 71 | Whisperwake No.015 | Sugartini | Prismana Form | Prismana | Nova | Ice / Water | Prismatic energy reshapes its slime into a fishtail, flowing hair and spiral crown | https://www.aniimoverse.com/aniilog/sugartini |
+| 7 | 72 | No.049 | Susuta | Basic Form | Basic | Lumin | Water | Shy creature digs for gifts to give its crushes, but its courtship usually fails | https://www.aniimoverse.com/aniilog/susuta |
+| 8 | 72 | No.049 | Susuta | Nighttime Form | Nighttime | Lumin | Water | Digs for treasures through the night; dark circles and night-black fur reflect its habits | https://www.aniimoverse.com/aniilog/susuta |
+| 9 | 73 | No.022 | Tuckin | Basic Form | Basic | Nova | Grass | Absorbs soil nutrients through roots and dislikes leaving the ground | https://www.aniimoverse.com/aniilog/tuckin |
+| 10 | 73 | No.022 | Tuckin | Mountain Form | Mountain | Nova | Grass / Earth | Mineral absorption changes skin to orange-red and makes it thicker and more robust | https://www.aniimoverse.com/aniilog/tuckin |
+| 11 | 74 | Whisperwake No.024 | Whirlbite | Basic Form | Basic | Nova | Water | Ferocious aquatic hunter uses its extendable lower jaw as a weapon | https://www.aniimoverse.com/aniilog/whirlbite |
+| 12 | 74 | Whisperwake No.024 | Whirlbite | Prismana Form | Prismana | Nova | Water / Dark | Prismatic energy strengthens its skeleton and gives it a faint glow in deep ocean trenches | https://www.aniimoverse.com/aniilog/whirlbite |
 
 ## Species-level checks
 
