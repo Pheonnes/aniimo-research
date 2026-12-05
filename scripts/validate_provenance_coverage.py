@@ -176,7 +176,7 @@ def main() -> int:
     print(f"Core provenance checks executed: {checks}.")
     print(f"Record-level provenance checked: {len(forms)} Aniimo forms, {len(skills)} skills, {len(traits)} traits, "
           f"{len(weather.get('spawn_assignments', []))} weather spawns and {len(weather.get('prismana_assignments', []))} Prismana assignments.")
-    print(f"Record-level source lineage checked: {len(assignment_rows)} work-ability assignments. File-level source metadata checked: 22 RV costs, 23 quest rewards and 21 RV baseline rows.")
+    print(f"Record-level source lineage checked: {len(assignment_rows)} work-ability assignments, {len(rv_levels)} RV levels and {len(quest_rows)} Main Story quest rewards. File-level source metadata checked: 21 RV baseline rows.")
     print(f"Facility source paths/field statuses checked: {len(facilities)}. Production formula/edge paths checked; "
           f"{item_count} item identities and {item_ref_count} item-source links checked.")
     if failures:
