@@ -64,5 +64,8 @@ Facility index only. Each facility gets an overview plus focused records for ind
 ## Coverage
 The wider source index lists 29 facilities across materials production, processing, item production, auxiliary systems and Aniimo facilities. Twenty-nine families now have focused audits: Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker, Simmering Pot, Bouncy Brew Keg, Phonolfactory Table and Woodworking Bench, Chimney Kiln, Joy Wheel Loom, Blazing Stove, Pickling Jar, Aniipod Maker, Dance Pad Polisher, Crackle Generator, Crackle Power Pole, Heat Furnace, Cooling Unit, Sunlamp, Tidewhisper Sandcastle, Nimbus Bed, Dewy House, Starfall Hammock, Floral Windmill and Hatchinator. No facility families remain unaudited to be functionally audited individually before staffing or profitability conclusions.
 
+
+- [Facility work requirements](facilities/facility-work-requirements.md) — facility-level staffing eligibility kept separate from formula-specific ability and level requirements.
+
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
