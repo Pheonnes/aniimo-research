@@ -98,6 +98,20 @@ The row-level join caught Budsquire (census position 45) missing from Batches 01
 
 Batches 12 and 13 were clarified as capture-queue batches rather than consecutive census ranges because the Budsquire gap was discovered later. Historical batches remain preserved; no records were silently overwritten.
 
+## 5A. Structured identity-field coverage review — 2026-12-04
+
+A field-coverage scan of all 225 structured records found:
+
+| Field | Populated | Null | Interpretation |
+| --- | ---: | ---: | --- |
+| `source_entry_label` | 147 | 78 | Nulls align with legacy batches 01–04, whose earlier table layout did not capture a source-entry label |
+| `census_position` | 44 | 181 | Nulls align with batches 01–13, which predate the census-position column |
+| `elements` | 225 | 0 | The 36 values omitted from structured data were reconciled from corrected batch 14/15/16/18 tables |
+| `stage_as_reported` | 225 | 0 | All rows contain a source-reported stage value |
+| `source_url` | 225 | 0 | Every row retains an individual AniimoVerse page URL |
+
+The 78 and 181 nulls are capture-layout coverage gaps, not proof that the source itself omits these identifiers. Do not backfill from parent-family assumptions, nearby rows or guessed numbering. Check each exact source page and preserve the source-native label and locator before populating a field. The 225-row subset's internal identity/count join remains PASS; source-native ID completeness and cross-source reconciliation remain OPEN.
+
 ## 6. Outstanding audit items
 
 The census join passes, but the broader catalogue is not yet complete. Remaining work:
