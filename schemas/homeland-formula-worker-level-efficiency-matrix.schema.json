@@ -75,7 +75,8 @@
           "rate_model": {
             "enum": [
               "processing",
-              "field_leisure_items_generator"
+              "field_leisure_items_generator",
+              "lightning_processing"
             ]
           },
           "scenarios": {
