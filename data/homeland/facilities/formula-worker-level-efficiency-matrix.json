@@ -8233,7 +8233,7 @@
       "required_ability": "Lightning",
       "required_ability_level": 1,
       "workload": 1800,
-      "rate_model": "processing",
+      "rate_model": "lightning_processing",
       "scenarios": [
         {
           "worker_ability_level": 1,
@@ -8244,22 +8244,22 @@
         },
         {
           "worker_ability_level": 2,
-          "work_rate_percent": 300,
-          "relative_time_percent_vs_matching_level": 33.33,
+          "work_rate_percent": 150,
+          "relative_time_percent_vs_matching_level": 66.67,
           "below_required_level": false,
           "above_required_level": true
         },
         {
           "worker_ability_level": 3,
-          "work_rate_percent": 400,
-          "relative_time_percent_vs_matching_level": 25,
+          "work_rate_percent": 200,
+          "relative_time_percent_vs_matching_level": 50,
           "below_required_level": false,
           "above_required_level": true
         },
         {
           "worker_ability_level": 4,
-          "work_rate_percent": 500,
-          "relative_time_percent_vs_matching_level": 20,
+          "work_rate_percent": 250,
+          "relative_time_percent_vs_matching_level": 40,
           "below_required_level": false,
           "above_required_level": true
         }
@@ -8269,8 +8269,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/aniipod-maker.md",
+        "field": "operation_specific_lightning_work_rates"
       }
     },
     {
@@ -8279,12 +8279,12 @@
       "required_ability": "Lightning",
       "required_ability_level": 2,
       "workload": 2250,
-      "rate_model": "processing",
+      "rate_model": "lightning_processing",
       "scenarios": [
         {
           "worker_ability_level": 1,
-          "work_rate_percent": 75,
-          "relative_time_percent_vs_matching_level": 133.33,
+          "work_rate_percent": 60,
+          "relative_time_percent_vs_matching_level": 166.67,
           "below_required_level": true,
           "above_required_level": false
         },
@@ -8297,15 +8297,15 @@
         },
         {
           "worker_ability_level": 3,
-          "work_rate_percent": 300,
-          "relative_time_percent_vs_matching_level": 33.33,
+          "work_rate_percent": 140,
+          "relative_time_percent_vs_matching_level": 71.43,
           "below_required_level": false,
           "above_required_level": true
         },
         {
           "worker_ability_level": 4,
-          "work_rate_percent": 400,
-          "relative_time_percent_vs_matching_level": 25,
+          "work_rate_percent": 180,
+          "relative_time_percent_vs_matching_level": 55.56,
           "below_required_level": false,
           "above_required_level": true
         }
@@ -8315,8 +8315,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/aniipod-maker.md",
+        "field": "operation_specific_lightning_work_rates"
       }
     },
     {
@@ -8325,19 +8325,19 @@
       "required_ability": "Lightning",
       "required_ability_level": 3,
       "workload": 2700,
-      "rate_model": "processing",
+      "rate_model": "lightning_processing",
       "scenarios": [
         {
           "worker_ability_level": 1,
-          "work_rate_percent": 50,
-          "relative_time_percent_vs_matching_level": 200,
+          "work_rate_percent": 33.33,
+          "relative_time_percent_vs_matching_level": 300,
           "below_required_level": true,
           "above_required_level": false
         },
         {
           "worker_ability_level": 2,
-          "work_rate_percent": 75,
-          "relative_time_percent_vs_matching_level": 133.33,
+          "work_rate_percent": 66.67,
+          "relative_time_percent_vs_matching_level": 150,
           "below_required_level": true,
           "above_required_level": false
         },
@@ -8350,8 +8350,8 @@
         },
         {
           "worker_ability_level": 4,
-          "work_rate_percent": 300,
-          "relative_time_percent_vs_matching_level": 33.33,
+          "work_rate_percent": 133.33,
+          "relative_time_percent_vs_matching_level": 75,
           "below_required_level": false,
           "above_required_level": true
         }
@@ -8361,8 +8361,8 @@
         "section": "Complete recipe catalogue"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/aniipod-maker.md",
+        "field": "operation_specific_lightning_work_rates"
       }
     },
     {
@@ -8371,7 +8371,7 @@
       "required_ability": "Lightning",
       "required_ability_level": 1,
       "workload": 1200,
-      "rate_model": "processing",
+      "rate_model": "lightning_processing",
       "scenarios": [
         {
           "worker_ability_level": 1,
@@ -8382,22 +8382,22 @@
         },
         {
           "worker_ability_level": 2,
-          "work_rate_percent": 300,
-          "relative_time_percent_vs_matching_level": 33.33,
+          "work_rate_percent": 150,
+          "relative_time_percent_vs_matching_level": 66.67,
           "below_required_level": false,
           "above_required_level": true
         },
         {
           "worker_ability_level": 3,
-          "work_rate_percent": 400,
-          "relative_time_percent_vs_matching_level": 25,
+          "work_rate_percent": 200,
+          "relative_time_percent_vs_matching_level": 50,
           "below_required_level": false,
           "above_required_level": true
         },
         {
           "worker_ability_level": 4,
-          "work_rate_percent": 500,
-          "relative_time_percent_vs_matching_level": 20,
+          "work_rate_percent": 250,
+          "relative_time_percent_vs_matching_level": 40,
           "below_required_level": false,
           "above_required_level": true
         }
@@ -8407,8 +8407,8 @@
         "section": "Complete recipe catalogue and EXP output"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/dance-pad-polisher.md",
+        "field": "operation_specific_lightning_work_rates"
       }
     },
     {
@@ -8417,12 +8417,12 @@
       "required_ability": "Lightning",
       "required_ability_level": 2,
       "workload": 3000,
-      "rate_model": "processing",
+      "rate_model": "lightning_processing",
       "scenarios": [
         {
           "worker_ability_level": 1,
-          "work_rate_percent": 75,
-          "relative_time_percent_vs_matching_level": 133.33,
+          "work_rate_percent": 60,
+          "relative_time_percent_vs_matching_level": 166.67,
           "below_required_level": true,
           "above_required_level": false
         },
@@ -8435,15 +8435,15 @@
         },
         {
           "worker_ability_level": 3,
-          "work_rate_percent": 300,
-          "relative_time_percent_vs_matching_level": 33.33,
+          "work_rate_percent": 140,
+          "relative_time_percent_vs_matching_level": 71.43,
           "below_required_level": false,
           "above_required_level": true
         },
         {
           "worker_ability_level": 4,
-          "work_rate_percent": 400,
-          "relative_time_percent_vs_matching_level": 25,
+          "work_rate_percent": 180,
+          "relative_time_percent_vs_matching_level": 55.56,
           "below_required_level": false,
           "above_required_level": true
         }
@@ -8453,8 +8453,8 @@
         "section": "Complete recipe catalogue and EXP output"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/dance-pad-polisher.md",
+        "field": "operation_specific_lightning_work_rates"
       }
     },
     {
@@ -8463,19 +8463,19 @@
       "required_ability": "Lightning",
       "required_ability_level": 3,
       "workload": 5400,
-      "rate_model": "processing",
+      "rate_model": "lightning_processing",
       "scenarios": [
         {
           "worker_ability_level": 1,
-          "work_rate_percent": 50,
-          "relative_time_percent_vs_matching_level": 200,
+          "work_rate_percent": 33.33,
+          "relative_time_percent_vs_matching_level": 300,
           "below_required_level": true,
           "above_required_level": false
         },
         {
           "worker_ability_level": 2,
-          "work_rate_percent": 75,
-          "relative_time_percent_vs_matching_level": 133.33,
+          "work_rate_percent": 66.67,
+          "relative_time_percent_vs_matching_level": 150,
           "below_required_level": true,
           "above_required_level": false
         },
@@ -8488,8 +8488,8 @@
         },
         {
           "worker_ability_level": 4,
-          "work_rate_percent": 300,
-          "relative_time_percent_vs_matching_level": 33.33,
+          "work_rate_percent": 133.33,
+          "relative_time_percent_vs_matching_level": 75,
           "below_required_level": false,
           "above_required_level": true
         }
@@ -8499,8 +8499,8 @@
         "section": "Complete recipe catalogue and EXP output"
       },
       "source_efficiency_model": {
-        "path": "data/homeland/worker-suitability/worker-suitability-model-2026-12-03.json",
-        "field": "efficiency.processing"
+        "path": "docs/homeland/facilities/dance-pad-polisher.md",
+        "field": "operation_specific_lightning_work_rates"
       }
     },
     {
