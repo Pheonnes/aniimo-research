@@ -10,7 +10,8 @@
     "source_datasets",
     "summary",
     "rules",
-    "records"
+    "records",
+    "unmatched_source_profiles"
   ],
   "properties": {
     "dataset_id": {
@@ -125,6 +126,55 @@
               "NO_HAULING_ROW_IN_CAPTURE",
               "UNKNOWN_NO_MATCHED_WORK_PROFILE"
             ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unmatched_source_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "species",
+          "form_as_reported",
+          "match_status",
+          "hauling_assignments"
+        ],
+        "properties": {
+          "species": {
+            "type": "string"
+          },
+          "form_as_reported": {
+            "type": "string"
+          },
+          "match_status": {
+            "const": "no_catalogue_match"
+          },
+          "hauling_assignments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "assignment_id",
+                "level",
+                "source_ref"
+              ],
+              "properties": {
+                "assignment_id": {
+                  "type": "string"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "source_ref": {
+                  "type": "object"
+                }
+              },
+              "additionalProperties": false
+            }
           }
         },
         "additionalProperties": false
