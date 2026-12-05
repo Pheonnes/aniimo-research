@@ -87,7 +87,7 @@
       "Aniimo forms + Homeland work abilities": 1
     },
     "formal_schema_mappings": 61,
-    "formal_validation_claims": 60,
+    "formal_validation_claims": 61,
     "downstream_consumer_declarations": 61,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
@@ -1348,7 +1348,7 @@
       "primary_key": "form_id",
       "schema_path": "schemas/aniimo-form-homeland-work-suitability.schema.json",
       "schema_validation_mode": "document",
-      "schema_validation_status": "pending_github_actions",
+      "schema_validation_status": "passed_github_actions_2026-12-04",
       "provenance_status": "Derived join of the 225-row Aniimo form subset and the 261-profile / 585-assignment Homeland work-ability crosswalk. Every attached ability + level row retains its assignment ID and exact category source-row reference. Eighteen forms have no matched work profile and remain explicit unresolved gaps.",
       "downstream_consumers": [
         "Aniimo encyclopedia work suitability lookup",
