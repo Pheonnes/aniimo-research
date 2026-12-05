@@ -52,7 +52,7 @@ A source capture is not automatically canonical. An audit does not replace the r
 
 ## Current structural validation
 
-The latest successful GitHub Actions run is [47453395604](https://github.com/Pheonnes/aniimo-research/actions/runs/47453395604).
+The latest successful GitHub Actions run is [47453598106](https://github.com/Pheonnes/aniimo-research/actions/runs/47453598106).
 
 - **60/60** registered datasets passed their declared JSON Schema validation.
 - **2,729** cross-dataset integrity checks passed.
@@ -96,7 +96,7 @@ Current audit-status distribution:
 | Not yet audited | 47 |
 | Record-level required fields verified | 3 |
 | Metadata scope only | 1 |
-| Partial field-level source provenance verified for four of 29 facility families | 1 |
+| Partial field-level source provenance verified for nine of 29 facility families | 1 |
 | File-level source metadata verified; row-level lineage pending | 0 |
 | Derived inputs and method declared; source-lineage audit pending | 1 |
 | Record-level source fields verified | 5 |
@@ -104,7 +104,7 @@ Current audit-status distribution:
 | **Total** | **60** |
 
 Specific remaining lineage work includes:
-- Field-specific source references now cover 30 populated specification fields across Farmland, Mine, Well and Woodland; 25 facility families remain to be audited.
+- Field-specific source references now cover 87 populated specification fields across Farmland, Mine, Well, Woodland, Carousel Mill, Crafting Table, Jukebox Dryer, Claw Game Cooker and Simmering Pot; 20 facility families remain to be audited.
 - Record-level source-lineage audits for the two derived identity crosswalks.
 - Field-level provenance review across the 47 datasets still marked not audited.
 - Review of unresolved source identities and conflicting records.
