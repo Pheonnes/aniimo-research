@@ -13,7 +13,7 @@ The architecture and placement rules are defined in the [Database Foundation Arc
 
 ## 2. Current baseline
 
-The current structured-data catalogue contains **60 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest successful automated run passed **2,729 cross-dataset integrity checks** and **318 provenance/source-lineage checks**. These are structural and metadata/link checks, not proof that every game fact is accurate or fully attributed.
+The current structured-data catalogue contains **60 JSON datasets**, each with a schema mapping and a passing schema-validation claim. The latest successful automated run passed **2,729 cross-dataset integrity checks** and **319 provenance/source-lineage checks**. These are structural and metadata/link checks, not proof that every game fact is accurate or fully attributed.
 
 The current repository inventory records **374 tracked GitHub files across 58 directories** and **182 Dropbox Research Library files**. These are dated inventory counts, not measures of database completeness.
 
@@ -127,7 +127,7 @@ Tasks:
 |---|---|---|
 | Dataset inventory | 60 registered datasets; all schema-mapped and validated | Keep catalogue and navigation synchronized |
 | Structural validation | 60 schema validations and 2,729 integrity checks in latest successful run | Expand relationship and uniqueness coverage |
-| Provenance | 318 provenance/source-lineage checks; 47/60 datasets remain explicitly unaudited; field-level facility references cover 9/29 facilities (87 fields, 186 links) | Prioritize facility field attribution and derived crosswalk lineage |
+| Provenance | 319 provenance/source-lineage checks; 47/60 datasets remain explicitly unaudited; field-level facility references cover 9/29 facilities (87 fields, 186 links) | Prioritize facility field attribution and derived crosswalk lineage |
 | Production graph | 240 item identities now carry 281 source_refs, all checked by CI | Continue reviewing source field attribution; do not confuse linkage with accuracy |
 | Resource formulas | 59 source-native rows linked to canonical items and formulas | Continue field-level source review where needed |
 | Work abilities | 585 deterministic assignment IDs and exact source-row links; 261 form profiles link all assignment IDs exactly once | Continue resolving candidate/unmatched Aniimo form identities without promoting fuzzy matches |
