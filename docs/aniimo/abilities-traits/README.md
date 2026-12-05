@@ -3,7 +3,11 @@
 **Parent:** Aniimo Encyclopedia  
 **Status:** DOCUMENTATION IN PROGRESS
 
-## Read this first\n\nFollow the [Aniimo Identity & Capability Data Model](../identity-domain-model.md) for stable IDs, relationship ownership and evidence rules. This page separates reusable definitions from form-level associations; it is not a consolidated list of every skill use or ability assignment.\n\n## Separate catalogues
+## Read this first
+
+Follow the [Aniimo Identity & Capability Data Model](../identity-domain-model.md) for stable IDs, relationship ownership and evidence rules. This page separates reusable definitions from form-level associations; it is not a consolidated list of every skill use or ability assignment.
+
+## Separate catalogues
 1. Combat skill definitions
 2. Innate / field skill definitions
 3. Aniimo-to-skill learning associations
@@ -13,8 +17,13 @@
 7. Home Abilities and levels (cross-link to Homeland workforce)
 8. Mobility / exploration abilities (cross-link to Capture & Collection and Game & World)
 
-## Definition catalogues and relationship data\n\n### Skill definitions
-- [Skill Definition Catalogue — Schema & Source Ledger](skill-definition-catalogue-schema.md) — source-list transcription and schema documentation.\n- [Structured skill definitions](../../../data/aniimo/skills/skill-definitions-355.json) — 355 source-list records; definitions only, not learner associations.\n- [Structured trait definitions](../../../data/aniimo/traits/trait-definitions-72.json) — 72 source-list records; definitions only, not form associations.\n- [Form–skill–trait identity crosswalk](../../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json) — derived ID links from the captured form-detail sample; use source detail captures as evidence.
+## Definition catalogues and relationship data
+
+### Skill definitions
+- [Skill Definition Catalogue — Schema & Source Ledger](skill-definition-catalogue-schema.md) — source-list transcription and schema documentation.
+- [Structured skill definitions](../../../data/aniimo/skills/skill-definitions-355.json) — 355 source-list records; definitions only, not learner associations.
+- [Structured trait definitions](../../../data/aniimo/traits/trait-definitions-72.json) — 72 source-list records; definitions only, not form associations.
+- [Form–skill–trait identity crosswalk](../../../data/aniimo/forms/form-skill-trait-identity-crosswalk.json) — derived ID links from the captured form-detail sample; use source detail captures as evidence.
 
 ## Source counts and limitations
 AniimoVerse's dedicated Skills page lists 355 records: 282 Combat, 53 Ultimate and 20 Innate. The Aniilog page separately displays a 605 skills header counter without exposing its denominator. The Game Data landing page also lists 355 skills and is marked rechecked 26 Aug 2026. Treat 355 as the dedicated definition-catalogue ingestion baseline, not an official universal total. The meaning of 605 remains UNKNOWN; do not assume it counts learner associations.
