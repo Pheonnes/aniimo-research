@@ -103,7 +103,7 @@
       "field_level_source_provenance": 1,
       "record_and_edge_level_source_provenance": 1,
       "file_and_record_source_provenance": 6,
-      "derived_inputs_and_method": 7,
+      "derived_inputs_and_method": 8,
       "methodology_only": 2,
       "no_observation_template": 1,
       "mixed_source_and_derived": 1,
@@ -119,7 +119,7 @@
       "metadata_scope_only": 1,
       "partial_field_level_source_provenance_verified_9_of_29_facilities": 1,
       "record_level_source_fields_verified": 5,
-      "derived_inputs_and_method_declared_source_lineage_audit_pending": 5
+      "derived_inputs_and_method_declared_source_lineage_audit_pending": 6
     }
   },
   "datasets": [
