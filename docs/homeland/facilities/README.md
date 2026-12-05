@@ -69,5 +69,8 @@ The wider source index lists 29 facilities across materials production, processi
 
 - [Formula worker-level efficiency matrix](formula-worker-level-efficiency-matrix.md) — 198 formulas × four worker levels; relative work rates and time comparisons.
 
+- [Aniimo form × facility work suitability index](aniimo-form-facility-work-suitability-index.md) — 225 forms mapped to 29 facilities and 198 formula requirements.
+- [Resource production × Aniimo work suitability](../resources/resource-production-form-worker-suitability.md) — 59 Farmland, Mine, Well and Woodland records with stage-specific timing and role links.
+
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
