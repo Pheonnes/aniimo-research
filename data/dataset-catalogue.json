@@ -87,7 +87,7 @@
       "Aniimo forms + Homeland work abilities": 1
     },
     "formal_schema_mappings": 61,
-    "formal_validation_claims": 61,
+    "formal_validation_claims": 60,
     "downstream_consumer_declarations": 61,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
