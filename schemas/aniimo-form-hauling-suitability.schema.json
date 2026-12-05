@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aniimo Form Hauling Suitability",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "schema_version",
+    "snapshot_date",
+    "purpose",
+    "source_datasets",
+    "summary",
+    "rules",
+    "records"
+  ],
+  "properties": {
+    "dataset_id": {
+      "const": "aniimo-form-hauling-suitability"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "source_datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "role"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "summary": {
+      "type": "object"
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 225,
+      "maxItems": 225,
+      "items": {
+        "type": "object",
+        "required": [
+          "form_id",
+          "parent_aniimo",
+          "form_name",
+          "work_profile_status",
+          "identity_match_status",
+          "hauling_assignments",
+          "highest_hauling_level",
+          "hauling_status"
+        ],
+        "properties": {
+          "form_id": {
+            "type": "string"
+          },
+          "parent_aniimo": {
+            "type": "string"
+          },
+          "form_name": {
+            "type": "string"
+          },
+          "work_profile_status": {
+            "type": "string"
+          },
+          "identity_match_status": {
+            "type": "string"
+          },
+          "hauling_assignments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "assignment_id",
+                "level",
+                "source_ref"
+              ],
+              "properties": {
+                "assignment_id": {
+                  "type": "string"
+                },
+                "level": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 4
+                },
+                "source_ref": {
+                  "type": "object"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "highest_hauling_level": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1,
+            "maximum": 4
+          },
+          "hauling_status": {
+            "enum": [
+              "SOURCE_CAPTURED_HAULING_ASSIGNMENT",
+              "NO_HAULING_ROW_IN_CAPTURE",
+              "UNKNOWN_NO_MATCHED_WORK_PROFILE"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
