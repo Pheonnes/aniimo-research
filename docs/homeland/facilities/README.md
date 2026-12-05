@@ -67,5 +67,7 @@ The wider source index lists 29 facilities across materials production, processi
 
 - [Facility work requirements](facilities/facility-work-requirements.md) — facility-level staffing eligibility kept separate from formula-specific ability and level requirements.
 
+- [Formula worker-level efficiency matrix](formula-worker-level-efficiency-matrix.md) — 198 formulas × four worker levels; relative work rates and time comparisons.
+
 ## Shared standards
 Preserve exact facility level, recipe variant, worker ability level and Aniimo form. Separate source-reported data, calculated timing and client-tested observations. Include power, environment, storage, hauling and byproducts. Record source URL, source snapshot/build, last checked date and confidence.
