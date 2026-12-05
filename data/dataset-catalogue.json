@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 65,
+    "data_json_file_count": 66,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 65,
+    "total_files": 66,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -85,12 +85,12 @@
       "World systems": 1,
       "Version history": 1,
       "Aniimo forms + Homeland work abilities": 1,
-      "Homeland facilities and staffing": 2,
+      "Homeland facilities and staffing": 3,
       "Homeland resources and staffing": 1
     },
-    "formal_schema_mappings": 65,
-    "formal_validation_claims": 65,
-    "downstream_consumer_declarations": 65,
+    "formal_schema_mappings": 66,
+    "formal_validation_claims": 63,
+    "downstream_consumer_declarations": 66,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
@@ -513,7 +513,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 65,
+      "record_count": 66,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1446,6 +1446,28 @@
         "Hauling capacity and delivery model"
       ],
       "notes": "59 Farmland/Mine/Well/Woodland records; separates growth and active work times.",
+      "provenance_granularity": "derived_inputs_and_method",
+      "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/facilities/formula-staffed-work-times-by-aniimo-level.json",
+      "domain": "Homeland facilities and staffing",
+      "record_role": "derived_formula_staffed_work_time_by_aniimo_level",
+      "authority_status": "derived_supporting_calculation",
+      "primary_collection": "records",
+      "record_count": 197,
+      "primary_key": "formula_id",
+      "schema_path": "schemas/homeland-formula-staffed-work-times-by-aniimo-level.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Calculated from source formula workload and facility-specific worker work/minute tables; source formula and rate-table paths retained per record. One formula excluded due source ability/rate-table mismatch.",
+      "downstream_consumers": [
+        "Per-formula production time calculator",
+        "Aniimo worker-level comparison",
+        "Staffing and throughput optimization"
+      ],
+      "notes": "197 formulas × four worker levels = 788 staffed work-stage time scenarios; one Crafting Table Perfumery ability mismatch excluded.",
       "provenance_granularity": "derived_inputs_and_method",
       "provenance_audit_status": "derived_inputs_and_method_declared_source_lineage_audit_pending",
       "consumer_mapping_status": "declared"
