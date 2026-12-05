@@ -131,6 +131,9 @@ The provenance checks confirm required fields and declared links. They do not es
 ### DB-O4 — Domain normalization and safe migration
 - Separate source batches, normalized catalogues, audits and derived records more clearly where the current folder structure obscures their role.
 - Do not bulk-move records. Scan Markdown links, registries, schemas, workflows, scripts and external references first.
+
+- Added `scripts/validate_repository_references.py` and wired it into GitHub Actions. It checks repository-local Markdown links and selected repository-root path references in JSON records. It intentionally ignores external URLs, globs and non-path identifiers; it does not yet scan arbitrary code strings or validate Markdown heading anchors.
+- The workflow now includes a dedicated **Check repository-local references** step. Its first run is under evaluation; do not mark this control complete until that run reports success.
 - Migrate one bounded domain at a time and validate after each move.
 
 ### DB-O5 — Calculation-ready contracts
