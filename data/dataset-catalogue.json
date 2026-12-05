@@ -4,7 +4,7 @@
   "snapshot_date": "2026-12-04",
   "purpose": "Per-file inventory of every structured JSON file under data/. Defines ownership, record role, collection shape, record counts where known, primary key strategy, schema mapping, provenance status and migration notes.",
   "inventory_scope": {
-    "data_json_file_count": 64,
+    "data_json_file_count": 65,
     "includes": [
       "canonical candidates",
       "source captures and catalogues",
@@ -64,7 +64,7 @@
     "resource_production_operating_model": "Facility-level production stages, operating constraints and lifecycle parameters linked to source-native resource formula records."
   },
   "summary": {
-    "total_files": 64,
+    "total_files": 65,
     "domains": {
       "Aniimo forms": 15,
       "Aniimo roster": 2,
@@ -85,11 +85,12 @@
       "World systems": 1,
       "Version history": 1,
       "Aniimo forms + Homeland work abilities": 1,
-      "Homeland facilities and staffing": 2
+      "Homeland facilities and staffing": 2,
+      "Homeland resources and staffing": 1
     },
-    "formal_schema_mappings": 64,
+    "formal_schema_mappings": 65,
     "formal_validation_claims": 61,
-    "downstream_consumer_declarations": 64,
+    "downstream_consumer_declarations": 65,
     "provenance_granularity_counts": {
       "file_and_record_source_evidence": 6,
       "file_level_source_reconciliation": 3,
@@ -515,7 +516,7 @@
       "record_role": "catalogue_registry",
       "authority_status": "governance_not_game_data",
       "primary_collection": "datasets",
-      "record_count": 64,
+      "record_count": 65,
       "primary_key": "path",
       "schema_path": "schemas/dataset-catalogue.schema.json",
       "schema_validation_status": "passed_github_actions_2026-12-04",
@@ -1427,6 +1428,28 @@
       ],
       "notes": "29 facility-centric records; 225 Aniimo forms in scope; 198 formula requirements; ability/level only.",
       "provenance_granularity": "derived_form_facility_and_formula_level",
+      "provenance_audit_status": "derived_inputs_and_method_declared",
+      "consumer_mapping_status": "declared"
+    },
+    {
+      "path": "data/homeland/resources/resource-production-form-worker-suitability.json",
+      "domain": "Homeland resources and staffing",
+      "record_role": "resource_formula_form_work_suitability_and_timing",
+      "authority_status": "derived_supporting_lookup",
+      "primary_collection": "facilities",
+      "record_count": 4,
+      "primary_key": "facility_id",
+      "schema_path": "schemas/resource-production-form-worker-suitability.schema.json",
+      "schema_validation_mode": "document",
+      "schema_validation_status": "pending_github_actions",
+      "provenance_status": "Derived form-ability joins to source resource formula records and facility operating stages. Timing values copied only where source explicitly provides them; unknown worker levels and stage durations remain unstated.",
+      "downstream_consumers": [
+        "Resource facility staffing lookup",
+        "Crop and raw-resource production timing calculators",
+        "Hauling capacity and delivery model"
+      ],
+      "notes": "59 Farmland/Mine/Well/Woodland records; separates growth and active work times.",
+      "provenance_granularity": "formula_and_stage_source_linked",
       "provenance_audit_status": "derived_inputs_and_method_declared",
       "consumer_mapping_status": "declared"
     }
