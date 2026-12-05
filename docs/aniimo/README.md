@@ -1,6 +1,12 @@
 # Aniimo Encyclopedia
 
-## Start here\n\nUse the [Identity & Capability Data Model](identity-domain-model.md) first when deciding where a record belongs or how two Aniimo records should relate. It defines the boundaries between source entries, families, forms, evolution stages, mutable states, skill/trait definitions and their associations.\n\nFor a direct lookup, choose the relevant domain index below. This page is navigation only; detailed records and evidence stay in their owning catalogues.\n\n## Foundation subpages
+## Start here
+
+Use the [Identity & Capability Data Model](identity-domain-model.md) first when deciding where a record belongs or how two Aniimo records should relate. It defines the boundaries between source entries, families, forms, evolution stages, mutable states, skill/trait definitions and their associations.
+
+For a direct lookup, choose the relevant domain index below. This page is navigation only; detailed records and evidence stay in their owning catalogues.
+
+## Foundation subpages
 - [Species & Forms](species-forms/README.md) — family identity, numbered roster, form classifications and aliases.
 - [Attributes & Types](attributes-types/README.md) — elements, dual typing, stats and role taxonomy.
 - [Abilities, Skills & Traits](abilities-traits/README.md) — separate skill definitions, learner links, traits and form overrides.
@@ -15,7 +21,7 @@
 - [Form records — data schema and reconciliation](form-record-schema.md)
 - [Roster census and dataset reconciliation](roster-census.md)
 
-The Notion encyclopedia contains individual species/form pages. Keep one source-entry record per source-native ID, a separate evolutionary family record where lineage is evidenced, and linked form records for variants that differ. Do not collapse alternate forms into species totals or assume stats, skills, habitats and Home Abilities are inherited.
+Retained legacy encyclopedia exports are historical material only; migrate a page into the current model only after its identity and evidence are reconciled. Keep one source-entry record per source-native ID, a separate evolutionary family record where lineage is evidenced, and linked form records for variants that differ. Do not collapse alternate forms into species totals or assume stats, skills, habitats and Home Abilities are inherited.
 
 ## Filing correction
 Held Item equipment research is not an Aniimo species catalogue. Its canonical location is [Items & Economy → Held Items](../items-economy/held-items/README.md). The old files remain as navigation pointers to preserve existing links and history.
