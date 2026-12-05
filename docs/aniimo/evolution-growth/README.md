@@ -3,6 +3,10 @@
 **Parent:** Aniimo Encyclopedia  
 **Status:** DOCUMENTATION IN PROGRESS
 
+## Read this first
+
+Follow the [Aniimo Identity & Capability Data Model](../identity-domain-model.md) for family, form, stage and mutable-state definitions. This domain owns lineage edges, route requirements, form-change conditions and growth mechanics; item identities/costs remain in Items & Economy.
+
 ## Scope
 Lumin, Gamma and Nova stage labels; evolution family relationships; evolution prerequisites and materials; branching lines; form changes; level and stat growth; Potential and other mutable states.
 
@@ -16,6 +20,14 @@ Lumin, Gamma and Nova stage labels; evolution family relationships; evolution pr
 - Form-change conditions catalogue — IN PROGRESS; system-level official baseline captured, per-species eligibility and costs remain open
 - Stat-growth and level-scaling model — NOT STARTED
 - Mutable-state register (Potential, Sparkling, Umbral etc.) — NOT STARTED
+
+## Record boundaries
+
+- A family graph records lineage membership and directed evolution edges; a route record stores the conditions and requirements for a transition.
+- Base-form routes and form-specific routes remain separate where the source distinguishes them.
+- Keep source-native stage labels/codes and normalized stage labels side by side; do not infer a stage from a portrait or form name.
+- Evolution, transformation and mutable state are different concepts. Potential, Sparkling and Umbral must not become new form records without explicit indexing evidence.
+- Derived level/stat calculations must identify their source inputs, formula and applicable game build.
 
 ## Evidence rules
 A stage label is not proof of a specific evolution recipe or requirement. Keep source-native stage codes if no verified display name is available. A portrait or client-file record is not proof of release or obtainability.
