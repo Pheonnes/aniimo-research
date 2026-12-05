@@ -113,7 +113,18 @@
       },
       "flags": [
         "RV gifted by Fannie; no cost or timer listed"
-      ]
+      ],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 1",
+        "source_record_id": "rv-level-01"
+      }
     },
     {
       "rv": 2,
@@ -142,7 +153,18 @@
         "credits": 100000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 2",
+        "source_record_id": "rv-level-02"
+      }
     },
     {
       "rv": 3,
@@ -173,7 +195,18 @@
         "credits": 100000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 3",
+        "source_record_id": "rv-level-03"
+      }
     },
     {
       "rv": 4,
@@ -204,7 +237,18 @@
         "credits": 100000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 4",
+        "source_record_id": "rv-level-04"
+      }
     },
     {
       "rv": 5,
@@ -235,7 +279,18 @@
         "credits": 100000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 5",
+        "source_record_id": "rv-level-05"
+      }
     },
     {
       "rv": 6,
@@ -266,7 +321,18 @@
         "credits": 200000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 6",
+        "source_record_id": "rv-level-06"
+      }
     },
     {
       "rv": 7,
@@ -297,7 +363,18 @@
         "credits": 200000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 7",
+        "source_record_id": "rv-level-07"
+      }
     },
     {
       "rv": 8,
@@ -328,7 +405,18 @@
         "credits": 200000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 8",
+        "source_record_id": "rv-level-08"
+      }
     },
     {
       "rv": 9,
@@ -359,7 +447,18 @@
         "credits": 200000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 9",
+        "source_record_id": "rv-level-09"
+      }
     },
     {
       "rv": 10,
@@ -390,7 +489,18 @@
         "credits": 200000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 10",
+        "source_record_id": "rv-level-10"
+      }
     },
     {
       "rv": 11,
@@ -421,7 +531,18 @@
         "credits": 300000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 11",
+        "source_record_id": "rv-level-11"
+      }
     },
     {
       "rv": 12,
@@ -452,7 +573,18 @@
         "credits": 300000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 12",
+        "source_record_id": "rv-level-12"
+      }
     },
     {
       "rv": 13,
@@ -483,7 +615,18 @@
         "credits": 300000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 13",
+        "source_record_id": "rv-level-13"
+      }
     },
     {
       "rv": 14,
@@ -514,7 +657,18 @@
         "credits": 300000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 14",
+        "source_record_id": "rv-level-14"
+      }
     },
     {
       "rv": 15,
@@ -563,7 +717,27 @@
           "url": "https://aniimo.th.gl/db/rv_levels/rv_level_15"
         },
         "status": "CONFLICT — composition differs; AniimoTools lists Wishstar ×500 and Dream Spark ×1, Aniimo Database lists Dream Spark ×500 and Bud Ticket ×40. Neither is client-verified."
-      }
+      },
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 15",
+        "source_record_id": "rv-level-15"
+      },
+      "cross_source_refs": [
+        {
+          "source_name": "Aniimo Database RV level records (aniimo.th.gl)",
+          "source_url": "https://aniimo.th.gl/db/rv_levels/rv_level_15",
+          "relationship": "conflicting_reward_composition",
+          "verification_status": "CONFLICT_RETAINED_NEITHER_CLIENT_VERIFIED",
+          "note": "RV15 reward composition differs; cost, materials, timer, habitability and title are reported to match."
+        }
+      ]
     },
     {
       "rv": 16,
@@ -594,7 +768,18 @@
         "credits": 400000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 16",
+        "source_record_id": "rv-level-16"
+      }
     },
     {
       "rv": 17,
@@ -625,7 +810,18 @@
         "credits": 400000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 17",
+        "source_record_id": "rv-level-17"
+      }
     },
     {
       "rv": 18,
@@ -657,7 +853,18 @@
         "credits": 400000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 18",
+        "source_record_id": "rv-level-18"
+      }
     },
     {
       "rv": 19,
@@ -688,7 +895,18 @@
         "credits": 400000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 19",
+        "source_record_id": "rv-level-19"
+      }
     },
     {
       "rv": 20,
@@ -719,7 +937,18 @@
         "credits": 400000,
         "source": "AniimoTools RV levels, 28 Nov 2026"
       },
-      "flags": []
+      "flags": [],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 20",
+        "source_record_id": "rv-level-20"
+      }
     },
     {
       "rv": 21,
@@ -752,7 +981,31 @@
       },
       "flags": [
         "Microcrystalline Ore Plate quantity disputed: 3,720 in Aniiland/AniimoWiki cluster"
-      ]
+      ],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 21",
+        "source_record_id": "rv-level-21"
+      },
+      "dispute_ref": {
+        "evidence_record_path": "docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md",
+        "source_names": [
+          "Aniiland",
+          "AniimoWiki"
+        ],
+        "field": "ore.quantity",
+        "working_value": 460,
+        "alternate_values": [
+          3720
+        ],
+        "verification_status": "DISPUTED_NOT_CLIENT_VERIFIED"
+      }
     },
     {
       "rv": 22,
@@ -785,7 +1038,32 @@
       },
       "flags": [
         "Microcrystalline Ore Plate quantity disputed: 10,500 (Aniiland) / 10,580 (AniimoWiki)"
-      ]
+      ],
+      "source_ref": {
+        "source_name": "AniimoTools RV levels",
+        "source_url": "https://aniimotools.dev/systems/homeland/rv-levels/",
+        "source_page_updated": "2026-11-28",
+        "captured_at": "2026-12-03",
+        "evidence_class": "E3 secondary database; not client-verified",
+        "verification_status": "SECONDARY_SOURCE_TRANSCRIPTION_NOT_CLIENT_VERIFIED",
+        "relationship": "primary_source_transcription",
+        "source_record_locator": "RV level 22",
+        "source_record_id": "rv-level-22"
+      },
+      "dispute_ref": {
+        "evidence_record_path": "docs/homeland/rv-progression/unverified-disputed/rv21-rv22-microcrystalline-ore-plate-cost-conflict-2026-12-02.md",
+        "source_names": [
+          "Aniiland",
+          "AniimoWiki"
+        ],
+        "field": "ore.quantity",
+        "working_value": 1320,
+        "alternate_values": [
+          10500,
+          10580
+        ],
+        "verification_status": "DISPUTED_NOT_CLIENT_VERIFIED"
+      }
     }
   ]
 }
